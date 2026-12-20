@@ -1,0 +1,35 @@
+name: Relay command to Gitee
+
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: 'Command to deliver to MI9'
+        required: true
+        default: 'echo relay-ok'
+      timeout:
+        description: 'Timeout seconds'
+        required: false
+        default: '30'
+  push:
+    branches: [main]
+    paths:
+      - 'commands/*.json'
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Append command to Gitee queue
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          INPUT_COMMAND: ${{ inputs.command }}
+          INPUT_TIMEOUT: ${{ inputs.timeout }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_PATH: ${{ github.event.path }}
+        run: python3 scripts/gitee_relay.py
