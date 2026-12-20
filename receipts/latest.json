@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "7ad863296908",
-  "status": "ok",
+  "id": "fe029dba3ef1",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "== CP_Z1 ==\n-- 去程/总线 --\n1883= 0\n-- 18916/18911 --\n18916=000\n18911=000\n18917=000\n18913=404\n18912=404\n18900=200\n-- procs --\n11134|python 4.py\n2289|python3 -u voice_srv.py\n6218|mosquitto -d -p 1883\n8576|mosquitto_sub -h 127.0.0.1 -v -t cam/+/cmd -t cam/+/state -t lx04/+/cmd -t lx04/+/state -t\n8968|python3 asrd.py\n9616|node packages/standalone/cli.mjs --port 18900 --lan --lan-port 18902\n== END_CP_Z1 ==\n",
-  "output_b64": "PT0gQ1BfWjEgPT0KLS0g5Y6756iLL+aAu+e6vyAtLQoxODgzPSAwCi0tIDE4OTE2LzE4OTExIC0tCjE4OTE2PTAwMAoxODkxMT0wMDAKMTg5MTc9MDAwCjE4OTEzPTQwNAoxODkxMj00MDQKMTg5MDA9MjAwCi0tIHByb2NzIC0tCjExMTM0fHB5dGhvbiA0LnB5CjIyODl8cHl0aG9uMyAtdSB2b2ljZV9zcnYucHkKNjIxOHxtb3NxdWl0dG8gLWQgLXAgMTg4Mwo4NTc2fG1vc3F1aXR0b19zdWIgLWggMTI3LjAuMC4xIC12IC10IGNhbS8rL2NtZCAtdCBjYW0vKy9zdGF0ZSAtdCBseDA0LysvY21kIC10IGx4MDQvKy9zdGF0ZSAtdAo4OTY4fHB5dGhvbjMgYXNyZC5weQo5NjE2fG5vZGUgcGFja2FnZXMvc3RhbmRhbG9uZS9jbGkubWpzIC0tcG9ydCAxODkwMCAtLWxhbiAtLWxhbi1wb3J0IDE4OTAyCj09IEVORF9DUF9aMSA9PQo=",
-  "stderr": "",
-  "received_at": "2026-12-20T11:46:04Z",
+  "exit_code": "-1",
+  "output": "",
+  "output_b64": "",
+  "stderr": "TIMEOUT(90s)",
+  "received_at": "2026-12-20T11:48:31Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
