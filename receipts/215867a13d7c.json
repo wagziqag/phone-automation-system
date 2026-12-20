@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "215867a13d7c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "== LXSPEC_ACTION ==\n-- im.sh broker --\n10:apt-get install -y -o Dpkg::Options::=--force-confold mosquitto 2>&1 | tail -20\n12:ls -l $PREFIX/bin/mosquitto $PREFIX/sbin/mosquitto 2>&1\n-- mqtt.out --\n1796180134: Info: running mosquitto as user: u0_a44.\n-- clean skills bak --\n-- skills after --\ncapsule-voice-loop.md\ndesktop-interact.md\nevolve.md\nlive2d-pseudo3d.md\nmodel-gateway.md\n-- archived --\nmodel-gateway.md.bak2_1220175447\nmodel-gateway.md.bak_1220175219\n== END_LXSPEC_ACTION ==\n",
+  "output_b64": "PT0gTFhTUEVDX0FDVElPTiA9PQotLSBpbS5zaCBicm9rZXIgLS0KMTA6YXB0LWdldCBpbnN0YWxsIC15IC1vIERwa2c6Ok9wdGlvbnM6Oj0tLWZvcmNlLWNvbmZvbGQgbW9zcXVpdHRvIDI+JjEgfCB0YWlsIC0yMAoxMjpscyAtbCAkUFJFRklYL2Jpbi9tb3NxdWl0dG8gJFBSRUZJWC9zYmluL21vc3F1aXR0byAyPiYxCi0tIG1xdHQub3V0IC0tCjE3OTYxODAxMzQ6IEluZm86IHJ1bm5pbmcgbW9zcXVpdHRvIGFzIHVzZXI6IHUwX2E0NC4KLS0gY2xlYW4gc2tpbGxzIGJhayAtLQotLSBza2lsbHMgYWZ0ZXIgLS0KY2Fwc3VsZS12b2ljZS1sb29wLm1kCmRlc2t0b3AtaW50ZXJhY3QubWQKZXZvbHZlLm1kCmxpdmUyZC1wc2V1ZG8zZC5tZAptb2RlbC1nYXRld2F5Lm1kCi0tIGFyY2hpdmVkIC0tCm1vZGVsLWdhdGV3YXkubWQuYmFrMl8xMjIwMTc1NDQ3Cm1vZGVsLWdhdGV3YXkubWQuYmFrXzEyMjAxNzUyMTkKPT0gRU5EX0xYU1BFQ19BQ1RJT04gPT0K",
+  "stderr": "",
+  "received_at": "2026-12-20T10:30:16Z",
+  "source": "gitee:result_queue.json (caught live) → github:receipts"
+}
