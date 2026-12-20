@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:52:53Z",
+  "schema_version": "2",
+  "cmd_id": "42a2aa341ce4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "42a2aa341ce4",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== WHY_C ==\n-- 重连 adb（仅建连接）--\nalready connected to 192.168.43.103:5555\nList of devices attached\n192.168.43.103:5555\tdevice\n\n-- RecordActivityMonitor（谁在录音）--\nRecordActivityMonitor dump time: 下午9:52:47\n\n\n\nEvent logs:\nAudio event log: phone state (logged after successfull call to AudioSystem.setPhoneState(int))\n12-20 19:40:05:948 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:05:01:197 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:12:15:631 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:14:28:075 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:26:18:439 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:28:19:955 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:37:27:901 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:38:38:664 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n12-20 20:39:57:292 onAudioServerDied causes setPhoneState(MODE_NORMAL)\n-- 语音/厂商栈进程 --\nu0_a32        1256   348 1177428  34216 SyS_epoll_wait b5220268 S com.xiaomi.mico.mqtt.service.application\nu0_a34        1275   348 1478672  88540 SyS_epoll_wait b5220268 S com.xiaomi.micolauncher\nu0_a34        2167   348 1218944  25948 SyS_epoll_wait b5220268 S com.xiaomi.micolauncher:miot\nu0_a56       23629   348 1390244  79868 SyS_epoll_wait b5220268 S com.lx04.capsule\nu0_a56       23795   348 1139688  20104 SyS_epoll_wait b5220268 S com.lx04.capsule:guard\n-- hb.json --\n{\"ts\":1797774767,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":873,\"floor\":397,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n== END_WHY_C ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:52:49Z",
+    "elapsed_ms": 769,
+    "via": "relay",
+    "attempt_id": "42a2aa341ce4",
+    "fence_seen": 23503,
+    "cmd_sha256": "1e02aa1ff688a92d",
+    "cmd_len": 619,
+    "cmd_head": "echo '== WHY_C =='; A='adb -s 192.168.43.103:5555 shell'; ec"
+  }
+}
