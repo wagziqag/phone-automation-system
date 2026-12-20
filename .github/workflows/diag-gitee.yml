@@ -1,0 +1,28 @@
+name: Diagnose Gitee Queues
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_id:
+        description: 'relay id to look for'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Snapshot Gitee queues
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          TARGET_ID: ${{ inputs.target_id }}
+        run: python3 scripts/diag_gitee.py
