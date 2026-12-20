@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_B =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 是否 root --'; $A 'id 2>/dev/null' 2>/dev/null | head -2; echo '-- dumpsys audio 后 60 行中的输入/mute --'; $A 'dumpsys audio 2>/dev/null' 2>/dev/null | grep -i -n 'mute\\|mic\\|input\\|record' | head -20; echo '-- launcher shared_prefs --'; $A 'ls -1 /data/user/0/com.xiaomi.micolauncher/shared_prefs/ 2>/dev/null | head -20' 2>/dev/null; echo '-- 18917 /dump 前 300 字符 --'; curl -s -m 2 http://192.168.43.103:18917/dump 2>/dev/null | head -c 300; echo; echo '== END_SP_FIX_B =='; true",
+  "cmd": "echo '== SP_FIX_B =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 是否 root --'; $A 'id 2>/dev/null' 2>/dev/null | head -2; echo '-- dumpsys audio 后 60 行中的输入/mute --'; $A 'dumpsys audio 2>/dev/null' 2>/dev/null | grep -i -n 'mute\\|mic\\|input\\|record' | head -20; echo '-- launcher shared_prefs --'; $A 'ls -1 /data/user/0/com.xiaomi.micolauncher/shared_prefs/ 2>/dev/null | head -20' 2>/dev/null; echo '-- 18917 /dump 前 300 字符 --'; curl -s -m 2 http://192.168.43.103:18917/dump 2>/dev/null | head -c 300; echo; echo '== END_SP_FIX_B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:55:05Z",
+  "request_id": "31957bdf-ded0-42c8-831b-6b4a0fafc455"
+}
