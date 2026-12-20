@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== WHY_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 设备 --'; adb devices 2>/dev/null | head -4; echo '-- 语音/厂商栈进程 --'; $A 'ps -A 2>/dev/null | grep -i -E \"aivs|voice|hotword|soundtrigger|mico|asr|wake\" | head -22' 2>/dev/null; echo '-- 相关属性 --'; $A 'getprop 2>/dev/null | grep -i -E \"aivs|voice|wake|hotword|soundtrigger|mico\" | head -22' 2>/dev/null; echo '-- hb.json --'; $A 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null' 2>/dev/null | head -c 260; echo; echo '== END_WHY_A =='; true",
+  "cmd": "echo '== WHY_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 设备 --'; adb devices 2>/dev/null | head -4; echo '-- 语音/厂商栈进程 --'; $A 'ps -A 2>/dev/null | grep -i -E \"aivs|voice|hotword|soundtrigger|mico|asr|wake\" | head -22' 2>/dev/null; echo '-- 相关属性 --'; $A 'getprop 2>/dev/null | grep -i -E \"aivs|voice|wake|hotword|soundtrigger|mico\" | head -22' 2>/dev/null; echo '-- hb.json --'; $A 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null' 2>/dev/null | head -c 260; echo; echo '== END_WHY_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:49:52Z",
+  "request_id": "60880f0b-3fab-4f5a-8886-2c50fbc23ac2"
+}
