@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T11:52:13Z",
+  "schema_version": "2",
+  "cmd_id": "9399b789718f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "9399b789718f",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CP_Z2B ==\n-- java/manifest 实物 --\n/data/data/com.termux/files/home/CapsuleMenu.java\n/data/data/com.termux/files/home/CapsuleView.java\n/data/data/com.termux/files/home/L2DStage.java\n/data/data/com.termux/files/home/MsgStore.java\n/data/data/com.termux/files/home/OverlayService.java\n/data/data/com.termux/files/home/capsule/AndroidManifest.xml\n-- Manifest activities --\nandroid:name=\"android.permission.SYSTEM_ALERT_WINDOW\"\nandroid:name=\"android.permission.RECORD_AUDIO\"\nandroid:name=\"android.permission.FOREGROUND_SERVICE\"\nandroid:name=\"android.permission.INTERNET\"\nandroid:name=\"android.permission.READ_EXTERNAL_STORAGE\"\nandroid:name=\"android.permission.REORDER_TASKS\"\nandroid:name=\".SettingsActivity\"\nandroid:name=\"android.intent.action.MAIN\"\nandroid:name=\"android.intent.category.LAUNCHER\"\nandroid:name=\".PanelActivity\"\nandroid:name=\".MenuEditActivity\"\nandroid:name=\".OverlayService\"\nandroid:name=\".L2DOverlayService\"\nandroid:name=\".CapsuleAccessibilityService\"\nandroid:name=\"android.accessibilityservice.AccessibilityService\"\nandroid:name=\"android.accessibilityservice\"\n-- 关键词(限小文件集) --\nVOICE_COMMUNICATION=0\nVOICE_RECOGNITION=0\nclearTextureCache=0\nwebglcontextlost=0\nswitch_result=0\nreq_id=0\ncfg_hash=0\nWebViewHostActivity=0\nfennec=0\nGeckoView=0\nsetPaused=0\nfpsCap=2\n-- build 脚本 fennec/webview --\n== END_CP_Z2B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T11:52:07Z",
+    "elapsed_ms": 202,
+    "via": "relay",
+    "attempt_id": "9399b789718f",
+    "fence_seen": 23098,
+    "cmd_sha256": "e778f258b72e320a",
+    "cmd_len": 777,
+    "cmd_head": "echo '== CP_Z2B =='; echo '-- java/manifest 实物 --'; ls -1 ~/"
+  }
+}
