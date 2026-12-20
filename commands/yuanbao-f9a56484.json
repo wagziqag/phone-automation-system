@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FSPEC_J =='; echo '-- world/avatar/incr 实物 --'; find ~ -maxdepth 4 \\( -iname '*world*' -o -iname '*avatar*' -o -iname '*incr*' -o -iname '*delta*' -o -iname '*pack*.json' \\) 2>/dev/null | head -26; echo '-- sqlite/db --'; find ~ -maxdepth 4 \\( -name '*.db' -o -name '*.sqlite*' \\) 2>/dev/null | head -18; echo '== END_FSPEC_J =='; true",
+  "cmd": "echo '== FSPEC_J =='; echo '-- world/avatar/incr 实物 --'; find ~ -maxdepth 4 \\( -iname '*world*' -o -iname '*avatar*' -o -iname '*incr*' -o -iname '*delta*' -o -iname '*pack*.json' \\) 2>/dev/null | head -26; echo '-- sqlite/db --'; find ~ -maxdepth 4 \\( -name '*.db' -o -name '*.sqlite*' \\) 2>/dev/null | head -18; echo '== END_FSPEC_J =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:46:20Z",
+  "request_id": "f9a56484-33c7-405f-856e-08aad2c99837"
+}
