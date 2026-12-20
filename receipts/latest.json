@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "8b0f43897af1",
+  "id": "8e5915f338b5",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "== FSPEC_P ==\n-- versions --\n    versionName=162.0.0\n    versionName=61.0.3163.98\n    versionName=1.7-alpha\n-- procs --\nu0_a32        1318   348 1230944  61540 SyS_epoll_wait b5659268 S com.xiaomi.mico.mqtt.service.application\nu0_a41        1818   348 1690836  60236 SyS_epoll_wait b5659268 S org.mozilla.fennec_fdroid\nu0_a56       14232   348 1523224 194676 SyS_epoll_wait b5659268 S com.lx04.capsule\n-- top --\n== END_FSPEC_P ==\n",
-  "output_b64": "PT0gRlNQRUNfUCA9PQotLSB2ZXJzaW9ucyAtLQogICAgdmVyc2lvbk5hbWU9MTYyLjAuMAogICAgdmVyc2lvbk5hbWU9NjEuMC4zMTYzLjk4CiAgICB2ZXJzaW9uTmFtZT0xLjctYWxwaGEKLS0gcHJvY3MgLS0KdTBfYTMyICAgICAgICAxMzE4ICAgMzQ4IDEyMzA5NDQgIDYxNTQwIFN5U19lcG9sbF93YWl0IGI1NjU5MjY4IFMgY29tLnhpYW9taS5taWNvLm1xdHQuc2VydmljZS5hcHBsaWNhdGlvbgp1MF9hNDEgICAgICAgIDE4MTggICAzNDggMTY5MDgzNiAgNjAyMzYgU3lTX2Vwb2xsX3dhaXQgYjU2NTkyNjggUyBvcmcubW96aWxsYS5mZW5uZWNfZmRyb2lkCnUwX2E1NiAgICAgICAxNDIzMiAgIDM0OCAxNTIzMjI0IDE5NDY3NiBTeVNfZXBvbGxfd2FpdCBiNTY1OTI2OCBTIGNvbS5seDA0LmNhcHN1bGUKLS0gdG9wIC0tCj09IEVORF9GU1BFQ19QID09Cg==",
+  "output": "== UF_R ==\n-- VIEW intent resolve --\npriority=0 preferredOrder=0 match=0x208000 specificIndex=-1 isDefault=true\norg.mozilla.fennec_fdroid/org.mozilla.fenix.IntentReceiverActivity\n-- fennec activities --\n-- lx04 listen --\nState      Recv-Q Send-Q Local Address:Port               Peer Address:Port              \nLISTEN     0      4      127.0.0.1:5037                     *:*                  \nLISTEN     0      32     127.0.0.1:54322                    *:*                  \nLISTEN     0      32     127.0.0.1:54323                    *:*                  \nLISTEN     0      50       ::ffff:192.168.43.103:35074                   :::*                  \nLISTEN     0      50          :::18917                   :::*                  \nLISTEN     0      4           :::5555                    :::*                  \n== END_UF_R ==\n",
+  "output_b64": "PT0gVUZfUiA9PQotLSBWSUVXIGludGVudCByZXNvbHZlIC0tCnByaW9yaXR5PTAgcHJlZmVycmVkT3JkZXI9MCBtYXRjaD0weDIwODAwMCBzcGVjaWZpY0luZGV4PS0xIGlzRGVmYXVsdD10cnVlCm9yZy5tb3ppbGxhLmZlbm5lY19mZHJvaWQvb3JnLm1vemlsbGEuZmVuaXguSW50ZW50UmVjZWl2ZXJBY3Rpdml0eQotLSBmZW5uZWMgYWN0aXZpdGllcyAtLQotLSBseDA0IGxpc3RlbiAtLQpTdGF0ZSAgICAgIFJlY3YtUSBTZW5kLVEgTG9jYWwgQWRkcmVzczpQb3J0ICAgICAgICAgICAgICAgUGVlciBBZGRyZXNzOlBvcnQgICAgICAgICAgICAgIApMSVNURU4gICAgIDAgICAgICA0ICAgICAgMTI3LjAuMC4xOjUwMzcgICAgICAgICAgICAgICAgICAgICAqOiogICAgICAgICAgICAgICAgICAKTElTVEVOICAgICAwICAgICAgMzIgICAgIDEyNy4wLjAuMTo1NDMyMiAgICAgICAgICAgICAgICAgICAgKjoqICAgICAgICAgICAgICAgICAgCkxJU1RFTiAgICAgMCAgICAgIDMyICAgICAxMjcuMC4wLjE6NTQzMjMgICAgICAgICAgICAgICAgICAgICo6KiAgICAgICAgICAgICAgICAgIApMSVNURU4gICAgIDAgICAgICA1MCAgICAgICA6OmZmZmY6MTkyLjE2OC40My4xMDM6MzUwNzQgICAgICAgICAgICAgICAgICAgOjo6KiAgICAgICAgICAgICAgICAgIApMSVNURU4gICAgIDAgICAgICA1MCAgICAgICAgICA6OjoxODkxNyAgICAgICAgICAgICAgICAgICA6OjoqICAgICAgICAgICAgICAgICAgCkxJU1RFTiAgICAgMCAgICAgIDQgICAgICAgICAgIDo6OjU1NTUgICAgICAgICAgICAgICAgICAgIDo6OiogICAgICAgICAgICAgICAgICAKPT0gRU5EX1VGX1IgPT0K",
   "stderr": "",
-  "received_at": "2026-12-20T10:55:41Z",
+  "received_at": "2026-12-20T11:01:53Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
