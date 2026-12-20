@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== PORTS_CHECK =='; echo '-- 18901 body --'; curl -s -m 3 http://127.0.0.1:18901/ | head -c 180; echo; echo '-- 18902 models no key --'; curl -s -m 3 -o /dev/null -w '%{http_code}\\n' http://127.0.0.1:18902/v1/models; echo '-- 18900 models no key --'; curl -s -m 3 -o /dev/null -w '%{http_code}\\n' http://127.0.0.1:18900/v1/models; echo '-- ofm status ports --'; ofm status 2>&1 | grep -i '端口\\|port' | head -6; echo '== END_PORTS_CHECK =='; true",
+  "cmd": "echo '== PORTS_CHECK =='; echo '-- 18901 body --'; curl -s -m 3 http://127.0.0.1:18901/ | head -c 180; echo; echo '-- 18902 models no key --'; curl -s -m 3 -o /dev/null -w '%{http_code}\\n' http://127.0.0.1:18902/v1/models; echo '-- 18900 models no key --'; curl -s -m 3 -o /dev/null -w '%{http_code}\\n' http://127.0.0.1:18900/v1/models; echo '-- ofm status ports --'; ofm status 2>&1 | grep -i '端口\\|port' | head -6; echo '== END_PORTS_CHECK =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:53:26Z",
+  "request_id": "645c1886-3132-425a-ae50-8bf414655c1c"
+}
