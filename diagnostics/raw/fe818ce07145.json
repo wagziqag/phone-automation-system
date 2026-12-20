@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T11:53:05Z",
+  "schema_version": "2",
+  "cmd_id": "fe818ce07145",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "fe818ce07145",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CP_Z3 ==\n-- L2DStage WebView/loadUrl --\n9:import android.webkit.WebSettings;\n10:import android.webkit.WebView;\n19: * T1 档：Live2D 舞台（WebView 承载 assets/avatar.html）。\n22: * 2) 任何异常（WebView 不可用 / 页面加载失败 / JS 报错）都静默降级，隐藏自己，露出 FaceView。\n33:    private WebView wv;\n70:                WebView.setWebContentsDebuggingEnabled(false);\n72:            wv = new WebView(act);\n73:            WebSettings s = wv.getSettings();\n79:            s.setCacheMode(WebSettings.LOAD_NO_CACHE);\n90:            wv.loadUrl(\"file:///android_asset/avatar.html?embed=1\");\n167:                wv.loadUrl(\"about:blank\");\n-- OverlayService 窗口 --\n10:import android.graphics.PixelFormat;\n19:import android.view.WindowManager;\n32: * WindowManager.addView(TYPE_APPLICATION_OVERLAY)，只需 SYSTEM_ALERT_WINDOW。\n42:    private WindowManager wm;\n44:    private WindowManager.LayoutParams capsuleLp;\n46:    private WindowManager.LayoutParams menuLp;\n60:        wm = (WindowManager) getSystemService(Context.WINDOW_SERVICE);\n100:            capsuleLp = new WindowManager.LayoutParams(\n102:                    WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,\n103:                    WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE\n104:                            | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,\n105:                    PixelFormat.TRANSLUCENT);\n179:            WindowManager.LayoutParams blp = new WindowManager.LayoutParams(\n180:                    WindowManager.LayoutParams.WRAP_CONTENT,\n-- capsule APK 内 webview 引用 --\n/data/data/com.termux/files/home/L2DStage.java\n/data/data/com.termux/files/home/capsule/AndroidManifest.xml\n-- avatar.html 关键 API --\nsetTier=10\nwebglcontextlost=0\ndevicePixelRatio=1\nfpsCap=7\nclearTextureCache=0\nstats=4\nload=23\n== END_CP_Z3 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T11:52:58Z",
+    "elapsed_ms": 138,
+    "via": "relay",
+    "attempt_id": "fe818ce07145",
+    "fence_seen": 23103,
+    "cmd_sha256": "50a290d8b845a335",
+    "cmd_len": 663,
+    "cmd_head": "echo '== CP_Z3 =='; echo '-- L2DStage WebView/loadUrl --'; g"
+  }
+}
