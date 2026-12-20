@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z3 =='; echo '-- L2DStage WebView/loadUrl --'; grep -n -i 'webview\\|loadurl\\|http\\|file://\\|texture\\|1024\\|fps\\|settings' ~/L2DStage.java 2>/dev/null | head -22; echo '-- OverlayService 窗口 --'; grep -n -i 'TYPE_\\|webview\\|window\\|flags\\|pixel' ~/OverlayService.java 2>/dev/null | head -14; echo '-- capsule APK 内 webview 引用 --'; grep -rl -i 'webview' ~/*.java ~/capsule/AndroidManifest.xml 2>/dev/null | head -8; echo '-- avatar.html 关键 API --'; for k in setTier webglcontextlost devicePixelRatio fpsCap clearTextureCache stats load; do n=$(grep -c -i -- \"$k\" ~/capsule/assets/avatar.html 2>/dev/null); echo \"$k=$n\"; done; echo '== END_CP_Z3 =='; true",
+  "cmd": "echo '== CP_Z3 =='; echo '-- L2DStage WebView/loadUrl --'; grep -n -i 'webview\\|loadurl\\|http\\|file://\\|texture\\|1024\\|fps\\|settings' ~/L2DStage.java 2>/dev/null | head -22; echo '-- OverlayService 窗口 --'; grep -n -i 'TYPE_\\|webview\\|window\\|flags\\|pixel' ~/OverlayService.java 2>/dev/null | head -14; echo '-- capsule APK 内 webview 引用 --'; grep -rl -i 'webview' ~/*.java ~/capsule/AndroidManifest.xml 2>/dev/null | head -8; echo '-- avatar.html 关键 API --'; for k in setTier webglcontextlost devicePixelRatio fpsCap clearTextureCache stats load; do n=$(grep -c -i -- \"$k\" ~/capsule/assets/avatar.html 2>/dev/null); echo \"$k=$n\"; done; echo '== END_CP_Z3 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:52:29Z",
+  "request_id": "d66f3b26-535b-4658-8057-eec867412955"
+}
