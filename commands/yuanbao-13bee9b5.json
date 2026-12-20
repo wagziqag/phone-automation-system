@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== INV2 =='; adb devices 2>/dev/null | head -4; echo '-- 18912 --'; curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:18912/health 2>/dev/null; echo; echo '-- pcm dir --'; adb -s 192.168.43.103:5555 shell 'ls /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -4' 2>/dev/null; echo '-- broker --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(s.connect_ex((\"127.0.0.1\",1883)));s.close()'; echo '== END_INV2 =='; true",
+  "cmd": "echo '== INV2 =='; adb devices 2>/dev/null | head -4; echo '-- 18912 --'; curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:18912/health 2>/dev/null; echo; echo '-- pcm dir --'; adb -s 192.168.43.103:5555 shell 'ls /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -4' 2>/dev/null; echo '-- broker --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(s.connect_ex((\"127.0.0.1\",1883)));s.close()'; echo '== END_INV2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:38:05Z",
+  "request_id": "13bee9b5-1689-4514-99ca-a0f50f546eab"
+}
