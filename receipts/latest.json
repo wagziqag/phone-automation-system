@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "4e774a18df4e",
+  "id": "215867a13d7c",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "== LXSPEC_H ==\n-- mosquitto conf --\nno-conf\n-- broker refs --\n/data/data/com.termux/files/home/capsule/LX04/im.sh\n/data/data/com.termux/files/home/capsule/LX04/mqtt.out\n-- 18913 binder --\n端口：18913  GET /turn?text=xxx   /health  /last\nPORT = int(os.environ.get('TURN_PORT', '18913'))\n-- skills bak --\n-rw-------. 1 u0_a264 u0_a264 2091 Dec 20 17:52 /data/data/com.termux/files/home/capsule/skills/model-gateway.md.bak_1220175219\n-- state --\n_trash\ngate.json\nhb_history.tsv\nhook.out\noutbox\n== END_LXSPEC_H ==\n",
-  "output_b64": "PT0gTFhTUEVDX0ggPT0KLS0gbW9zcXVpdHRvIGNvbmYgLS0Kbm8tY29uZgotLSBicm9rZXIgcmVmcyAtLQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlL0xYMDQvaW0uc2gKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9MWDA0L21xdHQub3V0Ci0tIDE4OTEzIGJpbmRlciAtLQrnq6/lj6PvvJoxODkxMyAgR0VUIC90dXJuP3RleHQ9eHh4ICAgL2hlYWx0aCAgL2xhc3QKUE9SVCA9IGludChvcy5lbnZpcm9uLmdldCgnVFVSTl9QT1JUJywgJzE4OTEzJykpCi0tIHNraWxscyBiYWsgLS0KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMjA5MSBEZWMgMjAgMTc6NTIgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9za2lsbHMvbW9kZWwtZ2F0ZXdheS5tZC5iYWtfMTIyMDE3NTIxOQotLSBzdGF0ZSAtLQpfdHJhc2gKZ2F0ZS5qc29uCmhiX2hpc3RvcnkudHN2Cmhvb2sub3V0Cm91dGJveAo9PSBFTkRfTFhTUEVDX0ggPT0K",
+  "output": "== LXSPEC_ACTION ==\n-- im.sh broker --\n10:apt-get install -y -o Dpkg::Options::=--force-confold mosquitto 2>&1 | tail -20\n12:ls -l $PREFIX/bin/mosquitto $PREFIX/sbin/mosquitto 2>&1\n-- mqtt.out --\n1796180134: Info: running mosquitto as user: u0_a44.\n-- clean skills bak --\n-- skills after --\ncapsule-voice-loop.md\ndesktop-interact.md\nevolve.md\nlive2d-pseudo3d.md\nmodel-gateway.md\n-- archived --\nmodel-gateway.md.bak2_1220175447\nmodel-gateway.md.bak_1220175219\n== END_LXSPEC_ACTION ==\n",
+  "output_b64": "PT0gTFhTUEVDX0FDVElPTiA9PQotLSBpbS5zaCBicm9rZXIgLS0KMTA6YXB0LWdldCBpbnN0YWxsIC15IC1vIERwa2c6Ok9wdGlvbnM6Oj0tLWZvcmNlLWNvbmZvbGQgbW9zcXVpdHRvIDI+JjEgfCB0YWlsIC0yMAoxMjpscyAtbCAkUFJFRklYL2Jpbi9tb3NxdWl0dG8gJFBSRUZJWC9zYmluL21vc3F1aXR0byAyPiYxCi0tIG1xdHQub3V0IC0tCjE3OTYxODAxMzQ6IEluZm86IHJ1bm5pbmcgbW9zcXVpdHRvIGFzIHVzZXI6IHUwX2E0NC4KLS0gY2xlYW4gc2tpbGxzIGJhayAtLQotLSBza2lsbHMgYWZ0ZXIgLS0KY2Fwc3VsZS12b2ljZS1sb29wLm1kCmRlc2t0b3AtaW50ZXJhY3QubWQKZXZvbHZlLm1kCmxpdmUyZC1wc2V1ZG8zZC5tZAptb2RlbC1nYXRld2F5Lm1kCi0tIGFyY2hpdmVkIC0tCm1vZGVsLWdhdGV3YXkubWQuYmFrMl8xMjIwMTc1NDQ3Cm1vZGVsLWdhdGV3YXkubWQuYmFrXzEyMjAxNzUyMTkKPT0gRU5EX0xYU1BFQ19BQ1RJT04gPT0K",
   "stderr": "",
-  "received_at": "2026-12-20T10:29:32Z",
+  "received_at": "2026-12-20T10:30:16Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
