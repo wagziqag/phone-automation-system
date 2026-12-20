@@ -61,6 +61,9 @@ def look_once():
     """一次观测：单文件优先，回落列表。返回 normalize 后的收据或 None。"""
     # ① 单文件回执（4.py 补丁写，永不被 10 条上限裁剪）
     one = gitee_get(f"receipts/{TARGET}.json")
+    # 防御：某些 Contents API 对缺失路径返回非标准 dict，需校验回执特征
+    if isinstance(one, dict) and ("__error" in one or not one.get("status")):
+        one = None
     if isinstance(one, dict):
         if not verify_receipt(one):
             r = normalize_receipt(one)
