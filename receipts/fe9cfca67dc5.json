@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "fe9cfca67dc5",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "== STEP2_REPAIR ==\n-- target --\npython3 voice_srv.py\n\n-- TERM 11116 --\nTERM ok\n-- port after kill --\nhealth=000\nnew_pid=2289\n-- after restart --\nhealth=200\n-- vsrv pid --\n2289|python3 -u voice_srv.py\n-- log tail --\n[12-20 17:50:31] asr_ready 1326.4ms rss=227MB\n[12-20 17:50:31] tts_ready 1631.9ms rss=236MB\n[12-20 17:50:31] wake_warm 1751ms\n[12-20 17:50:35] SEG ms=2540 peak=267 rms=40 thr=50\n[12-20 17:50:37] asr_off_ready 2013ms\n== END_STEP2 ==\n",
+  "output_b64": "PT0gU1RFUDJfUkVQQUlSID09Ci0tIHRhcmdldCAtLQpweXRob24zIHZvaWNlX3Nydi5weQoKLS0gVEVSTSAxMTExNiAtLQpURVJNIG9rCi0tIHBvcnQgYWZ0ZXIga2lsbCAtLQpoZWFsdGg9MDAwCm5ld19waWQ9MjI4OQotLSBhZnRlciByZXN0YXJ0IC0tCmhlYWx0aD0yMDAKLS0gdnNydiBwaWQgLS0KMjI4OXxweXRob24zIC11IHZvaWNlX3Nydi5weQotLSBsb2cgdGFpbCAtLQpbMTItMjAgMTc6NTA6MzFdIGFzcl9yZWFkeSAxMzI2LjRtcyByc3M9MjI3TUIKWzEyLTIwIDE3OjUwOjMxXSB0dHNfcmVhZHkgMTYzMS45bXMgcnNzPTIzNk1CClsxMi0yMCAxNzo1MDozMV0gd2FrZV93YXJtIDE3NTFtcwpbMTItMjAgMTc6NTA6MzVdIFNFRyBtcz0yNTQwIHBlYWs9MjY3IHJtcz00MCB0aHI9NTAKWzEyLTIwIDE3OjUwOjM3XSBhc3Jfb2ZmX3JlYWR5IDIwMTNtcwo9PSBFTkRfU1RFUDIgPT0K",
+  "stderr": "",
+  "received_at": "2026-12-20T09:50:37Z",
+  "source": "gitee:result_queue.json (caught live) → github:receipts"
+}
