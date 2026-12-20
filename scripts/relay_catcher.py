@@ -87,7 +87,9 @@ def look():
     raw = hit[-1]
     rec = normalize_receipt(raw)          # 4.py 方言 rc/stdout → 元宝侧
     rec["source"] = "gitee:result_queue.json (caught live) → github:receipts"
-    rec["schema_version"] = rec.get("schema_version") or SCHEMA_VERSION
+    # 4.py 原版回执无 schema_version，normalize 默认给 "1"；
+    # 但这条收据是 catcher 按 v2 契约固化的，统一标记 v2 避免诊断口径分裂
+    rec["schema_version"] = SCHEMA_VERSION
     # 单文件回执若带 sig 才验签；4.py 原版不带 sig，verify 在无密钥时放行
     if raw.get("sig") and not verify_receipt(raw):
         rec["status"] = STATUS_SCHEMA_ERROR
