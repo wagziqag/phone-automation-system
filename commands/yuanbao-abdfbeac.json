@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== STEP1B =='; echo '-- vsrv pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-120); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|$c\";; esac; done; echo '-- node pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-150); case \"$c\" in *standalone/cli.mjs*) echo \"${p##*/}|$c\";; esac; done; echo '-- port inode 18912/18902 --'; grep -i ':49E0\\|:49E2' /proc/net/tcp 2>/dev/null | head -6; echo '-- srvlog tail --'; tail -3 ~/lx04voice/voice_srv.log 2>/dev/null; echo '-- health --'; curl -s -m 3 -o /dev/null -w 'health=%{http_code}\\n' http://127.0.0.1:18912/health; echo '== END_STEP1B =='; true",
+  "cmd": "echo '== STEP1B =='; echo '-- vsrv pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-120); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|$c\";; esac; done; echo '-- node pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-150); case \"$c\" in *standalone/cli.mjs*) echo \"${p##*/}|$c\";; esac; done; echo '-- port inode 18912/18902 --'; grep -i ':49E0\\|:49E2' /proc/net/tcp 2>/dev/null | head -6; echo '-- srvlog tail --'; tail -3 ~/lx04voice/voice_srv.log 2>/dev/null; echo '-- health --'; curl -s -m 3 -o /dev/null -w 'health=%{http_code}\\n' http://127.0.0.1:18912/health; echo '== END_STEP1B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:49:09Z",
+  "request_id": "abdfbeac-ec63-4eea-b07c-b9efa8b45ffc"
+}
