@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T14:14:35Z",
+  "schema_version": "2",
+  "cmd_id": "8f15100c144b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "8f15100c144b",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== COEX_A ==\nalready connected to 192.168.43.103:5555\nList of devices attached\n192.168.43.103:5555\tdevice\n\n-- STHAL 库 --\n-- feature / 属性 --\nfeature:android.hardware.audio.output\nfeature:android.hardware.microphone\n[init.svc.audio-hal-2-0]: [running]\n[init.svc.audioserver]: [running]\n[ro.audio.silent]: [0]\n[ro.boottime.audio-hal-2-0]: [3942303845]\n[ro.boottime.audioserver]: [9241065230]\n[ro.mtk_audio_alac_support]: [1]\n[ro.mtk_audio_ape_support]: [1]\n[ro.mtk_audio_tuning_tool_ver]: [V2.2]\n-- dumpsys audio 中 HW_HOTWORD / 输入配置 --\n-- sdk / 平台 --\n27\nmt8167\nLX04\n-- hb.json --\n{\"ts\":1797776063,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":1306,\"floor\":594,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n-- 进程 --\nu0_a56       21488   348 1143700  36412 SyS_epoll_wait b5220268 S com.lx04.capsule\nu0_a32       22416   348 1164860  49744 SyS_epoll_wait b5220268 S com.xiaomi.mico.mqtt.service.application\n-- MI9 服务 --\n18912=111\n18913=111\n1883=111\n8083=111\n== END_COEX_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T14:14:25Z",
+    "elapsed_ms": 7936,
+    "via": "relay",
+    "attempt_id": "8f15100c144b",
+    "fence_seen": 23595,
+    "cmd_sha256": "f367bafe0ac55d0f",
+    "cmd_len": 1315,
+    "cmd_head": "echo '== COEX_A =='; adb connect 192.168.43.103:5555 2>/dev/"
+  }
+}
