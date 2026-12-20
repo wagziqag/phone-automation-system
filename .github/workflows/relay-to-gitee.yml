@@ -1,5 +1,9 @@
 name: Relay command to Gitee
 
+permissions:
+  contents: write
+  actions: read
+
 on:
   workflow_dispatch:
     inputs:
@@ -48,9 +52,19 @@ jobs:
         with:
           python-version: '3.12'
       - name: Wait for MI9 receipt
+        id: await
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: ${{ secrets.GITEE_USER }}
           RELAY_ID: ${{ needs.relay.outputs.id }}
           RESULT_WAIT_SECONDS: '90'
         run: python3 scripts/await_result.py
+
+      - name: Publish receipt to GitHub relay
+        id: publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RELAY_ID: ${{ needs.relay.outputs.id }}
+          RESULT_EXIT_CODE: ${{ steps.await.outputs.exit_code }}
+          RESULT_OUTPUT_B64: ${{ steps.await.outputs.output_b64 }}
+        run: python3 scripts/publish_receipt.py
