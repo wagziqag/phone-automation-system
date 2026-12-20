@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_G =='; echo '-- turn procs --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-100); case \"$c\" in *voice_turn*|*turn.py*|*18913*) echo \"${p##*/}|$c\";; esac; done; echo '-- last ts --'; python3 -c 'import time;print(time.strftime(\"%m-%d %H:%M:%S\",time.localtime(1797744570)))'; echo '-- turn.log --'; ls -l --time-style=+%m-%d_%H:%M ~/lx04voice/turn.log 2>/dev/null; echo \"BOOT=$(grep -c BOOT ~/lx04voice/turn.log)\"; echo '-- last --'; curl -s -m 3 http://127.0.0.1:18913/last | head -c 180; echo; echo '== END_LXSPEC_G =='; true",
+  "cmd": "echo '== LXSPEC_G =='; echo '-- turn procs --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-100); case \"$c\" in *voice_turn*|*turn.py*|*18913*) echo \"${p##*/}|$c\";; esac; done; echo '-- last ts --'; python3 -c 'import time;print(time.strftime(\"%m-%d %H:%M:%S\",time.localtime(1797744570)))'; echo '-- turn.log --'; ls -l --time-style=+%m-%d_%H:%M ~/lx04voice/turn.log 2>/dev/null; echo \"BOOT=$(grep -c BOOT ~/lx04voice/turn.log)\"; echo '-- last --'; curl -s -m 3 http://127.0.0.1:18913/last | head -c 180; echo; echo '== END_LXSPEC_G =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:27:23Z",
+  "request_id": "f42c6a15-f693-4b8e-a36a-0816217f9e62"
+}
