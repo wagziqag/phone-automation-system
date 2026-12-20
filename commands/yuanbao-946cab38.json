@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== procs =='; ps -ef 2>/dev/null | grep -iE 'capsule|4.py|explore_server|poller' | grep -v grep | head -20; echo '== pkg =='; pm list packages 2>/dev/null | grep -iE 'capsule|lx04'; echo '== ports =='; ss -ltnp 2>/dev/null | head -20; echo '== apk =='; ls -la ~/capsule/build ~/capsule/backup ~/capsule/LX04 2>/dev/null; echo '== git =='; cd ~/capsule && git log --oneline -8 2>/dev/null; echo '== END C3 =='; true",
+  "cmd": "echo '== procs =='; ps -ef 2>/dev/null | grep -iE 'capsule|4.py|explore_server|poller' | grep -v grep | head -20; echo '== pkg =='; pm list packages 2>/dev/null | grep -iE 'capsule|lx04'; echo '== ports =='; ss -ltnp 2>/dev/null | head -20; echo '== apk =='; ls -la ~/capsule/build ~/capsule/backup ~/capsule/LX04 2>/dev/null; echo '== git =='; cd ~/capsule && git log --oneline -8 2>/dev/null; echo '== END C3 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:08:26Z",
+  "request_id": "946cab38-a7a9-4a84-89e9-b9a5263bc5b9"
+}
