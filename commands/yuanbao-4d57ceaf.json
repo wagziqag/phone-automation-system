@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_A =='; echo '-- http ports --'; for x in 127.0.0.1:1883 127.0.0.1:19998 127.0.0.1:8022 127.0.0.1:18099 127.0.0.1:19999 127.0.0.1:19956 127.0.0.1:18912 127.0.0.1:18913; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- tcp listen hex --'; grep -iE ':075B|:4E1E|:1F56|:46B3|:4E1F|:4DF4' /proc/net/tcp 2>/dev/null | head -12; echo '-- proc --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-105); case \"$c\" in *mosquitto*|*mqtt*|*1883*|*voice_srv*|*voice_turn*|*standalone/cli.mjs*) echo \"${p##*/}|$c\";; esac; done; echo '-- arp --'; cat /proc/net/arp 2>/dev/null | head -8; echo '== END_LXSPEC_A =='; true",
+  "cmd": "echo '== LXSPEC_A =='; echo '-- http ports --'; for x in 127.0.0.1:1883 127.0.0.1:19998 127.0.0.1:8022 127.0.0.1:18099 127.0.0.1:19999 127.0.0.1:19956 127.0.0.1:18912 127.0.0.1:18913; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- tcp listen hex --'; grep -iE ':075B|:4E1E|:1F56|:46B3|:4E1F|:4DF4' /proc/net/tcp 2>/dev/null | head -12; echo '-- proc --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-105); case \"$c\" in *mosquitto*|*mqtt*|*1883*|*voice_srv*|*voice_turn*|*standalone/cli.mjs*) echo \"${p##*/}|$c\";; esac; done; echo '-- arp --'; cat /proc/net/arp 2>/dev/null | head -8; echo '== END_LXSPEC_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:20:17Z",
+  "request_id": "4d57ceaf-54cd-4b0b-bb00-f79f06418a34"
+}
