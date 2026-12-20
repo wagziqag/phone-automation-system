@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FSPEC_K =='; echo '-- LX04 dir --'; ls -1 ~/capsule/LX04 2>/dev/null | head -26; echo '-- 约束词落点 --'; grep -rl -i 'chrome 61\\|1024\\|webgl1\\|backdrop-filter\\|conic-gradient\\|fennec\\|mt8167' ~/capsule/skills ~/capsule/LX04 ~/capsule/*.sh 2>/dev/null | head -16; echo '== END_FSPEC_K =='; true",
+  "cmd": "echo '== FSPEC_K =='; echo '-- LX04 dir --'; ls -1 ~/capsule/LX04 2>/dev/null | head -26; echo '-- 约束词落点 --'; grep -rl -i 'chrome 61\\|1024\\|webgl1\\|backdrop-filter\\|conic-gradient\\|fennec\\|mt8167' ~/capsule/skills ~/capsule/LX04 ~/capsule/*.sh 2>/dev/null | head -16; echo '== END_FSPEC_K =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:46:22Z",
+  "request_id": "f03ed426-8988-489e-bd45-c4e29fad177b"
+}
