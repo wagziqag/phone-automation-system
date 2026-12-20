@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:49:29Z",
+  "schema_version": "2",
+  "cmd_id": "76d87038e2fc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "76d87038e2fc",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== FSPEC_I2 ==\n# desktop-interact\n\n**name**: desktop-interact\n**description**: LX04 桌面操作层（读界面/点/滑/启动应用/系统键）。当需要\"帮我打开 App\"\"点那个按钮\"\"回桌面\"\"翻一页\"\"这个页面有什么\"时自动调用。\n\n## 接口（CtlServer 18917，全部 GET）\n| 用途 | 路径 | 参数 |\n|---|---|---|\n| 读当前界面节点 | `/dump` | `n=60` |\n| 命中判定（坐标→节点） | `/hit` | `x=&y=` |\n| 按文字点击 | `/click` | `text=&exact=0|1` |\n| 坐标点击 | `/tap` | `x=&y=` |\n| 长按 | `/long` | `x=&y=&d=700` |\n| 滑动 | `/swipe` | `x1=&y1=&x2=&y2=&d=240` |\n| 系统键 | `/key` | `name=home|back|recents|power|wake|enter|voldown|volup|mute` 或 `code=` |\n| 启动应用 | `/launch` | `pkg=` |\n| 已安装应用 | `/apps` | `n=40` |\n\n## 步骤\n1. 知道包名就直接 `/launch?pkg=`，最可靠，不要先猜坐标。\n2. 只知应用名 → `/apps` 取 label 模糊匹配 → `/launch`。\n3. 要操作界面内元素 → 先 `/dump` 拿 `t`(文本)、`cls`、`click`、`b`(bounds)，再 `/click?text=` 或 `/tap` 中心点。\n4. 手势优先 dispatchGesture（无障碍），root 仅作兜底；`RootExec.sh` 已有 2000ms 超时。\n5. 每次动作后复查：`/dump` 的 `pkg` 变化即视为跳转成功。\n\n## 判据\n- 动作返回 `done=false` 视为未执行，必须换路径（root → 无障碍 → 提示用户）。\n- 桌面图标在 MicoLauncher/gkidshow 上 `t` 为空，只能靠 `/dump` 的 bounds 网格或 `/apps` 包名，不能靠文字命中。\n\n## 已踩坑\n- 无障碍服务未启用时 `/dump`、`/click`、`/tap` 全部无效，但 `/apps`、`/launch` 仍可用（走 PackageManager + Intent）。\n- `SYSTEM_ALERT_WINDOW` 未授时悬浮胶囊不显示，`appops get` 返回空而不是 denied，必须用 `appops set ... allow` 显式授权。\n- `dispatchGesture` 在项目里曾 grep 命中 0 处，接入后手势才真正可用；坐标必须用物理像素（800x480），不是 dp。\n- 多 Activity 各占任务栈（PanelActivity/VoiceHudActivity），force-stop 才能一次性清干净。\n\n## 红线\n- 不点击会引发支付/删除/卸载确认的按钮；命中文字含\"卸载/删除/清除/恢复出厂/格式化\"时先播报确认。\n- 不在系统设置页做批量开关变更。\n- 单次任务连续手势不超过 20 次，超了就停下报告，避免界面漂移后乱点。\n\n== END_FSPEC_I2 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:49:23Z",
+    "elapsed_ms": 15,
+    "via": "relay",
+    "attempt_id": "76d87038e2fc",
+    "fence_seen": 22781,
+    "cmd_sha256": "8dac88ab55d38609",
+    "cmd_len": 114,
+    "cmd_head": "echo '== FSPEC_I2 =='; cat ~/capsule/skills/desktop-interact"
+  }
+}
