@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-20T06:34:31Z",
-  "target_id": "6d92dcc32590",
+  "ts": "2026-12-20T06:38:06Z",
+  "target_id": "THREE_FIELD_OK",
   "cmd_queue": {
     "type": "dict",
     "keys": [
@@ -8,9 +8,9 @@
       "updated"
     ],
     "list_fields": {
-      "queue": 1
+      "queue": 2
     },
-    "count": 1,
+    "count": 2,
     "last": [
       {
         "id": "6d92dcc32590",
@@ -33,6 +33,16 @@
           "timeout",
           "output_format",
           "ts"
+        ]
+      },
+      {
+        "cmd_id": "06c385f42298",
+        "command": "echo relay-ok",
+        "_ts": "1797748549",
+        "_keys": [
+          "cmd_id",
+          "command",
+          "_ts"
         ]
       }
     ]
@@ -156,13 +166,13 @@
       {
         "cmd_id": "66626e275c72",
         "rc": "0",
-        "stdout": "st:d1 H60.6-80.7 E48.1-81.3 B13.6-35.0 S0.0-37.4 tr=23 sc=10 h=0.08..23.99 lo=14 hi=0 nan=0 stp=172\nst:d2 H52.2-87.2 E60",
+        "stdout": "st:d1 H59.7-77.3 E48.4-81.4 B10.4-36.9 S0.0-37.3 tr=24 sc=10 h=0.04..23.95 lo=14 hi=0 nan=0 stp=172\nst:d2 H48.5-82.9 E60",
         "stderr": "",
         "method": "auto",
         "via": "relay",
         "attempt_id": "66626e275c72",
         "cmd_head": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data",
-        "timestamp": "2026-12-20T06:34:20Z",
+        "timestamp": "2026-12-20T06:37:59Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -181,7 +191,7 @@
       }
     ]
   },
-  "target_in_cmd_queue": true,
+  "target_in_cmd_queue": false,
   "target_in_result_queue": false,
-  "verdict_hint": "命令进了队列但没回执 → MI9 4.py 未领走/未执行/未写 result_queue，或写到了本地 result_queue_local.json，或回执被裁剪"
+  "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
 }
