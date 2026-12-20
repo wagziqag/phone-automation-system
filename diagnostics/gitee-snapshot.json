@@ -1,27 +1,26 @@
 {
-  "ts": "2026-12-20T06:40:03Z",
-  "target_id": "FINAL_LOOP_OK",
+  "ts": "2026-12-20T07:29:40Z",
+  "target_id": "COMPLETION_NO_REGRESSION",
+  "contract": {
+    "schema_version": "2",
+    "queue_items": 0,
+    "invalid_items": 0,
+    "invalid_keys_sample": [],
+    "expired_items": [],
+    "single_file_receipt_present": true,
+    "single_file_receipt_status": null
+  },
   "cmd_queue": {
     "type": "dict",
     "keys": [
-      "queue"
+      "queue",
+      "updated"
     ],
     "list_fields": {
-      "queue": 1
+      "queue": 0
     },
-    "count": 1,
-    "last": [
-      {
-        "cmd_id": "6b14877fc8cb",
-        "command": "adb -s 192.168.43.103:5555 push $HOME/desktop_v3.html /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html >/dev/",
-        "_ts": "1797748792",
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
-        ]
-      }
-    ]
+    "count": 0,
+    "last": []
   },
   "result_queue": {
     "type": "dict",
@@ -36,93 +35,15 @@
     "count": 10,
     "last": [
       {
-        "cmd_id": "6d92dcc32590",
-        "rc": "0",
-        "stdout": "relay-ok\n",
-        "stderr": "",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "6d92dcc32590",
-        "cmd_head": "echo relay-ok",
-        "timestamp": "2026-12-20T06:39:16Z",
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "06c385f42298",
-        "rc": "0",
-        "stdout": "relay-ok\n",
-        "stderr": "",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "06c385f42298",
-        "cmd_head": "echo relay-ok",
-        "timestamp": "2026-12-20T06:39:17Z",
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "b2cc691d98f2",
-        "rc": "0",
-        "stdout": "1088:  var RATE = { bBy: { game: -10, street: -2, study: -1, balcony: -1.5, bath: -1.5 }, hD: 3.0, hE: 14, enS: 6.0, enA",
-        "stderr": "",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "b2cc691d98f2",
-        "cmd_head": "cd $HOME; grep -n 'var RATE = {' desktop_v3.html; echo '== E",
-        "timestamp": "2026-12-20T06:39:25Z",
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
         "cmd_id": "07fae6d12222",
         "rc": "0",
-        "stdout": "1088:  var RATE = { bBy: { game: -10, street: -2, study: -1, balcony: -1.5, bath: -1.5 }, hD: 3.2, hE: 12, enS: 6.2, enA",
-        "stderr": "",
         "method": "auto",
         "via": "relay",
         "attempt_id": "07fae6d12222",
-        "cmd_head": "cd $HOME; sed -i \"s/{ bBy: { game: -10, street: -2, study: -",
         "timestamp": "2026-12-20T06:39:39Z",
+        "stdout_len": 200,
+        "stderr_len": 0,
+        "cmd_head_len": 60,
         "_keys": [
           "cmd_id",
           "method",
@@ -142,13 +63,91 @@
       {
         "cmd_id": "dd21f46fa14e",
         "rc": "0",
-        "stdout": "FINAL_LOOP_OK\n",
-        "stderr": "",
         "method": "auto",
         "via": "relay",
         "attempt_id": "dd21f46fa14e",
-        "cmd_head": "echo FINAL_LOOP_OK",
         "timestamp": "2026-12-20T06:39:44Z",
+        "stdout_len": 14,
+        "stderr_len": 0,
+        "cmd_head_len": 18,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "6b14877fc8cb",
+        "rc": "0",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "6b14877fc8cb",
+        "timestamp": "2026-12-20T06:41:40Z",
+        "stdout_len": 1447,
+        "stderr_len": 112,
+        "cmd_head_len": 60,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "15e0653ce8da",
+        "rc": "0",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "15e0653ce8da",
+        "timestamp": "2026-12-20T06:45:07Z",
+        "stdout_len": 839,
+        "stderr_len": 0,
+        "cmd_head_len": 60,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "c6f9967f4883",
+        "rc": "0",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "c6f9967f4883",
+        "timestamp": "2026-12-20T06:45:11Z",
+        "stdout_len": 67,
+        "stderr_len": 0,
+        "cmd_head_len": 60,
         "_keys": [
           "cmd_id",
           "method",
@@ -168,6 +167,6 @@
     ]
   },
   "target_in_cmd_queue": false,
-  "target_in_result_queue": true,
-  "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
+  "target_in_result_queue": false,
+  "verdict_hint": "单文件回执已存在但 await 未命中 → 查 receipts/<id>.json 验签 / schema_version / RELAY_ID 传递"
 }
