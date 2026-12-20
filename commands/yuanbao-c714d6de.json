@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LX_W2 =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- front --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -2' 2>/dev/null; echo '-- 18916 routes --'; for p in /health /status /state /; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://192.168.43.103:18916$p\" 2>/dev/null); echo \"$p=$c\"; done; echo '-- topic 落点 --'; grep -rl -m1 'lx04/' ~/lx04/*.py ~/capsule/LX04/*.py 2>/dev/null | head -8; echo '-- broker db --'; ls -l ~/mosquitto/data/mosquitto.db 2>/dev/null; echo '== END_LX_W2 =='; true",
+  "cmd": "echo '== LX_W2 =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- front --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -2' 2>/dev/null; echo '-- 18916 routes --'; for p in /health /status /state /; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://192.168.43.103:18916$p\" 2>/dev/null); echo \"$p=$c\"; done; echo '-- topic 落点 --'; grep -rl -m1 'lx04/' ~/lx04/*.py ~/capsule/LX04/*.py 2>/dev/null | head -8; echo '-- broker db --'; ls -l ~/mosquitto/data/mosquitto.db 2>/dev/null; echo '== END_LX_W2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:20:47Z",
+  "request_id": "c714d6de-99a9-4e88-9389-828df98e66dd"
+}
