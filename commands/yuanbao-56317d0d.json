@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- secure 含 mic/mute --'; $A 'settings list secure 2>/dev/null | grep -i -E \"mic|mute|voice\"' 2>/dev/null | head -20; echo '-- getprop 含 mute/mic/mico --'; $A 'getprop 2>/dev/null | grep -i -E \"mute|mic|mico\"' 2>/dev/null | head -20; echo '-- dumpsys activity services micolauncher --'; $A 'dumpsys activity services 2>/dev/null | grep -i -m10 -A2 micolauncher' 2>/dev/null | head -16; echo '== END_SP_FIX_A =='; true",
+  "cmd": "echo '== SP_FIX_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- secure 含 mic/mute --'; $A 'settings list secure 2>/dev/null | grep -i -E \"mic|mute|voice\"' 2>/dev/null | head -20; echo '-- getprop 含 mute/mic/mico --'; $A 'getprop 2>/dev/null | grep -i -E \"mute|mic|mico\"' 2>/dev/null | head -20; echo '-- dumpsys activity services micolauncher --'; $A 'dumpsys activity services 2>/dev/null | grep -i -m10 -A2 micolauncher' 2>/dev/null | head -16; echo '== END_SP_FIX_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:54:03Z",
+  "request_id": "56317d0d-237e-4ac8-a408-f0e267369db6"
+}
