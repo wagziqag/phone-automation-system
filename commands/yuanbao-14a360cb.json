@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_H =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 后半段 mic/mute --'; $A 'timeout 12 dumpsys audio 2>/dev/null | grep -i \"mic\\|mute\" | tail -22' 2>/dev/null | head -22; echo '-- audio_flinger 参数段 --'; $A 'timeout 10 dumpsys media.audio_flinger 2>/dev/null | grep -i -E \"parameter|mic|mute\" | head -14' 2>/dev/null; echo '-- tinymix 超时保护 --'; $A 'timeout 5 tinymix 2>/dev/null | grep -i -E \"mic|mute\" | head -12' 2>/dev/null; echo '== END_SP_FIX_H =='; true",
+  "cmd": "echo '== SP_FIX_H =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 后半段 mic/mute --'; $A 'timeout 12 dumpsys audio 2>/dev/null | grep -i \"mic\\|mute\" | tail -22' 2>/dev/null | head -22; echo '-- audio_flinger 参数段 --'; $A 'timeout 10 dumpsys media.audio_flinger 2>/dev/null | grep -i -E \"parameter|mic|mute\" | head -14' 2>/dev/null; echo '-- tinymix 超时保护 --'; $A 'timeout 5 tinymix 2>/dev/null | grep -i -E \"mic|mute\" | head -12' 2>/dev/null; echo '== END_SP_FIX_H =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:15:30Z",
+  "request_id": "14a360cb-5e87-474c-b8b4-6c16270942d1"
+}
