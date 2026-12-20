@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:49:25Z",
+  "schema_version": "2",
+  "cmd_id": "420622910d8c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "420622910d8c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== FSPEC_K ==\n-- LX04 dir --\n__pycache__\n_as.b64\n_as.py\n_face.py\n_intents.json\n_kwsd.py\n_wd.py\na1.sh\na2.sh\na3.sh\na4.sh\na5.sh\na6.sh\na7.sh\na8.sh\na9.sh\nack.mp3\napc_vendor.xml\nb1.sh\nb2.sh\nb3.sh\nb4.sh\nb5.sh\nbench.py\nboot_run.log\nboot_tail_v7.sh\n-- 约束词落点 --\n/data/data/com.termux/files/home/capsule/skills/live2d-pseudo3d.md\n/data/data/com.termux/files/home/capsule/skills/capsule-voice-loop.md\n/data/data/com.termux/files/home/capsule/LX04/lw4.sh\n/data/data/com.termux/files/home/capsule/LX04/wd_new.py\n/data/data/com.termux/files/home/capsule/LX04/watch.log\n/data/data/com.termux/files/home/capsule/LX04/shadow/wake_daemon_v19.py\n/data/data/com.termux/files/home/capsule/LX04/kwsd_guard.out\n/data/data/com.termux/files/home/capsule/LX04/wake_daemon_v19.py\n/data/data/com.termux/files/home/capsule/LX04/kwsd_vad2.log\n/data/data/com.termux/files/home/capsule/LX04/test_wake_v19.py\n/data/data/com.termux/files/home/capsule/LX04/lx_watch_v3.sh\n/data/data/com.termux/files/home/capsule/LX04/c3.sh\n/data/data/com.termux/files/home/capsule/LX04/kwsd2.out\n== END_FSPEC_K ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:49:17Z",
+    "elapsed_ms": 1139,
+    "via": "relay",
+    "attempt_id": "420622910d8c",
+    "fence_seen": 22780,
+    "cmd_sha256": "fa1ab92cc9746ef7",
+    "cmd_len": 298,
+    "cmd_head": "echo '== FSPEC_K =='; echo '-- LX04 dir --'; ls -1 ~/capsule"
+  }
+}
