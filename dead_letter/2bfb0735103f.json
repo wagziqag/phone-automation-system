@@ -9,5 +9,8 @@
   "received_at": "2026-12-20T07:32:41Z",
   "source": "mi9:4.py → gitee → github:receipts",
   "dead_lettered_at": "2026-12-20T07:32:41Z",
-  "hint": "查 MI9 result_queue_local.json / diagnostics/gitee-snapshot.json；若为裁剪，装 mi9/4py_patch.py 写单文件回执后重投"
+  "hint": "查 MI9 result_queue_local.json / diagnostics/gitee-snapshot.json；若为裁剪，装 mi9/4py_patch.py 写单文件回执后重投",
+  "command": "echo COMPLETION_NO_REGRESSION",
+  "retry": "python3 scripts/dlq_retry.py --id 2bfb0735103f --confirm",
+  "command_recovered_from": "history: run 50596412099 / 07:26 UTC"
 }
