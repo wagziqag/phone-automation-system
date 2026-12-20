@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:51:37Z",
+  "schema_version": "2",
+  "cmd_id": "2d3e7ed8ffa5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "2d3e7ed8ffa5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== WHY_B ==\n-- adb --\nList of devices attached\n\n-- MI9 服务 --\n18912=111\n18913=111\n1883=111\n8022=111\n8083=111\n-- 4.py --\n-- LX04 网络 --\nPING 192.168.43.103 (192.168.43.103) 56(84) bytes of data.\n64 bytes from 192.168.43.103: icmp_seq=1 ttl=64 time=47.7 ms\n== END_WHY_B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:51:31Z",
+    "elapsed_ms": 406,
+    "via": "relay",
+    "attempt_id": "2d3e7ed8ffa5",
+    "fence_seen": 23493,
+    "cmd_sha256": "d00b92f6cae00f6e",
+    "cmd_len": 483,
+    "cmd_head": "echo '== WHY_B =='; echo '-- adb --'; adb devices 2>/dev/nul"
+  }
+}
