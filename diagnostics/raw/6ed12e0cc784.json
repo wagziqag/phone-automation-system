@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:20:40Z",
+  "schema_version": "2",
+  "cmd_id": "6ed12e0cc784",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "6ed12e0cc784",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LX_W1 ==\n-- now --\n2026-12-20 12:20:31 UTC\n-- turn.log --\n-- 18913 last --\n{\"ok\": true, \"text\": \"高峰复哭过的果然论江湖\", \"ts\": 1797744570}\n-- outbox --\n20261211-135010-dd0a2f25.log\n_archive\n20261211-133444-9ffc524b.log\n20261211-131231-50779312.log\n-- mqtt-ish files today --\n/data/data/com.termux/files/home/mosquitto:\ntotal 12\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 20 14:49 data\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 20 06:23 log\n-rw-------. 1 u0_a264 u0_a264  264 Dec 20 06:23 mosquitto.conf\n\n/data/data/com.termux/files/home/capsule/LX04:\ntotal 6680\ndrwx------. 2 u0_a264 u0_a264   4096 Dec 15 11:20 __pycache__\ndrwx------. 2 u0_a264 u0_a264   4096 Dec 15 11:20 inject\ndrwx------. 2 u0_a264 u0_a264   4096 Dec 15 11:20 shadow\ndrwx------. 2 u0_a264 u0_a264  36864 Dec 15 11:20 cap\n== END_LX_W1 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:20:32Z",
+    "elapsed_ms": 223,
+    "via": "relay",
+    "attempt_id": "6ed12e0cc784",
+    "fence_seen": 23215,
+    "cmd_sha256": "e1707a2872f50e3f",
+    "cmd_len": 470,
+    "cmd_head": "echo '== LX_W1 =='; echo '-- now --'; date -u '+%F %T UTC'; "
+  }
+}
