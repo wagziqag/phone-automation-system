@@ -1,10 +1,11 @@
 {
-  "ts": "2026-12-20T06:30:33Z",
-  "target_id": "c5136a90-8867-459e-8f5d-e08dabd43317",
+  "ts": "2026-12-20T06:34:31Z",
+  "target_id": "6d92dcc32590",
   "cmd_queue": {
     "type": "dict",
     "keys": [
-      "queue"
+      "queue",
+      "updated"
     ],
     "list_fields": {
       "queue": 1
@@ -12,13 +13,26 @@
     "count": 1,
     "last": [
       {
-        "cmd_id": "15e3b6709fc7",
-        "command": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data/com.lx04.capsule/files/desk.log; am force-stop com.lx04.cap",
-        "_ts": "1797748152",
+        "id": "6d92dcc32590",
+        "cmd_id": "6d92dcc32590",
+        "cmd": "echo relay-ok",
+        "command": "echo relay-ok",
+        "ts": "2026-12-20T06:31:43Z",
+        "_ts": "1797748303",
+        "output_format": "text",
+        "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+        "timeout": "30",
         "_keys": [
           "cmd_id",
+          "id",
           "command",
-          "_ts"
+          "cmd",
+          "_ts",
+          "cwd",
+          "env",
+          "timeout",
+          "output_format",
+          "ts"
         ]
       }
     ]
@@ -35,58 +49,6 @@
     },
     "count": 10,
     "last": [
-      {
-        "cmd_id": "6c2eb7510935",
-        "rc": "0",
-        "stdout": "relay-ok\n",
-        "stderr": "",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "6c2eb7510935",
-        "cmd_head": "echo relay-ok",
-        "timestamp": "2026-12-20T06:27:26Z",
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "16ac5fcc859d",
-        "rc": "0",
-        "stdout": "1\n1594:    if (name === sim.scene) s += 12;\n1595:    if (name === sim.scene) s += 12;\n1596:    if (name === sim.scene) s",
-        "stderr": "",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "16ac5fcc859d",
-        "cmd_head": "cd $HOME; sed -i 's/sleep: 6.5,/sleep: 1.2,/' desktop_v3.htm",
-        "timestamp": "2026-12-20T06:27:30Z",
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
       {
         "cmd_id": "0b5f50477e1a",
         "rc": "0",
@@ -164,10 +126,62 @@
           "cmd_len",
           "cmd_head"
         ]
+      },
+      {
+        "cmd_id": "15e3b6709fc7",
+        "rc": "0",
+        "stdout": "st:begin days=7 sp=1 h0=8.57 d0=0\nst:d1 H61.6-79.5 E55.0-81.5 B13.4-33.8 S0.0-35.7 tr=24 sc=10 h=0.05..23.96 lo=7 hi=0 n",
+        "stderr": "",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "15e3b6709fc7",
+        "cmd_head": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data",
+        "timestamp": "2026-12-20T06:33:43Z",
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "66626e275c72",
+        "rc": "0",
+        "stdout": "st:d1 H60.6-80.7 E48.1-81.3 B13.6-35.0 S0.0-37.4 tr=23 sc=10 h=0.08..23.99 lo=14 hi=0 nan=0 stp=172\nst:d2 H52.2-87.2 E60",
+        "stderr": "",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "66626e275c72",
+        "cmd_head": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data",
+        "timestamp": "2026-12-20T06:34:20Z",
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
       }
     ]
   },
-  "target_in_cmd_queue": false,
+  "target_in_cmd_queue": true,
   "target_in_result_queue": false,
-  "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
+  "verdict_hint": "命令进了队列但没回执 → MI9 4.py 未领走/未执行/未写 result_queue，或写到了本地 result_queue_local.json，或回执被裁剪"
 }
