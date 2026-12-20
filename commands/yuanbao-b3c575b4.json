@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_B =='; echo '-- turn.log tail --'; tail -6 ~/lx04voice/turn.log 2>/dev/null; echo '-- 18912 health --'; curl -s -m 3 http://127.0.0.1:18912/health | head -c 280; echo; echo '-- mqtt files --'; find ~ -maxdepth 3 -iname '*mqtt*' 2>/dev/null | head -18; echo '-- outbox/req/lxp --'; find ~ -maxdepth 3 -iname '*outbox*' 2>/dev/null | head -10; find ~ -maxdepth 3 -iname '*.lxp' 2>/dev/null | head -10; echo '-- master spec --'; ls -l ~/LX04_MI9_MASTER_SPEC.md 2>/dev/null || echo none; echo '-- skills --'; ls -1 ~/capsule/skills/ 2>/dev/null; echo '-- lx04voice --'; ls -1 ~/lx04voice 2>/dev/null | head -28; echo '== END_LXSPEC_B =='; true",
+  "cmd": "echo '== LXSPEC_B =='; echo '-- turn.log tail --'; tail -6 ~/lx04voice/turn.log 2>/dev/null; echo '-- 18912 health --'; curl -s -m 3 http://127.0.0.1:18912/health | head -c 280; echo; echo '-- mqtt files --'; find ~ -maxdepth 3 -iname '*mqtt*' 2>/dev/null | head -18; echo '-- outbox/req/lxp --'; find ~ -maxdepth 3 -iname '*outbox*' 2>/dev/null | head -10; find ~ -maxdepth 3 -iname '*.lxp' 2>/dev/null | head -10; echo '-- master spec --'; ls -l ~/LX04_MI9_MASTER_SPEC.md 2>/dev/null || echo none; echo '-- skills --'; ls -1 ~/capsule/skills/ 2>/dev/null; echo '-- lx04voice --'; ls -1 ~/lx04voice 2>/dev/null | head -28; echo '== END_LXSPEC_B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:20:19Z",
+  "request_id": "b3c575b4-ac8f-46b2-9acb-c836057e1843"
+}
