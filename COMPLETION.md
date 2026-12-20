@@ -63,3 +63,29 @@ mi9/INSTALL.md                三处粘贴点与验收步骤
 
 要彻底解决这四条，需要 4.py 支持 ack 后再删条目、队列改一命令一文件，
 属于下一轮重构，不是本次补全范围。
+
+
+---
+
+# 附：参考真实 4.py v48.1 的内联修复（替代外挂补丁）
+
+拿到 3442 行真实源码后发现一个决定性事实：**文件末尾 `_arb_hook_install()` 在 import 时
+把 `dispatch_command` / `append_result` / `api_put_file` / `heartbeat_report` 全部猴子替换**，
+并启动 `_arb_compact_loop` 每 120s 按 `processed` + `result_queue` 清队列。
+独立补丁模块 `mi9/4py_patch.py` 定义在外，不会被 globals 引用，"三处粘贴"也容易
+和 compact 打架。因此补全改为 **`mi9/patch_4py.py` 的 8 处精确内联替换**，产出
+`mi9/4_patched.py`（3569 行）与 `mi9/4_v48.1_completion.diff`（190 行）。
+
+真实链路据此校正：
+- 消费：`main_poll_loop` → `dispatch_command`（arb 包装）→ `_cmd_worker_loop` → `process_command`
+- 回执：`append_result`（arb 包装加 via/attempt_id/fence_seen）→ 本地 `result_queue_local.json`
+  → `_backup_worker_loop` 合并到 `result_queue.json`，**裁剪到 `MEMORY_MAX_RESULTS_CLOUD=10`**
+- 删队列：`process_command` 末尾 + `_arb_compact_loop` 双路
+
+内联补全新增 **ack-before-delete**：单文件回执写成功才把 cid 放进 `_relay_acked`，
+两路删队列都以此为前提。这直接补上了上一轮"仍未解决"的第一条
+（**4.py 领走后崩溃 = 命令人间蒸发**）——现在回执没落盘，队列条目就保留可见。
+
+`mi9/test_inline_patch.py` 在**真实 arb hook 环境 + 真 subprocess 执行**下跑 29/29 通过，
+含负例：模拟 Gitee 500 让 ack 重试 3 次失败，验证 `process_command` **不删队列**。
+详见 `参考真实4py修复报告.md`。

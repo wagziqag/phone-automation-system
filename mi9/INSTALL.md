@@ -1,78 +1,75 @@
-# MI9 / ZeroTermux 侧补全补丁安装（4.py v38 不动本体）
+# MI9 / ZeroTermux 侧补全安装（真实 4.py v48.1 内联版）
 
-## 0. 为什么这样贴
+> **旧方案作废**：`4py_patch.py`（独立模块 + 三处粘贴）是没看到真实源码时的兜底。
+> 真实 4.py 末尾 `_arb_hook_install()` 会在 import 时把 `dispatch_command` /
+> `append_result` / `api_put_file` / `heartbeat_report` 猴子替换成 `_arb_*` 包装版，
+> 并起 `_arb_compact_loop`（120s 清一次队列）。外挂模块不在 globals 里，会被绕过。
+> **本版直接内联进 4.py 函数体，arb 包装照样调用到补丁逻辑。**
 
-4.py v38 是单文件自包含，文档末尾被截断，**内部函数名未知**。
-所以补丁做成独立模块 `4py_patch.py`，只在三处调用，不改 4.py 的解析、
-去重、执行、菜单逻辑。装完不影响已经跑通的主链。
-
-## 1. 放文件与环境变量
+## 1. 一键替换
 
 ```bash
 cd ~/phone-automation-system
-# 把 4py_patch.py 放到与 4.py 同目录
-export GITEE_TOKEN=<与 GitHub Actions secret 同一把>
-export RELAY_TTL_SECONDS=1800          # 可选，默认 1800
-export RELAY_HMAC_KEY=<可选，配了才启用签名；留空 = 兼容现网>
-python3 4py_patch.py                   # 本地自测，不联网
+cp 4.py 4.py.v48.1.bak                 # 可回滚
+cp 4_patched.py 4.py
+python3 -m py_compile 4.py             # 语法自检
+# 用你原来的方式重启（不要 pkill，用 manage_restart.py / 进程组管理）
 ```
 
-`RELAY_HMAC_KEY` 若启用，**必须同时**加到 GitHub 仓库的 Actions secrets，
-否则 runner 侧验签关闭而 MI9 侧签名开启，仍能通（验签是单向可选的），
-但反过来会拒绝。建议先空跑一周再启用。
+`4_patched.py` = 原 3442 行 + 127 行补全，共 3569 行。
+逐行差异见 `4_v48.1_completion.diff`（190 行 unified diff），**先 review 再替换**。
 
-## 2. 三处粘贴点
+## 2. 八处改了什么
 
-### 粘贴点 1 · 消费前检查
-在 4.py 「取到队列条目 `item`、准备执行命令之前」插入：
+| # | 位置 | 改动 |
+|---|---|---|
+| 1 | `RESULT_PATH` 后 | 新增 `RECEIPT_DIR`/`RECEIPT_TTL_SECONDS`/`RELAY_HMAC_KEY`/`_receipt_queue`/`_relay_acked` |
+| 2 | `append_result` 前 | 新增 `_relay_sign` + `build_receipt`（与 GitHub `relay_contract.py` 同构） |
+| 3 | `append_result` 内 | 本地写成功后投递 `_receipt_queue`，并重置该 cid 重试计数 |
+| 4 | `_backup_worker_loop` 前 | 新增 `_receipt_worker_loop`：写单文件回执、成功后 `_relay_acked.add(cid)`、失败限 3 次重试 |
+| 5 | `run_poller` | 启动 receipt worker，日志打印 TTL / HMAC / schema |
+| 6 | `main_poll_loop` pending 过滤 | TTL 判定（`_ts` 超 1800s → `expired` 负回执）、未 ack 条目可见化、**无 `_ts` 旧条目放行** |
+| 7 | `process_command` 删队列 | **ack-before-delete**：未 ack 不删队列 |
+| 8 | `_arb_compact` | 同样以 `_relay_acked` 为前置，`processed` 不再单独触发清理 |
 
-```python
-from 4py_patch import check_item, emit_negative
-ok_go, st, why = check_item(item)
-if not ok_go:
-    emit_negative(item.get("cmd_id", ""), st, why)
-    # 然后走你原来"从队列移除该条 / 跳过"的分支，不要执行
-    ...
+## 3. 可选环境变量
+
+```bash
+export RELAY_TTL_SECONDS=1800        # 默认 1800，命令过期阈值
+export RELAY_HMAC_KEY='<与 GitHub Actions secret 同名同值>'
+export GITEE_TOKEN=<原值>            # 不变
 ```
 
-> 这一步把「多余字段静默滞留」变成 `schema_error` 回执，
-> 把「老命令永远躺着」变成 `expired` 回执。
+`RELAY_HMAC_KEY` 留空 = 签名关闭，与 GitHub 侧 `relay_contract.verify` 的"无密钥放行"对齐，
+**可以先替换、后启用签名**，不需要两边同时改。
 
-### 粘贴点 2 · 执行完成后
-在写 `result_queue.json` 的那段**旁边**追加（原有写入保留，向后兼容）：
-
-```python
-from 4py_patch import emit
-emit(cmd_id, rc=rc, stdout=stdout, stderr=stderr)
-```
-
-变量名按你 4.py 里的实际返回名替换；`rc` 允许是 int/str。
-
-### 粘贴点 3 · 去重跳过时（可选但推荐）
-在 `DedupConfig` 判定为重复、准备跳过的分支里：
-
-```python
-emit_negative(cmd_id, "dedup_skipped", "cmd_hash hit")
-```
-
-这样元宝侧能看到"被去重吞了"，而不是等 300s 超时。
-
-## 3. 验收
+## 4. 验收
 
 ```bash
 # 手机侧
-tail -30 ~/poller.log | grep -i 'mi9 receipt'
+tail -50 ~/phone-automation-system/poller.log | grep -E '单文件回执|未 ack|过期跳过|relay completion'
 
-# 元宝侧（或任意能访问 api.github.com 的地方）
-python3 scripts/diag_gitee.py   # 由 Diagnose Gitee Queues workflow 跑
-cat diagnostics/gitee-snapshot.json | jq '.contract'
+# 元宝侧
+python3 scripts/yuanbao_client.py send --command "echo INLINE_OK"
+python3 scripts/yuanbao_client.py latest
+python3 scripts/yuanbao_client.py dlq
 ```
 
-`contract.single_file_receipt_present = true` 即 ack 通道打通。
-之后 `await_result.py` 会优先读 `receipts/<cmd_id>.json`，
-**10 条裁剪不再导致 timeout**。
+Gitee 仓库出现 `receipts/<cmd_id>.json` 即 ack 通道打通。
+`diagnostics/gitee-snapshot.json` 的 `contract.single_file_receipt_present` 应为 true。
 
-## 4. 回滚
+## 5. 回滚
 
-删掉三处调用即可，4.py 与 Gitee 队列格式完全不变；
-`receipts/` 单文件是纯增量，删了也只是退回旧列表回执路径。
+```bash
+cp 4.py.v48.1.bak 4.py
+```
+单文件回执是纯增量，删掉 `receipts/` 目录也只是退回旧 `result_queue.json` 路径；
+GitHub 侧 `await_result.py v2` 保留列表回落，不会回归。
+
+## 6. 补丁可复现
+
+```bash
+python3 patch_4py.py --check                        # 只校验 8 处锚点
+python3 patch_4py.py --src 4.py.v48.1.bak --out 4_patched.py --diff 4_v48.1_completion.diff
+python3 test_inline_patch.py                        # 29 项，真 arb hook + 真 subprocess
+```
