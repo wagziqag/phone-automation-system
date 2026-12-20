@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:55:54Z",
+  "schema_version": "2",
+  "cmd_id": "0428e02299d3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "0428e02299d3",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_FIX_B ==\n-- 是否 root --\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\n-- dumpsys audio 后 60 行中的输入/mute --\n5:  source:android.os.BinderProxy@bdd6b89 -- pack: com.xiaomi.micolauncher -- client: android.media.AudioManager@160a0becom.xiaomi.micolauncher.common.player.policy.FakeClient@8737b79 -- gain: GAIN -- flags: DELAY_OK -- loss: none -- notified: true -- uid: 10034 -- attr: AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x0 tags= bundle=null -- sdk:27\n19:12-20 19:30:09:587 requestAudioFocus() from uid/pid 10034/1275 clientId=android.media.AudioManager@160a0becom.xiaomi.micolauncher.common.player.policy.FakeClient@8737b79 callingPack=com.xiaomi.micolauncher req=1 flags=0x1 sdk=27\n23:   Muted: false\n29:   Muted: false\n35:   Muted: false\n41:   Muted: false\n47:   Muted: false\n53:   Muted: false\n59:   Muted: false\n65:   Muted: false\n71:   Muted: false\n77:   Muted: false\n83:   Muted: false\n89:- mute affected streams = 0x0\n95:- ringer mode muted streams = 0x0\n130:  muted player piids:\n234:RecordActivityMonitor dump time: 下午8:55:48\n264:12-20 20:45:56:246 setForceUse(FOR_RECORD, FORCE_NONE) due to onAudioServerDied\n270:12-20 20:46:12:121 setForceUse(FOR_RECORD, FORCE_NONE) due to onAudioServerDied\n277:12-20 20:50:51:256 setForceUse(FOR_RECORD, FORCE_NONE) due to onAudioServerDied\n-- launcher shared_prefs --\nMiAccountManagerSettings.xml\nUM_PROBE_DATA.xml\nWifiBlackList.xml\naivs_cloud_control.xml\naivs_did.xml.xml\naivs_track.xml\naivs_user_data.xml.xml\ncom.xiaomi.micolauncher_preferences.xml\ncommon_track.xml\ndeviceId.xml\ndevice_uuid.xml.xml\nims_config_sp.xml\ninfo.xml\nlastConnectedDevice.xml\nmico_history_wifi_pwd.xml\nmico_sub_process_com.xiaomi.micolauncher:miot_shared_pref.xml\nmiot.xml\nmistat.xml\noptions.for.com.xiaomi.micolauncher.xml\not_key_exception_monitor.xml\n-- 18917 /dump 前 300 字符 --\n{\"ok\":false,\"err\":\"no_root\"}\n== END_SP_FIX_B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:55:49Z",
+    "elapsed_ms": 326,
+    "via": "relay",
+    "attempt_id": "0428e02299d3",
+    "fence_seen": 23376,
+    "cmd_sha256": "c9f6026caa84494d",
+    "cmd_len": 544,
+    "cmd_head": "echo '== SP_FIX_B =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
