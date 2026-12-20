@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T14:37:38Z",
+  "schema_version": "2",
+  "cmd_id": "79099acd417a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "79099acd417a",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SWITCH_B ==\n-- LX04 监听端口(ss) --\nState      Recv-Q Send-Q Local Address:Port               Peer Address:Port              \nLISTEN     0      4      127.0.0.1:5037                     *:*                  \nLISTEN     0      5            *:18990                    *:*                  \nLISTEN     0      32     127.0.0.1:54322                    *:*                  \nLISTEN     0      32     127.0.0.1:54323                    *:*                  \nLISTEN     0      5      127.0.0.1:18099                    *:*                  \nLISTEN     2      1      127.0.0.1:18995                    *:*                  \nLISTEN     0      128          *:8022                     *:*                  \nLISTEN     0      50          :::19951                   :::*                  \nLISTEN     0      4           :::5555                    :::*                  \nLISTEN     0      50          :::19956                   :::*                  \nLISTEN     0      50       ::ffff:192.168.43.103:42590                   :::*                  \nLISTEN     0      50          :::19998                   :::*                  \nLISTEN     0      50          :::19999                   :::*                  \n-- 本机 curl 控制口 --\n\n\n-- miot/mibrain/ubus 锚点 --\n-- launcher 包内 mute 关键词 --\n-- mic_mute pref --\n    <boolean name=\"mic_mute\" value=\"false\" />\n-- dumpsys audio 静音 --\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n   Muted: false\n== END_SWITCH_B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T14:37:31Z",
+    "elapsed_ms": 8068,
+    "via": "relay",
+    "attempt_id": "79099acd417a",
+    "fence_seen": 23681,
+    "cmd_sha256": "908b95261a8cc38e",
+    "cmd_len": 1025,
+    "cmd_head": "echo '== SWITCH_B =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
