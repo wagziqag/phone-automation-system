@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:47:40Z",
+  "schema_version": "2",
+  "cmd_id": "38abc5de7e57",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "38abc5de7e57",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_MIC_A ==\n-- dumpsys audio 静音字段 --\n-- settings global/system mic --\n-- audio_policy 输入设备 --\n== END_SP_MIC_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:47:36Z",
+    "elapsed_ms": 603,
+    "via": "relay",
+    "attempt_id": "38abc5de7e57",
+    "fence_seen": 23332,
+    "cmd_sha256": "69fecfd187d19bec",
+    "cmd_len": 524,
+    "cmd_head": "echo '== SP_MIC_A =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
