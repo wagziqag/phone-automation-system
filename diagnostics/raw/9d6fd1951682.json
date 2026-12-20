@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:52:04Z",
+  "schema_version": "2",
+  "cmd_id": "9d6fd1951682",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "9d6fd1951682",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== FSPEC_M ==\n-- 19998 auth --\n{\"ok\":false,\"locked\":true,\"service\":\"ZeroTermux External AI Debug API\",\"port\":19998,\"version\":6,\"auth\":{\"required\":true,\"match_code\":{\"format\":\"7-digit number\",\"query_param\":\"code\",\"header\":\"X-Zt-Ai-Debug-Code\",\"example\":\"http://192.168.43.166:19998/?code\\u003d1234567\"}},\"risk_warning\":{\"level\":\"CRITICAL\",\"summary_zh\":\n-- 19999 title --\n  <title>ZT电脑工作站</title>\n-- 18913 health --\n{\"ok\": true, \"svc\": \"lx04-asrd\", \"port\": 18913, \"model\": \"asr14\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"192.168.43.103:5555\"}\n== END_FSPEC_M ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:51:59Z",
+    "elapsed_ms": 80,
+    "via": "relay",
+    "attempt_id": "9d6fd1951682",
+    "fence_seen": 22796,
+    "cmd_sha256": "b32fbc043802eec8",
+    "cmd_len": 356,
+    "cmd_head": "echo '== FSPEC_M =='; echo '-- 19998 auth --'; curl -s -m 3 "
+  }
+}
