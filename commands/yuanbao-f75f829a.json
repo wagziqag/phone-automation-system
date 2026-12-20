@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== STEP1_VH =='; for x in 127.0.0.1:18900 127.0.0.1:18912 127.0.0.1:18913 127.0.0.1:18901 127.0.0.1:18902 192.168.43.103:18916 192.168.43.103:18911 192.168.43.103:18917; do c=$(curl -s -m 2 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- vsrv pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|${c:0:110}\";; esac; done; echo '-- node pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null); case \"$c\" in *standalone/cli.mjs*) echo \"${p##*/}|${c:0:130}\";; esac; done; echo '-- log mtime --'; ls -l --time-style=+%H:%M:%S ~/lx04voice/voice_srv.log 2>/dev/null; echo '== END_STEP1_VH =='; true",
+  "cmd": "echo '== STEP1_VH =='; for x in 127.0.0.1:18900 127.0.0.1:18912 127.0.0.1:18913 127.0.0.1:18901 127.0.0.1:18902 192.168.43.103:18916 192.168.43.103:18911 192.168.43.103:18917; do c=$(curl -s -m 2 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- vsrv pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|${c:0:110}\";; esac; done; echo '-- node pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null); case \"$c\" in *standalone/cli.mjs*) echo \"${p##*/}|${c:0:130}\";; esac; done; echo '-- log mtime --'; ls -l --time-style=+%H:%M:%S ~/lx04voice/voice_srv.log 2>/dev/null; echo '== END_STEP1_VH =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:45:08Z",
+  "request_id": "f75f829a-787a-46d1-b578-37fda2a9fd27"
+}
