@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T09:54:12Z",
+  "schema_version": "2",
+  "cmd_id": "07378a1f72bf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "07378a1f72bf",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== PORTS_CHECK ==\n-- 18901 body --\n{\"error\":{\"message\":\"no route\"}}\n-- 18902 models no key --\n401\n-- 18900 models no key --\n401\n-- ofm status ports --\n端口 18900: 监听中\n端口 18901: 监听中\n== END_PORTS_CHECK ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T09:54:05Z",
+    "elapsed_ms": 236,
+    "via": "relay",
+    "attempt_id": "07378a1f72bf",
+    "fence_seen": 22503,
+    "cmd_sha256": "db8bdd1bd03ed996",
+    "cmd_len": 450,
+    "cmd_head": "echo '== PORTS_CHECK =='; echo '-- 18901 body --'; curl -s -"
+  }
+}
