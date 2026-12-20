@@ -108,6 +108,10 @@ def main():
         if age > 1800: expired.append({"cmd_id": str(x.get("cmd_id", "?"))[:20],
                                        "age_s": int(age)})
     one = gitee_get(f"receipts/{TARGET}.json") if TARGET else None
+    # ★ 404/错误对象也是 dict，必须校验回执特征字段，否则会误报"单文件回执已存在"
+    if isinstance(one, dict) and ("__error" in one or not one.get("status")
+                                 or not (one.get("cmd_id") or one.get("id"))):
+        one = None
     out = {
         "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "target_id": TARGET,
