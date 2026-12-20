@@ -1,0 +1,15 @@
+{
+  "schema_version": "2",
+  "id": "c2a061c0f440",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-20T21:04:30Z",
+  "source": "mi9:4.py → gitee → github:receipts",
+  "dead_lettered_at": "2026-12-20T21:04:30Z",
+  "command": "echo '== D3C_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- relay alive --'; $A 'echo adb_ok' 2>/dev/null | head -1; echo '-- snd nodes --'; timeout 6 $A 'ls /dev/snd/ 2>/dev/null' 2>/dev/null | tr '\\n' ' ' | head -c 300; echo; echo '-- tinycap --'; timeout 6 $A 'which tinycap; tinycap 2>&1 | head -6' 2>/dev/null | head -c 400; echo; echo '-- 19998 --'; curl -s -m 2 -o /dev/null -w '%{http_code}\\n' http://192.168.43.103:19998/ 2>/dev/null; echo '-- D3c short (2s, timeout wrapped) --'; timeout 8 $A 'timeout 4 tinycap /sdcard/lx04/mic/probe_d3.raw -D 0 -d 3 -c 1 -r 16000 -b 16 -T 2; ls -l /sdcard/lx04/mic/probe_d3.raw 2>/dev/null' 2>/dev/null | tail -3; echo '== END_D3C_A =='; true",
+  "retry": "python3 scripts/dlq_retry.py --id c2a061c0f440 --confirm",
+  "hint": "GitHub 侧 relay_catcher.py 已在投递瞬间高频捕获（4.py 未修改）；仍超时则查 diagnostics/catcher.json、MI9 result_queue_local.json 与 diagnostics/gitee-snapshot.json，确认 4.py 是否在线、回执是否被 10 条窗口裁剪后重投"
+}
