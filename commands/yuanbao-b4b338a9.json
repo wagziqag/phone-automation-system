@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_CONT_A =='; echo '-- adb devices --'; adb devices 2>/dev/null | head -5; echo '-- 4.py / 相关进程 --'; ps -ef 2>/dev/null | grep -E '4.py|voice_srv|asrd|mosquitto|gitee_relay|poller' | grep -v grep | head -12; echo '-- 端口 --'; for p in 18912 18913 1883 8083 18902 8022; do echo -n \"  $p=\"; curl -s -m 1 -o /dev/null -w '%{http_code}' http://127.0.0.1:$p/health 2>/dev/null; echo; done; echo '-- 网络 --'; ip route 2>/dev/null | head -6; echo '-- 到 LX04 IP --'; ping -c 1 -W 1 192.168.43.103 2>/dev/null | tail -2; echo '== END_CONT_A =='; true",
+  "cmd": "echo '== SP_CONT_A =='; echo '-- adb devices --'; adb devices 2>/dev/null | head -5; echo '-- 4.py / 相关进程 --'; ps -ef 2>/dev/null | grep -E '4.py|voice_srv|asrd|mosquitto|gitee_relay|poller' | grep -v grep | head -12; echo '-- 端口 --'; for p in 18912 18913 1883 8083 18902 8022; do echo -n \"  $p=\"; curl -s -m 1 -o /dev/null -w '%{http_code}' http://127.0.0.1:$p/health 2>/dev/null; echo; done; echo '-- 网络 --'; ip route 2>/dev/null | head -6; echo '-- 到 LX04 IP --'; ping -c 1 -W 1 192.168.43.103 2>/dev/null | tail -2; echo '== END_CONT_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:48:39Z",
+  "request_id": "b4b338a9-d010-4760-978b-be2cb7fed425"
+}
