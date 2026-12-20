@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z2B =='; echo '-- java/manifest 实物 --'; ls -1 ~/*.java ~/capsule/AndroidManifest.xml 2>/dev/null | head -18; echo '-- Manifest activities --'; grep -o 'android:name=\"[^\"]*\"' ~/capsule/AndroidManifest.xml 2>/dev/null | head -16; echo '-- 关键词(限小文件集) --'; F=\"$(ls ~/*.java ~/capsule/AndroidManifest.xml ~/capsule/skills/*.md ~/capsule/assets/avatar.html 2>/dev/null | tr '\\n' ' ')\"; for k in VOICE_COMMUNICATION VOICE_RECOGNITION clearTextureCache webglcontextlost switch_result req_id cfg_hash WebViewHostActivity fennec GeckoView setPaused fpsCap; do n=$(grep -l -i -- \"$k\" $F 2>/dev/null | wc -l); echo \"$k=$n\"; done; echo '-- build 脚本 fennec/webview --'; grep -n -i 'fennec\\|webview\\|gecko' ~/capsule/build*.sh 2>/dev/null | head -10; echo '== END_CP_Z2B =='; true",
+  "cmd": "echo '== CP_Z2B =='; echo '-- java/manifest 实物 --'; ls -1 ~/*.java ~/capsule/AndroidManifest.xml 2>/dev/null | head -18; echo '-- Manifest activities --'; grep -o 'android:name=\"[^\"]*\"' ~/capsule/AndroidManifest.xml 2>/dev/null | head -16; echo '-- 关键词(限小文件集) --'; F=\"$(ls ~/*.java ~/capsule/AndroidManifest.xml ~/capsule/skills/*.md ~/capsule/assets/avatar.html 2>/dev/null | tr '\\n' ' ')\"; for k in VOICE_COMMUNICATION VOICE_RECOGNITION clearTextureCache webglcontextlost switch_result req_id cfg_hash WebViewHostActivity fennec GeckoView setPaused fpsCap; do n=$(grep -l -i -- \"$k\" $F 2>/dev/null | wc -l); echo \"$k=$n\"; done; echo '-- build 脚本 fennec/webview --'; grep -n -i 'fennec\\|webview\\|gecko' ~/capsule/build*.sh 2>/dev/null | head -10; echo '== END_CP_Z2B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:49:56Z",
+  "request_id": "aad18a18-3107-4e01-999c-b06d7a2d8eb6"
+}
