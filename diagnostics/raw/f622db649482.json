@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:21:05Z",
+  "schema_version": "2",
+  "cmd_id": "f622db649482",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "f622db649482",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_B ==\n-- turn.log tail --\n12-20 04:59:50 BOOT port 18913 lx 192.168.43.103 ofm 18900 vs 18912\n12-20 04:59:51 BOOT port 18913 lx 192.168.43.103 ofm 18900 vs 18912\n12-20 04:59:52 BOOT port 18913 lx 192.168.43.103 ofm 18900 vs 18912\n12-20 04:59:52 BOOT port 18913 lx 192.168.43.103 ofm 18900 vs 18912\n12-20 04:59:53 BOOT port 18913 lx 192.168.43.103 ofm 18900 vs 18912\n12-20 07:46:05 BOOT port 18913 lx 192.168.43.103 ofm 18900 vs 18912\n-- 18912 health --\n{\"ok\": true, \"rss\": 200, \"asr\": 1, \"tts\": 1, \"asr_load_ms\": 1326.4, \"tts_load_ms\": 1631.9, \"asr_n\": 0, \"tts_n\": 1, \"cache_hit\": 0, \"drop\": 1, \"err\": 0, \"up_s\": 1826, \"port\": 18912, \"tts_idle\": 120.0, \"wake_on\": true, \"wake_n\": 363, \"wake_skip\": 7, \"wake_asr\": 357, \"wake_hit\": 0, \n-- mqtt files --\n/data/data/com.termux/files/home/capsule/LX04/mqtt_wake.log\n/data/data/com.termux/files/home/capsule/LX04/mqtt_wake.err\n/data/data/com.termux/files/home/capsule/LX04/mqtt_keep.log\n/data/data/com.termux/files/home/capsule/LX04/mqtt.out\n/data/data/com.termux/files/home/lx04dl/mqtt_tap.py\n/data/data/com.termux/files/home/tmp/mqtt.out\n/data/data/com.termux/files/home/tmp/mqtt_tap.log\n/data/data/com.termux/files/home/ofm-pipecat/__pycache__/mqtt_client.cpython-314.pyc\n/data/data/com.termux/files/home/ofm-pipecat/mqtt_client.py\n/data/data/com.termux/files/home/lx04/mqtt_min.py\n-- outbox/req/lxp --\n/data/data/com.termux/files/home/state/outbox\n-- master spec --\nnone\n-- skills --\ncapsule-voice-loop.md\ndesktop-interact.md\nevolve.md\nlive2d-pseudo3d.md\nmodel-gateway.md\nmodel-gateway.md.bak2_1220175447\nmodel-gateway.md.bak_1220175219\n-- lx04voice --\n__pycache__\n_lvchk.py\n_p.b64\n_patch_kwsdual.py\n_patch_reply.py\n_probe.py\n_probeA.py\n_probeB.py\n_restart.log\n_restart2.log\n_restart3.log\n_restart4.log\na1.wav\na2.wav\nab_pga.py\nalways.snip\nar.py\nasr_cli.py\nasr_probe.py\nasync_worker.py\naudio_health.sh\ncases.txt\nd1.wav\nd2.wav\ndata\ndiag_M8918D.txt\nforce.snip\nhistory_store.py\n== END_LXSPEC_B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:20:58Z",
+    "elapsed_ms": 891,
+    "via": "relay",
+    "attempt_id": "f622db649482",
+    "fence_seen": 22618,
+    "cmd_sha256": "77862a8eab7fc795",
+    "cmd_len": 655,
+    "cmd_head": "echo '== LXSPEC_B =='; echo '-- turn.log tail --'; tail -6 ~"
+  }
+}
