@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:07:58Z",
+  "schema_version": "2",
+  "cmd_id": "cc34104f6072",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "cc34104f6072",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_FIX_E ==\n-- mic_mute 现值 --\n    <boolean name=\"mic_mute\" value=\"false\" />\n-rw-rw---- 1 u0_a34 u0_a34 1466 2026-12-20 19:42 /data/user/0/com.xiaomi.micolauncher/shared_prefs/com.xiaomi.micolauncher_preferences.xml\n-- audioserver 进程/崩溃日志 --\naudioserver    228     1    7696   2444 binder_thread_read b5bd43a8 S android.hardware.broadcastradio@1.1-service\naudioserver   5600     1   49584  25460 binder_thread_read b491f3a8 S android.hardware.audio@2.0-service-mediatek\naudioserver   5601     1   39912  11732 binder_thread_read ab6d43a8 S audioserver\n-- 18913 health 全量 --\n{\"ok\": true, \"svc\": \"lx04-asrd\", \"port\": 18913, \"model\": \"asr14\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"192.168.43.103:5555\"}\n-- pcm 目录 --\ntotal 392\n-rw-rw---- 1 u0_a56 sdcard_rw   121 2026-12-20 21:07 hb.json\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-20 21:07 seg_239489.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-20 21:07 seq\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-20 21:07 seg_239488.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-20 21:07 seg_239487.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-20 21:07 seg_239486.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-20 21:07 seg_239485.pcm\n-- 录音工具 --\n/system/bin/tinycap\n== END_SP_FIX_E ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:07:49Z",
+    "elapsed_ms": 802,
+    "via": "relay",
+    "attempt_id": "cc34104f6072",
+    "fence_seen": 23427,
+    "cmd_sha256": "b3446db89c168e39",
+    "cmd_len": 817,
+    "cmd_head": "echo '== SP_FIX_E =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
