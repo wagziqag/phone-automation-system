@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CODE_A =='; adb connect 192.168.43.103:5555 2>/dev/null | head -1; A='adb -s 192.168.43.103:5555 shell'; echo '-- 19998 HEAD(只读) --'; curl -s -m 2 -o /dev/null -w '19998_http=%{http_code}\\n' http://192.168.43.103:19998/ 2>/dev/null; echo '-- 19998 根响应前 160 --'; curl -s -m 2 http://192.168.43.103:19998/ 2>/dev/null | head -c 160; echo; echo '-- 8022 --'; curl -s -m 2 -o /dev/null -w '8022_http=%{http_code}\\n' http://192.168.43.103:8022/ 2>/dev/null; echo '-- hb.json --'; $A 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null' 2>/dev/null | head -c 230; echo; echo '-- MI9 --'; for p in 18912 18913 1883 8083; do printf '%s=' $p; python3 -c \"import socket,sys;s=socket.socket();s.settimeout(1);print(s.connect_ex(('127.0.0.1',int(sys.argv[1]))));s.close()\" $p 2>/dev/null; done; echo '== END_CODE_A =='; true",
+  "cmd": "echo '== CODE_A =='; adb connect 192.168.43.103:5555 2>/dev/null | head -1; A='adb -s 192.168.43.103:5555 shell'; echo '-- 19998 HEAD(只读) --'; curl -s -m 2 -o /dev/null -w '19998_http=%{http_code}\\n' http://192.168.43.103:19998/ 2>/dev/null; echo '-- 19998 根响应前 160 --'; curl -s -m 2 http://192.168.43.103:19998/ 2>/dev/null | head -c 160; echo; echo '-- 8022 --'; curl -s -m 2 -o /dev/null -w '8022_http=%{http_code}\\n' http://192.168.43.103:8022/ 2>/dev/null; echo '-- hb.json --'; $A 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null' 2>/dev/null | head -c 230; echo; echo '-- MI9 --'; for p in 18912 18913 1883 8083; do printf '%s=' $p; python3 -c \"import socket,sys;s=socket.socket();s.settimeout(1);print(s.connect_ex(('127.0.0.1',int(sys.argv[1]))));s.close()\" $p 2>/dev/null; done; echo '== END_CODE_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T14:47:37Z",
+  "request_id": "fbdf79bd-426f-4804-a19a-de5522756d78"
+}
