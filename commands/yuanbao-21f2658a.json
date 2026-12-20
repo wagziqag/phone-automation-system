@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_ACTION =='; echo '-- im.sh broker --'; grep -n -i 'mosquitto\\|1883' ~/capsule/LX04/im.sh 2>/dev/null | head -12; echo '-- mqtt.out --'; head -10 ~/capsule/LX04/mqtt.out 2>/dev/null; echo '-- clean skills bak --'; mkdir -p ~/capsule/skills_bak; mv ~/capsule/skills/model-gateway.md.bak* ~/capsule/skills_bak/ 2>/dev/null; echo '-- skills after --'; ls -1 ~/capsule/skills/; echo '-- archived --'; ls -1 ~/capsule/skills_bak/; echo '== END_LXSPEC_ACTION =='; true",
+  "cmd": "echo '== LXSPEC_ACTION =='; echo '-- im.sh broker --'; grep -n -i 'mosquitto\\|1883' ~/capsule/LX04/im.sh 2>/dev/null | head -12; echo '-- mqtt.out --'; head -10 ~/capsule/LX04/mqtt.out 2>/dev/null; echo '-- clean skills bak --'; mkdir -p ~/capsule/skills_bak; mv ~/capsule/skills/model-gateway.md.bak* ~/capsule/skills_bak/ 2>/dev/null; echo '-- skills after --'; ls -1 ~/capsule/skills/; echo '-- archived --'; ls -1 ~/capsule/skills_bak/; echo '== END_LXSPEC_ACTION =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:29:45Z",
+  "request_id": "21f2658a-131c-4171-a3bf-bf76677576fa"
+}
