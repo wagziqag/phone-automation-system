@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_D =='; echo '-- 19998 --'; curl -s -m 2 http://127.0.0.1:19998/ | head -c 200; echo; echo '-- 19999 --'; curl -s -m 2 http://127.0.0.1:19999/ | head -c 200; echo; echo '-- 19956 --'; curl -s -m 2 http://127.0.0.1:19956/ | head -c 200; echo; echo '-- outbox --'; ls -la ~/state/outbox 2>/dev/null | head -14; echo '-- mqtt_wake tail --'; tail -5 ~/capsule/LX04/mqtt_wake.log 2>/dev/null; echo '-- turn counters --'; grep -c 'TURN' ~/lx04voice/turn.log 2>/dev/null; grep -c 'asrok' ~/lx04voice/turn.log 2>/dev/null; echo '== END_LXSPEC_D =='; true",
+  "cmd": "echo '== LXSPEC_D =='; echo '-- 19998 --'; curl -s -m 2 http://127.0.0.1:19998/ | head -c 200; echo; echo '-- 19999 --'; curl -s -m 2 http://127.0.0.1:19999/ | head -c 200; echo; echo '-- 19956 --'; curl -s -m 2 http://127.0.0.1:19956/ | head -c 200; echo; echo '-- outbox --'; ls -la ~/state/outbox 2>/dev/null | head -14; echo '-- mqtt_wake tail --'; tail -5 ~/capsule/LX04/mqtt_wake.log 2>/dev/null; echo '-- turn counters --'; grep -c 'TURN' ~/lx04voice/turn.log 2>/dev/null; grep -c 'asrok' ~/lx04voice/turn.log 2>/dev/null; echo '== END_LXSPEC_D =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:21:56Z",
+  "request_id": "a48d87c2-2fea-472f-89fe-4730c22356a1"
+}
