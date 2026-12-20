@@ -47,8 +47,9 @@ def brief(obj):
 def b(x):
     if not isinstance(x, dict): return {"raw": str(x)[:100]}
     o = {}
-    for k in ("id", "cmd", "command", "exit_code", "returncode", "ts", "status",
-              "output_format", "base64", "cwd", "timeout"):
+    for k in ("id", "cmd_id", "cmd", "command", "exit_code", "rc", "returncode", "ts", "_ts",
+              "status", "output_format", "base64", "cwd", "timeout", "stdout", "stderr",
+              "method", "via", "attempt_id", "cmd_head", "timestamp"):
         if k in x: o[k] = str(x[k])[:120]
     o["_keys"] = list(x.keys())
     return o
