@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FSPEC_M =='; echo '-- 19998 auth --'; curl -s -m 3 http://127.0.0.1:19998/ 2>/dev/null | head -c 320; echo; echo '-- 19999 title --'; curl -s -m 3 http://127.0.0.1:19999/ 2>/dev/null | grep -i '<title>' | head -2; echo '-- 18913 health --'; curl -s -m 3 http://127.0.0.1:18913/health 2>/dev/null | head -c 200; echo; echo '== END_FSPEC_M =='; true",
+  "cmd": "echo '== FSPEC_M =='; echo '-- 19998 auth --'; curl -s -m 3 http://127.0.0.1:19998/ 2>/dev/null | head -c 320; echo; echo '-- 19999 title --'; curl -s -m 3 http://127.0.0.1:19999/ 2>/dev/null | grep -i '<title>' | head -2; echo '-- 18913 health --'; curl -s -m 3 http://127.0.0.1:18913/health 2>/dev/null | head -c 200; echo; echo '== END_FSPEC_M =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:50:23Z",
+  "request_id": "bf26b807-4c8a-4550-b142-b582a623f6e3"
+}
