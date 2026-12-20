@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "ca4c5763840a",
+  "id": "4e774a18df4e",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "== LXSPEC_G ==\n-- turn procs --\n-- last ts --\n12-20 13:29:30\n-- turn.log --\n-rw-------. 1 u0_a264 u0_a264 22113 12-20_07:46 /data/data/com.termux/files/home/lx04voice/turn.log\nBOOT=35\n-- last --\n{\"ok\": true, \"text\": \"高峰复哭过的果然论江湖\", \"ts\": 1797744570}\n== END_LXSPEC_G ==\n",
-  "output_b64": "PT0gTFhTUEVDX0cgPT0KLS0gdHVybiBwcm9jcyAtLQotLSBsYXN0IHRzIC0tCjEyLTIwIDEzOjI5OjMwCi0tIHR1cm4ubG9nIC0tCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDIyMTEzIDEyLTIwXzA3OjQ2IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2x4MDR2b2ljZS90dXJuLmxvZwpCT09UPTM1Ci0tIGxhc3QgLS0KeyJvayI6IHRydWUsICJ0ZXh0IjogIumrmOWzsOWkjeWTrei/h+eahOaenOeEtuiuuuaxn+a5liIsICJ0cyI6IDE3OTc3NDQ1NzB9Cj09IEVORF9MWFNQRUNfRyA9PQo=",
+  "output": "== LXSPEC_H ==\n-- mosquitto conf --\nno-conf\n-- broker refs --\n/data/data/com.termux/files/home/capsule/LX04/im.sh\n/data/data/com.termux/files/home/capsule/LX04/mqtt.out\n-- 18913 binder --\n端口：18913  GET /turn?text=xxx   /health  /last\nPORT = int(os.environ.get('TURN_PORT', '18913'))\n-- skills bak --\n-rw-------. 1 u0_a264 u0_a264 2091 Dec 20 17:52 /data/data/com.termux/files/home/capsule/skills/model-gateway.md.bak_1220175219\n-- state --\n_trash\ngate.json\nhb_history.tsv\nhook.out\noutbox\n== END_LXSPEC_H ==\n",
+  "output_b64": "PT0gTFhTUEVDX0ggPT0KLS0gbW9zcXVpdHRvIGNvbmYgLS0Kbm8tY29uZgotLSBicm9rZXIgcmVmcyAtLQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlL0xYMDQvaW0uc2gKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9MWDA0L21xdHQub3V0Ci0tIDE4OTEzIGJpbmRlciAtLQrnq6/lj6PvvJoxODkxMyAgR0VUIC90dXJuP3RleHQ9eHh4ICAgL2hlYWx0aCAgL2xhc3QKUE9SVCA9IGludChvcy5lbnZpcm9uLmdldCgnVFVSTl9QT1JUJywgJzE4OTEzJykpCi0tIHNraWxscyBiYWsgLS0KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMjA5MSBEZWMgMjAgMTc6NTIgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9za2lsbHMvbW9kZWwtZ2F0ZXdheS5tZC5iYWtfMTIyMDE3NTIxOQotLSBzdGF0ZSAtLQpfdHJhc2gKZ2F0ZS5qc29uCmhiX2hpc3RvcnkudHN2Cmhvb2sub3V0Cm91dGJveAo9PSBFTkRfTFhTUEVDX0ggPT0K",
   "stderr": "",
-  "received_at": "2026-12-20T10:28:04Z",
+  "received_at": "2026-12-20T10:29:32Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
