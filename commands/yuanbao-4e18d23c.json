@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_A =='; A=~/capsule/assets; echo '-- 精灵资产计数 --'; echo \"haru=$(ls -1 $A/haru 2>/dev/null | wc -l) koharu=$(ls -1 $A/koharu 2>/dev/null | wc -l) bak=$(ls -1 $A/avatar.html.bak_* 2>/dev/null | wc -l)\"; echo \"l2d_js=$(ls -1 $A/l2d.min.js $A/live2d.min.js $A/live2dcubismcore.min.js $A/pixi.min.js $A/models.json 2>/dev/null | wc -l)\"; echo '-- avatar.html 精灵/角色引用 --'; grep -n -i 'sprite\\|pixi\\|live2d\\|models.json\\|haru\\|texture\\|setTier' $A/avatar.html 2>/dev/null | head -18; echo '-- kiosk.html 是否引用精灵 --'; for k in avatar haru koharu sprite pixi live2d setTier motion texture; do n=$(grep -c -i -- \"$k\" $A/panel/kiosk.html 2>/dev/null); echo \"$k=$n\"; done; echo '== END_SP_A =='; true",
+  "cmd": "echo '== SP_A =='; A=~/capsule/assets; echo '-- 精灵资产计数 --'; echo \"haru=$(ls -1 $A/haru 2>/dev/null | wc -l) koharu=$(ls -1 $A/koharu 2>/dev/null | wc -l) bak=$(ls -1 $A/avatar.html.bak_* 2>/dev/null | wc -l)\"; echo \"l2d_js=$(ls -1 $A/l2d.min.js $A/live2d.min.js $A/live2dcubismcore.min.js $A/pixi.min.js $A/models.json 2>/dev/null | wc -l)\"; echo '-- avatar.html 精灵/角色引用 --'; grep -n -i 'sprite\\|pixi\\|live2d\\|models.json\\|haru\\|texture\\|setTier' $A/avatar.html 2>/dev/null | head -18; echo '-- kiosk.html 是否引用精灵 --'; for k in avatar haru koharu sprite pixi live2d setTier motion texture; do n=$(grep -c -i -- \"$k\" $A/panel/kiosk.html 2>/dev/null); echo \"$k=$n\"; done; echo '== END_SP_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:35:06Z",
+  "request_id": "4e18d23c-d79e-4d37-929d-653febf568db"
+}
