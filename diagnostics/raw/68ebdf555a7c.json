@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:54:50Z",
+  "schema_version": "2",
+  "cmd_id": "68ebdf555a7c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "68ebdf555a7c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_FIX_A ==\n-- secure 含 mic/mute --\nvoice_interaction_service=\nvoice_recognition_service=\n-- getprop 含 mute/mic/mico --\n[mi.mico_cust]: [CUST_RETAIL]\n[mi.mico_cust_id]: []\n[persist.mtk.wcn.dynamic.dump]: [0]\n[ro.mtk_dual_mic_support]: [1]\n-- dumpsys activity services micolauncher --\n  * ServiceRecord{94e51aa u0 com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n    intent={cmp=com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n    packageName=com.xiaomi.micolauncher\n    processName=com.xiaomi.micolauncher\n    baseDir=/system/app/MicoLauncher/MicoLauncher.apk\n    dataDir=/data/user/0/com.xiaomi.micolauncher\n    app=ProcessRecord{1faf722 1275:com.xiaomi.micolauncher/u0a34}\n    createTime=-1h24m30s95ms startingBgTimeout=--\n    lastActivity=-1h24m30s94ms restartTime=-1h24m30s94ms createdFromFg=false\n--\n      intent={cmp=com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n      binder=android.os.BinderProxy@6ee2787\n      requested=true received=true hasBound=true doRebind=false\n      * Client AppBindRecord{cdc26b4 ProcessRecord{1faf722 1275:com.xiaomi.micolauncher/u0a34}}\n        Per-process Connections:\n          ConnectionRecord{d2eec95 u0 CR com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl:@d4c44c}\n== END_SP_FIX_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:54:45Z",
+    "elapsed_ms": 326,
+    "via": "relay",
+    "attempt_id": "68ebdf555a7c",
+    "fence_seen": 23370,
+    "cmd_sha256": "d073698e5e7bc9dd",
+    "cmd_len": 484,
+    "cmd_head": "echo '== SP_FIX_A =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
