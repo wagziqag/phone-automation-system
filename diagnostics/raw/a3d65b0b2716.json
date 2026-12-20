@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:01:10Z",
+  "schema_version": "2",
+  "cmd_id": "a3d65b0b2716",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "a3d65b0b2716",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CP_Z6 ==\n-- 18990 body --\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <style type=\"text/css\">\n            :root {\n                color-scheme: light dark;\n           \n-- 18916 body --\n\n-- kiosk/fennec 实物 --\n/data/data/com.termux/files/home/capsule/assets/panel/kiosk.html\n-- P4 topic 落点 --\n-- MI9 侧 mqtt 客户端 --\n/data/data/com.termux/files/home/lx04/mqtt_min.py\n/data/data/com.termux/files/home/ofm-pipecat/mqtt_client.py\n== END_CP_Z6 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:01:02Z",
+    "elapsed_ms": 45716,
+    "via": "relay",
+    "attempt_id": "a3d65b0b2716",
+    "fence_seen": 23139,
+    "cmd_sha256": "9f29098e950b4801",
+    "cmd_len": 613,
+    "cmd_head": "echo '== CP_Z6 =='; echo '-- 18990 body --'; curl -s -m 2 ht"
+  }
+}
