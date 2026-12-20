@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== WHY_B =='; echo '-- adb --'; adb devices 2>/dev/null | head -3; echo '-- MI9 服务 --'; for p in 18912 18913 1883 8022 8083; do printf '%s=' $p; python3 -c \"import socket,sys;s=socket.socket();s.settimeout(1);print(s.connect_ex(('127.0.0.1',int(sys.argv[1]))));s.close()\" $p 2>/dev/null; done; echo '-- 4.py --'; ps -A 2>/dev/null | grep -E '4.py|voice_srv|asrd' | head -5; echo '-- LX04 网络 --'; ping -c 1 -W 1 192.168.43.103 2>/dev/null | head -2; echo '== END_WHY_B =='; true",
+  "cmd": "echo '== WHY_B =='; echo '-- adb --'; adb devices 2>/dev/null | head -3; echo '-- MI9 服务 --'; for p in 18912 18913 1883 8022 8083; do printf '%s=' $p; python3 -c \"import socket,sys;s=socket.socket();s.settimeout(1);print(s.connect_ex(('127.0.0.1',int(sys.argv[1]))));s.close()\" $p 2>/dev/null; done; echo '-- 4.py --'; ps -A 2>/dev/null | grep -E '4.py|voice_srv|asrd' | head -5; echo '-- LX04 网络 --'; ping -c 1 -W 1 192.168.43.103 2>/dev/null | head -2; echo '== END_WHY_B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:51:05Z",
+  "request_id": "9f429cb5-c435-4239-88e7-78add472f502"
+}
