@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z4 =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 前台/top --'; $A 'dumpsys activity activities 2>/dev/null | grep -iE \"mResumed|topResumed|mFocusedApp\" | head -5' 2>/dev/null; echo '-- capsule 服务 --'; $A 'dumpsys activity services com.lx04.capsule 2>/dev/null | grep -iE \"ServiceRecord|app=\" | head -8' 2>/dev/null; echo '-- LX04 监听 --'; $A 'ss -ltn 2>/dev/null' 2>/dev/null | head -14; echo '-- broker 订阅全文 --'; tr '\\0' ' ' < /proc/8576/cmdline 2>/dev/null; echo; echo '-- broker 启动线索 --'; ls -l ~/mosquitto/data/mosquitto.db 2>/dev/null; tail -4 ~/capsule/LX04/mqtt_keep.log 2>/dev/null; echo '== END_CP_Z4 =='; true",
+  "cmd": "echo '== CP_Z4 =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 前台/top --'; $A 'dumpsys activity activities 2>/dev/null | grep -iE \"mResumed|topResumed|mFocusedApp\" | head -5' 2>/dev/null; echo '-- capsule 服务 --'; $A 'dumpsys activity services com.lx04.capsule 2>/dev/null | grep -iE \"ServiceRecord|app=\" | head -8' 2>/dev/null; echo '-- LX04 监听 --'; $A 'ss -ltn 2>/dev/null' 2>/dev/null | head -14; echo '-- broker 订阅全文 --'; tr '\\0' ' ' < /proc/8576/cmdline 2>/dev/null; echo; echo '-- broker 启动线索 --'; ls -l ~/mosquitto/data/mosquitto.db 2>/dev/null; tail -4 ~/capsule/LX04/mqtt_keep.log 2>/dev/null; echo '== END_CP_Z4 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:53:18Z",
+  "request_id": "ccb223ac-c5fb-47aa-b690-d2e8881fb81b"
+}
