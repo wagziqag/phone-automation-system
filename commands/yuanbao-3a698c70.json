@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_E =='; A='adb -s 192.168.43.103:5555 shell'; P=/data/user/0/com.xiaomi.micolauncher/shared_prefs/com.xiaomi.micolauncher_preferences.xml; echo '-- mic_mute 现值 --'; $A \"grep -i 'mic_mute' $P 2>/dev/null; ls -l $P 2>/dev/null\" 2>/dev/null; echo '-- audioserver 进程/崩溃日志 --'; $A 'ps -A 2>/dev/null | grep -i audioserver | head -3' 2>/dev/null; $A 'logcat -d -t 300 2>/dev/null | grep -i -E \"audioserver|AudioServerDied|audio_hw\" | tail -10' 2>/dev/null | head -10; echo '-- 18913 health 全量 --'; curl -s -m 2 http://127.0.0.1:18913/health 2>/dev/null | head -c 400; echo; echo '-- pcm 目录 --'; $A 'ls -lt /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -8' 2>/dev/null; echo '-- 录音工具 --'; $A 'which tinycap 2>/dev/null; which arec 2>/dev/null' 2>/dev/null; echo '== END_SP_FIX_E =='; true",
+  "cmd": "echo '== SP_FIX_E =='; A='adb -s 192.168.43.103:5555 shell'; P=/data/user/0/com.xiaomi.micolauncher/shared_prefs/com.xiaomi.micolauncher_preferences.xml; echo '-- mic_mute 现值 --'; $A \"grep -i 'mic_mute' $P 2>/dev/null; ls -l $P 2>/dev/null\" 2>/dev/null; echo '-- audioserver 进程/崩溃日志 --'; $A 'ps -A 2>/dev/null | grep -i audioserver | head -3' 2>/dev/null; $A 'logcat -d -t 300 2>/dev/null | grep -i -E \"audioserver|AudioServerDied|audio_hw\" | tail -10' 2>/dev/null | head -10; echo '-- 18913 health 全量 --'; curl -s -m 2 http://127.0.0.1:18913/health 2>/dev/null | head -c 400; echo; echo '-- pcm 目录 --'; $A 'ls -lt /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -8' 2>/dev/null; echo '-- 录音工具 --'; $A 'which tinycap 2>/dev/null; which arec 2>/dev/null' 2>/dev/null; echo '== END_SP_FIX_E =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:07:19Z",
+  "request_id": "3a698c70-ebe7-4e52-875e-9fa60eac3ccb"
+}
