@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== UF_S =='; echo '-- webview 硬依赖 --'; grep -rn -i 'webview\\|chrome 61\\|TYPE_ACCESSIBILITY_OVERLAY' ~/capsule/skills/live2d-pseudo3d.md ~/capsule/skills/desktop-interact.md 2>/dev/null | head -12; echo '-- 本地 http 候选 --'; for x in 127.0.0.1:8765 127.0.0.1:8080 127.0.0.1:8088 127.0.0.1:9000 127.0.0.1:19956 127.0.0.1:19999; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '== END_UF_S =='; true",
+  "cmd": "echo '== UF_S =='; echo '-- webview 硬依赖 --'; grep -rn -i 'webview\\|chrome 61\\|TYPE_ACCESSIBILITY_OVERLAY' ~/capsule/skills/live2d-pseudo3d.md ~/capsule/skills/desktop-interact.md 2>/dev/null | head -12; echo '-- 本地 http 候选 --'; for x in 127.0.0.1:8765 127.0.0.1:8080 127.0.0.1:8088 127.0.0.1:9000 127.0.0.1:19956 127.0.0.1:19999; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '== END_UF_S =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:01:16Z",
+  "request_id": "99547e9c-c0ed-493e-bc5a-6e526f313bde"
+}
