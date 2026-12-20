@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-20T06:29:24Z",
+  "ts": "2026-12-20T06:30:33Z",
   "target_id": "c5136a90-8867-459e-8f5d-e08dabd43317",
   "cmd_queue": {
     "type": "dict",
@@ -12,7 +12,9 @@
     "count": 1,
     "last": [
       {
+        "cmd_id": "15e3b6709fc7",
         "command": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data/com.lx04.capsule/files/desk.log; am force-stop com.lx04.cap",
+        "_ts": "1797748152",
         "_keys": [
           "cmd_id",
           "command",
@@ -34,6 +36,15 @@
     "count": 10,
     "last": [
       {
+        "cmd_id": "6c2eb7510935",
+        "rc": "0",
+        "stdout": "relay-ok\n",
+        "stderr": "",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "6c2eb7510935",
+        "cmd_head": "echo relay-ok",
+        "timestamp": "2026-12-20T06:27:26Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -51,6 +62,15 @@
         ]
       },
       {
+        "cmd_id": "16ac5fcc859d",
+        "rc": "0",
+        "stdout": "1\n1594:    if (name === sim.scene) s += 12;\n1595:    if (name === sim.scene) s += 12;\n1596:    if (name === sim.scene) s",
+        "stderr": "",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "16ac5fcc859d",
+        "cmd_head": "cd $HOME; sed -i 's/sleep: 6.5,/sleep: 1.2,/' desktop_v3.htm",
+        "timestamp": "2026-12-20T06:27:30Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -68,6 +88,15 @@
         ]
       },
       {
+        "cmd_id": "0b5f50477e1a",
+        "rc": "0",
+        "stdout": "1591-  function scoreScene(name) {\n1592-    var seg = SCHED[schedAt(sim.hour)] || SCHED[0];\n1593-    var s = 0, gap = 0.",
+        "stderr": "",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "0b5f50477e1a",
+        "cmd_head": "cd $HOME; grep -n -B3 'sim.scene) s += 12' desktop_v3.html |",
+        "timestamp": "2026-12-20T06:27:41Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -85,6 +114,15 @@
         ]
       },
       {
+        "cmd_id": "cb2802009802",
+        "rc": "0",
+        "stdout": "121845 25d01bbe915f282c238d85c6f5f638d8 n= 1\n  function scoreScene(name) {\n    var seg = SCHED[schedAt(sim.hour)] || SCH",
+        "stderr": "",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "cb2802009802",
+        "cmd_head": "cd $HOME; echo 'H4sIAHR1J2sC/32Q22qEMBCG732KwZskXTcoZaFQ8iTN",
+        "timestamp": "2026-12-20T06:28:10Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -102,6 +140,15 @@
         ]
       },
       {
+        "cmd_id": "ce6c427bd9c6",
+        "rc": "0",
+        "stdout": "1\n121771\nst:begin days=5 sp=1 h0=8.57 d0=0\nst:d1 H59.5-91.8 E57.5-81.6 B2.2-33.2 S0.0-35.9 tr=23 sc=10 h=0.05..23.96 lo=",
+        "stderr": "desktop_v3.html: 1 file pushed, 0 skipped. 218.7 MB/s (121771 bytes in 0.001s)\n",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "ce6c427bd9c6",
+        "cmd_head": "cd $HOME; sed -i '/if (name === sim.scene) s += 12;/d' deskt",
+        "timestamp": "2026-12-20T06:30:05Z",
         "_keys": [
           "cmd_id",
           "method",
