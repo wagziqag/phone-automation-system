@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:20:50Z",
+  "schema_version": "2",
+  "cmd_id": "f9daf9034f7c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "f9daf9034f7c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_A ==\n-- http ports --\n127.0.0.1:1883=000\n127.0.0.1:19998=200\n127.0.0.1:8022=000\n127.0.0.1:18099=000\n127.0.0.1:19999=200\n127.0.0.1:19956=200\n127.0.0.1:18912=404\n127.0.0.1:18913=404\n-- tcp listen hex --\n-- proc --\n2289|python3 -u voice_srv.py\n9616|node packages/standalone/cli.mjs --port 18900 --lan --lan-port 18902\n-- arp --\n== END_LXSPEC_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:20:42Z",
+    "elapsed_ms": 1785,
+    "via": "relay",
+    "attempt_id": "f9daf9034f7c",
+    "fence_seen": 22615,
+    "cmd_sha256": "cfa54a4cc2c09365",
+    "cmd_len": 709,
+    "cmd_head": "echo '== LXSPEC_A =='; echo '-- http ports --'; for x in 127"
+  }
+}
