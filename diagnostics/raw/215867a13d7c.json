@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:30:21Z",
+  "schema_version": "2",
+  "cmd_id": "215867a13d7c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "215867a13d7c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_ACTION ==\n-- im.sh broker --\n10:apt-get install -y -o Dpkg::Options::=--force-confold mosquitto 2>&1 | tail -20\n12:ls -l $PREFIX/bin/mosquitto $PREFIX/sbin/mosquitto 2>&1\n-- mqtt.out --\n1796180134: Info: running mosquitto as user: u0_a44.\n-- clean skills bak --\n-- skills after --\ncapsule-voice-loop.md\ndesktop-interact.md\nevolve.md\nlive2d-pseudo3d.md\nmodel-gateway.md\n-- archived --\nmodel-gateway.md.bak2_1220175447\nmodel-gateway.md.bak_1220175219\n== END_LXSPEC_ACTION ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:30:16Z",
+    "elapsed_ms": 72,
+    "via": "relay",
+    "attempt_id": "215867a13d7c",
+    "fence_seen": 22683,
+    "cmd_sha256": "73ac9e442ca57493",
+    "cmd_len": 477,
+    "cmd_head": "echo '== LXSPEC_ACTION =='; echo '-- im.sh broker --'; grep "
+  }
+}
