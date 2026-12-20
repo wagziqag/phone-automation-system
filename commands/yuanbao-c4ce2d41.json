@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_C1 =='; A='adb -s 192.168.43.103:5555 shell'; P=/data/user/0/com.xiaomi.micolauncher/shared_prefs; for f in com.xiaomi.micolauncher_preferences.xml options.for.com.xiaomi.micolauncher.xml; do echo \"[$f]\"; $A \"grep -i -E 'mic|mute' $P/$f 2>/dev/null | head -10\" 2>/dev/null; done; echo '-- 前台 --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -1' 2>/dev/null; echo '== END_SP_FIX_C1 =='; true",
+  "cmd": "echo '== SP_FIX_C1 =='; A='adb -s 192.168.43.103:5555 shell'; P=/data/user/0/com.xiaomi.micolauncher/shared_prefs; for f in com.xiaomi.micolauncher_preferences.xml options.for.com.xiaomi.micolauncher.xml; do echo \"[$f]\"; $A \"grep -i -E 'mic|mute' $P/$f 2>/dev/null | head -10\" 2>/dev/null; done; echo '-- 前台 --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -1' 2>/dev/null; echo '== END_SP_FIX_C1 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:59:17Z",
+  "request_id": "c4ce2d41-6fc8-47c4-8c20-54c904014824"
+}
