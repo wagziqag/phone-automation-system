@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:22:50Z",
+  "schema_version": "2",
+  "cmd_id": "0842b18b8175",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "0842b18b8175",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_D ==\n-- 19998 --\n{\"ok\":false,\"locked\":true,\"service\":\"ZeroTermux External AI Debug API\",\"port\":19998,\"version\":6,\"auth\":{\"required\":true,\"match_code\":{\"format\":\"7-digit number\",\"query_param\":\"code\",\"header\":\"X-Zt-Ai-D\n-- 19999 --\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>ZT电脑工作站</title>\n  <link rel=\"stylesheet\"\n-- 19956 --\n<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><title> ZeroTermux File Browser</title><link rel=\"stylesheet\" href=\"/data/data/com.termux/files/css1.css\"  type=\"text/css\n-- outbox --\ntotal 392\ndrwx------. 3 u0_a264 u0_a264  4096 Dec 11 13:50 .\ndrwx------. 4 u0_a264 u0_a264  4096 Dec 10 11:53 ..\n-rw-------. 1 u0_a264 u0_a264  4500 Dec 10 15:10 20261210-151033-b5507a0e.log\n-rw-------. 1 u0_a264 u0_a264  4500 Dec 10 15:10 20261210-151038-be204b12.log\n-rw-------. 1 u0_a264 u0_a264  7862 Dec 10 15:15 20261210-151501-0e7262f4.log\n-rw-------. 1 u0_a264 u0_a264  5045 Dec 11 05:47 20261211-054742-5e45549c.log\n-rw-------. 1 u0_a264 u0_a264  4644 Dec 11 07:28 20261211-072814-c60d04d5.log\n-rw-------. 1 u0_a264 u0_a264  4040 Dec 11 07:28 20261211-072827-94b20ae3.log\n-rw-------. 1 u0_a264 u0_a264  5881 Dec 11 11:35 20261211-113503-3d57f136.log\n-rw-------. 1 u0_a264 u0_a264 10194 Dec 11 11:42 20261211-114215-e19862e2.log\n-rw-------. 1 u0_a264 u0_a264  5098 Dec 11 11:42 20261211-114256-315a6c29.log\n-rw-------. 1 u0_a264 u0_a264  4852 Dec 11 11:43 20261211-114321-0718f914.log\n-rw-------. 1 u0_a264 u0_a264  4852 Dec 11 11:43 20261211-114333-0718f914.log\n-- mqtt_wake tail --\n-- turn counters --\n74\n0\n== END_LXSPEC_D ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:22:41Z",
+    "elapsed_ms": 177,
+    "via": "relay",
+    "attempt_id": "0842b18b8175",
+    "fence_seen": 22626,
+    "cmd_sha256": "8898d8c27d9a8939",
+    "cmd_len": 561,
+    "cmd_head": "echo '== LXSPEC_D =='; echo '-- 19998 --'; curl -s -m 2 http"
+  }
+}
