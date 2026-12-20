@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== STEP2_REPAIR =='; echo '-- target --'; tr '\\0' ' ' < /proc/11116/cmdline 2>/dev/null | cut -c1-120; echo; echo '-- TERM 11116 --'; kill -TERM 11116 2>/dev/null; sleep 3; if [ -d /proc/11116 ]; then echo 'still alive, KILL'; kill -KILL 11116 2>/dev/null; sleep 1; else echo 'TERM ok'; fi; echo '-- port after kill --'; curl -s -m 2 -o /dev/null -w 'health=%{http_code}\\n' http://127.0.0.1:18912/health; cd ~/lx04voice || exit 1; nohup python3 -u voice_srv.py >> voice_srv.log 2>&1 < /dev/null & np=$!; echo \"new_pid=$np\"; echo \"$np\" > vs.pid; sleep 6; echo '-- after restart --'; curl -s -m 3 -o /dev/null -w 'health=%{http_code}\\n' http://127.0.0.1:18912/health; echo '-- vsrv pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-90); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|$c\";; esac; done; echo '-- log tail --'; tail -5 voice_srv.log 2>/dev/null; echo '== END_STEP2 =='; true",
+  "cmd": "echo '== STEP2_REPAIR =='; echo '-- target --'; tr '\\0' ' ' < /proc/11116/cmdline 2>/dev/null | cut -c1-120; echo; echo '-- TERM 11116 --'; kill -TERM 11116 2>/dev/null; sleep 3; if [ -d /proc/11116 ]; then echo 'still alive, KILL'; kill -KILL 11116 2>/dev/null; sleep 1; else echo 'TERM ok'; fi; echo '-- port after kill --'; curl -s -m 2 -o /dev/null -w 'health=%{http_code}\\n' http://127.0.0.1:18912/health; cd ~/lx04voice || exit 1; nohup python3 -u voice_srv.py >> voice_srv.log 2>&1 < /dev/null & np=$!; echo \"new_pid=$np\"; echo \"$np\" > vs.pid; sleep 6; echo '-- after restart --'; curl -s -m 3 -o /dev/null -w 'health=%{http_code}\\n' http://127.0.0.1:18912/health; echo '-- vsrv pid --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-90); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|$c\";; esac; done; echo '-- log tail --'; tail -5 voice_srv.log 2>/dev/null; echo '== END_STEP2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:50:02Z",
+  "request_id": "68dfde5f-b309-4848-a1a6-31019e2534a3"
+}
