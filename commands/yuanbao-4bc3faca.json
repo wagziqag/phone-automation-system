@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_D =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- audio_flinger mic 参数 --'; $A 'dumpsys media.audio_flinger 2>/dev/null | grep -i -m10 \"mic\\|mute\\|input\"' 2>/dev/null | head -10; echo '-- logcat 近期 mic/mute --'; $A 'logcat -d -t 400 2>/dev/null | grep -i -E \"mic.*mute|mute.*mic|mic_mute|disable_mic\" | tail -12' 2>/dev/null | head -12; echo '-- uiautomator dump 是否成功 --'; $A 'timeout 10 uiautomator dump /sdcard/mic_ui.xml 2>&1 | head -2; wc -c /sdcard/mic_ui.xml 2>/dev/null' 2>/dev/null; echo '-- 控件树中 button/开关节点 --'; $A 'grep -o -i \"text=\\\"[^\\\"]*\\\"[^>]*bounds=\\\"[^\\\"]*\\\"\" /sdcard/mic_ui.xml 2>/dev/null | head -14' 2>/dev/null; echo '== END_SP_FIX_D =='; true",
+  "cmd": "echo '== SP_FIX_D =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- audio_flinger mic 参数 --'; $A 'dumpsys media.audio_flinger 2>/dev/null | grep -i -m10 \"mic\\|mute\\|input\"' 2>/dev/null | head -10; echo '-- logcat 近期 mic/mute --'; $A 'logcat -d -t 400 2>/dev/null | grep -i -E \"mic.*mute|mute.*mic|mic_mute|disable_mic\" | tail -12' 2>/dev/null | head -12; echo '-- uiautomator dump 是否成功 --'; $A 'timeout 10 uiautomator dump /sdcard/mic_ui.xml 2>&1 | head -2; wc -c /sdcard/mic_ui.xml 2>/dev/null' 2>/dev/null; echo '-- 控件树中 button/开关节点 --'; $A 'grep -o -i \"text=\\\"[^\\\"]*\\\"[^>]*bounds=\\\"[^\\\"]*\\\"\" /sdcard/mic_ui.xml 2>/dev/null | head -14' 2>/dev/null; echo '== END_SP_FIX_D =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:01:44Z",
+  "request_id": "4bc3faca-e778-412b-9e46-0abc87201de0"
+}
