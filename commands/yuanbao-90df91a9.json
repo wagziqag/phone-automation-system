@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z2 =='; C=~/capsule; echo '-- 8模块关键词命中文件数 --'; for k in VOICE_COMMUNICATION VOICE_RECOGNITION clearTextureCache 'Assets.unload' webglcontextlost switch_result req_id cfg_hash outbox WebViewHostActivity fennec GeckoView acorn lxp setPaused fpsCap dpr; do n=$(grep -rl -i -- \"$k\" $C $C/skills ~/lx04voice 2>/dev/null | wc -l); echo \"$k=$n\"; done; echo '-- Manifest activities --'; grep -o 'android:name=\"[^\"]*\"' $C/AndroidManifest.xml 2>/dev/null | head -18; echo '-- build 脚本里 fennec/webview/gecko --'; grep -n -i 'fennec\\|webview\\|gecko\\|geckoview' $C/build*.sh 2>/dev/null | head -12; echo '-- capsule 顶层规模 --'; ls -1 $C | wc -l; du -sh $C 2>/dev/null; echo '== END_CP_Z2 =='; true",
+  "cmd": "echo '== CP_Z2 =='; C=~/capsule; echo '-- 8模块关键词命中文件数 --'; for k in VOICE_COMMUNICATION VOICE_RECOGNITION clearTextureCache 'Assets.unload' webglcontextlost switch_result req_id cfg_hash outbox WebViewHostActivity fennec GeckoView acorn lxp setPaused fpsCap dpr; do n=$(grep -rl -i -- \"$k\" $C $C/skills ~/lx04voice 2>/dev/null | wc -l); echo \"$k=$n\"; done; echo '-- Manifest activities --'; grep -o 'android:name=\"[^\"]*\"' $C/AndroidManifest.xml 2>/dev/null | head -18; echo '-- build 脚本里 fennec/webview/gecko --'; grep -n -i 'fennec\\|webview\\|gecko\\|geckoview' $C/build*.sh 2>/dev/null | head -12; echo '-- capsule 顶层规模 --'; ls -1 $C | wc -l; du -sh $C 2>/dev/null; echo '== END_CP_Z2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:46:31Z",
+  "request_id": "90df91a9-93bb-4f22-872f-10c92e313e85"
+}
