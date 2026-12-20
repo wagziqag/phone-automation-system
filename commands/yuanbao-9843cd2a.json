@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== UF_Q2S =='; echo '-- 关键页 --'; for n in lx04_miku_world.html desktop.html offline.html capsule_detect.js; do printf '%s: ' \"$n\"; find ~ -maxdepth 5 -name \"$n\" 2>/dev/null | head -3 | tr '\\n' ' '; echo; done; echo '-- lxp --'; find ~ -maxdepth 5 -iname '*.lxp' 2>/dev/null | head -8; echo '== END_UF_Q2 =='; true",
+  "cmd": "echo '== UF_Q2S =='; echo '-- 关键页 --'; for n in lx04_miku_world.html desktop.html offline.html capsule_detect.js; do printf '%s: ' \"$n\"; find ~ -maxdepth 5 -name \"$n\" 2>/dev/null | head -3 | tr '\\n' ' '; echo; done; echo '-- lxp --'; find ~ -maxdepth 5 -iname '*.lxp' 2>/dev/null | head -8; echo '== END_UF_Q2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:09:37Z",
+  "request_id": "9843cd2a-9803-4812-a73c-7e84b2fe4b0d"
+}
