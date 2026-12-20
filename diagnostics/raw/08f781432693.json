@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:35:55Z",
+  "schema_version": "2",
+  "cmd_id": "08f781432693",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "08f781432693",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_A ==\n-- 精灵资产计数 --\nharu=7 koharu=4 bak=0\nl2d_js=5\n-- avatar.html 精灵/角色引用 --\n48:<script src=\"./pixi.min.js\"></script>\n49:<script src=\"./live2d.min.js\"></script>\n50:<script src=\"./live2dcubismcore.min.js\"></script>\n83:  var MODELS=[];              /* 模型清单：[{label,url}] 由宿主注入或 models.json 载入 */\n94:  if(!window.PIXI||!PIXI.live2d){ hud.textContent='pixi/live2d missing'; log('INIT_FAIL','pixi or live2d missing'); return; }\n96:  app=new PIXI.Application({view:canvas,width:window.innerWidth,height:window.innerHeight,\n99:  log('INIT','w='+app.renderer.width+' h='+app.renderer.height+' pixi='+PIXI.VERSION+' lib='+((PIXI.live2d.VERSION)||'?'));\n241:    try{ if(!model) return; app.stage.removeChild(model); model.destroy({children:true,texture:true,baseTexture:true}); }catch(e){ log('DESTROY_ERR',String(e)); }\n255:      PIXI.live2d.Live2DModel.from(url,{autoInteract:false,autoUpdate:true,idleMotionGroup:'idle'})\n257:          if(seq!==LOAD_SEQ){ log(\"STALE_LOAD\",url,\"seq=\"+seq+\"/\"+LOAD_SEQ); try{ m.destroy({children:true,texture:true,baseTexture:true}); }catch(_s){} res(null); return; }\n261:          /* __DUPGUARD__ stage 内只允许一个 Live2D 模型 */\n262:          try{ var _dup=0; app.stage.children.slice().forEach(function(c){ if(c!==model){ _dup++; try{ app.stage.removeChild(c); c.destroy({children:true,texture:true,baseTexture:true}); }catch(_e2){} } }); log('AV MODEL n='+app.stage.children.length+' removed='+_dup); }catch(_e1){ log('AV MODEL_ERR '+_e1); }\n604:    setTier:function(t){ if(TIERS[t]){ tier=t; applyTier(); } return tier; },\n605:    tier:function(t){ return this.setTier(t); },\n615:      if(tierMap[st]) this.setTier(tierMap[st]);\n894:  log('API_READY','load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats');\n904:        // 1) Cubism4 haru\n906:        try{ await load('haru/haru_greeter_t03.model3.json'); log('SELFTEST_C4_LOAD=ok','ms='+Math.round(now()-t0)); }\n-- kiosk.html 是否引用精灵 --\navatar=0\nharu=0\nkoharu=0\nsprite=0\npixi=0\nlive2d=0\nsetTier=0\nmotion=0\ntexture=0\n== END_SP_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:35:49Z",
+    "elapsed_ms": 130,
+    "via": "relay",
+    "attempt_id": "08f781432693",
+    "fence_seen": 23274,
+    "cmd_sha256": "92e84e12b14bff28",
+    "cmd_len": 696,
+    "cmd_head": "echo '== SP_A =='; A=~/capsule/assets; echo '-- 精灵资产计数 --'; "
+  }
+}
