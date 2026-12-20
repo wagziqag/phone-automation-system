@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== UF_VS =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- lx04 8080 --'; $A 'ss -ltn 2>/dev/null | grep 8080' 2>/dev/null; echo '-- device files --'; $A 'ls -1 /sdcard/Android/data/com.lx04.capsule/files 2>/dev/null' 2>/dev/null | head -18; echo '-- 18917 health --'; $A 'echo -e \"GET /health HTTP/1.0\\r\\n\\r\\n\" | toybox nc 127.0.0.1 18917 2>/dev/null | head -6' 2>/dev/null; echo '== END_UF_V =='; true",
+  "cmd": "echo '== UF_VS =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- lx04 8080 --'; $A 'ss -ltn 2>/dev/null | grep 8080' 2>/dev/null; echo '-- device files --'; $A 'ls -1 /sdcard/Android/data/com.lx04.capsule/files 2>/dev/null' 2>/dev/null | head -18; echo '-- 18917 health --'; $A 'echo -e \"GET /health HTTP/1.0\\r\\n\\r\\n\" | toybox nc 127.0.0.1 18917 2>/dev/null | head -6' 2>/dev/null; echo '== END_UF_V =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:13:34Z",
+  "request_id": "00ed36c1-0d51-485b-b45a-9c702b21dec7"
+}
