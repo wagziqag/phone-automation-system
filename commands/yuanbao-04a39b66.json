@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== STEP34 =='; echo '-- warm (显式) --'; curl -s -m 25 -o /dev/null -w 'warm=%{http_code}\\n' http://127.0.0.1:18912/warm; echo '-- health body --'; curl -s -m 5 http://127.0.0.1:18912/health | head -c 350; echo; echo '-- say --'; curl -s -m 10 -o /dev/null -w 'say=%{http_code}\\n' 'http://127.0.0.1:18912/say?text=relay-ok'; echo '-- turn last --'; curl -s -m 3 http://127.0.0.1:18913/last | head -c 200; echo; echo '-- skill before --'; grep -n '18901\\|18902\\|lan-port' ~/capsule/skills/model-gateway.md; echo '== END_STEP34_PRE =='; true",
+  "cmd": "echo '== STEP34 =='; echo '-- warm (显式) --'; curl -s -m 25 -o /dev/null -w 'warm=%{http_code}\\n' http://127.0.0.1:18912/warm; echo '-- health body --'; curl -s -m 5 http://127.0.0.1:18912/health | head -c 350; echo; echo '-- say --'; curl -s -m 10 -o /dev/null -w 'say=%{http_code}\\n' 'http://127.0.0.1:18912/say?text=relay-ok'; echo '-- turn last --'; curl -s -m 3 http://127.0.0.1:18913/last | head -c 200; echo; echo '-- skill before --'; grep -n '18901\\|18902\\|lan-port' ~/capsule/skills/model-gateway.md; echo '== END_STEP34_PRE =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:51:09Z",
+  "request_id": "04a39b66-ec9b-41d1-a9a2-e61ff34d3d5e"
+}
