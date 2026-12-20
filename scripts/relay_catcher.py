@@ -76,15 +76,20 @@ def items_of(obj):
     return []
 
 
+_LAST_RAW = None
+
+
 def look():
-    """一次采样：返回归一化收据或 None。"""
+    """一次采样：返回归一化收据或 None；命中时把原始条目留在 _LAST_RAW。"""
     its = items_of(gitee_get())
     hit = [x for x in its if isinstance(x, dict) and
            (x.get("cmd_id") == TARGET or x.get("id") == TARGET
             or x.get("attempt_id") == TARGET)]
     if not hit:
         return None, len(its)
+    global _LAST_RAW
     raw = hit[-1]
+    _LAST_RAW = raw
     rec = normalize_receipt(raw)          # 4.py 方言 rc/stdout → 元宝侧
     rec["source"] = "gitee:result_queue.json (caught live) → github:receipts"
     # 4.py 原版回执无 schema_version，normalize 默认给 "1"；
@@ -150,7 +155,7 @@ def emit_outputs(caught, rec=None, samples=0, elapsed=0):
                         f"- 采样 {samples} 次 / {WAIT}s → 交 `await-result` job 兜底\n")
 
 
-def write_diag(samples, elapsed, caught, rec, first_seen, last_count):
+def write_diag(samples, elapsed, caught, rec, first_seen, last_count, raw_written=False):
     """落一份只读诊断，便于以后调窗口，不触发 push 回环。"""
     d = {
         "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
@@ -162,6 +167,7 @@ def write_diag(samples, elapsed, caught, rec, first_seen, last_count):
         "hit_at_sample": first_seen,
         "status": rec.get("status") if rec else None,
         "reason": rec.get("reason") if rec else "catch_window_elapsed",
+        "raw_written": raw_written,
     }
     gh_put("diagnostics/catcher.json", d)
 
@@ -199,9 +205,22 @@ def main():
                 f"rc={rec.get('exit_code')} 用时 {elapsed:.0f}s")
             ok1 = gh_put(f"receipts/{TARGET}.json", rec)
             ok2 = gh_put("receipts/latest.json", rec)
-            log(f"固化到 GitHub: 单文件={ok1} latest={ok2}")
+            # 缺口修复：normalize 只保留 10 个字段，MI9 原始 13+ 字段
+            # (elapsed_ms / fence_seen / cmd_sha256 / cmd_head / via / method)
+            # 过去全部丢失，排障只能靠猜。这里原样固化，不触发 push 回环。
+            ok_raw = False
+            if _LAST_RAW is not None:
+                ok_raw = gh_put(f"diagnostics/raw/{TARGET}.json", {
+                    "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                    "schema_version": SCHEMA_VERSION,
+                    "cmd_id": TARGET,
+                    "source": "gitee:result_queue.json (raw, unnormalized)",
+                    "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+                    "fields": _LAST_RAW,
+                })
+            log(f"固化到 GitHub: 单文件={ok1} latest={ok2} raw={ok_raw}")
             emit_outputs(True, rec, samples, elapsed)
-            write_diag(samples, elapsed, True, rec, first_seen, n)
+            write_diag(samples, elapsed, True, rec, first_seen, n, ok_raw)
             return 0
         if samples % 15 == 0:
             log(f"已采样 {samples} 次 / {time.time()-t0:.0f}s，云端回执 {n} 条")

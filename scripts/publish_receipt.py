@@ -10,7 +10,7 @@ v2 补全：
 
 env: GITHUB_TOKEN(github.token), GITHUB_REPOSITORY, RELAY_ID,
      RESULT_EXIT_CODE, RESULT_OUTPUT_B64, RESULT_STATUS, RESULT_REASON,
-     RESULT_SCHEMA_VERSION
+     RESULT_SCHEMA_VERSION, RESULT_COMMAND
 退出码: 0 = 成功或跳过（绝不因缺回执判 fail）
 """
 import os, sys, json, base64, time, urllib.request, urllib.error
@@ -68,6 +68,7 @@ def main():
         STATUS_OK if (b64 or rc != "") else STATUS_TIMEOUT)
     if st not in TERMINAL_STATUSES: st = STATUS_TIMEOUT
     reason = os.environ.get("RESULT_REASON", "")
+    command = os.environ.get("RESULT_COMMAND", "")
     if st == STATUS_TIMEOUT and not reason:
         reason = "receipt_missing_or_trimmed"
     out = ""
@@ -92,6 +93,17 @@ def main():
     if st == STATUS_TIMEOUT:
         dead = dict(rec)
         dead["dead_lettered_at"] = rec["received_at"]
+        # 缺口修复：死信过去没有命令原文，无法重投，只能人工猜
+        dead["command"] = command
+        dead["retry"] = ("python3 scripts/dlq_retry.py --id " + rid + " --confirm"
+                         if command else "命令原文缺失（旧死信），需人工补 command 后重投")
+        # 死信索引：dlq 列表不用遍历目录
+        put("dead_letter/index.json", {
+            "schema_version": "2",
+            "updated_at": rec["received_at"],
+            "last_id": rid,
+            "note": "死信索引；完整内容见 dead_letter/<id>.json",
+        })
         dead["hint"] = ("GitHub 侧 relay_catcher.py 已在投递瞬间高频捕获（4.py 未修改）；"
                         "仍超时则查 diagnostics/catcher.json、MI9 result_queue_local.json "
                         "与 diagnostics/gitee-snapshot.json，确认 4.py 是否在线、"

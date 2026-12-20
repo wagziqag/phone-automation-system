@@ -104,4 +104,5 @@ jobs:
           RESULT_STATUS: ${{ steps.await.outputs.status }}
           RESULT_REASON: ${{ steps.await.outputs.reason }}
           RESULT_SCHEMA_VERSION: ${{ steps.await.outputs.schema_version }}
+          RESULT_COMMAND: ${{ needs.relay.outputs.command }}
         run: python3 scripts/publish_receipt.py
