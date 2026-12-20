@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:36:40Z",
+  "schema_version": "2",
+  "cmd_id": "e9babc0f9bcb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "e9babc0f9bcb",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_B ==\n-- kiosk fetch/url 行 --\n97:var API = \"http://\" + location.hostname + \":8083\";\n106:  return fetch(API + path, opt).then(function (r) { return r.json(); }).catch(function (e) {\n117:setInterval(tick, 1000); tick();\n131:setInterval(status, 3000); status();\n151:  if (m.type === \"url\" && m.target) { location.href = m.target; return; }\n208:    setTimeout(function () { location.href = \"about:blank\"; }, 600);\n217:setInterval(loadModules, 20000);\n-- 关键页落点 --\ndesktop.html=capsule_detect.js=lx04_miku_world.html=-- Fennec 进程 --\nu0_a41       13982   348 1790412  91700 SyS_epoll_wait b5220268 S org.mozilla.fennec_fdroid\nu0_a41       14071   348 1769184  82200 SyS_epoll_wait b5220268 S org.mozilla.fennec_fdroid:sandboxed_tab_disable_art_image_6\nu0_a41       14298   348 1651828  43928 SyS_epoll_wait b5220268 S org.mozilla.fennec_fdroid:sandboxed_tab_disable_art_image_18\nu0_a41       14519   348 1489492  56588 SyS_epoll_wait b5220268 S org.mozilla.fennec_fdroid:gpu_disable_art_image_\n-- 前台 --\n    mResumedActivity: ActivityRecord{78eb19b u0 com.lx04.capsule/.FaceActivity t5640}\n-- 18990 响应头/标题 --\n        <title>Error response</title>\n        <h1>Error response</h1>\n== END_SP_B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:36:35Z",
+    "elapsed_ms": 1773,
+    "via": "relay",
+    "attempt_id": "e9babc0f9bcb",
+    "fence_seen": 23278,
+    "cmd_sha256": "22f907f01d8bdfdf",
+    "cmd_len": 736,
+    "cmd_head": "echo '== SP_B =='; K=~/capsule/assets/panel/kiosk.html; A='a"
+  }
+}
