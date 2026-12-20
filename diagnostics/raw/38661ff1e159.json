@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:27:55Z",
+  "schema_version": "2",
+  "cmd_id": "38661ff1e159",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "38661ff1e159",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_F2 ==\nloop1883= 111\nlan1883= 111\n-- mosquitto --\n/data/data/com.termux/files/usr/bin/mosquitto\n-- keep.log --\n2026-12-08 19:34:32 MQTT boot entry\n2026-12-10 15:19:50 MQTT boot entry\n== END_LXSPEC_F2 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:27:45Z",
+    "elapsed_ms": 199,
+    "via": "relay",
+    "attempt_id": "38661ff1e159",
+    "fence_seen": 22664,
+    "cmd_sha256": "0366f02e17fc2e87",
+    "cmd_len": 454,
+    "cmd_head": "echo '== LXSPEC_F2 =='; python3 -c 'import socket;s=socket.s"
+  }
+}
