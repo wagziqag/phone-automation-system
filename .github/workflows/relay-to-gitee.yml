@@ -31,6 +31,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Probe Gitee reachability (read-only)
+        id: probe
+        run: |
+          code=$(curl -sS -m 12 -o /dev/null -w '%{http_code}' \
+            https://gitee.com/api/v5/repos/wagziqag/phone-automation-system || echo 000)
+          echo "gitee_http=$code" >> "$GITHUB_OUTPUT"
+          echo "::notice title=gitee reachability::HTTP $code"
+          echo "runner → gitee.com HTTP $code (401/200=网络通, 000=出境被挡)"
+
       - name: Append command to Gitee queue
         id: append
         env:
