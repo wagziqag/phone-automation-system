@@ -33,12 +33,15 @@ jobs:
           python-version: '3.12'
       - name: Probe Gitee reachability (read-only)
         id: probe
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           code=$(curl -sS -m 12 -o /dev/null -w '%{http_code}' \
             https://gitee.com/api/v5/repos/wagziqag/phone-automation-system || echo 000)
           echo "gitee_http=$code" >> "$GITHUB_OUTPUT"
           echo "::notice title=gitee reachability::HTTP $code"
           echo "runner → gitee.com HTTP $code (401/200=网络通, 000=出境被挡)"
+          PROBE_HTTP="$code" python3 scripts/probe_runner.py
 
       - name: Append command to Gitee queue
         id: append
