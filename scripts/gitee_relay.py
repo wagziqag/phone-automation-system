@@ -143,6 +143,11 @@ def main():
                     f"- 回执查 `result_queue.json`，云端只留 10 条，"
                     f"被挤掉查本地 `result_queue_local.json`\n")
     print(f"::notice title=relay id::{c['id']}")
+    gout = os.environ.get("GITHUB_OUTPUT", "")
+    if gout:
+        with open(gout, "a", encoding="utf-8") as f:
+            f.write(f"id={c['id']}\n")
+            f.write(f"command={c['command']}\n")
     return 0
 
 

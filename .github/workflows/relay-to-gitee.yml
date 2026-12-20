@@ -19,12 +19,16 @@ on:
 jobs:
   relay:
     runs-on: ubuntu-latest
+    outputs:
+      id: ${{ steps.append.outputs.id }}
+      command: ${{ steps.append.outputs.command }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Append command to Gitee queue
+        id: append
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: ${{ secrets.GITEE_USER }}
@@ -33,3 +37,20 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           EVENT_PATH: ${{ github.event.path }}
         run: python3 scripts/gitee_relay.py
+
+  await-result:
+    needs: relay
+    if: needs.relay.outputs.id != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wait for MI9 receipt
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          RELAY_ID: ${{ needs.relay.outputs.id }}
+          RESULT_WAIT_SECONDS: '90'
+        run: python3 scripts/await_result.py
