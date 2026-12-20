@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FINAL_CHECK =='; echo '-- 6-port --'; for x in 127.0.0.1:18900 127.0.0.1:18912 127.0.0.1:18913 127.0.0.1:18902; do c=$(curl -s -m 2 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- 18912 health --'; curl -s -m 3 http://127.0.0.1:18912/health | head -c 260; echo; echo '-- vsrv alive --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-60); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|$c\";; esac; done; echo '-- turn.log tail --'; tail -3 ~/lx04voice/turn.log 2>/dev/null; echo '== END_FINAL_CHECK =='; true",
+  "cmd": "echo '== FINAL_CHECK =='; echo '-- 6-port --'; for x in 127.0.0.1:18900 127.0.0.1:18912 127.0.0.1:18913 127.0.0.1:18902; do c=$(curl -s -m 2 -o /dev/null -w '%{http_code}' \"http://$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- 18912 health --'; curl -s -m 3 http://127.0.0.1:18912/health | head -c 260; echo; echo '-- vsrv alive --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-60); case \"$c\" in *voice_srv.py*) echo \"${p##*/}|$c\";; esac; done; echo '-- turn.log tail --'; tail -3 ~/lx04voice/turn.log 2>/dev/null; echo '== END_FINAL_CHECK =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:55:08Z",
+  "request_id": "740d33db-d5a3-4577-bff2-423797e4e0a5"
+}
