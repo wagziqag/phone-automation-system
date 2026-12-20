@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T14:48:19Z",
+  "schema_version": "2",
+  "cmd_id": "e6bb17c60df6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "e6bb17c60df6",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CODE_A ==\nalready connected to 192.168.43.103:5555\n-- 19998 HEAD(只读) --\n19998_http=200\n-- 19998 根响应前 160 --\n{\"ok\":false,\"locked\":true,\"service\":\"ZeroTermux External AI Debug API\",\"port\":19998,\"version\":6,\"auth\":{\"required\":true,\"match_code\":{\"format\":\"7-digit number\",\n-- 8022 --\n8022_http=000\n-- hb.json --\n{\"ts\":1797778083,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":1306,\"floor\":594,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n-- MI9 --\n18912=111\n18913=111\n1883=111\n8083=111\n== END_CODE_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T14:48:05Z",
+    "elapsed_ms": 3491,
+    "via": "relay",
+    "attempt_id": "e6bb17c60df6",
+    "fence_seen": 23721,
+    "cmd_sha256": "6c15bb8c3e958d7c",
+    "cmd_len": 842,
+    "cmd_head": "echo '== CODE_A =='; adb connect 192.168.43.103:5555 2>/dev/"
+  }
+}
