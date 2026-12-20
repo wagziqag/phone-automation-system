@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== D3 =='; ls -l ~/voice_srv.py ~/lx04voice/voice_srv.py ~/lx04voice/vs*.sh 2>/dev/null | head -12; echo '-- vs12 --'; head -18 ~/lx04voice/vs12.log 2>/dev/null; echo '-- srvlog tail --'; tail -8 ~/lx04voice/voice_srv.log 2>/dev/null; echo '-- 18912 health --'; curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:18912/health; echo; echo '== END D3 =='; true",
+  "cmd": "echo '== D3 =='; ls -l ~/voice_srv.py ~/lx04voice/voice_srv.py ~/lx04voice/vs*.sh 2>/dev/null | head -12; echo '-- vs12 --'; head -18 ~/lx04voice/vs12.log 2>/dev/null; echo '-- srvlog tail --'; tail -8 ~/lx04voice/voice_srv.log 2>/dev/null; echo '-- 18912 health --'; curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:18912/health; echo; echo '== END D3 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:32:39Z",
+  "request_id": "0ee68411-dc93-4981-84b2-7485de1b2ae1"
+}
