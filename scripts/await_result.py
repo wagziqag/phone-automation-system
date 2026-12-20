@@ -69,14 +69,16 @@ def main():
         its = items_of(obj)
         if len(its) != seen:
             log(f"回执条数 {len(its)}"); seen = len(its)
-        hit = [x for x in its if isinstance(x, dict) and x.get("id") == TARGET]
+        # ★ 4.py 实测回执字段：cmd_id / rc / stdout / stderr（不是 id / exit_code / output）
+        hit = [x for x in its if isinstance(x, dict) and
+               (x.get("cmd_id") == TARGET or x.get("id") == TARGET or x.get("attempt_id") == TARGET)]
         if hit:
             r = hit[-1]
-            out = r.get("output", r.get("stdout", ""))
+            out = r.get("stdout", r.get("output", ""))
             if r.get("base64") or r.get("output_format") == "base64":
                 try: out = base64.b64decode(out).decode("utf-8", "replace")
                 except Exception: pass
-            rc = r.get("exit_code", r.get("returncode", ""))
+            rc = r.get("rc", r.get("exit_code", r.get("returncode", "")))
             text = (f"### ✅ MI9 回执\n- id: `{TARGET}`\n- exit_code: `{rc}`\n"
                     f"- output:\n```\n{str(out)[:4000]}\n```\n")
             write_out(text, rc, str(out), r.get("stderr", ""))

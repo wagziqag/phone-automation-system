@@ -94,10 +94,16 @@ def main():
         log("⏭ GITEE_TOKEN / GITEE_USER 未配置 → skip（exit 0，不写任何东西）")
         return 0
     spec = load_command()
+    # ★ 字段契约对齐 4.py v38 实际格式（Gitee 快照实测）：
+    #   队列顶层 {"queue":[...]}，条目 cmd_id(12位hex)/command/_ts
+    #   回执条目 cmd_id/rc/stdout/stderr
+    cid = uuid.uuid4().hex[:12]
     c = {
-        "id": str(uuid.uuid4()),
+        "cmd_id": cid,                       # 4.py 认这个
+        "id": cid,                           # await_result / workflow 用
         "command": spec.get("command") or spec.get("cmd"),
         "cmd": spec.get("cmd") or spec.get("command"),
+        "_ts": str(int(time.time())),        # 队列原有时间戳字段
         "cwd": spec.get("cwd") or DEFAULT_CWD,
         "env": spec.get("env") or {},
         "timeout": int(spec.get("timeout") or 30),
@@ -113,7 +119,7 @@ def main():
             obj, sha = get_queue()
             lst = find_list(obj)
             # 幂等：同 id 已存在就不重复追加
-            if any(isinstance(x, dict) and x.get("id") == c["id"] for x in lst):
+            if any(isinstance(x, dict) and (x.get("cmd_id") == c["cmd_id"] or x.get("id") == c["id"]) for x in lst):
                 log("id 已存在，跳过重复投递"); break
             lst.append(c)
             if isinstance(obj, dict): obj["updated"] = c["ts"]
