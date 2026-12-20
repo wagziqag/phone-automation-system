@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FSPEC_P =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- versions --'; $A 'dumpsys package org.mozilla.fennec_fdroid 2>/dev/null | grep -m1 versionName; dumpsys package com.android.webview 2>/dev/null | grep -m1 versionName; dumpsys package com.lx04.capsule 2>/dev/null | grep -m1 versionName' 2>/dev/null; echo '-- procs --'; $A 'ps -A 2>/dev/null | grep -iE \"fennec|capsule|webview|mico.mqtt\" | head -10' 2>/dev/null; echo '-- top --'; $A 'dumpsys activity activities 2>/dev/null | grep -m4 -i \"mResumed\\|topResumed\"' 2>/dev/null; echo '== END_FSPEC_P =='; true",
+  "cmd": "echo '== FSPEC_P =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- versions --'; $A 'dumpsys package org.mozilla.fennec_fdroid 2>/dev/null | grep -m1 versionName; dumpsys package com.android.webview 2>/dev/null | grep -m1 versionName; dumpsys package com.lx04.capsule 2>/dev/null | grep -m1 versionName' 2>/dev/null; echo '-- procs --'; $A 'ps -A 2>/dev/null | grep -iE \"fennec|capsule|webview|mico.mqtt\" | head -10' 2>/dev/null; echo '-- top --'; $A 'dumpsys activity activities 2>/dev/null | grep -m4 -i \"mResumed\\|topResumed\"' 2>/dev/null; echo '== END_FSPEC_P =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:55:08Z",
+  "request_id": "e052cee8-5696-47ea-8b4a-da6c650ff498"
+}
