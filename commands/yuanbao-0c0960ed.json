@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_C =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 8083 监听/连通 --'; $A 'ss -ltn 2>/dev/null | grep 8083' 2>/dev/null; echo \"MI9_8083=$(curl -s -m 1 -o /dev/null -w '%{http_code}' http://127.0.0.1:8083/ 2>/dev/null)\"; echo \"LX04_8083=$(curl -s -m 1 -o /dev/null -w '%{http_code}' http://192.168.43.103:8083/ 2>/dev/null)\"; echo '-- Manifest 里 Face/L2D 声明 --'; grep -o 'android:name=\"[^\"]*\"' ~/capsule/AndroidManifest.xml 2>/dev/null | grep -i -E 'face|l2d|activity' | head -12; echo '-- kiosk 模块/跳转关键行 --'; grep -n -i 'loadModules\\|modules\\|m.type\\|target\\|8083\\|tick\\|status' ~/capsule/assets/panel/kiosk.html 2>/dev/null | head -16; echo '== END_SP_C =='; true",
+  "cmd": "echo '== SP_C =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 8083 监听/连通 --'; $A 'ss -ltn 2>/dev/null | grep 8083' 2>/dev/null; echo \"MI9_8083=$(curl -s -m 1 -o /dev/null -w '%{http_code}' http://127.0.0.1:8083/ 2>/dev/null)\"; echo \"LX04_8083=$(curl -s -m 1 -o /dev/null -w '%{http_code}' http://192.168.43.103:8083/ 2>/dev/null)\"; echo '-- Manifest 里 Face/L2D 声明 --'; grep -o 'android:name=\"[^\"]*\"' ~/capsule/AndroidManifest.xml 2>/dev/null | grep -i -E 'face|l2d|activity' | head -12; echo '-- kiosk 模块/跳转关键行 --'; grep -n -i 'loadModules\\|modules\\|m.type\\|target\\|8083\\|tick\\|status' ~/capsule/assets/panel/kiosk.html 2>/dev/null | head -16; echo '== END_SP_C =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:37:07Z",
+  "request_id": "0c0960ed-44c8-4601-8070-de3437697eb3"
+}
