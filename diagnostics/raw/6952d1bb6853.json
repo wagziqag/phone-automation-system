@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:02:51Z",
+  "schema_version": "2",
+  "cmd_id": "6952d1bb6853",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "6952d1bb6853",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CP_Z7 ==\n-- size --\n 220 8950 /data/data/com.termux/files/home/capsule/assets/panel/kiosk.html\n-- head --\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover\">\n<title>LX04 Kiosk</title>\n<style>\n  :root{--bg:#0b0f14;--fg:#e8f0f7;--dim:#7d8b99;--acc:#39d0ff;--ok:#2ecc71;--warn:#ff9f43;--err:#ff5c5c}\n  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}\n  html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);\n    font-family:-apple-system,\"Noto Sans CJK SC\",\"PingFang SC\",sans-serif;\n    -webkit-user-select:none;user-select:none;overscroll-behavior:none}\n  #wrap{display:flex;flex-direction:column;height:100%}\n  /* 状态栏 */\n  #bar{display:flex;align-items:center;gap:10px;padding:4px 10px;background:#0f1620;\n    border-bottom:1px solid #1b2733;font-size:13px;color:var(--dim);flex:0 0 auto}\n-- 关键引用 --\nfile://=0\nhttp://=1\niframe=0\navatar=0\nsetTier=0\nrequestFullscreen=0\nvisibilitychange=0\nwebglcontextlost=0\n127.0.0.1=0\nfetch=1\n== END_CP_Z7 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:02:45Z",
+    "elapsed_ms": 93,
+    "via": "relay",
+    "attempt_id": "6952d1bb6853",
+    "fence_seen": 23147,
+    "cmd_sha256": "be111a114ded3764",
+    "cmd_len": 377,
+    "cmd_head": "echo '== CP_Z7 =='; F=~/capsule/assets/panel/kiosk.html; ech"
+  }
+}
