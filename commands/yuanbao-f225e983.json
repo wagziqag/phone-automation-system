@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_I =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 当前焦点 --'; $A 'dumpsys window windows 2>/dev/null | grep -i -m4 \"mCurrentFocus\\|mFocusedApp\"' 2>/dev/null | head -4; echo '-- Launcher 中的控制面板 Activity --'; $A 'dumpsys package com.xiaomi.micolauncher 2>/dev/null | grep -i -E \"control|panel|setting|quick\" | head -12' 2>/dev/null; echo '-- uiautomator 现状 --'; $A 'timeout 12 uiautomator dump /sdcard/w.xml >/dev/null 2>&1; wc -c /sdcard/w.xml 2>/dev/null; grep -o -i \"content-desc=\\\"[^\\\"]*\\\"\" /sdcard/w.xml 2>/dev/null | head -12' 2>/dev/null; echo '== END_SP_FIX_I =='; true",
+  "cmd": "echo '== SP_FIX_I =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 当前焦点 --'; $A 'dumpsys window windows 2>/dev/null | grep -i -m4 \"mCurrentFocus\\|mFocusedApp\"' 2>/dev/null | head -4; echo '-- Launcher 中的控制面板 Activity --'; $A 'dumpsys package com.xiaomi.micolauncher 2>/dev/null | grep -i -E \"control|panel|setting|quick\" | head -12' 2>/dev/null; echo '-- uiautomator 现状 --'; $A 'timeout 12 uiautomator dump /sdcard/w.xml >/dev/null 2>&1; wc -c /sdcard/w.xml 2>/dev/null; grep -o -i \"content-desc=\\\"[^\\\"]*\\\"\" /sdcard/w.xml 2>/dev/null | head -12' 2>/dev/null; echo '== END_SP_FIX_I =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:21:28Z",
+  "request_id": "f225e983-65d0-4fd7-920c-67009f30f664"
+}
