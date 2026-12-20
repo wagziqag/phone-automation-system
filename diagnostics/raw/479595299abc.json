@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:54:47Z",
+  "schema_version": "2",
+  "cmd_id": "479595299abc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "479595299abc",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== FSPEC_O ==\n-- device --\nLX04\n8.1.0\n27\n-- packages --\npackage:org.mozilla.fennec_fdroid\npackage:com.xiaomi.mico.gallery\npackage:com.xiaomi.micolauncher\npackage:com.android.webview\npackage:com.lx04.capsule\npackage:com.xiaomi.mico.mqtt.service.application\n-- listen --\nState      Recv-Q Send-Q Local Address:Port               Peer Address:Port              \nLISTEN     0      4      127.0.0.1:5037                     *:*                  \nLISTEN     0      32     127.0.0.1:54322                    *:*                  \nLISTEN     0      32     127.0.0.1:54323                    *:*                  \nLISTEN     0      50       ::ffff:192.168.43.103:35074                   :::*                  \nLISTEN     0      50          :::18917                   :::*                  \nLISTEN     0      4           :::5555                    :::*                  \n-- tools --\n/system/bin/ss\n/system/bin/toybox\n== END_FSPEC_O ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:54:44Z",
+    "elapsed_ms": 2668,
+    "via": "relay",
+    "attempt_id": "479595299abc",
+    "fence_seen": 22811,
+    "cmd_sha256": "07908060aac34a91",
+    "cmd_len": 507,
+    "cmd_head": "echo '== FSPEC_O =='; A='adb -s 192.168.43.103:5555 shell'; "
+  }
+}
