@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_E =='; L=~/lx04voice/turn.log; echo \"TURN=$(grep -c TURN $L)\"; echo \"fast=$(grep -c '|fast|' $L)\"; echo \"llm=$(grep -c '|llm|' $L)\"; echo \"miss=$(grep -c '|miss|' $L)\"; echo \"FAIL=$(grep -c FAIL $L)\"; echo '-- first TURN --'; grep TURN $L | head -3; echo '-- last TURN --'; grep TURN $L | tail -3; echo '== END_LXSPEC_E =='; true",
+  "cmd": "echo '== LXSPEC_E =='; L=~/lx04voice/turn.log; echo \"TURN=$(grep -c TURN $L)\"; echo \"fast=$(grep -c '|fast|' $L)\"; echo \"llm=$(grep -c '|llm|' $L)\"; echo \"miss=$(grep -c '|miss|' $L)\"; echo \"FAIL=$(grep -c FAIL $L)\"; echo '-- first TURN --'; grep TURN $L | head -3; echo '-- last TURN --'; grep TURN $L | tail -3; echo '== END_LXSPEC_E =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:23:31Z",
+  "request_id": "b08ca21e-28d2-44d1-b020-daea38452eb9"
+}
