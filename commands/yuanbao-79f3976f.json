@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_C =='; A='adb -s 192.168.43.103:5555 shell'; P=/data/user/0/com.xiaomi.micolauncher/shared_prefs; echo '-- prefs 里 mic/mute 键值 --'; for f in com.xiaomi.micolauncher_preferences.xml options.for.com.xiaomi.micolauncher.xml aivs_cloud_control.xml miot.xml; do echo \"[$f]\"; $A \"grep -i -o '[^<>]*[Mm][Ii][Cc][^<>]*\\|[^<>]*[Mm][Uu][Tt][Ee][^<>]*' $P/$f 2>/dev/null | head -8\" 2>/dev/null; done; echo '-- 当前前台 --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -2' 2>/dev/null; echo '-- uiautomator 控件树 mic 相关 --'; $A 'uiautomator dump /sdcard/mic_ui.xml >/dev/null 2>&1; grep -o -i \"[^\\\"]*[Mm]ic[^\\\"]*\" /sdcard/mic_ui.xml 2>/dev/null | head -10' 2>/dev/null; echo '== END_SP_FIX_C =='; true",
+  "cmd": "echo '== SP_FIX_C =='; A='adb -s 192.168.43.103:5555 shell'; P=/data/user/0/com.xiaomi.micolauncher/shared_prefs; echo '-- prefs 里 mic/mute 键值 --'; for f in com.xiaomi.micolauncher_preferences.xml options.for.com.xiaomi.micolauncher.xml aivs_cloud_control.xml miot.xml; do echo \"[$f]\"; $A \"grep -i -o '[^<>]*[Mm][Ii][Cc][^<>]*\\|[^<>]*[Mm][Uu][Tt][Ee][^<>]*' $P/$f 2>/dev/null | head -8\" 2>/dev/null; done; echo '-- 当前前台 --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -2' 2>/dev/null; echo '-- uiautomator 控件树 mic 相关 --'; $A 'uiautomator dump /sdcard/mic_ui.xml >/dev/null 2>&1; grep -o -i \"[^\\\"]*[Mm]ic[^\\\"]*\" /sdcard/mic_ui.xml 2>/dev/null | head -10' 2>/dev/null; echo '== END_SP_FIX_C =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:56:10Z",
+  "request_id": "79f3976f-59a9-4d57-858b-c6cf1e2dc403"
+}
