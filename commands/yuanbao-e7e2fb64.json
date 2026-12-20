@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_MIC_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 静音字段 --'; $A 'dumpsys audio 2>/dev/null | grep -i -m14 \"mic\\|mute\"' 2>/dev/null | head -14; echo '-- settings global/system mic --'; $A 'settings list global 2>/dev/null | grep -i mic' 2>/dev/null | head -6; $A 'settings list system 2>/dev/null | grep -i mic' 2>/dev/null | head -6; echo '-- audio_policy 输入设备 --'; $A 'dumpsys media.audio_policy 2>/dev/null | grep -i -m8 \"input\\|mic\"' 2>/dev/null | head -8; echo '== END_SP_MIC_A =='; true",
+  "cmd": "echo '== SP_MIC_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 静音字段 --'; $A 'dumpsys audio 2>/dev/null | grep -i -m14 \"mic\\|mute\"' 2>/dev/null | head -14; echo '-- settings global/system mic --'; $A 'settings list global 2>/dev/null | grep -i mic' 2>/dev/null | head -6; $A 'settings list system 2>/dev/null | grep -i mic' 2>/dev/null | head -6; echo '-- audio_policy 输入设备 --'; $A 'dumpsys media.audio_policy 2>/dev/null | grep -i -m8 \"input\\|mic\"' 2>/dev/null | head -8; echo '== END_SP_MIC_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:47:07Z",
+  "request_id": "e7e2fb64-f513-447e-a7d6-90a595f931bc"
+}
