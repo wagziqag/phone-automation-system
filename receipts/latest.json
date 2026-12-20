@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "03301471cb9e",
+  "id": "fe9cfca67dc5",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "== STEP1B ==\n-- vsrv pid --\n11116|python3 voice_srv.py\n-- node pid --\n9616|node packages/standalone/cli.mjs --port 18900 --lan --lan-port 18902\n-- port inode 18912/18902 --\n-- srvlog tail --\n[12-20 17:49:25] SEG ms=3700 peak=1597 rms=75 thr=61\n[12-20 17:49:30] SEG ms=3540 peak=1282 rms=102 thr=68\n[12-20 17:49:35] SEG ms=1040 peak=247 rms=49 thr=61\n-- health --\nhealth=000\n== END_STEP1B ==\n",
-  "output_b64": "PT0gU1RFUDFCID09Ci0tIHZzcnYgcGlkIC0tCjExMTE2fHB5dGhvbjMgdm9pY2Vfc3J2LnB5Ci0tIG5vZGUgcGlkIC0tCjk2MTZ8bm9kZSBwYWNrYWdlcy9zdGFuZGFsb25lL2NsaS5tanMgLS1wb3J0IDE4OTAwIC0tbGFuIC0tbGFuLXBvcnQgMTg5MDIKLS0gcG9ydCBpbm9kZSAxODkxMi8xODkwMiAtLQotLSBzcnZsb2cgdGFpbCAtLQpbMTItMjAgMTc6NDk6MjVdIFNFRyBtcz0zNzAwIHBlYWs9MTU5NyBybXM9NzUgdGhyPTYxClsxMi0yMCAxNzo0OTozMF0gU0VHIG1zPTM1NDAgcGVhaz0xMjgyIHJtcz0xMDIgdGhyPTY4ClsxMi0yMCAxNzo0OTozNV0gU0VHIG1zPTEwNDAgcGVhaz0yNDcgcm1zPTQ5IHRocj02MQotLSBoZWFsdGggLS0KaGVhbHRoPTAwMAo9PSBFTkRfU1RFUDFCID09Cg==",
-  "stderr": "/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/31512/cmdline: No such file\n/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/31517/cmdline: No such file\n/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/31518/cmdline: No such file\n",
-  "received_at": "2026-12-20T09:49:39Z",
+  "output": "== STEP2_REPAIR ==\n-- target --\npython3 voice_srv.py\n\n-- TERM 11116 --\nTERM ok\n-- port after kill --\nhealth=000\nnew_pid=2289\n-- after restart --\nhealth=200\n-- vsrv pid --\n2289|python3 -u voice_srv.py\n-- log tail --\n[12-20 17:50:31] asr_ready 1326.4ms rss=227MB\n[12-20 17:50:31] tts_ready 1631.9ms rss=236MB\n[12-20 17:50:31] wake_warm 1751ms\n[12-20 17:50:35] SEG ms=2540 peak=267 rms=40 thr=50\n[12-20 17:50:37] asr_off_ready 2013ms\n== END_STEP2 ==\n",
+  "output_b64": "PT0gU1RFUDJfUkVQQUlSID09Ci0tIHRhcmdldCAtLQpweXRob24zIHZvaWNlX3Nydi5weQoKLS0gVEVSTSAxMTExNiAtLQpURVJNIG9rCi0tIHBvcnQgYWZ0ZXIga2lsbCAtLQpoZWFsdGg9MDAwCm5ld19waWQ9MjI4OQotLSBhZnRlciByZXN0YXJ0IC0tCmhlYWx0aD0yMDAKLS0gdnNydiBwaWQgLS0KMjI4OXxweXRob24zIC11IHZvaWNlX3Nydi5weQotLSBsb2cgdGFpbCAtLQpbMTItMjAgMTc6NTA6MzFdIGFzcl9yZWFkeSAxMzI2LjRtcyByc3M9MjI3TUIKWzEyLTIwIDE3OjUwOjMxXSB0dHNfcmVhZHkgMTYzMS45bXMgcnNzPTIzNk1CClsxMi0yMCAxNzo1MDozMV0gd2FrZV93YXJtIDE3NTFtcwpbMTItMjAgMTc6NTA6MzVdIFNFRyBtcz0yNTQwIHBlYWs9MjY3IHJtcz00MCB0aHI9NTAKWzEyLTIwIDE3OjUwOjM3XSBhc3Jfb2ZmX3JlYWR5IDIwMTNtcwo9PSBFTkRfU1RFUDIgPT0K",
+  "stderr": "",
+  "received_at": "2026-12-20T09:50:37Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
