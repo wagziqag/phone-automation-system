@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_MIC_B =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 开头 --'; $A 'dumpsys audio 2>/dev/null | head -22' 2>/dev/null; echo '-- 属性/设置里的 mic --'; $A 'getprop 2>/dev/null | grep -i mic | head -8' 2>/dev/null; $A 'settings list global 2>/dev/null | head -12' 2>/dev/null; echo '-- capsule pcm 最近文件 --'; $A 'find /sdcard -ipath \"*com.lx04.capsule*\" -type f 2>/dev/null | head -10' 2>/dev/null; echo '-- 18912/18913 现状 --'; echo \"warm=$(curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:18912/warm 2>/dev/null)\"; curl -s -m 2 http://127.0.0.1:18913/last 2>/dev/null | head -c 220; echo; echo '== END_SP_MIC_B =='; true",
+  "cmd": "echo '== SP_MIC_B =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 开头 --'; $A 'dumpsys audio 2>/dev/null | head -22' 2>/dev/null; echo '-- 属性/设置里的 mic --'; $A 'getprop 2>/dev/null | grep -i mic | head -8' 2>/dev/null; $A 'settings list global 2>/dev/null | head -12' 2>/dev/null; echo '-- capsule pcm 最近文件 --'; $A 'find /sdcard -ipath \"*com.lx04.capsule*\" -type f 2>/dev/null | head -10' 2>/dev/null; echo '-- 18912/18913 现状 --'; echo \"warm=$(curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:18912/warm 2>/dev/null)\"; curl -s -m 2 http://127.0.0.1:18913/last 2>/dev/null | head -c 220; echo; echo '== END_SP_MIC_B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:48:00Z",
+  "request_id": "0309c584-33cb-47ed-b0a8-3fd58c630930"
+}
