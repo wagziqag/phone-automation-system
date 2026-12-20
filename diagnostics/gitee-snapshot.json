@@ -1,44 +1,20 @@
 {
-  "ts": "2026-12-20T06:38:06Z",
-  "target_id": "THREE_FIELD_OK",
+  "ts": "2026-12-20T06:40:03Z",
+  "target_id": "FINAL_LOOP_OK",
   "cmd_queue": {
     "type": "dict",
     "keys": [
-      "queue",
-      "updated"
+      "queue"
     ],
     "list_fields": {
-      "queue": 2
+      "queue": 1
     },
-    "count": 2,
+    "count": 1,
     "last": [
       {
-        "id": "6d92dcc32590",
-        "cmd_id": "6d92dcc32590",
-        "cmd": "echo relay-ok",
-        "command": "echo relay-ok",
-        "ts": "2026-12-20T06:31:43Z",
-        "_ts": "1797748303",
-        "output_format": "text",
-        "cwd": "/data/data/com.termux/files/home/phone-automation-system",
-        "timeout": "30",
-        "_keys": [
-          "cmd_id",
-          "id",
-          "command",
-          "cmd",
-          "_ts",
-          "cwd",
-          "env",
-          "timeout",
-          "output_format",
-          "ts"
-        ]
-      },
-      {
-        "cmd_id": "06c385f42298",
-        "command": "echo relay-ok",
-        "_ts": "1797748549",
+        "cmd_id": "6b14877fc8cb",
+        "command": "adb -s 192.168.43.103:5555 push $HOME/desktop_v3.html /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html >/dev/",
+        "_ts": "1797748792",
         "_keys": [
           "cmd_id",
           "command",
@@ -60,15 +36,15 @@
     "count": 10,
     "last": [
       {
-        "cmd_id": "0b5f50477e1a",
+        "cmd_id": "6d92dcc32590",
         "rc": "0",
-        "stdout": "1591-  function scoreScene(name) {\n1592-    var seg = SCHED[schedAt(sim.hour)] || SCHED[0];\n1593-    var s = 0, gap = 0.",
+        "stdout": "relay-ok\n",
         "stderr": "",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "0b5f50477e1a",
-        "cmd_head": "cd $HOME; grep -n -B3 'sim.scene) s += 12' desktop_v3.html |",
-        "timestamp": "2026-12-20T06:27:41Z",
+        "attempt_id": "6d92dcc32590",
+        "cmd_head": "echo relay-ok",
+        "timestamp": "2026-12-20T06:39:16Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -86,15 +62,15 @@
         ]
       },
       {
-        "cmd_id": "cb2802009802",
+        "cmd_id": "06c385f42298",
         "rc": "0",
-        "stdout": "121845 25d01bbe915f282c238d85c6f5f638d8 n= 1\n  function scoreScene(name) {\n    var seg = SCHED[schedAt(sim.hour)] || SCH",
+        "stdout": "relay-ok\n",
         "stderr": "",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "cb2802009802",
-        "cmd_head": "cd $HOME; echo 'H4sIAHR1J2sC/32Q22qEMBCG732KwZskXTcoZaFQ8iTN",
-        "timestamp": "2026-12-20T06:28:10Z",
+        "attempt_id": "06c385f42298",
+        "cmd_head": "echo relay-ok",
+        "timestamp": "2026-12-20T06:39:17Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -112,15 +88,15 @@
         ]
       },
       {
-        "cmd_id": "ce6c427bd9c6",
+        "cmd_id": "b2cc691d98f2",
         "rc": "0",
-        "stdout": "1\n121771\nst:begin days=5 sp=1 h0=8.57 d0=0\nst:d1 H59.5-91.8 E57.5-81.6 B2.2-33.2 S0.0-35.9 tr=23 sc=10 h=0.05..23.96 lo=",
-        "stderr": "desktop_v3.html: 1 file pushed, 0 skipped. 218.7 MB/s (121771 bytes in 0.001s)\n",
+        "stdout": "1088:  var RATE = { bBy: { game: -10, street: -2, study: -1, balcony: -1.5, bath: -1.5 }, hD: 3.0, hE: 14, enS: 6.0, enA",
+        "stderr": "",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "ce6c427bd9c6",
-        "cmd_head": "cd $HOME; sed -i '/if (name === sim.scene) s += 12;/d' deskt",
-        "timestamp": "2026-12-20T06:30:05Z",
+        "attempt_id": "b2cc691d98f2",
+        "cmd_head": "cd $HOME; grep -n 'var RATE = {' desktop_v3.html; echo '== E",
+        "timestamp": "2026-12-20T06:39:25Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -138,15 +114,15 @@
         ]
       },
       {
-        "cmd_id": "15e3b6709fc7",
+        "cmd_id": "07fae6d12222",
         "rc": "0",
-        "stdout": "st:begin days=7 sp=1 h0=8.57 d0=0\nst:d1 H61.6-79.5 E55.0-81.5 B13.4-33.8 S0.0-35.7 tr=24 sc=10 h=0.05..23.96 lo=7 hi=0 n",
+        "stdout": "1088:  var RATE = { bBy: { game: -10, street: -2, study: -1, balcony: -1.5, bath: -1.5 }, hD: 3.2, hE: 12, enS: 6.2, enA",
         "stderr": "",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "15e3b6709fc7",
-        "cmd_head": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data",
-        "timestamp": "2026-12-20T06:33:43Z",
+        "attempt_id": "07fae6d12222",
+        "cmd_head": "cd $HOME; sed -i \"s/{ bBy: { game: -10, street: -2, study: -",
+        "timestamp": "2026-12-20T06:39:39Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -164,15 +140,15 @@
         ]
       },
       {
-        "cmd_id": "66626e275c72",
+        "cmd_id": "dd21f46fa14e",
         "rc": "0",
-        "stdout": "st:d1 H59.7-77.3 E48.4-81.4 B10.4-36.9 S0.0-37.3 tr=24 sc=10 h=0.04..23.95 lo=14 hi=0 nan=0 stp=172\nst:d2 H48.5-82.9 E60",
+        "stdout": "FINAL_LOOP_OK\n",
         "stderr": "",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "66626e275c72",
-        "cmd_head": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data",
-        "timestamp": "2026-12-20T06:37:59Z",
+        "attempt_id": "dd21f46fa14e",
+        "cmd_head": "echo FINAL_LOOP_OK",
+        "timestamp": "2026-12-20T06:39:44Z",
         "_keys": [
           "cmd_id",
           "method",
@@ -192,6 +168,6 @@
     ]
   },
   "target_in_cmd_queue": false,
-  "target_in_result_queue": false,
+  "target_in_result_queue": true,
   "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
 }
