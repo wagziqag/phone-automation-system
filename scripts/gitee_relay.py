@@ -69,13 +69,15 @@ def find_list(obj):
 
 
 def load_command():
-    """优先用 workflow_dispatch 输入；push 事件则读 commands/*.json。"""
-    cmd = os.environ.get("INPUT_COMMAND", "").strip()
-    if cmd:
-        return {"command": cmd, "timeout": int(os.environ.get("INPUT_TIMEOUT") or 30)}
-    # push 触发：读本次 commit 里新增/修改的 commands/*.json
+    """dispatch 用输入；push 事件必须优先读 commands/*.json。
+
+    ★ 实测坑：push 事件下 inputs.command 会解析成 workflow_dispatch 的
+      default('echo relay-ok')，若先读 INPUT_COMMAND 会把真命令覆盖掉。
+    """
+    evname = os.environ.get("EVENT_NAME", "")
     ep = os.environ.get("EVENT_PATH", "")
-    if ep and os.path.exists(ep):
+    # push 路径优先
+    if evname != "workflow_dispatch" and ep and os.path.exists(ep):
         ev = json.load(open(ep, encoding="utf-8"))
         names = [f for c in ev.get("commits", [])
                  for f in (c.get("added", []) + c.get("modified", []))
@@ -86,6 +88,9 @@ def load_command():
                 d = json.load(open(p, encoding="utf-8"))
                 if d.get("command") or d.get("cmd"):
                     return d
+    cmd = os.environ.get("INPUT_COMMAND", "").strip()
+    if cmd:
+        return {"command": cmd, "timeout": int(os.environ.get("INPUT_TIMEOUT") or 30)}
     return {"command": "echo relay-ok", "timeout": 30}
 
 
@@ -98,40 +103,34 @@ def main():
     #   队列顶层 {"queue":[...]}，条目 cmd_id(12位hex)/command/_ts
     #   回执条目 cmd_id/rc/stdout/stderr
     cid = uuid.uuid4().hex[:12]
+    # ★ 只写 4.py 实测成功命令的三字段，多余字段会让命令卡在队列不被领走
     c = {
-        "cmd_id": cid,                       # 4.py 认这个
-        "id": cid,                           # await_result / workflow 用
+        "cmd_id": cid,
         "command": spec.get("command") or spec.get("cmd"),
-        "cmd": spec.get("cmd") or spec.get("command"),
-        "_ts": str(int(time.time())),        # 队列原有时间戳字段
-        "cwd": spec.get("cwd") or DEFAULT_CWD,
-        "env": spec.get("env") or {},
-        "timeout": int(spec.get("timeout") or 30),
-        "output_format": spec.get("output_format", "text"),
-        "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "_ts": str(int(time.time())),
     }
     if not c["command"]:
         log("❌ 命令为空，拒绝写入"); return 1
-    if spec.get("base64"): c["base64"] = True
+    # base64 / cwd / env / timeout 等 4s.py 扩展字段一律不写（实测 4.py 不认）
 
     for attempt in range(MAX_RETRY):
         try:
             obj, sha = get_queue()
             lst = find_list(obj)
             # 幂等：同 id 已存在就不重复追加
-            if any(isinstance(x, dict) and (x.get("cmd_id") == c["cmd_id"] or x.get("id") == c["id"]) for x in lst):
-                log("id 已存在，跳过重复投递"); break
+            if any(isinstance(x, dict) and x.get("cmd_id") == c["cmd_id"] for x in lst):
+                log("cmd_id 已存在，跳过重复投递"); break
             lst.append(c)
-            if isinstance(obj, dict): obj["updated"] = c["ts"]
+            if isinstance(obj, dict): obj["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
             payload = {
                 "content": base64.b64encode(
                     json.dumps(obj, ensure_ascii=False, indent=2).encode()).decode(),
-                "message": f"relay: {c['id'][:8]}",
+                "message": f"relay: {c['cmd_id']}",
             }
             if sha: payload["sha"] = sha
             st, d = req("PUT", QUEUE, payload)
             if st in (200, 201):
-                log(f"✅ 已追加 id={c['id']} command={c['command']!r} 队列共 {len(lst)} 条")
+                log(f"✅ 已追加 cmd_id={c['cmd_id']} command={c['command']!r} 队列共 {len(lst)} 条")
                 break
             if st in (400, 409):
                 log(f"HTTP {st} → 刷新 sha 重试 ({attempt+1}/{MAX_RETRY})")
@@ -145,14 +144,14 @@ def main():
     summary = os.environ.get("GITHUB_STEP_SUMMARY", "")
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
-            f.write(f"### 已投递\n- id: `{c['id']}`\n- command: `{c['command']}`\n"
+            f.write(f"### 已投递\n- cmd_id: `{c['cmd_id']}`\n- command: `{c['command']}`\n"
                     f"- 回执查 `result_queue.json`，云端只留 10 条，"
                     f"被挤掉查本地 `result_queue_local.json`\n")
-    print(f"::notice title=relay id::{c['id']}")
+    print(f"::notice title=relay id::{c['cmd_id']}")
     gout = os.environ.get("GITHUB_OUTPUT", "")
     if gout:
         with open(gout, "a", encoding="utf-8") as f:
-            f.write(f"id={c['id']}\n")
+            f.write(f"id={c['cmd_id']}\n")
             f.write(f"command={c['command']}\n")
     return 0
 
