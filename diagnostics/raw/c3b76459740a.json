@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:49:06Z",
+  "schema_version": "2",
+  "cmd_id": "c3b76459740a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "c3b76459740a",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_MIC_B ==\n-- dumpsys audio 开头 --\n\nMediaFocusControl dump time: 下午8:48:59\n\nAudio Focus stack entries (last is top of stack):\n  source:android.os.BinderProxy@bdd6b89 -- pack: com.xiaomi.micolauncher -- client: android.media.AudioManager@160a0becom.xiaomi.micolauncher.common.player.policy.FakeClient@8737b79 -- gain: GAIN -- flags: DELAY_OK -- loss: none -- notified: true -- uid: 10034 -- attr: AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x0 tags= bundle=null -- sdk:27\n\n\nNo external focus policy\n\n\n\n Notify on duck:  true\n\n In ring or call: false\n\n\n\nAudio event log: focus commands as seen by MediaFocusControl\n12-20 19:30:09:587 requestAudioFocus() from uid/pid 10034/1275 clientId=android.media.AudioManager@160a0becom.xiaomi.micolauncher.common.player.policy.FakeClient@8737b79 callingPack=com.xiaomi.micolauncher req=1 flags=0x1 sdk=27\n\nStream volumes (device: index)\n- STREAM_VOICE_CALL:\n-- 属性/设置里的 mic --\n[mi.mico_cust]: [CUST_RETAIL]\n[mi.mico_cust_id]: []\n[persist.mtk.wcn.dynamic.dump]: [0]\n[ro.mtk_dual_mic_support]: [1]\nadb_enabled=1\nadd_users_when_locked=0\nairplane_mode_on=0\nairplane_mode_radios=cell,bluetooth,wifi,nfc,wimax\nairplane_mode_toggleable_radios=bluetooth,wifi,nfc\nanimator_duration_scale=1.0\nassisted_gps_enabled=1\naudio_safe_volume_state=3\nauto_time=1\nauto_time_gps=0\nauto_time_zone=1\nbluetooth_a2dp_src_priority_D8:CE:3A:CB:34:2F=-1\n-- capsule pcm 最近文件 --\n-- 18912/18913 现状 --\nwarm=200\n{\"ok\": true, \"text\": \"高峰复哭过的果然论江湖\", \"ts\": 1797744570}\n== END_SP_MIC_B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:49:01Z",
+    "elapsed_ms": 1033,
+    "via": "relay",
+    "attempt_id": "c3b76459740a",
+    "fence_seen": 23339,
+    "cmd_sha256": "455f6345954a766c",
+    "cmd_len": 652,
+    "cmd_head": "echo '== SP_MIC_B =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
