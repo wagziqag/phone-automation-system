@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== STEP4_FIX2 =='; cd ~/capsule/skills || exit 1; cp model-gateway.md \"model-gateway.md.bak2_$(date +%m%d%H%M%S)\"; sed -i 's#^- 健康标准.*#- 健康标准：`curl` 实测 18900 与 18902 的 `/v1/models` 带对应 Key 均返回 200（`ofm status` 可能仍报旧配置端口 18901，以实测为准）。#' model-gateway.md; echo '-- 健康标准行 --'; grep -n '健康标准' model-gateway.md; echo '-- 全文行数 --'; wc -l model-gateway.md; echo '== END_STEP4_FIX2 =='; true",
+  "cmd": "echo '== STEP4_FIX2 =='; cd ~/capsule/skills || exit 1; cp model-gateway.md \"model-gateway.md.bak2_$(date +%m%d%H%M%S)\"; sed -i 's#^- 健康标准.*#- 健康标准：`curl` 实测 18900 与 18902 的 `/v1/models` 带对应 Key 均返回 200（`ofm status` 可能仍报旧配置端口 18901，以实测为准）。#' model-gateway.md; echo '-- 健康标准行 --'; grep -n '健康标准' model-gateway.md; echo '-- 全文行数 --'; wc -l model-gateway.md; echo '== END_STEP4_FIX2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:54:28Z",
+  "request_id": "d5554c3d-c11e-40be-b543-d19fc88659eb"
+}
