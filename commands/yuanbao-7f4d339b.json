@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_H =='; echo '-- mosquitto conf --'; ls -l /data/data/com.termux/files/usr/etc/mosquitto/mosquitto.conf 2>/dev/null || echo no-conf; echo '-- broker refs --'; grep -rh -l -i 'mosquitto' ~/lx04 ~/lx04dl ~/capsule/LX04 2>/dev/null | head -12; echo '-- 18913 binder --'; grep -rh '18913' ~/lx04voice/*.py 2>/dev/null | head -8; echo '-- skills bak --'; ls -l ~/capsule/skills/*.bak_* 2>/dev/null; echo '-- state --'; ls -1 ~/state 2>/dev/null | head -18; echo '== END_LXSPEC_H =='; true",
+  "cmd": "echo '== LXSPEC_H =='; echo '-- mosquitto conf --'; ls -l /data/data/com.termux/files/usr/etc/mosquitto/mosquitto.conf 2>/dev/null || echo no-conf; echo '-- broker refs --'; grep -rh -l -i 'mosquitto' ~/lx04 ~/lx04dl ~/capsule/LX04 2>/dev/null | head -12; echo '-- 18913 binder --'; grep -rh '18913' ~/lx04voice/*.py 2>/dev/null | head -8; echo '-- skills bak --'; ls -l ~/capsule/skills/*.bak_* 2>/dev/null; echo '-- state --'; ls -1 ~/state 2>/dev/null | head -18; echo '== END_LXSPEC_H =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:29:03Z",
+  "request_id": "7f4d339b-1648-4238-85a5-166571514e9c"
+}
