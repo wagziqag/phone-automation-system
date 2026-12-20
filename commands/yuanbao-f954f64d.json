@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_F =='; A='adb -s 192.168.43.103:5555 shell'; D=/sdcard/Android/data/com.lx04.capsule/files/pcm; F=$($A \"ls -t $D/seg_*.pcm 2>/dev/null | head -1\" 2>/dev/null | tr -d '\\r'); echo \"picked=$F\"; adb -s 192.168.43.103:5555 pull \"$F\" /tmp/seg_chk.pcm >/dev/null 2>&1; python3 -c \"import struct,math,os; p='/tmp/seg_chk.pcm'; d=open(p,'rb').read(); v=struct.unpack('<%dh'%(len(d)//2),d[:len(d)//2*2]); n=len(v); rms=math.sqrt(sum(x*x for x in v)/n) if n else 0; nz=sum(1 for x in v if abs(x)>100); print('bytes=%d samples=%d rms=%.1f max=%d nonzero(>100)=%d ratio=%.3f'%(len(d),n,rms,max(map(abs,v)) if n else 0,nz,nz/n if n else 0))\" 2>&1 | head -3; echo '-- hb.json --'; $A \"cat $D/hb.json 2>/dev/null\" 2>/dev/null | head -c 200; echo; echo '-- 18912 health 关键值 --'; curl -s -m 2 http://127.0.0.1:18912/health 2>/dev/null | head -c 400; echo; echo '-- 18913 last --'; curl -s -m 2 http://127.0.0.1:18913/last 2>/dev/null | head -c 180; echo; echo '== END_SP_FIX_F =='; true",
+  "cmd": "echo '== SP_FIX_F =='; A='adb -s 192.168.43.103:5555 shell'; D=/sdcard/Android/data/com.lx04.capsule/files/pcm; F=$($A \"ls -t $D/seg_*.pcm 2>/dev/null | head -1\" 2>/dev/null | tr -d '\\r'); echo \"picked=$F\"; adb -s 192.168.43.103:5555 pull \"$F\" /tmp/seg_chk.pcm >/dev/null 2>&1; python3 -c \"import struct,math,os; p='/tmp/seg_chk.pcm'; d=open(p,'rb').read(); v=struct.unpack('<%dh'%(len(d)//2),d[:len(d)//2*2]); n=len(v); rms=math.sqrt(sum(x*x for x in v)/n) if n else 0; nz=sum(1 for x in v if abs(x)>100); print('bytes=%d samples=%d rms=%.1f max=%d nonzero(>100)=%d ratio=%.3f'%(len(d),n,rms,max(map(abs,v)) if n else 0,nz,nz/n if n else 0))\" 2>&1 | head -3; echo '-- hb.json --'; $A \"cat $D/hb.json 2>/dev/null\" 2>/dev/null | head -c 200; echo; echo '-- 18912 health 关键值 --'; curl -s -m 2 http://127.0.0.1:18912/health 2>/dev/null | head -c 400; echo; echo '-- 18913 last --'; curl -s -m 2 http://127.0.0.1:18913/last 2>/dev/null | head -c 180; echo; echo '== END_SP_FIX_F =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:08:23Z",
+  "request_id": "f954f64d-3358-433d-aef4-8157df7f5745"
+}
