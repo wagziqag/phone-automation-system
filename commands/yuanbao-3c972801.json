@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z7 =='; F=~/capsule/assets/panel/kiosk.html; echo '-- size --'; wc -l -c $F 2>/dev/null; echo '-- head --'; head -16 $F 2>/dev/null; echo '-- 关键引用 --'; for k in 'file://' 'http://' iframe avatar setTier requestFullscreen visibilitychange webglcontextlost '127.0.0.1' fetch; do n=$(grep -c -i -- \"$k\" $F 2>/dev/null); echo \"$k=$n\"; done; echo '== END_CP_Z7 =='; true",
+  "cmd": "echo '== CP_Z7 =='; F=~/capsule/assets/panel/kiosk.html; echo '-- size --'; wc -l -c $F 2>/dev/null; echo '-- head --'; head -16 $F 2>/dev/null; echo '-- 关键引用 --'; for k in 'file://' 'http://' iframe avatar setTier requestFullscreen visibilitychange webglcontextlost '127.0.0.1' fetch; do n=$(grep -c -i -- \"$k\" $F 2>/dev/null); echo \"$k=$n\"; done; echo '== END_CP_Z7 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:01:22Z",
+  "request_id": "3c972801-f29b-4368-9d9c-fd6ccff6538b"
+}
