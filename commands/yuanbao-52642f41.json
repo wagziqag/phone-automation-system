@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== WHY_C =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 重连 adb（仅建连接）--'; adb connect 192.168.43.103:5555 2>/dev/null | head -2; adb devices 2>/dev/null | head -4; echo '-- RecordActivityMonitor（谁在录音）--'; $A 'timeout 12 dumpsys audio 2>/dev/null | grep -i -A14 \"RecordActivityMonitor\"' 2>/dev/null | head -16; echo '-- 语音/厂商栈进程 --'; $A 'ps -A 2>/dev/null | grep -i -E \"aivs|voice|hotword|soundtrigger|mico|asr|wake|capsule\" | head -22' 2>/dev/null; echo '-- hb.json --'; $A 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null' 2>/dev/null | head -c 240; echo; echo '== END_WHY_C =='; true",
+  "cmd": "echo '== WHY_C =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- 重连 adb（仅建连接）--'; adb connect 192.168.43.103:5555 2>/dev/null | head -2; adb devices 2>/dev/null | head -4; echo '-- RecordActivityMonitor（谁在录音）--'; $A 'timeout 12 dumpsys audio 2>/dev/null | grep -i -A14 \"RecordActivityMonitor\"' 2>/dev/null | head -16; echo '-- 语音/厂商栈进程 --'; $A 'ps -A 2>/dev/null | grep -i -E \"aivs|voice|hotword|soundtrigger|mico|asr|wake|capsule\" | head -22' 2>/dev/null; echo '-- hb.json --'; $A 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null' 2>/dev/null | head -c 240; echo; echo '== END_WHY_C =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:52:26Z",
+  "request_id": "52642f41-3428-4263-8d59-2369ccc2e6d0"
+}
