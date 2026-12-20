@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T11:56:18Z",
+  "schema_version": "2",
+  "cmd_id": "ae144feafbd4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "ae144feafbd4",
+    "method": "auto",
+    "rc": -1,
+    "stdout": "",
+    "stderr": "TIMEOUT(90s)",
+    "timestamp": "2026-12-20T11:56:12Z",
+    "elapsed_ms": 90095,
+    "via": "relay",
+    "attempt_id": "ae144feafbd4",
+    "fence_seen": 23117,
+    "cmd_sha256": "da470f3d3c2f31ee",
+    "cmd_len": 583,
+    "cmd_head": "echo '== CP_Z5 =='; A='adb -s 192.168.43.103:5555 shell'; ec"
+  }
+}
