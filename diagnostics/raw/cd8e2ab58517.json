@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T09:52:24Z",
+  "schema_version": "2",
+  "cmd_id": "cd8e2ab58517",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "cd8e2ab58517",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== STEP4_FIX ==\nbackup=model-gateway.md.bak_1220175219\n-- diff --\n9,10c9,10\n< - LAN API：`http://192.168.43.166:18901/v1`，Key = `standaloneLanKey`（36 位，独立于本机 Key）。\n< - 版本 2.7.1，进程：`node packages/standalone/cli.mjs --port 18900 --lan --lan-port 18901`。\n---\n> - LAN API：`http://192.168.43.166:18902/v1`，Key = `standaloneLanKey`（36 位，独立于本机 Key）。\n> - 版本 2.7.1，进程：`node packages/standalone/cli.mjs --port 18900 --lan --lan-port 18902`。\n16c16\n< 4. 18901 报 `missing or invalid LAN key` → 那是 LAN Key，不是 forwardKey，不能混用。\n---\n> 4. 18902 报 `missing or invalid LAN key` → 那是 LAN Key，不是 forwardKey，不能混用。\n20c20\n< - 健康标准：`ofm status` 显示端口 18900/18901 均监听 + `/v1/models` 带 key 返回 200。\n---\n> - 健康标准：`ofm status` 显示端口 18900/18902 均监听 + `/v1/models` 带 key 返回 200。\n-- after --\n9:- LAN API：`http://192.168.43.166:18902/v1`，Key = `standaloneLanKey`（36 位，独立于本机 Key）。\n10:- 版本 2.7.1，进程：`node packages/standalone/cli.mjs --port 18900 --lan --lan-port 18902`。\n16:4. 18902 报 `missing or invalid LAN key` → 那是 LAN Key，不是 forwardKey，不能混用。\n20:- 健康标准：`ofm status` 显示端口 18900/18902 均监听 + `/v1/models` 带 key 返回 200。\n-- 18901 残留 --\n0\n== END_STEP4_FIX ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T09:52:19Z",
+    "elapsed_ms": 65,
+    "via": "relay",
+    "attempt_id": "cd8e2ab58517",
+    "fence_seen": 22493,
+    "cmd_sha256": "b430277419dd2780",
+    "cmd_len": 413,
+    "cmd_head": "echo '== STEP4_FIX =='; cd ~/capsule/skills || exit 1; bak=\""
+  }
+}
