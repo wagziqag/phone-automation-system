@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FSPEC_N =='; echo '-- adb bin --'; command -v adb 2>/dev/null || echo no-adb; echo '-- adb devices --'; adb devices 2>/dev/null | head -6; echo '-- tcp 5555 --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"lx5555=\",s.connect_ex((\"192.168.43.103\",5555)));s.close()'; echo '-- 18913 routes --'; for p in /health /last /stats /dump; do c=$(curl -s -m 2 -o /dev/null -w '%{http_code}' \"http://127.0.0.1:18913$p\" 2>/dev/null); echo \"$p=$c\"; done; echo '-- local pcm dir --'; ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -6 || echo no-local-pcm; echo '-- asrd procs --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-95); case \"$c\" in *asrd*|*18913*|*adb*) echo \"${p##*/}|$c\";; esac; done | head -12; echo '== END_FSPEC_N =='; true",
+  "cmd": "echo '== FSPEC_N =='; echo '-- adb bin --'; command -v adb 2>/dev/null || echo no-adb; echo '-- adb devices --'; adb devices 2>/dev/null | head -6; echo '-- tcp 5555 --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"lx5555=\",s.connect_ex((\"192.168.43.103\",5555)));s.close()'; echo '-- 18913 routes --'; for p in /health /last /stats /dump; do c=$(curl -s -m 2 -o /dev/null -w '%{http_code}' \"http://127.0.0.1:18913$p\" 2>/dev/null); echo \"$p=$c\"; done; echo '-- local pcm dir --'; ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -6 || echo no-local-pcm; echo '-- asrd procs --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-95); case \"$c\" in *asrd*|*18913*|*adb*) echo \"${p##*/}|$c\";; esac; done | head -12; echo '== END_FSPEC_N =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:53:09Z",
+  "request_id": "06f9543b-918c-48fc-a0e4-5a8b398b5a9e"
+}
