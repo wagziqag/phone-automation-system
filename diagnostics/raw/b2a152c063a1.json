@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:24:04Z",
+  "schema_version": "2",
+  "cmd_id": "b2a152c063a1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "b2a152c063a1",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_E ==\nTURN=74\nfast=48\nllm=19\nmiss=7\nFAIL=0\n-- first TURN --\n12-16 15:50:25 TURN 打开设置 |fast| launch 设置 | 打开设置 2709ms\n12-16 15:50:34 TURN 回桌面 |fast| key home | 回桌面 1791ms\n12-16 15:50:38 TURN 声音小一点 |fast| vol down | 调小了 396ms\n-- last TURN --\n12-18 10:17:55 TURN 讲个笑话 |llm| chat:老板问我为什么迟到，我说路上有人 | 老板问我为什么迟到，我说路上有人丢了钱，我帮他找。他说找到没？我说没，但我把捡到 3667ms\n12-18 10:18:07 TURN 你记得什么 |fast| mem recall | 我记着：我怕吵 37ms\n12-18 10:18:10 TURN 讲个笑话 |llm| chat:手机说：我电量很足。然后它关机了 | 手机说：我电量很足。然后它关机了——满嘴跑火车。 2883ms\n== END_LXSPEC_E ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:23:55Z",
+    "elapsed_ms": 84,
+    "via": "relay",
+    "attempt_id": "b2a152c063a1",
+    "fence_seen": 22636,
+    "cmd_sha256": "a5e89226c77dcd22",
+    "cmd_len": 345,
+    "cmd_head": "echo '== LXSPEC_E =='; L=~/lx04voice/turn.log; echo \"TURN=$("
+  }
+}
