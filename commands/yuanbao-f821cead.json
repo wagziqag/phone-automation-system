@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_F2 =='; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"loop1883=\",s.connect_ex((\"127.0.0.1\",1883)));s.close()'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"lan1883=\",s.connect_ex((\"192.168.43.166\",1883)));s.close()'; echo '-- mosquitto --'; command -v mosquitto 2>/dev/null || echo no-bin; echo '-- keep.log --'; tail -3 ~/capsule/LX04/mqtt_keep.log 2>/dev/null; echo '== END_LXSPEC_F2 =='; true",
+  "cmd": "echo '== LXSPEC_F2 =='; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"loop1883=\",s.connect_ex((\"127.0.0.1\",1883)));s.close()'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"lan1883=\",s.connect_ex((\"192.168.43.166\",1883)));s.close()'; echo '-- mosquitto --'; command -v mosquitto 2>/dev/null || echo no-bin; echo '-- keep.log --'; tail -3 ~/capsule/LX04/mqtt_keep.log 2>/dev/null; echo '== END_LXSPEC_F2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:27:21Z",
+  "request_id": "f821cead-28e5-490d-81e3-f7052cd580e1"
+}
