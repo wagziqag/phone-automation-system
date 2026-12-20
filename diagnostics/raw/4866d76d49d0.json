@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T14:36:16Z",
+  "schema_version": "2",
+  "cmd_id": "4866d76d49d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "4866d76d49d0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SWITCH_A ==\nalready connected to 192.168.43.103:5555\nList of devices attached\n192.168.43.103:5555\tdevice\n\n-- 助理类 setting --\n\n\norg.mozilla.fennec_fdroid/org.mozilla.fenix.IntentReceiverActivity\n-- voiceinteraction --\nVOICE INTERACTION MANAGER (dumpsys voiceinteraction)\n  mEnableService: false\n  (No active implementation)\n-- 前台/栈顶 --\n    mResumedActivity: ActivityRecord{d185d8c u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity t5707}\n  ResumedActivity: ActivityRecord{d185d8c u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity t5707}\n-- 相关包 --\npackage:com.xiaomi.mico.gallery\npackage:com.xiaomi.micolauncher\npackage:com.lx04.capsule\npackage:com.xiaomi.mico.mqtt.service.application\n-- CAPTURE_AUDIO_HOTWORD 持有者 --\n  permission:android.permission.RECORD_AUDIO\n-- 进程 --\nu0_a56       21488   348 1146076  33956 SyS_epoll_wait b5220268 S com.lx04.capsule\nu0_a32       22416   348 1170856  37244 SyS_epoll_wait b5220268 S com.xiaomi.mico.mqtt.service.application\nu0_a34       23777   348 1378488  52336 SyS_epoll_wait b5220268 S com.xiaomi.micolauncher\nu0_a34       24692   348 1219432  40528 SyS_epoll_wait b5220268 S com.xiaomi.micolauncher:miot\n-- 属性 --\n[init.svc.audio-hal-2-0]: [running]\n[init.svc.audioserver]: [running]\n[mi.mico_cust]: [CUST_RETAIL]\n[mi.mico_cust_id]: []\n[ro.audio.silent]: [0]\n-- hb.json --\n{\"ts\":1797777364,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":1306,\"floor\":594,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n-- 本机控制口 --\nLX_18879=LX_18917=LX_19998=LX_8022=-- MI9 --\n18912=111\n18913=111\n1883=111\n8083=111\n== END_SWITCH_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T14:36:06Z",
+    "elapsed_ms": 11092,
+    "via": "relay",
+    "attempt_id": "4866d76d49d0",
+    "fence_seen": 23675,
+    "cmd_sha256": "d9d68696092c5aa7",
+    "cmd_len": 1773,
+    "cmd_head": "echo '== SWITCH_A =='; adb connect 192.168.43.103:5555 2>/de"
+  }
+}
