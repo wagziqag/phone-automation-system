@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:37:44Z",
+  "schema_version": "2",
+  "cmd_id": "349ae8968bd5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "349ae8968bd5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_C ==\n-- 8083 监听/连通 --\nMI9_8083=000\nLX04_8083=000\n-- Manifest 里 Face/L2D 声明 --\nandroid:name=\".SettingsActivity\"\nandroid:name=\".PanelActivity\"\nandroid:name=\".MenuEditActivity\"\nandroid:name=\".L2DOverlayService\"\nandroid:name=\".VoiceHudActivity\"\nandroid:name=\".FaceActivity\"\nandroid:name=\".ModelPreviewActivity\"\nandroid:name=\".DesktopActivity\"\n-- kiosk 模块/跳转关键行 --\n97:var API = \"http://\" + location.hostname + \":8083\";\n112:function tick() {\n117:setInterval(tick, 1000); tick();\n119:function status() {\n120:  api(\"/statusbar\").then(function (s) {\n131:setInterval(status, 3000); status();\n134:function loadModules() {\n135:  api(\"/modules\").then(function (r) {\n136:    var list = (r && r.modules) || [];\n144:      el.querySelector(\".t\").textContent = (m.type || \"\").toUpperCase();\n151:  if (m.type === \"url\" && m.target) { location.href = m.target; return; }\n155:    status();\n169:          toast(\"场景完成 \" + s.name); status();\n216:loadModules(); loadScenes();\n217:setInterval(loadModules, 20000);\n== END_SP_C ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:37:35Z",
+    "elapsed_ms": 864,
+    "via": "relay",
+    "attempt_id": "349ae8968bd5",
+    "fence_seen": 23283,
+    "cmd_sha256": "d6eaa041772dbef7",
+    "cmd_len": 675,
+    "cmd_head": "echo '== SP_C =='; A='adb -s 192.168.43.103:5555 shell'; ech"
+  }
+}
