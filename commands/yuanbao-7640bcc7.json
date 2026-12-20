@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LXSPEC_C =='; echo '-- mqtt cfg lines --'; grep -h -i 'broker\\|host\\|1883\\|connect\\|topic' ~/lx04/mqtt_min.py ~/ofm-pipecat/mqtt_client.py ~/lx04dl/mqtt_tap.py 2>/dev/null | head -22; echo '-- mqtt_min head --'; head -26 ~/lx04/mqtt_min.py 2>/dev/null; echo '== END_LXSPEC_C =='; true",
+  "cmd": "echo '== LXSPEC_C =='; echo '-- mqtt cfg lines --'; grep -h -i 'broker\\|host\\|1883\\|connect\\|topic' ~/lx04/mqtt_min.py ~/ofm-pipecat/mqtt_client.py ~/lx04dl/mqtt_tap.py 2>/dev/null | head -22; echo '-- mqtt_min head --'; head -26 ~/lx04/mqtt_min.py 2>/dev/null; echo '== END_LXSPEC_C =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:21:55Z",
+  "request_id": "7640bcc7-5583-485e-859d-20f8ca4ae01a"
+}
