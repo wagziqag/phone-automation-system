@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== A: capsule tree =='; find ~/capsule -maxdepth 2 2>/dev/null | head -75; echo '== sizes =='; du -sh ~/capsule ~/capsule/* 2>/dev/null | head -25; echo '== daemon =='; cat ~/capsule_daemon.sh 2>/dev/null; echo '== voice skill =='; head -50 ~/capsule/skills/capsule-voice-loop.md 2>/dev/null; echo '== CapsuleMenu.java =='; head -35 ~/CapsuleMenu.java 2>/dev/null; echo '== CapsuleView.java =='; head -25 ~/CapsuleView.java 2>/dev/null; echo '== END A =='; true",
+  "cmd": "echo '== A: capsule tree =='; find ~/capsule -maxdepth 2 2>/dev/null | head -75; echo '== sizes =='; du -sh ~/capsule ~/capsule/* 2>/dev/null | head -25; echo '== daemon =='; cat ~/capsule_daemon.sh 2>/dev/null; echo '== voice skill =='; head -50 ~/capsule/skills/capsule-voice-loop.md 2>/dev/null; echo '== CapsuleMenu.java =='; head -35 ~/CapsuleMenu.java 2>/dev/null; echo '== CapsuleView.java =='; head -25 ~/CapsuleView.java 2>/dev/null; echo '== END A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:04:56Z",
+  "request_id": "1a8c3f65-4d51-409d-8f22-fd95dfd28794"
+}
