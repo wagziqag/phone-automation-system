@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z5 =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- LX04 本地 HTTP 端口 --'; for x in 18990 18995 19951 19956 18916 18917 8022; do c=$($A \"echo -e 'GET /health HTTP/1.0\\r\\n\\r\\n' | toybox nc 127.0.0.1 $x 2>/dev/null | head -3\" 2>/dev/null | tr '\\n' ' '); echo \"$x=[$c]\"; done; echo '-- offline.html head --'; head -12 ~/capsule/assets/offline.html 2>/dev/null; echo '-- 可观测实物 --'; ls -l ~/capsule/capsule.log ~/state/capsule.log ~/capsule/LX04/watch.log 2>/dev/null | head -6; echo '-- outbox 最新 --'; ls -t ~/state/outbox 2>/dev/null | head -3; echo '== END_CP_Z5 =='; true",
+  "cmd": "echo '== CP_Z5 =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- LX04 本地 HTTP 端口 --'; for x in 18990 18995 19951 19956 18916 18917 8022; do c=$($A \"echo -e 'GET /health HTTP/1.0\\r\\n\\r\\n' | toybox nc 127.0.0.1 $x 2>/dev/null | head -3\" 2>/dev/null | tr '\\n' ' '); echo \"$x=[$c]\"; done; echo '-- offline.html head --'; head -12 ~/capsule/assets/offline.html 2>/dev/null; echo '-- 可观测实物 --'; ls -l ~/capsule/capsule.log ~/state/capsule.log ~/capsule/LX04/watch.log 2>/dev/null | head -6; echo '-- outbox 最新 --'; ls -t ~/state/outbox 2>/dev/null | head -3; echo '== END_CP_Z5 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:54:11Z",
+  "request_id": "8dea56f9-f7dc-480f-8fa7-8f56f6cb93a1"
+}
