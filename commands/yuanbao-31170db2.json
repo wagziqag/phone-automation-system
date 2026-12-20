@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== UF_R =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- VIEW intent resolve --'; $A 'cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://127.0.0.1/desktop.html 2>/dev/null' 2>/dev/null | head -6; echo '-- fennec activities --'; $A 'dumpsys package org.mozilla.fennec_fdroid 2>/dev/null | grep -i -m6 \"Activity Resolver\\|org.mozilla\"' 2>/dev/null | head -8; echo '-- lx04 listen --'; $A 'ss -ltn 2>/dev/null' 2>/dev/null | head -14; echo '== END_UF_R =='; true",
+  "cmd": "echo '== UF_R =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- VIEW intent resolve --'; $A 'cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://127.0.0.1/desktop.html 2>/dev/null' 2>/dev/null | head -6; echo '-- fennec activities --'; $A 'dumpsys package org.mozilla.fennec_fdroid 2>/dev/null | grep -i -m6 \"Activity Resolver\\|org.mozilla\"' 2>/dev/null | head -8; echo '-- lx04 listen --'; $A 'ss -ltn 2>/dev/null' 2>/dev/null | head -14; echo '== END_UF_R =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:01:15Z",
+  "request_id": "31170db2-4bb9-4021-8f13-5254f5a42e37"
+}
