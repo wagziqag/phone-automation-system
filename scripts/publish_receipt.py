@@ -92,8 +92,10 @@ def main():
     if st == STATUS_TIMEOUT:
         dead = dict(rec)
         dead["dead_lettered_at"] = rec["received_at"]
-        dead["hint"] = ("查 MI9 result_queue_local.json / diagnostics/gitee-snapshot.json；"
-                        "若为裁剪，装 mi9/4py_patch.py 写单文件回执后重投")
+        dead["hint"] = ("GitHub 侧 relay_catcher.py 已在投递瞬间高频捕获（4.py 未修改）；"
+                        "仍超时则查 diagnostics/catcher.json、MI9 result_queue_local.json "
+                        "与 diagnostics/gitee-snapshot.json，确认 4.py 是否在线、"
+                        "回执是否被 10 条窗口裁剪后重投")
         ok3 = put(f"dead_letter/{rid}.json", dead)
     log(f"✅ 回执落盘 id={rid} status={st} reason={reason} "
         f"(单文件={ok1}, latest={ok2}, 死信={ok3 if st==STATUS_TIMEOUT else 'n/a'})")

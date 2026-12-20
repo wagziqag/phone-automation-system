@@ -95,9 +95,10 @@ def write_out(rec):
                 f"- exit_code: `{rc}`\n- reason: `{reason}`\n"
                 f"- output:\n```\n{str(out)[:4000]}\n```\n")
     else:
-        text = (f"### ⏳ 未拿到回执\n- id: `{TARGET}`\n- 等待 {WAIT}s 超时\n"
+        text = (f"### ⏳ 未拿到回执\n- id: `{TARGET}`\n- 等待 {WAIT}s 超时"
+                f"（catcher 已先行捕获 {os.environ.get('CATCH_WAIT_SECONDS','260')}s）\n"
                 f"- 可能原因：回执被 10 条上限裁剪 / 命令滞留 / MI9 未在线\n"
-                f"- 已在 `dead_letter/` 留档\n")
+                f"- 查 `diagnostics/catcher.json` 与 `dead_letter/`\n")
     summary = os.environ.get("GITHUB_STEP_SUMMARY", "")
     if summary:
         with open(summary, "a", encoding="utf-8") as f: f.write(text)
