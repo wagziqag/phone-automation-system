@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:03:41Z",
+  "schema_version": "2",
+  "cmd_id": "f097086d3f30",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "f097086d3f30",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_FIX_C1 ==\n[com.xiaomi.micolauncher_preferences.xml]\n    <string name=\"com.xiaomi.micolauncher.module.NetworkMonitor.LastSSID\">nova13</string>\n    <string name=\"com.xiaomi.micolauncher.module.NetworkMonitor.LastBSSID\">16:43:a9:fe:a4:0f</string>\n    <boolean name=\"mic_mute\" value=\"false\" />\n[options.for.com.xiaomi.micolauncher.xml]\n    <string name=\"protect.client\">10018;1005;0.1.5-p7-mico-SNAPSHOT;DEFAULT;com.xiaomi.micolauncher;com.xiaomi.micolauncher;zh_CN;;and;</string>\n-- 前台 --\n    mResumedActivity: ActivityRecord{81f57d0 u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity t5683}\n== END_SP_FIX_C1 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:03:34Z",
+    "elapsed_ms": 401,
+    "via": "relay",
+    "attempt_id": "f097086d3f30",
+    "fence_seen": 23408,
+    "cmd_sha256": "e045242e3d5efa05",
+    "cmd_len": 440,
+    "cmd_head": "echo '== SP_FIX_C1 =='; A='adb -s 192.168.43.103:5555 shell'"
+  }
+}
