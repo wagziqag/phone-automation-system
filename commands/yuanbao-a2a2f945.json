@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== capsule.py defs =='; wc -l ~/Sesame-AG/serve-debug/capsule.py ~/Sesame-AG/serve-debug/capsule_mod.py 2>/dev/null; grep -n '^class \\|^def \\|^    def ' ~/Sesame-AG/serve-debug/capsule.py 2>/dev/null | head -40; echo '== manifest =='; head -35 ~/capsule/AndroidManifest.xml 2>/dev/null; echo '== top level =='; ls ~/capsule 2>/dev/null | head -60; echo '== END C2 =='; true",
+  "cmd": "echo '== capsule.py defs =='; wc -l ~/Sesame-AG/serve-debug/capsule.py ~/Sesame-AG/serve-debug/capsule_mod.py 2>/dev/null; grep -n '^class \\|^def \\|^    def ' ~/Sesame-AG/serve-debug/capsule.py 2>/dev/null | head -40; echo '== manifest =='; head -35 ~/capsule/AndroidManifest.xml 2>/dev/null; echo '== top level =='; ls ~/capsule 2>/dev/null | head -60; echo '== END C2 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T09:08:24Z",
+  "request_id": "a2a2f945-f261-4120-863f-0c029e9542fb"
+}
