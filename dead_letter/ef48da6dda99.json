@@ -1,0 +1,15 @@
+{
+  "schema_version": "2",
+  "id": "ef48da6dda99",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-20T13:17:52Z",
+  "source": "mi9:4.py → gitee → github:receipts",
+  "dead_lettered_at": "2026-12-20T13:17:52Z",
+  "command": "echo '== SP_FIX_G =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 麦克风静音字段 --'; $A 'dumpsys audio 2>/dev/null | grep -i -E \"microphone|mic.mute|mMute|micmute\" | head -12' 2>/dev/null; echo '-- audio_flinger 输入/静音 --'; $A 'dumpsys media.audio_flinger 2>/dev/null | grep -i -E \"mute|input thread|mic\" | head -12' 2>/dev/null; echo '-- tinymix 中含 mic/mute 控件 --'; $A 'tinymix 2>/dev/null | grep -i -E \"mic|mute|capture\" | head -18' 2>/dev/null; echo '-- audio 属性 --'; $A 'getprop 2>/dev/null | grep -i -E \"audio|mic\" | head -14' 2>/dev/null; echo '== END_SP_FIX_G =='; true",
+  "retry": "python3 scripts/dlq_retry.py --id ef48da6dda99 --confirm",
+  "hint": "GitHub 侧 relay_catcher.py 已在投递瞬间高频捕获（4.py 未修改）；仍超时则查 diagnostics/catcher.json、MI9 result_queue_local.json 与 diagnostics/gitee-snapshot.json，确认 4.py 是否在线、回执是否被 10 条窗口裁剪后重投"
+}
