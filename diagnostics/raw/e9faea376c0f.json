@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T11:59:27Z",
+  "schema_version": "2",
+  "cmd_id": "e9faea376c0f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "e9faea376c0f",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CP_Z5B ==\n-- MI9→LX04 HTTP --\n18990=501\n18995=000\n19951=000\n19956=200\n18916=200\n18917=200\n-- offline.html head --\n<!DOCTYPE html>\n<html lang=\"zh-CN\"><head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=800,height=480,user-scalable=no\">\n<title>LX04 离线兜底</title>\n<style>\n  html,body{margin:0;padding:0;height:100%;background:#0b1017;color:#dfe8f0;\n    font-family:-apple-system,\"Noto Sans CJK SC\",sans-serif;overflow:hidden}\n  #hd{height:34px;display:flex;align-items:center;justify-content:space-between;\n    padding:0 12px;background:#121a24;border-bottom:1px solid #1f2a36;font-size:12px}\n-- 可观测实物 --\n-rw-------. 1 u0_a264 u0_a264 396942 Dec 15 11:18 /data/data/com.termux/files/home/capsule/LX04/watch.log\n-- outbox 最新 --\n20261211-135010-dd0a2f25.log\n_archive\n20261211-133444-9ffc524b.log\n== END_CP_Z5B ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T11:59:21Z",
+    "elapsed_ms": 294,
+    "via": "relay",
+    "attempt_id": "e9faea376c0f",
+    "fence_seen": 23131,
+    "cmd_sha256": "30ca8b8f557a413b",
+    "cmd_len": 505,
+    "cmd_head": "echo '== CP_Z5B =='; echo '-- MI9→LX04 HTTP --'; for x in 18"
+  }
+}
