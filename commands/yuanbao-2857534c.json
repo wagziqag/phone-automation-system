@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== LX_W1 =='; echo '-- now --'; date -u '+%F %T UTC'; echo '-- turn.log --'; ls -l ~/capsule/LX04/turn.log 2>/dev/null; tail -3 ~/capsule/LX04/turn.log 2>/dev/null | cut -c1-160; echo '-- 18913 last --'; curl -s -m 2 http://127.0.0.1:18913/last 2>/dev/null | head -c 260; echo; echo '-- outbox --'; ls -t ~/state/outbox 2>/dev/null | head -4; echo '-- mqtt-ish files today --'; ls -lt ~/mosquitto ~/capsule/LX04 2>/dev/null | head -12; echo '== END_LX_W1 =='; true",
+  "cmd": "echo '== LX_W1 =='; echo '-- now --'; date -u '+%F %T UTC'; echo '-- turn.log --'; ls -l ~/capsule/LX04/turn.log 2>/dev/null; tail -3 ~/capsule/LX04/turn.log 2>/dev/null | cut -c1-160; echo '-- 18913 last --'; curl -s -m 2 http://127.0.0.1:18913/last 2>/dev/null | head -c 260; echo; echo '-- outbox --'; ls -t ~/state/outbox 2>/dev/null | head -4; echo '-- mqtt-ish files today --'; ls -lt ~/mosquitto ~/capsule/LX04 2>/dev/null | head -12; echo '== END_LX_W1 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:20:03Z",
+  "request_id": "2857534c-76e9-4b70-a5ce-7f302acf7077"
+}
