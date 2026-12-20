@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:49:13Z",
+  "schema_version": "2",
+  "cmd_id": "f4f5f21724ef",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "f4f5f21724ef",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_CONT_A ==\n-- adb devices --\nList of devices attached\n\n-- 4.py / 相关进程 --\nu0_a264  23366 23239  1  2022 pts/0    00:00:10 python 4.py\n-- 端口 --\n  18912=000\n  18913=000\n  1883=000\n  8083=000\n  18902=000\n  8022=000\n-- 网络 --\n-- 到 LX04 IP --\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\nrtt min/avg/max/mdev = 159.704/159.704/159.704/0.000 ms\n== END_CONT_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:49:06Z",
+    "elapsed_ms": 355,
+    "via": "relay",
+    "attempt_id": "f4f5f21724ef",
+    "fence_seen": 23482,
+    "cmd_sha256": "49cfd4333d107082",
+    "cmd_len": 549,
+    "cmd_head": "echo '== SP_CONT_A =='; echo '-- adb devices --'; adb device"
+  }
+}
