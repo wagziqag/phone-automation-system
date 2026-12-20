@@ -1,0 +1,15 @@
+{
+  "schema_version": "2",
+  "id": "1ca92eddf43e",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-20T10:31:34Z",
+  "source": "mi9:4.py → gitee → github:receipts",
+  "dead_lettered_at": "2026-12-20T10:31:34Z",
+  "command": "echo '== LXSPEC_F =='; echo '-- tcp 1883 --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"loop=\",s.connect_ex((\"127.0.0.1\",1883)));s.close()'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"lan=\",s.connect_ex((\"192.168.43.166\",1883)));s.close()'; echo '-- mosquitto bin --'; command -v mosquitto 2>/dev/null || echo no-bin; echo '-- cfg refs --'; grep -rh -i 'mosquitto\\|broker' ~/lx04 ~/lx04dl 2>/dev/null | head -10; echo '-- mqtt logs --'; tail -3 ~/capsule/LX04/mqtt_keep.log 2>/dev/null; tail -3 ~/tmp/mqtt_tap.log 2>/dev/null; echo '== END_LXSPEC_F =='; true",
+  "retry": "python3 scripts/dlq_retry.py --id 1ca92eddf43e --confirm",
+  "hint": "GitHub 侧 relay_catcher.py 已在投递瞬间高频捕获（4.py 未修改）；仍超时则查 diagnostics/catcher.json、MI9 result_queue_local.json 与 diagnostics/gitee-snapshot.json，确认 4.py 是否在线、回执是否被 10 条窗口裁剪后重投"
+}
