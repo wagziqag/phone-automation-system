@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T11:01:58Z",
+  "schema_version": "2",
+  "cmd_id": "8e5915f338b5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "8e5915f338b5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== UF_R ==\n-- VIEW intent resolve --\npriority=0 preferredOrder=0 match=0x208000 specificIndex=-1 isDefault=true\norg.mozilla.fennec_fdroid/org.mozilla.fenix.IntentReceiverActivity\n-- fennec activities --\n-- lx04 listen --\nState      Recv-Q Send-Q Local Address:Port               Peer Address:Port              \nLISTEN     0      4      127.0.0.1:5037                     *:*                  \nLISTEN     0      32     127.0.0.1:54322                    *:*                  \nLISTEN     0      32     127.0.0.1:54323                    *:*                  \nLISTEN     0      50       ::ffff:192.168.43.103:35074                   :::*                  \nLISTEN     0      50          :::18917                   :::*                  \nLISTEN     0      4           :::5555                    :::*                  \n== END_UF_R ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T11:01:53Z",
+    "elapsed_ms": 454,
+    "via": "relay",
+    "attempt_id": "8e5915f338b5",
+    "fence_seen": 22848,
+    "cmd_sha256": "7ed4a6b881bba493",
+    "cmd_len": 494,
+    "cmd_head": "echo '== UF_R =='; A='adb -s 192.168.43.103:5555 shell'; ech"
+  }
+}
