@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:38:42Z",
+  "schema_version": "2",
+  "cmd_id": "99d1ad0cf875",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "99d1ad0cf875",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== INV2 ==\nList of devices attached\n\n-- 18912 --\n000\n-- pcm dir --\n-- broker --\n111\n== END_INV2 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:38:36Z",
+    "elapsed_ms": 155,
+    "via": "relay",
+    "attempt_id": "99d1ad0cf875",
+    "fence_seen": 23442,
+    "cmd_sha256": "2087f3a148c295bd",
+    "cmd_len": 470,
+    "cmd_head": "echo '== INV2 =='; adb devices 2>/dev/null | head -4; echo '"
+  }
+}
