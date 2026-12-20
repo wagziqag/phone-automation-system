@@ -1,0 +1,126 @@
+{
+  "ts": "2026-12-20T06:29:24Z",
+  "target_id": "c5136a90-8867-459e-8f5d-e08dabd43317",
+  "cmd_queue": {
+    "type": "dict",
+    "keys": [
+      "queue"
+    ],
+    "list_fields": {
+      "queue": 1
+    },
+    "count": 1,
+    "last": [
+      {
+        "command": "adb -s 192.168.43.103:5555 shell 'rm -f /sdcard/Android/data/com.lx04.capsule/files/desk.log; am force-stop com.lx04.cap",
+        "_keys": [
+          "cmd_id",
+          "command",
+          "_ts"
+        ]
+      }
+    ]
+  },
+  "result_queue": {
+    "type": "dict",
+    "keys": [
+      "results",
+      "updated",
+      "kept"
+    ],
+    "list_fields": {
+      "results": 10
+    },
+    "count": 10,
+    "last": [
+      {
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      }
+    ]
+  },
+  "target_in_cmd_queue": false,
+  "target_in_result_queue": false,
+  "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
+}
