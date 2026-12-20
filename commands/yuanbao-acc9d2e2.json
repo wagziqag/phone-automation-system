@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z6 =='; echo '-- 18990 body --'; curl -s -m 2 http://192.168.43.103:18990/ 2>/dev/null | head -c 180; echo; echo '-- 18916 body --'; curl -s -m 2 http://192.168.43.103:18916/ 2>/dev/null | head -c 180; echo; echo '-- kiosk/fennec 实物 --'; find ~/capsule ~/lx04mod -maxdepth 3 \\( -iname '*kiosk*' -o -iname '*fennec*' -o -iname '*gecko*' \\) 2>/dev/null | head -12; echo '-- P4 topic 落点 --'; grep -rl 'lx04/+/state\\|lx04/.*state' ~/capsule/LX04 ~/lx04voice 2>/dev/null | head -8; echo '-- MI9 侧 mqtt 客户端 --'; ls -1 ~/lx04/mqtt_min.py ~/ofm-pipecat/mqtt_client.py 2>/dev/null; echo '== END_CP_Z6 =='; true",
+  "cmd": "echo '== CP_Z6 =='; echo '-- 18990 body --'; curl -s -m 2 http://192.168.43.103:18990/ 2>/dev/null | head -c 180; echo; echo '-- 18916 body --'; curl -s -m 2 http://192.168.43.103:18916/ 2>/dev/null | head -c 180; echo; echo '-- kiosk/fennec 实物 --'; find ~/capsule ~/lx04mod -maxdepth 3 \\( -iname '*kiosk*' -o -iname '*fennec*' -o -iname '*gecko*' \\) 2>/dev/null | head -12; echo '-- P4 topic 落点 --'; grep -rl 'lx04/+/state\\|lx04/.*state' ~/capsule/LX04 ~/lx04voice 2>/dev/null | head -8; echo '-- MI9 侧 mqtt 客户端 --'; ls -1 ~/lx04/mqtt_min.py ~/ofm-pipecat/mqtt_client.py 2>/dev/null; echo '== END_CP_Z6 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:59:38Z",
+  "request_id": "acc9d2e2-9f9e-4efd-9125-10c95e5a2e09"
+}
