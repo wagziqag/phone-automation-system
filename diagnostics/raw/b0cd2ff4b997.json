@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:59:21Z",
+  "schema_version": "2",
+  "cmd_id": "b0cd2ff4b997",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "b0cd2ff4b997",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== SP_FIX_C ==\n-- prefs 里 mic/mute 键值 --\n[com.xiaomi.micolauncher_preferences.xml]\n[options.for.com.xiaomi.micolauncher.xml]\n[aivs_cloud_control.xml]\n[miot.xml]\n-- 当前前台 --\n    mResumedActivity: ActivityRecord{81f57d0 u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity t5683}\n-- uiautomator 控件树 mic 相关 --\n== END_SP_FIX_C ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:59:15Z",
+    "elapsed_ms": 3998,
+    "via": "relay",
+    "attempt_id": "b0cd2ff4b997",
+    "fence_seen": 23390,
+    "cmd_sha256": "768e7f5293e4ddf3",
+    "cmd_len": 733,
+    "cmd_head": "echo '== SP_FIX_C =='; A='adb -s 192.168.43.103:5555 shell';"
+  }
+}
