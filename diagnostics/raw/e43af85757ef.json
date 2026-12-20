@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T09:45:43Z",
+  "schema_version": "2",
+  "cmd_id": "e43af85757ef",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "e43af85757ef",
+    "method": "auto",
+    "rc": 2,
+    "stdout": "== STEP1_VH ==\n127.0.0.1:18900=200\n127.0.0.1:18912=000\n127.0.0.1:18913=404\n127.0.0.1:18901=404\n127.0.0.1:18902=401\n192.168.43.103:18916=000\n192.168.43.103:18911=000\n192.168.43.103:18917=000\n-- vsrv pid --\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 1: Bad substitution\n",
+    "timestamp": "2026-12-20T09:45:34Z",
+    "elapsed_ms": 297,
+    "via": "relay",
+    "attempt_id": "e43af85757ef",
+    "fence_seen": 22465,
+    "cmd_sha256": "be821dd14717c404",
+    "cmd_len": 731,
+    "cmd_head": "echo '== STEP1_VH =='; for x in 127.0.0.1:18900 127.0.0.1:18"
+  }
+}
