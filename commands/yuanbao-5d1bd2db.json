@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_B =='; K=~/capsule/assets/panel/kiosk.html; A='adb -s 192.168.43.103:5555 shell'; echo '-- kiosk fetch/url 行 --'; grep -n -i 'fetch\\|http://\\|/api\\|/dump\\|/last\\|setInterval\\|location' $K 2>/dev/null | head -14; echo '-- 关键页落点 --'; for n in desktop.html capsule_detect.js lx04_miku_world.html; do printf '%s=' $n; find ~/capsule ~/lx04mod -maxdepth 4 -name $n 2>/dev/null | head -1; done; echo '-- Fennec 进程 --'; $A 'ps -A 2>/dev/null | grep -i fennec' 2>/dev/null | head -4; echo '-- 前台 --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -2' 2>/dev/null; echo '-- 18990 响应头/标题 --'; curl -s -m 2 http://192.168.43.103:18990/ 2>/dev/null | grep -i -m2 'title\\|<h1'; echo '== END_SP_B =='; true",
+  "cmd": "echo '== SP_B =='; K=~/capsule/assets/panel/kiosk.html; A='adb -s 192.168.43.103:5555 shell'; echo '-- kiosk fetch/url 行 --'; grep -n -i 'fetch\\|http://\\|/api\\|/dump\\|/last\\|setInterval\\|location' $K 2>/dev/null | head -14; echo '-- 关键页落点 --'; for n in desktop.html capsule_detect.js lx04_miku_world.html; do printf '%s=' $n; find ~/capsule ~/lx04mod -maxdepth 4 -name $n 2>/dev/null | head -1; done; echo '-- Fennec 进程 --'; $A 'ps -A 2>/dev/null | grep -i fennec' 2>/dev/null | head -4; echo '-- 前台 --'; $A 'dumpsys activity activities 2>/dev/null | grep -i mResumedActivity | head -2' 2>/dev/null; echo '-- 18990 响应头/标题 --'; curl -s -m 2 http://192.168.43.103:18990/ 2>/dev/null | grep -i -m2 'title\\|<h1'; echo '== END_SP_B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T12:36:10Z",
+  "request_id": "5d1bd2db-9d51-4ebf-9792-c38faae465f2"
+}
