@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:53:51Z",
+  "schema_version": "2",
+  "cmd_id": "8d4d1c4a78f5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "8d4d1c4a78f5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== FSPEC_N ==\n-- adb bin --\n/data/data/com.termux/files/usr/bin/adb\n-- adb devices --\nList of devices attached\n192.168.43.103:5555\tdevice\n\n-- tcp 5555 --\nlx5555= 0\n-- 18913 routes --\n/health=200\n/last=200\n/stats=404\n/dump=404\n-- local pcm dir --\n-- asrd procs --\n20728|adb -L tcp:5037 fork-server server --reply-fd 4\n722|/data/data/com.termux/files/usr/bin/sh -c echo '== FSPEC_N =='; echo '-- adb bin --'; command -\n739|/data/data/com.termux/files/usr/bin/sh -c echo '== FSPEC_N =='; echo '-- adb bin --'; command -\n8968|python3 asrd.py\n== END_FSPEC_N ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:53:42Z",
+    "elapsed_ms": 1831,
+    "via": "relay",
+    "attempt_id": "8d4d1c4a78f5",
+    "fence_seen": 22805,
+    "cmd_sha256": "25866b55403999f0",
+    "cmd_len": 818,
+    "cmd_head": "echo '== FSPEC_N =='; echo '-- adb bin --'; command -v adb 2"
+  }
+}
