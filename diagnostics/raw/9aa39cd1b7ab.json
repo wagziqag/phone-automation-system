@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T13:50:26Z",
+  "schema_version": "2",
+  "cmd_id": "9aa39cd1b7ab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "9aa39cd1b7ab",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== WHY_A ==\n-- 设备 --\nList of devices attached\n\n-- 语音/厂商栈进程 --\n-- 相关属性 --\n-- hb.json --\n\n== END_WHY_A ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T13:50:21Z",
+    "elapsed_ms": 88,
+    "via": "relay",
+    "attempt_id": "9aa39cd1b7ab",
+    "fence_seen": 23487,
+    "cmd_sha256": "17b13d33abf83e5f",
+    "cmd_len": 526,
+    "cmd_head": "echo '== WHY_A =='; A='adb -s 192.168.43.103:5555 shell'; ec"
+  }
+}
