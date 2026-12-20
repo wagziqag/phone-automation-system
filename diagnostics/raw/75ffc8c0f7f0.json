@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:49:23Z",
+  "schema_version": "2",
+  "cmd_id": "75ffc8c0f7f0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "75ffc8c0f7f0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== FSPEC_I1 ==\n# live2d-pseudo3d\n\n**name**: live2d-pseudo3d\n**description**: LX04 胶囊 Live2D 呈现层（伪 3D、命中区域、表情/动作/口型）。当出现\"人物不跟手/点击没反应/表情不换/嘴不动/画面卡/加载白屏\"时自动调用。\n\n## 资产与接口\n- 页面：`assets/avatar.html`（Chrome 61 可用子集），模型默认 `haru/haru_greeter_t03.model3.json`。\n- JS API：`window.avatar` = `load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats|hit|lastHit|react`。\n- 新增命中层：`hit(x,y)` 返回 `head|face|body|hand|blank`（坐标可为像素或 -1~1 归一化）；`react(zone)` 按区域分派动作+表情；`lastHit()` 取最近一次判定。\n\n## 五层伪 3D\n1. 背景层（远景）\n2. 人物模型层（cubism 渲染）\n3. 前景遮挡层（发丝/手部）\n4. 视差层（跟手位移，`gx/gy` 归一化 -1~1）\n5. HUD 层（字幕/状态）\n\n## 步骤\n1. 白屏 → 先看 `stats()` 是否 ready；不 ready 看 `fallback` 日志（多为 WebGL 或模型 JSON 版本问题）。\n2. 不跟手 → 查 pointermove 是否被 pinch 分支提前 return（`_pinch0>4` 会吞掉单指移动）。\n3. 点击无反应 → 确认 `touch` 开着、`lastHit()` 有更新；`zone=blank` 说明点在模型包围盒外，属正常。\n4. 嘴不动 → `mouth` 值是否在 0~1 变化；speakStart 后靠 ticker 平滑到 mouthTarget。\n5. 卡顿 → `fpsCap` 默认 15，1GB RAM 机型不要上调超过 20。\n\n## 判据\n- `stats().fps` 稳定 ≥12 视为可用；`memMB` 持续增长视为泄漏。\n- `hit` 的包围盒取自 `model.getBounds()`；取不到时退化为画布比例分区（0.34/0.62）。\n\n## 已踩坑\n- Chrome 61 不支持 `ResizeObserver`、`OffscreenCanvas`、ES module，任何 polyfill 都不如直接删。\n- `model.expression('')` 传空串会让表情塌陷，必须先判空。\n- 桌面图标/悬浮窗是 `TYPE_ACCESSIBILITY_OVERLAY`，WebView 内 pointer 事件与原生触摸是两套坐标系，混用会偏。\n\n## 红线\n- 不改模型授权文件、不替换官方 model3.json 结构。\n- 不在主线程做 >16ms 的同步计算（会直接掉帧）。\n\n== END_FSPEC_I1 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:49:15Z",
+    "elapsed_ms": 24,
+    "via": "relay",
+    "attempt_id": "75ffc8c0f7f0",
+    "fence_seen": 22780,
+    "cmd_sha256": "48b83d8b30a5bdc4",
+    "cmd_len": 113,
+    "cmd_head": "echo '== FSPEC_I1 =='; cat ~/capsule/skills/live2d-pseudo3d."
+  }
+}
