@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SWITCH_B =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- LX04 监听端口(ss) --'; $A 'ss -ltn 2>/dev/null | head -18' 2>/dev/null; echo '-- 本机 curl 控制口 --'; $A 'curl -s -m 1 -o /dev/null -w \"18879=%{http_code}\" http://127.0.0.1:18879/info 2>/dev/null; echo; curl -s -m 1 -o /dev/null -w \"18917=%{http_code}\" http://127.0.0.1:18917/dump 2>/dev/null; echo' 2>/dev/null; echo '-- miot/mibrain/ubus 锚点 --'; $A 'which ubus miot micli 2>/dev/null; ls -1 /usr/bin/ubus /usr/lib/libvpm.so /vendor/lib/libvpm.so 2>/dev/null' 2>/dev/null; echo '-- launcher 包内 mute 关键词 --'; $A 'pm dump com.xiaomi.micolauncher 2>/dev/null | grep -i -E \"mic_mute|micMute|microphone\" | head -10' 2>/dev/null; echo '-- mic_mute pref --'; $A 'grep -i mic_mute /data/user/0/com.xiaomi.micolauncher/shared_prefs/com.xiaomi.micolauncher_preferences.xml 2>/dev/null' 2>/dev/null; echo '-- dumpsys audio 静音 --'; $A 'timeout 12 dumpsys audio 2>/dev/null | grep -i -E \"mic mute|mute affected|Muted:\" | head -10' 2>/dev/null; echo '== END_SWITCH_B =='; true",
+  "cmd": "echo '== SWITCH_B =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- LX04 监听端口(ss) --'; $A 'ss -ltn 2>/dev/null | head -18' 2>/dev/null; echo '-- 本机 curl 控制口 --'; $A 'curl -s -m 1 -o /dev/null -w \"18879=%{http_code}\" http://127.0.0.1:18879/info 2>/dev/null; echo; curl -s -m 1 -o /dev/null -w \"18917=%{http_code}\" http://127.0.0.1:18917/dump 2>/dev/null; echo' 2>/dev/null; echo '-- miot/mibrain/ubus 锚点 --'; $A 'which ubus miot micli 2>/dev/null; ls -1 /usr/bin/ubus /usr/lib/libvpm.so /vendor/lib/libvpm.so 2>/dev/null' 2>/dev/null; echo '-- launcher 包内 mute 关键词 --'; $A 'pm dump com.xiaomi.micolauncher 2>/dev/null | grep -i -E \"mic_mute|micMute|microphone\" | head -10' 2>/dev/null; echo '-- mic_mute pref --'; $A 'grep -i mic_mute /data/user/0/com.xiaomi.micolauncher/shared_prefs/com.xiaomi.micolauncher_preferences.xml 2>/dev/null' 2>/dev/null; echo '-- dumpsys audio 静音 --'; $A 'timeout 12 dumpsys audio 2>/dev/null | grep -i -E \"mic mute|mute affected|Muted:\" | head -10' 2>/dev/null; echo '== END_SWITCH_B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T14:36:47Z",
+  "request_id": "3b8b1e48-01ff-49d7-86b9-f60c581bdf8b"
+}
