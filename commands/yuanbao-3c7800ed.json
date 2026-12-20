@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== D3C_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- relay alive --'; $A 'echo adb_ok' 2>/dev/null | head -1; echo '-- snd nodes --'; timeout 6 $A 'ls /dev/snd/ 2>/dev/null' 2>/dev/null | tr '\\n' ' ' | head -c 300; echo; echo '-- tinycap --'; timeout 6 $A 'which tinycap; tinycap 2>&1 | head -6' 2>/dev/null | head -c 400; echo; echo '-- 19998 --'; curl -s -m 2 -o /dev/null -w '%{http_code}\\n' http://192.168.43.103:19998/ 2>/dev/null; echo '-- D3c short (2s, timeout wrapped) --'; timeout 8 $A 'timeout 4 tinycap /sdcard/lx04/mic/probe_d3.raw -D 0 -d 3 -c 1 -r 16000 -b 16 -T 2; ls -l /sdcard/lx04/mic/probe_d3.raw 2>/dev/null' 2>/dev/null | tail -3; echo '== END_D3C_A =='; true",
+  "cmd": "echo '== D3C_A =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- relay alive --'; $A 'echo adb_ok' 2>/dev/null | head -1; echo '-- snd nodes --'; timeout 6 $A 'ls /dev/snd/ 2>/dev/null' 2>/dev/null | tr '\\n' ' ' | head -c 300; echo; echo '-- tinycap --'; timeout 6 $A 'which tinycap; tinycap 2>&1 | head -6' 2>/dev/null | head -c 400; echo; echo '-- 19998 --'; curl -s -m 2 -o /dev/null -w '%{http_code}\\n' http://192.168.43.103:19998/ 2>/dev/null; echo '-- D3c short (2s, timeout wrapped) --'; timeout 8 $A 'timeout 4 tinycap /sdcard/lx04/mic/probe_d3.raw -D 0 -d 3 -c 1 -r 16000 -b 16 -T 2; ls -l /sdcard/lx04/mic/probe_d3.raw 2>/dev/null' 2>/dev/null | tail -3; echo '== END_D3C_A =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T20:56:20Z",
+  "request_id": "3c7800ed-32a2-4796-aff8-e15e384f017d"
+}
