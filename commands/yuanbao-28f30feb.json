@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== FSPEC_L =='; echo '-- evolve/worldsim/incr 关键词 --'; grep -rl -i 'worldsim\\|世界进化\\|增量资源\\|delta_pack\\|evolve_engine\\|resource_pack' ~/capsule ~/lx04voice ~/state 2>/dev/null | head -18; echo '-- capsule 顶层脚本 --'; ls -1 ~/capsule/*.py ~/capsule/*.sh 2>/dev/null | head -24; echo '== END_FSPEC_L =='; true",
+  "cmd": "echo '== FSPEC_L =='; echo '-- evolve/worldsim/incr 关键词 --'; grep -rl -i 'worldsim\\|世界进化\\|增量资源\\|delta_pack\\|evolve_engine\\|resource_pack' ~/capsule ~/lx04voice ~/state 2>/dev/null | head -18; echo '-- capsule 顶层脚本 --'; ls -1 ~/capsule/*.py ~/capsule/*.sh 2>/dev/null | head -24; echo '== END_FSPEC_L =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T10:50:21Z",
+  "request_id": "28f30feb-9324-4833-93b5-c6271dca119e"
+}
