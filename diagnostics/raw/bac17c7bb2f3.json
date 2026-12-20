@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T09:53:11Z",
+  "schema_version": "2",
+  "cmd_id": "bac17c7bb2f3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "bac17c7bb2f3",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== STEP5_EVAL ==\n-- git state --\nno-git\n-- 顶层总数 --\n119\n-- java 源码 --\nFaceActivity.java\nfa3.java\nfa4.java\nfa5.java\nfa6.java\nfa7.java\nfa8.java\nfa9.java\nfaa.java\njava_count=9\n-- 白名单核心 --\n-rw-------. 1 u0_a264 u0_a264 4885 Dec 20 16:39 AndroidManifest.xml\n\nskills/:\ntotal 24\n-rw-------. 1 u0_a264 u0_a264 2614 Dec 16 15:47 capsule-voice-loop.md\n-rw-------. 1 u0_a264 u0_a264 2367 Dec 16 15:48 desktop-interact.md\n-rw-------. 1 u0_a264 u0_a264 2080 Dec 16 15:49 evolve.md\n-rw-------. 1 u0_a264 u0_a264 2170 Dec 16 15:48 live2d-pseudo3d.md\n-rw-------. 1 u0_a264 u0_a264 2091 Dec 20 17:52 model-gateway.md\n-rw-------. 1 u0_a264 u0_a264 2091 Dec 20 17:52 model-gateway.md.bak_1220175219\n-- 排除目录体积 --\n15M\tshots\n173M\tLX04\n18M\tbackup\n25M\tbuild\n5.9M\tbk_apk\n-- 最近改动 --\ntotal 6928\ndrwx------.  2 u0_a264 u0_a264    4096 12-20_17:52 skills\ndrwx------.  6 u0_a264 u0_a264    4096 12-20_17:40 build\n-rw-------.  1 u0_a264 u0_a264    4885 12-20_16:39 AndroidManifest.xml\n-rw-------.  1 u0_a264 u0_a264    4886 12-20_16:39 AndroidManifest.xml.bak_hwacc\n-rw-------.  1 u0_a264 u0_a264    4443 12-20_14:07 AndroidManifest.xml.bak_hwaccel\n-rw-------.  1 u0_a264 u0_a264    2346 12-20_13:11 build8.sh\n-rw-------.  1 u0_a264 u0_a264    4096 12-20_09:11 AndroidManifest.xml.bak_desktop\ndrwx------.  2 u0_a264 u0_a264    4096 12-19_14:47 tools\n-- 备份文件 --\nskills/model-gateway.md.bak_1220175219\n== END_STEP5_EVAL ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T09:53:05Z",
+    "elapsed_ms": 160,
+    "via": "relay",
+    "attempt_id": "bac17c7bb2f3",
+    "fence_seen": 22498,
+    "cmd_sha256": "dbe26fbd58b1c696",
+    "cmd_len": 577,
+    "cmd_head": "echo '== STEP5_EVAL =='; cd ~/capsule || exit 1; echo '-- gi"
+  }
+}
