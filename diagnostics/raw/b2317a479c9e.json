@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T09:35:22Z",
+  "schema_version": "2",
+  "cmd_id": "b2317a479c9e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "b2317a479c9e",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== D3 ==\n-rw-------. 1 u0_a264 u0_a264 36839 Dec 20 07:25 /data/data/com.termux/files/home/lx04voice/voice_srv.py\n-- vs12 --\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/lx04voice/voice_srv.py\", line 995, in <module>\n    main()\n    ~~~~^^\n  File \"/data/data/com.termux/files/home/lx04voice/voice_srv.py\", line 989, in main\n    srv = ThreadingHTTPServer(('0.0.0.0', PORT), Hd)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 457, in __init__\n    self.server_bind()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/server.py\", line 148, in server_bind\n    socketserver.TCPServer.server_bind(self)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 478, in server_bind\n    self.socket.bind(self.server_address)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 98] Address already in use\nFORTIFY: pthread_mutex_lock called on a destroyed mutex (0x7679aa00d8)\n-- srvlog tail --\n[12-20 17:34:37] SEG ms=3280 peak=746 rms=76 thr=61\n[12-20 17:34:42] SEG ms=3820 peak=619 rms=50 thr=59\n[12-20 17:34:48] SEG ms=3740 peak=797 rms=62 thr=63\n[12-20 17:34:53] SEG ms=4020 peak=690 rms=46 thr=54\n[12-20 17:34:58] SEG ms=3980 peak=652 rms=61 thr=61\n[12-20 17:35:04] SEG ms=1460 peak=494 rms=53 thr=55\n[12-20 17:35:09] SEG ms=3460 peak=2498 rms=111 thr=70\n[12-20 17:35:15] SEG ms=3740 peak=958 rms=96 thr=70\n-- 18912 health --\n000\n== END D3 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T09:35:18Z",
+    "elapsed_ms": 70,
+    "via": "relay",
+    "attempt_id": "b2317a479c9e",
+    "fence_seen": 22412,
+    "cmd_sha256": "d48ae827d4e11718",
+    "cmd_len": 374,
+    "cmd_head": "echo '== D3 =='; ls -l ~/voice_srv.py ~/lx04voice/voice_srv."
+  }
+}
