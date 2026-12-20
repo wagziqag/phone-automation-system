@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== SP_FIX_G =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 麦克风静音字段 --'; $A 'dumpsys audio 2>/dev/null | grep -i -E \"microphone|mic.mute|mMute|micmute\" | head -12' 2>/dev/null; echo '-- audio_flinger 输入/静音 --'; $A 'dumpsys media.audio_flinger 2>/dev/null | grep -i -E \"mute|input thread|mic\" | head -12' 2>/dev/null; echo '-- tinymix 中含 mic/mute 控件 --'; $A 'tinymix 2>/dev/null | grep -i -E \"mic|mute|capture\" | head -18' 2>/dev/null; echo '-- audio 属性 --'; $A 'getprop 2>/dev/null | grep -i -E \"audio|mic\" | head -14' 2>/dev/null; echo '== END_SP_FIX_G =='; true",
+  "cmd": "echo '== SP_FIX_G =='; A='adb -s 192.168.43.103:5555 shell'; echo '-- dumpsys audio 麦克风静音字段 --'; $A 'dumpsys audio 2>/dev/null | grep -i -E \"microphone|mic.mute|mMute|micmute\" | head -12' 2>/dev/null; echo '-- audio_flinger 输入/静音 --'; $A 'dumpsys media.audio_flinger 2>/dev/null | grep -i -E \"mute|input thread|mic\" | head -12' 2>/dev/null; echo '-- tinymix 中含 mic/mute 控件 --'; $A 'tinymix 2>/dev/null | grep -i -E \"mic|mute|capture\" | head -18' 2>/dev/null; echo '-- audio 属性 --'; $A 'getprop 2>/dev/null | grep -i -E \"audio|mic\" | head -14' 2>/dev/null; echo '== END_SP_FIX_G =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T13:09:32Z",
+  "request_id": "bc05be1e-1693-42d6-b6e5-97954c831175"
+}
