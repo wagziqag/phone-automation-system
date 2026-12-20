@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T09:54:51Z",
+  "schema_version": "2",
+  "cmd_id": "faefbcdb99f3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "faefbcdb99f3",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== STEP4_FIX2 ==\n-- 健康标准行 --\n20:- 健康标准：`curl` 实测 18900 与 18902 的 `/v1/models` 带对应 Key 均返回 200（`ofm status` 可能仍报旧配置端口 18901，以实测为准）。\n-- 全文行数 --\n32 model-gateway.md\n== END_STEP4_FIX2 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T09:54:48Z",
+    "elapsed_ms": 45,
+    "via": "relay",
+    "attempt_id": "faefbcdb99f3",
+    "fence_seen": 22507,
+    "cmd_sha256": "f7e3086aad078fef",
+    "cmd_len": 389,
+    "cmd_head": "echo '== STEP4_FIX2 =='; cd ~/capsule/skills || exit 1; cp m"
+  }
+}
