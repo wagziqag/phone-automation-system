@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z1 =='; echo '-- 去程/总线 --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"1883=\",s.connect_ex((\"127.0.0.1\",1883)));s.close()'; echo '-- 18916/18911 --'; for x in 18916 18911 18917 18913 18912 18900; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://127.0.0.1:$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- procs --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-90); case \"$c\" in *4.py*|*asrd.py*|*voice_srv.py*|*mosquitto*|*cli.mjs*) echo \"${p##*/}|$c\";; esac; done; echo '== END_CP_Z1 =='; true",
+  "cmd": "echo '== CP_Z1 =='; echo '-- 去程/总线 --'; python3 -c 'import socket;s=socket.socket();s.settimeout(2);print(\"1883=\",s.connect_ex((\"127.0.0.1\",1883)));s.close()'; echo '-- 18916/18911 --'; for x in 18916 18911 18917 18913 18912 18900; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://127.0.0.1:$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- procs --'; for p in /proc/[0-9]*; do c=$(tr '\\0' ' ' < \"$p/cmdline\" 2>/dev/null | cut -c1-90); case \"$c\" in *4.py*|*asrd.py*|*voice_srv.py*|*mosquitto*|*cli.mjs*) echo \"${p##*/}|$c\";; esac; done; echo '== END_CP_Z1 =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:45:41Z",
+  "request_id": "1470de8f-2687-4f80-8e79-d6e4b7d8565d"
+}
