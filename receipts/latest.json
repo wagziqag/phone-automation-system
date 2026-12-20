@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "349ae8968bd5",
+  "id": "38abc5de7e57",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "== SP_C ==\n-- 8083 监听/连通 --\nMI9_8083=000\nLX04_8083=000\n-- Manifest 里 Face/L2D 声明 --\nandroid:name=\".SettingsActivity\"\nandroid:name=\".PanelActivity\"\nandroid:name=\".MenuEditActivity\"\nandroid:name=\".L2DOverlayService\"\nandroid:name=\".VoiceHudActivity\"\nandroid:name=\".FaceActivity\"\nandroid:name=\".ModelPreviewActivity\"\nandroid:name=\".DesktopActivity\"\n-- kiosk 模块/跳转关键行 --\n97:var API = \"http://\" + location.hostname + \":8083\";\n112:function tick() {\n117:setInterval(tick, 1000); tick();\n119:function status() {\n120:  api(\"/statusbar\").then(function (s) {\n131:setInterval(status, 3000); status();\n134:function loadModules() {\n135:  api(\"/modules\").then(function (r) {\n136:    var list = (r && r.modules) || [];\n144:      el.querySelector(\".t\").textContent = (m.type || \"\").toUpperCase();\n151:  if (m.type === \"url\" && m.target) { location.href = m.target; return; }\n155:    status();\n169:          toast(\"场景完成 \" + s.name); status();\n216:loadModules(); loadScenes();\n217:setInterval(loadModules, 20000);\n== END_SP_C ==\n",
-  "output_b64": "PT0gU1BfQyA9PQotLSA4MDgzIOebkeWQrC/ov57pgJogLS0KTUk5XzgwODM9MDAwCkxYMDRfODA4Mz0wMDAKLS0gTWFuaWZlc3Qg6YeMIEZhY2UvTDJEIOWjsOaYjiAtLQphbmRyb2lkOm5hbWU9Ii5TZXR0aW5nc0FjdGl2aXR5IgphbmRyb2lkOm5hbWU9Ii5QYW5lbEFjdGl2aXR5IgphbmRyb2lkOm5hbWU9Ii5NZW51RWRpdEFjdGl2aXR5IgphbmRyb2lkOm5hbWU9Ii5MMkRPdmVybGF5U2VydmljZSIKYW5kcm9pZDpuYW1lPSIuVm9pY2VIdWRBY3Rpdml0eSIKYW5kcm9pZDpuYW1lPSIuRmFjZUFjdGl2aXR5IgphbmRyb2lkOm5hbWU9Ii5Nb2RlbFByZXZpZXdBY3Rpdml0eSIKYW5kcm9pZDpuYW1lPSIuRGVza3RvcEFjdGl2aXR5IgotLSBraW9zayDmqKHlnZcv6Lez6L2s5YWz6ZSu6KGMIC0tCjk3OnZhciBBUEkgPSAiaHR0cDovLyIgKyBsb2NhdGlvbi5ob3N0bmFtZSArICI6ODA4MyI7CjExMjpmdW5jdGlvbiB0aWNrKCkgewoxMTc6c2V0SW50ZXJ2YWwodGljaywgMTAwMCk7IHRpY2soKTsKMTE5OmZ1bmN0aW9uIHN0YXR1cygpIHsKMTIwOiAgYXBpKCIvc3RhdHVzYmFyIikudGhlbihmdW5jdGlvbiAocykgewoxMzE6c2V0SW50ZXJ2YWwoc3RhdHVzLCAzMDAwKTsgc3RhdHVzKCk7CjEzNDpmdW5jdGlvbiBsb2FkTW9kdWxlcygpIHsKMTM1OiAgYXBpKCIvbW9kdWxlcyIpLnRoZW4oZnVuY3Rpb24gKHIpIHsKMTM2OiAgICB2YXIgbGlzdCA9IChyICYmIHIubW9kdWxlcykgfHwgW107CjE0NDogICAgICBlbC5xdWVyeVNlbGVjdG9yKCIudCIpLnRleHRDb250ZW50ID0gKG0udHlwZSB8fCAiIikudG9VcHBlckNhc2UoKTsKMTUxOiAgaWYgKG0udHlwZSA9PT0gInVybCIgJiYgbS50YXJnZXQpIHsgbG9jYXRpb24uaHJlZiA9IG0udGFyZ2V0OyByZXR1cm47IH0KMTU1OiAgICBzdGF0dXMoKTsKMTY5OiAgICAgICAgICB0b2FzdCgi5Zy65pmv5a6M5oiQICIgKyBzLm5hbWUpOyBzdGF0dXMoKTsKMjE2OmxvYWRNb2R1bGVzKCk7IGxvYWRTY2VuZXMoKTsKMjE3OnNldEludGVydmFsKGxvYWRNb2R1bGVzLCAyMDAwMCk7Cj09IEVORF9TUF9DID09Cg==",
+  "output": "== SP_MIC_A ==\n-- dumpsys audio 静音字段 --\n-- settings global/system mic --\n-- audio_policy 输入设备 --\n== END_SP_MIC_A ==\n",
+  "output_b64": "PT0gU1BfTUlDX0EgPT0KLS0gZHVtcHN5cyBhdWRpbyDpnZnpn7PlrZfmrrUgLS0KLS0gc2V0dGluZ3MgZ2xvYmFsL3N5c3RlbSBtaWMgLS0KLS0gYXVkaW9fcG9saWN5IOi+k+WFpeiuvuWkhyAtLQo9PSBFTkRfU1BfTUlDX0EgPT0K",
   "stderr": "",
-  "received_at": "2026-12-20T12:37:35Z",
+  "received_at": "2026-12-20T12:47:36Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
