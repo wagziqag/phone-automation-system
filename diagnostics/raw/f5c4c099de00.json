@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T11:53:51Z",
+  "schema_version": "2",
+  "cmd_id": "f5c4c099de00",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "f5c4c099de00",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== CP_Z4 ==\n-- 前台/top --\n    mResumedActivity: ActivityRecord{d64826a u0 com.gkid.gkidshow/l.l t5594}\n-- capsule 服务 --\n  * ServiceRecord{a16db18 u0 com.lx04.capsule/.VoiceService}\n    app=ProcessRecord{6f31efb 9293:com.lx04.capsule/u0a56}\n  * ServiceRecord{3009ce u0 com.lx04.capsule/.OverlayService}\n    app=ProcessRecord{6f31efb 9293:com.lx04.capsule/u0a56}\n  * ServiceRecord{ce1cf31 u0 com.lx04.capsule/.GuardService}\n    app=ProcessRecord{cf359c3 9481:com.lx04.capsule:guard/u0a56}\n-- LX04 监听 --\nState      Recv-Q Send-Q Local Address:Port               Peer Address:Port              \nLISTEN     0      4      127.0.0.1:5037                     *:*                  \nLISTEN     0      5            *:18990                    *:*                  \nLISTEN     0      32     127.0.0.1:54322                    *:*                  \nLISTEN     0      5      127.0.0.1:18099                    *:*                  \nLISTEN     0      1      127.0.0.1:18995                    *:*                  \nLISTEN     0      32     127.0.0.1:54323                    *:*                  \nLISTEN     0      128          *:8022                     *:*                  \nLISTEN     0      50          :::18916                   :::*                  \nLISTEN     0      50          :::18917                   :::*                  \nLISTEN     0      50          :::19951                   :::*                  \nLISTEN     0      4           :::5555                    :::*                  \nLISTEN     0      50          :::19956                   :::*                  \nLISTEN     0      50       ::ffff:192.168.43.103:33660                   :::*                  \n-- broker 订阅全文 --\nmosquitto_sub -h 127.0.0.1 -v -t cam/+/cmd -t cam/+/state -t lx04/+/cmd -t lx04/+/state -t sensor/+/state\n-- broker 启动线索 --\n-rw-------. 1 u0_a264 u0_a264 464 Dec 20 14:49 /data/data/com.termux/files/home/mosquitto/data/mosquitto.db\n2026-12-08 19:34:32 MQTT boot entry\n2026-12-10 15:19:50 MQTT boot entry\n== END_CP_Z4 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T11:53:43Z",
+    "elapsed_ms": 677,
+    "via": "relay",
+    "attempt_id": "f5c4c099de00",
+    "fence_seen": 23107,
+    "cmd_sha256": "e14efc3cd5f47337",
+    "cmd_len": 634,
+    "cmd_head": "echo '== CP_Z4 =='; A='adb -s 192.168.43.103:5555 shell'; ec"
+  }
+}
