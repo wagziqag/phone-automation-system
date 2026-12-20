@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T12:21:25Z",
+  "schema_version": "2",
+  "cmd_id": "4775a3c97edd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "4775a3c97edd",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LX_W2 ==\n-- front --\n    mResumedActivity: ActivityRecord{78eb19b u0 com.lx04.capsule/.FaceActivity t5640}\n-- 18916 routes --\n/health=200\n/status=200\n/state=200\n/=200\n-- topic 落点 --\n/data/data/com.termux/files/home/capsule/LX04/_wd.py\n/data/data/com.termux/files/home/capsule/LX04/pac.py\n/data/data/com.termux/files/home/capsule/LX04/patch_agent_fast.py\n/data/data/com.termux/files/home/capsule/LX04/patch_devices.py\n/data/data/com.termux/files/home/capsule/LX04/patch_intents.py\n/data/data/com.termux/files/home/capsule/LX04/pl.py\n/data/data/com.termux/files/home/capsule/LX04/pl2.py\n/data/data/com.termux/files/home/capsule/LX04/shot_states.py\n-- broker db --\n-rw-------. 1 u0_a264 u0_a264 464 Dec 20 14:49 /data/data/com.termux/files/home/mosquitto/data/mosquitto.db\n== END_LX_W2 ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T12:21:19Z",
+    "elapsed_ms": 947,
+    "via": "relay",
+    "attempt_id": "4775a3c97edd",
+    "fence_seen": 23219,
+    "cmd_sha256": "4517acce853ba37b",
+    "cmd_len": 552,
+    "cmd_head": "echo '== LX_W2 =='; A='adb -s 192.168.43.103:5555 shell'; ec"
+  }
+}
