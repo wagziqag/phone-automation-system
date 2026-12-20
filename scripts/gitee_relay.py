@@ -11,6 +11,8 @@ gitee_relay.py — GitHub Actions → Gitee cmd_queue.json 精确追加一条命
   5. id=uuid 幂等键，写进 $GITHUB_STEP_SUMMARY 供回执比对
 """
 import os, sys, json, base64, time, uuid, urllib.request, urllib.error
+from relay_contract import (SCHEMA_VERSION, make_queue_item, verify,
+                            validate_queue_item)
 
 OWNER = os.environ.get("GITEE_USER", "wagziqag")
 REPO = "phone-automation-system"
@@ -131,21 +133,38 @@ def load_command():
     return {"command": "echo relay-ok", "timeout": 30}
 
 
+def guarded_command():
+    """发车闸门：版本检查 + 可选 HMAC 验签，失败直接拒绝摆渡。"""
+    spec = load_command()
+    ver = str(spec.get("schema_version", "1"))
+    if ver != SCHEMA_VERSION:
+        log(f"⚠️ schema_version={ver} != {SCHEMA_VERSION}（兼容模式放行）")
+    if spec.get("sig"):
+        if not verify({k: v for k, v in spec.items() if k != "sig"}, spec["sig"]):
+            log("❌ 发车签名校验失败 → 拒绝摆渡")
+            return None
+        log("✅ 发车签名校验通过")
+    return spec
+
+
 def main():
     if not TOKEN or not OWNER:
         log("⏭ GITEE_TOKEN / GITEE_USER 未配置 → skip（exit 0，不写任何东西）")
         return 0
-    spec = load_command()
+    spec = guarded_command()
+    if spec is None:
+        print("::error title=relay::command signature rejected")
+        return 1
     # ★ 字段契约对齐 4.py v38 实际格式（Gitee 快照实测）：
     #   队列顶层 {"queue":[...]}，条目 cmd_id(12位hex)/command/_ts
     #   回执条目 cmd_id/rc/stdout/stderr
     cid = uuid.uuid4().hex[:12]
-    # ★ 只写 4.py 实测成功命令的三字段，多余字段会让命令卡在队列不被领走
-    c = {
-        "cmd_id": cid,
-        "command": spec.get("command") or spec.get("cmd"),
-        "_ts": str(int(time.time())),
-    }
+    # ★ 唯一允许的构造入口：三字段，多一个都会让 4.py 静默滞留
+    c = make_queue_item(cid, spec.get("command") or spec.get("cmd"))
+    ok, why = validate_queue_item(c)
+    if not ok:
+        log(f"❌ 队列条目契约自检失败: {why}")
+        return 1
     if not c["command"]:
         log("❌ 命令为空，拒绝写入"); return 1
     # base64 / cwd / env / timeout 等 4s.py 扩展字段一律不写（实测 4.py 不认）
@@ -189,6 +208,7 @@ def main():
     if gout:
         with open(gout, "a", encoding="utf-8") as f:
             f.write(f"id={c['cmd_id']}\n")
+            f.write(f"schema_version={SCHEMA_VERSION}\n")
             f.write(f"command={c['command']}\n")
     return 0
 

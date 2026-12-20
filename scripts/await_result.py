@@ -1,37 +1,50 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-await_result.py — 在 GitHub runner 上等 MI9 的回执，把结果写进 Step Summary / GITHUB_OUTPUT。
+await_result.py — 在 GitHub runner 上等 MI9 回执，归一化后写 GITHUB_OUTPUT。
 
-这样"元宝"只需读 GitHub Actions run 就能拿到 MI9 执行结果，
-不必直连 gitee.com（元宝沙盒出口到 Gitee 被本地策略挡）。
+v2 补全（相对 v1）：
+  1. 优先读 Gitee receipts/<cmd_id>.json 单文件 → 绕开 result_queue.json 只留 10 条被裁剪
+  2. 回落 result_queue.json 列表（保留现网已打通的路径，绝不回归）
+  3. 单文件回执可选 HMAC 验签；验签失败 → schema_error 而非当成成功
+  4. status / reason / schema_version 一并输出，让元宝侧区分"执行失败"与"没执行"
+  5. 超时输出 status=timeout + reason，由 publish_receipt 落 dead_letter/
 
 退出码: 0=拿到结果 / 0=缺 secret 或超时(只 warn，不判 fail，避免误报)
 """
 import os, sys, json, base64, time, urllib.request, urllib.error
+from relay_contract import (normalize_receipt, verify_receipt, STATUS_TIMEOUT,
+                            STATUS_SCHEMA_ERROR, SCHEMA_VERSION)
 
 OWNER = os.environ.get("GITEE_USER", "wagziqag")
 REPO = "phone-automation-system"
 API = f"https://gitee.com/api/v5/repos/{OWNER}/{REPO}/contents"
 RESULT = "result_queue.json"
-WAIT = int(os.environ.get("RESULT_WAIT_SECONDS", "90"))
+WAIT = int(os.environ.get("RESULT_WAIT_SECONDS", "300"))
 STEP = int(os.environ.get("RESULT_POLL_SECONDS", "5"))
+TOKEN = ""
+TARGET = ""
 
 
 def log(m): print(f"[await] {m}", flush=True)
 
 
-def get_result_obj():
-    u = f"{API}/{RESULT}?access_token={TOKEN}"
+def gitee_get(path):
+    """只读 GET Gitee contents 文件，返回解析后的对象；404 → None。"""
+    u = f"{API}/{path}?access_token={TOKEN}"
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "await-result/1.0"}), timeout=20) as r:
+        with urllib.request.urlopen(
+                urllib.request.Request(u, headers={"User-Agent": "await-result/2.0"}),
+                timeout=20) as r:
             d = json.loads(r.read().decode() or "{}")
-        return json.loads(base64.b64decode(d["content"]).decode("utf-8"))
+        return json.loads(base64.b64decode(d["content"]).decode("utf-8", "replace"))
     except urllib.error.HTTPError as e:
-        if e.code == 404: return None
-        log(f"GET → HTTP {e.code}"); return None
+        if e.code != 404:
+            log(f"GET {path} → HTTP {e.code}")
+        return None
     except Exception as e:
-        log(f"GET → {e}"); return None
+        log(f"GET {path} → {str(e)[:120]}")
+        return None
 
 
 def items_of(obj):
@@ -44,16 +57,56 @@ def items_of(obj):
     return []
 
 
-def write_out(text, rc, out, err):
+def look_once():
+    """一次观测：单文件优先，回落列表。返回 normalize 后的收据或 None。"""
+    # ① 单文件回执（4.py 补丁写，永不被 10 条上限裁剪）
+    one = gitee_get(f"receipts/{TARGET}.json")
+    if isinstance(one, dict):
+        if not verify_receipt(one):
+            r = normalize_receipt(one)
+            r.update({"status": STATUS_SCHEMA_ERROR,
+                      "reason": "receipt_signature_invalid"})
+            log("❌ 单文件回执验签失败"); return r
+        log(f"✅ 命中单文件回执 receipts/{TARGET}.json")
+        return normalize_receipt(one)
+    # ② 回落：result_queue.json 列表（现网路径）
+    its = items_of(gitee_get(RESULT))
+    hit = [x for x in its if isinstance(x, dict) and
+           (x.get("cmd_id") == TARGET or x.get("id") == TARGET
+            or x.get("attempt_id") == TARGET)]
+    if hit:
+        log(f"✅ 命中列表回执 result_queue.json")
+        return normalize_receipt(hit[-1])
+    return None
+
+
+def write_out(rec):
+    """把归一化收据写进 Step Summary + GITHUB_OUTPUT。"""
+    out = rec.get("output", "")
+    rc = rec.get("exit_code", "")
+    st = rec.get("status", STATUS_TIMEOUT)
+    reason = rec.get("reason", "")
+    ok = st != STATUS_TIMEOUT
+    if ok:
+        text = (f"### ✅ MI9 回执\n- id: `{TARGET}`\n- status: `{st}`\n"
+                f"- exit_code: `{rc}`\n- reason: `{reason}`\n"
+                f"- output:\n```\n{str(out)[:4000]}\n```\n")
+    else:
+        text = (f"### ⏳ 未拿到回执\n- id: `{TARGET}`\n- 等待 {WAIT}s 超时\n"
+                f"- 可能原因：回执被 10 条上限裁剪 / 命令滞留 / MI9 未在线\n"
+                f"- 已在 `dead_letter/` 留档\n")
     summary = os.environ.get("GITHUB_STEP_SUMMARY", "")
     if summary:
-        with open(summary, "a", encoding="utf-8") as f:
-            f.write(text)
+        with open(summary, "a", encoding="utf-8") as f: f.write(text)
     gout = os.environ.get("GITHUB_OUTPUT", "")
     if gout:
+        b64 = base64.b64encode(out.encode("utf-8", "replace")).decode()
         with open(gout, "a", encoding="utf-8") as f:
-            f.write(f"exit_code={rc}\noutput_b64={base64.b64encode(out.encode('utf-8','replace')).decode()}\n")
-    if err: log("stderr: " + str(err)[:300])
+            f.write(f"exit_code={rc}\noutput_b64={b64}\n"
+                    f"status={st}\nreason={reason}\n"
+                    f"schema_version={rec.get('schema_version', SCHEMA_VERSION)}\n")
+    if rec.get("stderr"): log("stderr: " + str(rec["stderr"])[:300])
+    return ok
 
 
 def main():
@@ -65,29 +118,20 @@ def main():
     deadline = time.time() + WAIT
     seen = 0
     while time.time() < deadline:
-        obj = get_result_obj()
-        its = items_of(obj)
-        if len(its) != seen:
-            log(f"回执条数 {len(its)}"); seen = len(its)
-        # ★ 4.py 实测回执字段：cmd_id / rc / stdout / stderr（不是 id / exit_code / output）
-        hit = [x for x in its if isinstance(x, dict) and
-               (x.get("cmd_id") == TARGET or x.get("id") == TARGET or x.get("attempt_id") == TARGET)]
-        if hit:
-            r = hit[-1]
-            out = r.get("stdout", r.get("output", ""))
-            if r.get("base64") or r.get("output_format") == "base64":
-                try: out = base64.b64decode(out).decode("utf-8", "replace")
-                except Exception: pass
-            rc = r.get("rc", r.get("exit_code", r.get("returncode", "")))
-            text = (f"### ✅ MI9 回执\n- id: `{TARGET}`\n- exit_code: `{rc}`\n"
-                    f"- output:\n```\n{str(out)[:4000]}\n```\n")
-            write_out(text, rc, str(out), r.get("stderr", ""))
-            log(f"命中 id={TARGET} exit={rc}"); print(f"::notice title=mi9 result::exit={rc} id={TARGET}")
+        rec = look_once()
+        if rec:
+            write_out(rec)
+            log(f"命中 id={TARGET} status={rec.get('status')} exit={rec.get('exit_code')}")
+            print(f"::notice title=mi9 result::{rec.get('status')} id={TARGET}")
             return 0
+        obj = gitee_get(RESULT)
+        n = len(items_of(obj))
+        if n != seen:
+            log(f"回执条数 {n}（单文件 receipts/{TARGET}.json 尚未出现）"); seen = n
         time.sleep(STEP)
-    write_out(f"### ⏳ 未拿到回执\n- id: `{TARGET}`\n- 等待 {WAIT}s 超时；"
-              f"云端结果只留 10 条可能被挤掉，请查 MI9 本地 `result_queue_local.json`\n", "", "", "")
-    log(f"等待 {WAIT}s 未命中（不判失败）")
+    write_out({"status": STATUS_TIMEOUT, "reason": "receipt_missing_or_trimmed",
+               "exit_code": "", "output": "", "schema_version": SCHEMA_VERSION})
+    log(f"等待 {WAIT}s 未命中（不判失败，死信留档）")
     return 0
 
 

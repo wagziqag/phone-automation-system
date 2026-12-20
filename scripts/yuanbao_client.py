@@ -18,6 +18,7 @@ yuanbao_client.py — 元宝侧闭环客户端（只碰 GitHub，不碰 Gitee）
   python3 yuanbao_client.py status
 """
 import os, sys, json, base64, time, uuid, argparse, urllib.request, urllib.error
+from relay_contract import make_command, SCHEMA_VERSION
 
 REPO = os.environ.get("GITHUB_REPO", "wagziqag/phone-automation-system")
 API = f"https://api.github.com/repos/{REPO}"
@@ -70,20 +71,16 @@ def get_file(path):
 def do_send(a):
     uid = str(uuid.uuid4())
     path = f"commands/yuanbao-{uid[:8]}.json"
-    spec = {
-        "command": a.command,
-        "cwd": a.cwd or DEFAULT_CWD,
-        "env": {},
-        "timeout": a.timeout,
-        "output_format": a.output_format,
-        "requested_by": "yuanbao",
-        "request_id": uid,
-    }
+    # 发车对象走单一契约真源：带 schema_version，配置了 RELAY_HMAC_KEY 时自动签名
+    spec = make_command(a.command, cwd=a.cwd, env={}, timeout=a.timeout,
+                        output_format=a.output_format, requested_by="yuanbao")
+    spec["request_id"] = uid
+    # request_id 加在签名之后，避免与 runner 侧签名体不一致
     if not put_file(path, spec, f"yuanbao: {a.command[:60]}"):
         return 1
     print("✅ 已投递到 GitHub 中转")
     print(f"   文件 = {path}")
-    print(f"   request_id = {uid}")
+    print(f"   request_id = {uid}  schema_version = {SCHEMA_VERSION}")
     print("   → push 事件触发 Relay command to Gitee（Gitee 侧由 gitee_relay.py 生成真正的 relay id）")
     print("   → 回执落到 receipts/latest.json 后，用 latest / wait 读取")
     print("\n下一步：")
@@ -121,6 +118,19 @@ def do_wait(a):
     return 2
 
 
+def do_dlq(_):
+    st, d = req("GET", "/contents/dead_letter")
+    if st != 200 or not isinstance(d, list):
+        print("✅ 死信队列为空（或目录尚未创建）"); return 0
+    names = [x["name"] for x in d if x["name"].endswith(".json")]
+    print(f"☠️ 死信 {len(names)} 条:")
+    for n in names:
+        r = get_file(f"dead_letter/{n}")
+        if r: print(f"  - {n}  status={r.get('status')} reason={r.get('reason')} "
+                    f"at={r.get('dead_lettered_at')}")
+    return 0
+
+
 def do_status(_):
     st, w = req("GET", "/actions/workflows")
     print("workflows:", [(x["name"], x["state"]) for x in w.get("workflows", [])] if st == 200 else f"HTTP {st}")
@@ -144,6 +154,7 @@ def main():
     w.add_argument("--timeout", type=int, default=180); w.add_argument("--poll", type=int, default=5)
     w.set_defaults(fn=do_wait)
     t = sub.add_parser("status"); t.set_defaults(fn=do_status)
+    d = sub.add_parser("dlq"); d.set_defaults(fn=do_dlq)
     a = ap.parse_args(); sys.exit(a.fn(a))
 
 

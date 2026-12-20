@@ -26,6 +26,7 @@ jobs:
     outputs:
       id: ${{ steps.append.outputs.id }}
       command: ${{ steps.append.outputs.command }}
+      schema_version: ${{ steps.append.outputs.schema_version }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -73,6 +74,7 @@ jobs:
           GITEE_USER: ${{ secrets.GITEE_USER }}
           RELAY_ID: ${{ needs.relay.outputs.id }}
           RESULT_WAIT_SECONDS: '300'
+          RELAY_HMAC_KEY: ${{ secrets.RELAY_HMAC_KEY }}
         run: python3 scripts/await_result.py
 
       - name: Publish receipt to GitHub relay
@@ -82,4 +84,7 @@ jobs:
           RELAY_ID: ${{ needs.relay.outputs.id }}
           RESULT_EXIT_CODE: ${{ steps.await.outputs.exit_code }}
           RESULT_OUTPUT_B64: ${{ steps.await.outputs.output_b64 }}
+          RESULT_STATUS: ${{ steps.await.outputs.status }}
+          RESULT_REASON: ${{ steps.await.outputs.reason }}
+          RESULT_SCHEMA_VERSION: ${{ steps.await.outputs.schema_version }}
         run: python3 scripts/publish_receipt.py

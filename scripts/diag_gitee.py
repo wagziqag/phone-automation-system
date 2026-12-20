@@ -47,10 +47,12 @@ def brief(obj):
 def b(x):
     if not isinstance(x, dict): return {"raw": str(x)[:100]}
     o = {}
-    for k in ("id", "cmd_id", "cmd", "command", "exit_code", "rc", "returncode", "ts", "_ts",
-              "status", "output_format", "base64", "cwd", "timeout", "stdout", "stderr",
-              "method", "via", "attempt_id", "cmd_head", "timestamp"):
-        if k in x: o[k] = str(x[k])[:120]
+    # ★ 只落标识与长度，绝不把 stdout / command 内容同步进公开仓库
+    for k in ("id", "cmd_id", "exit_code", "rc", "returncode", "_ts", "ts",
+              "status", "method", "via", "attempt_id", "timestamp"):
+        if k in x: o[k] = str(x[k])[:80]
+    for k in ("stdout", "stderr", "command", "cmd", "cmd_head"):
+        if k in x: o[k + "_len"] = len(str(x[k]))
     o["_keys"] = list(x.keys())
     return o
 
@@ -90,16 +92,44 @@ def main():
         if not tid: return None
         s = json.dumps(obj, ensure_ascii=False)
         return tid in s
+    # 契约体检（补全项）：违规字段 / 超期条目 / 单文件回执是否已生成
+    qi = []
+    if isinstance(q, dict):
+        for k, v in q.items():
+            if isinstance(v, list): qi = v; break
+    bad = [x for x in qi if isinstance(x, dict) and
+           any(k not in ("cmd_id", "command", "_ts") for k in x)]
+    now = time.time()
+    expired = []
+    for x in qi:
+        if not isinstance(x, dict): continue
+        try: age = now - float(x.get("_ts", 0))
+        except (TypeError, ValueError): age = 1e9
+        if age > 1800: expired.append({"cmd_id": str(x.get("cmd_id", "?"))[:20],
+                                       "age_s": int(age)})
+    one = gitee_get(f"receipts/{TARGET}.json") if TARGET else None
     out = {
         "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "target_id": TARGET,
+        "contract": {
+            "schema_version": "2",
+            "queue_items": len(qi),
+            "invalid_items": len(bad),
+            "invalid_keys_sample": sorted({k for x in bad for k in x})[:12],
+            "expired_items": expired[:10],
+            "single_file_receipt_present": isinstance(one, dict),
+            "single_file_receipt_status": one.get("status") if isinstance(one, dict) else None,
+        },
         "cmd_queue": qs,
         "result_queue": rs,
         "target_in_cmd_queue": has_id(q, TARGET),
         "target_in_result_queue": has_id(r, TARGET),
         "verdict_hint": "",
     }
-    if not out["target_in_cmd_queue"]:
+    if out["contract"]["single_file_receipt_present"]:
+        out["verdict_hint"] = ("单文件回执已存在但 await 未命中 → 查 receipts/<id>.json "
+                              "验签 / schema_version / RELAY_ID 传递")
+    elif not out["target_in_cmd_queue"]:
         out["verdict_hint"] = "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
     elif not out["target_in_result_queue"]:
         out["verdict_hint"] = ("命令进了队列但没回执 → MI9 4.py 未领走/未执行/未写 result_queue，"

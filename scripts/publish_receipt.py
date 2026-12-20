@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-publish_receipt.py — 把 await_result.py 拿到的 MI9 回执落盘成 GitHub 仓库文件。
+publish_receipt.py — 把 await_result 的归一化回执落盘成 GitHub 仓库文件。
 
-这是「回执 → Gitee 中转 → GitHub 中转 → 元宝」的最后一跳：
-  await_result.py 在 runner 上从 Gitee result_queue.json 命中 id
-      → GITHUB_OUTPUT 传出 exit_code / output_b64
-      → 本脚本写 receipts/<id>.json 与 receipts/latest.json
-      → 元宝用 yuanbao_client.py latest 读一个 GitHub 文件即可，不必读会过期的 run 日志
+v2 补全：
+  1. 接收 status / reason / schema_version，不再用「output 是否为空」猜状态
+  2. timeout 额外写 dead_letter/<id>.json（死信队列），可事后排查/重投
+  3. receipts/<id>.json 与 latest.json 形状保持向后兼容（元宝 latest 照旧读）
 
 env: GITHUB_TOKEN(github.token), GITHUB_REPOSITORY, RELAY_ID,
-     RESULT_EXIT_CODE, RESULT_OUTPUT_B64
+     RESULT_EXIT_CODE, RESULT_OUTPUT_B64, RESULT_STATUS, RESULT_REASON,
+     RESULT_SCHEMA_VERSION
 退出码: 0 = 成功或跳过（绝不因缺回执判 fail）
 """
 import os, sys, json, base64, time, urllib.request, urllib.error
+from relay_contract import (STATUS_TIMEOUT, STATUS_OK, SCHEMA_VERSION,
+                            TERMINAL_STATUSES)
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "wagziqag/phone-automation-system")
 API = f"https://api.github.com/repos/{REPO}"
@@ -29,7 +31,7 @@ def req(method, path, payload=None):
         headers={"Authorization": "Bearer " + TOKEN,
                  "Accept": "application/vnd.github+json",
                  "Content-Type": "application/json",
-                 "User-Agent": "publish-receipt/1.0"})
+                 "User-Agent": "publish-receipt/2.0"})
     try:
         with urllib.request.urlopen(r, timeout=25) as resp:
             return resp.status, json.loads(resp.read().decode() or "{}")
@@ -43,7 +45,7 @@ def put(path, obj):
     content = base64.b64encode(json.dumps(obj, ensure_ascii=False, indent=2).encode()).decode()
     for attempt in range(4):
         st, d = req("GET", f"/contents/{path}")
-        p = {"content": content, "message": f"receipt: {obj.get('id','')[:8]}"}
+        p = {"content": content, "message": f"receipt: {obj.get('id','')[:12]}"}
         if st == 200 and d.get("sha"): p["sha"] = d["sha"]
         st, d = req("PUT", f"/contents/{path}", p)
         if st in (200, 201): return True
@@ -53,35 +55,57 @@ def put(path, obj):
 
 
 def main():
+    global TOKEN, API, REPO
+    TOKEN = os.environ.get("GITHUB_TOKEN", "") or TOKEN
+    REPO = os.environ.get("GITHUB_REPOSITORY", REPO)
+    API = f"https://api.github.com/repos/{REPO}"
     rid = os.environ.get("RELAY_ID", "")
     if not rid or not TOKEN:
         log("⏭ 缺 RELAY_ID / GITHUB_TOKEN → skip"); return 0
     b64 = os.environ.get("RESULT_OUTPUT_B64", "")
-    got_output = bool(b64)
     rc = os.environ.get("RESULT_EXIT_CODE", "")
+    st = os.environ.get("RESULT_STATUS", "") or (
+        STATUS_OK if (b64 or rc != "") else STATUS_TIMEOUT)
+    if st not in TERMINAL_STATUSES: st = STATUS_TIMEOUT
+    reason = os.environ.get("RESULT_REASON", "")
+    if st == STATUS_TIMEOUT and not reason:
+        reason = "receipt_missing_or_trimmed"
     out = ""
     if b64:
         try: out = base64.b64decode(b64).decode("utf-8", "replace")
         except Exception: out = "<decode failed>"
     rec = {
+        "schema_version": os.environ.get("RESULT_SCHEMA_VERSION", SCHEMA_VERSION),
         "id": rid,
         "exit_code": rc,
         "output": out[:4000],
         "output_b64": b64,
+        "status": st,
+        "reason": reason,
         "received_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "status": "ok" if got_output or rc != "" else "timeout",
-        "source": "gitee:result_queue.json → github:receipts",
+        "source": "mi9:4.py → gitee → github:receipts",
     }
     ok1 = put(f"receipts/{rid}.json", rec)
     ok2 = put("receipts/latest.json", rec)
-    log(f"✅ 回执落盘 id={rid} status={rec['status']} "
-        f"(单文件={ok1}, latest={ok2})")
+    # 死信：超时单独留档，便于事后重投/审计，不覆盖正常回执
+    ok3 = True
+    if st == STATUS_TIMEOUT:
+        dead = dict(rec)
+        dead["dead_lettered_at"] = rec["received_at"]
+        dead["hint"] = ("查 MI9 result_queue_local.json / diagnostics/gitee-snapshot.json；"
+                        "若为裁剪，装 mi9/4py_patch.py 写单文件回执后重投")
+        ok3 = put(f"dead_letter/{rid}.json", dead)
+    log(f"✅ 回执落盘 id={rid} status={st} reason={reason} "
+        f"(单文件={ok1}, latest={ok2}, 死信={ok3 if st==STATUS_TIMEOUT else 'n/a'})")
     s = os.environ.get("GITHUB_STEP_SUMMARY", "")
     if s:
         with open(s, "a", encoding="utf-8") as f:
             f.write(f"### 📬 回执已落 GitHub 中转\n- `receipts/{rid}.json`\n"
-                    f"- `receipts/latest.json`\n- exit_code: `{rc}`\n")
-    print(f"::notice title=receipt published::{rid}")
+                    f"- `receipts/latest.json`\n- status: `{st}`\n"
+                    f"- reason: `{reason}`\n- exit_code: `{rc}`\n")
+            if st == STATUS_TIMEOUT:
+                f.write(f"- ⚠️ 死信：`dead_letter/{rid}.json`\n")
+    print(f"::notice title=receipt published::{rid} {st}")
     return 0
 
 
