@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-20T10:29:35Z",
+  "schema_version": "2",
+  "cmd_id": "4e774a18df4e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "4e774a18df4e",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "== LXSPEC_H ==\n-- mosquitto conf --\nno-conf\n-- broker refs --\n/data/data/com.termux/files/home/capsule/LX04/im.sh\n/data/data/com.termux/files/home/capsule/LX04/mqtt.out\n-- 18913 binder --\n端口：18913  GET /turn?text=xxx   /health  /last\nPORT = int(os.environ.get('TURN_PORT', '18913'))\n-- skills bak --\n-rw-------. 1 u0_a264 u0_a264 2091 Dec 20 17:52 /data/data/com.termux/files/home/capsule/skills/model-gateway.md.bak_1220175219\n-- state --\n_trash\ngate.json\nhb_history.tsv\nhook.out\noutbox\n== END_LXSPEC_H ==\n",
+    "stderr": "",
+    "timestamp": "2026-12-20T10:29:32Z",
+    "elapsed_ms": 457,
+    "via": "relay",
+    "attempt_id": "4e774a18df4e",
+    "fence_seen": 22677,
+    "cmd_sha256": "6948c5f17e794ca4",
+    "cmd_len": 498,
+    "cmd_head": "echo '== LXSPEC_H =='; echo '-- mosquitto conf --'; ls -l /d"
+  }
+}
