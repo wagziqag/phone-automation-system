@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== CP_Z5B =='; echo '-- MI9→LX04 HTTP --'; for x in 18990 18995 19951 19956 18916 18917; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://192.168.43.103:$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- offline.html head --'; head -10 ~/capsule/assets/offline.html 2>/dev/null; echo '-- 可观测实物 --'; ls -l ~/capsule/capsule.log ~/state/capsule.log ~/capsule/LX04/watch.log 2>/dev/null | head -5; echo '-- outbox 最新 --'; ls -t ~/state/outbox 2>/dev/null | head -3; echo '== END_CP_Z5B =='; true",
+  "cmd": "echo '== CP_Z5B =='; echo '-- MI9→LX04 HTTP --'; for x in 18990 18995 19951 19956 18916 18917; do c=$(curl -s -m 1 -o /dev/null -w '%{http_code}' \"http://192.168.43.103:$x/\" 2>/dev/null); echo \"$x=$c\"; done; echo '-- offline.html head --'; head -10 ~/capsule/assets/offline.html 2>/dev/null; echo '-- 可观测实物 --'; ls -l ~/capsule/capsule.log ~/state/capsule.log ~/capsule/LX04/watch.log 2>/dev/null | head -5; echo '-- outbox 最新 --'; ls -t ~/state/outbox 2>/dev/null | head -3; echo '== END_CP_Z5B =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:57:16Z",
+  "request_id": "d7bec1ea-af47-497f-90ab-895e5ac689e8"
+}
