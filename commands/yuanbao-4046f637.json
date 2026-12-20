@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '== UF_US =='; echo '-- offline.html head --'; head -22 ~/capsule/assets/offline.html 2>/dev/null; echo '-- panel --'; ls -1 ~/capsule/assets/panel 2>/dev/null | head -12; echo '-- MI9 8080 --'; curl -s -m 3 http://127.0.0.1:8080/ 2>/dev/null | head -c 200; echo; echo '== END_UF_U =='; true",
+  "cmd": "echo '== UF_US =='; echo '-- offline.html head --'; head -22 ~/capsule/assets/offline.html 2>/dev/null; echo '-- panel --'; ls -1 ~/capsule/assets/panel 2>/dev/null | head -12; echo '-- MI9 8080 --'; curl -s -m 3 http://127.0.0.1:8080/ 2>/dev/null | head -c 200; echo; echo '== END_UF_U =='; true",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-20T11:10:36Z",
+  "request_id": "4046f637-35e9-43f8-b4d4-2c8b1a91187e"
+}
