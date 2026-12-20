@@ -68,15 +68,52 @@ def find_list(obj):
     raise RuntimeError("识别不了队列容器，未做任何写入（请把 4.py 的解析结构贴出来）")
 
 
-def load_command():
-    """dispatch 用输入；push 事件必须优先读 commands/*.json。
+def commit_command():
+    """push 事件：用 GitHub API 查本次 commit 改动的 commands/*.json。
 
-    ★ 实测坑：push 事件下 inputs.command 会解析成 workflow_dispatch 的
-      default('echo relay-ok')，若先读 INPUT_COMMAND 会把真命令覆盖掉。
+    ★ 实测坑：Contents API PUT 产生的 push event，event.json 里
+      commits[].added 为空数组，靠 EVENT_PATH 永远找不到文件，会回落到
+      dispatch 默认的 'echo relay-ok'。改用 commit files API 才可靠。
     """
+    tok = os.environ.get("GITHUB_TOKEN", "")
+    sha = os.environ.get("GITHUB_SHA", "")
+    repo = os.environ.get("GITHUB_REPOSITORY", "wagziqag/phone-automation-system")
+    ws = os.environ.get("GITHUB_WORKSPACE", ".")
+    if not tok or not sha:
+        return None
+    try:
+        r = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}/commits/{sha}",
+            headers={"Authorization": "Bearer " + tok,
+                     "Accept": "application/vnd.github+json",
+                     "User-Agent": "github-relay/1.0"})
+        with urllib.request.urlopen(r, timeout=20) as x:
+            d = json.loads(x.read().decode() or "{}")
+        names = [f["filename"] for f in d.get("files", [])
+                 if f["filename"].startswith("commands/")
+                 and f["filename"].endswith(".json")
+                 and f.get("status") in ("added", "modified")]
+        log(f"commit {sha[:7]} 命中命令文件: {names}")
+        for f in names:
+            path = os.path.join(ws, f)
+            if os.path.exists(path):
+                o = json.load(open(path, encoding="utf-8"))
+                if o.get("command") or o.get("cmd"):
+                    return o
+    except Exception as e:
+        log(f"commit files 查询失败: {e}")
+    return None
+
+
+def load_command():
+    """dispatch 用输入；push 事件必须优先读 commands/*.json。"""
     evname = os.environ.get("EVENT_NAME", "")
     ep = os.environ.get("EVENT_PATH", "")
-    # push 路径优先
+    # push 路径优先：commit API → event.json → INPUT_COMMAND
+    if evname != "workflow_dispatch":
+        c = commit_command()
+        if c:
+            return c
     if evname != "workflow_dispatch" and ep and os.path.exists(ep):
         ev = json.load(open(ep, encoding="utf-8"))
         names = [f for c in ev.get("commits", [])

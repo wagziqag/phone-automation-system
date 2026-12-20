@@ -48,6 +48,9 @@ jobs:
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: ${{ secrets.GITEE_USER }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
           INPUT_COMMAND: ${{ inputs.command }}
           INPUT_TIMEOUT: ${{ inputs.timeout }}
           EVENT_NAME: ${{ github.event_name }}
@@ -69,7 +72,7 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: ${{ secrets.GITEE_USER }}
           RELAY_ID: ${{ needs.relay.outputs.id }}
-          RESULT_WAIT_SECONDS: '90'
+          RESULT_WAIT_SECONDS: '300'
         run: python3 scripts/await_result.py
 
       - name: Publish receipt to GitHub relay
