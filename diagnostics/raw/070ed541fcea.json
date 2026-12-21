@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:11:30Z",
+  "schema_version": "2",
+  "cmd_id": "070ed541fcea",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "070ed541fcea",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]WIN3FULL\n  Window #3 Window{1e5c508 u0 com.android.systemui}:\n    mDisplayId=0 stackId=0 mSession=Session{f07940b 623:u0a10010} mClient=android.os.BinderProxy@ac4baab\n    mOwnerUid=10010 mShowToOwnerOnly=true package=com.android.systemui appop=SYSTEM_ALERT_WINDOW\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=2006 fl=#1000118 fmt=-3 colorMode=0}\n    Requested w=800 h=444 mLayoutSeq=1146\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n    WindowStateAnimator{2840a0b }:\n      Surface: shown=true layer=221000 alpha=1.0 rect=(0.0,0.0) 800.0 x 480.0 transform=(1.0, 0.0, 1.0, 0.0)\n    isOnScreen=true\n    isVisible=true\n  Window #4 Window{3afaa66 u0 StatusBar}:\n    mDisplayId=0 stackId=0 mSession=Session{f07940b 623:u0a10010} mClient=android.os.BinderProxy@54e67a8\n    mOwnerUid=10010 mShowToOwnerOnly=false package=com.android.systemui appop=NONE\n    mAttrs=WM.LayoutParams{(0,0)(fillx36) gr=#30 sim=#10 ty=2000 fl=#81840048 fmt=-3 vsysui=0x600 colorMode=0}\n    Requested w=800 h=36 mLayoutSeq=114[B]SECURE\nlock_screen_allow_private_notifications=1\nlock_screen_owner_info_enabled=0\nlock_screen_show_notifications=1\nlockscreen.disabled=1\nscreensaver_activate_on_dock=1\nscreensaver_activate_on_sleep=0\nscreensaver_components=com.google.android.deskclock/com.android.deskclock.Screensaver\nscreensaver_default_component=com.google.android.deskclock/com.android.deskclock.Screensaver\nscreensaver_enabled=1\n[C]SVC\n  * ServiceRecord{721e1a5 u0 com.android.systemui/.keyguard.KeyguardService}\n    intent={cmp=com.android.systemui/.keyguard.KeyguardService}\n    packageName=com.android.systemui\n    processName=com.android.systemui\n    baseDir=/system/priv-app/MiSystemUI/MiSystemUI.apk\n    dataDir=/data/user_de/0/com.android.systemui\n    app=ProcessRecord{1abf1b8 623:com.android.systemui/u0a10}\n      intent={flg=0x100 cmp=com.android.systemui/.keyguard.KeyguardService}\n          ConnectionRecord{cc88c17 u0 CR com.android.systemui/.keyguard.KeyguardService:@ecf0896}\n      ConnectionRecord{cc88c17 u0 CR com.andr[D]SFALL\n+ Layer 0xab9db000 (com.android.systemui.ImageWallpaper#0)\n             this=0xab9dd000 (mConsumerName=com.android.systemui.ImageWallpaper#0, mConnectedApi=2, mConsumerUsageBits=2304, mId=4, mPid=241, producer=[623:com.android.systemui], consumer=[241:/system/bin/surfaceflinger])\n+ LayerDim 0xaacfe000 (animation background stackId=0#0)\n+ LayerDim 0xabe05000 (Background for - SurfaceView - org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#0)\n+ LayerDim 0xaba2f000 (animation background stackId=1#0)\n+ LayerDim 0xaba2c000 (DimLayerController/Stack=0#0)\n             this=0xab9d3000 (mConsumerName=StatusBar#0, mConnectedApi=1, mConsumerUsageBits=2304, mId=5, mPid=241, producer=[623:com.android.systemui], consumer=[241:/system/bin/surfaceflinger])\n      layerStack=   0, z=   221000, pos=(0,[E]PROP\n[mi.mico_cust]: [CUST_RETAIL]\n[mi.mico_cust_id]: []\n[F]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:11:25Z",
+    "elapsed_ms": 1478,
+    "via": "relay",
+    "attempt_id": "070ed541fcea",
+    "fence_seen": 25779,
+    "cmd_sha256": "c23a7dbc7e991383",
+    "cmd_len": 950,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]WIN3FULL\"; timeout 18 adb -s"
+  }
+}
