@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:46:57Z",
+  "schema_version": "2",
+  "cmd_id": "e3989a67e11e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "e3989a67e11e",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TIME]\n2026-12-21 03:46:49\n[DNS]\n\n\n[A_API]\n200/0.778290 #1 rc=0\n200/0.316238 #2 rc=0\n200/0.322718 #3 rc=0\n[B_RAW]\n000/0.158272 #1 rc=35\n000/0.130038 #2 rc=35\n[C_GITEE]\n200/0.317262 rc=0\n[D_PROXY]\n[init.svc.mdnsd]: [running]\n[log.tag.AudioFlinger::DeviceEffectProxy]: [D]\n[log.tag.AudioFlinger::DeviceEffectProxy::ProxyCallback]: [D]\n[vendor.audio.feature.afe_proxy.enable]: [true]\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:46:52Z",
+    "elapsed_ms": 2283,
+    "via": "relay",
+    "attempt_id": "e3989a67e11e",
+    "fence_seen": 26213,
+    "cmd_sha256": "210f1b3b6d7c2cfd",
+    "cmd_len": 768,
+    "cmd_head": "echo [TIME]; date -u \"+%F %T\"; echo [DNS]; getprop net.dns1;"
+  }
+}
