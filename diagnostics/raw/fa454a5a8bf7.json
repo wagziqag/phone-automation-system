@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:19:26Z",
+  "schema_version": "2",
+  "cmd_id": "fa454a5a8bf7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "fa454a5a8bf7",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]CAP\nSIZE 1536016\n[B]PIXEL\nHDR 800 480 1 len 1536016 off 16\nMEAN 227 227 236 RminusB -9\nALPHA 255 255\nHI250_R 332 HI250_B 315345 MAX 255 255 255\nLOW10 1\nCENTER 247 246 251 255\n[C]SFLAYER\n+ LayerDim 0xaba2c000 (DimLayerController/Stack=0#0)\n  Region transparentRegion (this=0xaba2c280, count=1)\n    [  0,   0,   0,   0]\n  Region visibleRegion (this=0xaba2c008, count=1)\n    [-200, -120, 1000, 600]\n  Region surfaceDamageRegion (this=0xaba2c044, count=1)\n    [  0,   0,   0,   0]\n      layerStack=   0, z=    21034, pos=(-200,-120), size=(1200, 720), crop=(   0,   0,  -1,  -1), finalCrop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, dataspace=Default (0), pixelformat=Unknown/None alpha=0.320, flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00]\n      client=0xab9a4050\n      format= 0, activeBuffer=[   0x   0:   0,  0], queued-frames=0, mRefreshPending=0\n      mSecure=0, mProtectedByApp=0, mFiltering=0, mNeedsFiltering=0 mDestroyCalled=0\n            mTexName=138 mCurrentTexture=-1\n            mCurrentCrop=[0,0,0,0] mCurrentTransform=0\n            mAbandoned=0\n            - BufferQueu[D]SEQ\n      Window #3: WindowStateAnimator{c2bb93 com.lx04.capsule/com.lx04.capsule.FaceActivity}\n    Requested w=69 h=78 mLayoutSeq=1200\n    isOnScreen=true\n    isVisible=true\n    Requested w=800 h=30 mLayoutSeq=1200\n    isOnScreen=true\n    isVisible=true\n    Requested w=30 h=444 mLayoutSeq=1200\n    isOnScreen=true\n    isVisible=true\n  Window #3 Window{30344fa u0 com.android.systemui}:\n    Requested w=30 h=444 mLayoutSeq=1200\n    isOnScreen=true\n    isVisible=true\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=2006 fl=#1000118 fmt=-3 colorMode=0}\n    Requested w=800 h=444 mLayoutSeq=1[E]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:19:19Z",
+    "elapsed_ms": 2863,
+    "via": "relay",
+    "attempt_id": "fa454a5a8bf7",
+    "fence_seen": 25808,
+    "cmd_sha256": "556f206648b9ee6a",
+    "cmd_len": 1173,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]CAP\"; timeout 25 adb -s $D e"
+  }
+}
