@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "d1eaeba48a03",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[PULL] xfyun_incremental_rules.json remote=bcfe6e67 local=bcfe6e67 READBACK=OK\n[PULL] capsule_rules.py remote=e7252a46 local=e7252a46 READBACK=OK\n[PULL] capsule_rules_bridge.py remote=017cbc4a local=017cbc4a READBACK=OK\n[SELFTEST]\n[SELFTEST] 33/33\n[BRIDGE_SELFTEST] 43/43\n[STATUS]\n{\"rules_cfg_hash\": \"987706729aaa\", \"selftest\": [33, 33], \"receipt_max\": 10, \"components\": [\"receipt_publisher.py\", \"mic_upstream_bridge.py\", \"kws_server.py\", \"start-gateways.sh\"], \"mode\": \"shadow_only_no_constant_process\"}\n[SHADOW_PASS]\n[SKIP] spool/receipts 不存在，影子跑待回执到达\n[AUDIT]\n[END] rules deployed, no service restarted\n",
+  "output_b64": "W1BVTExdIHhmeXVuX2luY3JlbWVudGFsX3J1bGVzLmpzb24gcmVtb3RlPWJjZmU2ZTY3IGxvY2FsPWJjZmU2ZTY3IFJFQURCQUNLPU9LCltQVUxMXSBjYXBzdWxlX3J1bGVzLnB5IHJlbW90ZT1lNzI1MmE0NiBsb2NhbD1lNzI1MmE0NiBSRUFEQkFDSz1PSwpbUFVMTF0gY2Fwc3VsZV9ydWxlc19icmlkZ2UucHkgcmVtb3RlPTAxN2NiYzRhIGxvY2FsPTAxN2NiYzRhIFJFQURCQUNLPU9LCltTRUxGVEVTVF0KW1NFTEZURVNUXSAzMy8zMwpbQlJJREdFX1NFTEZURVNUXSA0My80MwpbU1RBVFVTXQp7InJ1bGVzX2NmZ19oYXNoIjogIjk4NzcwNjcyOWFhYSIsICJzZWxmdGVzdCI6IFszMywgMzNdLCAicmVjZWlwdF9tYXgiOiAxMCwgImNvbXBvbmVudHMiOiBbInJlY2VpcHRfcHVibGlzaGVyLnB5IiwgIm1pY191cHN0cmVhbV9icmlkZ2UucHkiLCAia3dzX3NlcnZlci5weSIsICJzdGFydC1nYXRld2F5cy5zaCJdLCAibW9kZSI6ICJzaGFkb3dfb25seV9ub19jb25zdGFudF9wcm9jZXNzIn0KW1NIQURPV19QQVNTXQpbU0tJUF0gc3Bvb2wvcmVjZWlwdHMg5LiN5a2Y5Zyo77yM5b2x5a2Q6LeR5b6F5Zue5omn5Yiw6L6+CltBVURJVF0KW0VORF0gcnVsZXMgZGVwbG95ZWQsIG5vIHNlcnZpY2UgcmVzdGFydGVkCg==",
+  "stderr": "",
+  "received_at": "2026-12-21T20:01:16Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
