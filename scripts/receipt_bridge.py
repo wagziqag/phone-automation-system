@@ -27,6 +27,9 @@ HOME = os.environ.get("HOME", "/data/data/com.termux/files/home")
 BASE = os.path.join(HOME, "phone-automation-system")
 NAMES = ("result_queue_local.json", "result_queue.json")
 MAX_WALK_DEPTH = 4
+STALE_DAYS = 7          # 超过 7 天未改动的本地快照视为陈旧，不参与直写
+TOKEN_FILES = (os.path.join(BASE, ".gh_token"),
+               os.path.join(HOME, ".config", "yuanbao_relay", "gh_token"))
 
 
 def log(m): print(m, flush=True)
@@ -38,7 +41,10 @@ def find_files():
     for d in (BASE, os.path.join(BASE, "var"), os.path.join(BASE, "state"), HOME):
         for n in NAMES:
             p = os.path.join(d, n)
-            if os.path.isfile(p): out.append(p)
+            if os.path.isfile(p):
+                age = time.time() - os.path.getmtime(p)
+                if age <= STALE_DAYS * 86400: out.append(p)
+                else: log(f"[stale] {p} 已 {age/86400:.0f} 天未更新，跳过")
     # 兜底：只在 $HOME 下浅层找，排除大目录
     skip = {".cache", ".gradle", ".cargo", "node_modules", ".git"}
     for root, dirs, files in os.walk(HOME):
@@ -49,7 +55,8 @@ def find_files():
         for n in NAMES:
             if n in files:
                 p = os.path.join(root, n)
-                if p not in out: out.append(p)
+                if p not in out and time.time() - os.path.getmtime(p) <= STALE_DAYS * 86400:
+                    out.append(p)
         if len(out) >= 8: break
     return out
 
@@ -108,9 +115,35 @@ def collect():
 def token_present():
     """只判存在，绝不打印值。"""
     if os.environ.get("GITHUB_TOKEN"): return "env"
-    for p in (os.path.join(BASE, ".gh_token"), os.path.join(HOME, ".config", "yuanbao_relay", "gh_token")):
+    for p in TOKEN_FILES:
         if os.path.isfile(p): return "file:" + p
     return ""
+
+
+def load_token():
+    """把本地凭据文件读进进程内存（只判存在，绝不打印值）。
+    用途：人在 ZeroTermux 终端手工放 token，绕过 Gitee 队列明文。"""
+    if os.environ.get("GITHUB_TOKEN"): return True
+    for p in TOKEN_FILES:
+        if os.path.isfile(p):
+            try:
+                v = open(p, encoding="utf-8").read().strip()
+                if v:
+                    os.environ["GITHUB_TOKEN"] = v
+                    if pub is not None: pub.TOKEN = v
+                    return True
+            except Exception: pass
+    return False
+
+
+def on_github(cid):
+    """直写前先查 GitHub 已有回执：catcher/await 已固化的绝不覆盖。"""
+    if pub is None or not os.environ.get("GITHUB_TOKEN"): return False
+    try:
+        st, _ = pub.gh_req("GET", "receipts/" + cid + ".json")
+        return st == 200
+    except Exception:
+        return False
 
 
 def sync(dry_run=False):
@@ -120,16 +153,20 @@ def sync(dry_run=False):
     if dry_run:
         log("[dry-run] 未写 spool、未联网"); return {"found": len(recs), "created": 0, "flush": None}
     if pub is None: log("[error] receipt_publisher.py 不在同目录"); return {"found": len(recs), "created": 0, "flush": None}
-    created = 0
+    load_token()
+    created = 0; skipped = 0
     for r in recs:
+        if on_github(r["id"]):
+            skipped += 1; log(f"[exists] {r['id']} GitHub 已有回执，跳过不覆盖"); continue
         try:
             _, c = pub.add_receipt(r)
             created += 1 if c else 0
         except Exception as e:
             log(f"[skip] {r['id']}: {type(e).__name__}")
     flushed = pub.flush()
-    log(f"[sync] spool 新增={created} 直写成功={flushed.get('ok')} pending={flushed.get('pending')}")
-    return {"found": len(recs), "created": created, "flush": flushed}
+    log(f"[sync] spool 新增={created} 已存在跳过={skipped} "
+        f"直写成功={flushed.get('ok')} pending={flushed.get('pending')}")
+    return {"found": len(recs), "created": created, "skipped_existing": skipped, "flush": flushed}
 
 
 # ---------------------------------------------------------------- selftest
@@ -170,8 +207,18 @@ def selftest():
     json.dump({"results": [raw]}, open(os.path.join(d, "result_queue_local.json"), "w", encoding="utf-8"))
     recs2, _ = collect()
     chk(len(recs2), 2, "多文件同 cmd_id 仍只保留一份")
+    # 陈旧快照必须被排除（真机 Oct 28 旧 result_queue.json 实测）
+    stale = os.path.join(BASE, "result_queue.json")
+    json.dump({"results": [{"cmd_id": "old1", "rc": 0, "stdout": "OLD"}]},
+              open(stale, "w", encoding="utf-8"))
+    os.utime(stale, (time.time() - 60 * 86400, time.time() - 60 * 86400))
+    recs3, files3 = collect()
+    chk(all("old1" != x["id"] for x in recs3), True, "60 天前的陈旧快照不参与采集")
+    chk(any(x[0] == stale for x in files3), False, "陈旧文件不进入命中列表")
     HOME, BASE = old
     chk(len(token_present()) >= 0, True, "凭据探测不抛异常、不打印值")
+    # 无凭据时 on_github 不联网、一律 False
+    chk(on_github("whatever"), False, "无凭据时跳过 GitHub 存在性检查")
     print(f"SELFTEST {P}/{P+F}")
     return 0 if F == 0 else 1
 
