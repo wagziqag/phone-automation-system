@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; P=S+\"feature_mapping.json\"; print(\"==MAP_EXISTS\",os.path.exists(P)); print(\"==MAP\"); print(open(P).read()[:600] if os.path.exists(P) else \"NONE\"); print(\"==NODE_SEEN\"); print(os.popen(\"grep -n seen data/state/ExploreNode.java | head -c 400\").read())' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; P=S+\"feature_mapping.json\"; print(\"==MAP_EXISTS\",os.path.exists(P)); print(\"==MAP\"); print(open(P).read()[:600] if os.path.exists(P) else \"NONE\"); print(\"==NODE_SEEN\"); print(os.popen(\"grep -n seen data/state/ExploreNode.java | head -c 400\").read())' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:24:17Z",
+  "request_id": "82605615-b014-4084-9184-721a4a175fb9"
+}
