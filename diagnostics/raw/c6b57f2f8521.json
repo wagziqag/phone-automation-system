@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:13:52Z",
+  "schema_version": "2",
+  "cmd_id": "c6b57f2f8521",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c6b57f2f8521",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[SIZE]\n5164\n[BASH_N]\nBASH_N_OK\n[LIST]\n== 服务清单 ==\n  omni-gateway  probe=http:18901:/health\n  omni-gw-keep  probe=proc:omni_gw_keep.sh\n  mqtt-broker  probe=proc:mosquitto -c\n  deskbus  probe=proc:devbus.py\n  kws-19050  probe=http:19050:/health\n  mic-upstream-bridge  probe=proc:mic_upstream_bridge.py\n  lx04-asrd  probe=http:18914:/health\n  worldgen  probe=proc:worldgen.py\n== 裁决 ==\n  CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\n  AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\n  MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\n  AUDIT   keywords.txt 现为 小爱小爱/豆包豆包/你好豆包；'小爱小爱' 与系统 '小爱同学' 声学近，需人审\n\n[BASHRC_HOOK]\n4:[ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"\n[BOOT_REUSE]\n-rwx------. 1 u0_a264 u0_a264 201 Dec 21 16:13 /data/data/com.termux/files/home/.termux/boot/90-lx04-unified-autostart.sh\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:13:48Z",
+    "elapsed_ms": 856,
+    "via": "relay",
+    "attempt_id": "c6b57f2f8521",
+    "fence_seen": 27556,
+    "cmd_sha256": "a30f11434d91232d",
+    "cmd_len": 924,
+    "cmd_head": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automati"
+  }
+}
