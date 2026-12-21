@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os,json; print(\"==FEATURE_ADAPTER\"); print(open(\"data/state/FeatureAdapter.java\").read()[:900]); P=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\"; print(\"==TREE_EXISTS\",os.path.exists(P)); print(open(P).read()[:700] if os.path.exists(P) else \"NONE\")' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os,json; print(\"==FEATURE_ADAPTER\"); print(open(\"data/state/FeatureAdapter.java\").read()[:900]); P=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\"; print(\"==TREE_EXISTS\",os.path.exists(P)); print(open(P).read()[:700] if os.path.exists(P) else \"NONE\")' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:47:04Z",
+  "request_id": "355a7d67-d452-4a27-8d09-d858453cd757"
+}
