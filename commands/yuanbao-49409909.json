@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; print(\"==NODE_FILES\"); print([x for x in os.listdir(S) if \"node\" in x.lower() or \"registry\" in x.lower() or \"saved\" in x.lower()][:12]); print(\"==REGISTRY_DEF\"); print(os.popen(\"grep -rn getNodes --include=*.java data/ hook/ autoresearch/ 2>/dev/null | head -c 600\").read()); print(\"==SAVED_METHODS\"); print(os.popen(\"ls \"+S+\"saved_methods* 2>/dev/null | tail -1 | xargs -r head -c 500\").read())' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; print(\"==NODE_FILES\"); print([x for x in os.listdir(S) if \"node\" in x.lower() or \"registry\" in x.lower() or \"saved\" in x.lower()][:12]); print(\"==REGISTRY_DEF\"); print(os.popen(\"grep -rn getNodes --include=*.java data/ hook/ autoresearch/ 2>/dev/null | head -c 600\").read()); print(\"==SAVED_METHODS\"); print(os.popen(\"ls \"+S+\"saved_methods* 2>/dev/null | tail -1 | xargs -r head -c 500\").read())' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:41:22Z",
+  "request_id": "49409909-dbe4-4e51-87e4-5800e940bc4e"
+}
