@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:53:21Z",
+  "schema_version": "2",
+  "cmd_id": "2df20aa3e5ff",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2df20aa3e5ff",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [K2-CHECK] 2026-12-21T23:53:18Z ===\n--- C1 boot dir ---\ntotal 48\n-rwxr-xr-x. 1 u0_a264 u0_a264  575 Nov 28 19:59 05-ofm-pipecat.sh\n-rwx------. 1 u0_a264 u0_a264 1020 Dec 20 18:41 10-lx04-deskbus.sh\n-rwx------. 1 u0_a264 u0_a264  216 Nov 28 19:10 15-mi9-agent-ai.sh\n-rwx------. 1 u0_a264 u0_a264  538 Dec  5 11:21 20-llm-warm.sh\n-rwxr-xr-x. 1 u0_a264 u0_a264  436 Dec 19 13:58 25-lx04-asrd.sh\n-rwx------. 1 u0_a264 u0_a264  172 Dec 14 09:32 30-marvis-keeper.sh\n-rwx------. 1 u0_a264 u0_a264  225 Dec 20 08:01 80-marvis-up.sh\n-rwx------. 1 u0_a264 u0_a264  461 Dec 22 07:48 90-lx04-unified-autostart.sh\n-rwx------. 1 u0_a264 u0_a264 1602 Nov  5 04:02 explore-autostart.sh\n-rwx------. 1 u0_a264 u0_a264  346 Nov 28 16:26 marvis_boot.sh\n-rwx------. 1 u0_a264 u0_a264  158 Sep  5 18:34 mount-sesame.sh\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 22 07:48 retired\n--- C2 retired ---\n# 退役清单 I1797896919\n单一入口 = ~/.termux/boot/90-lx04-unified-autostart.sh -> $HOME/start-gateways.sh\n\n- 00-ofm-guard.sh : 目标 ofm-guard.sh 不存在，MISSING 空转；落地且人审后才允许回归\n- start-gateways.sh : Sep5 旧版，ensure_service omniroute(20128)/aigloo(18080) 均不存在，与单一入口逻辑漂移\n- 30-lx04-kws.sh : kws_server.py --port 19051 与 kws-19050/mic-upstream-bridge 同为 seg 消费者，违反唯一 KWS 仲裁者\n- 35-lx04-micpull.sh : micpull.sh 与 19050/bridge 同为 seg 消费者，CONFLICT 默认跳过，冷启不得重新引入\n- 20-lx04-desk.sh : lx04_desk.sh 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\n- 60-asr-tts.sh : 目标 mi9_watch.sh 不存在，MISSING 空转\n\nkeywords.txt 含「小爱小爱」与系统「小爱同学」声学近，需人审，不自动改。\n--- C3 motd ---\n19:http://127.0.0.1:18901/v1/chat/completions\n--- C4 boot90 ---\n#!/data/data/com.termux/files/usr/bin/bash\n# Termux:Boot 统一入口：实现只在 $HOME/start-gateways.sh 一处，防逻辑漂移\n# 幂等（先探活再拉起，已运行 SKIP）；timeout + </dev/null 防挂死；日志落 $HOME\nLOG=\"$HOME/autostart-services.log\"\nif timeout 120 bash \"$HOME/start-gateways.sh\" >> \"$LOG\" 2>&1 < /dev/null; then\n  echo \"$(date '+%F %T') [BOOT90] OK\" >> \"$LOG\"\nelse\n  echo \"$(date '+%F %T') [BOOT90] FAIL rc=$?\" >> \"$LOG\"\nfi\n--- C5 main retire-decl ---\n144:# [RETIRE-DECL I1797896919] 幽灵/冲突项已移入 ~/.termux/boot/retired/，详见 RETIRED.md\n145:# 退役条件：ofm-guard.sh/omniroute/aigloo/mi9_watch.sh 落地且人审；19051-kws/micpull 永不回归（唯一 KWS 仲裁者）；lx04_desk 仅人审手动\n146:# 自启自检：网关 18901 / ASR 18914 / MQTT 1883 由 READBACK 覆盖；keywords.txt 需人审，不自动改\n--- C6 backups ---\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 21 16:13 /data/data/com.termux/files/home/boot_backup_I1797896919\n-rw-------. 1 u0_a264 u0_a264  488 Dec 22 07:48 /data/data/com.termux/files/home/motd.bak_I1797896919\n-rwx------. 1 u0_a264 u0_a264 5766 Dec 22 07:48 /data/data/com.termux/files/home/start-gateways.sh.bak_I1797896919\n--- C7 autostart log tail ---\n2026-12-22 07:48:48 [OK]   mqtt-broker\n2026-12-22 07:48:48 [OK]   deskbus\n2026-12-22 07:48:48 [OK]   kws-19050\n2026-12-22 07:48:48 [OK]   mic-upstream-bridge\n2026-12-22 07:48:48 [OK]   lx04-asrd\n2026-12-22 07:48:48 [OK]   worldgen\n2026-12-22 07:48:48 CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\n2026-12-22 07:48:48 AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\n2026-12-22 07:48:48 MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\n2026-12-22 07:48:48 AUDIT   keywords.txt 现为 小爱小爱/豆包豆包/你好豆包；'小爱小爱' 与系统 '小爱同学' 声学近，需人审\n2026-12-22 07:48:48 FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），precle\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T23:53:18Z",
+    "elapsed_ms": 370,
+    "via": "relay",
+    "attempt_id": "2df20aa3e5ff",
+    "fence_seen": 31026,
+    "cmd_sha256": "e8035ea3abe3da00",
+    "cmd_len": 1403,
+    "cmd_head": "{ echo \"=== [K2-CHECK] $(date -u +%FT%TZ) ===\"; echo \"--- C1"
+  }
+}
