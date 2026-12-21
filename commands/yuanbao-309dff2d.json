@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date '+%F %T'; echo [ADB_DEV]; adb devices </dev/null 2>/dev/null | head -5; echo [PING]; ping -c 2 -W 2 192.168.43.103 2>/dev/null | tail -3; echo [CURL_18917]; curl -s -m 4 http://192.168.43.103:18917/health </dev/null 2>/dev/null | head -c 200; echo; echo [CONNECT]; adb connect 192.168.43.103:5555 </dev/null 2>/dev/null | head -3; sleep 2; echo [AFTER]; adb devices </dev/null 2>/dev/null | head -5; echo [PCM]; timeout 10 adb -s 192.168.43.103:5555 shell 'ls -t /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | head -2' 2>/dev/null | head -3; echo [END_ALL]",
+  "cmd": "echo [TS]; date '+%F %T'; echo [ADB_DEV]; adb devices </dev/null 2>/dev/null | head -5; echo [PING]; ping -c 2 -W 2 192.168.43.103 2>/dev/null | tail -3; echo [CURL_18917]; curl -s -m 4 http://192.168.43.103:18917/health </dev/null 2>/dev/null | head -c 200; echo; echo [CONNECT]; adb connect 192.168.43.103:5555 </dev/null 2>/dev/null | head -3; sleep 2; echo [AFTER]; adb devices </dev/null 2>/dev/null | head -5; echo [PCM]; timeout 10 adb -s 192.168.43.103:5555 shell 'ls -t /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | head -2' 2>/dev/null | head -3; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 75,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T09:22:11Z",
+  "request_id": "309dff2d-c22f-4c35-96f2-e07aacbd9aee"
+}
