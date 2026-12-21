@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [BRIDGE]; python3 mic_upstream_bridge.py --once --gain 16 --thr 30 --floor 3 --limit 3 2>&1 | head -c 2200; echo; echo [HEALTH]; curl -s -m 5 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 400; echo; echo [STATE]; cat ~/mic_bridge_state.json 2>/dev/null | head -c 900; echo; echo [KWS_LOG]; tail -6 ~/kws_run.log 2>/dev/null | head -c 500; echo [END_ALL]",
+  "cmd": "cd ~; echo [BRIDGE]; python3 mic_upstream_bridge.py --once --gain 16 --thr 30 --floor 3 --limit 3 2>&1 | head -c 2200; echo; echo [HEALTH]; curl -s -m 5 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 400; echo; echo [STATE]; cat ~/mic_bridge_state.json 2>/dev/null | head -c 900; echo; echo [KWS_LOG]; tail -6 ~/kws_run.log 2>/dev/null | head -c 500; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:56:15Z",
+  "request_id": "6d077713-f0df-4bc8-9361-7e290a4cbf19"
+}
