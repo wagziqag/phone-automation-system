@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [ARGS]; grep -n \"add_argument\\|def main\\|serve_forever\\|HTTPServer\" ~/kws_server.py 2>/dev/null | head -25; echo [TAIL]; tail -30 ~/kws_server.py 2>/dev/null | head -c 1200; echo [END_ALL]",
+  "cmd": "echo [ARGS]; grep -n \"add_argument\\|def main\\|serve_forever\\|HTTPServer\" ~/kws_server.py 2>/dev/null | head -25; echo [TAIL]; tail -30 ~/kws_server.py 2>/dev/null | head -c 1200; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:51:55Z",
+  "request_id": "f3bc2449-2ea2-4694-b66a-adde57b4d106"
+}
