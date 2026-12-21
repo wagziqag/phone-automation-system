@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "python3 -c \"\nimport struct,math,glob,os\ndef load(f):\n b=open(f,'rb').read()\n if b[:4]==b'RIFF': b=b[44:]\n n=len(b)//2; s=struct.unpack('<%dh'%n,b[:n*2]) if n else ()\n return s[0::2]\ndef rms(v): return math.sqrt(sum(x*x for x in v)/max(1,len(v)))\ndef run(f,g,thr,floor):\n v=[max(-32767,min(32767,int(x*g))) for x in load(f)]\n r=[round(rms(v[k:k+1600])) for k in range(0,len(v),1600)][:8]\n return sum(1 for x in r if x>thr),sum(1 for x in r if x<floor),r\nfs=sorted(glob.glob('./g*.pcm'))\nprint('[FILES]',len(fs))\nif not fs: print('[ERR] no cached seg'); raise SystemExit\nold=[];new=[]\nfor f in fs:\n p,q,r=run(f,1,200,60); old.append((p,q))\n p2,q2,r2=run(f,16,30,3); new.append((p2,q2))\n print(os.path.basename(f),'ROLLBACK gain1/thr200/floor60 pass',p,'quiet',q,'ring',r)\n print('             GRAY gain16/thr30/floor3 pass',p2,'quiet',q2,'ring',r2)\nprint('[VERDICT] rollback_all_idle',all(p==0 and q>0 for p,q in old),'gray_all_active',all(p>0 and q==0 for p,q in new))\n\" 2>&1; echo [END_ALL]",
+  "cmd": "python3 -c \"\nimport struct,math,glob,os\ndef load(f):\n b=open(f,'rb').read()\n if b[:4]==b'RIFF': b=b[44:]\n n=len(b)//2; s=struct.unpack('<%dh'%n,b[:n*2]) if n else ()\n return s[0::2]\ndef rms(v): return math.sqrt(sum(x*x for x in v)/max(1,len(v)))\ndef run(f,g,thr,floor):\n v=[max(-32767,min(32767,int(x*g))) for x in load(f)]\n r=[round(rms(v[k:k+1600])) for k in range(0,len(v),1600)][:8]\n return sum(1 for x in r if x>thr),sum(1 for x in r if x<floor),r\nfs=sorted(glob.glob('./g*.pcm'))\nprint('[FILES]',len(fs))\nif not fs: print('[ERR] no cached seg'); raise SystemExit\nold=[];new=[]\nfor f in fs:\n p,q,r=run(f,1,200,60); old.append((p,q))\n p2,q2,r2=run(f,16,30,3); new.append((p2,q2))\n print(os.path.basename(f),'ROLLBACK gain1/thr200/floor60 pass',p,'quiet',q,'ring',r)\n print('             GRAY gain16/thr30/floor3 pass',p2,'quiet',q2,'ring',r2)\nprint('[VERDICT] rollback_all_idle',all(p==0 and q>0 for p,q in old),'gray_all_active',all(p>0 and q==0 for p,q in new))\n\" 2>&1; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:44:23Z",
+  "request_id": "8f8a9407-55b4-4110-b08e-d9d9234c23f1"
+}
