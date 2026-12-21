@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[G]ACC\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys accessibility </dev/null | grep -Ei CapsuleAccessibility\\|KeyInterceptor\\|mWindow\\|overlay\\|Enabled | head -c 1200\" </dev/null 2>&1 | head -c 1300; echo \"[H]WINTYPE\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys window </dev/null | grep -Ei TYPE_ACCESSIBILITY\\|TYPE_APPLICATION_OVERLAY\\|TYPE_PHONE\\|TYPE_SYSTEM_ALERT\\|Window\\ #\\|mHasSurface\\|mViewVisibility | head -c 1600\" </dev/null 2>&1 | head -c 1700; echo \"[I]SF\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys SurfaceFlinger </dev/null | grep -Ei capsule\\|overlay\\|fennec\\|permission\\|install | head -c 900\" </dev/null 2>&1 | head -c 1000; echo \"[J]TOP\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys activity activities </dev/null | grep -Ei mResumedActivity\\|mFocusedActivity\\|topResumed | head -c 500\" </dev/null 2>&1 | head -c 600; echo \"[K]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[G]ACC\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys accessibility </dev/null | grep -Ei CapsuleAccessibility\\|KeyInterceptor\\|mWindow\\|overlay\\|Enabled | head -c 1200\" </dev/null 2>&1 | head -c 1300; echo \"[H]WINTYPE\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys window </dev/null | grep -Ei TYPE_ACCESSIBILITY\\|TYPE_APPLICATION_OVERLAY\\|TYPE_PHONE\\|TYPE_SYSTEM_ALERT\\|Window\\ #\\|mHasSurface\\|mViewVisibility | head -c 1600\" </dev/null 2>&1 | head -c 1700; echo \"[I]SF\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys SurfaceFlinger </dev/null | grep -Ei capsule\\|overlay\\|fennec\\|permission\\|install | head -c 900\" </dev/null 2>&1 | head -c 1000; echo \"[J]TOP\"; timeout 18 adb -s $D shell \"timeout 11 dumpsys activity activities </dev/null | grep -Ei mResumedActivity\\|mFocusedActivity\\|topResumed | head -c 500\" </dev/null 2>&1 | head -c 600; echo \"[K]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:53:32Z",
+  "request_id": "44539daf-215e-4697-aa0a-45c1b4a950b8"
+}
