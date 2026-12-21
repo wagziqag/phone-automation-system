@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo PAR_START; T=$(date +%s); (sleep 2; echo AAA_DONE) & (sleep 2; echo BBB_DONE) & (sleep 2; echo CCC_DONE) & wait; echo PAR_END_ELAPSED=$(( $(date +%s) - T ))",
+  "cmd": "echo PAR_START; T=$(date +%s); (sleep 2; echo AAA_DONE) & (sleep 2; echo BBB_DONE) & (sleep 2; echo CCC_DONE) & wait; echo PAR_END_ELAPSED=$(( $(date +%s) - T ))",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 30,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:34:26Z",
+  "request_id": "5a10b918-3a70-4905-ab4c-00b5ea0f72a6"
+}
