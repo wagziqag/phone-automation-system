@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[A]SYS2006\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -B3 -A4 \\\"ty=2006\\\" | head -c 700\" </dev/null 2>&1 | head -c 750; echo \"[B]ACTLIST\"; timeout 18 adb -s $D shell \"timeout 9 dumpsys activity top </dev/null | grep -Ei \\\"^  ACTIVITY|View Hierarchy|DecorView\\\" | head -c 600\" </dev/null 2>&1 | head -c 650; echo \"[C]WINLAST\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mHasSurface\\\" | tail -c 1300\" </dev/null 2>&1 | head -c 1400; echo \"[D]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[A]SYS2006\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -B3 -A4 \\\"ty=2006\\\" | head -c 700\" </dev/null 2>&1 | head -c 750; echo \"[B]ACTLIST\"; timeout 18 adb -s $D shell \"timeout 9 dumpsys activity top </dev/null | grep -Ei \\\"^  ACTIVITY|View Hierarchy|DecorView\\\" | head -c 600\" </dev/null 2>&1 | head -c 650; echo \"[C]WINLAST\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mHasSurface\\\" | tail -c 1300\" </dev/null 2>&1 | head -c 1400; echo \"[D]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:02:32Z",
+  "request_id": "82c6ea04-049b-4a60-b155-c320a6446446"
+}
