@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [KEYWORDS]; cat $HOME/kws-model/keywords.txt 2>/dev/null | head -20; echo [KWS_MODEL]; ls -la $HOME/kws-model/ | head -10; echo [RULES]; python3 $HOME/capsule_rules.py --selftest; python3 $HOME/capsule_rules_bridge.py --status; echo [CLASSIFY_DEMO]; python3 $HOME/capsule_rules.py --classify 11210; python3 $HOME/capsule_rules.py --classify 429; echo [SPOOL]; ls -la $HOME/spool/ 2>/dev/null | head -12; echo [GATEWAY]; timeout 5 curl -s http://127.0.0.1:18901/health </dev/null | head -c 300; echo; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [KEYWORDS]; cat $HOME/kws-model/keywords.txt 2>/dev/null | head -20; echo [KWS_MODEL]; ls -la $HOME/kws-model/ | head -10; echo [RULES]; python3 $HOME/capsule_rules.py --selftest; python3 $HOME/capsule_rules_bridge.py --status; echo [CLASSIFY_DEMO]; python3 $HOME/capsule_rules.py --classify 11210; python3 $HOME/capsule_rules.py --classify 429; echo [SPOOL]; ls -la $HOME/spool/ 2>/dev/null | head -12; echo [GATEWAY]; timeout 5 curl -s http://127.0.0.1:18901/health </dev/null | head -c 300; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:09:12Z",
+  "request_id": "16f408c2-a18b-4dad-8487-d4fd93dd5714"
+}
