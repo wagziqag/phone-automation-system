@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [LOCK]; ls -ld ~/.omni_gw_keep.lock 2>/dev/null || echo NO_LOCK; echo [PROBE]; pgrep -f omni_gw_keep.sh 2>/dev/null || echo NO_PGREP; echo [LOG]; tail -5 ~/omni_gw_keep.out 2>/dev/null | head -c 400; echo; if [ -d ~/.omni_gw_keep.lock ]; then rmdir ~/.omni_gw_keep.lock 2>/dev/null && echo \"[FIX] stale lock removed\"; fi; if ! pgrep -f omni_gw_keep.sh >/dev/null 2>&1; then setsid nohup sh $HOME/omni_gw_keep.sh >> $HOME/omni_gw_keep.out 2>&1 < /dev/null & echo \"[RESPAWN] pid=$!\"; fi; sleep 6; echo [READBACK]; pgrep -f omni_gw_keep.sh >/dev/null 2>&1 && echo KEEP_UP || echo KEEP_DOWN; echo [STATUS]; bash start-gateways.sh --status 2>&1 | head -c 1200; echo; echo [END_ALL]",
+  "cmd": "cd ~; echo [LOCK]; ls -ld ~/.omni_gw_keep.lock 2>/dev/null || echo NO_LOCK; echo [PROBE]; pgrep -f omni_gw_keep.sh 2>/dev/null || echo NO_PGREP; echo [LOG]; tail -5 ~/omni_gw_keep.out 2>/dev/null | head -c 400; echo; if [ -d ~/.omni_gw_keep.lock ]; then rmdir ~/.omni_gw_keep.lock 2>/dev/null && echo \"[FIX] stale lock removed\"; fi; if ! pgrep -f omni_gw_keep.sh >/dev/null 2>&1; then setsid nohup sh $HOME/omni_gw_keep.sh >> $HOME/omni_gw_keep.out 2>&1 < /dev/null & echo \"[RESPAWN] pid=$!\"; fi; sleep 6; echo [READBACK]; pgrep -f omni_gw_keep.sh >/dev/null 2>&1 && echo KEEP_UP || echo KEEP_DOWN; echo [STATUS]; bash start-gateways.sh --status 2>&1 | head -c 1200; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 75,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:16:14Z",
+  "request_id": "570220e2-2630-4dc9-8019-74e5ebe45e6e"
+}
