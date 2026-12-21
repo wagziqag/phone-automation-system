@@ -45,11 +45,21 @@ spawn() {
   say "[SPAWN] $1 pid=$! cmd=$2"
 }
 
+# ---------- 陈旧锁自愈 ----------
+# v1 看门狗目录锁在 ZeroTermux 强杀后残留；仅当「锁在、且无任何 keep 活进程」时清。
+# 不删 pidfile（v2 自己判活），不动任何运行中的进程。
+preclean() {
+  local lockd=$H/.omni_gw_keep.lock
+  if [ -d "$lockd" ] && ! pgrep -f "omni_gw_keep" >/dev/null 2>&1; then
+    rmdir "$lockd" 2>/dev/null && say "[PRECLEAN] stale .omni_gw_keep.lock removed (no live keep)"
+  fi
+}
+
 # ---------- 服务表：name|probe类型|判据|启动命令|日志 ----------
 # probe: http=端口+路径, proc=pgrep 串
 SERVICES=(
   "omni-gateway|http|18901:/health|python3 $H/omni_fallback_gateway.py|omni_gateway.out"
-  "omni-gw-keep|proc|omni_gw_keep.sh|sh $H/omni_gw_keep.sh|omni_gw_keep.out"
+  "omni-gw-keep|proc|omni_gw_keep_v2.sh|sh $H/omni_gw_keep_v2.sh|omni_gw_keep.out"
   "mqtt-broker|proc|mosquitto -c|mosquitto -c $H/mqtt.conf -d|mosquitto_boot.out"
   "deskbus|proc|devbus.py|python3 $H/devbus.py|devbus_boot.out"
   "kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.log"
@@ -64,6 +74,7 @@ NOTES=(
   "AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启"
   "MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转"
   "AUDIT   keywords.txt 现为 小爱小爱/豆包豆包/你好豆包；'小爱小爱' 与系统 '小爱同学' 声学近，需人审"
+  "FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁"
 )
 
 probe() {
@@ -100,6 +111,7 @@ fi
 
 say "===== AUTOSTART BEGIN mode=$MODE ====="
 termux-wake-lock >/dev/null 2>&1
+preclean
 
 # 第一遍：幂等拉起
 for s in "${SERVICES[@]}"; do
