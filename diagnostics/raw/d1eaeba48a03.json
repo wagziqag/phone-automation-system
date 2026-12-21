@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:01:22Z",
+  "schema_version": "2",
+  "cmd_id": "d1eaeba48a03",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d1eaeba48a03",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[PULL] xfyun_incremental_rules.json remote=bcfe6e67 local=bcfe6e67 READBACK=OK\n[PULL] capsule_rules.py remote=e7252a46 local=e7252a46 READBACK=OK\n[PULL] capsule_rules_bridge.py remote=017cbc4a local=017cbc4a READBACK=OK\n[SELFTEST]\n[SELFTEST] 33/33\n[BRIDGE_SELFTEST] 43/43\n[STATUS]\n{\"rules_cfg_hash\": \"987706729aaa\", \"selftest\": [33, 33], \"receipt_max\": 10, \"components\": [\"receipt_publisher.py\", \"mic_upstream_bridge.py\", \"kws_server.py\", \"start-gateways.sh\"], \"mode\": \"shadow_only_no_constant_process\"}\n[SHADOW_PASS]\n[SKIP] spool/receipts 不存在，影子跑待回执到达\n[AUDIT]\n[END] rules deployed, no service restarted\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:01:16Z",
+    "elapsed_ms": 4543,
+    "via": "relay",
+    "attempt_id": "d1eaeba48a03",
+    "fence_seen": 29981,
+    "cmd_sha256": "374e2d3025bd9178",
+    "cmd_len": 400,
+    "cmd_head": "cd $HOME && python3 -c \"import urllib.request as u,json,base"
+  }
+}
