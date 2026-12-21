@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "407873a3898e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "==MAP_EXISTS False\n==MAP\nNONE\n==NODE_SEEN\n11: * status: PROBING(待核对) / FEATURE(已核对,可进批准链) / CANDIDATE(观察seen>=阈值)\n21:    public final AtomicInteger seen = new AtomicInteger(0);\n63:        n.seen.set(o.optInt(\"seen\", 0));\n78:            o.put(\"seen\", seen.get());\n\nEND\n",
+  "output_b64": "PT1NQVBfRVhJU1RTIEZhbHNlCj09TUFQCk5PTkUKPT1OT0RFX1NFRU4KMTE6ICogc3RhdHVzOiBQUk9CSU5HKOW+heaguOWvuSkgLyBGRUFUVVJFKOW3suaguOWvuSzlj6/ov5vmibnlh4bpk74pIC8gQ0FORElEQVRFKOinguWvn3NlZW4+PemYiOWAvCkKMjE6ICAgIHB1YmxpYyBmaW5hbCBBdG9taWNJbnRlZ2VyIHNlZW4gPSBuZXcgQXRvbWljSW50ZWdlcigwKTsKNjM6ICAgICAgICBuLnNlZW4uc2V0KG8ub3B0SW50KCJzZWVuIiwgMCkpOwo3ODogICAgICAgICAgICBvLnB1dCgic2VlbiIsIHNlZW4uZ2V0KCkpOwoKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-21T02:24:40Z",
+  "source": "gitee:result_queue.json (caught live) → github:receipts"
+}
