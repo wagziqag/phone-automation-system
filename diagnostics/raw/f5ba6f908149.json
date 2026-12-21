@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:45:06Z",
+  "schema_version": "2",
+  "cmd_id": "f5ba6f908149",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f5ba6f908149",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[PULL] omni_gw_keep_v2.sh bytes=1738\n[PULL] start-gateways.sh bytes=5766\n[SYNTAX]\nSYNTAX_OK\n[READBACK]\n51:preclean() {\n62:  \"omni-gw-keep|proc|omni_gw_keep_v2.sh|sh $H/omni_gw_keep_v2.sh|omni_gw_keep.out\"\n77:  \"FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\"\n114:preclean\n[STALE_LOCK]\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 21 16:17 /data/data/com.termux/files/home/.omni_gw_keep.lock\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:45:00Z",
+    "elapsed_ms": 1836,
+    "via": "relay",
+    "attempt_id": "f5ba6f908149",
+    "fence_seen": 27709,
+    "cmd_sha256": "22116287d9f17d12",
+    "cmd_len": 728,
+    "cmd_head": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automati"
+  }
+}
