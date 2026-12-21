@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [COLD_TS]; date '+%F %T'; echo [AUTOSTART_LOG_HEAD]; head -14 autostart-services.log 2>/dev/null | tail -6; echo [AUTOSTART_LOG_TAIL]; tail -14 autostart-services.log 2>/dev/null; echo [LOCK]; ls -ld ~/.omni_gw_keep.lock 2>/dev/null || echo NO_LOCK; echo [KEEP_PROC]; pgrep -af omni_gw_keep 2>/dev/null || echo NO_KEEP_PROC; echo [KEEP_OUT]; ls -l ~/omni_gw_keep.out 2>/dev/null; tail -6 ~/omni_gw_keep.out 2>/dev/null | head -c 400; echo; echo [ALL_PROC]; ps -ef 2>/dev/null | grep -iE \"omni_fallback|omni_gw_keep|mosquitto|devbus|kws_server|mic_upstream|asrd.py|worldgen|micpull\" | grep -v grep | head -25; echo [PORTS]; for p in 18901 19050 19051 18914 1883; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [STATUS]; bash start-gateways.sh --status 2>&1 | head -c 900; echo; echo [END_ALL]",
+  "cmd": "cd ~; echo [COLD_TS]; date '+%F %T'; echo [AUTOSTART_LOG_HEAD]; head -14 autostart-services.log 2>/dev/null | tail -6; echo [AUTOSTART_LOG_TAIL]; tail -14 autostart-services.log 2>/dev/null; echo [LOCK]; ls -ld ~/.omni_gw_keep.lock 2>/dev/null || echo NO_LOCK; echo [KEEP_PROC]; pgrep -af omni_gw_keep 2>/dev/null || echo NO_KEEP_PROC; echo [KEEP_OUT]; ls -l ~/omni_gw_keep.out 2>/dev/null; tail -6 ~/omni_gw_keep.out 2>/dev/null | head -c 400; echo; echo [ALL_PROC]; ps -ef 2>/dev/null | grep -iE \"omni_fallback|omni_gw_keep|mosquitto|devbus|kws_server|mic_upstream|asrd.py|worldgen|micpull\" | grep -v grep | head -25; echo [PORTS]; for p in 18901 19050 19051 18914 1883; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [STATUS]; bash start-gateways.sh --status 2>&1 | head -c 900; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 75,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:42:14Z",
+  "request_id": "87eedde8-4399-4c6a-8d54-be54a0af976d"
+}
