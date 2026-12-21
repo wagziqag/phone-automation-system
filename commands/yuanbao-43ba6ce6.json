@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd $HOME && python3 -c \"import urllib.request as u,json,base64;r=u.Request(\\\"https://api.github.com/repos/wagziqag/phone-automation-system/contents/capsule_rules/deploy.sh\\\",headers={\\\"User-Agent\\\":\\\"lx04\\\"});open(\\\"deploy_rules.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(u.urlopen(r,timeout=30))[\\\"content\\\"]))\" && sh deploy_rules.sh",
+  "cmd": "cd $HOME && python3 -c \"import urllib.request as u,json,base64;r=u.Request(\\\"https://api.github.com/repos/wagziqag/phone-automation-system/contents/capsule_rules/deploy.sh\\\",headers={\\\"User-Agent\\\":\\\"lx04\\\"});open(\\\"deploy_rules.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(u.urlopen(r,timeout=30))[\\\"content\\\"]))\" && sh deploy_rules.sh",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T19:55:54Z",
+  "request_id": "43ba6ce6-5358-45fb-bd53-1e34673f9c02"
+}
