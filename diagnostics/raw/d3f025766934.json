@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:46:39Z",
+  "schema_version": "2",
+  "cmd_id": "d3f025766934",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d3f025766934",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [H2] 2026-12-21T23:46:34Z ===\n--- B1 autostart-services.log tail ---\n2026-12-22 07:40:23 [SPAWN] deskbus pid=30691 cmd=python3 /data/data/com.termux/files/home/devbus.py\n2026-12-22 07:40:23 [SPAWN] kws-19050 pid=30698 cmd=python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\n2026-12-22 07:40:23 [SPAWN] mic-upstream-bridge pid=30701 cmd=python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3\n2026-12-22 07:40:23 [SPAWN] lx04-asrd pid=30704 cmd=ASR_PORT=18914 python3 /data/data/com.termux/files/home/lx04/asrd.py\n2026-12-22 07:40:23 [SPAWN] worldgen pid=30707 cmd=python3 /data/data/com.termux/files/home/worldgen.py --loop 300\n2026-12-22 07:40:31 ===== READBACK =====\n2026-12-22 07:40:31 [OK]   omni-gateway\n2026-12-22 07:40:31 [OK]   om\n--- B2 ghost refs ---\n/data/data/com.termux/files/home/.termux/boot/start-gateways.sh:15:ensure_service \"omniroute\" \"20128\" \"omniroute\"\n/data/data/com.termux/files/home/.termux/boot/start-gateways.sh:16:ensure_service \"aigloo\" \"18080\" \"aigloo\"\n/data/data/com.termux/files/home/.termux/boot/00-ofm-guard.sh:5:nohup bash \"$HOME/ofm-guard.sh\" > \"$HOME/ofm-guard.out\" 2>&1 &\n/data/data/com.termux/files/home/.termux/boot/35-lx04-micpull.sh:5:setsid sh $HOME/micpull.sh >/dev/null 2>&1 < /dev/null &\n/data/data/com.termux/files/home/.termux/boot/30-lx04-kws.sh:4:setsid nohup python3 -u kws_server.py --port 19051 --lx04 192.168.43.103:18917 >> kws.log 2>&1 < /dev/null &\n/data/data/com.termux/files/home/.termux/boot/20-lx04-desk.sh:6:bash $HOME/lx04_desk.sh > $HOME/lx04_desk.log 2>&1\n/data/data/com.termux/files/home/.termux/boot/60-asr-tts.sh:6:setsid nohup sh $HOME/mi9_watch.sh > /dev/null 2>&1 < /dev/null &\n/data/data/com.termux/files/home/.termux/boot/60-asr-tts.sh:7:echo \"$(date '+%F %T') BOOT launched\" >> $HOME/tmp/mi9_watch.log\n/data/data/com.termux/files/home/00-ofm-guard.sh:5:nohup bash \"$HOME/ofm-guard.sh\" > \"$HOME/ofm-guard.out\" 2>&1 &\n/data/data/com.termux/files/home/m9mic.sh:2:# m9mic.sh —— MI9 取音 → KWS(19051) → LX04(:18917 /dev?kind=wake)\n/data/data/com.termux/files/home/m9mic.sh:76:        http://127.0.0.1:19051/mic >/dev/null 2>&1\n/data/data/com.termux/files/home/micpull.sh:6:LOG=$HOME/micpull.log\n/data/data/com.termux/files/home/micpull.sh:7:PIDF=$HOME/micpull.pid\n/data/data/com.termux/files/home/micpull.sh:12:seq=$(cat $HOME/micpull.seq 2>/dev/null); [ -z \"$seq\" ] && seq=0\n/data/data/com.termux/files/home/micpull.sh:32:      curl -s -m 6 -X POST --data-binary @$HOME/.seg.pcm ht\n--- B3 exist? ---\n[NO] ofm-guard.sh\n[NO] omniroute\n[NO] aigloo\n[NO] mi9_watch.sh\n[YES] micpull.sh\n[YES] lx04_desk.sh\n[YES] omni_gw_keep_v2.sh\n[YES] start-gateways.sh\n[NO] autostart-services.sh\n--- B4 keywords.txt ---\n\n--- B5 motd/banner ---\n/data/data/com.termux/files/usr/etc/motd:18:http://localhost:20128/v1/chat/completions\n/data/data/com.termux/files/usr/etc/motd:19:http://localhost:18080/v1/chat/completions\n\n--- B6 bashrc ---\n4:[ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"\n--- B7 main autostart script ---\n-rwx------. 1 u0_a264 u0_a264 1738 Dec 21 16:44 /data/data/com.termux/files/home/omni_gw_keep_v2.sh\n-rwx------. 1 u0_a264 u0_a264 5766 Dec 21 16:44 /data/data/com.termux/files/home/start-gateways.sh\n/data/data/com.termux/files/home/start-gateways.sh\n--- B8 boot ghost\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T23:46:35Z",
+    "elapsed_ms": 853,
+    "via": "relay",
+    "attempt_id": "d3f025766934",
+    "fence_seen": 30990,
+    "cmd_sha256": "d7b4eb1c2c681d87",
+    "cmd_len": 1636,
+    "cmd_head": "{ echo \"=== [H2] $(date -u +%FT%TZ) ===\"; echo \"--- B1 autos"
+  }
+}
