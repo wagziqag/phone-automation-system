@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [PORTS-MI9]; for p in 1883 18900 18901 18912 18913 18914 19050 18765; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [LX-ENDPOINTS]; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; timeout 15 $A shell \"for p in 18916 18911 18917 18765 8083; do for e in /health /face /listen; do printf \\\"%s%s=\\\" \\$p \\$e; curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:\\$p\\$e 2>/dev/null; echo; done; done\" </dev/null 2>/dev/null; echo [SRC_PORT_HITS]; timeout 12 grep -rnE \"18912|18913|1883|8083|18917|18916|18911|18765|8022\" $HOME/capsule --include=\"*.java\" --include=\"*.sh\" --include=\"*.md\" 2>/dev/null | head -25; echo [END]",
+  "cmd": "echo [PORTS-MI9]; for p in 1883 18900 18901 18912 18913 18914 19050 18765; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [LX-ENDPOINTS]; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; timeout 15 $A shell \"for p in 18916 18911 18917 18765 8083; do for e in /health /face /listen; do printf \\\"%s%s=\\\" \\$p \\$e; curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:\\$p\\$e 2>/dev/null; echo; done; done\" </dev/null 2>/dev/null; echo [SRC_PORT_HITS]; timeout 12 grep -rnE \"18912|18913|1883|8083|18917|18916|18911|18765|8022\" $HOME/capsule --include=\"*.java\" --include=\"*.sh\" --include=\"*.md\" 2>/dev/null | head -25; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:56:57Z",
+  "request_id": "e872535b-7986-4ea2-92e5-7b1bb9ad97dc"
+}
