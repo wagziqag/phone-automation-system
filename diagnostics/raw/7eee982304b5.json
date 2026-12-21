@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:41:57Z",
+  "schema_version": "2",
+  "cmd_id": "7eee982304b5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "7eee982304b5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==NODE_FILES\n['saved_methods.json.bak_evolve_20261207002959', 'saved_methods.json.bak_evolve_20261129171743', 'saved_methods.json.bak_evolve_20261203162546', 'saved_methods.json.bak_evolve_20261209120906', 'saved_methods.json.bak_evolve_20261209113557', 'saved_methods.json.bak_evolve_20261210041353', 'saved_methods.json.bak_evolve_20261217064838', 'saved_methods.json.bak_evolve_20261218192109', 'saved_methods.json.bak_evolve_20261220085803', 'saved_methods.json.bak_evolve_20261218163610', 'saved_methods.json.bak_evolve_20261209210205', 'saved_methods.json.bak_evolve_20261204125321']\n==REGISTRY_DEF\ndata/state/ExploreRegistry.java:202:    public static Map<String, ExploreNode> getNodes() {\ndata/state/ExploreStateService.java:118:        Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\nautoresearch/ExperimentScorer.java:225:            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n\n==SAVED_METHODS\n{\n \"queryCoinTaskPanel\": \"查询金币任务面板\",\n \"completeExerciseTasks\": \"完成ExerciseTasks\",\n \"sportsCheck_in\": \"sports检查in\",\n \"queryCoinBubbleModule\": \"查询金币气泡Module\",\n \"receiveCoinAsset\": \"领取金币资产\",\n \"queryMyHomePage\": \"查询My首页页面\",\n \"join\": \"加入\",\n \"openAndJoinFirst\": \"打开And加入第一\",\n \"go\": \"go\",\n \"openTreasureBox\": \"打开TreasureBox\",\n \"queryBaseList\": \"查询Base列表\",\n \"queryProjectList\": \"查询项目列表\",\n \"donate\": \"捐赠\",\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:41:52Z",
+    "elapsed_ms": 8842,
+    "via": "relay",
+    "attempt_id": "7eee982304b5",
+    "fence_seen": 25618,
+    "cmd_sha256": "50f490dca0b4343e",
+    "cmd_len": 613,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
