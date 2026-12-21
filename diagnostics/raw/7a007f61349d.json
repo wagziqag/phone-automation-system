@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T19:54:38Z",
+  "schema_version": "2",
+  "cmd_id": "7a007f61349d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7a007f61349d",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 03:54:31\n[LX04]\n27\ncom.iflytek.vflynote\n1\n[PORTS]\n[GW]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\n[KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 1, \"hits\": 0, \"last_rms\": 4682.1, \"vad_rms\": 600}\n[RULES]\n-rw-------. 1 u0_a264 u0_a264 11820 Dec 21 17:34 /data/data/com.termux/files/home/mic_upstream_bridge.py\n-rwx------. 1 u0_a264 u0_a264  5766 Dec 21 16:44 /data/data/com.termux/files/home/start-gateways.sh\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T19:54:33Z",
+    "elapsed_ms": 1867,
+    "via": "relay",
+    "attempt_id": "7a007f61349d",
+    "fence_seen": 29953,
+    "cmd_sha256": "8ba8d69a8681d267",
+    "cmd_len": 699,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; adb connect 192.168.43.103:5555 >/"
+  }
+}
