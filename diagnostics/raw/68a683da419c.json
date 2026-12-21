@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:52:03Z",
+  "schema_version": "2",
+  "cmd_id": "68a683da419c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "68a683da419c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode(utf8,replace)[:3200])\n                                                                   ^^^^\nNameError: name 'utf8' is not defined\n",
+    "timestamp": "2026-12-21T23:52:01Z",
+    "elapsed_ms": 368,
+    "via": "relay",
+    "attempt_id": "68a683da419c",
+    "fence_seen": 31019,
+    "cmd_sha256": "06c9fabff20b234c",
+    "cmd_len": 1462,
+    "cmd_head": "{ echo \"=== [J-CHECK] $(date -u +%FT%TZ) ===\"; echo \"--- C1 "
+  }
+}
