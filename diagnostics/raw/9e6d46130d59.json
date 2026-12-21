@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:47:32Z",
+  "schema_version": "2",
+  "cmd_id": "9e6d46130d59",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "9e6d46130d59",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==FEATURE_ADAPTER\npackage fansirsqi.xposed.sesame.data.state;\n\nimport org.json.JSONObject;\n\nimport fansirsqi.xposed.sesame.data.Config;\nimport fansirsqi.xposed.sesame.model.ModelField;\nimport fansirsqi.xposed.sesame.model.ModelFields;\nimport fansirsqi.xposed.sesame.util.maps.UserMap;\n\n/**\n * 功能适配器 —— featureId → BooleanModelField.set(true) → Config.save()。\n * 不生成新 Java、不硬编码反射，全部走现有 ModelField 配置结构。\n * 仅当 ProposalAuditor 四层校验全过才翻牌。\n */\npublic final class FeatureAdapter {\n\n    private FeatureAdapter() {\n    }\n\n    /**\n     * 批准并翻牌一个 featureId。\n     *\n     * @param featureId 例如 feature:antForest.AntForest:ecoLifeOpen\n     * @param mapping   已解析的 feature_mapping.json（可为 null，此时 L3 依赖 features 已存在）\n     * @return true=翻牌成功并已保存\n     */\n    public static boolean apply(String featureId, JSONObject mapping) {\n        if (!ExploreConfig.isEnabled()) {\n            ExploreLog.w(\"适配层未启用，跳过批准 \" + featureId);\n          \n==TREE_EXISTS True\n{\n  \"version\": 1,\n  \"generatedAt\": 1797817562998,\n  \"updatedAt\": 1797817562998,\n  \"nodes\": [\n    {\n      \"featureId\": \"rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\",\n      \"label\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\",\n      \"kind\": \"rpc_observe\",\n      \"status\": \"CANDIDATE\",\n      \"modelCode\": \"\",\n      \"fieldCode\": \"\",\n      \"seen\": 30,\n      \"sensitive\": true,\n      \"updatedAt\": 1792342240973\n    },\n    {\n      \"featureId\": \"rpc_observe:alipay.iblib.channel.data\",\n      \"label\": \"alipay.iblib.channel.data\",\n      \"kind\": \"rpc_observe\",\n      \"status\": \"CANDIDATE\",\n      \"modelCode\": \"\",\n      \"fieldCode\": \"\",\n      \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:47:26Z",
+    "elapsed_ms": 154,
+    "via": "relay",
+    "attempt_id": "9e6d46130d59",
+    "fence_seen": 25647,
+    "cmd_sha256": "e4d3fa314eaf2bc1",
+    "cmd_len": 434,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
