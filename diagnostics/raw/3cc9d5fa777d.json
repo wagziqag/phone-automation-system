@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:20:29Z",
+  "schema_version": "2",
+  "cmd_id": "3cc9d5fa777d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3cc9d5fa777d",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[PULLED]\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/haru_greeter_t03.1024/texture_01.png\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/haru_greeter_t03.1024/texture_00.png\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/haru_greeter_t03.pose3.json\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/motion/haru_g_m12.motion3.json\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/motion/haru_g_m09.motion3.json\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/motion/haru_g_m05.motion3.json\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/motion/haru_g_m14.motion3.json\n/data/data/com.termux/files/home/lx04_stage_probe/res/haru/motion/haru_g_m11.motion3.json\n[CHECK_REAL_MODEL]\n[TEX] 0 texture_00.png 1024x1024\n[TEX] 1 texture_01.png 1024x1024\n[MEM] textures total 0.79MB / 6MB\n[SUMMARY] Version=3 Moc=haru_greeter_t03.moc3 Textures=2 HitAreas=2 interactions=0 layers=0\n[WARN] 无 _capsule_stage（官方程序忽略此段，只有你的舞台读它）\n[ERROR] DisplayInfo 指向的文件不存在: haru_greeter_t03.cdi3.json\n[ERROR] Expressions f00 文件不存在: expressions/F01.exp3.json\n[ERROR] Expressions f02 文件不存在: expressions/F03.exp3.json\n[ERROR] Expressions f03 文件不存在: expressions/F04.exp3.json\n[ERROR] Expressions f04 文件不存在: expressions/F05.exp3.json\n[ERROR] Expressions f05 文件不存在: expressions/F06.exp3.json\n[ERROR] Expressions f06 文件不存在: expressions/F07.exp3.json\n[ERROR] Expressions f07 文件不存在: expressions/F08.exp3.json\n[ERROR] HitAreas None 缺 index\n[ERROR] HitAreas 缺 id\n[ERROR] HitAreas None 缺 index\n[ERROR] HitAreas 缺 id\n[VERDICT] FAIL errors=12 warns=1\nrc=$?\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:20:25Z",
+    "elapsed_ms": 2551,
+    "via": "relay",
+    "attempt_id": "3cc9d5fa777d",
+    "fence_seen": 30060,
+    "cmd_sha256": "759102e7611a2c85",
+    "cmd_len": 855,
+    "cmd_head": "cd $HOME && python3 -c \"import urllib.request as u,json,base"
+  }
+}
