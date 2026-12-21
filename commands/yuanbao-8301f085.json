@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch && timeout 60 python3 -c 'import os; P=\"ExperimentScorer.java\"; s=open(P).read(); print(\"==HAS_VIARPC\",\"seenOfViaRpc\" in s); print(\"==HAS_AWAIT\",\"awaitSeenDelta\" in s); print(\"==HAS_EVENT\",\"awaitSeenDelta(candidate, beforeSeen, 120000L)\" in s); print(\"==HAS_EARLY\",\"int __v = seenOfViaRpc(candidate);\" in s); print(\"==BAK\",os.path.exists(P+\".bak_p0_2\")); print(\"==SCRIPT\",os.path.exists(\"/data/data/com.termux/files/home/.p0_2_patch.py\")); L=open(\"AutoResearchManager.java\").read().splitlines(); print(\"==AM_LOOP\",[str(i+1)+\":\"+x.strip() for i,x in enumerate(L) if \"while (\" in x or \"running\" in x.lower()][:10])' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch && timeout 60 python3 -c 'import os; P=\"ExperimentScorer.java\"; s=open(P).read(); print(\"==HAS_VIARPC\",\"seenOfViaRpc\" in s); print(\"==HAS_AWAIT\",\"awaitSeenDelta\" in s); print(\"==HAS_EVENT\",\"awaitSeenDelta(candidate, beforeSeen, 120000L)\" in s); print(\"==HAS_EARLY\",\"int __v = seenOfViaRpc(candidate);\" in s); print(\"==BAK\",os.path.exists(P+\".bak_p0_2\")); print(\"==SCRIPT\",os.path.exists(\"/data/data/com.termux/files/home/.p0_2_patch.py\")); L=open(\"AutoResearchManager.java\").read().splitlines(); print(\"==AM_LOOP\",[str(i+1)+\":\"+x.strip() for i,x in enumerate(L) if \"while (\" in x or \"running\" in x.lower()][:10])' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:18:55Z",
+  "request_id": "8301f085-da94-4631-a593-108f106eafca"
+}
