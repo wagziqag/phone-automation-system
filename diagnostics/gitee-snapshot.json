@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-21T05:34:44Z",
-  "target_id": "16ddddd380fd",
+  "ts": "2026-12-21T09:13:43Z",
+  "target_id": "bef915fef045",
   "contract": {
     "schema_version": "2",
-    "queue_items": 3,
+    "queue_items": 2,
     "invalid_items": 0,
     "invalid_keys_sample": [],
     "expired_items": [],
@@ -17,14 +17,14 @@
       "updated"
     ],
     "list_fields": {
-      "queue": 3
+      "queue": 2
     },
-    "count": 3,
+    "count": 2,
     "last": [
       {
-        "cmd_id": "16ddddd380fd",
-        "_ts": "1797830969",
-        "command_len": 15,
+        "cmd_id": "fbcd7367218e",
+        "_ts": "1797843928",
+        "command_len": 528,
         "_keys": [
           "cmd_id",
           "command",
@@ -32,19 +32,9 @@
         ]
       },
       {
-        "cmd_id": "2ab597680ffe",
-        "_ts": "1797830969",
-        "command_len": 15,
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
-        ]
-      },
-      {
-        "cmd_id": "bce51b907ab6",
-        "_ts": "1797830969",
-        "command_len": 15,
+        "cmd_id": "bef915fef045",
+        "_ts": "1797844109",
+        "command_len": 732,
         "_keys": [
           "cmd_id",
           "command",
@@ -66,13 +56,13 @@
     "count": 10,
     "last": [
       {
-        "cmd_id": "0f6bbfbec7b6",
-        "rc": "0",
+        "cmd_id": "eb4433e7abc9",
+        "rc": "1",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "0f6bbfbec7b6",
-        "timestamp": "2026-12-21T05:27:03Z",
-        "stdout_len": 2210,
+        "attempt_id": "eb4433e7abc9",
+        "timestamp": "2026-12-21T08:54:07Z",
+        "stdout_len": 2,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -92,13 +82,39 @@
         ]
       },
       {
-        "cmd_id": "8bc832f8c284",
+        "cmd_id": "4a4b8b135623",
+        "rc": "-1",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "4a4b8b135623",
+        "timestamp": "2026-12-21T09:03:24Z",
+        "stdout_len": 0,
+        "stderr_len": 12,
+        "cmd_head_len": 60,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "2703c23c305c",
         "rc": "0",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "8bc832f8c284",
-        "timestamp": "2026-12-21T05:27:10Z",
-        "stdout_len": 158,
+        "attempt_id": "2703c23c305c",
+        "timestamp": "2026-12-21T09:03:28Z",
+        "stdout_len": 9,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -118,13 +134,13 @@
         ]
       },
       {
-        "cmd_id": "7bbcdef75184",
+        "cmd_id": "4149fd71913c",
         "rc": "0",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "7bbcdef75184",
-        "timestamp": "2026-12-21T05:29:44Z",
-        "stdout_len": 176,
+        "attempt_id": "4149fd71913c",
+        "timestamp": "2026-12-21T09:03:30Z",
+        "stdout_len": 2,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -144,40 +160,14 @@
         ]
       },
       {
-        "cmd_id": "d61bd37b8941",
-        "rc": "0",
+        "cmd_id": "45ecc8f25d9b",
+        "rc": "-1",
         "method": "auto",
         "via": "relay",
-        "attempt_id": "d61bd37b8941",
-        "timestamp": "2026-12-21T05:34:23Z",
-        "stdout_len": 382,
-        "stderr_len": 0,
-        "cmd_head_len": 60,
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "60fca6518842",
-        "rc": "0",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "60fca6518842",
-        "timestamp": "2026-12-21T05:34:37Z",
-        "stdout_len": 2383,
-        "stderr_len": 0,
+        "attempt_id": "45ecc8f25d9b",
+        "timestamp": "2026-12-21T09:12:49Z",
+        "stdout_len": 0,
+        "stderr_len": 12,
         "cmd_head_len": 60,
         "_keys": [
           "cmd_id",
