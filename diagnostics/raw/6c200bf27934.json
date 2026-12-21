@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:19:48Z",
+  "schema_version": "2",
+  "cmd_id": "6c200bf27934",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6c200bf27934",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[FILES] 3\nc2_1.pcm raw_rms 6.3 peak 21\n  gain16 rms 101.4 peak 336 norm 0.0031 ring [82, 91, 131, 102, 94]\n  gain64 rms 405.5 peak 1344 norm 0.0124 clamp 0 ring [327, 363, 525, 406, 377]\nc2_2.pcm raw_rms 5.9 peak 15\n  gain16 rms 94.1 peak 240 norm 0.0029 ring [85, 101, 87, 107, 88]\n  gain64 rms 376.3 peak 960 norm 0.0115 clamp 0 ring [340, 405, 349, 427, 352]\nc2_3.pcm raw_rms 7.2 peak 20\n  gain16 rms 115.6 peak 320 norm 0.0035 ring [116, 118, 114, 119, 111]\n  gain64 rms 462.4 peak 1280 norm 0.0141 clamp 0 ring [465, 473, 454, 476, 443]\n[LX04_18917]\n{\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 9, \"hits\": 0, \"last_rms\": 115.6, \"vad_rms\": 600}\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:19:38Z",
+    "elapsed_ms": 844,
+    "via": "relay",
+    "attempt_id": "6c200bf27934",
+    "fence_seen": 27588,
+    "cmd_sha256": "4337deffb1acbd69",
+    "cmd_len": 1362,
+    "cmd_head": "cd ~; A=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data"
+  }
+}
