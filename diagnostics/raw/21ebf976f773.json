@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:21:47Z",
+  "schema_version": "2",
+  "cmd_id": "21ebf976f773",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "21ebf976f773",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[STATUS]\nmodule=lx04_overlay_gate version=v1.0.0\ncfg_hash=63a61ce64a8f cfg=ttl=120,grace=3,poll=2,target=com.android.systemui,op=SYSTEM_ALERT_WINDOW,capsule=off,schema=2,state=3\n/data/adb/modules/lx04_overlay_gate/gate_ctl.sh[219]: awk: not found\nappops=ignore overlay_visible=\nresumed=    mResumedActivity: ActivityRecord{8ad1298 u0 com.lx04.capsule/.DesktopActivity t5775}\nactive=ON armed=no\nwatch_pid=none\nbus=/sdcard/lx04/bus/overlay.state\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a8f\",\"event\":\"retire\",\"result\":\"confirmed\",\"detail\":\"already-retired\"}\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a8f\",\"event\":\"restore\",\"result\":\"confirmed\",\"detail\":\"before=ignore after=default win_visible=1 rc=0\"}\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a8f\",\"event\":\"retire\",\"result\":\"unknown\",\"detail\":\"before= after= win_visible=1 rc=0\"}\n[FILES]\nMETA-INF\nREADME.md\ncommon\ndisable\ngate_ctl.sh\nlogs\nmodule.prop\npolicy.json\npost-fs-data.sh\nservice.d\nstate\nuninstall.sh\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:21:43Z",
+    "elapsed_ms": 1856,
+    "via": "relay",
+    "attempt_id": "21ebf976f773",
+    "fence_seen": 26081,
+    "cmd_sha256": "f4a527fe2bae36c2",
+    "cmd_len": 304,
+    "cmd_head": "echo [STATUS]; timeout 12 adb -s 192.168.43.103:5555 shell \""
+  }
+}
