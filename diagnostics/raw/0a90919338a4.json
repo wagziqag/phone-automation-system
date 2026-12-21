@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:23:45Z",
+  "schema_version": "2",
+  "cmd_id": "0a90919338a4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "0a90919338a4",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[GATE_V101]\nZIP 10882\nreadback -> unknown\n  ok  unknown issued exactly once, never replayed\n  ok  inside grace+ttl -> keep RETIRED\n  ok  ttl=120 exceeded -> force restore\n  ok  grace=3 exceeded -> restore\n  ok  auth page whitelist hits fennec\n  ok  launcher excluded from auth page\n[STATUS]\nmodule=lx04_overlay_gate version=v1.0.0\ncfg_hash=63a61ce64a8f cfg=ttl=120,grace=3,poll=2,target=com.android.systemui,op=SYSTEM_ALERT_WINDOW,capsule=off,schema=2,state=3\nappops=ignore overlay_visible=0\nresumed=    mResumedActivity: ActivityRecord{dce82dc u0 com.lx04.capsule/.FaceActivity t5775}\nactive=ON armed=no\nwatch_pid=none\nbus=/sdcard/lx04/bus/overlay.state\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a8f\",\"event\":\"retire\",\"result\":\"confirmed\",\"detail\":\"already-retired\"}\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a8f\",\"event\":\"restore\",\"result\":\"confirmed\",\"detail\":\"before=ignore after=default win_visible=1 rc=0\"}\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a8f\",\"event\":\"retire\",\"result\":\"unknown\",\"detail\":\"before= after= win_visible=1 rc=0\"}\n[END]\n",
+    "stderr": "lx04_overlay_gate/: 10 files pushed, 0 skipped. 0.1 MB/s (18463 bytes in 0.260s)\n",
+    "timestamp": "2026-12-21T03:23:37Z",
+    "elapsed_ms": 14761,
+    "via": "relay",
+    "attempt_id": "0a90919338a4",
+    "fence_seen": 26091,
+    "cmd_sha256": "e074ae92985f36f5",
+    "cmd_len": 859,
+    "cmd_head": "echo [GATE_V101]; timeout 10 curl -s 'https://api.github.com"
+  }
+}
