@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:26:23Z",
+  "schema_version": "2",
+  "cmd_id": "b2d669c7af81",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2d669c7af81",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[SEG_PATH]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_239933.pcm\n[PULLED]\n-rw-------. 1 u0_a264 u0_a264 32000 Dec 21 15:26 ./seg3.pcm\n[SEG] bytes 32000 samples 16000 peak 82 rms 15.6\n[AS_CH1]\n  ch0 peak 82 rms 15.6\n[AS_CH3]\n  ch0 peak 82 rms 15.6\n  ch1 peak 82 rms 15.6\n  ch2 peak 82 rms 15.6\n[HEAD24] [-18, 0, -19, 0, -19, 0, -18, 0, -17, -1, -17, 0, -20, 0, -19, 0, -19, 0, -20, -1, -20, -1, -20, -1]\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:26:21Z",
+    "elapsed_ms": 599,
+    "via": "relay",
+    "attempt_id": "b2d669c7af81",
+    "fence_seen": 27304,
+    "cmd_sha256": "e229798cee5e792f",
+    "cmd_len": 919,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data"
+  }
+}
