@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DL]; timeout 6 tail -6 $HOME/kotlinc_dl/dl.log 2>/dev/null; echo [DEB]; timeout 6 ls -lh $HOME/kotlinc_dl/*.deb 2>/dev/null; echo [CTL_DEV]; timeout 8 sed -n \"180,245p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null; echo [MI9_18917]; timeout 6 curl -s -m 3 \"http://192.168.43.103:18917/health\" </dev/null | head -c 300; echo; echo [END]",
+  "cmd": "echo [DL]; timeout 6 tail -6 $HOME/kotlinc_dl/dl.log 2>/dev/null; echo [DEB]; timeout 6 ls -lh $HOME/kotlinc_dl/*.deb 2>/dev/null; echo [CTL_DEV]; timeout 8 sed -n \"180,245p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null; echo [MI9_18917]; timeout 6 curl -s -m 3 \"http://192.168.43.103:18917/health\" </dev/null | head -c 300; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T22:07:37Z",
+  "request_id": "c214edba-9ea8-4af8-a1a8-92df79846364"
+}
