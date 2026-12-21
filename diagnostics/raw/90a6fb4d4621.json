@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T05:58:46Z",
+  "schema_version": "2",
+  "cmd_id": "90a6fb4d4621",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "90a6fb4d4621",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[FILES]\n-rw-------. 1 u0_a264 u0_a264 7917 Dec 21 13:58 scripts/receipt_bridge.py\n-rw-------. 1 u0_a264 u0_a264 8711 Dec 21 13:58 scripts/receipt_publisher.py\n[SELFTEST]\n  ok  spool 文件保留作审计，不删除\nSELFTEST 11/11\n  ok  凭据探测不抛异常、不打印值\nSELFTEST 14/14\n[DRYRUN]\n[file] /data/data/com.termux/files/home/phone-automation-system/result_queue.json 条目=10 可用=10\n[file] /data/data/com.termux/files/home/result_queue_local.json 条目=46 可用=21\n[collect] 归一化收据 31 条；凭据=未放置（保留 pending，回落 catcher）\n[dry-run] 未写 spool、未联网\n{\n  \"found\": 31,\n  \"created\": 0,\n  \"flush\": null\n}\n[STATUS]\n{\n  \"token\": \"\",\n  \"files\": [\n    \"/data/data/com.termux/files/home/phone-automation-system/result_queue.json\",\n    \"/data/data/com.termux/files/home/result_queue_local.json\"\n  ],\n  \"publisher\": true\n}\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T05:58:42Z",
+    "elapsed_ms": 3518,
+    "via": "relay",
+    "attempt_id": "90a6fb4d4621",
+    "fence_seen": 26824,
+    "cmd_sha256": "f236f75141279558",
+    "cmd_len": 852,
+    "cmd_head": "export LC_ALL=C; P=$HOME/phone-automation-system; mkdir -p $"
+  }
+}
