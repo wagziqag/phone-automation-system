@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:46:17Z",
+  "schema_version": "2",
+  "cmd_id": "259cfc0655c4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "259cfc0655c4",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "===== AUTOSTART BEGIN mode=start =====\n[PRECLEAN] stale .omni_gw_keep.lock removed (no live keep)\n[SKIP] omni-gateway already up\n[SPAWN] omni-gw-keep pid=4643 cmd=sh /data/data/com.termux/files/home/omni_gw_keep_v2.sh\n[SKIP] mqtt-broker already up\n[SKIP] deskbus already up\n[SKIP] kws-19050 already up\n[SKIP] mic-upstream-bridge already up\n[SKIP] lx04-asrd already up\n[SKIP] worldgen already up\n===== READBACK =====\n[OK]   omni-gateway\n[OK]   omni-gw-keep\n[OK]   mqtt-broker\n[OK]   deskbus\n[OK]   kws-19050\n[OK]   mic-upstream-bridge\n[OK]   lx04-asrd\n[OK]   worldgen\nCONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\nAUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\nMISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\nAUDIT   keywords.txt 现为 小爱小爱/豆包豆包/你好豆包；'小爱小爱' 与系统 '小爱同学' 声学近，需人审\nFIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\n===== AUTOSTART END fail=0 =====\n[AUTOSTART] fail=0 详见 /data/data/com.termux/files/home/autostart-services.log\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:46:11Z",
+    "elapsed_ms": 8966,
+    "via": "relay",
+    "attempt_id": "259cfc0655c4",
+    "fence_seen": 27714,
+    "cmd_sha256": "4a9b9ad67ade2e68",
+    "cmd_len": 61,
+    "cmd_head": "cd ~ && timeout 70 bash start-gateways.sh 2>&1 | head -c 260"
+  }
+}
