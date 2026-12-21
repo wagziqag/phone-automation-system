@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "213fefd494fd",
+  "id": "447586df5ee4",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "CAPTURED\naw_d5.raw bytes 98304 peak 0 rms 0.0\naw_d3.raw bytes 98304 peak 0 rms 0.0\n[END]\n",
-  "output_b64": "Q0FQVFVSRUQKYXdfZDUucmF3IGJ5dGVzIDk4MzA0IHBlYWsgMCBybXMgMC4wCmF3X2QzLnJhdyBieXRlcyA5ODMwNCBwZWFrIDAgcm1zIDAuMApbRU5EXQo=",
+  "output": "[PRE]\nstate: RUNNING\nowner_pid   : 25072\nsubdevices_avail: 0\n[TRY]\n[DURING]\nstate: RUNNING\nowner_pid   : 25072\nUnable to open PCM device (cannot open device '/dev/snd/pcmC0D1c': Device or resource busy)\nCaptured 0 frames\n-rw-rw-rw- 1 root root 44 2026-12-21 15:02 /data/local/tmp/aa.raw\n[POST]\nstate: RUNNING\nowner_pid   : 25072\nsubdevices_avail: 0\n[END]\n[A_RMS] bytes 0 peak 0 rms 0.0\n[END_ALL]\n",
+  "output_b64": "W1BSRV0Kc3RhdGU6IFJVTk5JTkcKb3duZXJfcGlkICAgOiAyNTA3MgpzdWJkZXZpY2VzX2F2YWlsOiAwCltUUlldCltEVVJJTkddCnN0YXRlOiBSVU5OSU5HCm93bmVyX3BpZCAgIDogMjUwNzIKVW5hYmxlIHRvIG9wZW4gUENNIGRldmljZSAoY2Fubm90IG9wZW4gZGV2aWNlICcvZGV2L3NuZC9wY21DMEQxYyc6IERldmljZSBvciByZXNvdXJjZSBidXN5KQpDYXB0dXJlZCAwIGZyYW1lcwotcnctcnctcnctIDEgcm9vdCByb290IDQ0IDIwMjYtMTItMjEgMTU6MDIgL2RhdGEvbG9jYWwvdG1wL2FhLnJhdwpbUE9TVF0Kc3RhdGU6IFJVTk5JTkcKb3duZXJfcGlkICAgOiAyNTA3MgpzdWJkZXZpY2VzX2F2YWlsOiAwCltFTkRdCltBX1JNU10gYnl0ZXMgMCBwZWFrIDAgcm1zIDAuMApbRU5EX0FMTF0K",
   "stderr": "",
-  "received_at": "2026-12-21T06:54:07Z",
+  "received_at": "2026-12-21T07:03:03Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
