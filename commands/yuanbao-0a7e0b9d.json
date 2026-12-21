@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 70 curl -s https://api.github.com/repos/wagziqag/phone-automation-system/contents/modules/install_lx04_gate.sh | python3 -c \"import sys,json,base64;open(\\\"/tmp/ig.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(sys.stdin)[\\\"content\\\"]))\"; sh /tmp/ig.sh",
+  "cmd": "timeout 70 curl -s https://api.github.com/repos/wagziqag/phone-automation-system/contents/modules/install_lx04_gate.sh | python3 -c \"import sys,json,base64;open(\\\"/tmp/ig.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(sys.stdin)[\\\"content\\\"]))\"; sh /tmp/ig.sh",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:08:08Z",
+  "request_id": "0a7e0b9d-a538-4af3-a7ee-aac7886185d9"
+}
