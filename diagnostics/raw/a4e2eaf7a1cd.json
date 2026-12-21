@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:39:49Z",
+  "schema_version": "2",
+  "cmd_id": "a4e2eaf7a1cd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a4e2eaf7a1cd",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:39:43\n[EXACT]\n_capsule_stage=0\nstage.model3=0\nStageReceiver=0\nMemAvailable=0\nspeakStart=4\nspeakEnd=4\n[DEGRADE]\n606:    degrade:function(lv){ DEGRADE=Math.max(0,Math.min(2,Number(lv)||0)); log('DEGRADE '+DEGRADE); return DEGRADE; },\n608:    speakStart:function(text){ speaking=true; setFpsCap(FPS_CAP); pseudoT0=performance.now(); pseudoTxt=String(text||'').length; return 'speaking'; },\n[STAGE_V3]\nno_hard_memory_limit=1\nweather_pair=1\npost_speak_protect_ms=1\nparallax=3\nwalk=2\nfb=\n1\n[STATE]\non=0\nmouth=0.0\nmodel\":\"haru/haru_greeter_t03.model3.json\"\nMemAvailable:     351608 kB\n[LOG]\n12-22 04:36:06 [voice] probe rms=1 pk=7\n12-22 04:36:36 [voice] probe rms=1 pk=7\n12-22 04:37:06 [voice] probe rms=1 pk=8\n12-22 04:37:36 [voice] probe rms=1 pk=6\n12-22 04:38:07 [voice] probe rms=0 pk=4\n12-22 04:38:37 [voice] probe rms=3 pk=11\n12-22 04:39:07 [voice] probe rms=1 pk=12\n12-22 04:39:37 [voice] probe rms=1 pk=9\n[ORIG]\nIDENTICAL\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:39:45Z",
+    "elapsed_ms": 1328,
+    "via": "relay",
+    "attempt_id": "a4e2eaf7a1cd",
+    "fence_seen": 30141,
+    "cmd_sha256": "b447f2fa7fbe6cf2",
+    "cmd_len": 1283,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
