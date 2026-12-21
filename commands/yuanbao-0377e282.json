@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch && timeout 60 python3 -c 'import os,time; L=open(\"ExperimentScorer.java\").read().splitlines(); print(\"==BODY_222_270\"); print(\"\\n\".join(L[221:270])[:2200]); A=open(\"AutoResearchManager.java\").read(); print(\"==AM_HALT\",\"haltRequested\" in A,\"MARVIS_HALT\" in A); print(\"==MTIME\",time.ctime(os.path.getmtime(\"ExperimentScorer.java\"))); print(\"==BAK_DIFF\",os.path.getsize(\"ExperimentScorer.java\"),os.path.getsize(\"ExperimentScorer.java.bak_p0_2\"))' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch && timeout 60 python3 -c 'import os,time; L=open(\"ExperimentScorer.java\").read().splitlines(); print(\"==BODY_222_270\"); print(\"\\n\".join(L[221:270])[:2200]); A=open(\"AutoResearchManager.java\").read(); print(\"==AM_HALT\",\"haltRequested\" in A,\"MARVIS_HALT\" in A); print(\"==MTIME\",time.ctime(os.path.getmtime(\"ExperimentScorer.java\"))); print(\"==BAK_DIFF\",os.path.getsize(\"ExperimentScorer.java\"),os.path.getsize(\"ExperimentScorer.java.bak_p0_2\"))' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:25:08Z",
+  "request_id": "0377e282-35ab-469f-a260-e5e317c425c9"
+}
