@@ -107,32 +107,60 @@ for h in has:
         W('HitAreas %s 无 index：官方 model3.json 本就不带，需舞台层按 Name 映射或由 cdi3 提供 Drawable 序号' % hid)
 
 # 6 interactions：触发源 + do 键白名单
-ALLOW = {'motion', 'expression', 'stage_fx', 'stage_set'}
+ALLOW = {'motion', 'expression', 'stage_fx', 'stage_set', 'stage_pair', 'walk_to', 'camera_follow', 'deny'}
 FX = {'heart_burst', 'bg_warm', 'none'}
 SRC = {'tap', 'voice', 'scene'}
 ix = d.get('interactions', []) or []
 hit_ids = {h.get('Id') or h.get('id') for h in has}
+layer_ids = {l.get('id') for l in (st or {}).get('layers', []) or []}
+wp = (st or {}).get('weather_pair', {}) or {}
+pairs = wp.get('pairs', {}) or {}
 for n, it in enumerate(ix):
     on = it.get('on', {}); do = it.get('do', {})
     if on.get('source') not in SRC: E('interactions[%d].on.source 非法: %s' % (n, on.get('source')))
     if on.get('hit') and on['hit'] not in hit_ids:
-        E('interactions[%d].on.hit=%s 不在 HitAreas.id 里' % (n, on['hit']))
+        E('interactions[%d].on.hit=%s 不在 HitAreas.Id 里' % (n, on['hit']))
     bad = set(do) - ALLOW
     if bad: E('interactions[%d].do 含非白名单键 %s' % (n, sorted(bad)))
     if do.get('stage_fx') and do['stage_fx'] not in FX:
         E('interactions[%d].stage_fx=%s 不在特效白名单' % (n, do['stage_fx']))
+    sp = do.get('stage_pair')
+    if sp:
+        if sp not in pairs: E('interactions[%d].stage_pair=%s 不在 weather_pair.pairs' % (n, sp))
+        elif set(pairs[sp]) != {'bg_far', 'bg_near'}:
+            E('interactions[%d] 配对 %s 未同时给两层背景（会穿帮）' % (n, sp))
+        elif not all(exists(v) for v in pairs[sp].values()):
+            E('interactions[%d] 配对 %s 有背景文件不存在' % (n, sp))
     ss = do.get('stage_set')
-    if ss and ss.get('layer') not in {l.get('id') for l in (st or {}).get('layers', []) or []}:
+    if ss and ss.get('layer') not in layer_ids:
         E('interactions[%d].stage_set.layer 不在 layers 里' % n)
     if ss and ss.get('src') and not exists(ss['src']):
         E('interactions[%d].stage_set.src 不存在: %s' % (n, ss['src']))
     if ss and ss.get('width', 0) > 512: W('stage_set width>512，512×512 已是安全降档档位')
+# 视差与语音纪律
+pxx = (st or {}).get('parallax', {}) or {}
+if pxx.get('enable') and not (float(pxx.get('near', 0)) > float(pxx.get('far', 1))):
+    E('parallax.near 应大于 far（近处动得多）')
+vg = (st or {}).get('voice_guard', {}) or {}
+if vg and int(vg.get('post_speak_protect_ms', 0)) != 400:
+    E('voice_guard.post_speak_protect_ms 应为 400')
+wk = (st or {}).get('walk', {}) or {}
+if wk.get('enable') and wk.get('invalid_target') != 'reject_whole_utterance':
+    E('walk.invalid_target 应为 reject_whole_utterance（乱说去不存在的地方整句撤回）')
 
-# 7 总内存 ≤6MB
-if total_bytes > 6 * 1024 * 1024:
-    E('贴图合计 %.2fMB > 6MB（超了应退安全舞台不黑屏）' % (total_bytes / 1048576.0))
+# 7 内存：取消写死 6MB 上限 → 开机现场测 MemAvailable，按阶梯降级，人物绝不黑屏
+mp = (st or {}).get('memory_policy', {}) or {}
+if (st or {}).get('max_mem_mb'):
+    E('仍存在写死内存上限 max_mem_mb=%s（应改为开机现场测量）' % st['max_mem_mb'])
+if mp:
+    if not mp.get('measure_at_boot'): E('memory_policy.measure_at_boot 未开')
+    if not mp.get('never_black_actor'): E('memory_policy.never_black_actor 未开（人物可能黑屏）')
+    ladder = mp.get('degrade_ladder', []) or []
+    want = ['disable_fx', 'bg_draw_once', 'texture_half', 'single_bg_layer', 'safe_stage']
+    if ladder and ladder != want: E('降级阶梯顺序不符 %s' % ladder)
+    print('[MEM] textures total %.2fMB, no hard cap, ladder=%s' % (total_bytes / 1048576.0, ladder))
 else:
-    print('[MEM] textures total %.2fMB / 6MB' % (total_bytes / 1048576.0))
+    print('[MEM] textures total %.2fMB（无 memory_policy，建议补运行测内存与降级阶梯）' % (total_bytes / 1048576.0))
 
 # 8 降级只降不升 / 回执纪律
 if st and st.get('degrade') == 'up': E('degrade=up 违反「降级只降不升」')
