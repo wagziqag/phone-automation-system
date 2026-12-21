@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:08:19Z",
+  "schema_version": "2",
+  "cmd_id": "a04b46ba2803",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a04b46ba2803",
+    "method": "auto",
+    "rc": -15,
+    "stdout": "=== [B-FIX] 2026-12-21T23:08:00Z ===\n--- backup ---\nBACKUP_OK ts=1797894480\n--- tier0 sleep (trusted 休眠保留, 不删) ---\n[CFG] tier0-dsh enabled=false; others untouched\n--- markers 补匹配码/内网标识 (不写令牌明文) ---\n[MARKERS] count=4\n--- 精确重启网关(/proc扫, 不用pkill) ---\n[PID] old=12918\n[RESTART] done\n--- V1 /health ---\n{\"ok\": true, \"alive_tiers\": [\"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": 1797893673.9341986, \"last_error\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"l\n--- V2 sensitive header ---\nsens=503\n--- V3 marker命中(正文含内网IP, 无header) ---\nmarker_sens=503\n--- V4 非敏感仍可出话 ---\nnonsens=429 time=3.452951\n--- 补A批截断: ASR真实链 ---\nlx18917=200\n2:# LX04 ASR 服务端（MI9 侧）：实现 wake_daemon 的 /listen 契约\n93:    def do_GET(self):\n94:        u = urllib.parse.urlsplit(self.path)\n98:            if p == '/health':\n107:            if p == '/listen':\n--- 补A批截断: mqtt client 线索文件 ---\n--- ROLLBACK (记录, 不执行) ---\ncp /data/data/com.termux/files/home/fallback_config.json.bak_1797894480 /data/data/com.termux/files/home/fallback_config.json; cp /data/data/com.termux/files/home/.omni_markers.json.bak_1797894480 /data/data/com.termux/files/home/.omni_markers.json; 重启网关同法\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T23:08:10Z",
+    "elapsed_ms": 9387,
+    "via": "relay",
+    "attempt_id": "a04b46ba2803",
+    "fence_seen": 30822,
+    "cmd_sha256": "8cbee0e99ea9fbb7",
+    "cmd_len": 2935,
+    "cmd_head": "{ echo \"=== [B-FIX] $(date -u +%FT%TZ) ===\"; TS=$(date +%s);"
+  }
+}
