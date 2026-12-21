@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "ef03e0e1d9b1",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "=== [E-APPLY] 2026-12-21T23:20:37Z ===\n--- E0 backups ---\n[BACKUP_MI9] ok ts=E1797895237\n--- E1 LX04 ZeroTermux 18913/18917 现场 ---\n[SCAN_18913]\n\n[SCAN_18917]\n\n--- E2 精确替换 18913->18914 (带 .bak) ---\n\n[VERIFY_18913_LEFT]\n\n--- E3 cooldown 120->30 ---\n[COOLDOWN] 30\n--- E4 网关精确重启 ---\n[GW_PID] 13424\ngrep: warning: stray \\ before \"\ngrep: warning: stray \\ before \"\n[GW] \"alive_tiers\": [\"tier3-ovh\"]\n--- E5 503 本地兜底台词(LX04侧, 纯数据+按需脚本, 不新增常驻) ---\n[BUBBLES] 156 bytes\n\n[AI_CALL] 440 bytes\n\n--- E6 复核 ---\n[SENS]\n503\n[NONSENS]\n200 3.530752\n[ASR]\n{\"ok\": true, \"text\": \"\", \"segs\": 2, \"ms\": 2960, \"reason\": \"silent\", \"rms\": 0, \"seq\": 2, \"bytes\": 65536}\n--- ROLLBACK(记录,不执行) ---\ncp /data/data/com.termux/files/home/fallback_config.json.bak_E1797895237 /data/data/com.termux/files/home/fallback_config.json; LX04侧各 *.bak_E1797895237 还原; 网关重启同法\n\nEND\n",
-  "output_b64": "PT09IFtFLUFQUExZXSAyMDI2LTEyLTIxVDIzOjIwOjM3WiA9PT0KLS0tIEUwIGJhY2t1cHMgLS0tCltCQUNLVVBfTUk5XSBvayB0cz1FMTc5Nzg5NTIzNwotLS0gRTEgTFgwNCBaZXJvVGVybXV4IDE4OTEzLzE4OTE3IOeOsOWcuiAtLS0KW1NDQU5fMTg5MTNdCgpbU0NBTl8xODkxN10KCi0tLSBFMiDnsr7noa7mm7/mjaIgMTg5MTMtPjE4OTE0ICjluKYgLmJhaykgLS0tCgpbVkVSSUZZXzE4OTEzX0xFRlRdCgotLS0gRTMgY29vbGRvd24gMTIwLT4zMCAtLS0KW0NPT0xET1dOXSAzMAotLS0gRTQg572R5YWz57K+56Gu6YeN5ZCvIC0tLQpbR1dfUElEXSAxMzQyNApncmVwOiB3YXJuaW5nOiBzdHJheSBcIGJlZm9yZSAiCmdyZXA6IHdhcm5pbmc6IHN0cmF5IFwgYmVmb3JlICIKW0dXXSAiYWxpdmVfdGllcnMiOiBbInRpZXIzLW92aCJdCi0tLSBFNSA1MDMg5pys5Zyw5YWc5bqV5Y+w6K+NKExYMDTkvqcsIOe6r+aVsOaNrivmjInpnIDohJrmnKwsIOS4jeaWsOWinuW4uOmpuykgLS0tCltCVUJCTEVTXSAxNTYgYnl0ZXMKCltBSV9DQUxMXSA0NDAgYnl0ZXMKCi0tLSBFNiDlpI3moLggLS0tCltTRU5TXQo1MDMKW05PTlNFTlNdCjIwMCAzLjUzMDc1MgpbQVNSXQp7Im9rIjogdHJ1ZSwgInRleHQiOiAiIiwgInNlZ3MiOiAyLCAibXMiOiAyOTYwLCAicmVhc29uIjogInNpbGVudCIsICJybXMiOiAwLCAic2VxIjogMiwgImJ5dGVzIjogNjU1MzZ9Ci0tLSBST0xMQkFDSyjorrDlvZUs5LiN5omn6KGMKSAtLS0KY3AgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvZmFsbGJhY2tfY29uZmlnLmpzb24uYmFrX0UxNzk3ODk1MjM3IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2ZhbGxiYWNrX2NvbmZpZy5qc29uOyBMWDA05L6n5ZCEICouYmFrX0UxNzk3ODk1MjM3IOi/mOWOnzsg572R5YWz6YeN5ZCv5ZCM5rOVCgpFTkQK",
-  "stderr": "",
-  "received_at": "2026-12-21T23:22:11Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "44ed98fc0d20",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-21T23:27:38Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
