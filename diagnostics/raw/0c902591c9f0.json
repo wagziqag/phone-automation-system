@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:01:54Z",
+  "schema_version": "2",
+  "cmd_id": "0c902591c9f0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c902591c9f0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 05:01:46\n[MI9_TRACE]\n{\"cfg_hash\": \"trace_probe_v1\", \"event\": \"audio\", \"posts\": [0, 0, 0], \"schema_version\": 2, \"stage\": \"bridge_tail\", \"stalled\": true, \"trace_id\": \"97f2d87be8e6\", \"ts\": 1797886907}\n{\"cfg_hash\": \"trace_probe_v1\", \"chain\": {\"audio_real\": false, \"gw_ok\": true, \"hb_fresh\": true, \"kws_ok\": true, \"upstream_stalled\": true}, \"event\": \"verdict\", \"note\": \"audio_real=False 时任何 KWS 调参都在下游; 先修 seg 落盘与 hb 假零\", \"schema_version\": 2, \"trace_id\": \"97f2d87be8e6\", \"ts\": 1797886907}\n[PORTS]\n18879=\n18880=\n18878=\n18917=\n8083=\n[STATE]\non=0\nmouth=0.0\ngen=gen\":558\nn=n\":false\nseq=240314\nsegs=12\nthr=thr\":200\nmodel=model\":\"haru/haru_greeter_t03.model3.json\"\n[DIRS]\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n/sdcard/Android/data/com.lx04.capsule/files/res/haru/textures\n/sdcard/Android/data/com.lx04.capsule/files/evo.json\n/sdcard/Android/data/com.lx04.capsule/files/interact.json\n/sdcard/Android/data/com.lx04.capsule/files/learn.json\n/sdcard/Android/data/com.lx04.capsule/files/msgs.json\n/sdcard/Android/data/com.lx04.capsule/files/skills.json\n/sdcard/Android/data/com.lx04.capsule/files/world.json\n[SVC]\n2\n[LOG]\n12-22 05:00:46 [voice] probe rms=1 pk=8\n12-22 05:01:16 [voice] probe rms=2 pk=8\n12-22 05:01:46 [voice] probe rms=2 pk=10\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T21:01:48Z",
+    "elapsed_ms": 1543,
+    "via": "relay",
+    "attempt_id": "0c902591c9f0",
+    "fence_seen": 30237,
+    "cmd_sha256": "9c76c37283824193",
+    "cmd_len": 1270,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [MI9_TRACE]; timeout 20 pytho"
+  }
+}
