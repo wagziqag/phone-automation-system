@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "P=$HOME/capsule/src/com/lx04/capsule; echo [MENU]; timeout 6 sed -n \"704,713p\" $P/MenuEditActivity.java; echo [HUD1]; timeout 6 sed -n \"214,222p\" $P/VoiceHudActivity.java; echo [HUD2]; timeout 6 sed -n \"532,541p\" $P/VoiceHudActivity.java; echo [PANEL]; timeout 6 sed -n \"20,32p\" $P/PanelActivity.java; echo [CTL]; timeout 8 grep -nE \"PORT|do_GET|path.startsWith|/face|/dev|/health|startsWith\" $P/CtlServer.java 2>/dev/null | head -35; echo [END]",
+  "cmd": "P=$HOME/capsule/src/com/lx04/capsule; echo [MENU]; timeout 6 sed -n \"704,713p\" $P/MenuEditActivity.java; echo [HUD1]; timeout 6 sed -n \"214,222p\" $P/VoiceHudActivity.java; echo [HUD2]; timeout 6 sed -n \"532,541p\" $P/VoiceHudActivity.java; echo [PANEL]; timeout 6 sed -n \"20,32p\" $P/PanelActivity.java; echo [CTL]; timeout 8 grep -nE \"PORT|do_GET|path.startsWith|/face|/dev|/health|startsWith\" $P/CtlServer.java 2>/dev/null | head -35; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T22:03:36Z",
+  "request_id": "55406ee7-113d-4701-94e6-024655f23c9b"
+}
