@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; for n in 239930 239931 239932 239933; do adb -s 192.168.43.103:5555 pull $F/pcm/seg_$n.pcm ./s_$n.pcm >/dev/null 2>&1; done; python3 -c \"\nimport struct,math,os,glob\nfor f in sorted(glob.glob('./s_*.pcm')):\n    b=open(f,'rb').read()\n    if b[:4]==b'RIFF': b=b[44:]\n    n=len(b)//2; s=struct.unpack('<%dh'%n,b[:n*2]) if n else ()\n    if not s: print(f,'EMPTY'); continue\n    ev=s[0::2]; od=s[1::2]\n    r=lambda v: round(math.sqrt(sum(x*x for x in v)/max(1,len(v))),1)\n    print(f.split('/')[-1],'peak',max(map(abs,s)),'rms',r(s),'even_rms',r(ev),'even_pk',max(map(abs,ev)),'odd_rms',r(od),'odd_pk',max(map(abs,od)),'odd_nonzero',sum(1 for x in od if x))\n\" 2>&1; echo [RESTART_COUNT]; timeout 12 $A 'grep -c \"\\[voice\\] start\" '$F'/capsule.log 2>/dev/null; grep \"\\[voice\\]\" '$F'/capsule.log 2>/dev/null | tail -4; echo [END]' 2>&1 | head -c 500; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; for n in 239930 239931 239932 239933; do adb -s 192.168.43.103:5555 pull $F/pcm/seg_$n.pcm ./s_$n.pcm >/dev/null 2>&1; done; python3 -c \"\nimport struct,math,os,glob\nfor f in sorted(glob.glob('./s_*.pcm')):\n    b=open(f,'rb').read()\n    if b[:4]==b'RIFF': b=b[44:]\n    n=len(b)//2; s=struct.unpack('<%dh'%n,b[:n*2]) if n else ()\n    if not s: print(f,'EMPTY'); continue\n    ev=s[0::2]; od=s[1::2]\n    r=lambda v: round(math.sqrt(sum(x*x for x in v)/max(1,len(v))),1)\n    print(f.split('/')[-1],'peak',max(map(abs,s)),'rms',r(s),'even_rms',r(ev),'even_pk',max(map(abs,ev)),'odd_rms',r(od),'odd_pk',max(map(abs,od)),'odd_nonzero',sum(1 for x in od if x))\n\" 2>&1; echo [RESTART_COUNT]; timeout 12 $A 'grep -c \"\\[voice\\] start\" '$F'/capsule.log 2>/dev/null; grep \"\\[voice\\]\" '$F'/capsule.log 2>/dev/null | tail -4; echo [END]' 2>&1 | head -c 500; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:28:49Z",
+  "request_id": "a9d2378c-5ec0-4a55-a04a-9554025c7d5f"
+}
