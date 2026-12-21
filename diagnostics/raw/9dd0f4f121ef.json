@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:24:15Z",
+  "schema_version": "2",
+  "cmd_id": "9dd0f4f121ef",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "9dd0f4f121ef",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]RESTORE_CAPSULE\ncom.termux/com.termux.x11.utils.KeyInterceptor:com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[B]APPOPS_BEFORE\nSYSTEM_ALERT_WINDOW: default; rejectTime=+35m9s913ms ago\n[C]WIN_BEFORE\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=2006 fl=#1000118 fmt=-3 colorMode=0}\n    Requested w=800 h=444 mLayoutSeq=1206\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n    WindowStateAnimator{2840a0b }:\n      Surface: shown=true layer=221000 alpha=1.0 rect=(0.0,0.0) 800.0 x 480.0 transform=(1.0, 0.0, 1.0, 0.0)\n    isOnScreen=true\n    isVisible=true\n  Window #5 Window{3afaa66 u0 StatusBar}:\n    mDisplayId=0 stackId=0 mSession=Session{f07940b 623:u0a10010} mClient=android.os.BinderProxy@54e67a8\n[D]SET_IGNORE\nSYSTEM_ALERT_WINDOW: ignore; rejectTime=+35m10s363ms ago\n[E]WIN_AFTER\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=2006 fl=#1000118 fmt=-3 colorMode=0}\n    Requested w=800 h=444 mLayoutSeq=1206\n    mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=false parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n    WindowStateAnimator{2840a0b }:\n      Surface: shown=false layer=221000 alpha=1.0 rect=(0.0,0.0) 800.0 x 480.0 transform=(1.0, 0.0, 1.0, 0.0)\n    isOnScreen=false\n    isVisible=false\n  Window #5 Window{3afaa66 u0 StatusBar}:\n    mDisplayId=0 stackId=0 mSession=Session{f07940b 623:u0a10010} mClien[F]VISIBLE_COUNT\n8\n[G]BYPASS_PROBE\n4zcdu2g3.default\nprofiles.ini\n[H]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:24:09Z",
+    "elapsed_ms": 4585,
+    "via": "relay",
+    "attempt_id": "9dd0f4f121ef",
+    "fence_seen": 25827,
+    "cmd_sha256": "a021f913d957d1e0",
+    "cmd_len": 1448,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]RESTORE_CAPSULE\"; timeout 14"
+  }
+}
