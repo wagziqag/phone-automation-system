@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:04:05Z",
+  "schema_version": "2",
+  "cmd_id": "18b7edf8ddbe",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "18b7edf8ddbe",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[AF_INPUT]\n  Input device: 0 (AUDIO_DEVICE_NONE)\n  Input device: 0 (AUDIO_DEVICE_NONE)\nInput thread 0xae483bc0, name AudioIn_26, tid 25071, type 3 (RECORD):\n  Input device: 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC)\n[SERVICES]\n  * ServiceRecord{8e63e77 u0 com.lx04.capsule/.VoiceService}\n    intent={cmp=com.lx04.capsule/.VoiceService}\n    app=ProcessRecord{a48876 9735:com.lx04.capsule/u0a56}\n    lastActivity=-47s0ms restartTime=-27m6s820ms createdFromFg=true\n  * ServiceRecord{f1659ab u0 com.lx04.capsule/.OverlayService}\n    intent={cmp=com.lx04.capsule/.OverlayService}\n    app=ProcessRecord{a48876 9735:com.lx04.capsule/u0a56}\n    isForeground=true foregroundId=4104 foregroundNoti=Notification(channel=lx04_overlay pri=0 contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 color=0x00000000 vis=PRIVATE)\n    lastActivity=-27m7s469ms restartTime=-27m7s469ms createdFromFg=true\n  * ServiceRecord{8cff86e u0 com.lx04.capsule/.CapsuleAccessibilityService}\n    app=ProcessRecord{a48876 9735:com.lx04.capsule/u0a56}\n    lastActivity=-22m18s197ms restartTime=-22m18s197ms createdFromFg=true\n[LOG]\n[END]\n[MI9_CFG]\n/data/data/com.termux/files/home/phone-automation-system/MARVIS_HALT.json\n/data/data/com.termux/files/home/phone-automation-system/cmd_queue.json\n/data/data/com.termux/files/home/phone-automation-system/heartbeat.json\n/data/data/com.termux/files/home/phone-automation-system/result_queue.json\n\n/data/data/com.termux/files/home/capsule/skills/:\ncapsule-voice-loop.md\ndesktop-interact.md\nevolve.md\nlive2d-pseudo3d.md\nmodel-gateway.md\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:04:00Z",
+    "elapsed_ms": 754,
+    "via": "relay",
+    "attempt_id": "18b7edf8ddbe",
+    "fence_seen": 27158,
+    "cmd_sha256": "e7bbdd185fba9d89",
+    "cmd_len": 854,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 20 $A 'echo [A"
+  }
+}
