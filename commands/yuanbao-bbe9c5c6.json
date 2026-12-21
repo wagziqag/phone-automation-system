@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd $HOME && python3 -c \"import urllib.request as u,json,base64,time;rr=u.Request(\\\"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_stage/lx04-model-check.sh?t=\\\"+str(int(time.time())),headers={\\\"User-Agent\\\":\\\"lx04\\\",\\\"Cache-Control\\\":\\\"no-cache\\\"});open(\\\"lx04-model-check.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(u.urlopen(rr,timeout=30))[\\\"content\\\"]))\"; adb connect 192.168.43.103:5555 >/dev/null 2>&1; mkdir -p $HOME/lx04_stage_probe/res/haru; adb -s 192.168.43.103:5555 pull /sdcard/Android/data/com.lx04.capsule/files/res/haru/ $HOME/lx04_stage_probe/res/ >/dev/null 2>&1; echo [PULLED]; find $HOME/lx04_stage_probe/res/haru -type f | head -8; echo [CHECK_REAL_MODEL]; sh lx04-model-check.sh $HOME/lx04_stage_probe/res/haru/haru_greeter_t03.model3.json $HOME/lx04_stage_probe/res/haru; echo \"rc=\\$?\"; echo [END_ALL]",
+  "cmd": "cd $HOME && python3 -c \"import urllib.request as u,json,base64,time;rr=u.Request(\\\"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_stage/lx04-model-check.sh?t=\\\"+str(int(time.time())),headers={\\\"User-Agent\\\":\\\"lx04\\\",\\\"Cache-Control\\\":\\\"no-cache\\\"});open(\\\"lx04-model-check.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(u.urlopen(rr,timeout=30))[\\\"content\\\"]))\"; adb connect 192.168.43.103:5555 >/dev/null 2>&1; mkdir -p $HOME/lx04_stage_probe/res/haru; adb -s 192.168.43.103:5555 pull /sdcard/Android/data/com.lx04.capsule/files/res/haru/ $HOME/lx04_stage_probe/res/ >/dev/null 2>&1; echo [PULLED]; find $HOME/lx04_stage_probe/res/haru -type f | head -8; echo [CHECK_REAL_MODEL]; sh lx04-model-check.sh $HOME/lx04_stage_probe/res/haru/haru_greeter_t03.model3.json $HOME/lx04_stage_probe/res/haru; echo \"rc=\\$?\"; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:19:22Z",
+  "request_id": "bbe9c5c6-d8a1-4daa-b4c1-24b9334216dd"
+}
