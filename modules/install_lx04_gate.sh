@@ -1,11 +1,13 @@
 #!/bin/sh
-# run on MI9 (ZeroTermux). Pulls the module zip from GitHub, pushes to LX04 via adb.
+# run on MI9 (ZeroTermux). Pulls the module zip via api.github.com (raw.githubusercontent.com TLS fails here), pushes to LX04 via adb.
 D=192.168.43.103:5555
-U=https://raw.githubusercontent.com/wagziqag/phone-automation-system/main/modules/lx04_overlay_gate.zip
+U=https://api.github.com/repos/wagziqag/phone-automation-system/contents/modules/lx04_overlay_gate.zip
 echo [0]MAGISK
 timeout 7 adb -s $D shell "id; ls -d /data/adb/magisk /data/adb/modules /data/adb/ksu 2>&1 | head -c 180; which unzip; which md5sum" </dev/null 2>&1 | head -c 350
 echo [1]MI9_GH
-timeout 10 curl -s -o /tmp/lx04_gate.zip -w "HTTP=%{http_code} SIZE=%{size_download}" "$U" </dev/null 2>&1 | head -c 160
+timeout 10 curl -s "$U" -o /tmp/lx04_gate.json </dev/null 2>&1
+python3 -c "import json,base64;open('/tmp/lx04_gate.zip','wb').write(base64.b64decode(json.load(open('/tmp/lx04_gate.json'))['content']))" 2>&1 | head -c 150
+echo ZIP_BYTES=$(wc -c < /tmp/lx04_gate.zip)
 echo [2]PUSH
 timeout 12 adb -s $D push /tmp/lx04_gate.zip /sdcard/lx04_gate.zip </dev/null 2>&1 | head -c 220
 echo [3]UNZIP
