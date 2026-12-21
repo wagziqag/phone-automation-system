@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [SDKJAR]; timeout 10 find $HOME/android-sdk -iname \"android*.jar\" 2>/dev/null | head -8; echo [JKS]; timeout 10 keytool -list -v -keystore $HOME/lx04/lx04panel.jks -storepass android 2>/dev/null | grep -E \"SHA256|Alias name\" | head -6; echo [VOICE_LOOP]; timeout 8 cat $HOME/capsule/skills/capsule-voice-loop.md 2>/dev/null | head -45; echo [BUILD_SH]; timeout 10 find $HOME -maxdepth 2 -iname \"build*.sh\" -o -iname \"*.gradle\" 2>/dev/null | grep -v zt-src | head -20; echo [JAVA_SRC]; timeout 10 find $HOME/capsule -maxdepth 2 -iname \"*.java\" 2>/dev/null | head -20; echo [BASHRC]; timeout 8 grep -nE \"start-gateways|sshd|http.server|boot\" $HOME/.bashrc 2>/dev/null | head -10; echo [BOOT]; timeout 8 ls $HOME/.termux/boot 2>/dev/null | head -20; echo [END]",
+  "cmd": "echo [SDKJAR]; timeout 10 find $HOME/android-sdk -iname \"android*.jar\" 2>/dev/null | head -8; echo [JKS]; timeout 10 keytool -list -v -keystore $HOME/lx04/lx04panel.jks -storepass android 2>/dev/null | grep -E \"SHA256|Alias name\" | head -6; echo [VOICE_LOOP]; timeout 8 cat $HOME/capsule/skills/capsule-voice-loop.md 2>/dev/null | head -45; echo [BUILD_SH]; timeout 10 find $HOME -maxdepth 2 -iname \"build*.sh\" -o -iname \"*.gradle\" 2>/dev/null | grep -v zt-src | head -20; echo [JAVA_SRC]; timeout 10 find $HOME/capsule -maxdepth 2 -iname \"*.java\" 2>/dev/null | head -20; echo [BASHRC]; timeout 8 grep -nE \"start-gateways|sshd|http.server|boot\" $HOME/.bashrc 2>/dev/null | head -10; echo [BOOT]; timeout 8 ls $HOME/.termux/boot 2>/dev/null | head -20; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:49:56Z",
+  "request_id": "da2d0381-4f0f-424d-a2a9-6112343d2f24"
+}
