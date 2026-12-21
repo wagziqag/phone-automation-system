@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "0bbf253d35c3",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "STAMP=20261221T000306Z\n目标: /data/data/com.termux/files/home/Sesame-AG | 模式: 含闸门挂载 | 结果: ok | 缺条款: [] | 自检: passed\n  - MARVIS_BOOTSTRAP.md → MARVIS_BOOTSTRAP.md(未变化)\n  - MARVIS_ANTIRISK_BLOCK.md → MARVIS_ANTIRISK_BLOCK.md(未变化)\n  - MARVIS_ANTIRISK_BLOCK.md → docs/MARVIS_ANTIRISK_BLOCK.md(未变化)\n  - security_guard_skeleton.py → core/security_guard.py(未变化)\n  - state.json: 已有 security 段，原值保留\n  - 闸门: 已挂载(幂等跳过)；仍需在执行前调用 consent(action) 并按 v.blocked 拦截\n  - 自测: passed 5 用例（C1放行/C2放行/C3·空动作·资金RPC拦下；C3后熔断、只读也被拦，全部在临时目录内）\nRC=0\n-rwx------. 1 u0_a264 u0_a264  2283 Dec 21 08:03 Sesame-AG/MARVIS_ANTIRISK_BLOCK.md\n-rwx------. 1 u0_a264 u0_a264 41996 Dec 21 08:03 Sesame-AG/MARVIS_BOOTSTRAP.md\n-rwx------. 1 u0_a264 u0_a264  7929 Dec 21 08:03 Sesame-AG/core/security_guard.py\nprobe confirm_pay blocked= True\nANYEOF20261221T000306ZANYEND\n",
+  "output_b64": "U1RBTVA9MjAyNjEyMjFUMDAwMzA2Wgrnm67moIc6IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRyB8IOaooeW8jzog5ZCr6Ze46Zeo5oyC6L29IHwg57uT5p6cOiBvayB8IOe8uuadoeasvjogW10gfCDoh6rmo4A6IHBhc3NlZAogIC0gTUFSVklTX0JPT1RTVFJBUC5tZCDihpIgTUFSVklTX0JPT1RTVFJBUC5tZCjmnKrlj5jljJYpCiAgLSBNQVJWSVNfQU5USVJJU0tfQkxPQ0subWQg4oaSIE1BUlZJU19BTlRJUklTS19CTE9DSy5tZCjmnKrlj5jljJYpCiAgLSBNQVJWSVNfQU5USVJJU0tfQkxPQ0subWQg4oaSIGRvY3MvTUFSVklTX0FOVElSSVNLX0JMT0NLLm1kKOacquWPmOWMlikKICAtIHNlY3VyaXR5X2d1YXJkX3NrZWxldG9uLnB5IOKGkiBjb3JlL3NlY3VyaXR5X2d1YXJkLnB5KOacquWPmOWMlikKICAtIHN0YXRlLmpzb246IOW3suaciSBzZWN1cml0eSDmrrXvvIzljp/lgLzkv53nlZkKICAtIOmXuOmXqDog5bey5oyC6L29KOW5guetiei3s+i/hynvvJvku43pnIDlnKjmiafooYzliY3osIPnlKggY29uc2VudChhY3Rpb24pIOW5tuaMiSB2LmJsb2NrZWQg5oum5oiqCiAgLSDoh6rmtYs6IHBhc3NlZCA1IOeUqOS+i++8iEMx5pS+6KGML0My5pS+6KGML0MzwrfnqbrliqjkvZzCt+i1hOmHkVJQQ+aLpuS4i++8m0Mz5ZCO54aU5pat44CB5Y+q6K+75Lmf6KKr5oum77yM5YWo6YOo5Zyo5Li05pe255uu5b2V5YaF77yJClJDPTAKLXJ3eC0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgIDIyODMgRGVjIDIxIDA4OjAzIFNlc2FtZS1BRy9NQVJWSVNfQU5USVJJU0tfQkxPQ0subWQKLXJ3eC0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgNDE5OTYgRGVjIDIxIDA4OjAzIFNlc2FtZS1BRy9NQVJWSVNfQk9PVFNUUkFQLm1kCi1yd3gtLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICA3OTI5IERlYyAyMSAwODowMyBTZXNhbWUtQUcvY29yZS9zZWN1cml0eV9ndWFyZC5weQpwcm9iZSBjb25maXJtX3BheSBibG9ja2VkPSBUcnVlCkFOWUVPRjIwMjYxMjIxVDAwMDMwNlpBTllFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-21T00:03:33Z",
+  "source": "gitee:result_queue.json (caught live) → github:receipts"
+}
