@@ -76,7 +76,7 @@ def main():
         try: out = base64.b64decode(b64).decode("utf-8", "replace")
         except Exception: out = "<decode failed>"
     rec = {
-        "schema_version": os.environ.get("RESULT_SCHEMA_VERSION", SCHEMA_VERSION),
+        "schema_version": SCHEMA_VERSION,  # 强制 2：消 await/catcher 口径分裂
         "id": rid,
         "exit_code": rc,
         "output": out[:4000],

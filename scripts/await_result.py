@@ -108,7 +108,7 @@ def write_out(rec):
         with open(gout, "a", encoding="utf-8") as f:
             f.write(f"exit_code={rc}\noutput_b64={b64}\n"
                     f"status={st}\nreason={reason}\n"
-                    f"schema_version={rec.get('schema_version', SCHEMA_VERSION)}\n")
+                    f"schema_version={SCHEMA_VERSION}\n")
     if rec.get("stderr"): log("stderr: " + str(rec["stderr"])[:300])
     return ok
 
