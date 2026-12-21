@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T14:05:24Z",
+  "schema_version": "2",
+  "cmd_id": "ccc1364efd63",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ccc1364efd63",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-21 22:05:15\n[PKG]\npackage:com.iflytek.cmcc\npackage:com.iflytek.vflynote\n[VER]\n    codePath=/data/app/com.iflytek.vflynote-sqXgohPE-cYZD_3wH7zW2A==\n    versionCode=179 minSdk=8 targetSdk=17\n    versionName=2.0.1111\n[TTS_SVC]\n      android.speech.tts.engine.INSTALL_TTS_DATA:\n          Action: \"android.speech.tts.engine.INSTALL_TTS_DATA\"\n      android.speech.tts.engine.CONFIGURE_ENGINE:\n          Action: \"android.speech.tts.engine.CONFIGURE_ENGINE\"\n      com.iflytek.vflynote.ability.tts:\n        af2ff40 com.iflytek.vflynote/.activity.ability.TtsAbilityActivity filter 4c85893\n          Action: \"com.iflytek.vflynote.ability.tts\"\n      android.speech.tts.engine.CHECK_TTS_DATA:\n          Action: \"android.speech.tts.engine.CHECK_TTS_DATA\"\n      android.intent.action.START_TTS_ENGINE:\n          Action: \"android.intent.action.START_TTS_ENGINE\"\n          Category: \"android.intent.category.tts_engine.IFLYTEK\"\n          Category: \"android.intent.category.tts_lang.ch.xiaoyan\"\n          Category: \"android.intent.category.tts_lang.ch.xiaofeng\"\n          Category: \"android.intent.category.tts_lang.en.catherine\"\n      android.speech.tts.engine.GET_SAMPLE_TEXT:\n          Action: \"android.speech.tts.engine.GET_SAMPLE_TEXT\"\n      android.intent.action.TTS_SERVICE:\n        6fa09a5 com.iflytek.vflynote/.TtsService filter 2a60204\n          Action: \"android.intent.action.TTS_SERVICE\"\n[DEFAULT]\ncom.iflytek.vflynote\n[TTS]\n\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T14:05:18Z",
+    "elapsed_ms": 2516,
+    "via": "relay",
+    "attempt_id": "ccc1364efd63",
+    "fence_seen": 28644,
+    "cmd_sha256": "c4902518ba8fad4c",
+    "cmd_len": 751,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; adb connect 192.168.43.103:5555 >/"
+  }
+}
