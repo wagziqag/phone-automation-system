@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DEPLOY2_LOG]; timeout 8 tail -85 $HOME/capsule_portclean2.log 2>/dev/null; echo [END]",
+  "cmd": "echo [DEPLOY2_LOG]; timeout 8 tail -85 $HOME/capsule_portclean2.log 2>/dev/null; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T22:23:42Z",
+  "request_id": "ee2666f1-372e-49b8-8cc3-38e3040a0864"
+}
