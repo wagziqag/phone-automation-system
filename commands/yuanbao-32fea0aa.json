@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [HANDLER]; timeout 10 grep -nE \"do_GET|do_POST|self.path|/asr|/transcribe|/health|/reset|M =|PCM =|DEV =\" $HOME/lx04/asrd.py | head -30; echo [ASR14_META]; timeout 10 sh -c \"head -3 $HOME/asr14/tokens.txt; echo ---; ls -l $HOME/asr14/; echo para=; ls -l $HOME/asr_para/model.int8.onnx $HOME/asr_para/tokens.txt 2>/dev/null\" 2>/dev/null; echo [ARMV7_PKG]; timeout 10 sh -c \"find $HOME/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared -maxdepth 3 -type f | head -20; echo ---; du -sh $HOME/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared\" 2>/dev/null; echo [ASRD_LOG]; tail -8 $HOME/lx04/asrd14.log 2>/dev/null | tail -c 700; echo; echo [ENDPOINTS]; for p in /asr /transcribe /recognize /status; do printf \"%s=\" $p; timeout 4 curl -s -m 2 -o /dev/null -w %{http_code} http://127.0.0.1:18914$p </dev/null; echo; done; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [HANDLER]; timeout 10 grep -nE \"do_GET|do_POST|self.path|/asr|/transcribe|/health|/reset|M =|PCM =|DEV =\" $HOME/lx04/asrd.py | head -30; echo [ASR14_META]; timeout 10 sh -c \"head -3 $HOME/asr14/tokens.txt; echo ---; ls -l $HOME/asr14/; echo para=; ls -l $HOME/asr_para/model.int8.onnx $HOME/asr_para/tokens.txt 2>/dev/null\" 2>/dev/null; echo [ARMV7_PKG]; timeout 10 sh -c \"find $HOME/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared -maxdepth 3 -type f | head -20; echo ---; du -sh $HOME/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared\" 2>/dev/null; echo [ASRD_LOG]; tail -8 $HOME/lx04/asrd14.log 2>/dev/null | tail -c 700; echo; echo [ENDPOINTS]; for p in /asr /transcribe /recognize /status; do printf \"%s=\" $p; timeout 4 curl -s -m 2 -o /dev/null -w %{http_code} http://127.0.0.1:18914$p </dev/null; echo; done; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:11:27Z",
+  "request_id": "32fea0aa-7fed-4509-9e51-682c37eb91b0"
+}
