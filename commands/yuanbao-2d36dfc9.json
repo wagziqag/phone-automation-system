@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [PRE]; curl -s -m 3 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 300; echo; if ! curl -s -m 3 http://127.0.0.1:19050/health </dev/null >/dev/null 2>&1; then nohup python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917 >> ~/kws_run.log 2>&1 </dev/null & echo \"[START] pid=$!\"; else echo \"[ALREADY]\"; fi; sleep 7; echo [HEALTH]; curl -s -m 5 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 400; echo; echo [LOG]; tail -8 ~/kws_run.log 2>/dev/null | head -c 700; echo; echo [PROC]; ps -ef 2>/dev/null | grep \"kws_server.py\" | grep -v grep | head -3; echo [END_ALL]",
+  "cmd": "cd ~; echo [PRE]; curl -s -m 3 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 300; echo; if ! curl -s -m 3 http://127.0.0.1:19050/health </dev/null >/dev/null 2>&1; then nohup python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917 >> ~/kws_run.log 2>&1 </dev/null & echo \"[START] pid=$!\"; else echo \"[ALREADY]\"; fi; sleep 7; echo [HEALTH]; curl -s -m 5 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 400; echo; echo [LOG]; tail -8 ~/kws_run.log 2>/dev/null | head -c 700; echo; echo [PROC]; ps -ef 2>/dev/null | grep \"kws_server.py\" | grep -v grep | head -3; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:54:11Z",
+  "request_id": "2d36dfc9-334b-4ccd-9aad-f34429f6b248"
+}
