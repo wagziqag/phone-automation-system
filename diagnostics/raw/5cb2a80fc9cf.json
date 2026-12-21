@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:19:43Z",
+  "schema_version": "2",
+  "cmd_id": "5cb2a80fc9cf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5cb2a80fc9cf",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:19:37\n[MODEL3_TAIL]\n{\n  \"Version\": 3,\n  \"FileReferences\": {\n    \"Moc\": \"haru_greeter_t03.moc3\",\n    \"Textures\": [\n      \"haru_greeter_t03.1024/texture_00.png\",\n      \"haru_greeter_t03.1024/texture_01.png\"\n    ],\n    \"Physics\": \"haru_greeter_t03.physics3.json\",\n    \"Pose\": \"haru_greeter_t03.pose3.json\",\n    \"DisplayInfo\": \"haru_greeter_t03.cdi3.json\",\n    \"Expressions\": [\n      {\n        \"Name\": \"f00\",\n        \"File\": \"expressions/F01.exp3.json\"\n      },\n      {\n        \"Name\": \"f01\",\n        \"File\": \"expressions/F02.exp3.json\"\n      },\n      {\n        \"Name\": \"f02\",\n        \"File\": \"expressions/F03.exp3.json\"\n      },\n      {\n        \"Name\": \"f03\",\n        \"File\": \"expressions/F04.exp3.json\"\n      },\n      {\n        \"Name\": \"f04\",\n        \"File\": \"expressions/F05.exp3.json\"\n      },\n      {\n        \"Name\": \"f05\",\n        \"File\": \"expressions/F06.exp3.json\"\n      },\n      {\n        \"Name\": \"f06\",\n        \"File\": \"expressions/F07.exp3.json\"\n      },\n      {\n        \"Name\": \"f07\",\n        \"File\": \"expressions/F08.exp3.json\"\n      }\n    ],\n    \"Motions\": {\n      \"Idle\": [\n        {\n          \"File\": \"motion/haru_g_idle.motion3.json\"\n        },\n        {\n          \"File\": \"motion/haru_g_m07.motion3.json\"\n        },\n        {\n          \"File\": \"motion/haru_g_m15.motion3.json\"\n        }\n      ],\n      \"Tap\": [\n        {\n          \"File\": \"motion/haru_g_m14.motion3.json\",\n          \"Sound\": \"../shizuku/sounds/flickHead_00.mp3\"\n        },\n        {\n          \"File\": \"motion/haru_g_m05.motion3.json\",\n          \"Sound\": \"../shizuku/sounds/flickHead_01.mp3\"\n        }\n      ]\n    }\n  },\n  \"Groups\": [\n    {\n      \"Target\": \"Parameter\",\n      \"Name\": \"EyeBlink\",\n      \"Ids\": [\n        \"ParamEyeLOpen\",\n        \"ParamEyeROpen\"\n      ]\n    },\n    {\n      \"Target\": \"Parameter\",\n      \"Name\": \"LipSync\",\n      \"Ids\": [\n        \"ParamMouthOpenY\"\n      ]\n    }\n  ],\n  \"HitAreas\": [\n    {\n      \"Id\": \"HitArea\",\n      \"Name\": \"Head\"\n    },\n    {\n      \"Id\": \"HitArea2\",\n      \"Name\": \"Body\"\n    }\n  ]\n}\n\n[KEYS]\n[CDI3]\nNO_CDI3\n[MODELS_JSON]\n[\n {\n  \"label\": \"haru_greeter_t03\",\n  \"url\": \"haru/haru_greeter_t03.model3.json\",\n  \"kScale\": 1.0\n },\n {\n  \"label\": \"shizuku\",\n  \"url\": \"shizuku/shizuku.model.json\",\n  \"kScale\": 1.0\n },\n {\n  \"label\": \"koharu\",\n  \"url\": \"koharu/koharu.model.json\",\n  \"kScale\": 1.0\n }\n]\n[AVATAR_HTML_KEYS]\n[PNG_REAL]\ntotal 808\n-rw-rw---- 1 u0_a56 sdcard_rw 445019 2026-12-20 18:19 texture_00.png\n-rw-rw---- 1 u0_a56 sdcard_rw 380907 2026-12-20 18:19 texture_01.png\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:19:38Z",
+    "elapsed_ms": 842,
+    "via": "relay",
+    "attempt_id": "5cb2a80fc9cf",
+    "fence_seen": 30056,
+    "cmd_sha256": "a7b7c445a117bb92",
+    "cmd_len": 1038,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
