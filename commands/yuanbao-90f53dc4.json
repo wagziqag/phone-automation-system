@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo ==HALT_CHECK; timeout 30 python3 -c 'import json; d=json.load(open(\"research_state.json\")); print(\"running=\",d[\"running\"],\"iteration=\",d[\"iteration\"],\"inconclusive=\",d[\"inconclusive\"],\"halt=\",d.get(\"halt_reason\"))'; echo ==Q5_SEENOF; timeout 30 grep -rn --include=*.java \"iteration++\\|inconclusive++\\|seenOf\\|seenDelta\" /data/data/com.termux/files/home/Sesame-AG 2>/dev/null | head -10; echo ==A_SRC; timeout 30 grep -rln --include=*.java \"RpcRailWire\\|RpcRailLedger\" /data/data/com.termux/files/home/Sesame-AG 2>/dev/null | head -8; echo ==METRICS; timeout 30 find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media/com.eg.android.AlipayGphone -name metrics.jsonl 2>/dev/null | head -5; echo END",
+  "cmd": "cd /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo ==HALT_CHECK; timeout 30 python3 -c 'import json; d=json.load(open(\"research_state.json\")); print(\"running=\",d[\"running\"],\"iteration=\",d[\"iteration\"],\"inconclusive=\",d[\"inconclusive\"],\"halt=\",d.get(\"halt_reason\"))'; echo ==Q5_SEENOF; timeout 30 grep -rn --include=*.java \"iteration++\\|inconclusive++\\|seenOf\\|seenDelta\" /data/data/com.termux/files/home/Sesame-AG 2>/dev/null | head -10; echo ==A_SRC; timeout 30 grep -rln --include=*.java \"RpcRailWire\\|RpcRailLedger\" /data/data/com.termux/files/home/Sesame-AG 2>/dev/null | head -8; echo ==METRICS; timeout 30 find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media/com.eg.android.AlipayGphone -name metrics.jsonl 2>/dev/null | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:21:01Z",
+  "request_id": "90f53dc4-7fdb-45e7-ab70-7a8b48e6288a"
+}
