@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[A]WINMID\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mHasSurface\\\" | head -c 2600 | tail -c +1000\" </dev/null 2>&1 | head -c 1700; echo \"[B]TOPVIEW\"; timeout 18 adb -s $D shell \"timeout 9 dumpsys activity top </dev/null | grep -Ei \\\"ACTIVITY|View Hierarchy|Addon|Dialog|Button|DecorView|fennec|gkid\\\" | head -c 1000\" </dev/null 2>&1 | head -c 1100; echo \"[C]SETTINGS\"; timeout 16 adb -s $D shell \"timeout 9 settings list secure </dev/null | grep -Ei \\\"overlay|float|alert|accessibility|permission\\\" | head -c 400\" </dev/null 2>&1 | head -c 450; echo \"[D]SURF\"; timeout 16 adb -s $D shell \"timeout 9 dumpsys window </dev/null | grep -Ei \\\"mAppOverlaySurfaces|mAlertWindowSurfaces\\\" | head -c 300\" </dev/null 2>&1 | head -c 350; echo \"[E]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[A]WINMID\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mHasSurface\\\" | head -c 2600 | tail -c +1000\" </dev/null 2>&1 | head -c 1700; echo \"[B]TOPVIEW\"; timeout 18 adb -s $D shell \"timeout 9 dumpsys activity top </dev/null | grep -Ei \\\"ACTIVITY|View Hierarchy|Addon|Dialog|Button|DecorView|fennec|gkid\\\" | head -c 1000\" </dev/null 2>&1 | head -c 1100; echo \"[C]SETTINGS\"; timeout 16 adb -s $D shell \"timeout 9 settings list secure </dev/null | grep -Ei \\\"overlay|float|alert|accessibility|permission\\\" | head -c 400\" </dev/null 2>&1 | head -c 450; echo \"[D]SURF\"; timeout 16 adb -s $D shell \"timeout 9 dumpsys window </dev/null | grep -Ei \\\"mAppOverlaySurfaces|mAlertWindowSurfaces\\\" | head -c 300\" </dev/null 2>&1 | head -c 350; echo \"[E]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:01:23Z",
+  "request_id": "581418e5-13bb-41e3-9d7f-c5ac070bffbd"
+}
