@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:42:13Z",
+  "schema_version": "2",
+  "cmd_id": "d941ece5b872",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d941ece5b872",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[AUDIT-MI9]\n2026-12-21T21:42:06Z\n[NETSTAT]\nActive Internet connections (only servers)\nProto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    \n[TCP]\n[HTTP]\n1883=000\n18912=000\n18913=000\n18914=200\n18917=000\n19050=200\n18901=200\n8083=000\n8000=000\n8080=000\n8022=000\n18765=000\n[BUILD]\njava=/data/data/com.termux/files/usr/bin/java\njavac=/data/data/com.termux/files/usr/bin/javac\ngradle=/data/data/com.termux/files/usr/bin/gradle\naapt2=/data/data/com.termux/files/usr/bin/aapt2\napksigner=/data/data/com.termux/files/usr/bin/apksigner\nd8=NO\ndx=/data/data/com.termux/files/usr/bin/dx\nkotlinc=NO\n[SDK]\nHOME=/data/data/com.termux/files/home\n/data/data/com.termux/files/home/android-sdk\n/data/data/com.termux/files/home/cap1.png\n/data/data/com.termux/files/home/cap1.py\n/data/data/com.termux/files/home/cap2.png\n/data/data/com.termux/files/home/cap2.py\n/data/data/com.termux/files/home/cap3.png\n/data/data/com.termux/files/home/cap3.py\n/data/data/com.termux/files/home/cap4.png\n/data/data/com.termux/files/home/cap4.py\n/data/data/com.termux/files/home/cap5.png\n[SRC]\n/data/data/com.termux/files/home/CapsuleView.java\n/data/data/com.termux/files/home/.gradle\n/data/data/com.termux/files/home/capsule/AndroidManifest.xml\n/data/data/com.termux/files/home/backup_v13/AndroidManifest.xml\n/data/data/com.termux/files/home/Sesame-AG/.gradle\n/data/data/com.termux/files/home/l2dtest/AndroidManifest.xml\n/data/data/com.termux/files/home/CapsuleMenu.java\n/data/data/com.termux/files/home/lx04/lx04panel.jks\n/data/data/com.termux/files/home/patchx/AndroidManifest.xml\n/data/data/com.termux/files/home/zt-src/.gradle\n/data/data/com.termux/files/home/zt-src/config/android-checkstyle.gradle\n/data/data/com.termux/files/home/zt-src/termux-shared/build.gradle\n/data/data/com.termux/files/home/zt-src/terminal-view/build.gradle\n/data/data/com.termux/files/home/zt-src/settings.gradle\n/data/data/com.termux/files/home/zt-src/phone.jks\n/data/data/com.termux/files/home/zt-src/build.gradle\n/data/data/com.termux/files/home/zt-src/app/dev_keystore.jks\n/data/data/com.termux/files/home/zt-src/app/build.gradle\n/data/data/com.termux/files/home/zt-src/terminal-emulator/build.gradle\n[END]\n",
+    "stderr": "cat: /proc/net/tcp: Permission denied\ncat: /proc/net/tcp6: Permission denied\n",
+    "timestamp": "2026-12-21T21:42:07Z",
+    "elapsed_ms": 574,
+    "via": "relay",
+    "attempt_id": "d941ece5b872",
+    "fence_seen": 30415,
+    "cmd_sha256": "ca7694563bee91b5",
+    "cmd_len": 821,
+    "cmd_head": "echo [AUDIT-MI9]; date -u +%FT%TZ; echo [NETSTAT]; timeout 1"
+  }
+}
