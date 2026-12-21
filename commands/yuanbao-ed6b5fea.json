@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import json; P=\"/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/explore/feature_mapping.json\"; print(\"==MAP\"); print(open(P).read()[:800]); d=json.load(open(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\")); f=[(n.get(\"featureId\"),n.get(\"seen\")) for n in d[\"nodes\"] if (n.get(\"featureId\") or \"\").startswith(\"feature:\")]; print(\"==FEATURE_NODES\",len(f)); print(\"==SAMPLES\",f[:8])' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import json; P=\"/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/explore/feature_mapping.json\"; print(\"==MAP\"); print(open(P).read()[:800]); d=json.load(open(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\")); f=[(n.get(\"featureId\"),n.get(\"seen\")) for n in d[\"nodes\"] if (n.get(\"featureId\") or \"\").startswith(\"feature:\")]; print(\"==FEATURE_NODES\",len(f)); print(\"==SAMPLES\",f[:8])' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:30:06Z",
+  "request_id": "ed6b5fea-17f1-47ef-8c8f-f2a2c62bff6a"
+}
