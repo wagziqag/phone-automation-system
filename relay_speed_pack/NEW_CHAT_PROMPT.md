@@ -1,6 +1,10 @@
 # 元宝闭环链路 · 新对话直用提示词 v2
 
-（本文件即提示词正文，整段复制粘贴到新对话第一条消息即可）
+> ⚠️ 本文件内嵌了你的 GitHub PAT，**仅限本地粘贴到新对话**，不要提交公开仓库 / 转发他人。
+> 仓库里 `relay_speed_pack/NEW_CHAT_PROMPT.md` 是脱敏版（令牌为占位符），可安全外发。
+> GitHub secret scanning 已实测拦截过一次含明文 PAT 的推送（422 Secret detected in content）。
+
+（本文件即提示词正文，从下方 `---` 之后整段复制粘贴到新对话第一条消息即可）
 
 ---
 
@@ -98,14 +102,13 @@ python3 yuanbao_client.py send --command '(cmdA) & (cmdB) & (cmdC) & wait'
 - 我说「批量执行：A / B / C」→ 优先用 §4 的 shell 内并发；只有我说「启用批量链路」才动 workflow 与 relay
 - 我说「分析 / 穷举 / 出方案」→ 先给结论与关键数字，再给依据与边界，未实测项标 `[推断]`，不把推断包装成事实
 
-【四·补：批量链路已于 2026-12-21 启用】
-workflow 已加 concurrency、outputs.ids、CATCH_IDS、RESULT_IDS；
-runner 用 scripts/gitee_relay_batch.py（一次 PUT 追加 N 条）
-+ scripts/relay_catcher_batch.py（CATCH_IDS 逗号列表，命中一条固化一条）
-+ scripts/await_result_batch.py（RESULT_IDS 批量兜底）。
-另有 .github/workflows/batch-sweep.yml（workflow_dispatch 人工补抓）。
-批量发车：python3 batch_client.py send-batch --command "echo A" --command "echo B"
-批量等回执：python3 batch_client.py wait-batch --ids <diagnostics/catcher.json 的 targets 逗号串>
-★ 批量链路不替代单条链路；正式任务仍优先 send（push 路径）。
-★ catcher 260s / await 180s 两个兜底必须保留，不许因一次 200 关掉。
-见 relay_speed_pack/批量链路启用_实测报告.md 与 INSTALL_NOTES.md。
+【四·补：批量链路已启用 + 第 5 步状态】
+- workflow 已加 concurrency / outputs.ids / CATCH_IDS / RESULT_IDS；
+  runner 用 gitee_relay_batch.py + relay_catcher_batch.py + await_result_batch.py；
+  另有 batch-sweep.yml（workflow_dispatch 人工补抓）。
+- 批量发车：batch_client.py send-batch --command "echo A" --command "echo B"
+  批量等回执：batch_client.py wait-batch --ids <diagnostics/catcher.json 的 targets 逗号串>
+- 正式单条任务仍优先 send（push 路径）；catcher 260s / await 180s 兜底不许关。
+- MI9 已部署 scripts/receipt_publisher.py 与 scripts/receipt_bridge.py（自检 11/11、17/17），
+  但**直写未启用**：需人在 ZeroTermux 终端手工放 ~/.config/yuanbao_relay/gh_token，
+  绝不能经中继传 PAT（会明文落进 Gitee 队列文件）。见 relay_speed_pack/第5步推进_MI9回执直写落地报告.md。
