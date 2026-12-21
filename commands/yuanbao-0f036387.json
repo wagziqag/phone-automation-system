@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 14 $A 'echo [L2_PID]; for p in 25072 25973 4609; do echo \"-- $p\"; cat /proc/$p/cmdline 2>/dev/null | tr \"\\0\" \" \"; grep -E \"^Name|^Uid\" /proc/$p/status 2>/dev/null; done; echo [L2_LSOF]; timeout 6 lsof </dev/null 2>/dev/null | grep /dev/snd | head -20; echo [L2_END]' 2>&1 | head -c 1200; timeout 14 $A 'echo [L3_AF]; timeout 6 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"input|record|output|track|busy|standby\" | head -30; echo [L3_AF_END]' 2>&1 | head -c 1600; timeout 14 $A 'echo [L3_AUDIO]; timeout 6 dumpsys audio </dev/null 2>/dev/null | grep -Ei \"focus|mute|device\" | head -22; echo [L4_OPS]; timeout 5 cmd appops query-op 27 </dev/null 2>/dev/null | head -15; echo [END]' 2>&1 | head -c 1400",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 14 $A 'echo [L2_PID]; for p in 25072 25973 4609; do echo \"-- $p\"; cat /proc/$p/cmdline 2>/dev/null | tr \"\\0\" \" \"; grep -E \"^Name|^Uid\" /proc/$p/status 2>/dev/null; done; echo [L2_LSOF]; timeout 6 lsof </dev/null 2>/dev/null | grep /dev/snd | head -20; echo [L2_END]' 2>&1 | head -c 1200; timeout 14 $A 'echo [L3_AF]; timeout 6 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"input|record|output|track|busy|standby\" | head -30; echo [L3_AF_END]' 2>&1 | head -c 1600; timeout 14 $A 'echo [L3_AUDIO]; timeout 6 dumpsys audio </dev/null 2>/dev/null | grep -Ei \"focus|mute|device\" | head -22; echo [L4_OPS]; timeout 5 cmd appops query-op 27 </dev/null 2>/dev/null | head -15; echo [END]' 2>&1 | head -c 1400",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T06:49:35Z",
+  "request_id": "0f036387-a783-4eb9-a2bd-18a278a15a23"
+}
