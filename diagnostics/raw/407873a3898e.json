@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:24:44Z",
+  "schema_version": "2",
+  "cmd_id": "407873a3898e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "407873a3898e",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==MAP_EXISTS False\n==MAP\nNONE\n==NODE_SEEN\n11: * status: PROBING(待核对) / FEATURE(已核对,可进批准链) / CANDIDATE(观察seen>=阈值)\n21:    public final AtomicInteger seen = new AtomicInteger(0);\n63:        n.seen.set(o.optInt(\"seen\", 0));\n78:            o.put(\"seen\", seen.get());\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:24:40Z",
+    "elapsed_ms": 192,
+    "via": "relay",
+    "attempt_id": "407873a3898e",
+    "fence_seen": 25830,
+    "cmd_sha256": "c4ba132d570bac53",
+    "cmd_len": 467,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
