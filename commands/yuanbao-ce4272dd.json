@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 60 python3 -c 'import os,glob,time; A=glob.glob(\"app/build/outputs/apk/**/*.apk\",recursive=True); print(\"==APK\",[(x,os.path.getsize(x),time.ctime(os.path.getmtime(x))) for x in A[:5]]); S=\"app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java\"; print(\"==SRC_MTIME\",time.ctime(os.path.getmtime(S))); print(\"==BAK\",os.path.exists(S+\".bak_p0_2\"))' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 60 python3 -c 'import os,glob,time; A=glob.glob(\"app/build/outputs/apk/**/*.apk\",recursive=True); print(\"==APK\",[(x,os.path.getsize(x),time.ctime(os.path.getmtime(x))) for x in A[:5]]); S=\"app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java\"; print(\"==SRC_MTIME\",time.ctime(os.path.getmtime(S))); print(\"==BAK\",os.path.exists(S+\".bak_p0_2\"))' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:37:26Z",
+  "request_id": "ce4272dd-8968-4a21-8ce3-5f45e43b11ac"
+}
