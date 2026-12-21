@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; echo [PREFS]; timeout 12 $A shell \"ls /data/data/com.iflytek.vflynote/shared_prefs/ 2>/dev/null; grep -rilE tts\\|speak\\|global\\|system /data/data/com.iflytek.vflynote/shared_prefs/ 2>/dev/null\" </dev/null 2>/dev/null | head -20; echo [RES]; timeout 15 $A shell \"find /sdcard/iflytek /data/data/com.iflytek.vflynote -iname *.jet -o -iname *.irf 2>/dev/null\" </dev/null 2>/dev/null | head -25; echo [SVC]; timeout 12 $A shell \"dumpsys activity services com.iflytek.vflynote 2>/dev/null\" </dev/null 2>/dev/null | head -30; echo [18917]; timeout 8 $A shell \"curl -s -m 3 http://127.0.0.1:18917/dump\" </dev/null 2>/dev/null | head -c 600; echo; echo [APPOPS]; timeout 10 $A shell \"cmd appops get com.android.systemui SYSTEM_ALERT_WINDOW\" </dev/null 2>/dev/null | head -3; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; echo [PREFS]; timeout 12 $A shell \"ls /data/data/com.iflytek.vflynote/shared_prefs/ 2>/dev/null; grep -rilE tts\\|speak\\|global\\|system /data/data/com.iflytek.vflynote/shared_prefs/ 2>/dev/null\" </dev/null 2>/dev/null | head -20; echo [RES]; timeout 15 $A shell \"find /sdcard/iflytek /data/data/com.iflytek.vflynote -iname *.jet -o -iname *.irf 2>/dev/null\" </dev/null 2>/dev/null | head -25; echo [SVC]; timeout 12 $A shell \"dumpsys activity services com.iflytek.vflynote 2>/dev/null\" </dev/null 2>/dev/null | head -30; echo [18917]; timeout 8 $A shell \"curl -s -m 3 http://127.0.0.1:18917/dump\" </dev/null 2>/dev/null | head -c 600; echo; echo [APPOPS]; timeout 10 $A shell \"cmd appops get com.android.systemui SYSTEM_ALERT_WINDOW\" </dev/null 2>/dev/null | head -3; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T14:06:56Z",
+  "request_id": "d473651a-f4ea-4572-92b4-a7f863063511"
+}
