@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 30 python3 -c \"p='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java';s=open(p).read();print('A',s.count('    private static int seenOf(String candidate) {'));print('B',s.count('sleepQuiet(OBSERVE_WINDOW_MS);'));print('C',s.count('OBSERVE_WINDOW_MS'))\"; echo PROBE_RC=$?; echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 30 python3 -c \"p='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java';s=open(p).read();print('A',s.count('    private static int seenOf(String candidate) {'));print('B',s.count('sleepQuiet(OBSERVE_WINDOW_MS);'));print('C',s.count('OBSERVE_WINDOW_MS'))\"; echo PROBE_RC=$?; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:39:54Z",
+  "request_id": "e004ad3c-551a-4e51-ac45-9272db62cb1d"
+}
