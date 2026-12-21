@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:43:12Z",
+  "schema_version": "2",
+  "cmd_id": "d040e64e2882",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d040e64e2882",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[AUDIT-LX04]\n2026-12-21T21:43:05Z\n[LX-NETSTAT]\nActive Internet connections (only servers)\nProto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program Name\ntcp        0      0 127.0.0.1:5037          0.0.0.0:*               LISTEN      5039/adbd\ntcp        0      0 0.0.0.0:18990           0.0.0.0:*               LISTEN      5107/python3\ntcp        0      0 127.0.0.1:18099         0.0.0.0:*               LISTEN      5432/python3\ntcp        0      0 127.0.0.1:18995         0.0.0.0:*               LISTEN      5083/python3\ntcp        0      0 0.0.0.0:8022            0.0.0.0:*               LISTEN      5184/sshd\ntcp        0      0 127.0.0.1:52480         127.0.0.1:18917         TIME_WAIT   -\ntcp        0      0 127.0.0.1:48388         127.0.0.1:18099         TIME_WAIT   -\ntcp        0      0 127.0.0.1:48380         127.0.0.1:18099         TIME_WAIT   -\ntcp        0      0 127.0.0.1:48374         127.0.0.1:18099         TIME_WAIT   -\ntcp        0      0 127.0.0.1:52466         127.0.0.1:18917         TIME_WAIT   -\ntcp        0      0 127.0.0.1:52470         127.0.0.1:18917         TIME_WAIT   -\ntcp        0      0 127.0.0.1:48378         127.0.0.1:18099         TIME_WAIT   -\ntcp        0      0 127.0.0.1:18099         127.0.0.1:48378         TIME_WAIT   -\ntcp        0      0 127.0.0.1:48384         127.0.0.1:18099         TIME_WAIT   -\ntcp6       0      0 :::18916                :::*                    LISTEN      22840/com.lx04.capsule\ntcp6       0      0 :::18917                :::*                    LISTEN      22840/com.lx04.capsule\ntcp6       0      0 :::19951                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 :::5555                 :::*                    LISTEN      5039/adbd\ntcp6       0      0 :::19956                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 :::19998                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 :::18911                :::*                    LISTEN      22840/com.lx04.capsule\ntcp6       0      0 :::19999                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 ::ffff:192.168.43:51892 ::ffff:42.62.116.7:2000 ESTABLISHED 20326/com.iflytek.vflynote:xpush\n[LX-TCP]\n00000000000000000000000000000000:15B3\n00000000000000000000000000000000:49DF\n00000000000000000000000000000000:49E4\n00000000000000000000000000000000:49E5\n00000000000000000000000000000000:4DEF\n00000000000000000000000000000000:4DF4\n00000000000000000000000000000000:4E1E\n00000000000000000000000000000000:4E1F\n00000000:1F56\n00000000:4A2E\n0100007F:13AD\n0100007F:46B3\n0100007F:4A33\n[LX-PS]\nu0_a44        1049   349 1247200  66068 SyS_epoll_wait b174b268 S com.termux\nroot          5039     1   27692   1448 poll_schedule_timeout 8bb3c S adbd\nroot          5083     1   22132   6360 hrtimer_nanosleep a70cd068 S python3\nroot          5094     1   12108   4104 hrtimer_nanosleep aba52068 S python3\nroot          5107  5094   64568  10036 hrtimer_nanosleep ae5cb068 S python3\nroot          5184     1    8732   1164 poll_schedule_timeout accef440 S sshd\nroot          5432  5403   22016  13192 poll_schedule_timeout b3c1d440 S python3\n[LX-RUNAS]\nrun-as: package not debuggable: com.lx04.capsule\n[LX-APK]\npackage:/data/app/com.lx04.capsule-zUDX47xF54x3OT8uPWJaOQ==/base.apk\n    versionCode=17 minSdk=26 targetSdk=27\n    versionName=1.7-alpha\n[LX-CURL]\n/system/bin/ss\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T21:43:09Z",
+    "elapsed_ms": 3942,
+    "via": "relay",
+    "attempt_id": "d040e64e2882",
+    "fence_seen": 30423,
+    "cmd_sha256": "ec7eed6e394f966a",
+    "cmd_len": 806,
+    "cmd_head": "echo [AUDIT-LX04]; date -u +%FT%TZ; A=\"adb -s 192.168.43.103"
+  }
+}
