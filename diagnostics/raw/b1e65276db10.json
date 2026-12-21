@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:10:21Z",
+  "schema_version": "2",
+  "cmd_id": "b1e65276db10",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b1e65276db10",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:10:17\n[KEYWORDS]\nd òu b āo d òu b āo @豆包豆包\nd òu b āo d òu b āo @豆包豆包\nn ǐ h ǎo d òu b āo @你好豆包\n[KWS_MODEL]\ntotal 136\ndrwx------.   2 u0_a264 u0_a264   4096 Dec 21 09:22 .\ndrwx------. 129 u0_a264 u0_a264 110592 Dec 22 04:09 ..\nlrwxrwxrwx.   1 u0_a264 u0_a264    140 Dec 21 09:22 decoder.onnx -> /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/decoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx\nlrwxrwxrwx.   1 u0_a264 u0_a264    140 Dec 21 09:22 encoder.onnx -> /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx\nlrwxrwxrwx.   1 u0_a264 u0_a264    139 Dec 21 09:22 joiner.onnx -> /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/joiner-epoch-99-avg-1-chunk-16-left-64.int8.onnx\n-rw-------.   1 u0_a264 u0_a264    113 Dec 21 16:48 keywords.txt\nlrwxrwxrwx.   1 u0_a264 u0_a264    101 Dec 21 09:22 tokens.txt -> /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/tokens.txt\n[RULES]\n[SELFTEST] 33/33\n{\"rules_cfg_hash\": \"987706729aaa\", \"selftest\": [33, 33], \"receipt_max\": 10, \"components\": [\"receipt_publisher.py\", \"mic_upstream_bridge.py\", \"kws_server.py\", \"start-gateways.sh\"], \"mode\": \"shadow_only_no_constant_process\"}\n[CLASSIFY_DEMO]\n[\"license\", {\"retry\": false, \"action\": \"reactivation_flow\", \"example_codes\": [\"11207\", \"11208\", \"11209\", \"11210\", \"18005\", \"18008\"]}]\n[\"ratelimit\", {\"retry\": true, \"max\": 3, \"action\": \"exponential_backoff_jitter\", \"example_codes\": [\"429\", \"11200-qps\"]}]\n[SPOOL]\n[GATEWAY]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"ti\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:10:18Z",
+    "elapsed_ms": 480,
+    "via": "relay",
+    "attempt_id": "b1e65276db10",
+    "fence_seen": 30018,
+    "cmd_sha256": "c48664aed90bd5e6",
+    "cmd_len": 545,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [KEYWORDS]; cat $HOME/kws-mod"
+  }
+}
