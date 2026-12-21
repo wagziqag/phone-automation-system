@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T05:19:40Z",
+  "schema_version": "2",
+  "cmd_id": "2417d53e0cfa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "2417d53e0cfa",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==HAS_VIARPC False\n==HAS_AWAIT True\n==HAS_EVENT False\n==HAS_EARLY False\n==BAK True\n==SCRIPT True\n==AM_LOOP ['50:public synchronized boolean isRunning() {', '51:return state.isRunning();', '55:if (state.isRunning()) {', '59:state.setRunning(true);', '77:if (!state.isRunning()) {', '87:if (!state.isRunning() || !state.isPaused()) {', '101:state.setRunning(false);', '119:while (!stopFlag && state.isRunning()) {', '245:while (!runWindow.isEmpty() && now - runWindow.get(0).longValue() > 3600_000L) {']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T05:19:31Z",
+    "elapsed_ms": 61,
+    "via": "relay",
+    "attempt_id": "2417d53e0cfa",
+    "fence_seen": 26654,
+    "cmd_sha256": "678c64db830c199f",
+    "cmd_len": 726,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
