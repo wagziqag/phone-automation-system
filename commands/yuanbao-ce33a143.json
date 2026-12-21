@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo BEGIN; uname -a; (command -v node && node -v) 2>&1 | head -3; ls ~ ; adb devices; ls ~/phone-automation-system 2>&1 | head; echo END",
+  "cmd": "echo BEGIN; uname -a; (command -v node && node -v) 2>&1 | head -3; ls ~ ; adb devices; ls ~/phone-automation-system 2>&1 | head; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:49:06Z",
+  "request_id": "ce33a143-0434-44e0-9017-5eb318c0affd"
+}
