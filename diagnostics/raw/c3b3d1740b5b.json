@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:18:52Z",
+  "schema_version": "2",
+  "cmd_id": "c3b3d1740b5b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "c3b3d1740b5b",
+    "method": "auto",
+    "rc": 1,
+    "stdout": "lines= 200\nQ2 uniq_cand= 111\n[('feature:AntFarm:hireAnimal', 5), ('feature:AntMember:sesameTask', 5), ('feature:AntForest:ecoLifeOpen', 5), ('feature:AntMember:memberSign', 5), ('feature:AntDodo:useProp', 4), ('feature:AntFarm:kitchen', 3), ('feature:AntMember:collectSesameWithOneClick', 3), ('feature:GreenFinance:greenFinancePointFriend', 3)]\nQ1 uniq_reason= 2\n[('无正增益，不采纳合理', 198), ('风控回滚，判定与证据一致', 2)]\nQ3 uniq_triple= 2\n[((0, 0, 0.0), 198), ((-1, -1, 0.0), 2)]\nQ4 files= [('research_state.json', 950), ('autoresearch_state.json', 4532)]\nQ6 mtime= [('research_state.json', 1797815878), ('auto_research_evidence.jsonl', 1797813278), ('autoresearch_state.json', 1792277813)]\n==Q4_METRICS_LAST\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:18:45Z",
+    "elapsed_ms": 507,
+    "via": "relay",
+    "attempt_id": "c3b3d1740b5b",
+    "fence_seen": 25490,
+    "cmd_sha256": "5dcc0fc519f90701",
+    "cmd_len": 1196,
+    "cmd_head": "cd /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-"
+  }
+}
