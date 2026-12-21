@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:48:54Z",
+  "schema_version": "2",
+  "cmd_id": "aa85fd1a6deb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aa85fd1a6deb",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[MI9_SCRIPTS]\n-rw-------. 1 u0_a264 u0_a264 10142 Dec 21 14:02 receipt_bridge.py\n-rw-------. 1 u0_a264 u0_a264  8711 Dec 21 13:58 receipt_publisher.py\n[MI9_KWS_ANY]\n/data/data/com.termux/files/home/kws.log\n/data/data/com.termux/files/home/kws_server.py\n/data/data/com.termux/files/home/models.json\n\n/data/data/com.termux/files/home/kws-model:\ndecoder.onnx\nencoder.onnx\njoiner.onnx\nkeywords.txt\ntokens.txt\n\n/data/data/com.termux/files/home/models:\nQwen3-0.6B-Q4_K_M.gguf\nQwen3-1.7B-Q4_K_M.gguf\ndl.log\n[DEPS]\nsherpa True onnx True paho True\n[PORTS]\n18912=000\n18913=000\n1883=000\n8083=000\n18901=000\n18902=000\n[BUS]\n[LX04_DEV]\n[PCM_LATEST]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_239987.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_239988.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_239985.pcm\n{\"ts\":1797839328,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:48:51Z",
+    "elapsed_ms": 1258,
+    "via": "relay",
+    "attempt_id": "aa85fd1a6deb",
+    "fence_seen": 27435,
+    "cmd_sha256": "0622ac24ca26c1c5",
+    "cmd_len": 1050,
+    "cmd_head": "echo [MI9_SCRIPTS]; ls -l ~/phone-automation-system/scripts/"
+  }
+}
