@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; B=\"autoresearch/\"; print(\"==SEENOF_DEF\"); print(os.popen(\"grep -rn seenOf --include=*.java autoresearch/ hook/ 2>/dev/null | head -c 700\").read()); W=open(B+\"RpcRailWire.java\").read().splitlines(); print(\"==WIRE_BODY\"); print(\"\\n\".join(W[54:112])[:1200]); A=open(\"hook/rpc/RpcObserveAdapter.java\").read().splitlines(); print(\"==ADAPTER_CALL\"); print(\"\\n\".join(A[105:132])[:800]); print(\"==STATE\"); print(os.listdir(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"))' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; B=\"autoresearch/\"; print(\"==SEENOF_DEF\"); print(os.popen(\"grep -rn seenOf --include=*.java autoresearch/ hook/ 2>/dev/null | head -c 700\").read()); W=open(B+\"RpcRailWire.java\").read().splitlines(); print(\"==WIRE_BODY\"); print(\"\\n\".join(W[54:112])[:1200]); A=open(\"hook/rpc/RpcObserveAdapter.java\").read().splitlines(); print(\"==ADAPTER_CALL\"); print(\"\\n\".join(A[105:132])[:800]); print(\"==STATE\"); print(os.listdir(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"))' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:31:42Z",
+  "request_id": "4f0b7bc9-954a-4993-950a-6a2667fd24aa"
+}
