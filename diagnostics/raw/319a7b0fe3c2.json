@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:20:23Z",
+  "schema_version": "2",
+  "cmd_id": "319a7b0fe3c2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "319a7b0fe3c2",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[GATE_INSTALL]\nZIP 10764 ENTRIES 16\nelist hits fennec\n  ok  launcher excluded from auth page\n  ok  redline absent: force-stop com.xiaomi.micolauncher\n  ok  redline absent: pkill\n  ok  redline absent: dumpsys window windows\n  ok  redline absent: uiautomator dump\n  ok  redline absent: tinymix\n  ok  redline absent: media.audio_flinger\n  ok  redline absent: mic_mute\n  ok  redline absent: audio_flinger\nSELFTEST 24/24\n[END]\n",
+    "stderr": "lx04_overlay_gate/: 10 files pushed, 0 skipped. 0.1 MB/s (18013 bytes in 0.132s)\ngate_ctl.sh[219]: awk: not found\n",
+    "timestamp": "2026-12-21T03:20:18Z",
+    "elapsed_ms": 3404,
+    "via": "relay",
+    "attempt_id": "319a7b0fe3c2",
+    "fence_seen": 26073,
+    "cmd_sha256": "f0c7d7aad1e8e226",
+    "cmd_len": 761,
+    "cmd_head": "echo [GATE_INSTALL]; timeout 10 curl -s 'https://api.github."
+  }
+}
