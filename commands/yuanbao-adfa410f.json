@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "export LC_ALL=C; echo [CLIENTS]; timeout 9 mosquitto_sub -h 127.0.0.1 -t \"\\$SYS/broker/clients/#\" -v -W 3 2>&1 | head -n 20; echo [SKILLS]; ls $HOME/capsule/skills/ 2>&1 | head -n 20; echo [GWFILES]; ls $HOME/phone-automation-system/scripts/omni_fallback_gateway.py $HOME/phone-automation-system/fallback_config.json 2>&1 | head -n 5; echo [PROCS]; ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|kws_server\" | grep -v grep | head -n 10; echo [END]",
+  "cmd": "export LC_ALL=C; echo [CLIENTS]; timeout 9 mosquitto_sub -h 127.0.0.1 -t \"\\$SYS/broker/clients/#\" -v -W 3 2>&1 | head -n 20; echo [SKILLS]; ls $HOME/capsule/skills/ 2>&1 | head -n 20; echo [GWFILES]; ls $HOME/phone-automation-system/scripts/omni_fallback_gateway.py $HOME/phone-automation-system/fallback_config.json 2>&1 | head -n 5; echo [PROCS]; ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|kws_server\" | grep -v grep | head -n 10; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:21:18Z",
+  "request_id": "adfa410f-9350-493d-8cad-d251bee0432e"
+}
