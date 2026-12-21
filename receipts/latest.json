@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "407873a3898e",
+  "id": "ea5d95584369",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "==MAP_EXISTS False\n==MAP\nNONE\n==NODE_SEEN\n11: * status: PROBING(待核对) / FEATURE(已核对,可进批准链) / CANDIDATE(观察seen>=阈值)\n21:    public final AtomicInteger seen = new AtomicInteger(0);\n63:        n.seen.set(o.optInt(\"seen\", 0));\n78:            o.put(\"seen\", seen.get());\n\nEND\n",
-  "output_b64": "PT1NQVBfRVhJU1RTIEZhbHNlCj09TUFQCk5PTkUKPT1OT0RFX1NFRU4KMTE6ICogc3RhdHVzOiBQUk9CSU5HKOW+heaguOWvuSkgLyBGRUFUVVJFKOW3suaguOWvuSzlj6/ov5vmibnlh4bpk74pIC8gQ0FORElEQVRFKOinguWvn3NlZW4+PemYiOWAvCkKMjE6ICAgIHB1YmxpYyBmaW5hbCBBdG9taWNJbnRlZ2VyIHNlZW4gPSBuZXcgQXRvbWljSW50ZWdlcigwKTsKNjM6ICAgICAgICBuLnNlZW4uc2V0KG8ub3B0SW50KCJzZWVuIiwgMCkpOwo3ODogICAgICAgICAgICBvLnB1dCgic2VlbiIsIHNlZW4uZ2V0KCkpOwoKRU5ECg==",
+  "output": "==NODE_COUNT 350\n==PREFIX {'rpc_observe': 155, 'rpc_probe': 62, 'feature': 133}\n==SAMPLE [('rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask', 30), ('rpc_observe:alipay.iblib.channel.data', 106), ('rpc_probe:com.alipay.sportsprod.antsports.rpc.request.StepCounterCptRequestPB:fillTagValue', 0)]\n==MAP_SEARCH\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/explore/feature_mapping.json\n/data/data/com.termux/files/home/Sesame-AG/app/build/intermediates/assets/debug/mergeDebugAssets/explore/feature_mapping.json\n\nEND\n",
+  "output_b64": "PT1OT0RFX0NPVU5UIDM1MAo9PVBSRUZJWCB7J3JwY19vYnNlcnZlJzogMTU1LCAncnBjX3Byb2JlJzogNjIsICdmZWF0dXJlJzogMTMzfQo9PVNBTVBMRSBbKCdycGNfb2JzZXJ2ZTpjb20uYWxpcGF5LnNwb3J0c2hlYWx0aC5iaXoucnBjLlNwb3J0c0hlYWx0aENvaW5UYXNrUnBjLnNpZ25JbkNvaW5UYXNrJywgMzApLCAoJ3JwY19vYnNlcnZlOmFsaXBheS5pYmxpYi5jaGFubmVsLmRhdGEnLCAxMDYpLCAoJ3JwY19wcm9iZTpjb20uYWxpcGF5LnNwb3J0c3Byb2QuYW50c3BvcnRzLnJwYy5yZXF1ZXN0LlN0ZXBDb3VudGVyQ3B0UmVxdWVzdFBCOmZpbGxUYWdWYWx1ZScsIDApXQo9PU1BUF9TRUFSQ0gKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvU2VzYW1lLUFHL2FwcC9zcmMvbWFpbi9hc3NldHMvZXhwbG9yZS9mZWF0dXJlX21hcHBpbmcuanNvbgovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYXBwL2J1aWxkL2ludGVybWVkaWF0ZXMvYXNzZXRzL2RlYnVnL21lcmdlRGVidWdBc3NldHMvZXhwbG9yZS9mZWF0dXJlX21hcHBpbmcuanNvbgoKRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-21T02:24:40Z",
+  "received_at": "2026-12-21T02:27:36Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
