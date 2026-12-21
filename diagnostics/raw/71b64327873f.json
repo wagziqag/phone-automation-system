@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:55:35Z",
+  "schema_version": "2",
+  "cmd_id": "71b64327873f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "71b64327873f",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[1]BEFORE\ncom.termux/com.termux.x11.utils.KeyInterceptor:com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[2]PUT\nPUT_DONE\n[3]AFTER\ncom.termux/com.termux.x11.utils.KeyInterceptor\n[4]OVL_COUNT\n0\n[5]WIN\n      Window #3: WindowStateAnimator{c2bb93 com.lx04.capsule/com.lx04.capsule.FaceActivity}\n      Window #4: WindowStateAnimator{ec2d7d0 com.xiaomi.micolauncher/com.xiaomi.micolauncher.module.skill.ui.SkillPatchWallActivity}\n      Window #5: WindowStateAnimator{19773c9 com.gkid.gkidshow/l.l}\n--\n    mPackageName=com.lx04.capsule\n  Session Session{c456b37 13923:u0a10041}:\n    mNumWindow=2 mCanAddInt[6]TOP\n    mResumedActivity: ActivityRecord{4cc7849 u0 org.mozilla.fennec_fdroid/.App t5764}\n[7]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:55:26Z",
+    "elapsed_ms": 1094,
+    "via": "relay",
+    "attempt_id": "71b64327873f",
+    "fence_seen": 25683,
+    "cmd_sha256": "6dd36a608a759ea6",
+    "cmd_len": 1022,
+    "cmd_head": "D=192.168.43.103:5555; NEW=com.termux/com.termux.x11.utils.K"
+  }
+}
