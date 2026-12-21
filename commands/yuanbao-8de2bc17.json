@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; adb -s 192.168.43.103:5555 pull '$F'/pcm/seg_239918.pcm ./seg3.pcm >/dev/null 2>&1; adb -s 192.168.43.103:5555 pull '$F'/pcm/hb.json ./hbj.json >/dev/null 2>&1; echo [HBJ]; cat ./hbj.json 2>/dev/null | head -c 300; echo; python3 - <<'PYEOF'\nimport struct,math\nb=open('./seg3.pcm','rb').read()\nif b[:4]==b'RIFF': b=b[44:]\nn=len(b)//2; s=struct.unpack('<%dh'%n,b[:n*2]) if n else ()\nprint('[SEG] bytes',len(b),'samples',n,'peak',max(map(abs,s)) if s else 0,'rms',round(math.sqrt(sum(x*x for x in s)/max(1,n)),1))\nfor ch in (1,3):\n    print('[AS_CH%d]'%ch)\n    for c in range(ch):\n        v=s[c::ch]\n        print('  ch%d'%c,'n',len(v),'peak',max(map(abs,v)) if v else 0,'rms',round(math.sqrt(sum(x*x for x in v)/max(1,len(v))),1))\n# 前 10 帧样本，看是否恒零/规律\nprint('[HEAD32]',list(s[:32]))\nPYEOF\necho [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; adb -s 192.168.43.103:5555 pull '$F'/pcm/seg_239918.pcm ./seg3.pcm >/dev/null 2>&1; adb -s 192.168.43.103:5555 pull '$F'/pcm/hb.json ./hbj.json >/dev/null 2>&1; echo [HBJ]; cat ./hbj.json 2>/dev/null | head -c 300; echo; python3 - <<'PYEOF'\nimport struct,math\nb=open('./seg3.pcm','rb').read()\nif b[:4]==b'RIFF': b=b[44:]\nn=len(b)//2; s=struct.unpack('<%dh'%n,b[:n*2]) if n else ()\nprint('[SEG] bytes',len(b),'samples',n,'peak',max(map(abs,s)) if s else 0,'rms',round(math.sqrt(sum(x*x for x in s)/max(1,n)),1))\nfor ch in (1,3):\n    print('[AS_CH%d]'%ch)\n    for c in range(ch):\n        v=s[c::ch]\n        print('  ch%d'%c,'n',len(v),'peak',max(map(abs,v)) if v else 0,'rms',round(math.sqrt(sum(x*x for x in v)/max(1,len(v))),1))\n# 前 10 帧样本，看是否恒零/规律\nprint('[HEAD32]',list(s[:32]))\nPYEOF\necho [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:22:22Z",
+  "request_id": "8de2bc17-b9f2-4cdf-a0c9-0f4787d1cdce"
+}
