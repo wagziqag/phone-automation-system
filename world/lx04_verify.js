@@ -12,5 +12,5 @@ cases.forEach(function(c){ if(WC.reset)WC.reset(); var r=WB.say(c[0]); var st=WC
   if(!c[1]){ if(!(r.world_unchanged===true && (!r.changes||!r.changes.length))) good=false; } else if(st[c[1]]!==c[2]) good=false;
   if(good){pass++;console.log('PASS | '+c[0]+' | '+show(r));}else{fail++;console.log('FAIL | want '+JSON.stringify(c)+' | '+show(r));} });
 if(WC.reset)WC.reset();
-['下雨了','去公园','停电','开灯'].forEach(function(t){var r=WB.say(t);var s=WC.getState();console.log('SEQ | '+t+' | '+show(r)+' | state='+JSON.stringify({w:s.weather,p:s.place,pw:s.power,h:s.hour)});});
+['下雨了','去公园','停电','开灯'].forEach(function(t){var r=WB.say(t);var s=WC.getState();console.log('SEQ | '+t+' | '+show(r)+' | state='+JSON.stringify({w:s.weather,p:s.place,pw:s.power,h:s.hour}));});
 console.log('RESULT pass='+pass+' fail='+fail); process.exit(fail>0?1:0);
