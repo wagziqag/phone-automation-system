@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 35 adb -s 192.168.43.103:5555 shell 'echo [L2_FD]; for p in /proc/[0-9]*/fd/*; do t=$(readlink \"$p\" 2>/dev/null); case \"$t\" in /dev/snd/*) echo \"$p -> $t\";; esac; done | head -25; echo [L3_AF]; timeout 6 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"input|record|output|track|busy|standby\" | head -30; echo [L3_AUDIO]; timeout 6 dumpsys audio </dev/null 2>/dev/null | grep -Ei \"focus|mute|device\" | head -25; echo [L4_OPS]; timeout 6 cmd appops query-op 27 </dev/null 2>/dev/null | head -20; echo [L4_LOG]; timeout 6 logcat -d -t 300 </dev/null 2>/dev/null | grep -Ei \"audioflinger|audio_hw|busy|EACCES|EPERM\" | tail -20; echo [END]' 2>&1 | head -c 3600",
+  "cmd": "timeout 35 adb -s 192.168.43.103:5555 shell 'echo [L2_FD]; for p in /proc/[0-9]*/fd/*; do t=$(readlink \"$p\" 2>/dev/null); case \"$t\" in /dev/snd/*) echo \"$p -> $t\";; esac; done | head -25; echo [L3_AF]; timeout 6 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"input|record|output|track|busy|standby\" | head -30; echo [L3_AUDIO]; timeout 6 dumpsys audio </dev/null 2>/dev/null | grep -Ei \"focus|mute|device\" | head -25; echo [L4_OPS]; timeout 6 cmd appops query-op 27 </dev/null 2>/dev/null | head -20; echo [L4_LOG]; timeout 6 logcat -d -t 300 </dev/null 2>/dev/null | grep -Ei \"audioflinger|audio_hw|busy|EACCES|EPERM\" | tail -20; echo [END]' 2>&1 | head -c 3600",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T06:46:23Z",
+  "request_id": "b9d159ec-45b6-4e18-b703-db3bfd2c4a6f"
+}
