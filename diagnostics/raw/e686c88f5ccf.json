@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:20:47Z",
+  "schema_version": "2",
+  "cmd_id": "e686c88f5ccf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e686c88f5ccf",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[AF_FULL]\nInput thread 0xae4834c0, name AudioIn_BE6, tid 2150, type 3 (RECORD):\n  I/O handle: 3046\n  Standby: no\n  Sample rate: 16000 Hz\n  HAL frame count: 213\n  HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)\n  HAL buffer size: 1280 bytes\n  Channel count: 3\n  Channel mask: 0x0001000c (left, right)\n  Processing format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)\n  Processing frame size: 6 bytes\n  Pending config events: none\n  Output device: 0x2 (AUDIO_DEVICE_OUT_SPEAKER)\n  Input device: 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC)\n  Audio source: 6 (voice recognition)\n  AudioStreamIn: 0xaf51f960 flags 0 (AUDIO_INPUT_FLAG_NONE)\n  Hal stream dump:\n  Fast capture thread: no\n  Fast track available: no\n  FastCapture not initialized\n  1 Tracks of which 1 are active\n    Active Client Session S  Flags   Format Chn mask  SRate   Server FrmCnt\n       yes    374       9 A  0x000 00000001 0001000C  16000 00ABE976    639\n  0 Effect Chains\n  Local log:\n   12-21 15:08:57.442 AT::add       (0xaf5308c0)     no    374       9 r1 0x000 00000001 0001000C  16000 00000000    639\n   12-21 15:08:57.444 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC) new device 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC)\n\nUSB audio module:\n  No output streams.\n\n  No input streams.\n[AF_CLIENT]\n  Channel count: 2\n  Channel mask: 0x00000003 (front-left, front-right)\n  Processing frame size: 4 bytes\n  Audio source: 0 (default)\n  Channel count: 2\n  Channel mask: 0x00000003 (front-left, front-right)\n  Processing frame size: 8 bytes\n  Audio source: 0 (default)\n      0    yes  217       0    48    full  1280  163895296\nInput thread 0xae4834c0, name AudioIn_BE6, tid 2150, type 3 (RECORD):\n  Standby: no\n  Channel count: 3\n  Channel mask: 0x0001000c (left, right)\n  Processing frame size: 6 bytes\n  Audio source: 6 (voice recognition)\n  1 Tracks of which 1 are active\n       yes    374       9 A  0x000 00000001 0001000C  16000 00ABF79B    639\n[VOICE_LOG]\n12-21 15:14:18 [voice] probe rms=2 pk=14\n12-21 15:14:49 [voice] probe rms=2 pk=11\n12-21 15:15:19 [voice] probe rms=4 pk=17\n12-21 15:15:52 [voice] start VOICE_COMMUNICATION 16k hook=on\n12-21 15:15:52 [voice] recording\n12-21 15:16:24 [voice] probe rms=4 pk=19\n12-21 15:16:46 [voice] start VOICE_COMMUNICATION 16k hook=on\n12-21 15:16:46 [voice] recording\n12-21 15:17:02 [voice] start VOICE_COMMUNICATION 16k hook=on\n12-21 15:17:02 [voice] recording\n12-21 15:17:31 [voice] start VOICE_COMMUNICATION 16k hook=on\n12-21 15:17:31 [voice] recording\n12-21 15:18:03 [voice] probe rms=2 pk=10\n12-21 15:18:33 [voice] probe rms=1 pk=10\n12-21 15:19:04 [voice] probe rms=3 pk=16\n12-21 15:19:34 [voice] probe rms=3 pk=18\n12-21 15:20:04 [voice] probe rms=1 pk=7\n12-21 15:20:35 [voice] probe rms=2 pk=13\n[VOICE_FILES]\ndrwxrwx--x 2 u0_a56 sdcard_rw   4096 2026-12-21 15:20 pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  80044 2026-12-19 15:32 pr_mic_0.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  80044 2026-12-19 15:33 pr_mic_1.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  96044 2026-12-19 15:30 probe_mic.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  80044 2026-12-19 15:43 pv_mic_control.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  80044 2026-12-18 09:26 q_mic.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  80044 2026-12-18 09:24 t_mic.wav\n-rw-rw---- 1 u0_a56 sdcard_rw     20 2026-12-21 15:20 voice.beat\n[PROP]\n[dalvik.vm.mtk-stack-trace-file]: [/data/anr/mtk_traces.txt]\n[debug.mtklog.netlog.Running]: [0]\n[init.svc.audio-hal-2-0]: [running]\n[init.svc.audioserver]: [running]\n[mi.mico_cust]: [CUST_RETAIL]\n[mi.mico_cust_id]: []\n[mtk.vdec.waitkeyframeforplay]: [1]\n[persist.mtk.connsys.poweron.ctl]: [0]\n[persist.mtk.wcn.combo.chipid]: [0x",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:20:43Z",
+    "elapsed_ms": 877,
+    "via": "relay",
+    "attempt_id": "e686c88f5ccf",
+    "fence_seen": 27268,
+    "cmd_sha256": "b32f5a47e9b775df",
+    "cmd_len": 689,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data"
+  }
+}
