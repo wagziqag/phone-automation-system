@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:09:02Z",
+  "schema_version": "2",
+  "cmd_id": "7d3c6ce41dd4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7d3c6ce41dd4",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[POST_V19]\n2026-12-21T23:08:55Z\n[VER]\n    versionCode=19 minSdk=26 targetSdk=27\n[HB]\n/storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/hb.json\n\n[SEG]\n[EV]\n12-22 07:08:52 [EV] ev=seg rss_before=60 rss_after=205 switch_result=ok reason=seq=243788_n=16000_rms=6_peak=30 cfg_hash=745d30a6 avail=285\n12-22 07:08:53 [EV] ev=seg rss_before=60 rss_after=206 switch_result=ok reason=seq=243789_n=16000_rms=4_peak=28 cfg_hash=745d30a6 avail=285\n12-22 07:08:53 [EV] ev=seg rss_before=60 rss_after=206 switch_result=ok reason=seq=243790_n=16000_rms=5_peak=30 cfg_hash=745d30a6 avail=284\n12-22 07:08:54 [EV] ev=seg rss_before=60 rss_after=206 switch_result=ok reason=seq=243791_n=16000_rms=4_peak=30 cfg_hash=745d30a6 avail=284\n12-22 07:08:54 [EV] ev=seg rss_before=60 rss_after=206 switch_result=ok reason=seq=243792_n=16000_rms=4_peak=34 cfg_hash=745d30a6 avail=283\n12-22 07:08:55 [EV] ev=seg rss_before=60 rss_after=207 switch_result=ok reason=seq=243793_n=16000_rms=5_peak=34 cfg_hash=745d30a6 avail=282\n12-22 07:08:55 [EV] ev=seg rss_before=60 rss_after=208 switch_result=ok reason=seq=243794_n=16000_rms=4_peak=24 cfg_hash=745d30a6 avail=282\n12-22 07:08:56 [EV] ev=seg rss_before=60 rss_after=209 switch_result=ok reason=seq=243795_n=16000_rms=5_peak=29 cfg_hash=745d30a6 avail=281\n[MI9]\n18914=200\n19050=200\n18901=200\n[CTL]\n/health=200\n/desk=200\n/dev=200\n[BOOT]\n2026-12-21 16:13:56.495986485 +0800\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T23:08:58Z",
+    "elapsed_ms": 2615,
+    "via": "relay",
+    "attempt_id": "7d3c6ce41dd4",
+    "fence_seen": 30826,
+    "cmd_sha256": "99410bc9872bca79",
+    "cmd_len": 1219,
+    "cmd_head": "echo [POST_V19]; date -u +%FT%TZ; A=\"adb -s 192.168.43.103:5"
+  }
+}
