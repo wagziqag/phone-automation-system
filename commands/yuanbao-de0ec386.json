@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [AUDIT-MI9]; date -u +%FT%TZ; echo [NETSTAT]; timeout 10 netstat -tlnp 2>/dev/null | head -30; echo [TCP]; timeout 8 sh -c \"cat /proc/net/tcp /proc/net/tcp6\" | awk \"\\$4==\\\"0A\\\"{print \\$2}\" | sort -u; echo [HTTP]; for p in 1883 18912 18913 18914 18917 19050 18901 8083 8000 8080 8022 18765; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [BUILD]; for c in java javac gradle aapt2 apksigner d8 dx kotlinc; do printf \"%s=\" $c; command -v $c || echo NO; done; echo [SDK]; echo HOME=$HOME; ls -d ~/android-sdk ~/capsule ~/cap* ~/android 2>/dev/null | head -10; echo [SRC]; timeout 12 find $HOME -maxdepth 3 \\( -iname \"*.gradle\" -o -iname \"Capsule*.java\" -o -iname \"*.jks\" -o -iname \"AndroidManifest.xml\" \\) 2>/dev/null | head -20; echo [END]",
+  "cmd": "echo [AUDIT-MI9]; date -u +%FT%TZ; echo [NETSTAT]; timeout 10 netstat -tlnp 2>/dev/null | head -30; echo [TCP]; timeout 8 sh -c \"cat /proc/net/tcp /proc/net/tcp6\" | awk \"\\$4==\\\"0A\\\"{print \\$2}\" | sort -u; echo [HTTP]; for p in 1883 18912 18913 18914 18917 19050 18901 8083 8000 8080 8022 18765; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [BUILD]; for c in java javac gradle aapt2 apksigner d8 dx kotlinc; do printf \"%s=\" $c; command -v $c || echo NO; done; echo [SDK]; echo HOME=$HOME; ls -d ~/android-sdk ~/capsule ~/cap* ~/android 2>/dev/null | head -10; echo [SRC]; timeout 12 find $HOME -maxdepth 3 \\( -iname \"*.gradle\" -o -iname \"Capsule*.java\" -o -iname \"*.jks\" -o -iname \"AndroidManifest.xml\" \\) 2>/dev/null | head -20; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:41:38Z",
+  "request_id": "de0ec386-48e0-4930-b4de-3cb86f76aa9b"
+}
