@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:57:56Z",
+  "schema_version": "2",
+  "cmd_id": "e54139956156",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e54139956156",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "BEGIN\nWORLD_DIR=/data/data/com.termux/files/home/phone-automation-system/world\ntotal 44\ndrwx------.  2 u0_a264 u0_a264 4096 Dec 22 04:57 .\ndrwx------. 13 u0_a264 u0_a264 4096 Dec 22 04:56 ..\n-rwx------.  1 u0_a264 u0_a264 1067 Dec 22 04:57 deploy_inject.sh\n-rwx------.  1 u0_a264 u0_a264 1067 Dec 22 04:56 inject_one.sh\n-rw-------.  1 u0_a264 u0_a264 1762 Dec 22 04:56 lx04_verify.js\n-rw-------.  1 u0_a264 u0_a264 8392 Dec 22 04:56 parse_intent.js\n-rw-------.  1 u0_a264 u0_a264  315 Dec 22 04:56 selftest_matrix.txt\n-rw-------.  1 u0_a264 u0_a264 3793 Dec 22 04:56 world_bridge.js\n-rw-------.  1 u0_a264 u0_a264 3904 Dec 22 04:56 world_core.js\n--- engines\nnode: /data/data/com.termux/files/usr/bin/node\nnodejs: none\nqjs: none\nquickjs: none\nd8: none\n--- suite on MI9\nnode:internal/modules/cjs/loader:1607\n  throw err;\n  ^\n\nError: Cannot find module '/data/data/com.termux/files/home/phone-automation-system/parse_intent.js'\nRequire stack:\n- /data/data/com.termux/files/home/phone-automation-system/world/lx04_verify.js\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)\n    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)\n    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)\n    at Module._load (node:internal/modules/cjs/loader:1370:5)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.require (node:internal/modules/cjs/loader:1713:12)\n    at require (node:internal/modules/helpers:318:16)\n    at /data/data/com.termux/files/home/phone-automation-system/world/lx04_verify.js:4:76\n    at Array.forEach (<anonymous>) {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [\n    '/data/data/com.termux/files/home/phone-automation-system/world/lx04_verify.js'\n  ]\n}\n\nNode.js v26.13.1\n--- adb\nList of devices attached\n192.168.43.103:5555\tdevice\n\n--- push to LX04\n/data/data/com.termux/files/home/phone-automation-system/world/parse_intent.js: 1 file pushed, 0 skipped. 18.1 MB/s (8392 bytes in 0.000s)\n/data/data/com.termux/files/home/phone-automation-system/world/world_core.js: 1 file pushed, 0 skipped. 12.3 MB/s (3904 bytes in 0.000s)\n/data/data/com.termux/files/home/phone-automation-system/world/world_bridge.js: 1 file pushed, 0 skipped. 10.6 MB/s (3793 bytes in 0.000s)\n/data/data/com.termux/files/home/phone-automation-system/world/lx04_verify.js: 1 file pushed, 0 skipped. 5.4 MB/s (1762 bytes in 0.000s)\n/data/data/com.termux/files/home/phone-automation-system/world/selftest_matrix.txt: 1 file pushed, 0 skipped. 1.0 MB/s (315 bytes in 0.000s)\n--- lx04 engines\nnode: none\nnodejs: none\nqjs: none\nd8: none\n--- receiver?\nNo activity found\n--- inject 下雨了\n_INJECT_FALLBACK_ deploy_inject.sh inject_one.sh lx04_verify.js parse_intent.js selftest_matrix.txt world_bridge.js world_core.js\n/system/bin/sh: node: not found\nBroadcasting: Intent { flg=0x400000 cmp=com.lx04.capsule/.StageReceiver (has extras) }\nBroadcast completed: result=0\n--- logcat\n--- world_last\n\n--- screen\n-rw-------. 1 u0_a264 u0_a264 32938 Dec 22 04:57 /data/data/com.termux/files/home/lx04_real_1797886637.png\n-rw-------. 1 u0_a264 u0_a264 32938 Dec 22 04:57 /data/data/com.termux/files/home/lx04_real_1797886671.png\nEND\n",
+    "stderr": "find: ‘/data/data/com.termux/files/home/workspace/胶囊舞台_真机落地包’: No such file or directory\n",
+    "timestamp": "2026-12-21T20:57:52Z",
+    "elapsed_ms": 3606,
+    "via": "relay",
+    "attempt_id": "e54139956156",
+    "fence_seen": 30221,
+    "cmd_sha256": "980311eacb9b9bcd",
+    "cmd_len": 3102,
+    "cmd_head": "set -u; echo BEGIN\nH=$HOME; W=$H/phone-automation-system/wor"
+  }
+}
