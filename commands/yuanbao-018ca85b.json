@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 20 adb -s 192.168.43.103:5555 shell 'echo [CAP_INFO]; for d in 1 3 5 6 8 9 10; do f=/proc/asound/card0/pcm${d}c/info; [ -f \"$f\" ] || continue; echo \"-- D${d}c\"; grep -E \"^id:|^stream:|^subdevices_avail:\" \"$f\"; done; echo [AP_CONF_INPUT]; grep -niE \"input|capture|mic|vow|awb|ul1\" /vendor/etc/audio_policy.conf 2>/dev/null | head -30; echo [END]' 2>&1 | head -c 3000",
+  "cmd": "timeout 20 adb -s 192.168.43.103:5555 shell 'echo [CAP_INFO]; for d in 1 3 5 6 8 9 10; do f=/proc/asound/card0/pcm${d}c/info; [ -f \"$f\" ] || continue; echo \"-- D${d}c\"; grep -E \"^id:|^stream:|^subdevices_avail:\" \"$f\"; done; echo [AP_CONF_INPUT]; grep -niE \"input|capture|mic|vow|awb|ul1\" /vendor/etc/audio_policy.conf 2>/dev/null | head -30; echo [END]' 2>&1 | head -c 3000",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T06:52:09Z",
+  "request_id": "018ca85b-1274-4a7b-b841-6b083cb99707"
+}
