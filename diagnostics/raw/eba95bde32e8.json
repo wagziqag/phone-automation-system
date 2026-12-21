@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:44:58Z",
+  "schema_version": "2",
+  "cmd_id": "eba95bde32e8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eba95bde32e8",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[FILES] 3\ng1.pcm ROLLBACK gain1/thr200/floor60 pass 0 quiet 5 ring [13, 12, 13, 9, 9]\n             GRAY gain16/thr30/floor3 pass 5 quiet 0 ring [207, 192, 202, 143, 146]\ng2.pcm ROLLBACK gain1/thr200/floor60 pass 0 quiet 5 ring [11, 8, 10, 12, 13]\n             GRAY gain16/thr30/floor3 pass 5 quiet 0 ring [176, 127, 158, 184, 202]\ng3.pcm ROLLBACK gain1/thr200/floor60 pass 0 quiet 5 ring [11, 12, 10, 11, 11]\n             GRAY gain16/thr30/floor3 pass 5 quiet 0 ring [171, 185, 166, 182, 176]\n[VERDICT] rollback_all_idle True gray_all_active True\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:44:51Z",
+    "elapsed_ms": 125,
+    "via": "relay",
+    "attempt_id": "eba95bde32e8",
+    "fence_seen": 27419,
+    "cmd_sha256": "380842204a860777",
+    "cmd_len": 990,
+    "cmd_head": "python3 -c \"\nimport struct,math,glob,os\ndef load(f):\n b=open"
+  }
+}
