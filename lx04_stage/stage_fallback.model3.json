@@ -1,0 +1,55 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "haru_greeter_t03.moc3",
+    "Textures": [
+      "haru_greeter_t03.1024/texture_00.png",
+      "haru_greeter_t03.1024/texture_01.png"
+    ],
+    "Physics": "haru_greeter_t03.physics3.json",
+    "Pose": "haru_greeter_t03.pose3.json"
+  },
+  "Groups": [
+    { "Target": "Parameter", "Name": "LipSync", "Ids": ["ParamMouthOpenY"] }
+  ],
+  "HitAreas": [
+    { "Id": "HitArea", "Name": "Head" }
+  ],
+  "_capsule_stage": {
+    "schema_version": 3,
+    "stage_id": "stage_fallback",
+    "is_safe_stage": true,
+    "layers": [
+      {
+        "id": "bg", "type": "image", "z": 0, "interactive": false,
+        "src": "textures/bg_bedroom.png", "fit": "cover", "anchor": "bottom",
+        "bg_static": true, "parallax": 0
+      },
+      { "id": "actor", "type": "live2d", "z": 1, "interactive": true, "model": "." }
+    ],
+    "second_window": false,
+    "fps": 15,
+    "max_textures": 1024,
+    "max_layers": 2,
+    "no_hard_memory_limit": true,
+    "memory_policy": {
+      "measure_at_boot": true, "source": "/proc/meminfo:MemAvailable",
+      "degrade_ladder": ["texture_half", "bg_draw_once"],
+      "never_black_actor": true
+    },
+    "degrade": "only_down",
+    "parallax": { "enable": false },
+    "walk": { "enable": false },
+    "voice_guard": {
+      "lip_only": true, "keep_expression": true, "keep_motion": true,
+      "no_self_wake_before_speak": true,
+      "pre_speak_blind_ms": 120, "post_speak_protect_ms": 400
+    },
+    "weather_pair": { "enable": false },
+    "fx_whitelist": ["none"],
+    "note": "保底舞台：只留一层背景、关掉大部分互动，内存吃紧时自动退到这里，绝不黑屏"
+  },
+  "interactions": [
+    { "on": { "source": "voice", "intent": "STAGE_GREET" }, "do": { "motion": "Greet" } }
+  ]
+}
