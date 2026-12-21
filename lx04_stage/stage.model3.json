@@ -40,28 +40,74 @@
   ],
 
   "_capsule_stage": {
-    "schema_version": 2,
+    "schema_version": 3,
     "stage_id": "stage_bedroom",
     "layers": [
       {
-        "id": "bg", "type": "image", "z": 0, "interactive": false,
-        "src": "textures/bg_bedroom.png", "fit": "cover", "anchor": "bottom",
-        "bg_static": true
+        "id": "bg_far", "type": "image", "z": 0, "interactive": false,
+        "src": "textures/bg_night.png", "fit": "cover", "anchor": "bottom",
+        "bg_static": false, "depth": "far", "parallax": 0.25
       },
-      { "id": "actor", "type": "live2d", "z": 1, "interactive": true, "model": "." }
+      {
+        "id": "bg_near", "type": "image", "z": 1, "interactive": false,
+        "src": "textures/bg_bedroom.png", "fit": "cover", "anchor": "bottom",
+        "bg_static": false, "depth": "near", "parallax": 0.75
+      },
+      { "id": "actor", "type": "live2d", "z": 2, "interactive": true, "model": "." }
     ],
     "second_window": false,
     "fps": 30,
     "max_textures": 1024,
     "max_layers": 3,
-    "max_mem_mb": 6,
+    "no_hard_memory_limit": true,
+    "memory_policy": {
+      "measure_at_boot": true,
+      "source": "/proc/meminfo:MemAvailable",
+      "cap_by_device": true,
+      "degrade_ladder": [
+        "disable_fx",
+        "bg_draw_once",
+        "texture_half",
+        "single_bg_layer",
+        "safe_stage"
+      ],
+      "never_black_actor": true,
+      "note": "取消写死 6MB：一张 1024 图约 4MB，双层背景+人物必然超；开机现场测量，能给多少用多少"
+    },
     "degrade": "only_down",
-    "safe_stage": "stage_bedroom",
+    "safe_stage": "stage_fallback",
+    "parallax": {
+      "enable": true, "follow": "actor_x",
+      "far": 0.25, "near": 0.75,
+      "note": "近处背景动得多、远处动得少，人物走动有走进场景的感觉"
+    },
+    "walk": {
+      "enable": true, "on": "stage_tap", "invalid_target": "reject_whole_utterance",
+      "camera_follow": true, "max_step_px": 160
+    },
+    "voice_guard": {
+      "lip_only": true, "keep_expression": true, "keep_motion": true,
+      "no_self_wake_before_speak": true,
+      "pre_speak_blind_ms": 120,
+      "post_speak_protect_ms": 400,
+      "note": "出声前不误把音响自己的声音当唤醒；说完留 0.4 秒保护，避免吞尾音"
+    },
+    "weather_pair": {
+      "enable": true,
+      "note": "下雨/天黑时远近两层背景一起换，不允许只换一层",
+      "pairs": {
+        "WEATHER_RAIN":  { "bg_far": "textures/bg_night.png",   "bg_near": "textures/bg_night.png" },
+        "TIME_NIGHT":    { "bg_far": "textures/bg_night.png",   "bg_near": "textures/bg_night.png" },
+        "TIME_DAY":      { "bg_far": "textures/bg_bedroom.png", "bg_near": "textures/bg_bedroom.png" },
+        "WEATHER_CLEAR": { "bg_far": "textures/bg_bedroom.png", "bg_near": "textures/bg_bedroom.png" }
+      }
+    },
     "motion_alias": {
       "Tap_Head": "motion/haru_g_m14.motion3.json",
       "Tap_Body": "motion/haru_g_m05.motion3.json",
       "Greet": "motion/haru_g_idle.motion3.json",
-      "React_Arrive": "motion/haru_g_m07.motion3.json"
+      "React_Arrive": "motion/haru_g_m07.motion3.json",
+      "Walk": "motion/haru_g_m15.motion3.json"
     },
     "expression_alias": {
       "shy": "f01", "smile": "f00", "surprise": "f04", "calm": "f03"
@@ -88,11 +134,27 @@
     },
     {
       "on": { "source": "scene", "event": "TIME_NIGHT" },
-      "do": { "stage_set": { "layer": "bg", "src": "textures/bg_night.png" } }
+      "do": { "stage_pair": "TIME_NIGHT" }
     },
     {
       "on": { "source": "scene", "event": "TIME_DAY" },
-      "do": { "stage_set": { "layer": "bg", "src": "textures/bg_bedroom.png" } }
+      "do": { "stage_pair": "TIME_DAY" }
+    },
+    {
+      "on": { "source": "voice", "intent": "WEATHER_RAIN" },
+      "do": { "stage_pair": "WEATHER_RAIN" }
+    },
+    {
+      "on": { "source": "voice", "intent": "WEATHER_CLEAR" },
+      "do": { "stage_pair": "WEATHER_CLEAR" }
+    },
+    {
+      "on": { "source": "scene", "event": "POWER_OFF" },
+      "do": { "stage_fx": "none", "deny": ["bg_warm", "light_on"] }
+    },
+    {
+      "on": { "source": "tap", "stage": true },
+      "do": { "walk_to": "tap_x", "camera_follow": true }
     }
   ]
 }
