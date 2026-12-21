@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:18:15Z",
+  "schema_version": "2",
+  "cmd_id": "ad6939f8e346",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ad6939f8e346",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[RERUN]\n[SKIP] omni-gateway already up\n[SPAWN] omni-gw-keep pid=14101 cmd=sh /data/data/com.termux/files/home/omni_gw_keep.sh\n[SKIP] mqtt-broker already up\n[SKIP] deskbus already up\n[SKIP] kws-19050 already up\n[SKIP] mic-upstream-bridge already up\n[SKIP] lx04-asrd already up\n[SKIP] worldgen already up\n[OK]   omni-gateway\n[OK]   omni-gw-keep\n[OK]   mqtt-broker\n[OK]   deskbus\n[OK]   kws-19050\n[OK]   mic-upstream-bridge\n[OK]   lx04-asrd\n[OK]   worldgen\n===== AUTOSTART END fail=0 =====\n\n[GW_MODELS]\n{\"object\":\"list\",\"data\":[{\"id\":\"clef-flash\",\"created\":1794912820,\"object\":\"model\",\"owned_by\":\"Cloudflare\",\"pricing\":{\"currency_unit\":\"USD\",\"completion\":\"0\",\"image\":\"0\",\"prompt\":\"0.00000004\",\"request\":\"0\",\"input_cache_reads\":\"0\",\"input_cache_writes\":\"0\"},\"context_length\":16384,\"max_completion_tokens\":0},{\"id\":\"Qwen3.5-9B\",\"created\":1794995838,\"object\":\"model\",\"owned_by\":\"Qwen\",\"pricing\":{\"currency_unit\":\"USD\",\"completion\":\"0.00000018\",\"image\":\"0\",\"prompt\":\"0.00000012\",\"request\":\"0\",\"input_cache_r\n[GW_HEALTHZ]\n{\"error\":{\"message\":\"no route\"}}\n[001_RECHECK]\nZERO_HIT_DONE\n[MQTT_SYS]\nmosquitto version 2.1.4\n\n[KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 9, \"hits\": 0, \"last_rms\": 115.6, \"vad_rms\": 600}\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:18:09Z",
+    "elapsed_ms": 11158,
+    "via": "relay",
+    "attempt_id": "ad6939f8e346",
+    "fence_seen": 27575,
+    "cmd_sha256": "645a38f8a2f0cb85",
+    "cmd_len": 732,
+    "cmd_head": "cd ~; echo [RERUN]; timeout 60 bash start-gateways.sh 2>&1 |"
+  }
+}
