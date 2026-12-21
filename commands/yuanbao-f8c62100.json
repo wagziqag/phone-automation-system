@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; F=/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html; echo [EXACT_KEYS]; timeout 20 $A shell \"for k in _capsule_stage stage.model3 StageReceiver MemAvailable parallax speakStart speakEnd DEGRADE fallback; do printf \\\"%s=\\\" \\$k; grep -Fc \\\"\\$k\\\" $F 2>/dev/null; done\" </dev/null 2>/dev/null; echo [HIT_LINES]; timeout 20 $A shell \"grep -Fn -m3 -e \\\"_capsule_stage\\\" -e \\\"StageReceiver\\\" -e \\\"MemAvailable\\\" -e \\\"speakStart\\\" -e \\\"speakEnd\\\" $F 2>/dev/null\" </dev/null 2>/dev/null | head -12; echo [DEGRADE_CTX]; timeout 12 $A shell \"sed -n \\\"598,612p\\\" $F 2>/dev/null\" </dev/null 2>/dev/null | head -c 1400; echo; echo [MEM_NOW]; timeout 8 $A shell \"grep -i memavailable /proc/meminfo\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; F=/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html; echo [EXACT_KEYS]; timeout 20 $A shell \"for k in _capsule_stage stage.model3 StageReceiver MemAvailable parallax speakStart speakEnd DEGRADE fallback; do printf \\\"%s=\\\" \\$k; grep -Fc \\\"\\$k\\\" $F 2>/dev/null; done\" </dev/null 2>/dev/null; echo [HIT_LINES]; timeout 20 $A shell \"grep -Fn -m3 -e \\\"_capsule_stage\\\" -e \\\"StageReceiver\\\" -e \\\"MemAvailable\\\" -e \\\"speakStart\\\" -e \\\"speakEnd\\\" $F 2>/dev/null\" </dev/null 2>/dev/null | head -12; echo [DEGRADE_CTX]; timeout 12 $A shell \"sed -n \\\"598,612p\\\" $F 2>/dev/null\" </dev/null 2>/dev/null | head -c 1400; echo; echo [MEM_NOW]; timeout 8 $A shell \"grep -i memavailable /proc/meminfo\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:35:41Z",
+  "request_id": "f8c62100-bbd4-4946-9189-cc99116fdb5d"
+}
