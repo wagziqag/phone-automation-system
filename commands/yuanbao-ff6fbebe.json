@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[A]WINTAIL\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mHasSurface|mViewVisibility\\\" | tail -c +3300 | head -c 2600\" </dev/null 2>&1 | head -c 2700; echo \"[B]FOCUS\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -Ei \\\"mCurrentFocus|mFocusedWindow|mInputMethodTarget|mWallpaperTarget|mTopFullscreen|mSystemDecor|mShowing|mGlobalKey\\\" | head -c 700\" </dev/null 2>&1 | head -c 800; echo \"[C]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[A]WINTAIL\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mHasSurface|mViewVisibility\\\" | tail -c +3300 | head -c 2600\" </dev/null 2>&1 | head -c 2700; echo \"[B]FOCUS\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -Ei \\\"mCurrentFocus|mFocusedWindow|mInputMethodTarget|mWallpaperTarget|mTopFullscreen|mSystemDecor|mShowing|mGlobalKey\\\" | head -c 700\" </dev/null 2>&1 | head -c 800; echo \"[C]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:59:58Z",
+  "request_id": "ff6fbebe-624e-4133-884f-98d6491e8784"
+}
