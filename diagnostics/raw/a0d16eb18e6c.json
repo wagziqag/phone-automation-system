@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:28:07Z",
+  "schema_version": "2",
+  "cmd_id": "a0d16eb18e6c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a0d16eb18e6c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[BEFORE]\n12-21 15:26:51 [voice] probe rms=4 pk=17\n12-21 15:27:22 [voice] probe rms=2 pk=11\n{\"ts\":1797838071,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n[PLAY]\nPLAY_RC=142\n[AFTER_LOG]\n12-21 15:27:22 [voice] probe rms=2 pk=11\n12-21 15:27:52 [voice] probe rms=3 pk=19\n{\"ts\":1797838078,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,3\",\"state\":\"idle\",\"paused\":false}\n[END]\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_239933.pcm\n[SEG_PLAY] bytes 32000 peak 82 rms 15.6\n[HEAD16] [-18, 0, -19, 0, -19, 0, -18, 0, -17, -1, -17, 0, -20, 0, -19, 0]\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:28:04Z",
+    "elapsed_ms": 11540,
+    "via": "relay",
+    "attempt_id": "a0d16eb18e6c",
+    "fence_seen": 27311,
+    "cmd_sha256": "28831b5500380c9a",
+    "cmd_len": 1087,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data"
+  }
+}
