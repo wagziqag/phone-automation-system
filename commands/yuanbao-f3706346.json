@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; L=open(\"autoresearch/ExperimentScorer.java\").read().splitlines(); print(\"==TREAT_ARM\"); print(\"\\n\".join(L[160:215])[:1300]); print(\"==REGISTRY_OBSERVE\"); print(os.popen(\"grep -n -A16 \\\"static void observe\\\" data/state/ExploreRegistry.java | head -c 700\").read())' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; L=open(\"autoresearch/ExperimentScorer.java\").read().splitlines(); print(\"==TREAT_ARM\"); print(\"\\n\".join(L[160:215])[:1300]); print(\"==REGISTRY_OBSERVE\"); print(os.popen(\"grep -n -A16 \\\"static void observe\\\" data/state/ExploreRegistry.java | head -c 700\").read())' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:33:05Z",
+  "request_id": "f3706346-382f-4f9d-926a-b2b26c454b9e"
+}
