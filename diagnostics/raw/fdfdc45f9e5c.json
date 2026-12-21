@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:09:45Z",
+  "schema_version": "2",
+  "cmd_id": "fdfdc45f9e5c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "fdfdc45f9e5c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]SYSSET\nscreen_auto_brightness_adj=0.48339844\nscreen_brightness=102\nscreen_brightness_mode=1\n[B]DISPLAY\n  mSafeMode=false\n  mDefaultDisplayDefaultColorMode=0\n  mSingleDisplayDemoMode=false\n  DisplayDeviceInfo{\"内置屏幕\": uniqueId=\"local:0\", 800 x 480, modeId 1, defaultModeId 1, supportedModes [{id=1, width=800, height=480, fps=57.010002}], colorMode 0, supportedColorModes [0], HdrCapabilities android.view.Display$HdrCapabilities@1d6308, density 240, 240.0 x 240.0 dpi, appVsyncOff -5000000, presDeadline 23540782, touch INTERNAL, rotation 0, type BUILT_IN, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}\n    mActiveModeId=1\n    mActiveColorMode=0\n    mSupportedModes=\n      DisplayModeRecord{mMode={id=1, width=800, height=480, fps=57.010002}}\n    mSupportedColorModes=[0]\n    mRequestedMode=0\n    mRequestedColorMode=0\n    mBaseDisplayIn[C]APPOPSUI\nSYSTEM_ALERT_WINDOW: default; rejectTime=+20m42s302ms ago\n[D]GLOBAL\ndisplay_size_forced=\noverlay_display_devices=null\nwifi_display_auto_channel_selection=0\nwifi_display_chosen_capability=\nwifi_display_display_toast_time=20\nwifi_display_latency_profiling=2\nwifi_display_max_resolution=0\nwifi_display_notification_time=60\nwifi_display_on=1\nwifi_display_portrait_resolution=0\nwifi_display_power_saving_delay=10\nwifi_display_power_saving_option=1\nwifi_display_qe_on=1\nwifi_display_security_option=1\nwifi_display_sqc_info_on=0\nwifi_display_wfd_latency=0,0,0\nwifi_display_wi[E]SFLAYER\nBuild configuration: [sf HAS_CONTEXT_PRIORITY=0 DISABLE_TRIPLE_BUFFERING PRESENT_TIME_OFFSET=0 FORCE_HWC_FOR_RBG_TO_YUV=1 MAX_VIRT_DISPLAY_DIM=0 RUNNING_WITHOUT_SYNC_FRAMEWORK=0 NUM_FRAMEBUFFER_SURFACE_BUFFERS=3] [libui] [libgui]\nWide-Color information:\nhasWideColorDisplay: 0\nforceNativeColorMode: 0\nDisplay 0 color modes:\n    HAL_COLOR_MODE_NATIVE (0)\n    Current color mode: HAL_COLOR_MODE_NATIVE (0)\n+ Layer 0xab9db000 (com.android.systemui.ImageWallpaper#0)\n             this=0xab9dd000 (mConsumerName=com.android.systemui.ImageWallpaper#0, mConnectedApi=2, mConsumerUsageBits=2304, mId=4, mPid=241, producer=[623:com.android.systemui], consumer=[241:/system/bin/surfaceflinger])\n+ LayerDim 0xaacfe000 (animation background stackId=0#0)\n+ LayerDim 0xaba42000 (Background for - SurfaceView - org.[F]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:09:38Z",
+    "elapsed_ms": 1016,
+    "via": "relay",
+    "attempt_id": "fdfdc45f9e5c",
+    "fence_seen": 25768,
+    "cmd_sha256": "9a9e414bd5cbaf60",
+    "cmd_len": 1010,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]SYSSET\"; timeout 16 adb -s $"
+  }
+}
