@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:07:44Z",
+  "schema_version": "2",
+  "cmd_id": "dae73f8dfe25",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dae73f8dfe25",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[LOG_TAIL]\n12-21 15:06:36 menu item ZeroTermux app|com.termux\n12-21 15:06:36 menu item QQ输入法 app|com.tencent.qqpinyin\n12-21 15:06:36 menu item Shizuku app|moe.shizuku.privileged.api\n12-21 15:06:36 menu item 急停 builtin|estop\n12-21 15:06:36 menu item 去遮挡 builtin|shield\n12-21 15:06:36 menu item 背景+ builtin|bgup\n12-21 15:06:36 menu item 背景- builtin|bgdn\n12-21 15:06:36 menu item 舞台 builtin|tour\n12-21 15:06:36 menu item 舞台巡演 builtin|tour\n12-21 15:06:36 menu shown n=15\n12-21 15:06:36 menu open\n12-21 15:06:37 touch down 47,217\n12-21 15:06:37 touch up moved=false dt=38\n12-21 15:06:37 menu show at 84,9 items=15\n12-21 15:06:38 touch down 39,210\n12-21 15:06:38 touch up moved=false dt=74\n12-21 15:06:55 [voice] probe rms=4 pk=17\n12-21 15:07:26 [voice] probe rms=4 pk=16\n[STATE]\n--intent.txt\nkey|tour|2026-12-21 14:52:49\n\n--interact.json\n{\"gravity\":1400,\"restitution\":0.78,\"friction\":2.5,\"deadzone\":500,\"vmax\":3600,\"squashX\":1.15,\"squashY\":0.62,\"squashMs\":300,\"enabled\":true,\"hitTap\":true,\"iconMax\":40}\n--learn.json\n{\"on\":false,\"n\":240,\"byKind\":{\"tap\":240},\"byZone\":{\"body\":121,\"hand\":54,\"head\":65},\"suggest\":[\"手部命中偏高：可考虑手部独立动作\",\"样本充足（240）：可固化当前缩放/位置为默认值\"],\"model\":\"haru/haru_greeter_t03.model3.json\",\"zoom\":1,\"ox\":0,\"oy\":0,\"bg\":\"\",\"bgHide\":fal\n--evo.json\n{\"live\":{\"room\":2.2,\"want\":1.3224999999999998,\"eat\":1.3224999999999998},\"gen\":26,\"hist\":[\"GEN21 eat+\",\"GEN22 room+,eat+\",\"GEN23 room+\",\"GEN24 room+\",\"GEN25 room+\",\"GEN26 room+\"],\"samples\":[{\"s\":\"want\",\"ok\":true},{\"s\":\"street\",\"ok\":true},{\"s\":\"balcony\",\"ok\":true},{\"s\":\"room\",\"ok\":true}],\"at\":17978368\n--l2d.mouth\n\n--l2d.on\n0\n\n--hud.state\nidle\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:07:41Z",
+    "elapsed_ms": 854,
+    "via": "relay",
+    "attempt_id": "dae73f8dfe25",
+    "fence_seen": 27187,
+    "cmd_sha256": "2a033a2f165493c3",
+    "cmd_len": 428,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; P=/sdcard/Android/data"
+  }
+}
