@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; adb connect 192.168.43.103:5555 >/dev/null 2>&1; A=\"adb -s 192.168.43.103:5555\"; echo [PKG]; timeout 12 $A shell \"pm list packages | grep -iE iflytek\\|tts\\|speech\" </dev/null 2>/dev/null | head -20; echo [VER]; timeout 12 $A shell \"dumpsys package com.iflytek.vflynote | grep -E versionName\\|versionCode\\|codePath\\|targetSdk\" </dev/null 2>/dev/null | head -8; echo [TTS_SVC]; timeout 15 $A shell \"dumpsys package com.iflytek.vflynote | grep -iE TTS_SERVICE\\|TextToSpeech\\|tts\" </dev/null 2>/dev/null | head -30; echo [DEFAULT]; timeout 10 $A shell \"settings get secure tts_default_synth\" </dev/null 2>/dev/null; echo [TTS]; timeout 12 $A shell \"dumpsys texttospeech\" </dev/null 2>/dev/null | head -c 800; echo; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; adb connect 192.168.43.103:5555 >/dev/null 2>&1; A=\"adb -s 192.168.43.103:5555\"; echo [PKG]; timeout 12 $A shell \"pm list packages | grep -iE iflytek\\|tts\\|speech\" </dev/null 2>/dev/null | head -20; echo [VER]; timeout 12 $A shell \"dumpsys package com.iflytek.vflynote | grep -E versionName\\|versionCode\\|codePath\\|targetSdk\" </dev/null 2>/dev/null | head -8; echo [TTS_SVC]; timeout 15 $A shell \"dumpsys package com.iflytek.vflynote | grep -iE TTS_SERVICE\\|TextToSpeech\\|tts\" </dev/null 2>/dev/null | head -30; echo [DEFAULT]; timeout 10 $A shell \"settings get secure tts_default_synth\" </dev/null 2>/dev/null; echo [TTS]; timeout 12 $A shell \"dumpsys texttospeech\" </dev/null 2>/dev/null | head -c 800; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T14:04:28Z",
+  "request_id": "198a4611-f156-4cce-a961-6291c3294556"
+}
