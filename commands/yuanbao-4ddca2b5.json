@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/dev/null 2>&1; A='adb -s 192.168.43.103:5555'; echo [RESOLVE]; timeout 12 $A shell 'cmd package resolve-activity --brief -a com.iflytek.vflynote.ability.tts' </dev/null 2>/dev/null | head -6; echo [ABILITY]; timeout 18 $A shell 'dumpsys package com.iflytek.vflynote' </dev/null 2>/dev/null | grep -A10 -i 'TtsAbilityActivity' | head -18; echo [TTSSVC]; timeout 18 $A shell 'dumpsys package com.iflytek.vflynote' </dev/null 2>/dev/null | grep -A10 'com.iflytek.vflynote/.TtsService' | head -16; echo [SPEAKER_CFG]; timeout 15 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);d=z.read('assets/config/speaker.cfg').decode('utf-8','replace');print(d[:1200])\" \"$HOME/vfly.apk\" </dev/null 2>/dev/null | head -30; echo [ASSET_CFG]; timeout 15 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);print(z.read('assets/config/assetsresource.cfg').decode('utf-8','replace')[:900])\" \"$HOME/vfly.apk\" </dev/null 2>/dev/null | head -20; echo [END_ALL]",
+  "cmd": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/dev/null 2>&1; A='adb -s 192.168.43.103:5555'; echo [RESOLVE]; timeout 12 $A shell 'cmd package resolve-activity --brief -a com.iflytek.vflynote.ability.tts' </dev/null 2>/dev/null | head -6; echo [ABILITY]; timeout 18 $A shell 'dumpsys package com.iflytek.vflynote' </dev/null 2>/dev/null | grep -A10 -i 'TtsAbilityActivity' | head -18; echo [TTSSVC]; timeout 18 $A shell 'dumpsys package com.iflytek.vflynote' </dev/null 2>/dev/null | grep -A10 'com.iflytek.vflynote/.TtsService' | head -16; echo [SPEAKER_CFG]; timeout 15 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);d=z.read('assets/config/speaker.cfg').decode('utf-8','replace');print(d[:1200])\" \"$HOME/vfly.apk\" </dev/null 2>/dev/null | head -30; echo [ASSET_CFG]; timeout 15 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);print(z.read('assets/config/assetsresource.cfg').decode('utf-8','replace')[:900])\" \"$HOME/vfly.apk\" </dev/null 2>/dev/null | head -20; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T19:38:14Z",
+  "request_id": "4ddca2b5-6e84-4376-91c3-219cd7c78368"
+}
