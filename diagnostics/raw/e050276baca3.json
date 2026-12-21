@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:05:34Z",
+  "schema_version": "2",
+  "cmd_id": "e050276baca3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e050276baca3",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[AF_IN_FULL]\nInput thread 0xae483bc0, name AudioIn_26, tid 25071, type 3 (RECORD):\n  I/O handle: 38\n  Standby: no\n  Sample rate: 16000 Hz\n  HAL frame count: 213\n  HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)\n  HAL buffer size: 1280 bytes\n  Channel count: 3\n  Channel mask: 0x0001000c (left, right)\n  Processing format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)\n  Processing frame size: 6 bytes\n  Pending config events: none\n  Output device: 0x2 (AUDIO_DEVICE_OUT_SPEAKER)\n  Input device: 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC)\n  Audio source: 6 (voice recognition)\n  AudioStreamIn: 0xaf51f920 flags 0 (AUDIO_INPUT_FLAG_NONE)\n  Hal stream dump:\n  Fast capture thread: no\n  Fast track available: no\n  FastCapture not initialized\n  1 Tracks of which 1 are active\n    Active Client Session S  Flags   Format Chn mask  SRate   Server FrmCnt\n       yes    374       9 A  0x100 00000001 0001000C  16000 0A3689B7    639\n[HB]\n[END]\n[C_PORTS]\n18912=000\n18913=000\n1883=000\n8083=000\n18901=000\n18902=000\n[C_TURN]\n[C_LAST]\n[C_DEPS]\nonnxruntime True sherpa True paho True\n/data/data/com.termux/files/home/capsule/skills/:\ncapsule-voice-loop.md\ndesktop-interact.md\nevolve.md\nlive2d-pseudo3d.md\nmodel-gateway.md\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:05:27Z",
+    "elapsed_ms": 752,
+    "via": "relay",
+    "attempt_id": "e050276baca3",
+    "fence_seen": 27169,
+    "cmd_sha256": "44a7a43e35bccdb2",
+    "cmd_len": 933,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 20 $A 'echo [A"
+  }
+}
