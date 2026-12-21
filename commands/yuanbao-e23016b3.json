@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [RUN]; timeout 70 bash start-gateways.sh 2>&1 | head -c 2600; echo; echo [PORTS]; for p in 1883 18901 18914 19050 19051 18900 18912 18913 8083 4000 8787 8022 19998; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [PROC]; ps -ef 2>/dev/null | grep -iE \"omni_fallback|omni_gw_keep|mosquitto|devbus|kws_server|mic_upstream|asrd.py|worldgen\" | grep -v grep | head -20; echo [GW_HEALTH]; curl -s -m 4 http://127.0.0.1:18901/health </dev/null 2>/dev/null | head -c 600; echo; echo [KWS_HEALTH]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 300; echo; echo [END_ALL]",
+  "cmd": "cd ~; echo [RUN]; timeout 70 bash start-gateways.sh 2>&1 | head -c 2600; echo; echo [PORTS]; for p in 1883 18901 18914 19050 19051 18900 18912 18913 8083 4000 8787 8022 19998; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [PROC]; ps -ef 2>/dev/null | grep -iE \"omni_fallback|omni_gw_keep|mosquitto|devbus|kws_server|mic_upstream|asrd.py|worldgen\" | grep -v grep | head -20; echo [GW_HEALTH]; curl -s -m 4 http://127.0.0.1:18901/health </dev/null 2>/dev/null | head -c 600; echo; echo [KWS_HEALTH]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 300; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:14:42Z",
+  "request_id": "e23016b3-4808-423d-9974-342d5b2370ff"
+}
