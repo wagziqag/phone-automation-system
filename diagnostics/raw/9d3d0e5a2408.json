@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:40:02Z",
+  "schema_version": "2",
+  "cmd_id": "9d3d0e5a2408",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9d3d0e5a2408",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[SELFHEAL]\n12-21 14:49:12 APPLY lv=3 fps=15 visual=0\n12-21 14:53:29 SAMPLE avail=300 lv=3\n12-21 14:53:29 APPLY lv=3 fps=15 visual=0\n12-21 15:04:57 SAMPLE avail=379 lv=3\n12-21 15:04:58 APPLY lv=3 fps=15 visual=0\n12-21 15:09:34 SAMPLE avail=391 lv=3\n12-21 15:09:34 APPLY lv=3 fps=15 visual=0\n12-21 15:12:13 SAMPLE avail=407 lv=3\n12-21 15:12:14 APPLY lv=3 fps=15 visual=0\n12-21 15:14:04 SAMPLE avail=360 lv=3\n12-21 15:14:04 APPLY lv=3 fps=15 visual=0\n12-21 15:15:55 SAMPLE avail=402 lv=3\n12-21 15:15:56 APPLY lv=3 fps=15 visual=0\n12-21 15:16:49 SAMPLE avail=402 lv=3\n12-21 15:16:50 APPLY lv=3 fps=15 visual=0\n12-21 15:17:49 SAMPLE avail=360 lv=3\n12-21 15:17:49 APPLY lv=3 fps=15 visual=0\n12-21 15:22:21 SAMPLE avail=382 lv=3\n12-21 15:22:22 APPLY lv=3 fps=15 visual=0\n12-21 15:23:18 SAMPLE avail=394 lv=3\n12-21 15:23:19 APPLY lv=3 fps=15 visual=0\n12-21 15:25:05 SAMPLE avail=348 lv=3\n12-21 15:25:05 APPLY lv=3 fps=15 visual=0\n12-21 15:25:57 SAMPLE avail=329 lv=3\n12-21 15:25:57 APPLY lv=3 fps=15 visual=0\n12-21 15:31:16 SAMPLE avail=444 lv=3\n12-21 15:31:16 APPLY lv=3 fps=15 visual=0\n12-21 15:33:10 SAMPLE avail=366 lv=3\n12-21 15:33:10 APPLY lv=3 fps=15 visual=0\n12-21 15:36:48 SAMPLE avail=386 lv=3\n12-21 15:36:48 APPLY lv=3 fps=15 visual=0\n12-21 15:37:40 SAMPLE avail=356 lv=3\n12-21 15:37:40 APPLY lv=3 fps=15 visual=0\n12-21 15:38:42 SAMPLE avail=365 lv=3\n12-21 15:38:42 APPLY lv=3 fps=15 visual=0\n[PROBELOG]\n12-20 13:12:14 === probe start ===\n12-20 13:12:16 MIC(1) n=64000 rms=0.5 max=3 zero%=80\n12-20 13:12:18 VOICE_RECOGNITION(6) n=68800 rms=0.5 max=3 zero%=81\n12-20 13:12:21 VOICE_COMMUNICATION(7) n=32000 rms=0.0 max=0 zero%=100\n12-20 13:12:23 CAMCORDER(5) n=64000 rms=0.5 max=3 zero%=80\n12-20 13:12:26 DEFAULT(0) n=64000 rms=0.5 max=3 zero%=80\n12-20 13:12:26 === probe done ===\n12-20 13:13:19 === probe start ===\n12-20 13:13:21 MIC(1) n=64000 rms=0.5 max=3 zero%=80\n12-20 13:13:24 VOICE_RECOGNITION(6) n=65600 rms=0.5 max=3 zero%=80\n12-20 13:13:26 VOICE_COMMUNICATION(7) n=32000 rms=0.0 max=0 zero%=100\n12-20 13:13:29 CAMCORDER(5) n=65600 rms=0.5 max=3 zero%=80\n12-20 13:13:31 DEFAULT(0) n=64000 rms=0.5 max=3 zero%=81\n12-20 13:13:31 === probe done ===\n\n[GREP_CFG]\n948:12-21 15:36:45 [EV] ev=seg rss_before=149 rss_after=150 switch_result=ok reason=seq=239957_n=16000_rms=4_peak=18 cfg_hash=7ba16a6b avail=393\n949:12-21 15:36:46 [EV] ev=seg rss_before=149 rss_after=151 switch_result=ok reason=seq=239958_n=16000_rms=5_peak=20 cfg_hash=7ba16a6b avail=392\n955:12-21 15:37:16 [voice] probe rms=4 pk=13\n957:12-21 15:37:46 [voice] probe rms=4 pk=14\n966:12-21 15:38:20 [hook] prefer mic=true\n972:12-21 15:38:21 [EV] ev=seg rss_before=105 rss_after=106 switch_result=ok reason=seq=239959_n=16000_rms=4_peak=18 cfg_hash=79aba576 avail=389\n973:12-21 15:38:21 [EV] ev=seg rss_before=105 rss_after=110 switch_result=ok reason=seq=239960_n=16000_rms=3_peak=17 cfg_hash=79aba576 avail=393\n974:12-21 15:38:22 [EV] ev=seg rss_before=105 rss_after=140 switch_result=ok reason=seq=239961_n=16000_rms=4_peak=20 cfg_hash=79aba576 avail=378\n975:12-21 15:38:22 [EV] ev=seg rss_before=105 rss_after=147 switch_result=ok reason=seq=239962_n=16000_rms=4_peak=23 cfg_hash=79aba576 avail=371\n976:12-21 15:38:23 [EV] ev=seg rss_before=105 rss_after=147 switch_result=ok reason=seq=239963_n=16000_rms=4_peak=19 cfg_hash=79aba576 avail=369\n989:12-21 15:38:37 [hook] prefer mic=true\n991:12-21 15:38:38 [EV] ev=seg rss_before=150 rss_after=150 switch_result=ok reason=seq=239964_n=16000_rms=4_peak=19 cfg_hash=79aba576 avail=373\n992:12-21 15:38:38 [EV] ev=seg rss_before=150 rss_after=150 switch_result=ok reason=seq=239965_n=16000_rms=5_peak=22 cfg_hash=79aba576 avail=371\n993:12-21 15:38:39 [EV] ev=seg rss_before=150 rss_after=151 switch_result=ok reason=seq=239966_n=16000_rms=5_peak=19 cfg_hash=79aba576 avail=371\n994:12-[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:39:56Z",
+    "elapsed_ms": 557,
+    "via": "relay",
+    "attempt_id": "9d3d0e5a2408",
+    "fence_seen": 27386,
+    "cmd_sha256": "e6d0ea97c8a6c4e0",
+    "cmd_len": 596,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data"
+  }
+}
