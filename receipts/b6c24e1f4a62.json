@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "b6c24e1f4a62",
+  "status": "error",
+  "reason": "",
+  "exit_code": "2",
+  "output": "",
+  "output_b64": "",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys,json,base64;open(\"/tmp/ig.sh\",\"wb\").write(base64.b64decode(json.load(sys.stdin)[\"content\"]))\n                           ~~~~^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/ig.sh'\nsh: 0: cannot open /tmp/ig.sh: No such file\n",
+  "received_at": "2026-12-21T03:08:31Z",
+  "source": "gitee:result_queue.json (caught live) → github:receipts"
+}
