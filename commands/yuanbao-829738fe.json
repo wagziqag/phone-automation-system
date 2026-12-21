@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "P=$HOME/capsule/src/com/lx04/capsule; echo [RS_HB]; timeout 8 grep -nE \"hb.json|thr|floor|rms|peak|gain|AudioRecord|source|seg_|EV\" $P/RecServer.java | head -45; echo [VS]; timeout 8 grep -rlnE \"hb.json|ev=seg|switch_result\" $P --include=\"*.java\" | head -10; echo [END]",
+  "cmd": "P=$HOME/capsule/src/com/lx04/capsule; echo [RS_HB]; timeout 8 grep -nE \"hb.json|thr|floor|rms|peak|gain|AudioRecord|source|seg_|EV\" $P/RecServer.java | head -45; echo [VS]; timeout 8 grep -rlnE \"hb.json|ev=seg|switch_result\" $P --include=\"*.java\" | head -10; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T23:19:42Z",
+  "request_id": "829738fe-a716-4855-9122-cd46b1e30617"
+}
