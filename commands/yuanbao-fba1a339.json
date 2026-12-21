@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; R=$P/res/haru; echo [STAGE_CFG_E]; timeout 10 $A shell \"grep -nE \\\"max_mem_mb|max_layers|max_textures|fps|degrade|safe_stage|bg_static|parallax|second_window|layers\\\" $R/stage.model3.json\" </dev/null 2>/dev/null | head -25; echo [KEYS_FIXED]; timeout 15 $A shell \"for f in $P/res/avatar.html $P/desktop.html $P/desktop_v3.html; do echo FILE=\\$f; for k in _capsule_stage stage.model3 StageReceiver bg_bedroom parallax HitArea blind 0.4 mouth memAvailable; do printf \\\"%s=\\\" \\$k; grep -Fci \\\"\\$k\\\" \\$f 2>/dev/null; done; done\" </dev/null 2>/dev/null; echo [FALLBACK_KEYS]; timeout 12 $A shell \"grep -rniE \\\"fallback|degrade|memAvail|MemAvailable|measure|parallax|half|only_down\\\" $P/res/*.html $P/*.html 2>/dev/null | head -20\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; R=$P/res/haru; echo [STAGE_CFG_E]; timeout 10 $A shell \"grep -nE \\\"max_mem_mb|max_layers|max_textures|fps|degrade|safe_stage|bg_static|parallax|second_window|layers\\\" $R/stage.model3.json\" </dev/null 2>/dev/null | head -25; echo [KEYS_FIXED]; timeout 15 $A shell \"for f in $P/res/avatar.html $P/desktop.html $P/desktop_v3.html; do echo FILE=\\$f; for k in _capsule_stage stage.model3 StageReceiver bg_bedroom parallax HitArea blind 0.4 mouth memAvailable; do printf \\\"%s=\\\" \\$k; grep -Fci \\\"\\$k\\\" \\$f 2>/dev/null; done; done\" </dev/null 2>/dev/null; echo [FALLBACK_KEYS]; timeout 12 $A shell \"grep -rniE \\\"fallback|degrade|memAvail|MemAvailable|measure|parallax|half|only_down\\\" $P/res/*.html $P/*.html 2>/dev/null | head -20\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:33:10Z",
+  "request_id": "fba1a339-8977-47fe-8ce7-53dd931ffaf7"
+}
