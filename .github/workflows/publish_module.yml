@@ -1,0 +1,57 @@
+name: Publish LX04 module to Gitee
+on:
+  push:
+    paths: ['modules/**']
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload module zip to Gitee contents API
+        env:
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error
+          owner = os.environ.get('GITEE_USER','wagziqag')
+          repo  = 'phone-automation-system'
+          tok   = os.environ['GITEE_TOKEN']
+          path  = 'modules/lx04_overlay_gate.zip'
+          base  = 'https://gitee.com/api/v5/repos/%s/%s/contents/%s' % (owner, repo, path)
+          data  = open('modules/lx04_overlay_gate.zip','rb').read()
+          body  = {'access_token':tok,'content':base64.b64encode(data).decode(),
+                   'message':'module: lx04_overlay_gate v1.0.0','branch':'master'}
+          result = {}
+          try:
+              cur = json.load(urllib.request.urlopen(base+'?access_token='+tok+'&ref=master',timeout=25))
+              body['sha'] = cur['sha']
+              method = 'PUT'
+          except Exception as e:
+              result['pre'] = str(e)[:120]
+              method = 'POST'
+          try:
+              req = urllib.request.Request(base, data=json.dumps(body).encode(), method=method,
+                   headers={'Content-Type':'application/json','User-Agent':'yb'})
+              out = json.load(urllib.request.urlopen(req,timeout=40))
+              result.update({'ok':True,'method':method,'path':out.get('content',{}).get('path'),
+                             'size':out.get('content',{}).get('size')})
+          except urllib.error.HTTPError as e:
+              result.update({'ok':False,'method':method,'http':e.code,'body':e.read()[:300].decode('utf-8','replace')})
+          except Exception as e:
+              result.update({'ok':False,'error':str(e)[:200]})
+          print('PUBLISH', json.dumps(result))
+          # write the verdict back to GitHub so Yuanbao can read it (no run-log dependency)
+          gh = 'https://api.github.com/repos/wagziqag/phone-automation-system/contents/diagnostics/module_publish.json'
+          hdr = {'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'yb','Content-Type':'application/json'}
+          try:
+              j = json.load(urllib.request.urlopen(urllib.request.Request(gh,headers=hdr),timeout=20))
+              sha = j['sha']
+          except Exception: sha = None
+          d = {'message':'diag: module publish verdict','content':base64.b64encode(json.dumps(result,indent=2).encode()).decode(),'branch':'main'}
+          if sha: d['sha']=sha
+          urllib.request.urlopen(urllib.request.Request(gh,headers=hdr,method='PUT',data=json.dumps(d).encode()),timeout=30)
+          PY
