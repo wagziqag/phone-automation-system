@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [S1_STATE]; P=$HOME/phone-automation-system; ls -l $P/state.json $P/STATE.md 2>&1 | head -c 260; echo; timeout 5 head -c 500 $P/state.json 2>/dev/null; echo; echo [S3_HALT]; ls -l $P/MARVIS_HALT.json 2>&1 | head -c 160; timeout 4 cat $P/MARVIS_HALT.json 2>/dev/null | head -c 250; echo; echo [B2_BADIP]; timeout 9 grep -rln \"0\\.0\\.0\\.1\" $P 2>/dev/null | head -c 260; echo; echo [GW]; for p in 18901 18902 18899 4000 8787; do timeout 5 curl -s -m 3 -o /dev/null -w \"$p=%{http_code} \" http://127.0.0.1:$p/v1/models </dev/null; done; echo; echo [BROKER]; timeout 6 ss -lntp 2>/dev/null | grep 1883 | head -c 180; echo; echo [M_FILES]; timeout 6 ls $P/skills 2>/dev/null | head -c 260; echo; timeout 8 grep -rln \"fastpath\\|fpsCap\\|cfg_hash\\|canary\\|shadow\" $P/skills $P/scripts 2>/dev/null | head -c 300; echo; echo [END]",
+  "cmd": "echo [S1_STATE]; P=$HOME/phone-automation-system; ls -l $P/state.json $P/STATE.md 2>&1 | head -c 260; echo; timeout 5 head -c 500 $P/state.json 2>/dev/null; echo; echo [S3_HALT]; ls -l $P/MARVIS_HALT.json 2>&1 | head -c 160; timeout 4 cat $P/MARVIS_HALT.json 2>/dev/null | head -c 250; echo; echo [B2_BADIP]; timeout 9 grep -rln \"0\\.0\\.0\\.1\" $P 2>/dev/null | head -c 260; echo; echo [GW]; for p in 18901 18902 18899 4000 8787; do timeout 5 curl -s -m 3 -o /dev/null -w \"$p=%{http_code} \" http://127.0.0.1:$p/v1/models </dev/null; done; echo; echo [BROKER]; timeout 6 ss -lntp 2>/dev/null | grep 1883 | head -c 180; echo; echo [M_FILES]; timeout 6 ls $P/skills 2>/dev/null | head -c 260; echo; timeout 8 grep -rln \"fastpath\\|fpsCap\\|cfg_hash\\|canary\\|shadow\" $P/skills $P/scripts 2>/dev/null | head -c 300; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:16:14Z",
+  "request_id": "9ec2a698-e659-403b-9797-3d6ee63020c8"
+}
