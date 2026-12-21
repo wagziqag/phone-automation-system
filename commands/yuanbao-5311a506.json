@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [SELFHEAL]; tail -35 '$F'/selfheal.log 2>/dev/null; echo [PROBELOG]; cat '$F'/probe.log 2>/dev/null | head -c 800; echo; echo [GREP_CFG]; grep -niE \"thr|floor|gain|rms|config|pref\" '$F'/capsule.log 2>/dev/null | tail -18; echo [SKILLS]; cat '$F'/skills.json 2>/dev/null | head -c 600; echo; echo [WORLD]; cat '$F'/world.json 2>/dev/null | head -c 300; echo; echo [PREFS]; ls -l /data/data/com.lx04.capsule/shared_prefs/ 2>/dev/null | head -20; echo [END]' 2>&1 | head -c 3800; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [SELFHEAL]; tail -35 '$F'/selfheal.log 2>/dev/null; echo [PROBELOG]; cat '$F'/probe.log 2>/dev/null | head -c 800; echo; echo [GREP_CFG]; grep -niE \"thr|floor|gain|rms|config|pref\" '$F'/capsule.log 2>/dev/null | tail -18; echo [SKILLS]; cat '$F'/skills.json 2>/dev/null | head -c 600; echo; echo [WORLD]; cat '$F'/world.json 2>/dev/null | head -c 300; echo; echo [PREFS]; ls -l /data/data/com.lx04.capsule/shared_prefs/ 2>/dev/null | head -20; echo [END]' 2>&1 | head -c 3800; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:39:21Z",
+  "request_id": "5311a506-9eeb-4b1a-9889-3b05d1ae66ff"
+}
