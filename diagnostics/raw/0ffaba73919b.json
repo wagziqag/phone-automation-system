@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:27:19Z",
+  "schema_version": "2",
+  "cmd_id": "0ffaba73919b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0ffaba73919b",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:27:11\n[LANDING]\n-rw-rw---- 1 u0_a56 sdcard_rw 3423 2026-12-22 04:25 /sdcard/Android/data/com.lx04.capsule/files/res/haru/stage.model3.json\n-rw-rw---- 1 u0_a56 sdcard_rw 3063 2026-12-22 04:25 /sdcard/Android/data/com.lx04.capsule/files/res/haru/互动映射与广播.json\n\n/sdcard/Android/data/com.lx04.capsule/files/res/haru/textures/:\ntotal 40\n-rw-rw---- 1 u0_a56 sdcard_rw 24048 2026-12-22 04:25 bg_bedroom.png\n-rw-rw---- 1 u0_a56 sdcard_rw 13708 2026-12-22 04:25 bg_night.png\n1\n1\n[LEARN_MODEL]\nmodel\":\"haru/haru_greeter_t03.model3.json\"\n[RENDER_KEYS]\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:0\n/sdcard/Android/data/com.lx04.capsule/files/desktop.html:0\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:0\n[LOG_STAGE]\n[STATE]\nmouth=0.0\non=0\nevo_gen=gen\":558\n[ORIGINAL_SAFE]\nIDENTICAL\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:27:12Z",
+    "elapsed_ms": 922,
+    "via": "relay",
+    "attempt_id": "0ffaba73919b",
+    "fence_seen": 30089,
+    "cmd_sha256": "a4f514cd5b7226fa",
+    "cmd_len": 1205,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
