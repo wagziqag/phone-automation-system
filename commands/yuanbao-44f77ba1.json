@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 20 $A 'echo [AF_INPUT]; timeout 7 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"input thread|input sink|record|AudioRecord|Input device\" | head -35; echo [SERVICES]; timeout 6 dumpsys activity services com.lx04.capsule </dev/null 2>/dev/null | grep -Ei \"ServiceRecord|VoiceService|Overlay|Guard|app=|created\" | head -20; echo [LOG]; timeout 6 logcat -d -t 600 </dev/null 2>/dev/null | grep -Ei \"AudioRecord|audioSource|VOICE_COMMUNICATION|VOICE_RECOGNITION|startRecording|setMicrophoneMute\" | tail -25; echo [END]' 2>&1 | head -c 3000; echo [MI9_CFG]; ls ~/phone-automation-system/*.json ~/capsule/skills/ 2>/dev/null | head -25; grep -rniE \"audio_source|audioSource|VOICE_COMMUNICATION|onnxruntime\" ~/phone-automation-system/scripts/ ~/capsule/skills/ 2>/dev/null | head -15; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 20 $A 'echo [AF_INPUT]; timeout 7 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"input thread|input sink|record|AudioRecord|Input device\" | head -35; echo [SERVICES]; timeout 6 dumpsys activity services com.lx04.capsule </dev/null 2>/dev/null | grep -Ei \"ServiceRecord|VoiceService|Overlay|Guard|app=|created\" | head -20; echo [LOG]; timeout 6 logcat -d -t 600 </dev/null 2>/dev/null | grep -Ei \"AudioRecord|audioSource|VOICE_COMMUNICATION|VOICE_RECOGNITION|startRecording|setMicrophoneMute\" | tail -25; echo [END]' 2>&1 | head -c 3000; echo [MI9_CFG]; ls ~/phone-automation-system/*.json ~/capsule/skills/ 2>/dev/null | head -25; grep -rniE \"audio_source|audioSource|VOICE_COMMUNICATION|onnxruntime\" ~/phone-automation-system/scripts/ ~/capsule/skills/ 2>/dev/null | head -15; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:03:35Z",
+  "request_id": "44f77ba1-9828-4ce9-b47f-d857100302e2"
+}
