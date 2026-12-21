@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [CAPSULE_SKILLS]; timeout 6 ls $HOME/capsule/skills/ 2>&1 | head -c 450; echo; echo [STATE_MD]; timeout 5 head -c 700 $HOME/phone-automation-system/STATE.md 2>/dev/null; echo; echo [GW_FILES]; timeout 6 ls $HOME/phone-automation-system/scripts/omni_fallback_gateway.py $HOME/phone-automation-system/fallback_config.json $HOME/capsule/fallback_config.json 2>&1 | head -c 320; echo; echo [MQTT_TOOL]; command -v mosquitto_sub 2>/dev/null; command -v mosquitto 2>/dev/null; echo [CLIENTS]; timeout 9 mosquitto_sub -h 127.0.0.1 -t \"$SYS/broker/clients/#\" -v -W 3 2>&1 | head -c 500; echo; echo [HB]; timeout 5 cat $HOME/phone-automation-system/hb.json 2>/dev/null | head -c 300; echo; echo [PROCS]; timeout 7 ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|omni_fallback|kws_server|explore_server\" | grep -v grep | head -c 600; echo; echo [END]",
+  "cmd": "echo [CAPSULE_SKILLS]; timeout 6 ls $HOME/capsule/skills/ 2>&1 | head -c 450; echo; echo [STATE_MD]; timeout 5 head -c 700 $HOME/phone-automation-system/STATE.md 2>/dev/null; echo; echo [GW_FILES]; timeout 6 ls $HOME/phone-automation-system/scripts/omni_fallback_gateway.py $HOME/phone-automation-system/fallback_config.json $HOME/capsule/fallback_config.json 2>&1 | head -c 320; echo; echo [MQTT_TOOL]; command -v mosquitto_sub 2>/dev/null; command -v mosquitto 2>/dev/null; echo [CLIENTS]; timeout 9 mosquitto_sub -h 127.0.0.1 -t \"$SYS/broker/clients/#\" -v -W 3 2>&1 | head -c 500; echo; echo [HB]; timeout 5 cat $HOME/phone-automation-system/hb.json 2>/dev/null | head -c 300; echo; echo [PROCS]; timeout 7 ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|omni_fallback|kws_server|explore_server\" | grep -v grep | head -c 600; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:17:41Z",
+  "request_id": "637f0978-4dbc-4fe5-9a12-0ff0a62532cd"
+}
