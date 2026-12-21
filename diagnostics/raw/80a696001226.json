@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T19:17:40Z",
+  "schema_version": "2",
+  "cmd_id": "80a696001226",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "80a696001226",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 03:17:23\n[SET]\n141\n151\nnull\nnull\nnull\ncom.iflytek.vflynote\n[JET]\n[PULL]\n[ASSETS]\n[SVC]\n        6fa09a5 com.iflytek.vflynote/.TtsService filter 2a60204\n          Action: \"android.intent.action.TTS_SERVICE\"\n          Category: \"android.intent.category.DEFAULT\"\n      com.iflytek.vflynote.wakeup:\n        dff1c6e com.iflytek.vflynote/.binder.BinderService filter 3c5a296\n          Action: \"com.iflytek.vflynote.wakeup\"\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T19:17:35Z",
+    "elapsed_ms": 11836,
+    "via": "relay",
+    "attempt_id": "80a696001226",
+    "fence_seen": 29812,
+    "cmd_sha256": "43a1639c5919017c",
+    "cmd_len": 1226,
+    "cmd_head": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/"
+  }
+}
