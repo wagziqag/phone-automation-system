@@ -1,7 +1,8 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "stage": "stage_bedroom",
   "model_list": "stage.model3.json",
+  "safe_stage": "stage_fallback.model3.json",
   "note": "MI9 NLU 出意图后按 standards.commands 发显式广播；capsule 查 interactions 表执行，不改模型内部。Android 8.0+ 隐式广播收不到，必须 -n 指定接收者。",
   "standards": {
     "broadcast": {
@@ -9,7 +10,7 @@
       "explicit_only": true,
       "android_note": "Android 8.0+ 隐式广播受限；用 -n <pkg>/<cls> 显式指定",
       "extras": {
-        "intent": "voice 意图（如 STAGE_GREET）",
+        "intent": "voice 意图（如 STAGE_GREET / WEATHER_RAIN）",
         "event": "scene 事件（如 DEVICE_ARRIVE / TIME_NIGHT）",
         "stage_id": "整舞台切换（如 stage_night）"
       }
@@ -21,26 +22,52 @@
       { "name": "设备到达", "on": { "source": "scene", "event": "DEVICE_ARRIVE" },
         "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event DEVICE_ARRIVE",
         "do": { "motion": "React_Arrive", "expression": "surprise" } },
-      { "name": "夜景", "on": { "source": "scene", "event": "TIME_NIGHT" },
+      { "name": "天黑（两层同换）", "on": { "source": "scene", "event": "TIME_NIGHT" },
         "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event TIME_NIGHT",
-        "do": { "stage_set": { "layer": "bg", "src": "textures/bg_night.png" } } },
-      { "name": "白天", "on": { "source": "scene", "event": "TIME_DAY" },
+        "do": { "stage_pair": "TIME_NIGHT" },
+        "pair": { "bg_far": "textures/bg_night.png", "bg_near": "textures/bg_night.png" } },
+      { "name": "白天（两层同换）", "on": { "source": "scene", "event": "TIME_DAY" },
         "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event TIME_DAY",
-        "do": { "stage_set": { "layer": "bg", "src": "textures/bg_bedroom.png" } } },
-      { "name": "换整舞台", "on": { "source": "scene", "event": "STAGE_SWITCH" },
-        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es stage_id stage_night",
-        "do": { "stage_set": { "layer": "bg", "src": "textures/bg_night.png" } } }
+        "do": { "stage_pair": "TIME_DAY" },
+        "pair": { "bg_far": "textures/bg_bedroom.png", "bg_near": "textures/bg_bedroom.png" } },
+      { "name": "下雨（两层同换）", "on": { "source": "voice", "intent": "WEATHER_RAIN" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es intent WEATHER_RAIN",
+        "do": { "stage_pair": "WEATHER_RAIN" } },
+      { "name": "放晴（两层同换）", "on": { "source": "voice", "intent": "WEATHER_CLEAR" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es intent WEATHER_CLEAR",
+        "do": { "stage_pair": "WEATHER_CLEAR" } },
+      { "name": "停电拦开灯", "on": { "source": "scene", "event": "POWER_OFF" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event POWER_OFF",
+        "do": { "stage_fx": "none", "deny": ["bg_warm", "light_on"] } },
+      { "name": "走到点击位置", "on": { "source": "tap", "stage": true },
+        "cmd": "本地命中，镜头跟随；目标不存在则整句撤回（walk.invalid_target=reject_whole_utterance）",
+        "do": { "walk_to": "tap_x", "camera_follow": true } }
     ],
-    "tap": "本地最快：HitAreas 命中后直接查 interactions；index 若填必须等于 moc3 真实 Drawable 序号"
+    "tap": "本地最快：HitAreas 命中后直接查 interactions；index 若填必须等于 moc3 真实 Drawable 序号（本清单不编造）"
+  },
+  "memory_policy": {
+    "no_hard_limit": true,
+    "measure_at_boot": "/proc/meminfo:MemAvailable",
+    "cap_by_device": true,
+    "degrade_ladder": ["disable_fx", "bg_draw_once", "texture_half", "single_bg_layer", "safe_stage"],
+    "never_black_actor": true,
+    "note": "取代上一版写死的 6MB：一张 1024 图约 4MB，双层背景+人物必然超"
+  },
+  "parallax": { "far": 0.25, "near": 0.75, "follow": "actor_x",
+    "note": "近处背景动得多、远处动得少" },
+  "voice_guard": {
+    "lip_only": true, "keep_expression": true, "keep_motion": true,
+    "no_self_wake_before_speak": true, "pre_speak_blind_ms": 120,
+    "post_speak_protect_ms": 400,
+    "note": "人物说话只动嘴；出声前盲窗防误把音响自声当唤醒；说完 0.4 秒保护避免吞尾音"
   },
   "lx04_constraints": {
     "max_texture": 1024,
     "max_layers": 3,
     "no_second_window": true,
-    "max_mem_mb": 6,
     "fps": 30,
     "degrade": "only_down",
-    "on_over_budget": "退 safe_stage 不黑屏"
+    "renderer": "普通画图方式模仿立体感（Fennec 162 / 备用 WebView，32 位 armeabi-v7a 旧图形接口，官方 64 位工具不可用）"
   },
   "hit_areas": {
     "source": "官方 HitAreas 用 Id/Name；本清单未填 index（真机 cdi3.json 缺失，Drawable 序号无来源）",
@@ -50,9 +77,14 @@
       { "Id": "HitArea2", "Name": "Body" }
     ]
   },
+  "pending_real_device": [
+    "语音识别必须优先打通；目前舞台效果均为模拟数据/占位素材验证",
+    "演示页里的图与人物是代码临时生成的占位，真机要换成 Cubism 导出的真实素材，每张 ≤1024",
+    "官方人物动画工具只支持 64 位 + 新版图形接口，LX04 用不了"
+  ],
   "rollback": {
     "model_list": "haru/haru_greeter_t03.model3.json（原清单未覆盖）",
-    "files": ["stage.model3.json", "互动映射与广播.json", "textures/bg_bedroom.png", "textures/bg_night.png"],
-    "note": "本包只新增文件，不覆盖、不改 learn.json 的 model 指向；切换清单属人审动作"
+    "files": ["stage.model3.json", "stage_fallback.model3.json", "互动映射与广播.json", "stage-selftest.py", "textures/bg_bedroom.png", "textures/bg_night.png"],
+    "note": "本包只新增/更新舞台包文件，不覆盖原清单、不改 learn.json 的 model 指向；切换清单属人审动作"
   }
 }
