@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [LS]; timeout 10 adb -s 192.168.43.103:5555 shell \"ls /data/adb/modules/lx04_overlay_gate 2>&1 | head -c 300; echo; sh /data/adb/modules/lx04_overlay_gate/gate_ctl.sh status 2>&1 | head -c 600\" </dev/null 2>&1 | head -c 950; echo [END]",
+  "cmd": "echo [LS]; timeout 10 adb -s 192.168.43.103:5555 shell \"ls /data/adb/modules/lx04_overlay_gate 2>&1 | head -c 300; echo; sh /data/adb/modules/lx04_overlay_gate/gate_ctl.sh status 2>&1 | head -c 600\" </dev/null 2>&1 | head -c 950; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:18:27Z",
+  "request_id": "b8788587-0071-4b54-bac8-019adc3489b8"
+}
