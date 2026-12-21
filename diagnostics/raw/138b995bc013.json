@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:49:49Z",
+  "schema_version": "2",
+  "cmd_id": "138b995bc013",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "138b995bc013",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [PROBE] 2026-12-21T22:49:42Z ===\n--- LISTEN local_addr:port (state 0A) ---\ncat: /proc/net/tcp: Permission denied\ncat: /proc/net/tcp6: Permission denied\n--- PROCS ---\n13413 ?        00:00:10 python3\n13422 ?        00:00:38 python3\n13424 ?        00:00:16 python3\n13428 ?        00:01:59 python3\n13432 ?        00:00:15 python3\n13439 ?        00:00:01 python3\n14042 ?        00:34:36 python3\n15265 pts/0    00:08:49 python\n--- GW health loopback ---\ngw_health=200\n--- GW health lan-ip ---\ngw_lan=200\n--- ASR 18912 ---\nasr_health=000\nasr_transcribe=000\nasr_recognize=000\n--- ASR 18913 ---\nasr13_health=000\n--- ADB ---\nList of devices attached\n192.168.43.103:5555\tdevice\n\n--- GW config hits ---\n/data/data/com.termux/files/home/fallback_config.json:2: \"entry_port\": 18901,\n/data/data/com.termux/files/home/fallback_config.json:11:   \"base_url\": \"http://127.0.0.1:18900/v1\",\n/data/data/com.termux/files/home/fallback_config.json:12:   \"enabled\": true,\n/data/data/com.termux/files/home/fallback_config.json:19:   \"base_url\": \"http://127.0.0.1:4000/v1\",\n/data/data/com.termux/files/home/fallback_config.json:20:   \"enabled\": false,\n/data/data/com.termux/files/home/fallback_config.json:25:   \"base_url\": \"http://127.0.0.1:8787/v1\",\n/data/data/com.termux/files/home/fallback_config.json:26:   \"enabled\": false,\n/data/data/com.termux/files/home/fallback_config.json:32:   \"enabled\": false,\n/data/data/com.termux/files/home/fallback_config.json:40:   \"enabled\": false,\n/data/data/com.termux/files/home/fallback_config.json:47:   \"enabled\": false,\n/data/data/com.termux/files/home/fallback_config.json:55:   \"enabled\": true,\n--- AUTOSTART ---\n--- MQTT clients ---\n1\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:49:44Z",
+    "elapsed_ms": 1422,
+    "via": "relay",
+    "attempt_id": "138b995bc013",
+    "fence_seen": 30743,
+    "cmd_sha256": "469c8fd8dd2b3408",
+    "cmd_len": 1756,
+    "cmd_head": "{ echo \"=== [PROBE] $(date -u +%FT%TZ) ===\"; echo \"--- LISTE"
+  }
+}
