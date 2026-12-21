@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[A]SYSSET\"; timeout 16 adb -s $D shell \"timeout 9 settings list system </dev/null | grep -Ei \\\"eyecare|night|warm|color|paper|protect|filter|brightness\\\" | head -c 700\" </dev/null 2>&1 | head -c 750; echo \"[B]DISPLAY\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys display </dev/null | grep -Ei \\\"Night|Color|Temperature|eyecare|Mode|AutoBrightness\\\" | head -c 800\" </dev/null 2>&1 | head -c 850; echo \"[C]APPOPSUI\"; timeout 14 adb -s $D shell \"timeout 8 cmd appops get com.android.systemui SYSTEM_ALERT_WINDOW </dev/null | head -c 300\" </dev/null 2>&1 | head -c 350; echo \"[D]GLOBAL\"; timeout 16 adb -s $D shell \"timeout 9 settings list global </dev/null | grep -Ei \\\"eyecare|night|overlay|float|color|display\\\" | head -c 500\" </dev/null 2>&1 | head -c 550; echo \"[E]SFLAYER\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys SurfaceFlinger </dev/null | grep -Ei \\\"systemui|dim|overlay|night|color|eye|mFps|layer=221000\\\" | head -c 800\" </dev/null 2>&1 | head -c 850; echo \"[F]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[A]SYSSET\"; timeout 16 adb -s $D shell \"timeout 9 settings list system </dev/null | grep -Ei \\\"eyecare|night|warm|color|paper|protect|filter|brightness\\\" | head -c 700\" </dev/null 2>&1 | head -c 750; echo \"[B]DISPLAY\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys display </dev/null | grep -Ei \\\"Night|Color|Temperature|eyecare|Mode|AutoBrightness\\\" | head -c 800\" </dev/null 2>&1 | head -c 850; echo \"[C]APPOPSUI\"; timeout 14 adb -s $D shell \"timeout 8 cmd appops get com.android.systemui SYSTEM_ALERT_WINDOW </dev/null | head -c 300\" </dev/null 2>&1 | head -c 350; echo \"[D]GLOBAL\"; timeout 16 adb -s $D shell \"timeout 9 settings list global </dev/null | grep -Ei \\\"eyecare|night|overlay|float|color|display\\\" | head -c 500\" </dev/null 2>&1 | head -c 550; echo \"[E]SFLAYER\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys SurfaceFlinger </dev/null | grep -Ei \\\"systemui|dim|overlay|night|color|eye|mFps|layer=221000\\\" | head -c 800\" </dev/null 2>&1 | head -c 850; echo \"[F]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:09:02Z",
+  "request_id": "19eaf79a-6ceb-447f-a511-e8fe643cdf3d"
+}
