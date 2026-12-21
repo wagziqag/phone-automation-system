@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:54:02Z",
+  "schema_version": "2",
+  "cmd_id": "6cbca9b338f6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "6cbca9b338f6",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[G]ACC\nUser state[attributes:{id=0, currentUser=true, touchExplorationEnabled=false, displayMagnificationEnabled=false, navBarMagnificationEnabled=false, autoclickEnabled=false}\n                     Service[label=Termux:X11 KeyInterceptor, feedbackType[], capabilities=8, eventTypes=, notificationTimeout=0]}]\nWindow[AccessibilityWindowInfo[title=nullid=5, type=TYPE_ACCESSIBILITY_OVERLAY, layer=301000, bounds=Rect(3, 241 - 72, 319), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],\n[H]WINTYPE\n      Window #0: WindowStateAnimator{e948964 com.android.systemui.ImageWallpaper}\n      Window #1: WindowStateAnimator{e7327cd com.xiaomi.micolauncher/com.xiaomi.micolauncher.Launcher}\n      Window #2: WindowStateAnimator{2b69882 com.termux/com.termux.app.TermuxActivity}\n      Window #3: WindowStateAnimator{c2bb93 com.lx04.capsule/com.lx04.capsule.FaceActivity}\n      Window #4: WindowStateAnimator{ec2d7d0 com.xiaomi.micolauncher/com.xiaomi.micolauncher.module.skill.ui.SkillPatchWallActivity}\n      Window #5: WindowStateAnimator{19773c9 com.gkid.gkidshow/l.l}\n      Window #6: WindowStateAnimator{939bace org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App}\n      Window #7: WindowStateAnimator{dd37def org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App}\n      Window #8: WindowStateAnimator{945a0fc DockedStackDivider}\n      Window #9: WindowStateAnimator{89a8385 AssistPreviewPanel}\n      Window #10: WindowStateAnimator{bbab5da StatusBar}\n      Window #11: WindowStateAnimator{2840a0b }\n      Window #12: WindowStateAnimator{cc9d0e8 }\n      Window #13: WindowStateAnimator{b04d301 }\n      Window #14: WindowStateAnimator{d1e55a6 }\n      Window #15: WindowStateAnimator{8673be7 }\n  Window #0 Window{5e2fd57 u0 com.lx04.capsule}:\n    mHasSurface=true mShownPosition=[3,241] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #1 Window{19629b4 u0 com.android.systemui}:\n    mHasSurface=true mShownPosition=[0,450] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #2 Wi[I]SF\n  [org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#0] 17.28 0.361 0.838 0.162\n  [com.lx04.capsule/com.lx04.capsule.FaceActivity#0] 3.03 0.200 1.000 0.000\n  [org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#1] 2.26 1.000 1.000 0.000\n+ Layer 0xabe03000 (org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#0)\n             this=0xaba46000 (mConsumerName=org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#0, mConnectedApi=1, mConsumerUsageBits=2304, mId=121, mPid=241, producer=[13923:org.mozilla.fennec_fdroid], consumer=[241:/system/bin/surfaceflinger])\n+ Layer 0xaba3a000 (org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#1)\n             this=0xaba3c000 (mConsumerName=org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App#1, mConnectedApi=1, mConsumerUsageBits=2304, mId=124, mPid=241, producer=[13923:org.mozilla.fennec_fdroid], consumer=[241:/system/bin/surfacefli[J]TOP\n    mResumedActivity: ActivityRecord{4cc7849 u0 org.mozilla.fennec_fdroid/.App t5764}\n[K]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:53:54Z",
+    "elapsed_ms": 1118,
+    "via": "relay",
+    "attempt_id": "6cbca9b338f6",
+    "fence_seen": 25676,
+    "cmd_sha256": "7e463c838b47c0fc",
+    "cmd_len": 894,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[G]ACC\"; timeout 18 adb -s $D s"
+  }
+}
