@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:56:53Z",
+  "schema_version": "2",
+  "cmd_id": "3615d218b51c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3615d218b51c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[BRIDGE]\n{\"ok\": true, \"posted\": 0, \"detail\": [{\"seq\": \"239987\", \"skip\": \"dedup\"}, {\"seq\": \"239988\", \"skip\": \"dedup\"}, {\"seq\": \"239985\", \"skip\": \"dedup\"}], \"state\": {\"rounds\": 2, \"posts\": 3}}\n\n[HEALTH]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 3, \"hits\": 0, \"last_rms\": 113.5, \"vad_rms\": 600}\n[STATE]\n{\n \"done\": [\n  \"239987\",\n  \"239988\",\n  \"239985\"\n ],\n \"rounds\": 2,\n \"posts\": 3,\n \"last\": {\n  \"ts\": 1797839808,\n  \"gain\": 16.0,\n  \"thr\": 30.0,\n  \"floor\": 3.0,\n  \"posted\": 0,\n  \"detail\": [\n   {\n    \"seq\": \"239987\",\n    \"skip\": \"dedup\"\n   },\n   {\n    \"seq\": \"239988\",\n    \"skip\": \"dedup\"\n   },\n   {\n    \"seq\": \"239985\",\n    \"skip\": \"dedup\"\n   }\n  ]\n }\n}\n[KWS_LOG]\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:56:48Z",
+    "elapsed_ms": 445,
+    "via": "relay",
+    "attempt_id": "3615d218b51c",
+    "fence_seen": 27475,
+    "cmd_sha256": "269a4c4d6adf4e74",
+    "cmd_len": 381,
+    "cmd_head": "cd ~; echo [BRIDGE]; python3 mic_upstream_bridge.py --once -"
+  }
+}
