@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:27:44Z",
+  "schema_version": "2",
+  "cmd_id": "ea5d95584369",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "ea5d95584369",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==NODE_COUNT 350\n==PREFIX {'rpc_observe': 155, 'rpc_probe': 62, 'feature': 133}\n==SAMPLE [('rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask', 30), ('rpc_observe:alipay.iblib.channel.data', 106), ('rpc_probe:com.alipay.sportsprod.antsports.rpc.request.StepCounterCptRequestPB:fillTagValue', 0)]\n==MAP_SEARCH\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/explore/feature_mapping.json\n/data/data/com.termux/files/home/Sesame-AG/app/build/intermediates/assets/debug/mergeDebugAssets/explore/feature_mapping.json\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:27:36Z",
+    "elapsed_ms": 298,
+    "via": "relay",
+    "attempt_id": "ea5d95584369",
+    "fence_seen": 25842,
+    "cmd_sha256": "e56e148384fac450",
+    "cmd_len": 654,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
