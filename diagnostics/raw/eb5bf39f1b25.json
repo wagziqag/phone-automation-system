@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:54:26Z",
+  "schema_version": "2",
+  "cmd_id": "eb5bf39f1b25",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eb5bf39f1b25",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[SELFTEST]\n[SELFTEST] 7/7\n[TRACE_LIVE]\n{\"cfg_hash\": \"trace_probe_v1\", \"event\": \"audio\", \"out\": \"already connected to 192.168.43.103:5555\", \"rc\": 0, \"schema_version\": 2, \"stage\": \"adb_connect\", \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461}\n{\"cfg_hash\": \"trace_probe_v1\", \"chunks\": 5, \"event\": \"kws\", \"hits\": 0, \"last_rms\": 33.9, \"schema_version\": 2, \"stage\": \"health\", \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461, \"vad_rms\": 600}\n{\"alive_tiers\": [\"tier0-dsh\", \"tier3-ovh\"], \"cfg_hash\": \"trace_probe_v1\", \"event\": \"gateway\", \"schema_version\": 2, \"stage\": \"health\", \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461}\n{\"cfg_hash\": \"trace_probe_v1\", \"event\": \"audio\", \"hb_peak\": 0, \"hb_rms\": 0, \"hb_ts\": 1797886459, \"schema_version\": 2, \"stage\": \"hb\", \"state\": \"gated\", \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461, \"why\": \"rms=0 peak=0 thr=200 floor=60 (假零嫌疑, 不参与门控判定)\"}\n{\"cfg_hash\": \"trace_probe_v1\", \"event\": \"audio\", \"rc\": 0, \"schema_version\": 2, \"seq\": \"240314\", \"stage\": \"seq\", \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461}\n{\"cfg_hash\": \"trace_probe_v1\", \"event\": \"audio\", \"posts\": [0, 0, 0], \"schema_version\": 2, \"stage\": \"bridge_tail\", \"stalled\": true, \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461}\n{\"cfg_hash\": \"trace_probe_v1\", \"chain\": {\"audio_real\": false, \"gw_ok\": true, \"hb_fresh\": true, \"kws_ok\": true, \"upstream_stalled\": true}, \"event\": \"verdict\", \"note\": \"audio_real=False 时任何 KWS 调参都在下游; 先修 seg 落盘与 hb 假零\", \"schema_version\": 2, \"trace_id\": \"9406aa43a2af\", \"ts\": 1797886461}\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:54:21Z",
+    "elapsed_ms": 1611,
+    "via": "relay",
+    "attempt_id": "eb5bf39f1b25",
+    "fence_seen": 30206,
+    "cmd_sha256": "0fd016336ef75f8d",
+    "cmd_len": 482,
+    "cmd_head": "cd $HOME && python3 -c \"import urllib.request as u,json,base"
+  }
+}
