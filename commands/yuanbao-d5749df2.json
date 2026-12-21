@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "export LC_ALL=C; P=$HOME/phone-automation-system; cd $P; timeout 30 curl -fsSL -m 25 -H \"Cache-Control: no-cache\" -H \"Accept: application/vnd.github+json\" \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/scripts/receipt_bridge.py?ref=main&t=$(date +%s)\" -o scripts/_p.json </dev/null && python3 -c \"import json,base64;open(\\\"scripts/receipt_bridge.py\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"scripts/_p.json\\\"))[\\\"content\\\"]))\" || echo FAIL_FETCH; echo [READBACK]; wc -c scripts/receipt_bridge.py; grep -c STALE_DAYS scripts/receipt_bridge.py; echo [SELFTEST]; timeout 20 python3 scripts/receipt_bridge.py --selftest 2>&1 | tail -n 2; echo [DRYRUN]; timeout 30 python3 scripts/receipt_bridge.py sync --dry-run 2>&1 | head -n 12; echo [END]",
+  "cmd": "export LC_ALL=C; P=$HOME/phone-automation-system; cd $P; timeout 30 curl -fsSL -m 25 -H \"Cache-Control: no-cache\" -H \"Accept: application/vnd.github+json\" \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/scripts/receipt_bridge.py?ref=main&t=$(date +%s)\" -o scripts/_p.json </dev/null && python3 -c \"import json,base64;open(\\\"scripts/receipt_bridge.py\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"scripts/_p.json\\\"))[\\\"content\\\"]))\" || echo FAIL_FETCH; echo [READBACK]; wc -c scripts/receipt_bridge.py; grep -c STALE_DAYS scripts/receipt_bridge.py; echo [SELFTEST]; timeout 20 python3 scripts/receipt_bridge.py --selftest 2>&1 | tail -n 2; echo [DRYRUN]; timeout 30 python3 scripts/receipt_bridge.py sync --dry-run 2>&1 | head -n 12; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T06:01:44Z",
+  "request_id": "d5749df2-65db-4595-8b92-9163f462c92f"
+}
