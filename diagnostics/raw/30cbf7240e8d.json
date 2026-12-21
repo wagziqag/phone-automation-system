@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:36:23Z",
+  "schema_version": "2",
+  "cmd_id": "30cbf7240e8d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "30cbf7240e8d",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:36:16\n[EXACT_KEYS]\n_capsule_stage=0\nstage.model3=0\nStageReceiver=0\nMemAvailable=0\nparallax=0\nspeakStart=4\nspeakEnd=4\nDEGRADE=4\nfallback=3\n[HIT_LINES]\n608:    speakStart:function(text){ speaking=true; setFpsCap(FPS_CAP); pseudoT0=performance.now(); pseudoTxt=String(text||'').length; return 'speaking'; },\n609:    speakEnd:function(){ speaking=false; setFpsCap(FPS_CAP); mouthTarget=0; return 'idle'; },\n894:  log('API_READY','load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats');\n[DEGRADE_CTX]\n      if(dbgTc){ clearInterval(dbgTc); dbgTc=0; }\n      var el=document.getElementById('hud');\n      if(el&&!dbgOn){ el.style.display='none'; }\n      if(dbgOn){ dbgTick(); dbgTc=setInterval(dbgTick,500); }\n      return dbgOn;\n    },\n    setTier:function(t){ if(TIERS[t]){ tier=t; applyTier(); } return tier; },\n    tier:function(t){ return this.setTier(t); },\n    degrade:function(lv){ DEGRADE=Math.max(0,Math.min(2,Number(lv)||0)); log('DEGRADE '+DEGRADE); return DEGRADE; },\n    mouth:function(v){ mouthTarget=Math.max(0,Math.min(1,Number(v)||0)); return mouthTarget; },\n    speakStart:function(text){ speaking=true; setFpsCap(FPS_CAP); pseudoT0=performance.now(); pseudoTxt=String(text||'').length; return 'speaking'; },\n    speakEnd:function(){ speaking=false; setFpsCap(FPS_CAP); mouthTarget=0; return 'idle'; },\n    setState:function(st){ var _prev=lastState; lastState=String(st||'');\n      st=String(st||'idle');\n      /* NOFACE: 全部状态统一 full 构图，永不怼脸 */\n\n[MEM_NOW]\nMemAvailable:     337088 kB\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:36:17Z",
+    "elapsed_ms": 1071,
+    "via": "relay",
+    "attempt_id": "30cbf7240e8d",
+    "fence_seen": 30126,
+    "cmd_sha256": "11b2be50f32f4abd",
+    "cmd_len": 838,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
