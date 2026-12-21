@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "ab4a17d24431",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[PRE]\n\n[START] pid=3425\n[HEALTH]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 0, \"hits\": 0, \"last_rms\": 0.0, \"vad_rms\": 600}\n[LOG]\n\n[PROC]\nu0_a264   3425  3406 18  2022 pts/0    00:00:01 python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917\n[END_ALL]\n",
+  "output_b64": "W1BSRV0KCltTVEFSVF0gcGlkPTM0MjUKW0hFQUxUSF0KeyJvayI6IHRydWUsICJzdmMiOiAibHgwNC1rd3MiLCAibW9kZSI6ICJrd3MiLCAiY2h1bmtzIjogMCwgImhpdHMiOiAwLCAibGFzdF9ybXMiOiAwLjAsICJ2YWRfcm1zIjogNjAwfQpbTE9HXQoKW1BST0NdCnUwX2EyNjQgICAzNDI1ICAzNDA2IDE4ICAyMDIyIHB0cy8wICAgIDAwOjAwOjAxIHB5dGhvbjMga3dzX3NlcnZlci5weSAtLXBvcnQgMTkwNTAgLS1seDA0IDE5Mi4xNjguNDMuMTAzOjE4OTE3CltFTkRfQUxMXQo=",
+  "stderr": "",
+  "received_at": "2026-12-21T07:54:59Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
