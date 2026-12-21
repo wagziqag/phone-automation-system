@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:06:51Z",
+  "schema_version": "2",
+  "cmd_id": "49852fc5e315",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "49852fc5e315",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[PCM_FILES]\n[CAP_DIR]\ntotal 4680\n-rw-rw---- 1 u0_a56 sdcard_rw  64044 2026-12-20 13:14 a1.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  64044 2026-12-20 13:14 a2.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  38444 2026-12-20 04:55 ahc_a.wav\n-rw-rw---- 1 u0_a56 sdcard_rw  38444 2026-12-20 04:52 ahc_b.wav\ndrwxrwx--x 2 u0_a56 sdcard_rw   4096 2026-12-21 11:48 bg\n-rw-rw---- 1 u0_a56 sdcard_rw  46837 2026-12-21 15:06 capsule.log\n-rw-rw---- 1 u0_a56 sdcard_rw   7210 2026-12-21 15:06 desk.log\n-rw-rw---- 1 u0_a56 sdcard_rw  25904 2026-12-20 13:55 desktop.html\n-rw-rw---- 1 u0_a56 sdcard_rw 196862 2026-12-21 14:32 desktop_v3.html\n-rw-rw---- 1 u0_a56 sdcard_rw 128044 2026-12-19 15:54 e2e2.wav\n-rw-rw---- 1 u0_a56 sdcard_rw 112044 2026-12-19 15:48 e2e_loop.wav\n-rw-rw---- 1 u0_a56 sdcard_rw    306 2026-12-21 15:05 evo.json\n-rw-rw---- 1 u0_a56 sdcard_rw    314 2026-12-16 15:16 hud.dbg\n-rw-rw---- 1 u0_a56 sdcard_rw      5 2026-12-20 16:46 hud.state\n-rw-rw---- 1 u0_a56 sdcard_rw     29 2026-12-21 14:52 intent.txt\n-rw-rw---- 1 u0_a56 sdcard_rw    164 2026-12-21 15:04 interact.json\n-rw-rw---- 1 u0_a56 sdcard_rw      3 2026-12-21 15:06 l2d.mouth\n-rw-rw---- 1 u0_a56 sdcard_rw      2 2026-12-21 12:27 l2d.on\n-rw-rw---- 1 u0_a56 sdcard_rw    322 2026-12-21 15:06 learn.json\n[SESSION374]\n  pid: 374\n  pid: 374\n  Channel count: 2\n  Audio source: 0 (default)\n  Channel count: 2\n  Audio source: 0 (default)\nExtendedTimestamp[2]  position: 156134204  time: 20517137435678\nInput thread 0xae483bc0, name AudioIn_26, tid 25071, type 3 (RECORD):\n  Standby: no\n  Channel count: 3\n  Audio source: 6 (voice recognition)\n       yes    374       9 A  0x100 00000001 0001000C  16000 0A4A28B0    639\n   12-21 12:06:56.565 AT::add       (0xaf52f780)     no    374       9 r1 0x000 00000001 0001000C  16000 00000000    639\n[END]\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:06:47Z",
+    "elapsed_ms": 642,
+    "via": "relay",
+    "attempt_id": "49852fc5e315",
+    "fence_seen": 27179,
+    "cmd_sha256": "8cc30463f65349ea",
+    "cmd_len": 519,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 25 $A 'echo [P"
+  }
+}
