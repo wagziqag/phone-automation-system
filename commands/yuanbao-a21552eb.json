@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [DO_GET]; timeout 8 sed -n \"93,112p\" $HOME/lx04/asrd.py </dev/null 2>/dev/null | head -c 1100; echo; echo [EP]; for p in /health /asr /transcribe /recognize; do printf \"%s=\" $p; timeout 4 curl -s -m 2 -o /dev/null -w %{http_code} http://127.0.0.1:18914$p </dev/null; echo; done; echo [SEG_LS]; timeout 8 adb -s 192.168.43.103:5555 shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240309.pcm 2>/dev/null\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [DO_GET]; timeout 8 sed -n \"93,112p\" $HOME/lx04/asrd.py </dev/null 2>/dev/null | head -c 1100; echo; echo [EP]; for p in /health /asr /transcribe /recognize; do printf \"%s=\" $p; timeout 4 curl -s -m 2 -o /dev/null -w %{http_code} http://127.0.0.1:18914$p </dev/null; echo; done; echo [SEG_LS]; timeout 8 adb -s 192.168.43.103:5555 shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240309.pcm 2>/dev/null\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:17:42Z",
+  "request_id": "a21552eb-7c4f-4d20-a056-6d454e6ea95b"
+}
