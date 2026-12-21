@@ -11,8 +11,9 @@ mkdir -p "$D/textures" "$P/textures"
 
 pull() {
   python3 -c '
-import sys, urllib.request as u, json, base64, hashlib, time
-url, name = sys.argv[1], sys.argv[2]
+import sys, urllib.request as u, urllib.parse as up, json, base64, hashlib, time
+base, rel, name = sys.argv[1], sys.argv[2], sys.argv[3]
+url = base + up.quote(rel, safe="/")
 url = url + ("&" if "?" in url else "?") + "t=" + str(int(time.time()))
 r = u.Request(url, headers={"User-Agent":"lx04-stage","Cache-Control":"no-cache"})
 d = json.load(u.urlopen(r, timeout=30))
@@ -21,7 +22,7 @@ open(name,"wb").write(b)
 local = hashlib.sha1(b"blob " + str(len(b)).encode() + b"\0" + b).hexdigest()
 print("[PULL]", name, "remote="+d["sha"][:8], "READBACK="+("OK" if local==d["sha"] else "MISMATCH"))
 if local != d["sha"]: sys.exit(3)
-' "$R/$1" "$D/$1"
+' "$R/" "$1" "$D/$1"
 }
 
 echo "===== FETCH ====="
