@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:47:58Z",
+  "schema_version": "2",
+  "cmd_id": "661a7555ac98",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "661a7555ac98",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[PID] 4643\n[KILL] simulated hard-kill, trap suppressed\n[PIDFILE_AFTER]\n4643\n\n[RERUN]\n[SKIP] omni-gateway already up\n[SPAWN] omni-gw-keep pid=5253 cmd=sh /data/data/com.termux/files/home/omni_gw_keep_v2.sh\n[SKIP] mqtt-broker already up\n[SKIP] deskbus already up\n[SKIP] kws-19050 already up\n[SKIP] mic-upstream-bridge already up\n[SKIP] lx04-asrd already up\n[SKIP] worldgen already up\n[OK]   omni-gateway\n[OK]   omni-gw-keep\n[OK]   mqtt-broker\n[OK]   deskbus\n[OK]   kws-19050\n[OK]   mic-upstream-bridge\n[OK]   lx04-asrd\n[OK]   worldgen\nFIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\n===== AUTOSTART END fail=0 =====\n\n[NEW_PID]\n5253\n\n[GWLOG]\n[12-21 16:34:56] CATALOG_FAIL tier0-dsh <urlopen error [Errno 111] Connection refused>\n[12-21 16:34:56] COOLDOWN tier0-dsh 120s err=URLError:<urlopen error [Errno 111] Connection refused>\n2026-12-21 16:46:02 KEEP v2 start pid=4643\n2026-12-21 16:47:43 KEEP v2 stale pidfile pid=4643, takeover\n2026-12-21 16:47:43 KEEP v2 start pid=5253\n\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:47:52Z",
+    "elapsed_ms": 10920,
+    "via": "relay",
+    "attempt_id": "661a7555ac98",
+    "fence_seen": 27721,
+    "cmd_sha256": "2dd9fe0941e0f75b",
+    "cmd_len": 568,
+    "cmd_head": "cd ~; P=$(cat .omni_gw_keep.pid 2>/dev/null); echo [PID] ${P"
+  }
+}
