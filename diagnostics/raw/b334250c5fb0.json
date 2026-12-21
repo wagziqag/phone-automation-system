@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:29:23Z",
+  "schema_version": "2",
+  "cmd_id": "b334250c5fb0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b334250c5fb0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "s_239930.pcm peak 73 rms 6.6 even_rms 9.3 even_pk 73 odd_rms 0.7 odd_pk 2 odd_nonzero 3244\ns_239931.pcm peak 29 rms 7.1 even_rms 10.0 even_pk 29 odd_rms 0.7 odd_pk 2 odd_nonzero 3202\ns_239932.pcm peak 45 rms 10.3 even_rms 14.6 even_pk 45 odd_rms 0.7 odd_pk 3 odd_nonzero 3226\ns_239933.pcm peak 82 rms 15.6 even_rms 22.0 even_pk 82 odd_rms 0.7 odd_pk 2 odd_nonzero 3207\n[RESTART_COUNT]\n15\n12-21 15:27:22 [voice] probe rms=2 pk=11\n12-21 15:27:52 [voice] probe rms=3 pk=19\n12-21 15:28:23 [voice] probe rms=4 pk=18\n12-21 15:28:53 [voice] probe rms=2 pk=12\n[END]\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:29:18Z",
+    "elapsed_ms": 945,
+    "via": "relay",
+    "attempt_id": "b334250c5fb0",
+    "fence_seen": 27317,
+    "cmd_sha256": "ceeef434e8187803",
+    "cmd_len": 941,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data"
+  }
+}
