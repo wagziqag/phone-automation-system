@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:52:25Z",
+  "schema_version": "2",
+  "cmd_id": "accad6f0066d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "accad6f0066d",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[ARGS]\n32:from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer\n214:def main():\n216:    ap.add_argument(\"--port\", type=int, default=19050)\n217:    ap.add_argument(\"--lx04\", default=\"192.168.43.103:18917\")\n218:    ap.add_argument(\"--model\", default=MODEL_DIR)\n219:    ap.add_argument(\"--force-vad\", action=\"store_true\")\n220:    ap.add_argument(\"--vad-rms\", type=float, default=600)\n230:    srv = ThreadingHTTPServer((\"0.0.0.0\", args.port), Hd)\n232:    srv.serve_forever()\n[TAIL]\n        try:\n            self.engine.feed(data)\n        except Exception as e:\n            print(\"[feed] err\", e)\n        self._send(200, b'{\"ok\":true}', \"application/json\")\n\n\ndef main():\n    ap = argparse.ArgumentParser()\n    ap.add_argument(\"--port\", type=int, default=19050)\n    ap.add_argument(\"--lx04\", default=\"192.168.43.103:18917\")\n    ap.add_argument(\"--model\", default=MODEL_DIR)\n    ap.add_argument(\"--force-vad\", action=\"store_true\")\n    ap.add_argument(\"--vad-rms\", type=float, default=600)\n    args = ap.parse_args()\n\n    kws = None if args.force_vad else try_load_kws(args.model)\n    mode = \"kws\" if kws else \"vad\"\n\n    eng = Engine(kws, args.lx04, vad_rms=args.vad_rms)\n    Hd.engine = eng\n    Hd.mode = mode\n\n    srv = ThreadingHTTPServer((\"0.0.0.0\", args.port), Hd)\n    print(\"[kws] listening :%d mode=%s lx04=%s vad_rms=%.0f\" % (args.port, mode, args.lx04, args.vad_rms))\n    srv.serve_forever()\n\n\nif __name__ == \"__main__\":\n    main()\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:52:17Z",
+    "elapsed_ms": 42,
+    "via": "relay",
+    "attempt_id": "accad6f0066d",
+    "fence_seen": 27451,
+    "cmd_sha256": "cf288c3f44a6ecd1",
+    "cmd_len": 193,
+    "cmd_head": "echo [ARGS]; grep -n \"add_argument\\|def main\\|serve_forever\\"
+  }
+}
