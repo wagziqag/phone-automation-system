@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack; cp -a start-gateways.sh start-gateways.sh.bak_v1 2>/dev/null; for n in omni_gw_keep_v2.sh start-gateways.sh; do curl -fsS -m 25 \"$R/$n\" -o _pull.json </dev/null && python3 -c \"import json,base64;open('$n','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\" && echo \"[PULL] $n bytes=$(wc -c < $n)\"; done; chmod +x omni_gw_keep_v2.sh start-gateways.sh; echo [SYNTAX]; bash -n start-gateways.sh && sh -n omni_gw_keep_v2.sh && echo SYNTAX_OK; echo [READBACK]; grep -n \"keep_v2\\|preclean\\|FIXED\" start-gateways.sh | head -8; echo [STALE_LOCK]; ls -ld ~/.omni_gw_keep.lock 2>/dev/null || echo NO_LOCK; echo [END_ALL]",
+  "cmd": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack; cp -a start-gateways.sh start-gateways.sh.bak_v1 2>/dev/null; for n in omni_gw_keep_v2.sh start-gateways.sh; do curl -fsS -m 25 \"$R/$n\" -o _pull.json </dev/null && python3 -c \"import json,base64;open('$n','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\" && echo \"[PULL] $n bytes=$(wc -c < $n)\"; done; chmod +x omni_gw_keep_v2.sh start-gateways.sh; echo [SYNTAX]; bash -n start-gateways.sh && sh -n omni_gw_keep_v2.sh && echo SYNTAX_OK; echo [READBACK]; grep -n \"keep_v2\\|preclean\\|FIXED\" start-gateways.sh | head -8; echo [STALE_LOCK]; ls -ld ~/.omni_gw_keep.lock 2>/dev/null || echo NO_LOCK; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 75,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:44:31Z",
+  "request_id": "0ac3137a-9d9f-4a16-8b60-fcbbd035ad0a"
+}
