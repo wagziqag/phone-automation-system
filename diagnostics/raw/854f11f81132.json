@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:35:06Z",
+  "schema_version": "2",
+  "cmd_id": "854f11f81132",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "854f11f81132",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "PAR_START\nAAA_DONE\nBBB_DONE\nCCC_DONE\nPAR_END_ELAPSED=2\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:35:01Z",
+    "elapsed_ms": 2081,
+    "via": "relay",
+    "attempt_id": "854f11f81132",
+    "fence_seen": 26159,
+    "cmd_sha256": "94e83e09625143c4",
+    "cmd_len": 161,
+    "cmd_head": "echo PAR_START; T=$(date +%s); (sleep 2; echo AAA_DONE) & (s"
+  }
+}
