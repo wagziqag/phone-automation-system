@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "P=$HOME/capsule/src/com/lx04/capsule; echo [VS_KEY]; timeout 8 grep -nE \"hb|thr|floor|quiet|ring|\\\"state\\\"|rms|peak|\\.read\\(|AudioRecord|seg\" $P/VoiceService.java | head -60; echo [SEG_SRC]; timeout 8 grep -rln \"switch_result\\|quiet=\\|ev=\\\"seg\\\"\\|ev=seg\" $P | head -8; echo [END]",
+  "cmd": "P=$HOME/capsule/src/com/lx04/capsule; echo [VS_KEY]; timeout 8 grep -nE \"hb|thr|floor|quiet|ring|\\\"state\\\"|rms|peak|\\.read\\(|AudioRecord|seg\" $P/VoiceService.java | head -60; echo [SEG_SRC]; timeout 8 grep -rln \"switch_result\\|quiet=\\|ev=\\\"seg\\\"\\|ev=seg\" $P | head -8; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T23:44:15Z",
+  "request_id": "1f9d800b-ae17-4678-ac69-fbf1ec8e5033"
+}
