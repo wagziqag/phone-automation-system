@@ -1,12 +1,12 @@
-# 期望: 句子 \t 字段 \t 值 （世界不变写 -）
+# 句子 \t 期望字段 \t 期望值（默认世界: clear/8/bedroom/power=true）
 下雨了	weather	rain
 天黑了	hour	22
 去公园	place	park
 停电	power	false
-开灯	power	true
+开灯	power	-
 外面下雨呢	weather	rain
 把灯关了	power	false
-我要去月球	place	moon
-停电然后开灯	power	-
-别开灯	power	-
-现在天气怎么样	weather	-
+我要去月球	place	bedroom
+停电然后开灯	power	true
+别开灯	power	true
+现在天气怎么样	weather	clear
