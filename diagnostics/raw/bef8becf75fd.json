@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:48:46Z",
+  "schema_version": "2",
+  "cmd_id": "bef8becf75fd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "bef8becf75fd",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[GHDOMAIN]\n200/1.621309 #1 rc=0\n200/1.057886 #2 rc=0\n200/0.857576 #3 rc=0\n[TLS_DETAIL]\n* ALPN: curl offers h2,http/1.1\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n* SSL Trust Anchors:\n*   CAfile: /data/data/com.termux/files/usr/etc/tls/cert.pem\n*   CApath: /data/data/com.termux/files/usr/etc/tls/certs\n* Recv failure: Connection reset by peer\n* TLS connect error: error:00000000:lib(0)::reason(0)\n* OpenSSL SSL_connect: Connection reset by peer in connection to raw.githubusercontent.com:443 \n\n[RESOLV]\ntimeout: failed to run command ‘getent’: No such file or directory\n\ntimeout: failed to run command ‘getent’: No such file or directory\n\n[ROUTE]\ntimeout: failed to run command ‘ip’: No such file or directory\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:48:41Z",
+    "elapsed_ms": 3976,
+    "via": "relay",
+    "attempt_id": "bef8becf75fd",
+    "fence_seen": 26225,
+    "cmd_sha256": "c1cfa7a8d9f10eb6",
+    "cmd_len": 666,
+    "cmd_head": "echo [GHDOMAIN]; for i in 1 2 3; do timeout 9 curl -s -m 7 -"
+  }
+}
