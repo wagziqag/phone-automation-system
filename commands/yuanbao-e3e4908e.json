@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [KWS_FEED]; sed -n '86,175p' ~/kws_server.py 2>/dev/null; echo [KWS_HTTP]; sed -n '176,300p' ~/kws_server.py 2>/dev/null | head -c 3000; echo; echo [KEYWORDS]; cat ~/kws-model/keywords.txt 2>/dev/null | head -c 400; echo; echo [KWS_LOG]; tail -12 ~/kws.log 2>/dev/null | head -c 900; echo [END_ALL]",
+  "cmd": "echo [KWS_FEED]; sed -n '86,175p' ~/kws_server.py 2>/dev/null; echo [KWS_HTTP]; sed -n '176,300p' ~/kws_server.py 2>/dev/null | head -c 3000; echo; echo [KEYWORDS]; cat ~/kws-model/keywords.txt 2>/dev/null | head -c 400; echo; echo [KWS_LOG]; tail -12 ~/kws.log 2>/dev/null | head -c 900; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:50:38Z",
+  "request_id": "e3e4908e-4009-47e2-b441-1e918f1c5e85"
+}
