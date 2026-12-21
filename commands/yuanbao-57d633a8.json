@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 60 python3 -c 'import json; d=json.load(open(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\")); K=[\"hireanimal\",\"collectenergy\",\"feedanimal\",\"answerquestion\",\"harvestproduce\"]; R=[(n[\"featureId\"],n.get(\"seen\")) for n in d[\"nodes\"] if (n.get(\"featureId\") or \"\").startswith(\"rpc_observe\") and any(k in (n.get(\"featureId\") or \"\").lower() for k in K)]; print(\"==HIT_NODES\",len(R)); print(\"==SAMPLES\",R[:10]); print(\"==SEEN_SUM\",sum(x[1] or 0 for x in R))' && echo END",
+  "cmd": "timeout 60 python3 -c 'import json; d=json.load(open(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\")); K=[\"hireanimal\",\"collectenergy\",\"feedanimal\",\"answerquestion\",\"harvestproduce\"]; R=[(n[\"featureId\"],n.get(\"seen\")) for n in d[\"nodes\"] if (n.get(\"featureId\") or \"\").startswith(\"rpc_observe\") and any(k in (n.get(\"featureId\") or \"\").lower() for k in K)]; print(\"==HIT_NODES\",len(R)); print(\"==SAMPLES\",R[:10]); print(\"==SEEN_SUM\",sum(x[1] or 0 for x in R))' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:16:29Z",
+  "request_id": "57d633a8-eb58-42cd-b98e-f6069e5306f8"
+}
