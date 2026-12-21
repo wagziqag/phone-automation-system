@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T19:19:55Z",
+  "schema_version": "2",
+  "cmd_id": "d8563daeeede",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d8563daeeede",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 03:19:34\n[RC]\n0\n-rw-------. 1 u0_a264 u0_a264 22694186 Dec 22 03:19 /data/data/com.termux/files/home/vfly.apk\n\n[ASSETS]\nassets/asr/common.jet 6774838\nlib/armeabi/libcwatchdog.so 13644\nlib/armeabi/libmp3lame.so 177396\nlib/armeabi/libttsnotemsc.so 2371772\nMATCH 4 ALL 668\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T19:19:44Z",
+    "elapsed_ms": 9734,
+    "via": "relay",
+    "attempt_id": "d8563daeeede",
+    "fence_seen": 29821,
+    "cmd_sha256": "8a66e551aace785b",
+    "cmd_len": 685,
+    "cmd_head": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/"
+  }
+}
