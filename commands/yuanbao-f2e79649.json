@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [GW_V1]; timeout 5 curl -s http://127.0.0.1:18901/v1/models </dev/null | head -c 300; echo; echo [GW_SRC]; timeout 8 grep -nE \"chat|completions|/v1|tier|def do_POST|def do_GET|alive\" $HOME/omni_fallback_gateway.py 2>/dev/null | head -20; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [INTENT]; timeout 8 $A shell \"cat $P/intent.txt; echo; ls -l $P/intent.txt $P/l2d.mouth $P/l2d.on\" </dev/null 2>/dev/null; echo [8083]; timeout 12 $A shell \"for p in 8083 18917 18879; do for e in /status /scenes /health /dump; do printf \\\"%s%s=\\\" \\$p \\$e; curl -s -m 1 -o /dev/null -w %{http_code} http://127.0.0.1:\\$p\\$e 2>/dev/null; echo; done; done\" </dev/null 2>/dev/null; echo [TRACE]; timeout 20 python3 $HOME/trace_probe.py 2>/dev/null | tail -1; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [GW_V1]; timeout 5 curl -s http://127.0.0.1:18901/v1/models </dev/null | head -c 300; echo; echo [GW_SRC]; timeout 8 grep -nE \"chat|completions|/v1|tier|def do_POST|def do_GET|alive\" $HOME/omni_fallback_gateway.py 2>/dev/null | head -20; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [INTENT]; timeout 8 $A shell \"cat $P/intent.txt; echo; ls -l $P/intent.txt $P/l2d.mouth $P/l2d.on\" </dev/null 2>/dev/null; echo [8083]; timeout 12 $A shell \"for p in 8083 18917 18879; do for e in /status /scenes /health /dump; do printf \\\"%s%s=\\\" \\$p \\$e; curl -s -m 1 -o /dev/null -w %{http_code} http://127.0.0.1:\\$p\\$e 2>/dev/null; echo; done; done\" </dev/null 2>/dev/null; echo [TRACE]; timeout 20 python3 $HOME/trace_probe.py 2>/dev/null | tail -1; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:25:10Z",
+  "request_id": "f2e79649-021d-4289-856b-56c540e796f5"
+}
