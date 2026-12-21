@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "contract_id": "lx04_module_wiring_v1",
+  "probe_ids": ["9073fc086987", "bbd9aacddb01"],
+  "probe_time": "2026-12-22 05:25:31 / 05:26:03 UTC+8",
+  "verdict": "19050 的 fire() 命中回调早已存在，但目标是空的 LX04:18917；零改动可读的命中信号只有 /health 的 hits 增量。有效对接 = 用编排器粘已有端点，不新造服务、不改 APK、不动 4.py。",
+  "modules": [
+    {
+      "name": "KWS 仲裁者",
+      "endpoint": "127.0.0.1:19050",
+      "health": {"ok": true, "svc": "lx04-kws", "mode": "kws", "chunks": 5, "hits": 0, "last_rms": 33.9, "vad_rms": 600},
+      "in": "POST /mic ← mic_upstream_bridge.py，body=struct.pack('<%dh', *a) raw int16 16k mono",
+      "out": "fire() → POST http://192.168.43.103:18917/dev?kind=wake&state=doubao（_hit 里 daemon Thread）",
+      "trace_field": "note=命中文本（fire 的第三参）",
+      "failure_semantics": "hits 计数只增不减；/reset 可清零；回调失败不影响 hits 累加",
+      "status": "活着但哑弹：18917 当前四端点全空"
+    },
+    {
+      "name": "上行预处理器",
+      "endpoint": "mic_upstream_bridge.py",
+      "in": "LX04 pcm/seg_*.pcm（2 通道交错，偶数路真麦）",
+      "out": "POST http://127.0.0.1:19050/mic",
+      "treatment": "拆偶数路 → gain16 → thr30/floor3 门控 → 只有 200/204 才消耗 seq",
+      "status": "连续 posted=0（上游 seq=240314 停写），非本模块故障"
+    },
+    {
+      "name": "ASR 服务",
+      "endpoint": "127.0.0.1:18914",
+      "model": "asr14 (30.9MB streaming zipformer transducer, encoder int8 + decoder fp32 + joiner int8)",
+      "in": "GET /listen?seg=N（N=1..8），fetch() 当前走 adb shell tinycap -D 0 -d 3（D3c 回采参考，已判死）",
+      "out": "/listen → {ok,text,segs,ms,reason,rms,seq,bytes}，reason=ok|silent|norec；/last → {ok,text,ts}",
+      "stream": "/stream/begin 返回空 sid；/stream/poll 与 /stream/end 均 {ok:false,final:true,err:'stream not supported'}",
+      "trace_field": "seq（可作 req_id 来源）",
+      "status": "模型已加载且可用，HTTP 层流式为空壳、采集源是死路"
+    },
+    {
+      "name": "聚合网关",
+      "endpoint": "127.0.0.1:18901",
+      "in": "OpenAI 兼容 /v1/*，模型名透传（调用方用 auto 泛指），tier 可用 model 字段覆盖",
+      "out": "/v1/models → 模型列表；/v1/chat/completions；/health → {ok,alive_tiers,tiers,sensitive_policy:'trusted-only+503'}",
+      "governance": "tier 分级兜底 + tier_timeout_s=30 + cooldown；CLIENT_ERR 不进 cooldown",
+      "status": "alive_tiers=[tier0-dsh,tier3-ovh]，活着"
+    },
+    {
+      "name": "舞台/渲染",
+      "endpoint": "adb → com.lx04.capsule/.StageReceiver",
+      "in": "am broadcast -n com.lx04.capsule/.StageReceiver --es event <E>（Android 8.0+ 显式广播）",
+      "out": "互动映射与广播.json 的 8 条标准指令 → stage.model3.json 的 interactions",
+      "status": "_capsule_stage/StageReceiver/MemAvailable 在 avatar.html 精确计数全 0；l2d.on=0；8083 四端点全空；Receiver 是否已编译进 APK 未核"
+    },
+    {
+      "name": "TTS",
+      "endpoint": "adb → com.iflytek.vflynote/.activity.ability.TtsAbilityActivity",
+      "in": "am start -a com.iflytek.vflynote.ability.tts --es text <文本>（extra=text 已盖章）",
+      "out": "系统 tts_default_synth=com.iflytek.vflynote；rate=141/pitch=151 偏高",
+      "guard": "半双工 + playhead_done/400ms 兜底 + 段间只在取消整句时 stop",
+      "status": "入口可用，真实出声未验"
+    },
+    {
+      "name": "意图落盘",
+      "endpoint": "LX04 files/intent.txt",
+      "format": "key|back|2026-12-22 03:09:33（三段式，29B）",
+      "note": "当前是触屏/按键意图；语音 final 写入须按同一格式并先备份，或先只写 MI9 spool 影子文件",
+      "status": "通道存在且可读，非语音 ASR 文本"
+    },
+    {
+      "name": "观测底座",
+      "endpoint": "trace_probe.py（MI9 $HOME）",
+      "out": "同一 trace_id 的 7 条 schema_version=2 事件 + verdict.chain",
+      "status": "7/7 自检；chain={kws_ok:true,gw_ok:true,hb_fresh:true,audio_real:false,upstream_stalled:true}"
+    }
+  ],
+  "wiring": {
+    "path_A_zero_restart": {
+      "description": "编排器轮询 19050 /health 的 hits 增量作为 fire() 的事件等价物",
+      "changes": "只新增 MI9 侧编排器进程；零重启、零 APK 改动、零设备写入（shadow 默认）",
+      "advantage": "符合只读/可回滚灰度授权；18917 空端口与『重启 19050 属人审』两个障碍都绕开",
+      "cost": "最多 interval(默认 2s) 的命中延迟；hits 只给计数不给命中文本，trace 的 note 需另补"
+    },
+    "path_B_event_driven": {
+      "description": "把 kws_server.py 的 --lx04 从 192.168.43.103:18917 改指编排器端口，由 fire() 直推",
+      "changes": "重启 19050（人审/重启级）",
+      "advantage": "事件驱动、延迟最低，且能拿到 fire() 的 note=命中文本",
+      "cost": "触碰唯一 KWS 仲裁者；必须保留 path_A 作回落"
+    }
+  },
+  "orchestrator": {
+    "file": "orchestrator.py",
+    "state_machine": "IDLE→LISTENING→THINKING→SPEAKING→TAIL_GUARD→IDLE，generation 单调递增",
+    "selftest": "24/24",
+    "shadow_demo": "--once --shadow --force-hits 1 --demo-text STAGE_GREET → 10 条事件、0 真实调用、receipt=completed(readback=true)",
+    "disciplines": [
+      "hits 未增不触发；同 hits 不重放",
+      "partial 只上屏，final 才进意图",
+      "未知意图 → unknown，不猜测、不重放",
+      "打断升 generation，旧代次回调全部丢弃",
+      "speaking 期间上行暂停但 KWS 仲裁者仍监听",
+      "400ms 尾音保护 + mouth 强制归零",
+      "accepted ≠ completed；completed 必回读（/last 与 final 一致）",
+      "req_id 用后即锁、幂等不重放",
+      "只降不升五阶阶梯；网关失败可退避重试，INVALID_ARGS/RESOURCE_MISSING 不重试",
+      "实时事件只在 MI9 loopback 与本机 adb，绝不进 Gitee 三字段队列"
+    ]
+  },
+  "enable_order": [
+    {"step": "P0", "name": "修 seg 落盘 + hb 四态化", "level": "需人审（APK/设置层）", "gate": "seq>240314、[EV] ev=seg 重现、rms 三位数；在此之前冻结 MI9 侧 gain/threshold 灰度"},
+    {"step": "P1", "name": "用 seg_240309.pcm 验 asr14", "level": "只读", "gate": "输出非空、无重复字"},
+    {"step": "P2", "name": "/listen 采集源改读 pcm/seg_*.pcm 偶数路", "level": "可回滚灰度（改 asrd.py，MI9 侧）", "gate": "/listen?seg=3 返回真文本"},
+    {"step": "P3", "name": "用已有 OnlineRecognizer 补 /stream/*", "level": "可回滚灰度", "gate": "begin 非空 sid、poll 出 partial、end 出 final"},
+    {"step": "P4", "name": "编排器 shadow 上线", "level": "只读/可回滚灰度", "gate": "hits 增量能串出完整 trace 事件链，零真实调用"},
+    {"step": "P5", "name": "编排器 live 接舞台/TTS/网关", "level": "需人审", "gate": "必回读；unknown 不重放；实时事件不进 Gitee 队列"},
+    {"step": "P6", "name": "path_B 改 fire() 直推", "level": "需人审/重启 19050", "gate": "path_A 保留回落；note=命中文本进 trace"},
+    {"step": "P7", "name": "真人验收", "level": "需真人配合", "gate": "唤醒×10 → 意图 → 舞台动作 → TTS → 口型归零 → receipt completed"}
+  ],
+  "redlines": [
+    "不动 4.py / boot / 分区", "不 force-stop com.xiaomi.micolauncher", "不写 mic mute=true",
+    "不引 AGPL/GPL/LGPL 进 capsule", "不复制讯飞 .so/.jet/speaker.cfg、不声明 AppID",
+    "LX04 零 Key", "unknown 一律不重放", "必回读才报成功", "降级只降不升",
+    "实时事件不进 Gitee 三字段队列", "沙盒不编译 APK，编译在 MI9"
+  ]
+}
