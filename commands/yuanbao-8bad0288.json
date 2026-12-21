@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 30 python3 -c \"import os;p='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java';s=open(p).read();print('SEENOFRAW',s.count('seenOfRaw'));print('AWAIT',s.count('awaitSeenDelta'));print('BAK',os.path.exists(p+'.bak_p0_2'));q='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java';print('MGR_HALT','haltRequested' in open(q).read())\"; echo PROBE_RC=$?; echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 30 python3 -c \"import os;p='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java';s=open(p).read();print('SEENOFRAW',s.count('seenOfRaw'));print('AWAIT',s.count('awaitSeenDelta'));print('BAK',os.path.exists(p+'.bak_p0_2'));q='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java';print('MGR_HALT','haltRequested' in open(q).read())\"; echo PROBE_RC=$?; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:36:45Z",
+  "request_id": "8bad0288-e0ad-40b7-9d9d-ddd9d753a4b3"
+}
