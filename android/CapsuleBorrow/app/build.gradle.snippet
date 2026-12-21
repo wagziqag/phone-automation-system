@@ -1,0 +1,16 @@
+// 合入 capsule 现有 app/build.gradle 的最小增量（API 27 / 32 位 armeabi 兼容）
+android {
+    compileSdk 34
+    defaultConfig {
+        minSdk 27            // LX04 Android 8.1
+        targetSdk 27         // 不抬到 34，避免 8.1 上的行为变更
+        ndk { abiFilters += listOf("armeabi-v7a", "armeabi") }   // MT8167 32 位，禁 arm64-only 产物
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    // 纯标准库 + Android SDK；零第三方、零 GPL/AGPL/LGPL 依赖
+}
