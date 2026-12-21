@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T05:23:26Z",
+  "schema_version": "2",
+  "cmd_id": "b904462e58b7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "b904462e58b7",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==LINES 378 BAK_LINES 350\n==GREP ['190:int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);', '241:private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {']\n==SEENOF_HEAD\n    private static int seenOf(String candidate) {\n        int raw = seenOfRaw(candidate);\n        if (raw >= 0) return raw;\n        try {\n            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n            if (nodes == null || nodes.isEmpty() || candidate == null) return -1;\n            int p = candidate.lastIndexOf(':');\n            String t = (p >= 0 ? candidate.substring(p + 1) : candidate).toLowerCase();\n==TAIL             if (n <= 0) {\n                return \"\";\n            }\n            return new String(buf, 0, n, \"UTF-8\");\n        } catch (Throwable t) {\n            return null;\n        } finally {\n            if (fis != null) {\n                try {\n                    fis.close();\n                } catch (Throwable ignored) {\n                }\n            }\n        }\n    }\n}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T05:22:59Z",
+    "elapsed_ms": 62,
+    "via": "relay",
+    "attempt_id": "b904462e58b7",
+    "fence_seen": 26676,
+    "cmd_sha256": "24b56525e73462f0",
+    "cmd_len": 637,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
