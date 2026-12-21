@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; R=/sdcard/Android/data/com.lx04.capsule/files/res; echo [MODEL3_TAIL]; timeout 12 $A shell \"tail -c 2600 $R/haru/haru_greeter_t03.model3.json\" </dev/null 2>/dev/null; echo; echo [KEYS]; timeout 10 $A shell \"grep -o \\\"HitAreas\\|_capsule_stage\\|interactions\\|DisplayInfo\\|cdi3\\|background\\|layers\\\" $R/haru/haru_greeter_t03.model3.json | sort | uniq -c\" </dev/null 2>/dev/null; echo [CDI3]; timeout 8 $A shell \"ls -l $R/haru/*cdi3* 2>/dev/null || echo NO_CDI3\" </dev/null 2>/dev/null; echo [MODELS_JSON]; timeout 8 $A shell \"cat $R/models.json 2>/dev/null\" </dev/null 2>/dev/null | head -c 700; echo; echo [AVATAR_HTML_KEYS]; timeout 10 $A shell \"grep -o \\\"_capsule_stage\\|HitAreas\\|interactions\\|background\\|layers\\|stage_set\\|model3.json\\|texture\\\" $R/avatar.html 2>/dev/null | sort | uniq -c\" </dev/null 2>/dev/null; echo [PNG_REAL]; timeout 12 $A shell \"ls -l $R/haru/haru_greeter_t03.1024/\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; R=/sdcard/Android/data/com.lx04.capsule/files/res; echo [MODEL3_TAIL]; timeout 12 $A shell \"tail -c 2600 $R/haru/haru_greeter_t03.model3.json\" </dev/null 2>/dev/null; echo; echo [KEYS]; timeout 10 $A shell \"grep -o \\\"HitAreas\\|_capsule_stage\\|interactions\\|DisplayInfo\\|cdi3\\|background\\|layers\\\" $R/haru/haru_greeter_t03.model3.json | sort | uniq -c\" </dev/null 2>/dev/null; echo [CDI3]; timeout 8 $A shell \"ls -l $R/haru/*cdi3* 2>/dev/null || echo NO_CDI3\" </dev/null 2>/dev/null; echo [MODELS_JSON]; timeout 8 $A shell \"cat $R/models.json 2>/dev/null\" </dev/null 2>/dev/null | head -c 700; echo; echo [AVATAR_HTML_KEYS]; timeout 10 $A shell \"grep -o \\\"_capsule_stage\\|HitAreas\\|interactions\\|background\\|layers\\|stage_set\\|model3.json\\|texture\\\" $R/avatar.html 2>/dev/null | sort | uniq -c\" </dev/null 2>/dev/null; echo [PNG_REAL]; timeout 12 $A shell \"ls -l $R/haru/haru_greeter_t03.1024/\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:19:07Z",
+  "request_id": "e23d7ba4-f101-4da9-828f-f4877771e54a"
+}
