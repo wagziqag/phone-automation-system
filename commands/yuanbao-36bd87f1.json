@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [MI9_JAVA]; ls ~/*.java ~/capsule/*.java 2>/dev/null | head -30; grep -niE \"VOICE_COMMUNICATION|VOICE_RECOGNITION|AudioSource|AudioRecord|hook|thr|floor|gain\" ~/*.java 2>/dev/null | head -45; echo [MI9_CFG]; grep -rniE \"thr|floor|gain|voice\" ~/phone-automation-system/*.json ~/capsule/*.json 2>/dev/null | head -25; A=\"adb -s 192.168.43.103:5555 shell\"; echo [LX04_LOG]; timeout 15 $A 'grep -niE \"hook|start|source|gain|thr|floor\" /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | tail -22' 2>&1 | head -c 1500; echo [LX04_CFG]; timeout 15 $A 'ls -l /sdcard/Android/data/com.lx04.capsule/files/*.json 2>/dev/null | head -25; echo [APK]; pm path com.lx04.capsule; echo [END]' 2>&1 | head -c 1200; echo [END_ALL]",
+  "cmd": "echo [MI9_JAVA]; ls ~/*.java ~/capsule/*.java 2>/dev/null | head -30; grep -niE \"VOICE_COMMUNICATION|VOICE_RECOGNITION|AudioSource|AudioRecord|hook|thr|floor|gain\" ~/*.java 2>/dev/null | head -45; echo [MI9_CFG]; grep -rniE \"thr|floor|gain|voice\" ~/phone-automation-system/*.json ~/capsule/*.json 2>/dev/null | head -25; A=\"adb -s 192.168.43.103:5555 shell\"; echo [LX04_LOG]; timeout 15 $A 'grep -niE \"hook|start|source|gain|thr|floor\" /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | tail -22' 2>&1 | head -c 1500; echo [LX04_CFG]; timeout 15 $A 'ls -l /sdcard/Android/data/com.lx04.capsule/files/*.json 2>/dev/null | head -25; echo [APK]; pm path com.lx04.capsule; echo [END]' 2>&1 | head -c 1200; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:34:41Z",
+  "request_id": "36bd87f1-42df-4123-a844-73061e68dab0"
+}
