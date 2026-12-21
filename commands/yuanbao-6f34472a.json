@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [AUDIT-LX04]; date -u +%FT%TZ; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; echo [LX-NETSTAT]; timeout 12 $A shell netstat -tlnp 2>/dev/null | head -25; echo [LX-TCP]; timeout 10 $A shell \"cat /proc/net/tcp /proc/net/tcp6\" </dev/null | awk \"\\$4==\\\"0A\\\"{print \\$2}\" | sort -u; echo [LX-PS]; timeout 10 $A shell \"ps -A 2>/dev/null | grep -Ei \\\"adbd|sshd|python|termux|http\\\" | head -15\" </dev/null; echo [LX-RUNAS]; timeout 10 $A shell \"run-as com.lx04.capsule ls files/www 2>&1 | head -6\" </dev/null; echo [LX-APK]; timeout 10 $A shell \"pm path com.lx04.capsule; dumpsys package com.lx04.capsule | grep -E \\\"versionCode|versionName\\\" | head -4\" </dev/null; echo [LX-CURL]; timeout 8 $A shell \"command -v curl; command -v python3; command -v ss\" </dev/null; echo [END]",
+  "cmd": "echo [AUDIT-LX04]; date -u +%FT%TZ; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; echo [LX-NETSTAT]; timeout 12 $A shell netstat -tlnp 2>/dev/null | head -25; echo [LX-TCP]; timeout 10 $A shell \"cat /proc/net/tcp /proc/net/tcp6\" </dev/null | awk \"\\$4==\\\"0A\\\"{print \\$2}\" | sort -u; echo [LX-PS]; timeout 10 $A shell \"ps -A 2>/dev/null | grep -Ei \\\"adbd|sshd|python|termux|http\\\" | head -15\" </dev/null; echo [LX-RUNAS]; timeout 10 $A shell \"run-as com.lx04.capsule ls files/www 2>&1 | head -6\" </dev/null; echo [LX-APK]; timeout 10 $A shell \"pm path com.lx04.capsule; dumpsys package com.lx04.capsule | grep -E \\\"versionCode|versionName\\\" | head -4\" </dev/null; echo [LX-CURL]; timeout 8 $A shell \"command -v curl; command -v python3; command -v ss\" </dev/null; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:41:43Z",
+  "request_id": "6f34472a-7d76-4709-a6bd-f1bdd678d1db"
+}
