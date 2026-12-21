@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:25:06Z",
+  "schema_version": "2",
+  "cmd_id": "30eaed9ae710",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "30eaed9ae710",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[RESTORE]\nconfirmed\n[STATUS]\nmodule=lx04_overlay_gate version=v1.0.0\ncfg_hash=63a61ce64a8f cfg=ttl=120,grace=3,poll=2,target=com.android.systemui,op=SYSTEM_ALERT_WINDOW,capsule=off,schema=2,state=3\nappops=default overlay_visible=1\nresumed=    mResumedActivity: ActivityRecord{4811035 u0 com.lx04.capsule/.FaceActivity t5782}\nactive=ON armed=no\nwatch_pid=none\nbus=/sdcard/lx04/bus/overlay.state\n{\"ts\":1797823215,\"req_id\":\"none\",\"cfg_hash\":\"63a61ce64a[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:24:59Z",
+    "elapsed_ms": 4567,
+    "via": "relay",
+    "attempt_id": "30eaed9ae710",
+    "fence_seen": 26101,
+    "cmd_sha256": "6169fea6880a23a2",
+    "cmd_len": 312,
+    "cmd_head": "echo [RESTORE]; timeout 10 adb -s 192.168.43.103:5555 shell "
+  }
+}
