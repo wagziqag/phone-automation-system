@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:02:06Z",
+  "schema_version": "2",
+  "cmd_id": "7cbb7864e01c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "7cbb7864e01c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]WINMID\n0b }\n      Window #12: WindowStateAnimator{cc9d0e8 }\n      Window #13: WindowStateAnimator{b04d301 }\n      Window #14: WindowStateAnimator{d1e55a6 }\n  Window #0 Window{19629b4 u0 com.android.systemui}:\n    mAttrs=WM.LayoutParams{(0,0)(fillx30) gr=#50 sim=#20 ty=2027 fl=#1000128 alpha=0.0 colorMode=0}\n    mHasSurface=true mShownPosition=[0,450] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #1 Window{2b0b6c6 u0 com.android.systemui}:\n    mAttrs=WM.LayoutParams{(0,0)(30xfill) gr=#55 sim=#20 ty=2027 fl=#1000128 alpha=0.0 colorMode=0}\n    mHasSurface=true mShownPosition=[770,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #2 Window{30344fa u0 com.android.systemui}:\n    mAttrs=WM.LayoutParams{(0,0)(30xfill) gr=#53 sim=#20 ty=2027 fl=#1000128 alpha=0.0 colorMode=0}\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #3 Window{1e5c508 u0 com.android.systemui}:\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=2006 fl=#1000118 fmt=-3 colorMode=0}\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #4 Window{3afaa66 u0 StatusBar}:\n    mAttrs=WM.LayoutParams{(0,0)(fillx36) gr=#30 sim=#10 ty=2000 fl=#81840048 fmt=-3 vsysui=0x600 colorMode=0}\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWi[B]TOPVIEW\n  ACTIVITY com.xiaomi.micolauncher/.Launcher d401e45 pid=1038\n    Local Activity 9415e1f State:\n          mHost=android.app.Activity$HostCallbacks@ffefc0e\n              mHost=android.app.Activity$HostCallbacks@ffefc0e\n        mHost=android.app.Activity$HostCallbacks@ffefc0e\n        mContainer=android.app.Activity$HostCallbacks@ffefc0e\n    View Hierarchy:\n      DecorView@4859f7c[Launcher]\n    Local FragmentActivity 9415e1f State:\n        mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n              mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n                  mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n            mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n        mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n            mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n        mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@f87a372\n              mHos[C]SETTINGS\naccessibility_display_magnification_enabled=0\naccessibility_display_magnification_scale=2.0\naccessibility_enabled=1\nenabled_accessibility_services=com.termux/com.termux.x11.utils.KeyInterceptor\ntouch_exploration_granted_accessibility_services=\n[D]SURF\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@3df1394\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=[E]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:01:56Z",
+    "elapsed_ms": 1230,
+    "via": "relay",
+    "attempt_id": "7cbb7864e01c",
+    "fence_seen": 25723,
+    "cmd_sha256": "d5e98f23d89d33eb",
+    "cmd_len": 822,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]WINMID\"; timeout 20 adb -s $"
+  }
+}
