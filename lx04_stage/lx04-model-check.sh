@@ -43,9 +43,13 @@ moc = fr.get('Moc') or d.get('Moc', '')
 if moc and not exists(moc): E('Moc 指向的文件不存在: %s' % moc)
 texs = fr.get('Textures') or d.get('Textures', []) or []
 # 引用文件存在性（表情/动作/物理/姿态/DisplayInfo）
-for k in ('Physics', 'Pose', 'DisplayInfo'):
+for k in ('Physics', 'Pose'):
     v = fr.get(k)
     if v and not exists(v): E('%s 指向的文件不存在: %s' % (k, v))
+# DisplayInfo(cdi3) 官方程序会忽略；缺它不影响出人，但 HitAreas 的 Drawable 序号就没了来源
+v = fr.get('DisplayInfo')
+if v and not exists(v):
+    W('%s 不存在：官方程序忽略此段，但 HitAreas 的 Drawable 序号失去来源（需 Cubism Viewer 核对或补 cdi3）' % v)
 for e in fr.get('Expressions', []) or []:
     f = e.get('File') if isinstance(e, dict) else e
     if f and not exists(f): E('Expressions %s 文件不存在: %s' % (e.get('Name') if isinstance(e, dict) else '?', f))
@@ -90,20 +94,24 @@ else:
         E('禁止开第二窗口（会复现黑方块）')
     if st.get('fps') and int(st['fps']) > 30: W('fps>30，LX04 建议恒定 30')
 
-# 5 HitAreas（"点击没反应"第一大坑：index 必须对上 Cubism Viewer 里的 Drawable 序号）
+# 5 HitAreas：官方规范用 Id/Name，文档建议的扩展是小写 id/name + index
+#   "点击没反应"第一大坑：index 必须对上 Cubism Viewer 里的 Drawable 序号
 has = d.get('HitAreas', []) or []
 for h in has:
-    if 'index' not in h: E('HitAreas %s 缺 index' % h.get('id'))
-    elif not isinstance(h['index'], int) or isinstance(h['index'], bool):
-        E('HitAreas %s 的 index 非整数（必须填 moc3 里真实 Drawable 序号）' % h.get('id'))
-    if not h.get('id'): E('HitAreas 缺 id')
+    hid = h.get('Id') or h.get('id')
+    if not hid: E('HitAreas 缺 Id/id')
+    if 'index' in h:
+        if not isinstance(h['index'], int) or isinstance(h['index'], bool):
+            E('HitAreas %s 的 index 非整数（必须填 moc3 里真实 Drawable 序号）' % hid)
+    else:
+        W('HitAreas %s 无 index：官方 model3.json 本就不带，需舞台层按 Name 映射或由 cdi3 提供 Drawable 序号' % hid)
 
 # 6 interactions：触发源 + do 键白名单
 ALLOW = {'motion', 'expression', 'stage_fx', 'stage_set'}
 FX = {'heart_burst', 'bg_warm', 'none'}
 SRC = {'tap', 'voice', 'scene'}
 ix = d.get('interactions', []) or []
-hit_ids = {h.get('id') for h in has}
+hit_ids = {h.get('Id') or h.get('id') for h in has}
 for n, it in enumerate(ix):
     on = it.get('on', {}); do = it.get('do', {})
     if on.get('source') not in SRC: E('interactions[%d].on.source 非法: %s' % (n, on.get('source')))
