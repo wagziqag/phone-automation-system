@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:03:09Z",
+  "schema_version": "2",
+  "cmd_id": "447586df5ee4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "447586df5ee4",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[PRE]\nstate: RUNNING\nowner_pid   : 25072\nsubdevices_avail: 0\n[TRY]\n[DURING]\nstate: RUNNING\nowner_pid   : 25072\nUnable to open PCM device (cannot open device '/dev/snd/pcmC0D1c': Device or resource busy)\nCaptured 0 frames\n-rw-rw-rw- 1 root root 44 2026-12-21 15:02 /data/local/tmp/aa.raw\n[POST]\nstate: RUNNING\nowner_pid   : 25072\nsubdevices_avail: 0\n[END]\n[A_RMS] bytes 0 peak 0 rms 0.0\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:03:03Z",
+    "elapsed_ms": 3610,
+    "via": "relay",
+    "attempt_id": "447586df5ee4",
+    "fence_seen": 27150,
+    "cmd_sha256": "ea25d2790197cc10",
+    "cmd_len": 1218,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 28 $A 'echo [P"
+  }
+}
