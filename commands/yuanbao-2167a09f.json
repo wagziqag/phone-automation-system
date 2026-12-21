@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 30 python3 -c \"import os;p='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java';s=open(p).read();b=open(p+'.bak_p0_2').read();print('CUR_LINES',len(s.splitlines()));print('CUR_seenOf',s.count('private static int seenOf('));print('CUR_await',s.count('private static int awaitSeenDelta('));print('CUR_raw',s.count('private static int seenOfRaw('));print('CUR_call',s.count('awaitSeenDelta(candidate, beforeSeen'));print('BAK_LINES',len(b.splitlines()));print('BAK_raw',b.count('seenOfRaw'));q='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java';print('MGR_halt',open(q).read().count('private static boolean haltRequested'))\"; echo PROBE_RC=$?; echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 30 python3 -c \"import os;p='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java';s=open(p).read();b=open(p+'.bak_p0_2').read();print('CUR_LINES',len(s.splitlines()));print('CUR_seenOf',s.count('private static int seenOf('));print('CUR_await',s.count('private static int awaitSeenDelta('));print('CUR_raw',s.count('private static int seenOfRaw('));print('CUR_call',s.count('awaitSeenDelta(candidate, beforeSeen'));print('BAK_LINES',len(b.splitlines()));print('BAK_raw',b.count('seenOfRaw'));q='app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java';print('MGR_halt',open(q).read().count('private static boolean haltRequested'))\"; echo PROBE_RC=$?; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:59:15Z",
+  "request_id": "2167a09f-01c2-43fe-971f-dba4e756098c"
+}
