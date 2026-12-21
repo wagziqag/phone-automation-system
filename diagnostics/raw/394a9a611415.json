@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:48:52Z",
+  "schema_version": "2",
+  "cmd_id": "394a9a611415",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "394a9a611415",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:48:47\n[ADB]\nList of devices attached\n192.168.43.103:5555\tdevice\n\n[BRIDGE_SRC]\n8:  LX04 capsule VoiceService 落盘 seg_*.pcm（2 通道交错，偶数位真麦 rms 9~22）\n9:      ↓ adb pull（只读，不改设备）\n11:      ↓ POST /mic  (raw int16 16k mono)\n15:  kws_server.py 已有 POST /mic、GET /health(chunks/hits/last_rms)、GET /reset；\n42:ADB = \"adb -s 192.168.43.103:5555\"\n44:LOCAL_DIR = os.path.expanduser(\"~/mic_seg_cache\")\n112:_last_connect = 0.0  # 限频：adb connect 每 30s 至多一次，防掉线期狂重连\n116:def reconnect_adb():\n117:    \"\"\"LX04 adb over TCP 掉线时重建连接；只读设备节点，不改 LX04 设置/进程。\n120:    global _last_connect\n122:    if now - _last_connect < CONNECT_COOLDOWN:\n123:        return False, \"connect_throttled\"\n124:    _last_connect = now\n125:    rc, out, err = sh(\"adb connect 192.168.43.103:5555\", 12)\n126:    return rc == 0 and \"connected\" in out, (\"connect_rc=%s:%s\" % (rc, out.strip()[:60]))\n130:    cmd = \"%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'\" % (ADB, REMOTE_DIR, limit)\n135:            ok, note = reconnect_adb()\n140:                return [], \"adb_ls_fail_after_connect:\" + err[:80]\n141:            return [], \"adb_ls_fail:\" + err[:80] + \" | reconnect:\" + note\n153:    req = urllib.request.Request(KWS_URL, data=body, method=\"POST\",\n167:        return {\"ok\": False, \"why\": note or \"no_seg\", \"posted\": 0, \"detail\": []}\n171:        seq = os.path.basename(r).replace(\"seg_\", \"\").replace(\".pcm\", \"\")\n175:        local = os.path.join(LOCAL_DIR, \"seg_%s.pcm\" % seq)\n190:                # ★ 只有真正投递成功才消耗 seq：回滚(gain1/thr200)或 POST 失败\n191:                #   后，同一 seg 仍须能被后续灰度重新处理，否则等于静默丢数据\n221:    # 构造 2 通道交错 seg：偶数路 rms≈10 真麦，奇数路恒零\n258:    # POST body 结构（不联网，只查打包长度）\n260:    chk(\"POST body=16000 字节\", len(body) == 16000)\n[BRIDGE_ONCE]\n{\"ok\": true, \"posted\": 0, \"detail\": [{\"seq\": \"240313\", \"skip\": \"dedup\"}, {\"seq\": \"240314\", \"skip\": \"dedup\"}, {\"seq\": \"240311\", \"skip\": \"dedup\"}], \"state\": {\"rounds\": 16349, \"posts\": 239}}\n\n[KWS_AFTER]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5, \"hits\": 0, \"last_rms\": 33.9, \"vad_rms\": 600}\n[LX_SEG_DIR]\n-rw-rw---- 1 u0_a56 sdcard_rw    120 2026-12-22 04:48 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-22 04:00 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240313.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-22 04:00 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240314.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw      7 2026-12-22 04:00 /sdcard/Android/data/com.lx04.capsule/files/pcm/seq\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-22 04:00 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240311.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-22 04:00 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240312.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-22 04:00 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240310.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-21 21:14 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240309.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-21 19:49 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240308.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-21 19:49 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240306.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-21 19:49 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240307.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw  32000 2026-12-21 19:49 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240304.pcm\n[LX_EV_SEG]\n12-22 04:46:10 [voice] probe rms=1 pk=6\n12-22 04:46:40 [voice] probe rms=1 pk=8\n12-22 04:47:10 [voice] probe rms=2 pk=10\n12-22 04:47:40 [voice] probe rms=3 pk=11\n12-22 04:48:11 [voice] probe rms=2 pk=8\n12-22 04:48:41 [voice] probe rms=1 pk=5\n[LX_18917]\n\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:48:49Z",
+    "elapsed_ms": 993,
+    "via": "relay",
+    "attempt_id": "394a9a611415",
+    "fence_seen": 30177,
+    "cmd_sha256": "388668ca93ea97f1",
+    "cmd_len": 932,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [ADB]; adb devices; echo [BRI"
+  }
+}
