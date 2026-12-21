@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:50:08Z",
+  "schema_version": "2",
+  "cmd_id": "442892b20999",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "442892b20999",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:49:59\n[SEQ]\n240314\n\nhb=\n{\"ts\":1797886198,\"rms\":0,\"peak\":0,\"quiet\":5,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"idle\",\"paused\":false}\n12\n[LAST_EV]\nk=48 cfg_hash=61dc6975 avail=334\n12-21 19:50:02 [EV] ev=apply_ok rss_before=152 rss_after=174 switch_result=ok reason=lv=3_fps=15_visual=0 cfg_hash=61dc6975 avail=316\n12-21 21:14:32 [EV] ev=seg rss_before=152 rss_after=244 switch_result=ok reason=seq=240309_n=16000_rms=1378_peak=25784 cfg_hash=61dc6975 avail=345\n12-22 04:00:49 [voice] start VOICE_COMMUNICATION 16k hook=on\n12-22 04:00:50 [EV] ev=seg rss_before=85 rss_after=85 switch_result=ok reason=seq=240310_n=16000_rms=2_peak=10 cfg_hash=745d30a6 avail=334\n12-22 04:00:50 [EV] ev=seg rss_before=85 rss_after=95 switch_result=ok reason=seq=240311_n=16000_rms=1_peak=8 cfg_hash=745d30a6 avail=330\n12-22 04:00:50 [EV] ev=seg rss_before=85 rss_after=98 switch_result=ok reason=seq=240312_n=16000_rms=1_peak=7 cfg_hash=745d30a6 avail=334\n12-22 04:00:51 [EV] ev=apply_ok rss_before=85 rss_after=99 switch_result=ok reason=lv=3_fps=15_visual=0 cfg_hash=745d30a6 avail=336\n12-22 04:00:51 [EV] ev=seg rss_before=85 rss_after=115 switch_result=ok reason=seq=240313_n=16000_rms=1_peak=7 cfg_hash=745d30a6 avail=339\n12-22 04:00:51 [EV] ev=seg rss_before=85 rss_after=118 switch_result=ok reason=seq=240314_n=16000_rms=1_peak=7 cfg_hash=745d30a6 avail=336\n[VOICE_SVC]\n  * ServiceRecord{1eccf02 u0 com.lx04.capsule/.VoiceService}\n    intent={cmp=com.lx04.capsule/.VoiceService}\n    app=ProcessRecord{a2ebc3 3003:com.lx04.capsule/u0a56}\n    isForeground=true foregroundId=4202 foregroundNoti=Notification(channel=lx04_voice pri=0 contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 color=0x00000000 vis=PRIVATE)\n    lastActivity=-7m3s560ms restartTime=-49m10s376ms createdFromFg=true\n  * ServiceRecord{c8a09db u0 com.lx04.capsule/.CapsuleAccessibilityService}\n    app=ProcessRecord{a2ebc3 3003:com.lx04.capsule/u0a56}\n    lastActivity=-50m10s406ms restartTime=-50m10s406ms createdFromFg=true\n[PCM_PROC]\nu0_a56        3003   349 1410140 117348 SyS_epoll_wait b174b268 S com.lx04.capsule\n[GAIN_SHADOW]\n  [OK] 输出样本数=8000\n  [OK] process 与 verdict 一致\n[SELFTEST] 15/15\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:50:01Z",
+    "elapsed_ms": 1359,
+    "via": "relay",
+    "attempt_id": "442892b20999",
+    "fence_seen": 30184,
+    "cmd_sha256": "95587c35a4c44bf8",
+    "cmd_len": 847,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
