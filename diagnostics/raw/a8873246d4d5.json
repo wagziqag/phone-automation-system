@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:04:28Z",
+  "schema_version": "2",
+  "cmd_id": "a8873246d4d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a8873246d4d5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[MENU]\n\n    private class AddUrl implements View.OnClickListener {\n        public void onClick(View v) {\n            final EditText et = new EditText(MenuEditActivity.this);\n            et.setInputType(InputType.TYPE_CLASS_TEXT);\n            et.setHint(\"http://192.168.43.103:8083/\");\n            new AlertDialog.Builder(MenuEditActivity.this)\n                    .setTitle(\"打开网址\")\n                    .setView(et)\n                    .setPositiveButton(\"下一步\", new DialogInterface.OnClickListener() {\n[HUD1]\n    private void buildDevices() {\n        devs.clear();\n\n        Dev mi9 = new Dev(\"MI9 算力\", \"192.168.43.166\", 18913);\n        addAct(mi9, \"播\", \"http\", \"http://192.168.43.166:18912/say?text=\" + enc(\"我在\"));\n        addAct(mi9, \"听\", \"http\", \"http://192.168.43.166:18913/listen?seg=2&back=1\");\n        devs.add(mi9);\n\n        Dev self = new Dev(\"LX04 本机\", \"127.0.0.1\", 0);\n[HUD2]\n        dbg(\"do=\" + k);\n        if (k.equals(\"shot\")) {\n            runSh(\"mkdir -p /sdcard/Android/data/com.lx04.capsule/files; screencap -p /sdcard/Android/data/com.lx04.capsule/files/shot_hud.png\");\n        } else if (k.equals(\"play\")) {\n            httpGet(\"http://192.168.43.166:18912/say?text=\" + enc(\"我在\"));\n        } else if (k.equals(\"listen\")) {\n            httpGet(\"http://192.168.43.166:18913/listen?seg=2&back=1\");\n        } else if (k.equals(\"desk\")) {\n            runSh(\"input keyevent 3\");\n        } else if (k.equals(\"fwd\")) {\n[PANEL]\nimport java.util.List;\n\n/**\n * 原生面板（B2 + B5 兜底）。\n * 原实现只加载 http://127.0.0.1:8083/panel，该端口停摆时面板整块不可用；\n * 现在默认走原生 UI，直接读写 lx04_l2d 的 model / fps_v1 / debug 三字段，\n * 网页面板作为可选入口保留，WebView 只在点击时才创建（省内存）。\n */\npublic class PanelActivity extends Activity {\n\n    static final String TAG = \"LX04PANEL\";\n\n    LinearLayout body;\n[CTL]\n24: *   GET /health                                  -> {\"ok\":true,\"vol\":n,\"max\":n}\n25: *   GET /face?state=idle|listen|think|speak|error&text=...   -> 写 hud.state（首行 state 次行 text）\n31:    public static final int PORT = 18917;\n84:        Log.i(TAG, \"server start port=\" + PORT + \" hud=\" + hud);\n90:            ss = new ServerSocket(PORT);\n100:                    try { if (ss == null || ss.isClosed()) ss = new ServerSocket(PORT); } catch (Throwable ig2) { }\n177:        boolean isPost = line != null && line.startsWith(\"POST \");\n178:        if (line != null && (line.startsWith(\"GET \") || isPost)) {\n186:            if (\"/health\".equals(route)) {\n196:            } else if (route.startsWith(\"/res/\")) {\n217:            } else if (\"/dev\".equals(route)) {\n226:            } else if (\"/face\".equals(route)) {\n326:            if (kv.startsWith(\"state=\")) state = dec(kv.substring(6));\n327:            else if (kv.startsWith(\"text=\")) text = dec(kv.substring(5));\n342:            if (kv.startsWith(\"op=\")) op = kv.substring(3);\n343:            else if (kv.startsWith(\"n=\")) {\n629:        return r != null && r.startsWith(\"ok \") && r.endsWith(\"done=true\");\n635:            if (kv.startsWith(\"op=\")) op = kv.substring(3);\n654:            if (kv.startsWith(key + \"=\")) {\n666:            if (kv.startsWith(key + \"=\")) return dec(kv.substring(key.length() + 1));\n676:        if (t.startsWith(\"<\")) return \"\";\n677:        if (t.startsWith(\"{\")) {\n1001:                hit = \"vol_up\"; ok = vol(\"op=up\").startsWith(\"ok\");\n1003:                hit = \"vol_dn\"; ok = vol(\"op=down\").startsWith(\"ok\");\n1005:                hit = \"mute\"; ok = vol(\"op=mute\").startsWith(\"ok\");\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:04:22Z",
+    "elapsed_ms": 179,
+    "via": "relay",
+    "attempt_id": "a8873246d4d5",
+    "fence_seen": 30534,
+    "cmd_sha256": "999a05981e2b0b1b",
+    "cmd_len": 445,
+    "cmd_head": "P=$HOME/capsule/src/com/lx04/capsule; echo [MENU]; timeout 6"
+  }
+}
