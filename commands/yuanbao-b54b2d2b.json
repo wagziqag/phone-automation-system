@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; L=open(\"data/state/ExploreRegistry.java\").read().splitlines(); print(\"==GETNODES_BODY\"); print(\"\\n\".join(L[198:225])[:700]); print(\"==MAP_FILES\"); print(os.popen(\"grep -rln -e feature: -e hireAnimal --include=*.java --include=*.json . /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state 2>/dev/null | head -c 500\").read()); print(\"==FEATURE_CFG\"); print(os.popen(\"grep -rln getExtensionEnabled --include=*.java . 2>/dev/null | head -c 300\").read())' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; L=open(\"data/state/ExploreRegistry.java\").read().splitlines(); print(\"==GETNODES_BODY\"); print(\"\\n\".join(L[198:225])[:700]); print(\"==MAP_FILES\"); print(os.popen(\"grep -rln -e feature: -e hireAnimal --include=*.java --include=*.json . /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state 2>/dev/null | head -c 500\").read()); print(\"==FEATURE_CFG\"); print(os.popen(\"grep -rln getExtensionEnabled --include=*.java . 2>/dev/null | head -c 300\").read())' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:44:15Z",
+  "request_id": "b54b2d2b-dfb0-4fb6-9aa9-289e9147b673"
+}
