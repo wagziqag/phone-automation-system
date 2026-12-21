@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [ASR_PORT]; timeout 5 curl -s -m 3 http://127.0.0.1:18914/health </dev/null | head -c 300; echo; echo [ASR_SRC]; timeout 10 $SHELL -c \"grep -nE \\\"model|sherpa|onnx|tokens|sense|paraformer|zipformer|import\\\" $HOME/lx04/asrd.py\" 2>/dev/null | head -20; echo [ASR_DIR]; timeout 10 $SHELL -c \"ls -l $HOME/asr $HOME/asr14 $HOME/lx04 2>/dev/null | head -40\" 2>/dev/null; echo [SHERPA_PKG]; python3 -c \"import sherpa_onnx,os;print(\\\"ver=\\\",getattr(sherpa_onnx,\\\"__version__\\\",\\\"?\\\"));print(\\\"file=\\\",sherpa_onnx.__file__)\" 2>&1 | head -5; echo [MODEL_FILES]; timeout 15 $SHELL -c \"find $HOME -maxdepth 4 \\( -iname \\\"*encoder*.onnx\\\" -o -iname \\\"*tokens*.txt\\\" -o -iname \\\"*.jet\\\" -o -iname \\\"*model.int8*\\\" \\) 2>/dev/null | head -30\" 2>/dev/null; echo [ONNXRUNTIME]; python3 -c \"import onnxruntime;print(onnxruntime.__version__,onnxruntime.get_device())\" 2>&1|head -2; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [ASR_PORT]; timeout 5 curl -s -m 3 http://127.0.0.1:18914/health </dev/null | head -c 300; echo; echo [ASR_SRC]; timeout 10 $SHELL -c \"grep -nE \\\"model|sherpa|onnx|tokens|sense|paraformer|zipformer|import\\\" $HOME/lx04/asrd.py\" 2>/dev/null | head -20; echo [ASR_DIR]; timeout 10 $SHELL -c \"ls -l $HOME/asr $HOME/asr14 $HOME/lx04 2>/dev/null | head -40\" 2>/dev/null; echo [SHERPA_PKG]; python3 -c \"import sherpa_onnx,os;print(\\\"ver=\\\",getattr(sherpa_onnx,\\\"__version__\\\",\\\"?\\\"));print(\\\"file=\\\",sherpa_onnx.__file__)\" 2>&1 | head -5; echo [MODEL_FILES]; timeout 15 $SHELL -c \"find $HOME -maxdepth 4 \\( -iname \\\"*encoder*.onnx\\\" -o -iname \\\"*tokens*.txt\\\" -o -iname \\\"*.jet\\\" -o -iname \\\"*model.int8*\\\" \\) 2>/dev/null | head -30\" 2>/dev/null; echo [ONNXRUNTIME]; python3 -c \"import onnxruntime;print(onnxruntime.__version__,onnxruntime.get_device())\" 2>&1|head -2; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:07:59Z",
+  "request_id": "5d84d6d6-f3d1-4881-9576-feacb02fd7f4"
+}
