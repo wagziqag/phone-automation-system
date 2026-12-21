@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [MI9_VOICE_CODE]; grep -nE \"VOICE_COMMUNICATION|VOICE_RECOGNITION|AudioRecord|setAudioSource|MediaRecorder|hook=\" ~/*.java ~/capsule/*.java 2>/dev/null | head -35; echo [MI9_VOICE_FILES]; ls ~/*Voice* ~/capsule/*Voice* ~/phone-automation-system/*voice* 2>/dev/null | head -20; echo [MI9_HOOK_ARB]; grep -rniE \"_arb_hook_install|arb_hook|VOICE_COMMUNICATION|AudioSource\" ~/phone-automation-system/*.py ~/phone-automation-system/scripts/*.py 2>/dev/null | head -20; A=\"adb -s 192.168.43.103:5555 shell\"; echo [LX04_HOOKLOG]; timeout 15 $A 'grep -in \"hook\" /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | tail -12' 2>&1 | head -c 900; echo [LX04_JSON]; timeout 15 $A 'ls -l /sdcard/Android/data/com.lx04.capsule/files/*.json 2>/dev/null | head -22; echo [APK]; pm path com.lx04.capsule' 2>&1 | head -c 1100; echo [END_ALL]",
+  "cmd": "echo [MI9_VOICE_CODE]; grep -nE \"VOICE_COMMUNICATION|VOICE_RECOGNITION|AudioRecord|setAudioSource|MediaRecorder|hook=\" ~/*.java ~/capsule/*.java 2>/dev/null | head -35; echo [MI9_VOICE_FILES]; ls ~/*Voice* ~/capsule/*Voice* ~/phone-automation-system/*voice* 2>/dev/null | head -20; echo [MI9_HOOK_ARB]; grep -rniE \"_arb_hook_install|arb_hook|VOICE_COMMUNICATION|AudioSource\" ~/phone-automation-system/*.py ~/phone-automation-system/scripts/*.py 2>/dev/null | head -20; A=\"adb -s 192.168.43.103:5555 shell\"; echo [LX04_HOOKLOG]; timeout 15 $A 'grep -in \"hook\" /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | tail -12' 2>&1 | head -c 900; echo [LX04_JSON]; timeout 15 $A 'ls -l /sdcard/Android/data/com.lx04.capsule/files/*.json 2>/dev/null | head -22; echo [APK]; pm path com.lx04.capsule' 2>&1 | head -c 1100; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:35:59Z",
+  "request_id": "c2f13270-5f72-4fed-aa95-9e42ea3a0ec8"
+}
