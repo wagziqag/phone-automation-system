@@ -9,9 +9,11 @@ cd "$HOME"
 
 pull() {
   python3 -c '
-import sys, urllib.request as u, json, base64, hashlib
+import sys, urllib.request as u, json, base64, hashlib, time
 url, name = sys.argv[1], sys.argv[2]
-r = u.Request(url, headers={"User-Agent": "lx04-rules"})
+# GitHub contents API 匿名 GET 会命中 CDN 缓存：必须 no-cache + 时间戳破缓存，否则 sha 回读"OK"但拉的是旧版
+url = url + ("&" if "?" in url else "?") + "t=" + str(int(time.time()))
+r = u.Request(url, headers={"User-Agent": "lx04-rules", "Cache-Control": "no-cache"})
 d = json.load(u.urlopen(r, timeout=30))
 b = base64.b64decode(d["content"])
 open(name, "wb").write(b)
