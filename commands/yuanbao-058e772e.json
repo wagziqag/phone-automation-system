@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [LX_RECOVER]; ls -l ~/lx_recover.sh 2>/dev/null; cat ~/lx_recover.sh 2>/dev/null | head -c 2600; echo; echo [BOOT_DIR]; ls -la ~/.termux/boot/ 2>/dev/null | head -20; echo [PROC_ALL]; ps -ef 2>/dev/null | grep -iE \"python3|mosquitto|node|curl\" | grep -v grep | head -30; echo [PORTS]; for p in 1883 18900 18901 18902 18912 18913 8083 19050 8022 19998 4000 8787; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [HITS]; tail -20 ~/kws_run.log 2>/dev/null | head -c 800; echo; echo [HEALTH_KWS]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 300; echo; echo [LX04_18917]; curl -s -m 3 \"http://192.168.43.103:18917/dump\" </dev/null 2>/dev/null | head -c 400; echo; echo [END_ALL]",
+  "cmd": "echo [LX_RECOVER]; ls -l ~/lx_recover.sh 2>/dev/null; cat ~/lx_recover.sh 2>/dev/null | head -c 2600; echo; echo [BOOT_DIR]; ls -la ~/.termux/boot/ 2>/dev/null | head -20; echo [PROC_ALL]; ps -ef 2>/dev/null | grep -iE \"python3|mosquitto|node|curl\" | grep -v grep | head -30; echo [PORTS]; for p in 1883 18900 18901 18902 18912 18913 8083 19050 8022 19998 4000 8787; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [HITS]; tail -20 ~/kws_run.log 2>/dev/null | head -c 800; echo; echo [HEALTH_KWS]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 300; echo; echo [LX04_18917]; curl -s -m 3 \"http://192.168.43.103:18917/dump\" </dev/null 2>/dev/null | head -c 400; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:05:33Z",
+  "request_id": "058e772e-ffe8-471c-b179-9106822a097f"
+}
