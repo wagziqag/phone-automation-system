@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 30 $A 'echo [AF_FULL]; timeout 8 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -A 48 \"Input thread\" | head -55; echo [AF_CLIENT]; timeout 8 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"AudioIn_|Audio source|Channel count|Channel mask|Processing frame|Standby: no|1 Tracks|yes +[0-9]\" | head -30; echo [VOICE_LOG]; grep -i \"\\[voice\\]\" '$F'/capsule.log 2>/dev/null | tail -18; echo [VOICE_FILES]; ls -l '$F'/ 2>/dev/null | grep -Ei \"voice|pcm|raw|mic|hb|audio\" | head -20; echo [PROP]; getprop | grep -iE \"audio|aec|mic|mtk\" | head -20; echo [END]' 2>&1 | head -c 3600",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 30 $A 'echo [AF_FULL]; timeout 8 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -A 48 \"Input thread\" | head -55; echo [AF_CLIENT]; timeout 8 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -Ei \"AudioIn_|Audio source|Channel count|Channel mask|Processing frame|Standby: no|1 Tracks|yes +[0-9]\" | head -30; echo [VOICE_LOG]; grep -i \"\\[voice\\]\" '$F'/capsule.log 2>/dev/null | tail -18; echo [VOICE_FILES]; ls -l '$F'/ 2>/dev/null | grep -Ei \"voice|pcm|raw|mic|hb|audio\" | head -20; echo [PROP]; getprop | grep -iE \"audio|aec|mic|mtk\" | head -20; echo [END]' 2>&1 | head -c 3600",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:19:58Z",
+  "request_id": "110c4047-7efe-4e6e-a71d-33fb62d46059"
+}
