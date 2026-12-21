@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:18:59Z",
+  "schema_version": "2",
+  "cmd_id": "a71f70435447",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "a71f70435447",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[LS]\nlogs\nstate\n\nsh: /data/adb/modules/lx04_overlay_gate/gate_ctl.sh: No such file or directory\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:18:54Z",
+    "elapsed_ms": 267,
+    "via": "relay",
+    "attempt_id": "a71f70435447",
+    "fence_seen": 26064,
+    "cmd_sha256": "73c6d9d58501e8ac",
+    "cmd_len": 240,
+    "cmd_head": "echo [LS]; timeout 10 adb -s 192.168.43.103:5555 shell \"ls /"
+  }
+}
