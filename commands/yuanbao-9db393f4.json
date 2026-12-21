@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [FILES]; for f in omni_fallback_gateway.py fallback_config.json omni_gw_keep.sh kws_server.py mic_upstream_bridge.py mic_gain_gate.py mqtt.conf ofm-guard.sh devbus.py worldgen.py micpull.sh lx04_desk.sh lx04/asrd.py lx04/voice_srv.py voice_srv.py asrd.py turn.py mi9_watch.sh marvis_keeper.sh bin/marvis-up.sh omniroute aigloo kws-model/keywords.txt; do if [ -f \"$f\" ]; then echo \"OK $f $(wc -c < $f)\"; else echo \"MISS $f\"; fi; done; echo [CMDS]; for c in mosquitto curl python3 adb node termux-wake-lock; do printf \"%s=\" $c; command -v $c 2>/dev/null || echo MISS; done; echo [GW_ARGS]; grep -nE \"entry_port|port|CFG|config|argv|sys.argv|fallback_config\" ~/omni_fallback_gateway.py 2>/dev/null | tail -20; echo [KEYWORDS]; cat ~/kws-model/keywords.txt 2>/dev/null | head -c 400; echo; echo [END_ALL]",
+  "cmd": "cd ~; echo [FILES]; for f in omni_fallback_gateway.py fallback_config.json omni_gw_keep.sh kws_server.py mic_upstream_bridge.py mic_gain_gate.py mqtt.conf ofm-guard.sh devbus.py worldgen.py micpull.sh lx04_desk.sh lx04/asrd.py lx04/voice_srv.py voice_srv.py asrd.py turn.py mi9_watch.sh marvis_keeper.sh bin/marvis-up.sh omniroute aigloo kws-model/keywords.txt; do if [ -f \"$f\" ]; then echo \"OK $f $(wc -c < $f)\"; else echo \"MISS $f\"; fi; done; echo [CMDS]; for c in mosquitto curl python3 adb node termux-wake-lock; do printf \"%s=\" $c; command -v $c 2>/dev/null || echo MISS; done; echo [GW_ARGS]; grep -nE \"entry_port|port|CFG|config|argv|sys.argv|fallback_config\" ~/omni_fallback_gateway.py 2>/dev/null | tail -20; echo [KEYWORDS]; cat ~/kws-model/keywords.txt 2>/dev/null | head -c 400; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:08:07Z",
+  "request_id": "9db393f4-5dec-4364-8b3d-7cceaeb88c8d"
+}
