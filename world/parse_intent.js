@@ -93,19 +93,23 @@
 
     // 3) 用电：停电/断电(off) · 开灯/来电(on)。否定翻转极性。
     if (/停电|断电|没电|关灯|关电|把灯关|熄灯|灯关掉/.test(t)) {
-      var offWant = neg ? true : false; // 「别停电」→ 保持/恢复供电=true
+      if (neg) return { intent: 'POWER_KEEP', ops: [] }; // 否定不改动供电状态（安全）
+      var offWant = false;
       return { intent: offWant ? 'POWER_ON' : 'POWER_OFF',
                ops: [opSet('power', offWant)] };
     }
     if (/开灯|来电|通电|开电|亮灯|把灯开|灯打开|开下灯|打开灯/.test(t)) {
-      var onWant = neg ? false : true;  // 「别开灯」→ off
+      if (neg) return { intent: 'POWER_KEEP', ops: [] };
+      var onWant = true;
       return { intent: onWant ? 'POWER_ON' : 'POWER_OFF',
                ops: [opSet('power', onWant)] };
     }
 
     // 4) 移动：去/到 + 地点。否定「别去X」→ 意图失效（不明确）
+    var lead = /^(?:我要|我想|我要|请帮我|请|帮我|帮|给我|我|咱们|我们|带我)+/;
+    var tt = t.replace(lead, '');
     var mv = /^(?:去到|前往|走去|过去|去|到|回到|回)(.*)$/;
-    var m = t.match(mv);
+    var m = tt.match(mv);
     if (m) {
       var rest = m[1];
       if (neg) return { intent: 'MOVE_CANCELLED', ops: [] }; // 「别去公园」→ 不做
