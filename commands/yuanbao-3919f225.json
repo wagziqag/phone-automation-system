@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [RERUN]; timeout 60 bash start-gateways.sh 2>&1 | grep -E \"SKIP|SPAWN|OK|FAIL|END\" | head -c 1400; echo; echo [GW_MODELS]; curl -s -m 6 http://127.0.0.1:18901/v1/models </dev/null 2>/dev/null | head -c 500; echo; echo [GW_HEALTHZ]; curl -s -m 5 http://127.0.0.1:18901/healthz </dev/null 2>/dev/null | head -c 400; echo; echo [001_RECHECK]; grep -rn \"0\\.0\\.0\\.1\" ~/omni_fallback_gateway.py ~/fallback_config.json ~/start-gateways.sh 2>/dev/null | head -5; echo ZERO_HIT_DONE; echo [MQTT_SYS]; timeout 6 mosquitto_sub -h 127.0.0.1 -t '$SYS/broker/version' -C 1 -W 4 </dev/null 2>/dev/null | head -c 200; echo; echo [KWS]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 250; echo; echo [END_ALL]",
+  "cmd": "cd ~; echo [RERUN]; timeout 60 bash start-gateways.sh 2>&1 | grep -E \"SKIP|SPAWN|OK|FAIL|END\" | head -c 1400; echo; echo [GW_MODELS]; curl -s -m 6 http://127.0.0.1:18901/v1/models </dev/null 2>/dev/null | head -c 500; echo; echo [GW_HEALTHZ]; curl -s -m 5 http://127.0.0.1:18901/healthz </dev/null 2>/dev/null | head -c 400; echo; echo [001_RECHECK]; grep -rn \"0\\.0\\.0\\.1\" ~/omni_fallback_gateway.py ~/fallback_config.json ~/start-gateways.sh 2>/dev/null | head -5; echo ZERO_HIT_DONE; echo [MQTT_SYS]; timeout 6 mosquitto_sub -h 127.0.0.1 -t '$SYS/broker/version' -C 1 -W 4 </dev/null 2>/dev/null | head -c 200; echo; echo [KWS]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 250; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:17:32Z",
+  "request_id": "3919f225-5b7c-4263-8fb6-241eb7b1d5c8"
+}
