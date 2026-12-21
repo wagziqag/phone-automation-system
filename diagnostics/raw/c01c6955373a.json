@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T02:03:19Z",
+  "schema_version": "2",
+  "cmd_id": "c01c6955373a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "c01c6955373a",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]SYS2006\n  Window #3 Window{1e5c508 u0 com.android.systemui}:\n    mDisplayId=0 stackId=0 mSession=Session{f07940b 623:u0a10010} mClient=android.os.BinderProxy@ac4baab\n    mOwnerUid=10010 mShowToOwnerOnly=true package=com.android.systemui appop=SYSTEM_ALERT_WINDOW\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#3 sim=#20 ty=2006 fl=#1000118 fmt=-3 colorMode=0}\n    Requested w=800 h=444 mLayoutSeq=1060\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=true hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n    WindowStateAnimator{2840a0b }:\n      Surface: shown=true layer=221000 alpha=1.0 rect=(0.0,0.0) 800.0 x 480.0 transform=(1.0, 0.0, 1.0, 0.0)\n[B]ACTLIST\n  ACTIVITY com.xiaomi.micolauncher/.Launcher d401e45 pid=1038\n    View Hierarchy:\n      DecorView@4859f7c[Launcher]\n  ACTIVITY org.mozilla.fennec_fdroid/.App 4cc7849 pid=13923\n    View Hierarchy:\n      DecorView@40ddce9[App]\n[C]WINLAST\nlxfill) sim=#20 ty=1 fl=#1a90580 pfl=0x20000 fmt=-2 wanim=0x1030000 vsysui=0x400 needsMenuKey=2 colorMode=0}\n    mHasSurface=false mShownPosition=[400,0] isReadyForDisplay()=false hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #12 Window{3ad49a9 u0 com.termux/com.termux.app.TermuxActivity}:\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) sim=#110 ty=1 fl=#89810100 pfl=0x20000 fmt=-3 wanim=0x10302f6 vsysui=0x1700 needsMenuKey=2 colorMode=0}\n    mHasSurface=false mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #13 Window{b9c0681 u0 com.xiaomi.micolauncher/com.xiaomi.micolauncher.Launcher}:\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) sim=#23 ty=1 fl=#89810100 pfl=0x20000 vsysui=0x700 needsMenuKey=2 colorMode=0}\n    mHasSurface=false mShownPosition=[40,67] isReadyForDisplay()=false hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n  Window #14 Window{97eb105 u0 com.android.systemui.ImageWallpaper}:\n    mAttrs=WM.LayoutParams{(0,0)(fillxfill) gr=#800033 ty=2013 fl=#10318 fmt=2 wanim=0x1030306 colorMode=0}\n    mHasSurface=true mShownPosition=[0,0] isReadyForDisplay()=false hasSavedSurface()=false canReceiveKeys()=false mWindowRemovalAllowed=false\n[D]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T02:03:00Z",
+    "elapsed_ms": 837,
+    "via": "relay",
+    "attempt_id": "c01c6955373a",
+    "fence_seen": 25729,
+    "cmd_sha256": "66846ecc9157fe7e",
+    "cmd_len": 555,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]SYS2006\"; timeout 18 adb -s "
+  }
+}
