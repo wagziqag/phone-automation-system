@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [EAR_SRC]; P=$HOME/capsule/src/com/lx04/capsule; echo [HB]; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; timeout 8 $A shell \"cat /storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/hb.json\" </dev/null | head -c 500; echo; echo [PCM_LS]; timeout 8 $A shell \"ls -lt /storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/ | head -8\" </dev/null; echo [KWS_HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:19050/health </dev/null | head -c 600; echo; echo [RECSERVER]; timeout 10 grep -nE \"hb.json|thr|floor|rms|peak|gain|AudioRecord|read\\(|pcm|seg_|write|source\" $P/RecServer.java 2>/dev/null | head -50; echo [END]",
+  "cmd": "echo [EAR_SRC]; P=$HOME/capsule/src/com/lx04/capsule; echo [HB]; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; timeout 8 $A shell \"cat /storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/hb.json\" </dev/null | head -c 500; echo; echo [PCM_LS]; timeout 8 $A shell \"ls -lt /storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/ | head -8\" </dev/null; echo [KWS_HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:19050/health </dev/null | head -c 600; echo; echo [RECSERVER]; timeout 10 grep -nE \"hb.json|thr|floor|rms|peak|gain|AudioRecord|read\\(|pcm|seg_|write|source\" $P/RecServer.java 2>/dev/null | head -50; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T23:12:40Z",
+  "request_id": "fb6ebee5-4b28-449c-8a77-3b7f8b7f7c18"
+}
