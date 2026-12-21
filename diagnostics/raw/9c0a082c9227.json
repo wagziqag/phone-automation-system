@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:08:37Z",
+  "schema_version": "2",
+  "cmd_id": "9c0a082c9227",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9c0a082c9227",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[FILES]\nOK omni_fallback_gateway.py 12565\nOK fallback_config.json 1589\nOK omni_gw_keep.sh 805\nOK kws_server.py 7894\nOK mic_upstream_bridge.py 10323\nOK mic_gain_gate.py 5566\nOK mqtt.conf 61\nMISS ofm-guard.sh\nOK devbus.py 1812\nOK worldgen.py 3639\nOK micpull.sh 1186\nOK lx04_desk.sh 1475\nOK lx04/asrd.py 4834\nMISS lx04/voice_srv.py\nMISS voice_srv.py\nMISS asrd.py\nMISS turn.py\nMISS mi9_watch.sh\nOK marvis_keeper.sh 1312\nOK bin/marvis-up.sh 2924\nMISS omniroute\nMISS aigloo\nOK kws-model/keywords.txt 111\n[CMDS]\nmosquitto=/data/data/com.termux/files/usr/bin/mosquitto\ncurl=/data/data/com.termux/files/usr/bin/curl\npython3=/data/data/com.termux/files/usr/bin/python3\nadb=/data/data/com.termux/files/usr/bin/adb\nnode=/data/data/com.termux/files/usr/bin/node\ntermux-wake-lock=/data/data/com.termux/files/usr/bin/termux-wake-lock\n[GW_ARGS]\n15:import json, os, re, sys, time, threading, urllib.request, urllib.error\n16:from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer\n18:DEFAULT_CONFIG = os.path.expanduser(os.environ.get(\"OMNI_CONFIG\", \"~/fallback_config.json\"))\n42:    def __init__(self, config_path):\n43:        self.config_path = config_path\n50:            mt = os.path.getmtime(os.path.expanduser(self.config_path))\n55:            self.cfg = load_json(self.config_path) or {}\n148:                \"entry_port\": self.cfg.get(\"entry_port\", 18901)}\n243:def make_server(config_path=DEFAULT_CONFIG, port=None):\n244:    gw = Gateway(config_path)\n245:    if port is None:\n246:        port = int(os.environ.get(\"OMNI_PORT\", gw.cfg.get(\"entry_port\", 18901)))\n279:    srv = ThreadingHTTPServer((\"0.0.0.0\", port), H)\n286:    log(\"GATEWAY UP port=%d config=%s\" % (srv.server_address[1], DEFAULT_CONFIG))\n[KEYWORDS]\nx iǎo ài x iǎo ài @小爱小爱\nd òu b āo d òu b āo @豆包豆包\nn ǐ h ǎo d òu b āo @你好豆包\n\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:08:31Z",
+    "elapsed_ms": 176,
+    "via": "relay",
+    "attempt_id": "9c0a082c9227",
+    "fence_seen": 27532,
+    "cmd_sha256": "6bc1624b469abad5",
+    "cmd_len": 811,
+    "cmd_head": "cd ~; echo [FILES]; for f in omni_fallback_gateway.py fallba"
+  }
+}
