@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date '+%F %T'; A='adb -s 192.168.43.103:5555'; echo [DIRS]; timeout 12 $A shell 'ls -la /data/data/com.iflytek.vflynote/ 2>/dev/null' </dev/null 2>/dev/null | head -25; echo [BIG]; timeout 20 $A shell 'find /data/data/com.iflytek.vflynote -type f -size +100k 2>/dev/null' </dev/null 2>/dev/null | head -35; echo [ASSETLIST]; timeout 15 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);a=[i for i in z.infolist() if i.filename.startswith('assets/')];[print(i.filename,i.file_size) for i in a[:40]];print('ASSETS',len(a))\" \"$HOME/vfly.apk\" 2>&1 | head -45; echo [END_ALL]",
+  "cmd": "echo [TS]; date '+%F %T'; A='adb -s 192.168.43.103:5555'; echo [DIRS]; timeout 12 $A shell 'ls -la /data/data/com.iflytek.vflynote/ 2>/dev/null' </dev/null 2>/dev/null | head -25; echo [BIG]; timeout 20 $A shell 'find /data/data/com.iflytek.vflynote -type f -size +100k 2>/dev/null' </dev/null 2>/dev/null | head -35; echo [ASSETLIST]; timeout 15 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);a=[i for i in z.infolist() if i.filename.startswith('assets/')];[print(i.filename,i.file_size) for i in a[:40]];print('ASSETS',len(a))\" \"$HOME/vfly.apk\" 2>&1 | head -45; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T19:21:32Z",
+  "request_id": "bbe44d25-57db-43c2-9dbe-26b8466c5787"
+}
