@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [MI9_SCRIPTS]; ls -l ~/phone-automation-system/scripts/ 2>/dev/null | grep -iE \"kws|voice|asr|mic|gain|receipt|sherpa\" | head -30; echo [MI9_KWS_ANY]; ls ~/kws* ~/sherpa* ~/models* ~/phone-automation-system/*kws* 2>/dev/null | head -25; echo [DEPS]; python3 -c \"import importlib.util as u; print('sherpa',bool(u.find_spec('sherpa_onnx')),'onnx',bool(u.find_spec('onnxruntime')),'paho',bool(u.find_spec('paho')))\" 2>/dev/null; echo [PORTS]; for p in 18912 18913 1883 8083 18901 18902; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [BUS]; ls -la /sdcard/lx04/bus/ ~/marvis-bus/ 2>/dev/null | head -25; A=\"adb -s 192.168.43.103:5555 shell\"; echo [LX04_DEV]; timeout 12 $A 'adb devices 2>/dev/null | head -3' 2>/dev/null | head -3; echo [PCM_LATEST]; timeout 15 $A 'ls -t /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | head -3; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null | head -c 220' 2>&1 | head -c 500; echo; echo [END_ALL]",
+  "cmd": "echo [MI9_SCRIPTS]; ls -l ~/phone-automation-system/scripts/ 2>/dev/null | grep -iE \"kws|voice|asr|mic|gain|receipt|sherpa\" | head -30; echo [MI9_KWS_ANY]; ls ~/kws* ~/sherpa* ~/models* ~/phone-automation-system/*kws* 2>/dev/null | head -25; echo [DEPS]; python3 -c \"import importlib.util as u; print('sherpa',bool(u.find_spec('sherpa_onnx')),'onnx',bool(u.find_spec('onnxruntime')),'paho',bool(u.find_spec('paho')))\" 2>/dev/null; echo [PORTS]; for p in 18912 18913 1883 8083 18901 18902; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [BUS]; ls -la /sdcard/lx04/bus/ ~/marvis-bus/ 2>/dev/null | head -25; A=\"adb -s 192.168.43.103:5555 shell\"; echo [LX04_DEV]; timeout 12 $A 'adb devices 2>/dev/null | head -3' 2>/dev/null | head -3; echo [PCM_LATEST]; timeout 15 $A 'ls -t /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | head -3; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null | head -c 220' 2>&1 | head -c 500; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:48:19Z",
+  "request_id": "271d5afe-640f-4fa4-9828-1f1bd53eaf2a"
+}
