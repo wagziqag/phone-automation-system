@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [A]4PY; timeout 9 grep -nE \"POLL_INTERVAL|maxsize|ThreadPool|Executor|dispatch_queue|DedupConfig|MEMORY_MAX_RESULTS|semaphore|threading\" 4.py 2>&1 | head -c 1500; echo [B]PROCS; timeout 7 ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|node|python3\" | grep -v grep | head -c 600; echo [C]PORTS; timeout 7 ss -ltn 2>/dev/null | head -c 900; echo [END]",
+  "cmd": "echo [A]4PY; timeout 9 grep -nE \"POLL_INTERVAL|maxsize|ThreadPool|Executor|dispatch_queue|DedupConfig|MEMORY_MAX_RESULTS|semaphore|threading\" 4.py 2>&1 | head -c 1500; echo [B]PROCS; timeout 7 ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|node|python3\" | grep -v grep | head -c 600; echo [C]PORTS; timeout 7 ss -ltn 2>/dev/null | head -c 900; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:32:15Z",
+  "request_id": "06cb685e-a7c7-4e5c-a12c-acde82ab25f6"
+}
