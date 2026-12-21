@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date '+%F %T'; echo [STATUS]; bash ~/start-gateways.sh --status 2>&1 | head -c 750; echo; echo [LOG]; tail -5 ~/autostart-services.log 2>/dev/null; echo [KWS]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 220; echo; echo [GW]; curl -s -m 4 http://127.0.0.1:18901/health </dev/null 2>/dev/null | head -c 380; echo; echo [GWLOG]; tail -4 ~/omni_gateway.log 2>/dev/null | head -c 500; echo; echo [END_ALL]",
+  "cmd": "echo [TS]; date '+%F %T'; echo [STATUS]; bash ~/start-gateways.sh --status 2>&1 | head -c 750; echo; echo [LOG]; tail -5 ~/autostart-services.log 2>/dev/null; echo [KWS]; curl -s -m 4 http://127.0.0.1:19050/health </dev/null 2>/dev/null | head -c 220; echo; echo [GW]; curl -s -m 4 http://127.0.0.1:18901/health </dev/null 2>/dev/null | head -c 380; echo; echo [GWLOG]; tail -4 ~/omni_gateway.log 2>/dev/null | head -c 500; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T09:17:22Z",
+  "request_id": "c7d152b4-280c-4067-97b9-7f4b0047f16e"
+}
