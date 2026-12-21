@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [SEQ]; timeout 8 $A shell \"cat $P/pcm/seq; echo; echo hb=; cat $P/pcm/hb.json; echo; ls $P/pcm/seg_*.pcm | wc -l\" </dev/null 2>/dev/null; echo [LAST_EV]; timeout 10 $A shell \"grep -E \\\"ev=seg|switch_result|VOICE|stop|pause\\\" $P/capsule.log | tail -12\" </dev/null 2>/dev/null | tail -c 1200; echo [VOICE_SVC]; timeout 12 $A shell \"dumpsys activity services com.lx04.capsule 2>/dev/null | grep -iE \\\"ServiceRecord|voice|created|restart|app=\\\" | head -14\" </dev/null 2>/dev/null; echo [PCM_PROC]; timeout 10 $A shell \"ps -A 2>/dev/null | grep -i capsule | head -6\" </dev/null 2>/dev/null; echo [GAIN_SHADOW]; cd $HOME; python3 mic_gain_gate.py --selftest 2>/dev/null | tail -3; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [SEQ]; timeout 8 $A shell \"cat $P/pcm/seq; echo; echo hb=; cat $P/pcm/hb.json; echo; ls $P/pcm/seg_*.pcm | wc -l\" </dev/null 2>/dev/null; echo [LAST_EV]; timeout 10 $A shell \"grep -E \\\"ev=seg|switch_result|VOICE|stop|pause\\\" $P/capsule.log | tail -12\" </dev/null 2>/dev/null | tail -c 1200; echo [VOICE_SVC]; timeout 12 $A shell \"dumpsys activity services com.lx04.capsule 2>/dev/null | grep -iE \\\"ServiceRecord|voice|created|restart|app=\\\" | head -14\" </dev/null 2>/dev/null; echo [PCM_PROC]; timeout 10 $A shell \"ps -A 2>/dev/null | grep -i capsule | head -6\" </dev/null 2>/dev/null; echo [GAIN_SHADOW]; cd $HOME; python3 mic_gain_gate.py --selftest 2>/dev/null | tail -3; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:49:22Z",
+  "request_id": "00d9272a-0344-492c-ac87-c67260f8dc9c"
+}
