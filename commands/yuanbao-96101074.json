@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [GHDOMAIN]; for i in 1 2 3; do timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://github.com/wagziqag/phone-automation-system </dev/null; c=$?; echo \" #$i rc=$c\"; done; echo [TLS_DETAIL]; timeout 9 curl -sv -m 6 https://raw.githubusercontent.com/wagziqag/phone-automation-system/main/README.md -o /dev/null </dev/null 2>&1 | grep -iE \"connected|SSL|TLS|error|refused|reset|certificate|HTTP/\" | head -c 600; echo; echo [RESOLV]; timeout 6 getent hosts api.github.com 2>&1 | head -c 200; echo; timeout 6 getent hosts raw.githubusercontent.com 2>&1 | head -c 200; echo; echo [ROUTE]; timeout 6 ip route 2>&1 | head -c 300; echo; echo [END]",
+  "cmd": "echo [GHDOMAIN]; for i in 1 2 3; do timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://github.com/wagziqag/phone-automation-system </dev/null; c=$?; echo \" #$i rc=$c\"; done; echo [TLS_DETAIL]; timeout 9 curl -sv -m 6 https://raw.githubusercontent.com/wagziqag/phone-automation-system/main/README.md -o /dev/null </dev/null 2>&1 | grep -iE \"connected|SSL|TLS|error|refused|reset|certificate|HTTP/\" | head -c 600; echo; echo [RESOLV]; timeout 6 getent hosts api.github.com 2>&1 | head -c 200; echo; timeout 6 getent hosts raw.githubusercontent.com 2>&1 | head -c 200; echo; echo [ROUTE]; timeout 6 ip route 2>&1 | head -c 300; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:47:59Z",
+  "request_id": "96101074-019c-41c8-b81e-e387fa1180c6"
+}
