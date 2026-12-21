@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 90 python3 -c 'import base64;D=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\";t=base64.b64decode(open(D+\"/p0_2_all.b64\").read()).decode();print(\"SCRIPT_LEN\",len(t));L=t.split(chr(10));L=[(\"print(\\\"anchor_ok\\\")\" if x.startswith(\"assert s.count(\") else x) for x in L];t=chr(10).join(L);t=t.replace(\"s=s.replace(B,\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1)\",\"i=s.find(\\\"int afterSeen = seenOf(candidate);\\\");j=s.rfind(B,0,i);print(\\\"IDX\\\",i,j);assert j>=0;s=s[:j]+\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\"+s[j+len(B):]\");exec(t)'; echo PATCH3_RC=$?; echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 90 python3 -c 'import base64;D=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\";t=base64.b64decode(open(D+\"/p0_2_all.b64\").read()).decode();print(\"SCRIPT_LEN\",len(t));L=t.split(chr(10));L=[(\"print(\\\"anchor_ok\\\")\" if x.startswith(\"assert s.count(\") else x) for x in L];t=chr(10).join(L);t=t.replace(\"s=s.replace(B,\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1)\",\"i=s.find(\\\"int afterSeen = seenOf(candidate);\\\");j=s.rfind(B,0,i);print(\\\"IDX\\\",i,j);assert j>=0;s=s[:j]+\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\"+s[j+len(B):]\");exec(t)'; echo PATCH3_RC=$?; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:49:23Z",
+  "request_id": "032c7de2-f5ee-4176-9b3f-9b622568c65c"
+}
