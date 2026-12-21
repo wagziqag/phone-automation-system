@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack; for n in mic_gain_gate.py mic_upstream_bridge.py; do curl -fsS -m 25 \"$R/$n\" -o _pull.json </dev/null && python3 -c \"import json,base64;open('$n','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\" && echo \"[PULL] $n bytes=$(wc -c < $n)\"; done; echo [SELFTEST_GATE]; python3 mic_gain_gate.py --selftest 2>&1 | tail -2; echo [SELFTEST_BRIDGE]; python3 mic_upstream_bridge.py --selftest 2>&1 | tail -2; echo [READBACK]; python3 -m py_compile mic_gain_gate.py mic_upstream_bridge.py && echo COMPILE_OK; echo [END_ALL]",
+  "cmd": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack; for n in mic_gain_gate.py mic_upstream_bridge.py; do curl -fsS -m 25 \"$R/$n\" -o _pull.json </dev/null && python3 -c \"import json,base64;open('$n','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\" && echo \"[PULL] $n bytes=$(wc -c < $n)\"; done; echo [SELFTEST_GATE]; python3 mic_gain_gate.py --selftest 2>&1 | tail -2; echo [SELFTEST_BRIDGE]; python3 mic_upstream_bridge.py --selftest 2>&1 | tail -2; echo [READBACK]; python3 -m py_compile mic_gain_gate.py mic_upstream_bridge.py && echo COMPILE_OK; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:52:57Z",
+  "request_id": "9b642d24-c985-460a-9bca-b8b157ddda41"
+}
