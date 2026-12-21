@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T19:38:46Z",
+  "schema_version": "2",
+  "cmd_id": "351e02d5c4eb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "351e02d5c4eb",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 03:38:38\n[RESOLVE]\npriority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true\ncom.iflytek.vflynote/.activity.ability.TtsAbilityActivity\n[ABILITY]\n        af2ff40 com.iflytek.vflynote/.activity.ability.TtsAbilityActivity filter 4c85893\n          Action: \"com.iflytek.vflynote.ability.tts\"\n          Category: \"android.intent.category.DEFAULT\"\n      com.iflytek.speech.action.voiceinput:\n        ebc5e79 com.iflytek.vflynote/com.iflytek.iatservice.SpeechActivity filter b6b025d\n          Action: \"com.iflytek.speech.action.voiceinput\"\n          Category: \"android.intent.category.DEFAULT\"\n      android.speech.action.RECOGNIZE_SPEECH:\n        ebc5e79 com.iflytek.vflynote/com.iflytek.iatservice.SpeechActivity filter d82bb07\n          Action: \"android.speech.action.RECOGNIZE_SPEECH\"\n          Category: \"android.intent.category.DEFAULT\"\n[TTSSVC]\n        6fa09a5 com.iflytek.vflynote/.TtsService filter 2a60204\n          Action: \"android.intent.action.TTS_SERVICE\"\n          Category: \"android.intent.category.DEFAULT\"\n      com.iflytek.vflynote.wakeup:\n        dff1c6e com.iflytek.vflynote/.binder.BinderService filter 3c5a296\n          Action: \"com.iflytek.vflynote.wakeup\"\n\nRegistered ContentProviders:\n  com.iflytek.vflynote/.providers.LocalResourceProvider:\n    Provider{204917a com.iflytek.vflynote/.providers.LocalResourceProvider}\n  com.iflytek.vflynote/.providers.SettingsProvider:\n[SPEAKER_CFG]\n{\n    \"ver\": \"110\",\n    \"info\": [\n    \t {\n            \"accent_name\": \"普通话\",\n            \"accent\": \"mandarin\",\n            \"nickname\": \"方茴\",\n            \"nickname_py\": \"fanghui\",\n            \"language\": \"zh_cn\",\n            \"name\": \"xiaoyin\",\n            \"id\": \"51115\",\n            \"desc\": \"不悔梦归处，只恨太匆匆。\",\n            \"sex\": \"woman\",\n            \"age\": \"18\",\n            \"vercode\": \"110\",\n            \"skilled_field\": \"都市言情类\",\n            \"level\": \"3\",\n            \"auth\": {\n                \"auth_status\": \"0\",\n                \"expiration_time\": \"\"\n            },\n            \"resource\": {\n                \"name\": \"xiaoyin.irf\",\n                \"size\": \"5254514\",\n                \"path\": \"aac8ab85e0769834dffe7d66e8bab597\"\n            },\n            \"listen\": {\n                \"name\": \"xiaoyin.mp3\",\n                \"size\": \"113260\",\n                \"path\": \"2524dbb4b4842ee8d8a4850483cb871c\"\n[ASSET_CFG]\n{\n    \"tts\": [\n        {\n            \"name\": \"xiaoyan\",\n            \"path\": \"aisound/xiaoyan.mp3\",\n            \"nickname\": \"王老师\",\n            \"id\": \"3\",\n            \"sex\": \"woman\",\n            \"age\": \"24\",\n            \"accent\": \"mandarin\",\n            \"language\": \"zh_cn\",\n            \"vercode\": \"110\"\n        },{\n            \"name\": \"xiaochun\",\n            \"path\": \"aisound/xiaochun.mp3\",\n            \"nickname\": \"小鲜肉\",\n            \"id\": \"51130\",\n            \"sex\": \"man\",\n            \"age\": \"20\",\n            \"accent\": \"mandarin\",\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T19:38:39Z",
+    "elapsed_ms": 818,
+    "via": "relay",
+    "attempt_id": "351e02d5c4eb",
+    "fence_seen": 29893,
+    "cmd_sha256": "9ac574d6bbd4a82f",
+    "cmd_len": 1020,
+    "cmd_head": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/"
+  }
+}
