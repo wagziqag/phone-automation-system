@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T19:22:02Z",
+  "schema_version": "2",
+  "cmd_id": "0829dbb64c3c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0829dbb64c3c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 03:21:54\n[DIRS]\ntotal 56\ndrwxr-x--x 12 u0_a54 u0_a54       4096 2026-12-21 21:53 .\ndrwxrwx--x 78 system system       4096 2026-12-22 03:08 ..\ndrwxrwx--x  2 u0_a54 u0_a54       4096 2026-12-21 21:53 app_cache\ndrwxrwx--x  2 u0_a54 u0_a54       4096 2026-12-21 21:53 app_database\ndrwxrwx--x  2 u0_a54 u0_a54       4096 2026-12-21 21:53 app_download_internal\ndrwxrwx--x  2 u0_a54 u0_a54       4096 2026-12-21 21:53 app_textures\ndrwxrwx--x  3 u0_a54 u0_a54       4096 2026-12-21 21:53 app_webview\ndrwxrws--x  4 u0_a54 u0_a54_cache 4096 2026-12-21 21:58 cache\ndrwxrws--x  2 u0_a54 u0_a54_cache 4096 2026-12-21 21:52 code_cache\ndrwxrwx--x  2 u0_a54 u0_a54       4096 2026-12-21 21:53 databases\ndrwxrwx--x  3 u0_a54 u0_a54       4096 2026-12-22 02:55 files\nlrwxrwxrwx  1 root   root           63 2026-12-21 21:52 lib -> /data/app/com.iflytek.vflynote-sqXgohPE-cYZD_3wH7zW2A==/lib/arm\n-rw-------  1 u0_a54 u0_a54          0 2026-12-21 21:52 name.txt\ndrwxrwx--x  2 u0_a54 u0_a54       4096 2026-12-22 03:14 shared_prefs\n[BIG]\n/data/data/com.iflytek.vflynote/cache/org.chromium.android_webview/53860d3bb3470299_0\n[ASSETLIST]\nassets/aisound/common.mp3 4300150\nassets/aisound/xiaochun.mp3 3210988\nassets/aisound/xiaoyan.mp3 2386070\nassets/asr/common.jet 6774838\nassets/config/assetsresource.cfg 927\nassets/config/speaker.cfg 16536\nassets/errorpage/err_img.png 26740\nassets/errorpage/error.htm 2382\nassets/errorpage/errorHomeBanner.htm 337\nassets/errorpage/errorSettingsBanner.htm 340\nassets/errorpage/gameError.htm 2280\nassets/errorpage/home_banner.png 24105\nassets/errorpage/line.png 1383\nassets/errorpage/noResourceError.htm 2892\nassets/errorpage/setting_banner.png 28811\nassets/js/jquery.min.js 92629\nassets/progressBar/color_progress_bar.xml 1104\nassets/ring/reminder.mp3 39083\nassets/ShareSDK.xml 4871\nassets/pushconfig.xml 515\nASSETS 20\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T19:21:55Z",
+    "elapsed_ms": 485,
+    "via": "relay",
+    "attempt_id": "0829dbb64c3c",
+    "fence_seen": 29830,
+    "cmd_sha256": "1a00e7e4d742d428",
+    "cmd_len": 593,
+    "cmd_head": "echo [TS]; date '+%F %T'; A='adb -s 192.168.43.103:5555'; ec"
+  }
+}
