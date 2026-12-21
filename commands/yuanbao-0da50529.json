@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; L=open(\"autoresearch/ExperimentScorer.java\").read().splitlines(); print(\"==SEENOF_BODY\"); print(\"\\n\".join(L[222:245])[:900]); W=open(\"autoresearch/RpcRailWire.java\").read().splitlines(); print(\"==FAMILYOF\"); print(\"\\n\".join([str(i+1)+\":\"+W[i] for i in range(len(W)) if \"familyOf\" in W[i] or \"FAMILY\" in W[i]])[:600]); G=open(\"autoresearch/RpcRailLedger.java\").read().splitlines(); print(\"==LEDGER_KEYS\"); print(\"\\n\".join(G[25:55])[:700]); A=open(\"hook/rpc/RpcObserveAdapter.java\").read().splitlines(); print(\"==ADAPTER_WIRE\"); print(\"\\n\".join(A[112:126])[:400]); S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; print(\"==STATE_RAIL\"); print([x for x in os.listdir(S) if \"rail\" in x.lower() or \"ledger\" in x.lower() or \"seen\" in x.lower()][:20])' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os; L=open(\"autoresearch/ExperimentScorer.java\").read().splitlines(); print(\"==SEENOF_BODY\"); print(\"\\n\".join(L[222:245])[:900]); W=open(\"autoresearch/RpcRailWire.java\").read().splitlines(); print(\"==FAMILYOF\"); print(\"\\n\".join([str(i+1)+\":\"+W[i] for i in range(len(W)) if \"familyOf\" in W[i] or \"FAMILY\" in W[i]])[:600]); G=open(\"autoresearch/RpcRailLedger.java\").read().splitlines(); print(\"==LEDGER_KEYS\"); print(\"\\n\".join(G[25:55])[:700]); A=open(\"hook/rpc/RpcObserveAdapter.java\").read().splitlines(); print(\"==ADAPTER_WIRE\"); print(\"\\n\".join(A[112:126])[:400]); S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; print(\"==STATE_RAIL\"); print([x for x in os.listdir(S) if \"rail\" in x.lower() or \"ledger\" in x.lower() or \"seen\" in x.lower()][:20])' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:34:41Z",
+  "request_id": "0da50529-2ae8-4ce1-af1f-921c281a5245"
+}
