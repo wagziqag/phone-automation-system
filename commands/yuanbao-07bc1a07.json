@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [RUN3]; ls -l $HOME/deploy3.sh 2>/dev/null; if [ -f $HOME/deploy3.sh ]; then setsid sh -c \"bash $HOME/deploy3.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; else echo NO_SCRIPT; fi; echo [END]",
+  "cmd": "echo [RUN3]; ls -l $HOME/deploy3.sh 2>/dev/null; if [ -f $HOME/deploy3.sh ]; then setsid sh -c \"bash $HOME/deploy3.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; else echo NO_SCRIPT; fi; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T23:33:09Z",
+  "request_id": "07bc1a07-fa67-4cd5-a63d-c746bf5773ec"
+}
