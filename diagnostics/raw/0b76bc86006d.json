@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T06:52:43Z",
+  "schema_version": "2",
+  "cmd_id": "0b76bc86006d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0b76bc86006d",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[CAP_INFO]\n-- D1c\nstream: CAPTURE\nid: MultiMedia1_Capture (*)\nsubdevices_avail: 0\n-- D3c\nstream: CAPTURE\nid: DL1_AWB_Record (*)\nsubdevices_avail: 1\n-- D5c\nstream: CAPTURE\nid: VOIP_Call_BT_Capture (*)\nsubdevices_avail: 1\n-- D6c\nstream: CAPTURE\nid: TDM_Capture (*)\nsubdevices_avail: 0\n-- D8c\nstream: CAPTURE\nid: MRGRX_CAPTURE (*)\nsubdevices_avail: 1\n-- D9c\nstream: CAPTURE\nid: BTCVSD_Capture snd-soc-dummy-dai-9\nsubdevices_avail: 1\n-- D10c\nstream: CAPTURE\nid: BTCVSD_Playback snd-soc-dummy-dai-10\nsubdevices_avail: 1\n[AP_CONF_INPUT]\n5:# Global configuration section: lists input and output devices always present on the device\n12:#  attached_input_devices AUDIO_DEVICE_IN_BUILTIN_MIC|AUDIO_DEVICE_IN_REMOTE_SUBMIX|AUDIO_DEVICE_IN_FM_TUNER\n21:# input profile descriptors. Each profile lists all the parameters supported by a given output\n22:# or input stream category.\n31:      attached_input_devices AUDIO_DEVICE_IN_BUILTIN_MIC|AUDIO_DEVICE_IN_FM_TUNER|AUDIO_DEVICE_IN_VOICE_CALL\n87:    inputs {\n92:        devices AUDIO_DEVICE_IN_COMMUNICATION|AUDIO_DEVICE_IN_BUILTIN_MIC|AUDIO_DEVICE_IN_AMBIENT|AUDIO_DEVICE_IN_WIRED_HEADSET|AUDIO_DEVICE_IN_AUX_DIGITAL|AUDIO_DEVICE_IN_MATV|AUDIO_DEVICE_IN_VOICE_CALL|AUDIO_DEVICE_IN_BACK_MIC|AUDIO_DEVICE_IN_ALL_SCO|AUDIO_DEVICE_IN_FM_TUNER|AUDIO_DEVICE_IN_DEFAULT\n108:  inputs {\n132:      attached_input_devices AUDIO_DEVICE_IN_REMOTE_SUBMIX\n143:    inputs {\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T06:52:39Z",
+    "elapsed_ms": 644,
+    "via": "relay",
+    "attempt_id": "0b76bc86006d",
+    "fence_seen": 27098,
+    "cmd_sha256": "02a9a45fd1622be1",
+    "cmd_len": 373,
+    "cmd_head": "timeout 20 adb -s 192.168.43.103:5555 shell 'echo [CAP_INFO]"
+  }
+}
