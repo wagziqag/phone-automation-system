@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:28:31Z",
+  "schema_version": "2",
+  "cmd_id": "87cdbb625e05",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "87cdbb625e05",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[FINAL]\n[DOC_CLEAN] ok\n[GHOST_LEFT]\n[LX_ENDPOINTS]\n/health=200\n/dev=200\n/desk=200\n[MI9_FINAL]\n1883=000\n18900=000\n18912=000\n18913=000\n18914=200\n19050=200\n18901=200\n[BOOT_UNTOUCHED]\n2026-12-21 16:13:56.495986485 +0800 /data/data/com.termux/files/home/.termux/boot/90-lx04-unified-autostart.sh\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:28:26Z",
+    "elapsed_ms": 876,
+    "via": "relay",
+    "attempt_id": "87cdbb625e05",
+    "fence_seen": 30641,
+    "cmd_sha256": "7f0108f8798a6c7b",
+    "cmd_len": 937,
+    "cmd_head": "echo [FINAL]; python3 -c \"import pathlib;p=pathlib.Path(\\\"$H"
+  }
+}
