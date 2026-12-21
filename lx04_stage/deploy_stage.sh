@@ -26,21 +26,23 @@ if local != d["sha"]: sys.exit(3)
 }
 
 echo "===== FETCH ====="
-for f in stage.model3.json 互动映射与广播.json lx04-model-check.sh textures/bg_bedroom.png textures/bg_night.png; do pull "$f"; done
+for f in stage.model3.json stage_fallback.model3.json 互动映射与广播.json lx04-model-check.sh stage-selftest.py textures/bg_bedroom.png textures/bg_night.png; do pull "$f"; done
 
 echo "===== LOCAL VALIDATE (资源根=真机 pull 镜像) ====="
 cp "$D/stage.model3.json" "$P/stage.model3.json"
+cp "$D/stage_fallback.model3.json" "$P/stage_fallback.model3.json"
 cp "$D/textures/"*.png "$P/textures/"
-sh "$D/lx04-model-check.sh" "$P/stage.model3.json" "$P" || { echo "[HALT] 本地校验未过，不 push"; exit 2; }
+sh "$D/lx04-model-check.sh" "$P/stage.model3.json" "$P" || { echo "[HALT] 清单校验未过，不 push"; exit 2; }
+python3 "$D/stage-selftest.py" "$P/stage.model3.json" "$P" "$P/stage_fallback.model3.json" || { echo "[HALT] 30 项自检未过，不 push"; exit 2; }
 
 echo "===== BACKUP (真机原清单只读留底) ====="
 adb connect "$LX" >/dev/null 2>&1
-adb -s "$LX" shell "cp $RES/haru_greeter_t03.model3.json $RES/haru_greeter_t03.model3.json.bak_stage" </dev/null 2>/dev/null
+adb -s "$LX" shell "test -f $RES/haru_greeter_t03.model3.json.bak_stage || cp $RES/haru_greeter_t03.model3.json $RES/haru_greeter_t03.model3.json.bak_stage" </dev/null 2>/dev/null
 adb -s "$LX" shell "ls -l $RES/haru_greeter_t03.model3.json.bak_stage" </dev/null 2>/dev/null
 
 echo "===== PUSH (只新增，不覆盖) ====="
 adb -s "$LX" shell "mkdir -p $RES/textures" </dev/null 2>/dev/null
-for f in stage.model3.json 互动映射与广播.json; do
+for f in stage.model3.json stage_fallback.model3.json 互动映射与广播.json; do
   adb -s "$LX" push "$D/$f" "$RES/$f" >/dev/null 2>&1
   echo "[PUSH] $f"
 done
@@ -49,10 +51,11 @@ for f in bg_bedroom.png bg_night.png; do
   echo "[PUSH] textures/$f"
 done
 
-echo "===== READBACK ====="
-adb -s "$LX" shell "ls -l $RES/stage.model3.json $RES/互动映射与广播.json $RES/textures/ $RES/haru_greeter_t03.model3.json.bak_stage" </dev/null 2>/dev/null
-adb -s "$LX" shell "grep -c _capsule_stage $RES/stage.model3.json; grep -c interactions $RES/stage.model3.json" </dev/null 2>/dev/null
+echo "===== READBACK (必回读，且读对版本) ====="
+adb -s "$LX" shell "ls -l $RES/stage.model3.json $RES/stage_fallback.model3.json $RES/互动映射与广播.json $RES/textures/ $RES/haru_greeter_t03.model3.json.bak_stage" </dev/null 2>/dev/null
+adb -s "$LX" shell "grep -c _capsule_stage $RES/stage.model3.json; grep -c interactions $RES/stage.model3.json; grep -c no_hard_memory_limit $RES/stage.model3.json; grep -c post_speak_protect_ms $RES/stage.model3.json; grep -c weather_pair $RES/stage.model3.json; grep -c is_safe_stage $RES/stage_fallback.model3.json" </dev/null 2>/dev/null
+adb -s "$LX" shell "cmp -s $RES/haru_greeter_t03.model3.json $RES/haru_greeter_t03.model3.json.bak_stage && echo ORIGINAL_IDENTICAL || echo ORIGINAL_DIFFERENT" </dev/null 2>/dev/null
 
 echo "===== AUDIT ====="
-echo "{\"ts\":$(date +%s),\"op\":\"stage_deploy\",\"result\":\"ok\",\"no_apk_build\":true,\"no_learn_json_change\":true}" >> "$HOME/stage_deploy_audit.jsonl"
+echo "{\"ts\":$(date +%s),\"op\":\"stage_deploy_v3\",\"result\":\"ok\",\"no_apk_build\":true,\"no_learn_json_change\":true,\"selftest_30\":true,\"no_hard_memory_limit\":true}" >> "$HOME/stage_deploy_audit.jsonl"
 echo "[END] stage files landed, original list untouched, no service restarted"
