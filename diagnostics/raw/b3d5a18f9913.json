@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T06:45:57Z",
+  "schema_version": "2",
+  "cmd_id": "b3d5a18f9913",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b3d5a18f9913",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[ADB]\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\n[LSOF]\n/system/bin/lsof\n[TIMEOUT]\n/system/bin/timeout\n[PCM]\ncontrolC0\npcmC0D0p\npcmC0D10c\npcmC0D10p\npcmC0D1c\npcmC0D2p\npcmC0D3c\npcmC0D4p\npcmC0D5c\npcmC0D6c\npcmC0D7p\npcmC0D8c\npcmC0D9c\npcmC0D9p\nseq\nsequencer\nsequencer2\ntimer\n[L1_KERNEL]\n-- /proc/asound/card0/pcm0p/sub0/status\nstate: XRUN\nowner_pid   : 4609\n-- /proc/asound/card0/pcm10c/sub0/status\nclosed\n-- /proc/asound/card0/pcm10p/sub0/status\nclosed\n-- /proc/asound/card0/pcm1c/sub0/status\nstate: RUNNING\nowner_pid   : 25072\n-- /proc/asound/card0/pcm2p/sub0/status\nclosed\n-- /proc/asound/card0/pcm3c/sub0/status\nclosed\n-- /proc/asound/card0/pcm4p/sub0/status\nstate: XRUN\nowner_pid   : 25973\n-- /proc/asound/card0/pcm5c/sub0/status\nclosed\n-- /proc/asound/card0/pcm6c/sub0/status\nstate: RUNNING\nowner_pid   : 25072\n-- /proc/asound/card0/pcm7p/sub0/status\nclosed\n-- /proc/asound/card0/pcm8c/sub0/status\nclosed\n-- /proc/asound/card0/pcm9c/sub0/status\nclosed\n-- /proc/asound/card0/pcm9p/sub0/status\nclosed\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T06:45:54Z",
+    "elapsed_ms": 984,
+    "via": "relay",
+    "attempt_id": "b3d5a18f9913",
+    "fence_seen": 27067,
+    "cmd_sha256": "3be774d69741f803",
+    "cmd_len": 360,
+    "cmd_head": "timeout 25 adb -s 192.168.43.103:5555 shell 'echo [ADB]; id;"
+  }
+}
