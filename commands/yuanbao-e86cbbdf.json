@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [KOTLINC]; command -v kotlinc || echo NO; timeout 12 kotlinc -version 2>&1 | head -3; echo [INSTALL_LOG]; timeout 8 tail -12 $HOME/kotlin_install.log 2>/dev/null; echo [BUILD8]; timeout 10 head -70 $HOME/capsule/build8.sh 2>/dev/null; echo [MANIFEST]; timeout 8 grep -nE \"package=|versionCode|versionName|uses-sdk|activity|service\" $HOME/capsule/AndroidManifest.xml 2>/dev/null | head -30; echo [JKS_TRY]; for p in android lx04panel 123456 lx04; do printf \"%s=\" $p; timeout 6 keytool -list -keystore $HOME/lx04/lx04panel.jks -storepass $p 2>/dev/null | grep -c \"Keystore\" || echo 0; done; echo [END]",
+  "cmd": "echo [KOTLINC]; command -v kotlinc || echo NO; timeout 12 kotlinc -version 2>&1 | head -3; echo [INSTALL_LOG]; timeout 8 tail -12 $HOME/kotlin_install.log 2>/dev/null; echo [BUILD8]; timeout 10 head -70 $HOME/capsule/build8.sh 2>/dev/null; echo [MANIFEST]; timeout 8 grep -nE \"package=|versionCode|versionName|uses-sdk|activity|service\" $HOME/capsule/AndroidManifest.xml 2>/dev/null | head -30; echo [JKS_TRY]; for p in android lx04panel 123456 lx04; do printf \"%s=\" $p; timeout 6 keytool -list -keystore $HOME/lx04/lx04panel.jks -storepass $p 2>/dev/null | grep -c \"Keystore\" || echo 0; done; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:56:53Z",
+  "request_id": "e86cbbdf-fe46-475b-a8bb-8b46029024cc"
+}
