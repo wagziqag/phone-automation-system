@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch && timeout 60 python3 -c 'P=\"ExperimentScorer.java\"; s=open(P).read(); b=open(P+\".bak_p0_2\").read(); L=s.splitlines(); print(\"==LINES\",len(L),\"BAK_LINES\",len(b.splitlines())); G=[str(i+1)+\":\"+x.strip() for i,x in enumerate(L) if any(k in x for k in [\"seenOfViaRpc\",\"awaitSeenDelta\",\"__v\",\"afterSeen =\"])]; print(\"==GREP\",G[:20]); [None for i,x in enumerate(L) if \"private static int seenOf(String candidate)\" in x and (print(\"==SEENOF_HEAD\") or print(\"\\n\".join(L[i:i+8])[:600]))]; print(\"==TAIL\",(\"\\n\".join(L[-16:]))[:900])' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch && timeout 60 python3 -c 'P=\"ExperimentScorer.java\"; s=open(P).read(); b=open(P+\".bak_p0_2\").read(); L=s.splitlines(); print(\"==LINES\",len(L),\"BAK_LINES\",len(b.splitlines())); G=[str(i+1)+\":\"+x.strip() for i,x in enumerate(L) if any(k in x for k in [\"seenOfViaRpc\",\"awaitSeenDelta\",\"__v\",\"afterSeen =\"])]; print(\"==GREP\",G[:20]); [None for i,x in enumerate(L) if \"private static int seenOf(String candidate)\" in x and (print(\"==SEENOF_HEAD\") or print(\"\\n\".join(L[i:i+8])[:600]))]; print(\"==TAIL\",(\"\\n\".join(L[-16:]))[:900])' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:22:05Z",
+  "request_id": "74d21bf9-5c63-46bd-950f-0705cbf55d01"
+}
