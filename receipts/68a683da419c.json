@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "68a683da419c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "\nEND\n",
+  "output_b64": "CkVORAo=",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode(utf8,replace)[:3200])\n                                                                   ^^^^\nNameError: name 'utf8' is not defined\n",
+  "received_at": "2026-12-21T23:52:01Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
