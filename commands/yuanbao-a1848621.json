@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd $HOME && python3 -c \"import urllib.request as u,json,base64,time;rr=u.Request(\\\"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_trace/trace_probe.py?t=\\\"+str(int(time.time())),headers={\\\"User-Agent\\\":\\\"lx04\\\",\\\"Cache-Control\\\":\\\"no-cache\\\"});open(\\\"trace_probe.py\\\",\\\"wb\\\").write(base64.b64decode(json.load(u.urlopen(rr,timeout=30))[\\\"content\\\"]))\" && echo [SELFTEST] && python3 trace_probe.py --selftest && echo [TRACE_LIVE] && python3 trace_probe.py",
+  "cmd": "cd $HOME && python3 -c \"import urllib.request as u,json,base64,time;rr=u.Request(\\\"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_trace/trace_probe.py?t=\\\"+str(int(time.time())),headers={\\\"User-Agent\\\":\\\"lx04\\\",\\\"Cache-Control\\\":\\\"no-cache\\\"});open(\\\"trace_probe.py\\\",\\\"wb\\\").write(base64.b64decode(json.load(u.urlopen(rr,timeout=30))[\\\"content\\\"]))\" && echo [SELFTEST] && python3 trace_probe.py --selftest && echo [TRACE_LIVE] && python3 trace_probe.py",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:53:46Z",
+  "request_id": "a1848621-75be-4864-b5d4-171aa3588894"
+}
