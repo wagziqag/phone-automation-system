@@ -1,0 +1,60 @@
+{
+  "_comment": "讯飞开放平台增量借鉴的可落地规则骨架：只抄协议/纪律，不引 SDK/资源/AppID。落点 MI9 侧，LX04 不改 APK。",
+  "schema_version": 2,
+  "source": "xfyun.cn 官方原文直读 10 份 + 国标 GB/T 34083-2017 + 已有 16 能力域/数字人分析",
+  "error_taxonomy": {
+    "_desc": "把三态回执的 error 从症状箩筐拆成根因子类，并显式声明可重试性",
+    "auth":      {"retry": false, "action": "fail_fast_alert",  "example_codes": ["11200", "18007", "10005"]},
+    "param":     {"retry": false, "action": "schema_error",      "example_codes": ["18501", "10160"]},
+    "resource":  {"retry": false, "action": "fallback_offline",  "example_codes": ["18102", "18104", "18105"]},
+    "license":   {"retry": false, "action": "reactivation_flow", "example_codes": ["11207", "11208", "11209", "11210", "18005", "18008"]},
+    "engine":    {"retry": true,  "max": 2, "action": "limited_retry_then_degrade", "example_codes": ["18200"]},
+    "network":   {"retry": true,  "max": 3, "action": "exponential_backoff_jitter", "example_codes": ["timeout", "rc35", "RST"]},
+    "ratelimit": {"retry": true,  "max": 3, "action": "exponential_backoff_jitter", "example_codes": ["429", "11200-qps"]},
+    "_rule": "除 network/engine/ratelimit 外一律不重放；unknown 一律不重放"
+  },
+  "backoff": {"base_ms": 1000, "factor": 2, "max_ms": 8000, "jitter": true, "no_fixed_sleep": true},
+  "request_integrity": {
+    "hmac": "sha256",
+    "sign_fields": ["host", "date", "request-line"],
+    "timestamp_window_sec": 600,
+    "req_id": "12位hex, 用后即锁, 带签发时间, 超窗即拒",
+    "credential_split": "标识可日志化 / 凭据不可落明文",
+    "_note": "19998 用后即锁只解决一次性，补防篡改+防重放；不改 Gitee 三字段队列"
+  },
+  "stream_discipline": {
+    "audio": {"rate": 16000, "bits": 16, "channels": 1},
+    "frame": {"status_enum": {"0": "首帧/开始", "1": "中间/继续", "2": "末帧/结束"}, "seq_range": [0, 999999], "max_audio_sec": 60},
+    "write_frame_options": [{"bytes": 320, "ms": 10}, {"bytes": 1280, "ms": 40}],
+    "final_text_only_to_tts": true,
+    "partial_text_to_ui_only": true,
+    "dwa_wpgs": "开启后每次返回可能是追加也可能是替换(修正)，中间结果不可直接消费",
+    "vad": {"eos_ms": 6000, "timeout_ms": 10000, "incomplete_timeout_ms": 10000, "range": "-1 或 1..60000"},
+    "punctuation": {"ptt": 1, "pcm": 1, "note": "开启后标点缓存到下一句句首返回，返回标点更准确"},
+    "hotword": {"param": "dhw", "encodings": ["utf-8", "gb2312"], "max_bytes": 1024, "scope": "session", "not_global_publish": true},
+    "mutual_exclusion": ["dwa_wpgs 与 vinfo 不可同开", "esr.engine_type 未开启离线命令词时 preloads 必须丢弃"]
+  },
+  "quality_gate": {
+    "_desc": "ISE 音质异常三分类，可直接做 19050 KWS 前的预筛",
+    "detect": ["volume_too_low", "clipping", "low_snr"],
+    "multi_dim_score": ["total", "accuracy", "fluency", "integrity"],
+    "max_audio_min": 3,
+    "on_anomaly": "降置信度而非直接拒绝"
+  },
+  "async_task": {
+    "_desc": "LFASR 式长内容任务化，长会话归档不进实时链路",
+    "flow": ["prepare", "slice", "upload", "merge", "getProgress"],
+    "success_status": 9,
+    "slice_size_mb": 10,
+    "poll": {"on_timeout": "save_state_then_compensate", "not_fail_immediately": true, "max_get_result_calls": 100},
+    "retention_hours": 72
+  },
+  "local_retention": {"receipt_max": 10, "do_not_align_cloud_6month_log": true},
+  "red_lines": [
+    "不动 4.py / APK / boot", "不 force-stop com.xiaomi.micolauncher", "不写 mic mute=true",
+    "不引 AGPL/GPL/LGPL 进 capsule", "不新增 LX04 常驻", "不逆向 MSC 私有协议",
+    "不把实时切换塞进 Gitee 三字段队列", "unknown 一律不重放", "必回读才报成功",
+    "不复制讯飞 .so/.jet/.jar/speaker.cfg", "不声明讯飞 AppID", "不采 AndroidID/OAID/IMEI 等设备标识",
+    "不在 LX04 落地实时声纹", "降级只降不升"
+  ]
+}
