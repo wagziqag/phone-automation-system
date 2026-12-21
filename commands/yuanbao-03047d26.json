@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[A]WIN3FULL\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -A22 \\\"Window{1e5c508\\\" | head -c 1100\" </dev/null 2>&1 | head -c 1150; echo \"[B]SECURE\"; timeout 16 adb -s $D shell \"timeout 9 settings list secure </dev/null | grep -Ei \\\"eye|paper|night|warm|protect|filter|color|reading|screen\\\" | head -c 600\" </dev/null 2>&1 | head -c 650; echo \"[C]SVC\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys activity services </dev/null | grep -Ei \\\"eye|paper|night|filter|overlay|systemui\\\" | head -c 600\" </dev/null 2>&1 | head -c 650; echo \"[D]SFALL\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys SurfaceFlinger </dev/null | grep -Ei \\\"221000|systemui|LayerDim|overlay\\\" | head -c 800\" </dev/null 2>&1 | head -c 850; echo \"[E]PROP\"; timeout 16 adb -s $D shell \"timeout 9 getprop </dev/null | grep -Ei \\\"eye|paper|night|warm|mico|overlay\\\" | head -c 500\" </dev/null 2>&1 | head -c 550; echo \"[F]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[A]WIN3FULL\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys window </dev/null | grep -A22 \\\"Window{1e5c508\\\" | head -c 1100\" </dev/null 2>&1 | head -c 1150; echo \"[B]SECURE\"; timeout 16 adb -s $D shell \"timeout 9 settings list secure </dev/null | grep -Ei \\\"eye|paper|night|warm|protect|filter|color|reading|screen\\\" | head -c 600\" </dev/null 2>&1 | head -c 650; echo \"[C]SVC\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys activity services </dev/null | grep -Ei \\\"eye|paper|night|filter|overlay|systemui\\\" | head -c 600\" </dev/null 2>&1 | head -c 650; echo \"[D]SFALL\"; timeout 18 adb -s $D shell \"timeout 10 dumpsys SurfaceFlinger </dev/null | grep -Ei \\\"221000|systemui|LayerDim|overlay\\\" | head -c 800\" </dev/null 2>&1 | head -c 850; echo \"[E]PROP\"; timeout 16 adb -s $D shell \"timeout 9 getprop </dev/null | grep -Ei \\\"eye|paper|night|warm|mico|overlay\\\" | head -c 500\" </dev/null 2>&1 | head -c 550; echo \"[F]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:10:32Z",
+  "request_id": "03047d26-9fef-44f3-a3a1-dbe6d6d1d596"
+}
