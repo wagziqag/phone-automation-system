@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/dev/null 2>&1; P=/data/app/com.iflytek.vflynote-sqXgohPE-cYZD_3wH7zW2A==/base.apk; timeout 75 adb -s 192.168.43.103:5555 exec-out \"cat $P\" > \"$HOME/vfly.apk\" 2>\"$HOME/vfly.err\"; echo [RC]; echo $?; ls -l \"$HOME/vfly.apk\" 2>/dev/null; head -c 200 \"$HOME/vfly.err\" 2>/dev/null; echo; echo [ASSETS]; timeout 20 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);a=[i for i in z.infolist() if any(k in i.filename.lower() for k in ['.jet','.irf','.so','.lic','tts/','msc/'])];[print(i.filename,i.file_size) for i in a[:45]];print('MATCH',len(a),'ALL',len(z.infolist()))\" \"$HOME/vfly.apk\" 2>&1 | head -50; echo [END_ALL]",
+  "cmd": "echo [TS]; date '+%F %T'; adb connect 192.168.43.103:5555 >/dev/null 2>&1; P=/data/app/com.iflytek.vflynote-sqXgohPE-cYZD_3wH7zW2A==/base.apk; timeout 75 adb -s 192.168.43.103:5555 exec-out \"cat $P\" > \"$HOME/vfly.apk\" 2>\"$HOME/vfly.err\"; echo [RC]; echo $?; ls -l \"$HOME/vfly.apk\" 2>/dev/null; head -c 200 \"$HOME/vfly.err\" 2>/dev/null; echo; echo [ASSETS]; timeout 20 python3 -c \"import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);a=[i for i in z.infolist() if any(k in i.filename.lower() for k in ['.jet','.irf','.so','.lic','tts/','msc/'])];[print(i.filename,i.file_size) for i in a[:45]];print('MATCH',len(a),'ALL',len(z.infolist()))\" \"$HOME/vfly.apk\" 2>&1 | head -50; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T19:19:10Z",
+  "request_id": "1bdb249f-a21f-41b9-a60a-9a72ae8b3517"
+}
