@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [CFG_LOG]; grep -niE \"\\[CFG\\]|cfg_hash|cfg=|config|apply|gate|thr=|floor=|gain\" '$F'/capsule.log 2>/dev/null | tail -22; echo [RES]; ls -lR '$F'/res/ 2>/dev/null | head -30; echo [BUS]; ls -l /sdcard/lx04/bus/ 2>/dev/null | head -25; echo [BUS_CONTENT]; for f in /sdcard/lx04/bus/*.json; do echo --$f; cat \"$f\" 2>/dev/null | head -c 250; echo; done; echo [END]' 2>&1 | head -c 3600; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [CFG_LOG]; grep -niE \"\\[CFG\\]|cfg_hash|cfg=|config|apply|gate|thr=|floor=|gain\" '$F'/capsule.log 2>/dev/null | tail -22; echo [RES]; ls -lR '$F'/res/ 2>/dev/null | head -30; echo [BUS]; ls -l /sdcard/lx04/bus/ 2>/dev/null | head -25; echo [BUS_CONTENT]; for f in /sdcard/lx04/bus/*.json; do echo --$f; cat \"$f\" 2>/dev/null | head -c 250; echo; done; echo [END]' 2>&1 | head -c 3600; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:40:51Z",
+  "request_id": "088a5fc8-eee3-425a-89e1-7364cc4755ab"
+}
