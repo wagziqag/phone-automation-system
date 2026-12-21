@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [A]4PY_CONC; timeout 10 grep -nE \"POLL_INTERVAL|maxsize|ThreadPool|Executor|dispatch_queue|DedupConfig|MEMORY_MAX_RESULTS|TIMEOUT|semaphore|threading|CONCURRENT|WORKER\" 4.py 2>&1 | head -c 1700; echo [B]PROCS; timeout 8 ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|node|python3\" | grep -v grep | head -c 700; echo [C]PORTS; timeout 8 ss -ltn 2>/dev/null | head -c 1000; echo [D]FILES; timeout 6 ls 2>/dev/null | grep -E \"4.py|4s.py|4_patched|kws_server|micfeed|mosquitto\" | head -c 300; echo [END]",
+  "cmd": "echo [A]4PY_CONC; timeout 10 grep -nE \"POLL_INTERVAL|maxsize|ThreadPool|Executor|dispatch_queue|DedupConfig|MEMORY_MAX_RESULTS|TIMEOUT|semaphore|threading|CONCURRENT|WORKER\" 4.py 2>&1 | head -c 1700; echo [B]PROCS; timeout 8 ps -ef 2>/dev/null | grep -E \"4.py|mosquitto|node|python3\" | grep -v grep | head -c 700; echo [C]PORTS; timeout 8 ss -ltn 2>/dev/null | head -c 1000; echo [D]FILES; timeout 6 ls 2>/dev/null | grep -E \"4.py|4s.py|4_patched|kws_server|micfeed|mosquitto\" | head -c 300; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:31:02Z",
+  "request_id": "82602a00-1e76-4692-b2c0-40b793c8c8a2"
+}
