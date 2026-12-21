@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 60 python3 -c 'import json; m=json.load(open(\"app/src/main/assets/explore/feature_mapping.json\")); F=[]; [F.extend([(s,k,v.get(\"fieldName\",\"\"),v.get(\"label\",\"\"))]) for s,sec in m.get(\"sections\",{}).items() for k,v in sec.get(\"fields\",{}).items()]; print(\"==FIELDS\",len(F)); print(\"==SAMPLE\",F[:6]); S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/saved_methods.json\"; d=json.load(open(S)); M=list(d.keys()) if isinstance(d,dict) else []; print(\"==METHODS\",len(M)); print(\"==MSAMPLE\",M[:10]); fn={x[2].lower() for x in F if x[2]}; ml={x.lower() for x in M}; print(\"==EXACT\",len(fn&ml)); print(\"==INTER\",sorted(fn&ml)[:15])' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 60 python3 -c 'import json; m=json.load(open(\"app/src/main/assets/explore/feature_mapping.json\")); F=[]; [F.extend([(s,k,v.get(\"fieldName\",\"\"),v.get(\"label\",\"\"))]) for s,sec in m.get(\"sections\",{}).items() for k,v in sec.get(\"fields\",{}).items()]; print(\"==FIELDS\",len(F)); print(\"==SAMPLE\",F[:6]); S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/saved_methods.json\"; d=json.load(open(S)); M=list(d.keys()) if isinstance(d,dict) else []; print(\"==METHODS\",len(M)); print(\"==MSAMPLE\",M[:10]); fn={x[2].lower() for x in F if x[2]}; ml={x.lower() for x in M}; print(\"==EXACT\",len(fn&ml)); print(\"==INTER\",sorted(fn&ml)[:15])' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:13:24Z",
+  "request_id": "d3c5d91a-4e96-4808-bcd2-1f0860caae8c"
+}
