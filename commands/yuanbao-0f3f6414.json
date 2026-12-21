@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [K3] $(date -u +%FT%TZ) ===\"; echo -n \"BOOT: \"; timeout 8 sh -c \"ls $HOME/.termux/boot/ | tr '\\n' ' '\"; echo; echo -n \"RETIRED: \"; timeout 8 sh -c \"ls $HOME/.termux/boot/retired/ 2>/dev/null | tr '\\n' ' '\"; echo; echo -n \"motd_18901=\"; timeout 6 sh -c \"grep -c 18901 /data/data/com.termux/files/usr/etc/motd\"; echo -n \"motd_20128=\"; timeout 6 sh -c \"grep -c 20128 /data/data/com.termux/files/usr/etc/motd\"; echo -n \"motd_18080=\"; timeout 6 sh -c \"grep -c 18080 /data/data/com.termux/files/usr/etc/motd\"; echo -n \"main_retdecl=\"; timeout 6 sh -c \"grep -c RETIRE-DECL $HOME/start-gateways.sh\"; echo -n \"gw=\"; timeout 6 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:18901/health </dev/null; echo -n \" asr=\"; timeout 6 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:18914/health </dev/null; echo -n \" kws=\"; timeout 6 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:19050/health </dev/null; echo; echo -n \"BACKUPS: \"; timeout 8 sh -c \"ls -d $HOME/boot_backup_I* $HOME/*.bak_I* 2>/dev/null | tr '\\n' ' '\"; echo; echo END; } 2>&1; echo END",
+  "cmd": "{ echo \"=== [K3] $(date -u +%FT%TZ) ===\"; echo -n \"BOOT: \"; timeout 8 sh -c \"ls $HOME/.termux/boot/ | tr '\\n' ' '\"; echo; echo -n \"RETIRED: \"; timeout 8 sh -c \"ls $HOME/.termux/boot/retired/ 2>/dev/null | tr '\\n' ' '\"; echo; echo -n \"motd_18901=\"; timeout 6 sh -c \"grep -c 18901 /data/data/com.termux/files/usr/etc/motd\"; echo -n \"motd_20128=\"; timeout 6 sh -c \"grep -c 20128 /data/data/com.termux/files/usr/etc/motd\"; echo -n \"motd_18080=\"; timeout 6 sh -c \"grep -c 18080 /data/data/com.termux/files/usr/etc/motd\"; echo -n \"main_retdecl=\"; timeout 6 sh -c \"grep -c RETIRE-DECL $HOME/start-gateways.sh\"; echo -n \"gw=\"; timeout 6 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:18901/health </dev/null; echo -n \" asr=\"; timeout 6 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:18914/health </dev/null; echo -n \" kws=\"; timeout 6 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:19050/health </dev/null; echo; echo -n \"BACKUPS: \"; timeout 8 sh -c \"ls -d $HOME/boot_backup_I* $HOME/*.bak_I* 2>/dev/null | tr '\\n' ' '\"; echo; echo END; } 2>&1; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T23:53:17Z",
+  "request_id": "0f3f6414-4165-4540-bed8-ce8ac1dab68a"
+}
