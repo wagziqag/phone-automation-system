@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [ADB]; adb devices; echo [BRIDGE_SRC]; grep -nE \"SEG|seg|adb |connect|ls |18917|POST|why\" $HOME/mic_upstream_bridge.py 2>/dev/null | head -28; echo [BRIDGE_ONCE]; timeout 25 python3 $HOME/mic_upstream_bridge.py --once --gain 16 --thr 30 --floor 3 --limit 3 </dev/null 2>&1 | head -c 900; echo; echo [KWS_AFTER]; timeout 5 curl -s http://127.0.0.1:19050/health </dev/null; echo; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [LX_SEG_DIR]; timeout 10 $A shell \"ls -lt $P/seg* $P/pcm/* /sdcard/lx04/mic/* 2>/dev/null | head -12\" </dev/null 2>/dev/null; echo [LX_EV_SEG]; timeout 10 $A shell \"grep -E \\\"ev=seg|voice\\\" $P/capsule.log | tail -6\" </dev/null 2>/dev/null | tail -c 700; echo [LX_18917]; timeout 6 $A shell \"curl -s -m 2 http://127.0.0.1:18917/dump\" </dev/null 2>/dev/null | head -c 200; echo; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [ADB]; adb devices; echo [BRIDGE_SRC]; grep -nE \"SEG|seg|adb |connect|ls |18917|POST|why\" $HOME/mic_upstream_bridge.py 2>/dev/null | head -28; echo [BRIDGE_ONCE]; timeout 25 python3 $HOME/mic_upstream_bridge.py --once --gain 16 --thr 30 --floor 3 --limit 3 </dev/null 2>&1 | head -c 900; echo; echo [KWS_AFTER]; timeout 5 curl -s http://127.0.0.1:19050/health </dev/null; echo; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [LX_SEG_DIR]; timeout 10 $A shell \"ls -lt $P/seg* $P/pcm/* /sdcard/lx04/mic/* 2>/dev/null | head -12\" </dev/null 2>/dev/null; echo [LX_EV_SEG]; timeout 10 $A shell \"grep -E \\\"ev=seg|voice\\\" $P/capsule.log | tail -6\" </dev/null 2>/dev/null | tail -c 700; echo [LX_18917]; timeout 6 $A shell \"curl -s -m 2 http://127.0.0.1:18917/dump\" </dev/null 2>/dev/null | head -c 200; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:48:21Z",
+  "request_id": "e83aea8b-f847-4be3-875f-b2857cc93509"
+}
