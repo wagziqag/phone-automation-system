@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 90 python3 -c 'import base64,os;D=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\";t=base64.b64decode(open(D+\"/p0_2_all.b64\").read()).decode();L=t.split(chr(10));L=[(\"print(\\\"anchor_ok\\\")\" if x.startswith(\"assert s.count(\") else x) for x in L];t=chr(10).join(L);t=t.replace(\"s=s.replace(B,\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1)\",\"O=\\\"        sleepQuiet(OBSERVE_WINDOW_MS);\\\"+chr(10)+chr(10)+\\\"        int afterSeen = seenOf(candidate);\\\";s=s.replace(O,\\\"        int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1);assert \\\"int afterSeen = awaitSeenDelta\\\" in s,\\\"old_not_matched\\\"\");os.system(\"git checkout -- app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java\");exec(t)'; echo FINAL_RC=$?; echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 90 python3 -c 'import base64,os;D=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\";t=base64.b64decode(open(D+\"/p0_2_all.b64\").read()).decode();L=t.split(chr(10));L=[(\"print(\\\"anchor_ok\\\")\" if x.startswith(\"assert s.count(\") else x) for x in L];t=chr(10).join(L);t=t.replace(\"s=s.replace(B,\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1)\",\"O=\\\"        sleepQuiet(OBSERVE_WINDOW_MS);\\\"+chr(10)+chr(10)+\\\"        int afterSeen = seenOf(candidate);\\\";s=s.replace(O,\\\"        int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1);assert \\\"int afterSeen = awaitSeenDelta\\\" in s,\\\"old_not_matched\\\"\");os.system(\"git checkout -- app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java\");exec(t)'; echo FINAL_RC=$?; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:05:26Z",
+  "request_id": "02b1a78f-8a98-4310-90e3-c131bb4019c5"
+}
