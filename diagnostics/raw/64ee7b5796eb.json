@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:08:06Z",
+  "schema_version": "2",
+  "cmd_id": "64ee7b5796eb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "64ee7b5796eb",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[DL]\nGet:1 https://mirrors.aliyun.com/termux/termux-main stable/main aarch64 kotlin all 2.5.0 [89.3 MB]\n[DEB]\n-rw-------. 1 u0_a264 u0_a264 45M Dec 22 06:08 /data/data/com.termux/files/home/kotlinc_dl/kotlin_2.5.0_all.deb\n[CTL_DEV]\n            String q = path.contains(\"?\") ? path.substring(path.indexOf('?') + 1) : \"\";\n            String route = path.contains(\"?\") ? path.substring(0, path.indexOf('?')) : path;\n            if (isPost) {\n                String extra = bodyToQuery(body);\n                if (extra.length() > 0) q = q.length() > 0 ? q + \"&\" + extra : extra;\n            }\n            if (\"/health\".equals(route)) {\n                AudioManager am = (AudioManager) ctx.getSystemService(Context.AUDIO_SERVICE);\n                resp = \"{\\\"ok\\\":true,\\\"vol\\\":\" + am.getStreamVolume(AudioManager.STREAM_MUSIC)\n                        + \",\\\"max\\\":\" + am.getStreamMaxVolume(AudioManager.STREAM_MUSIC)\n                        + \",\\\"hud\\\":\\\"\" + hud.getAbsolutePath() + \"\\\"}\";\n            } else if (\"/desk\".equals(route)) {\n                resp = deskHtml();\n                ctype = \"text/html; charset=utf-8\";\n            } else if (\"/log\".equals(route)) {\n                resp = pageLog(q);\n            } else if (route.startsWith(\"/res/\")) {\n                String rel = route.substring(5);\n                if (rel.indexOf(\"..\") >= 0) {\n                    resp = \"bad res\";\n                } else {\n                    byte[] rb = resFile(rel);\n                    if (rb == null) {\n                        resp = \"no res\";\n                    } else {\n                        respBin = rb;\n                        ctype = mimeOf(rel);\n                    }\n                }\n            } else if (\"/avpos\".equals(route)) {\n                resp = avpos(q);\n            } else if (\"/world\".equals(route)) {\n                resp = world(q);\n            } else if (\"/evo\".equals(route)) {\n                resp = evo(q);\n            } else if (\"/ear\".equals(route)) {   /* PATCH10 耳：MI9 音量输入 */\n                resp = ear(q);\n            } else if (\"/dev\".equals(route)) {\n                resp = dev(q);\n            } else if (MemStore.estop() && (route.indexOf(\"/tap\") == 0 || route.indexOf(\"/long\") == 0\n                    || route.indexOf(\"/swipe\") == 0 || route.indexOf(\"/key\") == 0\n                    || route.indexOf(\"/launch\") == 0 || route.indexOf(\"/click\") == 0\n                    || route.indexOf(\"/hit\") == 0 || route.indexOf(\"/nav\") == 0\n                    || route.indexOf(\"/throw\") == 0 || route.indexOf(\"/walk\") == 0)) {\n                resp = \"{\\\"ok\\\":false,\\\"err\\\":\\\"estop\\\",\\\"why\\\":\\\"急停中，拒绝执行外设动作\\\"}\";\n                Log.w(TAG, \"ESTOP DENY \" + route);\n            } else if (\"/face\".equals(route)) {\n                resp = face(q);\n            } else if (\"/vol\".equals(route)) {\n                resp = vol(q);\n            } else if (\"/nav\".equals(route)) {\n                resp = nav(q);\n            } else if (\"/tap\".equals(route)) {\n                resp = tap(q);\n            } else if (\"/long\".equals(route)) {\n                resp = longPress(q);\n            } else if (\"/swipe\".equals(route)) {\n                resp = swipe(q);\n            } else if (\"/key\".equals(route)) {\n                resp = key(q);\n            } else if (\"/launch\".equals(route)) {\n                resp = launch(q);\n            } else if (\"/click\".equals(route)) {\n                resp = click(q);\n            } else if (\"/dump\".equals(route)) {\n                resp = dump(q);\n[MI9_18917]\n{\"ok\":true,\"vol\":15,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:08:03Z",
+    "elapsed_ms": 145,
+    "via": "relay",
+    "attempt_id": "64ee7b5796eb",
+    "fence_seen": 30549,
+    "cmd_sha256": "62c7d3685f250b1c",
+    "cmd_len": 358,
+    "cmd_head": "echo [DL]; timeout 6 tail -6 $HOME/kotlinc_dl/dl.log 2>/dev/"
+  }
+}
