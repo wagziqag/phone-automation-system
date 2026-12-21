@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [KOTLINC_FIX]; mkdir -p $HOME/kotlinc_dl && cd $HOME/kotlinc_dl; echo [LOCK]; ps -p 7567 -o pid,cmd 2>/dev/null | head -3; echo [DOWNLOAD]; setsid sh -c \"cd $HOME/kotlinc_dl; apt-get download kotlin > dl.log 2>&1; echo DL_RC=$? >> dl.log\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cmd": "echo [KOTLINC_FIX]; mkdir -p $HOME/kotlinc_dl && cd $HOME/kotlinc_dl; echo [LOCK]; ps -p 7567 -o pid,cmd 2>/dev/null | head -3; echo [DOWNLOAD]; setsid sh -c \"cd $HOME/kotlinc_dl; apt-get download kotlin > dl.log 2>&1; echo DL_RC=$? >> dl.log\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T22:03:32Z",
+  "request_id": "35e490bb-adc9-4b14-b2bd-2990e4e699ab"
+}
