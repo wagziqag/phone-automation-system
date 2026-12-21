@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [SIZES]; timeout 10 $A shell \"ls -l $P/evo.json $P/learn.json $P/skills.json $P/world.json $P/interact.json $P/msgs.json $P/intent.txt $P/l2d.mouth $P/l2d.on 2>/dev/null\" </dev/null 2>/dev/null; echo [HEADS]; timeout 15 $A shell \"for f in evo learn skills world interact; do printf \\\"--- %s: \\\" \\$f; head -c 260 $P/\\$f.json; echo; done\" </dev/null 2>/dev/null; echo [KEYS]; timeout 15 $A shell \"for f in evo learn skills world interact; do printf \\\"%s=\\\" \\$f; grep -oE \\\"[a-zA-Z_]+\\\\\\\":\\\" $P/\\$f.json | sort -u | tr \\\"\\\\n\\\" \\\",\\\" | head -c 280; echo; done\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A connect 192.168.43.103:5555 >/dev/null 2>&1; P=/sdcard/Android/data/com.lx04.capsule/files; echo [SIZES]; timeout 10 $A shell \"ls -l $P/evo.json $P/learn.json $P/skills.json $P/world.json $P/interact.json $P/msgs.json $P/intent.txt $P/l2d.mouth $P/l2d.on 2>/dev/null\" </dev/null 2>/dev/null; echo [HEADS]; timeout 15 $A shell \"for f in evo learn skills world interact; do printf \\\"--- %s: \\\" \\$f; head -c 260 $P/\\$f.json; echo; done\" </dev/null 2>/dev/null; echo [KEYS]; timeout 15 $A shell \"for f in evo learn skills world interact; do printf \\\"%s=\\\" \\$f; grep -oE \\\"[a-zA-Z_]+\\\\\\\":\\\" $P/\\$f.json | sort -u | tr \\\"\\\\n\\\" \\\",\\\" | head -c 280; echo; done\" </dev/null 2>/dev/null; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:02:17Z",
+  "request_id": "c4b9bd98-8057-4b74-9a51-3397837c5246"
+}
