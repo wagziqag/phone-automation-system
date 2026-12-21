@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "297b494e2887",
+  "id": "2889c442e473",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "anchor_ok\nanchor_ok\nSCORER_OK\nMGR_OK while_at=3200\nPATCH_DONE\nFINAL_RC=0\nEND\n",
-  "output_b64": "YW5jaG9yX29rCmFuY2hvcl9vawpTQ09SRVJfT0sKTUdSX09LIHdoaWxlX2F0PTMyMDAKUEFUQ0hfRE9ORQpGSU5BTF9SQz0wCkVORAo=",
+  "output": "FAIL A_early_return anchor_hits 0\nFAIL B_event_driven anchor_hits 0\nSKIP C_append_methods already\n==AM_LOOP_ANCHORS\n['16:private static boolean haltRequested() {', '50:public synchronized boolean isRunning() {', '51:return state.isRunning();', '55:if (state.isRunning()) {', '59:state.setRunning(true);', '77:if (!state.isRunning()) {', '87:if (!state.isRunning() || !state.isPaused()) {', '101:state.setRunning(false);', '119:while (!stopFlag && state.isRunning()) {', '120:if (haltRequested()) break;', '245:while (!runWindow.isEmpty() && now - runWindow.get(0).longValue() > 3600_000L) {']\nPART1_PARTIAL\nEND\n",
+  "output_b64": "RkFJTCBBX2Vhcmx5X3JldHVybiBhbmNob3JfaGl0cyAwCkZBSUwgQl9ldmVudF9kcml2ZW4gYW5jaG9yX2hpdHMgMApTS0lQIENfYXBwZW5kX21ldGhvZHMgYWxyZWFkeQo9PUFNX0xPT1BfQU5DSE9SUwpbJzE2OnByaXZhdGUgc3RhdGljIGJvb2xlYW4gaGFsdFJlcXVlc3RlZCgpIHsnLCAnNTA6cHVibGljIHN5bmNocm9uaXplZCBib29sZWFuIGlzUnVubmluZygpIHsnLCAnNTE6cmV0dXJuIHN0YXRlLmlzUnVubmluZygpOycsICc1NTppZiAoc3RhdGUuaXNSdW5uaW5nKCkpIHsnLCAnNTk6c3RhdGUuc2V0UnVubmluZyh0cnVlKTsnLCAnNzc6aWYgKCFzdGF0ZS5pc1J1bm5pbmcoKSkgeycsICc4NzppZiAoIXN0YXRlLmlzUnVubmluZygpIHx8ICFzdGF0ZS5pc1BhdXNlZCgpKSB7JywgJzEwMTpzdGF0ZS5zZXRSdW5uaW5nKGZhbHNlKTsnLCAnMTE5OndoaWxlICghc3RvcEZsYWcgJiYgc3RhdGUuaXNSdW5uaW5nKCkpIHsnLCAnMTIwOmlmIChoYWx0UmVxdWVzdGVkKCkpIGJyZWFrOycsICcyNDU6d2hpbGUgKCFydW5XaW5kb3cuaXNFbXB0eSgpICYmIG5vdyAtIHJ1bldpbmRvdy5nZXQoMCkubG9uZ1ZhbHVlKCkgPiAzNjAwXzAwMEwpIHsnXQpQQVJUMV9QQVJUSUFMCkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-21T05:05:50Z",
+  "received_at": "2026-12-21T05:15:57Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
