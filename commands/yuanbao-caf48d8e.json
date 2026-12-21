@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os,json,collections; S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; d=json.load(open(S+\"exploration_tree.json\")); ns=d.get(\"nodes\",[]); print(\"==NODE_COUNT\",len(ns)); print(\"==PREFIX\",dict(collections.Counter((n.get(\"featureId\") or \"\").split(\":\")[0] for n in ns))); print(\"==SAMPLE\",[(n.get(\"featureId\"),n.get(\"seen\")) for n in ns[:3]]); print(\"==MAP_SEARCH\"); print(os.popen(\"find /data/data/com.termux/files/home/Sesame-AG -name feature_mapping.json 2>/dev/null | head -c 300\").read())' && echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame && timeout 60 python3 -c 'import os,json,collections; S=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/\"; d=json.load(open(S+\"exploration_tree.json\")); ns=d.get(\"nodes\",[]); print(\"==NODE_COUNT\",len(ns)); print(\"==PREFIX\",dict(collections.Counter((n.get(\"featureId\") or \"\").split(\":\")[0] for n in ns))); print(\"==SAMPLE\",[(n.get(\"featureId\"),n.get(\"seen\")) for n in ns[:3]]); print(\"==MAP_SEARCH\"); print(os.popen(\"find /data/data/com.termux/files/home/Sesame-AG -name feature_mapping.json 2>/dev/null | head -c 300\").read())' && echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T02:27:14Z",
+  "request_id": "caf48d8e-5ac4-47a4-a7fa-d377f20d6747"
+}
