@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "2417d53e0cfa",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "==HAS_VIARPC False\n==HAS_AWAIT True\n==HAS_EVENT False\n==HAS_EARLY False\n==BAK True\n==SCRIPT True\n==AM_LOOP ['50:public synchronized boolean isRunning() {', '51:return state.isRunning();', '55:if (state.isRunning()) {', '59:state.setRunning(true);', '77:if (!state.isRunning()) {', '87:if (!state.isRunning() || !state.isPaused()) {', '101:state.setRunning(false);', '119:while (!stopFlag && state.isRunning()) {', '245:while (!runWindow.isEmpty() && now - runWindow.get(0).longValue() > 3600_000L) {']\nEND\n",
+  "output_b64": "PT1IQVNfVklBUlBDIEZhbHNlCj09SEFTX0FXQUlUIFRydWUKPT1IQVNfRVZFTlQgRmFsc2UKPT1IQVNfRUFSTFkgRmFsc2UKPT1CQUsgVHJ1ZQo9PVNDUklQVCBUcnVlCj09QU1fTE9PUCBbJzUwOnB1YmxpYyBzeW5jaHJvbml6ZWQgYm9vbGVhbiBpc1J1bm5pbmcoKSB7JywgJzUxOnJldHVybiBzdGF0ZS5pc1J1bm5pbmcoKTsnLCAnNTU6aWYgKHN0YXRlLmlzUnVubmluZygpKSB7JywgJzU5OnN0YXRlLnNldFJ1bm5pbmcodHJ1ZSk7JywgJzc3OmlmICghc3RhdGUuaXNSdW5uaW5nKCkpIHsnLCAnODc6aWYgKCFzdGF0ZS5pc1J1bm5pbmcoKSB8fCAhc3RhdGUuaXNQYXVzZWQoKSkgeycsICcxMDE6c3RhdGUuc2V0UnVubmluZyhmYWxzZSk7JywgJzExOTp3aGlsZSAoIXN0b3BGbGFnICYmIHN0YXRlLmlzUnVubmluZygpKSB7JywgJzI0NTp3aGlsZSAoIXJ1bldpbmRvdy5pc0VtcHR5KCkgJiYgbm93IC0gcnVuV2luZG93LmdldCgwKS5sb25nVmFsdWUoKSA+IDM2MDBfMDAwTCkgeyddCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-21T05:19:31Z",
+  "source": "gitee:result_queue.json (caught live) → github:receipts"
+}
