@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:53:11Z",
+  "schema_version": "2",
+  "cmd_id": "874510528d20",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "874510528d20",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[SDKJAR]\n/data/data/com.termux/files/home/android-sdk/platforms/android-37.0/optional/android.test.runner.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-37.0/optional/android.test.mock.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-37.0/optional/android.car.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-37.0/optional/android.test.base.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-37.0/android-stubs-src.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-37.0/android.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-34/optional/android.test.runner.jar\n/data/data/com.termux/files/home/android-sdk/platforms/android-34/optional/android.test.mock.jar\n[JKS]\n[VOICE_LOOP]\n# capsule-voice-loop\n\n**name**: capsule-voice-loop\n**description**: LX04 语音闭环全链路（采集→ASR→编排→动作→TTS→呈现）。当出现\"胶囊没反应/听到了不执行/执行了不说话/说话被打断/唤醒后不进入聆听\"等现象时自动调用。\n\n## 链路与端口（唯一权威）\n| 环节 | 载体 | 端口/路径 |\n|---|---|---|\n| 采集 | LX04 RecServer（APK 内） | 18916 `/listen?ms=&src=` |\n| 出声 | LX04 PlayServer（APK 内） | 18911 `/play?path=` `/stop` |\n| 表情+字幕 | LX04 CtlServer | 18917 `/face?state=&text=` |\n| ASR+TTS | MI9 voice_srv.py | 18912 `/asr` `/say?text=` `/health` |\n| 回合编排 | MI9 voice_turn.py | 18913 `/turn?text=` `/last` |\n| 思考 | MI9 ofm 网关 | 18900 `/v1/chat/completions` |\n\n## 步骤\n1. 先 `/health` 全量探活：18916、18911、18917、18912、18913、18900。缺哪环补哪环，禁止猜。\n2. 采集不通 → 查 LX04 `dumpsys activity services com.lx04.capsule` 的 VoiceService 是否 `isForeground=true`。\n3. ASR 不出字 → 看 voice_srv.log 是否有 `warm` 完成记录，模型冷启动需先 `/warm`。\n4. 出字不执行 → `curl 18913/last` 看 `src`：`miss` 是意图没映射，`fast`/`llm` 是动作执行失败，再看 turn.log 的 LAUNCH/CLICK/TAPIDX 行。\n5. 执行不说话 → 18913 走 `speak()`，失败会退化 `/face?state=speak`；检查 `SAY_FAIL` 行。\n6. 全链路单次回合应在 3s 内（不含 LLM）；LLM 命中时 8s 内。\n\n## 判据\n- 一个回合必须有 turn.log 的 `TURN` 行 + LAST 更新，缺一即视为未闭环。\n- fastpath 命中率优先：设备控制、状态、兜底三类必须走本地正则，不允许进 LLM。\n\n## 已踩坑\n- Android 8.1 上 `am startservice` 启动的服务会被 app idle 杀掉，必须 `start-foreground-service`。\n- LX04 WebView 是 Chrome 61：ResizeObserver(64+)、OffscreenCanvas(69+)、ES module 全部不可用，引入即白屏。\n- 音频 HAL 频繁 tombstone：`webrtc::AlignedFree` ← `NonlinearBeamformer::~` ← `libaudiopreprocessing.so Session_ReleaseEffect`，每次销毁采集会话都可能触发。策略是采集会话单例长开、不反复创建销毁。\n- `dumpsys audio` 里 audioserver 的 argv0 可能显示成别的 HAL 服务名，不能按进程名判归属，要用端口和 pid 反查。\n\n## 红线\n- 不在 LX04 长期存储里落任何 API Key / forwardKey / LAN Key。\n- 不改动系统音频 HAL 配置、不 stop/start audioserver（会连带静默掉整机音频）。\n- 语音回合不允许无限重试：同一动作失败最多重试 1 次，之后必须播报失败原因。\n[BUILD_SH]\n/data/data/com.termux/files/home/.gradle\n/data/data/com.termux/files/home/capsule/build8.sh\n/data/data/com.termux/files/home/capsule/build_l2dt1.sh\n/data/data/com.termux/files/home/capsule/build6.sh\n/data/data/com.termux/files/home/capsule/build_verify.sh\n/data/data/com.termux/files/home/capsule/build7.sh\n/data/data/com.termux/files/home/build12.sh\n/data/data/com.termux/files/home/Sesame-AG/.gradle\n/data/data/com.termux/files/home/l2dtest/build.sh\n[JAVA_SRC]\n/data/data/com.termux/files/home/capsule/_cleanup/FaceActivity_v3.java\n/data/data/com.termux/files/home/capsule/FaceActivity.java\n[BASHRC]\n4:[ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"\n[BOOT]\n00-ofm-guard.sh\n05-ofm-pipecat.sh\n10-lx04-deskbus.sh\n15-mi9-agent-ai.sh\n20-llm-warm.sh\n20-lx04-desk.sh\n25-lx04-asrd.sh\n30-lx04-kws.sh\n30-marvis-keeper.sh\n35-lx04-micpull.sh\n60-asr-tts.sh\n80-marvis-up.sh\n90-lx04-unified-autostart.sh\nexplore-autostart.sh\nmarvis_boot.sh\nmount-sesame.sh\nstart-gateways.sh\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T21:53:07Z",
+    "elapsed_ms": 820,
+    "via": "relay",
+    "attempt_id": "874510528d20",
+    "fence_seen": 30475,
+    "cmd_sha256": "13187f722d9b2800",
+    "cmd_len": 762,
+    "cmd_head": "echo [SDKJAR]; timeout 10 find $HOME/android-sdk -iname \"and"
+  }
+}
