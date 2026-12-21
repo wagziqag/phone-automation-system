@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd $HOME/lx04_stage_probe/res/haru && echo [MOC_SIZE]; ls -l haru_greeter_t03.moc3; echo [MOC_MAGIC]; head -c 16 haru_greeter_t03.moc3 | od -An -tx1; echo [DRAWABLE_STRINGS]; python3 - <<PY\nimport re\nd=open(\"haru_greeter_t03.moc3\",\"rb\").read()\nss=re.findall(rb\"[ -~]{3,}\",d)\n# 找疑似 Drawable / Part / Param 名\nhits=[s.decode() for s in ss if any(k in s.decode().lower() for k in (\"drawable\",\"hitarea\",\"part\",\"param\",\"head\",\"body\",\"face\"))]\nprint(\"strings_total\",len(ss))\nfor s in hits[:40]: print(s[:80])\nPY\necho [END_ALL]",
+  "cmd": "cd $HOME/lx04_stage_probe/res/haru && echo [MOC_SIZE]; ls -l haru_greeter_t03.moc3; echo [MOC_MAGIC]; head -c 16 haru_greeter_t03.moc3 | od -An -tx1; echo [DRAWABLE_STRINGS]; python3 - <<PY\nimport re\nd=open(\"haru_greeter_t03.moc3\",\"rb\").read()\nss=re.findall(rb\"[ -~]{3,}\",d)\n# 找疑似 Drawable / Part / Param 名\nhits=[s.decode() for s in ss if any(k in s.decode().lower() for k in (\"drawable\",\"hitarea\",\"part\",\"param\",\"head\",\"body\",\"face\"))]\nprint(\"strings_total\",len(ss))\nfor s in hits[:40]: print(s[:80])\nPY\necho [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:22:30Z",
+  "request_id": "eba03f55-cfc1-42ff-bb8c-4fc4300ed415"
+}
