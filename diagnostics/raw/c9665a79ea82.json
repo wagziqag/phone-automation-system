@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T03:07:19Z",
+  "schema_version": "2",
+  "cmd_id": "c9665a79ea82",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "c9665a79ea82",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]GHAPI\nHTTP=200 SZ=0\n[B]GITEE\nHTTP=200\n[C]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T03:07:15Z",
+    "elapsed_ms": 1052,
+    "via": "relay",
+    "attempt_id": "c9665a79ea82",
+    "fence_seen": 26012,
+    "cmd_sha256": "f61d7c3dfadb2ae0",
+    "cmd_len": 407,
+    "cmd_head": "echo [A]GHAPI; timeout 8 curl -s -o /tmp/z -w \"HTTP=%{http_c"
+  }
+}
