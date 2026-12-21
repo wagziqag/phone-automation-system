@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-21T09:13:43Z",
-  "target_id": "bef915fef045",
+  "ts": "2026-12-21T09:20:13Z",
+  "target_id": "",
   "contract": {
     "schema_version": "2",
-    "queue_items": 2,
+    "queue_items": 1,
     "invalid_items": 0,
     "invalid_keys_sample": [],
     "expired_items": [],
@@ -17,24 +17,14 @@
       "updated"
     ],
     "list_fields": {
-      "queue": 2
+      "queue": 1
     },
-    "count": 2,
+    "count": 1,
     "last": [
       {
-        "cmd_id": "fbcd7367218e",
-        "_ts": "1797843928",
-        "command_len": 528,
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
-        ]
-      },
-      {
-        "cmd_id": "bef915fef045",
-        "_ts": "1797844109",
-        "command_len": 732,
+        "cmd_id": "f9900ebc1777",
+        "_ts": "1797844662",
+        "command_len": 444,
         "_keys": [
           "cmd_id",
           "command",
@@ -55,110 +45,6 @@
     },
     "count": 10,
     "last": [
-      {
-        "cmd_id": "eb4433e7abc9",
-        "rc": "1",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "eb4433e7abc9",
-        "timestamp": "2026-12-21T08:54:07Z",
-        "stdout_len": 2,
-        "stderr_len": 0,
-        "cmd_head_len": 60,
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "4a4b8b135623",
-        "rc": "-1",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "4a4b8b135623",
-        "timestamp": "2026-12-21T09:03:24Z",
-        "stdout_len": 0,
-        "stderr_len": 12,
-        "cmd_head_len": 60,
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "2703c23c305c",
-        "rc": "0",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "2703c23c305c",
-        "timestamp": "2026-12-21T09:03:28Z",
-        "stdout_len": 9,
-        "stderr_len": 0,
-        "cmd_head_len": 60,
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
-      {
-        "cmd_id": "4149fd71913c",
-        "rc": "0",
-        "method": "auto",
-        "via": "relay",
-        "attempt_id": "4149fd71913c",
-        "timestamp": "2026-12-21T09:03:30Z",
-        "stdout_len": 2,
-        "stderr_len": 0,
-        "cmd_head_len": 60,
-        "_keys": [
-          "cmd_id",
-          "method",
-          "rc",
-          "stdout",
-          "stderr",
-          "timestamp",
-          "elapsed_ms",
-          "via",
-          "attempt_id",
-          "fence_seen",
-          "cmd_sha256",
-          "cmd_len",
-          "cmd_head"
-        ]
-      },
       {
         "cmd_id": "45ecc8f25d9b",
         "rc": "-1",
@@ -184,10 +70,114 @@
           "cmd_len",
           "cmd_head"
         ]
+      },
+      {
+        "cmd_id": "fbcd7367218e",
+        "rc": "-2",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "fbcd7367218e",
+        "timestamp": "2026-12-21T09:14:19Z",
+        "stdout_len": 0,
+        "stderr_len": 0,
+        "cmd_head_len": 60,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "bef915fef045",
+        "rc": "0",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "bef915fef045",
+        "timestamp": "2026-12-21T09:15:41Z",
+        "stdout_len": 2379,
+        "stderr_len": 0,
+        "cmd_head_len": 60,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "e30e47a6dcfd",
+        "rc": "0",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "e30e47a6dcfd",
+        "timestamp": "2026-12-21T09:15:44Z",
+        "stdout_len": 32,
+        "stderr_len": 0,
+        "cmd_head_len": 31,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
+      },
+      {
+        "cmd_id": "59708bc467f5",
+        "rc": "-1",
+        "method": "auto",
+        "via": "relay",
+        "attempt_id": "59708bc467f5",
+        "timestamp": "2026-12-21T09:19:49Z",
+        "stdout_len": 0,
+        "stderr_len": 13,
+        "cmd_head_len": 60,
+        "_keys": [
+          "cmd_id",
+          "method",
+          "rc",
+          "stdout",
+          "stderr",
+          "timestamp",
+          "elapsed_ms",
+          "via",
+          "attempt_id",
+          "fence_seen",
+          "cmd_sha256",
+          "cmd_len",
+          "cmd_head"
+        ]
       }
     ]
   },
-  "target_in_cmd_queue": true,
-  "target_in_result_queue": false,
-  "verdict_hint": "命令进了队列但没回执 → MI9 4.py 未领走/未执行/未写 result_queue，或写到了本地 result_queue_local.json，或回执被裁剪"
+  "target_in_cmd_queue": null,
+  "target_in_result_queue": null,
+  "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
 }
