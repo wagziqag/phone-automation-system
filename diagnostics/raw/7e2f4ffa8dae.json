@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:44:57Z",
+  "schema_version": "2",
+  "cmd_id": "7e2f4ffa8dae",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7e2f4ffa8dae",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[VS_KEY]\n9:import android.media.AudioRecord;\n29:    public static final String TAG = \"Lx04Voice\";\n45:    private volatile int quietThr = 600;\n48:    private volatile int quietSegs = 0;\n50:    private final int[] ring = new int[8];\n51:    private volatile int ringIx = 0;\n52:    private volatile String capState = \"active\";\n70:            public void onNeedRebuild(String why) {\n122:                .setSmallIcon(android.R.drawable.ic_btn_speak_now)\n137:            if (quietSegs >= QUIET_SEGS) {\n143:                // 导致 idle 时既不写 seg 也不开麦，KWS 永远拿不到音频（结构性死锁）。\n147:                quietSegs = force ? -20 : 0;\n151:            AudioRecord r = null;\n153:                int min = AudioRecord.getMinBufferSize(SR, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);\n156:                r = new AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION, SR, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, bufBytes);\n157:                if (r.getState() != AudioRecord.STATE_INITIALIZED) {\n174:                    int k = r.read(buf, filled, buf.length - filled);\n187:                        // PATCH16：静音不 break，持续产出 seg 供 kwsd2 消费\n188:                        capState = (quietSegs >= QUIET_SEGS) ? \"idle\" : \"active\";\n216:            int n = in.read(b);\n218:            String s = new String(b, 0, Math.max(n, 0), \"UTF-8\").trim();\n225:        String name = String.format(Locale.US, \"seg_%06d.pcm\", seq);\n246:            int _rms = buf.length > 0 ? (int) Math.sqrt((double) _ss / buf.length) : 0;\n247:            Obs.ev(\"seg\", \"ok\", \"seq=\" + seq + \"_n=\" + buf.length + \"_rms=\" + _rms + \"_peak=\" + _pk);\n269:        File f = new File(pcmDir, String.format(Locale.US, \"seg_%06d.pcm\", from));\n274:    /** 自适应噪声底：本机 vc 源在安静时报 rms≈390，固定阈值不可用。 */\n275:    private void updateFloor(int rms) {\n276:        int r = Math.max(rms, 30);\n286:        quietThr = Math.max(200, noiseFloor * 11 / 5);\n298:        int rms = buf.length > 0 ? (int) Math.sqrt((double) ss / buf.length) : 0;\n299:        updateFloor(rms);\n300:        if (rms >= quietThr) {\n301:            if (quietSegs > 0) quietSegs--;\n303:            quietSegs++;\n305:        writeHb(rms, pk);\n308:    /** 最近 8 段 rms（新到旧，逗号分隔）。 */\n309:    private String ringStr(int rms) {\n310:        ring[ringIx & 7] = rms;\n311:        ringIx++;\n312:        StringBuilder sb = new StringBuilder();\n313:        int n = Math.min(ringIx, 8);\n316:            sb.append(ring[(ringIx - 1 - i) & 7]);\n318:        return sb.toString();\n322:    private void writeHb(int rms, int pk) {\n324:            File f = new File(pcmDir, \"hb.json\");\n325:            File t = new File(pcmDir, \"hb.tmp\");\n326:            String s = \"{\\\"ts\\\":\" + (System.currentTimeMillis() / 1000L)\n327:                    + \",\\\"rms\\\":\" + rms + \",\\\"peak\\\":\" + pk\n328:                    + \",\\\"quiet\\\":\" + quietSegs\n329:                    + \",\\\"thr\\\":\" + quietThr + \",\\\"floor\\\":\" + noiseFloor\n330:                    + \",\\\"ring\\\":\\\"\" + ringStr(rms) + \"\\\"\" + \",\\\"state\\\":\\\"\" + capState + \"\\\"\"\n346:        AudioRecord r = null;\n348:            int min = AudioRecord.getMinBufferSize(SR, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);\n351:            r = new AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION, SR,\n353:            if (r.getState() != AudioRecord.STATE_INITIALIZED) {\n362:                int k = r.read(b, got, b.length - got);\n376:            int rms = (int) Math.sqrt((double) ss / got);\n377:            writeHb(rms, pk);\n378:            Bridge.log(this, \"[voice] probe rms=\" + rms + \" pk=\" + pk);\n379:            return rms >= quietThr;\n[SEG_SRC]\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/Obs.java\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T23:44:51Z",
+    "elapsed_ms": 77,
+    "via": "relay",
+    "attempt_id": "7e2f4ffa8dae",
+    "fence_seen": 30974,
+    "cmd_sha256": "7fc2806b2eb02023",
+    "cmd_len": 279,
+    "cmd_head": "P=$HOME/capsule/src/com/lx04/capsule; echo [VS_KEY]; timeout"
+  }
+}
