@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DEPLOY3]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/deploy3.sh?nocache=$(date +%s)\" -o $HOME/_p3.json && python3 -c \"import json,base64;open(\\\"$HOME/deploy3.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_p3.json\\\"))[\\\"content\\\"]))\" && python3 -c \"import hashlib;print(\\\"[PULL3] sha=\\\"+hashlib.sha256(open(\\\"$HOME/deploy3.sh\\\",\\\"rb\\\").read()).hexdigest()[:16])\"; setsid sh -c \"bash $HOME/deploy3.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cmd": "echo [DEPLOY3]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/deploy3.sh?nocache=$(date +%s)\" -o $HOME/_p3.json && python3 -c \"import json,base64;open(\\\"$HOME/deploy3.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_p3.json\\\"))[\\\"content\\\"]))\" && python3 -c \"import hashlib;print(\\\"[PULL3] sha=\\\"+hashlib.sha256(open(\\\"$HOME/deploy3.sh\\\",\\\"rb\\\").read()).hexdigest()[:16])\"; setsid sh -c \"bash $HOME/deploy3.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T23:23:59Z",
+  "request_id": "8e3d8239-b9d9-43b2-977c-3a8cb600ed22"
+}
