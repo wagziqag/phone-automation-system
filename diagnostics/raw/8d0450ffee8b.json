@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:33:58Z",
+  "schema_version": "2",
+  "cmd_id": "8d0450ffee8b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8d0450ffee8b",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:33:39\n[STAGE_CFG_E]\n45:    \"layers\": [\n49:        \"bg_static\": true\n53:    \"second_window\": false,\n54:    \"fps\": 30,\n55:    \"max_textures\": 1024,\n56:    \"max_layers\": 3,\n57:    \"max_mem_mb\": 6,\n58:    \"degrade\": \"only_down\",\n59:    \"safe_stage\": \"stage_bedroom\",\n[KEYS_FIXED]\nFILE=/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n_capsule_stage=390\nstage.model3=397\nStageReceiver=390\nbg_bedroom=411\nparallax=422\nHitArea=431\nblind=[FALLBACK_KEYS]\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:74:  var app=null, model=null, modelUrl='', tier='full', mouthTarget=0, DEGRADE=0, mouthCur=0, speaking=false, pseudoT0=0, pseudoTxt=0;\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:300:    if(DEGRADE>=1){ v = (v>0.45)?1:0; }\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:301:    if(DEGRADE<2 || (_mf%2===0)) setParam(model,'ParamMouthOpenY',v);\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:560:        log('MODEL_FALLBACK','from='+url,'to='+(prev||'-'),String(e&&e.message||e));\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:606:    degrade:function(lv){ DEGRADE=Math.max(0,Math.min(2,Number(lv)||0)); log('DEGRADE '+DEGRADE); return DEGRADE; },\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:644:    fallback:function(png,reason){ destroyModel(); if(png){ fbImg.src=png; fbImg.style.display='block'; } log('FALLBACK',String(png),String(reason||'')); return 'fallback'; },\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:894:  log('API_READY','load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats');\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html:994:        try{ avatar.fallback('', 'load_fail'); }catch(x){}\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:2291:    var w = ctx.measureText(text).width + 28;\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:3436:    function fallback() { if (settled) return; settled = true; babble(t); }\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:3440:      a.onerror = fallback;\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:3443:      if (pr && pr.catch) pr.catch(function () { fallback(); });\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:3444:    } catch (e) { fallback(); return; }\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:3445:    setTimeout(function () { if (!settled) { try { a.pause(); } catch (e2) { } fallback(); } }, 900);\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:33:55Z",
+    "elapsed_ms": 16043,
+    "via": "relay",
+    "attempt_id": "8d0450ffee8b",
+    "fence_seen": 30116,
+    "cmd_sha256": "15ae3f003cffce03",
+    "cmd_len": 917,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
