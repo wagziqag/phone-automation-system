@@ -96,9 +96,11 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: ${{ secrets.GITEE_USER }}
           RELAY_ID: ${{ needs.relay.outputs.id }}
+          RESULT_IDS: ${{ needs.relay.outputs.ids }}
           RESULT_WAIT_SECONDS: '180'
           RELAY_HMAC_KEY: ${{ secrets.RELAY_HMAC_KEY }}
-        run: python3 scripts/await_result.py
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/await_result_batch.py
 
       - name: Publish receipt to GitHub relay
         id: publish

@@ -1,0 +1,38 @@
+name: Batch Receipt Sweep
+
+# 批量 catcher(260s)+await(180s) 都错过时的人工兜底：
+# 用逗号分隔的 ids 触发，runner 只读 Gitee result_queue.json，
+# 命中一条就固化一条到 receipts/<id>.json，不写 Gitee、不改 4.py。
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'comma-separated relay ids'
+        required: true
+        default: ''
+      wait:
+        description: 'wait seconds'
+        required: false
+        default: '180'
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Sweep batch receipts
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          RESULT_IDS: ${{ inputs.ids }}
+          RESULT_WAIT_SECONDS: ${{ inputs.wait }}
+          RESULT_POLL_SECONDS: '5'
+        run: python3 scripts/await_result_batch.py
