@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T08:06:09Z",
+  "schema_version": "2",
+  "cmd_id": "34b3f19f5a39",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "34b3f19f5a39",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[LX_RECOVER]\n\n[BOOT_DIR]\ntotal 72\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 21 09:48 .\ndrwx------. 3 u0_a264 u0_a264 4096 Sep  5 17:36 ..\n-rwx------. 1 u0_a264 u0_a264  222 Nov 28 11:26 00-ofm-guard.sh\n-rwxr-xr-x. 1 u0_a264 u0_a264  575 Nov 28 19:59 05-ofm-pipecat.sh\n-rwx------. 1 u0_a264 u0_a264 1020 Dec 20 18:41 10-lx04-deskbus.sh\n-rwx------. 1 u0_a264 u0_a264  216 Nov 28 19:10 15-mi9-agent-ai.sh\n-rwx------. 1 u0_a264 u0_a264  538 Dec  5 11:21 20-llm-warm.sh\n-rwx------. 1 u0_a264 u0_a264  304 Dec 20 19:46 20-lx04-desk.sh\n-rwxr-xr-x. 1 u0_a264 u0_a264  436 Dec 19 13:58 25-lx04-asrd.sh\n-rwxr-xr-x. 1 u0_a264 u0_a264  168 Dec 21 09:48 30-lx04-kws.sh\n-rwx------. 1 u0_a264 u0_a264  172 Dec 14 09:32 30-marvis-keeper.sh\n-rwxr-xr-x. 1 u0_a264 u0_a264  164 Dec 21 09:48 35-lx04-micpull.sh\n-rwx------. 1 u0_a264 u0_a264  301 Dec  2 02:37 60-asr-tts.sh\n-rwx------. 1 u0_a264 u0_a264  225 Dec 20 08:01 80-marvis-up.sh\n-rwx------. 1 u0_a264 u0_a264 1602 Nov  5 04:02 explore-autostart.sh\n-rwx------. 1 u0_a264 u0_a264  346 Nov 28 16:26 marvis_boot.sh\n-rwx------. 1 u0_a264 u0_a264  158 Sep  5 18:34 mount-sesame.sh\n-rwx------. 1 u0_a264 u0_a264  637 Sep  5 17:36 start-gateways.sh\n[PROC_ALL]\nu0_a264   3425     1  0  2022 pts/0    00:00:01 python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917\nu0_a264  13667 13665  6  2022 ?        00:08:23 python3 -u explore_server.py\n[PORTS]\n1883=000\n18900=000\n18901=000\n18902=000\n18912=000\n18913=000\n8083=000\n19050=404\n8022=000\n19998=200\n4000=000\n8787=000\n[HITS]\n\n[HEALTH_KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 6, \"hits\": 0, \"last_rms\": 74.2, \"vad_rms\": 600}\n[LX04_18917]\n{\"ok\":true,\"pkg\":\"com.lx04.capsule\",\"nodes\":[{\"t\":\"LX04 Avatar v2\",\"cls\":\"WebView\",\"click\":false,\"editable\":false,\"b\":[0,0,801,480]},{\"t\":\"select to enable accessibility for this content\",\"cls\":\"Button\",\"click\":true,\"editable\":false,\"b\":[-1500,0,-1476,-1491]}],\"n\":2}\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T08:06:05Z",
+    "elapsed_ms": 476,
+    "via": "relay",
+    "attempt_id": "34b3f19f5a39",
+    "fence_seen": 27521,
+    "cmd_sha256": "8da847010e684e6e",
+    "cmd_len": 777,
+    "cmd_head": "echo [LX_RECOVER]; ls -l ~/lx_recover.sh 2>/dev/null; cat ~/"
+  }
+}
