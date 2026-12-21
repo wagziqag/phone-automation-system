@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:18:13Z",
+  "schema_version": "2",
+  "cmd_id": "1b002b657faa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b002b657faa",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 05:18:09\n[DO_GET]\n    def do_GET(self):\n        u = urllib.parse.urlsplit(self.path)\n        q = urllib.parse.parse_qs(u.query)\n        p = u.path\n        try:\n            if p == '/health':\n                return self._out({'ok': True, 'svc': 'lx04-asrd', 'port': PORT,\n                                  'model': 'asr14', 'pcm': PCM, 'dev': DEV})\n            if p == '/last':\n                return self._out({'ok': True, 'text': LAST['text'], 'ts': LAST['ts']})\n            if p == '/stream/begin':\n                return self._out({'ok': True, 'sid': ''})\n            if p == '/stream/poll' or p == '/stream/end':\n                return self._out({'ok': False, 'final': True, 'err': 'stream not supported'})\n            if p == '/listen':\n                seg = int((q.get('seg') or ['3'])[0] or 3)\n                seg = max(1, min(seg, 8))\n                t0 = time.time()\n                with LOCK:\n                    raw, seq, used = fetch(seg)\n\n[EP]\n/health=200\n/asr=404\n/transcribe=404\n/recognize=404\n[SEG_LS]\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-21 21:14 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_240309.pcm\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T21:18:09Z",
+    "elapsed_ms": 345,
+    "via": "relay",
+    "attempt_id": "1b002b657faa",
+    "fence_seen": 30308,
+    "cmd_sha256": "bd15c65ddaea56d4",
+    "cmd_len": 489,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [DO_GET]; timeout 8 sed -n \"9"
+  }
+}
