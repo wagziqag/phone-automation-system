@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:24:12Z",
+  "schema_version": "2",
+  "cmd_id": "69ae6dea179b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "69ae6dea179b",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[DEPLOY2_LOG]\n[0] START 2026-12-21T22:22:19Z boot_layer=UNTOUCHED\n[A] KOTLINC_FIX\n[A] PATCHED\n[A] VERSION: info: kotlinc-jvm 2.5.0 (JRE 21.0.12) \n[A] RUN: KOTLINC_OK_LX04\n[B] PATCH2\n[B] BACKUP2=/data/data/com.termux/files/home/capsule_backup_p2_1797891750.tgz\n[B] PanelActivity loadUrl x1\n[B] model-gateway.md updated\n[B] versionCode 18->19\n[B] GHOST_LEFT:\n/data/data/com.termux/files/home/capsule/skills/model-gateway.md:9:- LAN API：`http://192.168.43.166:18902/v1`，Key = `standaloneLanKey`（36 位，独立于本机 Key）。\n/data/data/com.termux/files/home/capsule/skills/model-gateway.md:16:4. 18902 报 `missing or invalid LAN key` → 那是 LAN Key，不是 forwardKey，不能混用。\n[B] versionCode=android:versionCode=\"19\"\n[C] BUILD\n[C] BUILD_RC=0\n  OK   FaceActivity\n  OK   CapsuleAccessibilityService\n[5] package\npacked 4280483\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 4297659 Dec 22 06:22 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[C] APK_SIZE=4297659 SHA=b7ba02f3a847d16f\n[C] SIG_NEW=184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\n[C] SIG_CUR=184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\npackage: name='com.lx04.capsule' versionCode='19' versionName='1.7-alpha' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'\n[D] INSTALL\n[D] SIG_MATCH=true\nPerforming Streamed Install\nSuccess\n[D] READBACK versionCode=    versionCode=19 minSdk=26 targetSdk=27\n[D] READBACK pm_path=package:/data/app/com.lx04.capsule-KR8zXgfpd0DKo-v4ByTzHg==/base.apk\n[D] HEALTH_18917={\"ok\":true,\"vol\":15,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[D] LISTEN:\ntcp        0      0 127.0.0.1:5037          0.0.0.0:*               LISTEN      5039/adbd\ntcp        0      0 0.0.0.0:8022            0.0.0.0:*               LISTEN      5184/sshd\ntcp6       0      0 :::18916                :::*                    LISTEN      5147/com.lx04.capsule\ntcp6       0      0 :::18917                :::*                    LISTEN      5147/com.lx04.capsule\ntcp6       0      0 :::19951                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 :::5555                 :::*                    LISTEN      5039/adbd\ntcp6       0      0 :::19956                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 :::19998                :::*                    LISTEN      1049/com.termux\ntcp6       0      0 :::18911                :::*                    LISTEN      5147/com.lx04.capsule\ntcp6       0      0 :::19999                :::*                    LISTEN      1049/com.termux\n[D] ROLLBACK_FILE=/data/data/com.termux/files/home/lx04_current_base.apk (adb install -r 即可一键回滚)\n[E] PORT_VERDICT\n[E] KEEP-LX04 5555 adbd / 18916 RecServer / 18911 PlayServer / 18917 CtlServer / 5037 loopback\n[E] KEEP-MI9 18914 asrd / 19050 kws / 18901 gw\n[E] GHOST(config/or-doc no listener) 18912 18913 18900 18902 1883 8083 18765 8000 8080\n[E] ORPHAN-LX04 8022 sshd 0.0.0.0 —— 人审项，本轮不动（除去 boot 层）\n[9] DONE 2026-12-21T22:22:57Z boot_layer=UNTOUCHED\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:24:06Z",
+    "elapsed_ms": 46,
+    "via": "relay",
+    "attempt_id": "69ae6dea179b",
+    "fence_seen": 30616,
+    "cmd_sha256": "d14b589d460bab1c",
+    "cmd_len": 91,
+    "cmd_head": "echo [DEPLOY2_LOG]; timeout 8 tail -85 $HOME/capsule_portcle"
+  }
+}
