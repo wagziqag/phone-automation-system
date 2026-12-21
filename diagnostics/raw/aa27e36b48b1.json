@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:52:29Z",
+  "schema_version": "2",
+  "cmd_id": "aa27e36b48b1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "aa27e36b48b1",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[A]connect\nalready connected to 192.168.43.103:5555\n[B]resumed\n    mResumedActivity: ActivityRecord{4cc7849 u0 org.mozilla.fennec_fdroid/.App t5764}\n[C]acc\ncom.termux/com.termux.x11.utils.KeyInterceptor:com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[D]win\n    mFocusedApp=Token{92ba54e ActivityRecord{4cc7849 u0 org.mozilla.fennec_fdroid/.App t5764}}\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@3df1394\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@66a9e3d\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@7ca2632\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@561af83\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@63d500\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfa[E]pkg\npackage:com.termux.api\npackage:com.termux.boot\npackage:org.mozilla.fennec_fdroid\npackage:com.lx04.capsule\npackage:com.termux.tasker\npackage:com.termux\n[F]END\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:52:08Z",
+    "elapsed_ms": 2826,
+    "via": "relay",
+    "attempt_id": "aa27e36b48b1",
+    "fence_seen": 25668,
+    "cmd_sha256": "fa2c39afa69e5e61",
+    "cmd_len": 750,
+    "cmd_head": "D=192.168.43.103:5555; echo \"[A]connect\"; timeout 10 adb con"
+  }
+}
