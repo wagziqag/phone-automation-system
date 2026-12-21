@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "stage": "stage_bedroom",
+  "model_list": "stage.model3.json",
+  "note": "MI9 NLU 出意图后按 standards.commands 发显式广播；capsule 查 interactions 表执行，不改模型内部。Android 8.0+ 隐式广播收不到，必须 -n 指定接收者。",
+  "standards": {
+    "broadcast": {
+      "base": "am broadcast -n com.lx04.capsule/.StageReceiver",
+      "explicit_only": true,
+      "android_note": "Android 8.0+ 隐式广播受限；用 -n <pkg>/<cls> 显式指定",
+      "extras": {
+        "intent": "voice 意图（如 STAGE_GREET）",
+        "event": "scene 事件（如 DEVICE_ARRIVE / TIME_NIGHT）",
+        "stage_id": "整舞台切换（如 stage_night）"
+      }
+    },
+    "commands": [
+      { "name": "打招呼", "on": { "source": "voice", "intent": "STAGE_GREET" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es intent STAGE_GREET",
+        "do": { "motion": "Greet", "expression": "smile", "stage_fx": "bg_warm" } },
+      { "name": "设备到达", "on": { "source": "scene", "event": "DEVICE_ARRIVE" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event DEVICE_ARRIVE",
+        "do": { "motion": "React_Arrive", "expression": "surprise" } },
+      { "name": "夜景", "on": { "source": "scene", "event": "TIME_NIGHT" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event TIME_NIGHT",
+        "do": { "stage_set": { "layer": "bg", "src": "textures/bg_night.png" } } },
+      { "name": "白天", "on": { "source": "scene", "event": "TIME_DAY" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es event TIME_DAY",
+        "do": { "stage_set": { "layer": "bg", "src": "textures/bg_bedroom.png" } } },
+      { "name": "换整舞台", "on": { "source": "scene", "event": "STAGE_SWITCH" },
+        "cmd": "am broadcast -n com.lx04.capsule/.StageReceiver --es stage_id stage_night",
+        "do": { "stage_set": { "layer": "bg", "src": "textures/bg_night.png" } } }
+    ],
+    "tap": "本地最快：HitAreas 命中后直接查 interactions；index 若填必须等于 moc3 真实 Drawable 序号"
+  },
+  "lx04_constraints": {
+    "max_texture": 1024,
+    "max_layers": 3,
+    "no_second_window": true,
+    "max_mem_mb": 6,
+    "fps": 30,
+    "degrade": "only_down",
+    "on_over_budget": "退 safe_stage 不黑屏"
+  },
+  "hit_areas": {
+    "source": "官方 HitAreas 用 Id/Name；本清单未填 index（真机 cdi3.json 缺失，Drawable 序号无来源）",
+    "verify": "用 Cubism Viewer 打开 moc3 查 Drawable 序号后再补 index；填错即点击无反应",
+    "current": [
+      { "Id": "HitArea", "Name": "Head" },
+      { "Id": "HitArea2", "Name": "Body" }
+    ]
+  },
+  "rollback": {
+    "model_list": "haru/haru_greeter_t03.model3.json（原清单未覆盖）",
+    "files": ["stage.model3.json", "互动映射与广播.json", "textures/bg_bedroom.png", "textures/bg_night.png"],
+    "note": "本包只新增文件，不覆盖、不改 learn.json 的 model 指向；切换清单属人审动作"
+  }
+}
