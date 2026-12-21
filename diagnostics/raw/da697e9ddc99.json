@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T06:50:04Z",
+  "schema_version": "2",
+  "cmd_id": "da697e9ddc99",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "da697e9ddc99",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[L2_PID]\n-- 25072\n/vendor/bin/hw/android.hardware.audio@2.0-service-mediatek Name:\treader\nUid:\t1041\t1041\t1041\t1041\n-- 25973\n/vendor/bin/hw/android.hardware.audio@2.0-service-mediatek Name:\twriter\nUid:\t1041\t1041\t1041\t1041\n-- 4609\n/vendor/bin/hw/android.hardware.audio@2.0-service-mediatek Name:\twriter\nUid:\t1041\t1041\t1041\t1041\n[L2_LSOF]\naudio@2.0 25019 audioserve    8u      CHR              116,2       0t0       4744 /dev/snd/controlC0\naudio@2.0 25019 audioserve    9u      CHR              116,2       0t0       4744 /dev/snd/controlC0\naudio@2.0 25019 audioserve   16u      CHR              116,4       0t0       7359 /dev/snd/pcmC0D1c\naudio@2.0 25019 audioserve   17u      CHR              116,9       0t0       6588 /dev/snd/pcmC0D6c\naudio@2.0 25019 audioserve   21u      CHR              116,7       0t0       4703 /dev/snd/pcmC0D4p\naudio@2.0 25019 audioserve   25u      CHR              116,3       0t0       4702 /dev/snd/pcmC0D0p\n[L2_END]\n[L3_AF]\nStandby Time mSec: 3000\nOutput thread 0xaee038c0, name AudioOut_D, tid 25057, type 0 (MIXER):\n  Standby: yes\n  Output device: 0x2 (AUDIO_DEVICE_OUT_SPEAKER)\n  Input device: 0 (AUDIO_DEVICE_NONE)\n  Fast track availMask=0xfe\n  Standby delay ns=3000000000\n  AudioStreamOut: 0xaf5190a0 flags 0x2 (AUDIO_OUTPUT_FLAG_PRIMARY)\n  AudioMixer tracks: 0x00000003\n  2 Tracks of which 0 are active\n   12-21 13:04:34.608 removeTrack_l (0xae7e8300)      0     no   4547    1105 T  0x601 00000001 00000001  16000  3     0     0     0  00007CF0   8184       0 f       345        0 AF573000 00000000\n   12-21 13:04:38.957 removeTrack_l (0xae7e8300)      0     no   4547    1105 T  0x601 00000001 00000001  16000  3     0     0     0  00007CF0   8184       0 f       345        0 AF573000 00000000\n   12-21 13:05:22.739 removeTrack_l (0xae7e8300)      0     no   4547    1105 T  0x601 00000001 00000001  16000  3     0     0     0  00007CF0   8184       0 f       345        0 AF573000 00000000\nOutput thread 0xae783c40, name AudioOut_15, tid 25061, type 0 (MIXER):\n  Standby: yes\n  Output device: 0x2 (AUDIO_DEVICE_OUT_SPEAKER)\n  Input device: 0 (AUDIO_DEVICE_NONE)\n  Fast track availMask=0xfe\n  Standby delay ns=3000000000\n  AudioStreamOut: 0xaf519110 flags 0x4 (AUDIO_OUTPUT_FLAG_FAST)\n  AudioMixer tracks: 0x0000000b\n            numTracks=1 writeErrors=0 underruns=20 overruns=53\n  Fast tracks: sMaxFastTracks=8 activeMask=0x1\n  3 Tracks of which 0 are active\n   12-21 14:49:08.315 threadLoop_standby: framesWritten:152262912  suspendedFrames:0  monoPipeWritten:152262912  monoPipeLeft:768\n   12-21 14:49:08[L3_AUDIO]\nMediaFocusControl dump time: 下午2:49:59\nAudio Focus stack entries (last is top of stack):\nNo external focus policy\nAudio event log: focus commands as seen by MediaFocusControl\n12-21 09:11:41:224 requestAudioFocus() from uid/pid 10034/1038 clientId=android.media.AudioManager@1cad3d6com.xiaomi.micolauncher.common.player.policy.FakeClient@b98abf1 callingPack=com.xiaomi.micolauncher req=1 flags=0x1 sdk=27\n12-21 10:59:48:539 requestAudioFocus() from uid/pid 10034/32412 clientId=android.media.AudioManager@b903d38com.xiaomi.micolauncher.common.player.policy.FakeClient@e807fd9 callingPack=com.xiaomi.micolauncher req=1 flags=0x1 sdk=27\n12-21 11:01:04:048 requestAudioFocus() from uid/pid 10034/1716 clientId=android.media.AudioManager@ce7b544com.xiaomi.micolauncher.common.player.policy.FakeClient@d6b9657 callingPack=com.xiaomi.micolauncher req=1 flags=0x1 sdk=27\n12-21 13:05:22:826 abandonAudioFocus() from uid/pid 10043/4547 clientId=android.media.AudioManager@948cac1\nStream volumes (device: index)\n   Muted: false\n   Devices: speaker\n   Muted: false\n   Devices: speaker\n   Muted: false\n   Devices: speaker\n   Muted: false\n   Devices: speaker\n   Muted: false\n   Devices: speaker\n   Muted: false\n   Devices: speaker\n   Muted: false\n[L4_OPS]\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T06:50:01Z",
+    "elapsed_ms": 2738,
+    "via": "relay",
+    "attempt_id": "da697e9ddc99",
+    "fence_seen": 27086,
+    "cmd_sha256": "7dbe17e6d04ab343",
+    "cmd_len": 763,
+    "cmd_head": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 14 $A 'echo [L"
+  }
+}
