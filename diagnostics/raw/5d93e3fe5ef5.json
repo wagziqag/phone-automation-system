@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:39:02Z",
+  "schema_version": "2",
+  "cmd_id": "5d93e3fe5ef5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "5d93e3fe5ef5",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==SEENOF_BODY\n    private static int seenOf(String candidate) {\n        try {\n            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n            if (nodes == null || nodes.isEmpty()) {\n                return -1;\n            }\n            ExploreNode n = nodes.get(candidate);\n            if (n == null) {\n                n = nodes.get(\"rpc_observe:\" + candidate);\n            }\n            if (n == null) {\n                for (java.util.Map.Entry<String, ExploreNode> e : nodes.entrySet()) {\n                    String k = e.getKey();\n                    if (k != null && (k.endsWith(\":\" + candidate) || k.endsWith(candidate))) {\n                        n = e.getValue();\n                        break;\n                    }\n                }\n            }\n            return n == null\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:38:57Z",
+    "elapsed_ms": 74,
+    "via": "relay",
+    "attempt_id": "5d93e3fe5ef5",
+    "fence_seen": 25601,
+    "cmd_sha256": "fd8acac40ac7a4fe",
+    "cmd_len": 251,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/j"
+  }
+}
