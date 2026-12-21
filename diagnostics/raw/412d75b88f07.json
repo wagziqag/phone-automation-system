@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:09:46Z",
+  "schema_version": "2",
+  "cmd_id": "412d75b88f07",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "412d75b88f07",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:09:35\n[8083]\n/status=\n/scenes=\n/modules=\n/statusbar=\n[18917]\n\n[CAPSULE_LOG]\n12-22 04:00:51 [EV] ev=seg rss_before=85 rss_after=118 switch_result=ok reason=seq=240314_n=16000_rms=1_peak=7 cfg_hash=745d30a6 avail=336\n12-22 04:01:21 [voice] probe rms=1 pk=9\n12-22 04:01:51 [voice] probe rms=2 pk=7\n12-22 04:02:21 [voice] probe rms=1 pk=6\n12-22 04:02:52 [voice] probe rms=1 pk=9\n12-22 04:03:22 [voice] probe rms=1 pk=6\n12-22 04:03:52 [voice] probe rms=2 pk=11\n12-22 04:04:22 [voice] probe rms=1 pk=7\n12-22 04:04:53 [voice] probe rms=1 pk=7\n12-22 04:05:23 [voice] probe rms=1 pk=7\n12-22 04:05:53 [voice] probe rms=1 pk=7\n12-22 04:06:23 [voice] probe rms=1 pk=8\n12-22 04:06:54 [voice] probe rms=1 pk=5\n12-22 04:07:24 [voice] probe rms=2 pk=14\n12-22 04:07:54 [voice] probe rms=1 pk=7\n12-22 04:08:24 [voice] probe rms=0 pk=5\n12-22 04:08:54 [voice] probe rms=2 pk=9\n12-22 04:09:25 [voice] probe rms=1 pk=6\n[STATE_FILES]\nmouth=0.0\nintent=key|back|2026-12-22 03:09:33\nevo={\"live\":{\"room\":2.068,\"eat\":2.2,\"want\":2.2,\"game\":2.2,\"sleep\":2.2,\"study\":2.0113571874999994},\"gen\":558,\"hist\":[\"GEN553 game+\",\"GEN554 game+\",\"GEN555 want+\",\"GEN556 want+\",\"GEN557 sleep+\",\"GEN558 sleep+\"],\"samples\":[\"s\":\"want\"],\"at\":1797880191889} sleep+\"],\"samples\":[\"ok\":true],\"at\":1797880191889}\nlearn=\"on\":false learn=\"n\":0 learn=\"byKind\":{} learn=\"byZone\":{} learn=\"suggest\":[\"样本不足（0）：继续采集\"] learn=\"model\":\"haru/haru_greeter_t03.model3.json\" learn=\"zoom\":1 learn=\"ox\":0 learn=\"oy\":0 learn=\"bg\":\"\" learn=\"bgHide\":true learn=\"ts\":1797883765233\nhb=\"ts\":1797883774 hb=\"rms\":0 hb=\"peak\":0 hb=\"quiet\":5 hb=\"thr\":200 hb=\"floor\":60 hb=\"ring\":\"0 hb=0 hb=0 hb=0 hb=0 hb=0 hb=0 hb=0\" hb=\"state\":\"idle\" hb=\"paused\":false\n[TERMUX_BOOT]\ntotal 24\ndrwxr-xr-x 2 u0_a44 u0_a44 4096 2026-12-20 13:25 .\ndrwx------ 3 u0_a44 u0_a44 4096 2026-12-01 15:55 ..\n-rwx------ 1 u0_a44 u0_a44  133 2026-12-01 15:54 00-rootboot.sh\n-rwx------ 1 u0_a44 u0_a44  982 2026-12-11 06:06 60-lx-voice.sh\n-rwxr-xr-x 1 u0_a44 u0_a44  565 2026-12-20 13:26 70-lx-mqtt.sh\n-rwxr-xr-x 1 root   root    565 2026-12-20 13:26 70-lx-mqtt.sh.bak_broker_20261220\n[TTS_ABILITY]\nStarting: Intent { act=com.iflytek.vflynote.ability.tts (has extras) }\n\n    mResumedActivity: ActivityRecord{7b1effb u0 com.iflytek.vflynote/.activity.ability.TtsAbilityActivity t5965}\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:09:38Z",
+    "elapsed_ms": 2627,
+    "via": "relay",
+    "attempt_id": "412d75b88f07",
+    "fence_seen": 30014,
+    "cmd_sha256": "aafeb0bf7e184b5e",
+    "cmd_len": 1279,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
