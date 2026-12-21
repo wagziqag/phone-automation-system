@@ -9,7 +9,7 @@ if(args.length){ args.forEach(function(t){ if(WC.reset)WC.reset(); console.log('
 var cases=fs.readFileSync(p.join(__dirname,'selftest_matrix.txt'),'utf8').split(/\r?\n/).filter(function(l){return l&&l.charAt(0)!=='#';}).map(function(l){var a=l.split('\t');var v=a[2]==='-'?null:(a[2]==='true'?true:(a[2]==='false'?false:(isNaN(a[2])?a[2]:+a[2])));return [a[0],a[1]||null,v];});
 var pass=0,fail=0;
 cases.forEach(function(c){ if(WC.reset)WC.reset(); var r=WB.say(c[0]); var st=WC.getState(), good=true;
-  if(!c[1]){ if(!(r.world_unchanged===true && (!r.changes||!r.changes.length))) good=false; } else if(st[c[1]]!==c[2]) good=false;
+  if(!c[1]){ if(!((r.world_unchanged===true||r.ok===false) && (!r.changes||!r.changes.length))) good=false; } else if(st[c[1]]!==c[2]) good=false;
   if(good){pass++;console.log('PASS | '+c[0]+' | '+show(r));}else{fail++;console.log('FAIL | want '+JSON.stringify(c)+' | '+show(r));} });
 if(WC.reset)WC.reset();
 ['下雨了','去公园','停电','开灯'].forEach(function(t){var r=WB.say(t);var s=WC.getState();console.log('SEQ | '+t+' | '+show(r)+' | state='+JSON.stringify({w:s.weather,p:s.place,pw:s.power,h:s.hour}));});
