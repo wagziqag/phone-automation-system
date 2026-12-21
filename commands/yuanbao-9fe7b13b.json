@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DEPLOY_LOG]; timeout 8 tail -75 $HOME/capsule_portclean.log 2>/dev/null; echo [BUILD_TAIL]; timeout 8 tail -12 $HOME/capsule_build8.log 2>/dev/null; echo [KOTLINC]; timeout 10 kotlinc -version 2>&1 | head -2; echo [END]",
+  "cmd": "echo [DEPLOY_LOG]; timeout 8 tail -75 $HOME/capsule_portclean.log 2>/dev/null; echo [BUILD_TAIL]; timeout 8 tail -12 $HOME/capsule_build8.log 2>/dev/null; echo [KOTLINC]; timeout 10 kotlinc -version 2>&1 | head -2; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T22:17:39Z",
+  "request_id": "9fe7b13b-4e0a-43d1-a99e-17deca82a3fc"
+}
