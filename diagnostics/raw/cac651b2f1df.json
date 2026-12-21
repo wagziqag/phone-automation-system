@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T23:53:53Z",
+  "schema_version": "2",
+  "cmd_id": "cac651b2f1df",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cac651b2f1df",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [K3] 2026-12-21T23:53:48Z ===\nBOOT: 05-ofm-pipecat.sh 10-lx04-deskbus.sh 15-mi9-agent-ai.sh 20-llm-warm.sh 25-lx04-asrd.sh 30-marvis-keeper.sh 80-marvis-up.sh 90-lx04-unified-autostart.sh explore-autostart.sh marvis_boot.sh mount-sesame.sh retired \nRETIRED: 00-ofm-guard.sh 20-lx04-desk.sh 30-lx04-kws.sh 35-lx04-micpull.sh 60-asr-tts.sh RETIRED.md start-gateways.sh \nmotd_18901=1\nmotd_20128=0\nmotd_18080=0\nmain_retdecl=1\ngw=200 asr=200 kws=200\nBACKUPS: /data/data/com.termux/files/home/boot_backup_I1797896919 /data/data/com.termux/files/home/motd.bak_I1797896919 /data/data/com.termux/files/home/start-gateways.sh.bak_I1797896919 \nEND\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T23:53:49Z",
+    "elapsed_ms": 332,
+    "via": "relay",
+    "attempt_id": "cac651b2f1df",
+    "fence_seen": 31028,
+    "cmd_sha256": "ce918e33535aeb04",
+    "cmd_len": 1072,
+    "cmd_head": "{ echo \"=== [K3] $(date -u +%FT%TZ) ===\"; echo -n \"BOOT: \"; "
+  }
+}
