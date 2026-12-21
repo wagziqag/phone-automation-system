@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [KWS_HEAD]; head -80 ~/kws_server.py 2>/dev/null; echo [KWS_GREP]; grep -nE \"def |argv|argparse|--|keywords|model|stream|accept|create_stream|decode|socket|http|port|while|read|thread\" ~/kws_server.py 2>/dev/null | head -60; echo [KEYWORDS]; cat ~/kws-model/keywords.txt 2>/dev/null | head -25; echo [KWS_LOG]; tail -18 ~/kws.log 2>/dev/null | head -c 1200; echo; echo [PROC]; ps -ef 2>/dev/null | grep -iE \"kws|sherpa|18912|voice_srv|mosquitto\" | grep -v grep | head -15; echo [END_ALL]",
+  "cmd": "echo [KWS_HEAD]; head -80 ~/kws_server.py 2>/dev/null; echo [KWS_GREP]; grep -nE \"def |argv|argparse|--|keywords|model|stream|accept|create_stream|decode|socket|http|port|while|read|thread\" ~/kws_server.py 2>/dev/null | head -60; echo [KEYWORDS]; cat ~/kws-model/keywords.txt 2>/dev/null | head -25; echo [KWS_LOG]; tail -18 ~/kws.log 2>/dev/null | head -c 1200; echo; echo [PROC]; ps -ef 2>/dev/null | grep -iE \"kws|sherpa|18912|voice_srv|mosquitto\" | grep -v grep | head -15; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:49:30Z",
+  "request_id": "0c744d64-b705-4c27-a8b2-7402e62d87e7"
+}
