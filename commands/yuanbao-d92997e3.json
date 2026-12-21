@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG && D=/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state && cat $D/p0_2_1.b64 $D/p0_2_2.b64 $D/p0_2_3.b64 > $D/p0_2_all.b64 && timeout 90 python3 -c \"import base64;exec(base64.b64decode(open('/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/p0_2_all.b64').read()).decode())\"; echo PATCH_RC=$?; echo END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG && D=/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state && cat $D/p0_2_1.b64 $D/p0_2_2.b64 $D/p0_2_3.b64 > $D/p0_2_all.b64 && timeout 90 python3 -c \"import base64;exec(base64.b64decode(open('/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/p0_2_all.b64').read()).decode())\"; echo PATCH_RC=$?; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T04:27:47Z",
+  "request_id": "d92997e3-bf4a-4b89-aa2b-90eb2a8c2ad3"
+}
