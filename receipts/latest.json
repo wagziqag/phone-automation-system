@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "e3989a67e11e",
+  "id": "bef8becf75fd",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[TIME]\n2026-12-21 03:46:49\n[DNS]\n\n\n[A_API]\n200/0.778290 #1 rc=0\n200/0.316238 #2 rc=0\n200/0.322718 #3 rc=0\n[B_RAW]\n000/0.158272 #1 rc=35\n000/0.130038 #2 rc=35\n[C_GITEE]\n200/0.317262 rc=0\n[D_PROXY]\n[init.svc.mdnsd]: [running]\n[log.tag.AudioFlinger::DeviceEffectProxy]: [D]\n[log.tag.AudioFlinger::DeviceEffectProxy::ProxyCallback]: [D]\n[vendor.audio.feature.afe_proxy.enable]: [true]\n\n[END]\n",
-  "output_b64": "W1RJTUVdCjIwMjYtMTItMjEgMDM6NDY6NDkKW0ROU10KCgpbQV9BUEldCjIwMC8wLjc3ODI5MCAjMSByYz0wCjIwMC8wLjMxNjIzOCAjMiByYz0wCjIwMC8wLjMyMjcxOCAjMyByYz0wCltCX1JBV10KMDAwLzAuMTU4MjcyICMxIHJjPTM1CjAwMC8wLjEzMDAzOCAjMiByYz0zNQpbQ19HSVRFRV0KMjAwLzAuMzE3MjYyIHJjPTAKW0RfUFJPWFldCltpbml0LnN2Yy5tZG5zZF06IFtydW5uaW5nXQpbbG9nLnRhZy5BdWRpb0ZsaW5nZXI6OkRldmljZUVmZmVjdFByb3h5XTogW0RdCltsb2cudGFnLkF1ZGlvRmxpbmdlcjo6RGV2aWNlRWZmZWN0UHJveHk6OlByb3h5Q2FsbGJhY2tdOiBbRF0KW3ZlbmRvci5hdWRpby5mZWF0dXJlLmFmZV9wcm94eS5lbmFibGVdOiBbdHJ1ZV0KCltFTkRdCg==",
+  "output": "[GHDOMAIN]\n200/1.621309 #1 rc=0\n200/1.057886 #2 rc=0\n200/0.857576 #3 rc=0\n[TLS_DETAIL]\n* ALPN: curl offers h2,http/1.1\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n* SSL Trust Anchors:\n*   CAfile: /data/data/com.termux/files/usr/etc/tls/cert.pem\n*   CApath: /data/data/com.termux/files/usr/etc/tls/certs\n* Recv failure: Connection reset by peer\n* TLS connect error: error:00000000:lib(0)::reason(0)\n* OpenSSL SSL_connect: Connection reset by peer in connection to raw.githubusercontent.com:443 \n\n[RESOLV]\ntimeout: failed to run command ‘getent’: No such file or directory\n\ntimeout: failed to run command ‘getent’: No such file or directory\n\n[ROUTE]\ntimeout: failed to run command ‘ip’: No such file or directory\n\n[END]\n",
+  "output_b64": "W0dIRE9NQUlOXQoyMDAvMS42MjEzMDkgIzEgcmM9MAoyMDAvMS4wNTc4ODYgIzIgcmM9MAoyMDAvMC44NTc1NzYgIzMgcmM9MApbVExTX0RFVEFJTF0KKiBBTFBOOiBjdXJsIG9mZmVycyBoMixodHRwLzEuMQoqIFRMU3YxLjMgKE9VVCksIFRMUyBoYW5kc2hha2UsIENsaWVudCBoZWxsbyAoMSk6CiogU1NMIFRydXN0IEFuY2hvcnM6CiogICBDQWZpbGU6IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy91c3IvZXRjL3Rscy9jZXJ0LnBlbQoqICAgQ0FwYXRoOiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2V0Yy90bHMvY2VydHMKKiBSZWN2IGZhaWx1cmU6IENvbm5lY3Rpb24gcmVzZXQgYnkgcGVlcgoqIFRMUyBjb25uZWN0IGVycm9yOiBlcnJvcjowMDAwMDAwMDpsaWIoMCk6OnJlYXNvbigwKQoqIE9wZW5TU0wgU1NMX2Nvbm5lY3Q6IENvbm5lY3Rpb24gcmVzZXQgYnkgcGVlciBpbiBjb25uZWN0aW9uIHRvIHJhdy5naXRodWJ1c2VyY29udGVudC5jb206NDQzIAoKW1JFU09MVl0KdGltZW91dDogZmFpbGVkIHRvIHJ1biBjb21tYW5kIOKAmGdldGVudOKAmTogTm8gc3VjaCBmaWxlIG9yIGRpcmVjdG9yeQoKdGltZW91dDogZmFpbGVkIHRvIHJ1biBjb21tYW5kIOKAmGdldGVudOKAmTogTm8gc3VjaCBmaWxlIG9yIGRpcmVjdG9yeQoKW1JPVVRFXQp0aW1lb3V0OiBmYWlsZWQgdG8gcnVuIGNvbW1hbmQg4oCYaXDigJk6IE5vIHN1Y2ggZmlsZSBvciBkaXJlY3RvcnkKCltFTkRdCg==",
   "stderr": "",
-  "received_at": "2026-12-21T03:46:52Z",
+  "received_at": "2026-12-21T03:48:41Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
