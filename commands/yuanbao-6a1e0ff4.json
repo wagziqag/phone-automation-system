@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [START_GATEWAYS]; cat ~/start-gateways.sh 2>/dev/null | head -c 1800; echo; echo [BOOTVOICE]; cat ~/bootvoice.sh 2>/dev/null | head -c 1200; echo; echo [OMNI_KEEP]; cat ~/omni_gw_keep.sh 2>/dev/null | head -c 1000; echo; echo [FALLBACK_CFG]; cat ~/fallback_config.json 2>/dev/null | head -c 1800; echo; echo [GW_HEAD]; grep -nE \"add_argument|port|PORT|base_url|tiers|serve_forever|HTTPServer|def main\" ~/omni_fallback_gateway.py 2>/dev/null | head -30; echo [001]; grep -rn \"0\\.0\\.0\\.1\" ~/omni_fallback_gateway.py ~/fallback_config.json ~/start-gateways.sh ~/bootvoice.sh 2>/dev/null | head -10; echo [END_ALL]",
+  "cmd": "echo [START_GATEWAYS]; cat ~/start-gateways.sh 2>/dev/null | head -c 1800; echo; echo [BOOTVOICE]; cat ~/bootvoice.sh 2>/dev/null | head -c 1200; echo; echo [OMNI_KEEP]; cat ~/omni_gw_keep.sh 2>/dev/null | head -c 1000; echo; echo [FALLBACK_CFG]; cat ~/fallback_config.json 2>/dev/null | head -c 1800; echo; echo [GW_HEAD]; grep -nE \"add_argument|port|PORT|base_url|tiers|serve_forever|HTTPServer|def main\" ~/omni_fallback_gateway.py 2>/dev/null | head -30; echo [001]; grep -rn \"0\\.0\\.0\\.1\" ~/omni_fallback_gateway.py ~/fallback_config.json ~/start-gateways.sh ~/bootvoice.sh 2>/dev/null | head -10; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:04:19Z",
+  "request_id": "6a1e0ff4-c8e3-4ebe-9d95-da7f6c1c24ad"
+}
