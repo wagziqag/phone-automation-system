@@ -35,6 +35,19 @@ def should_retry(code=None, stderr=""):
     cause, cat = classify_error(code, stderr)
     return bool(cat.get("retry")), cause, cat.get("action")
 
+# Failure Taxonomy 增量：request_reached_wire 分 pre/post-wire
+# pre-wire（DNS / 连接拒绝 / 连接超时 / 握手前 RST）：请求字节未发出，写操作也 repeat-safe
+# post-wire（读超时 / 中段 RST / 截断 / broken pipe）：效果 unknown_outcome，只能状态查询/对账，绝不盲重复
+def wire_phase(stderr=""):
+    e = (stderr or "").lower()
+    if any(k in e for k in ("dns", "name or service not known", "connection refused",
+                            "econnrefused", "connect timeout", "connect phase")):
+        return "pre_wire"
+    if any(k in e for k in ("read timeout", "rst", "reset by peer", "broken pipe",
+                            "truncated", "unexpected eof", "rc=35")):
+        return "post_wire_unknown_outcome"
+    return "unknown"
+
 def backoff_ms(attempt):
     """指数退避 + 全抖动；无固定 sleep，破惊群。attempt 从 1 起。"""
     cap = min(BO["max_ms"], BO["base_ms"] * (BO["factor"] ** max(0, attempt - 1)))
@@ -126,6 +139,11 @@ def selftest():
     ck(poll_decision(9, 1) == "resolve")
     ck(poll_decision(0, 100) == "save_state_then_compensate")
     ck(retention_ok(10) is True and retention_ok(11) is False)
+    ck(wire_phase("getaddrinfo EAI_AGAIN / DNS fail") == "pre_wire")
+    ck(wire_phase("Connection refused") == "pre_wire")
+    ck(wire_phase("TLSv1.3 Client hello then Recv failure: Connection reset by peer") == "post_wire_unknown_outcome")
+    ck(wire_phase("read timeout") == "post_wire_unknown_outcome")
+    ck(wire_phase("") == "unknown")
     return ok, tot
 
 if __name__ == "__main__":
