@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:32:46Z",
+  "schema_version": "2",
+  "cmd_id": "a5e585ee05db",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a5e585ee05db",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:32:39\n[STAGE_CFG]\n[MEMINFO]\nMemTotal:         996900 kB\nMemFree:           80384 kB\nMemAvailable:     331440 kB\nBuffers:           14572 kB\nCached:           220712 kB\nSwapCached:        20940 kB\n---\n[GFX]\n27\n    versionName=162.0.0\n196610\narmeabi-v7a\n[RENDER_KEYS]\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n27\n/sdcard/Android/data/com.lx04.capsule/files/desktop.html\n4\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\n84\n[STATE]\nmouth=0.0\non=0\nmodel\":\"haru/haru_greeter_t03.model3.json\"\nhb=\"ts\":1797885159 hb=\"rms\":0 hb=\"peak\":0 hb=\"quiet\":5 hb=\"thr\":200 hb=\"floor\":60 hb=\"ring\":\"0 hb=0 hb=0 hb=0 hb=0 hb=0 hb=2 hb=0\" hb=\"state\":\"idle\" hb=\"paused\":false\n[LANDING_FILES]\n-rw-rw---- 1 u0_a56 sdcard_rw 1991 2026-12-22 04:25 /sdcard/Android/data/com.lx04.capsule/files/res/haru/haru_greeter_t03.model3.json.bak_stage\n-rw-rw---- 1 u0_a56 sdcard_rw 3423 2026-12-22 04:25 /sdcard/Android/data/com.lx04.capsule/files/res/haru/stage.model3.json\n-rw-rw---- 1 u0_a56 sdcard_rw 3063 2026-12-22 04:25 /sdcard/Android/data/com.lx04.capsule/files/res/haru/互动映射与广播.json\n\n/sdcard/Android/data/com.lx04.capsule/files/res/haru/textures/:\ntotal 40\n-rw-rw---- 1 u0_a56 sdcard_rw 24048 2026-12-22 04:25 bg_bedroom.png\n-rw-rw---- 1 u0_a56 sdcard_rw 13708 2026-12-22 04:25 bg_night.png\n[LOG_TAIL]\n12-22 04:27:02 [voice] probe rms=2 pk=8\n12-22 04:27:32 [voice] probe rms=2 pk=10\n12-22 04:28:03 [voice] probe rms=4 pk=11\n12-22 04:28:33 [voice] probe rms=1 pk=6\n12-22 04:29:03 [voice] probe rms=0 pk=4\n12-22 04:29:33 [voice] probe rms=2 pk=9\n12-22 04:30:03 [voice] probe rms=1 pk=9\n12-22 04:30:34 [voice] probe rms=2 pk=8\n12-22 04:31:04 [voice] probe rms=1 pk=8\n12-22 04:31:34 [voice] probe rms=2 pk=9\n12-22 04:32:04 [voice] probe rms=2 pk=8\n12-22 04:32:34 [voice] probe rms=2 pk=9\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:32:42Z",
+    "elapsed_ms": 2050,
+    "via": "relay",
+    "attempt_id": "a5e585ee05db",
+    "fence_seen": 30110,
+    "cmd_sha256": "6b1fd913da102f10",
+    "cmd_len": 1679,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; $A"
+  }
+}
