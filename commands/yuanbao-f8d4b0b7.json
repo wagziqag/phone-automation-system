@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [A]GITEE_RAW; timeout 8 curl -s -o /dev/null -w \"HTTP=%{http_code} SZ=%{size_download}\" https://gitee.com/wagziqag/phone-automation-system/raw/main/README.md </dev/null; echo; echo [B]GITEE_API; timeout 8 curl -s -o /dev/null -w \"HTTP=%{http_code}\" https://gitee.com/api/v5/repos/wagziqag/phone-automation-system </dev/null; echo; echo [C]END",
+  "cmd": "echo [A]GITEE_RAW; timeout 8 curl -s -o /dev/null -w \"HTTP=%{http_code} SZ=%{size_download}\" https://gitee.com/wagziqag/phone-automation-system/raw/main/README.md </dev/null; echo; echo [B]GITEE_API; timeout 8 curl -s -o /dev/null -w \"HTTP=%{http_code}\" https://gitee.com/api/v5/repos/wagziqag/phone-automation-system </dev/null; echo; echo [C]END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:04:39Z",
+  "request_id": "f8d4b0b7-6a29-4756-ade9-0edd615c2560"
+}
