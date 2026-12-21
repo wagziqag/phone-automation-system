@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "B=~/.termux/boot; for f in start-gateways.sh 00-ofm-guard.sh 10-lx04-deskbus.sh 20-lx04-desk.sh 25-lx04-asrd.sh 30-lx04-kws.sh 35-lx04-micpull.sh 60-asr-tts.sh 80-marvis-up.sh 30-marvis-keeper.sh; do echo ==== $f; cat \"$B/$f\" 2>/dev/null | head -c 700; echo; done; echo [END_ALL]",
+  "cmd": "B=~/.termux/boot; for f in start-gateways.sh 00-ofm-guard.sh 10-lx04-deskbus.sh 20-lx04-desk.sh 25-lx04-asrd.sh 30-lx04-kws.sh 35-lx04-micpull.sh 60-asr-tts.sh 80-marvis-up.sh 30-marvis-keeper.sh; do echo ==== $f; cat \"$B/$f\" 2>/dev/null | head -c 700; echo; done; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:06:50Z",
+  "request_id": "1c7bb06b-5ee4-4ed3-b729-57f4c2fd9313"
+}
