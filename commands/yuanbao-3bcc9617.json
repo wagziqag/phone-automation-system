@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 20 $A 'echo [AF_IN_FULL]; timeout 7 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -A 22 \"Input thread\" | head -30; echo [HB]; ls -l /sdcard/lx04/bus/ 2>/dev/null | head; cat /sdcard/lx04/bus/hb.json 2>/dev/null | head -c 400; echo [END]' 2>&1 | head -c 2200; echo [C_PORTS]; for p in 18912 18913 1883 8083 18901 18902; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [C_TURN]; tail -3 ~/phone-automation-system/turn.log 2>/dev/null | head -c 500; echo [C_LAST]; curl -s -m 3 http://127.0.0.1:18913/last 2>/dev/null | head -c 300; echo [C_DEPS]; python3 -c \"import importlib.util as u; print('onnxruntime',bool(u.find_spec('onnxruntime')),'sherpa',bool(u.find_spec('sherpa_onnx')),'paho',bool(u.find_spec('paho')))\" 2>/dev/null; ls ~/xiaogpt ~/mi-paiai ~/capsule/skills/ 2>/dev/null | head -20; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 20 $A 'echo [AF_IN_FULL]; timeout 7 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -A 22 \"Input thread\" | head -30; echo [HB]; ls -l /sdcard/lx04/bus/ 2>/dev/null | head; cat /sdcard/lx04/bus/hb.json 2>/dev/null | head -c 400; echo [END]' 2>&1 | head -c 2200; echo [C_PORTS]; for p in 18912 18913 1883 8083 18901 18902; do printf \"%s=\" $p; curl -s -m 2 -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/ 2>/dev/null; echo; done; echo [C_TURN]; tail -3 ~/phone-automation-system/turn.log 2>/dev/null | head -c 500; echo [C_LAST]; curl -s -m 3 http://127.0.0.1:18913/last 2>/dev/null | head -c 300; echo [C_DEPS]; python3 -c \"import importlib.util as u; print('onnxruntime',bool(u.find_spec('onnxruntime')),'sherpa',bool(u.find_spec('sherpa_onnx')),'paho',bool(u.find_spec('paho')))\" 2>/dev/null; ls ~/xiaogpt ~/mi-paiai ~/capsule/skills/ 2>/dev/null | head -20; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:04:47Z",
+  "request_id": "3bcc9617-1eee-4905-99ae-bb6bb4a2f0bc"
+}
