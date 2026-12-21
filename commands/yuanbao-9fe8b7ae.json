@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TS]; date \"+%F %T\"; echo [KWS]; timeout 5 curl -s http://127.0.0.1:19050/health </dev/null; echo; echo [KWS_SRC]; timeout 8 grep -nE \"lx04|18917|/dev|wake|callback|POST|do_GET|do_POST|hit\" $HOME/kws_server.py 2>/dev/null | head -24; echo [BRIDGE_POST]; timeout 8 grep -nE \"KWS_URL|/mic|body|POST|def push|gain|thr|floor\" $HOME/mic_upstream_bridge.py 2>/dev/null | head -20; echo [ASRD_LISTEN]; timeout 8 sed -n \"110,140p\" $HOME/lx04/asrd.py </dev/null 2>/dev/null | head -c 1000; echo; echo [END_ALL]",
+  "cmd": "echo [TS]; date \"+%F %T\"; echo [KWS]; timeout 5 curl -s http://127.0.0.1:19050/health </dev/null; echo; echo [KWS_SRC]; timeout 8 grep -nE \"lx04|18917|/dev|wake|callback|POST|do_GET|do_POST|hit\" $HOME/kws_server.py 2>/dev/null | head -24; echo [BRIDGE_POST]; timeout 8 grep -nE \"KWS_URL|/mic|body|POST|def push|gain|thr|floor\" $HOME/mic_upstream_bridge.py 2>/dev/null | head -20; echo [ASRD_LISTEN]; timeout 8 sed -n \"110,140p\" $HOME/lx04/asrd.py </dev/null 2>/dev/null | head -c 1000; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T21:25:03Z",
+  "request_id": "9fe8b7ae-42b9-4362-ac79-475795714f11"
+}
