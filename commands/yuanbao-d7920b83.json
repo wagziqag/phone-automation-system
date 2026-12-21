@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 25 $A 'echo [PCM_FILES]; timeout 10 find /sdcard /data/data/com.lx04.capsule -type f \\( -iname \"*.pcm\" -o -iname \"*.raw\" -o -iname \"*.wav\" \\) </dev/null 2>/dev/null | head -20; echo [CAP_DIR]; ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null | head -20; echo [SESSION374]; timeout 7 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -E \"374|AudioIn_26|Standby: no|Audio source|Channel count\" | head -20; echo [END]' 2>&1 | head -c 2400; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; timeout 25 $A 'echo [PCM_FILES]; timeout 10 find /sdcard /data/data/com.lx04.capsule -type f \\( -iname \"*.pcm\" -o -iname \"*.raw\" -o -iname \"*.wav\" \\) </dev/null 2>/dev/null | head -20; echo [CAP_DIR]; ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null | head -20; echo [SESSION374]; timeout 7 dumpsys media.audio_flinger </dev/null 2>/dev/null | grep -E \"374|AudioIn_26|Standby: no|Audio source|Channel count\" | head -20; echo [END]' 2>&1 | head -c 2400; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:06:03Z",
+  "request_id": "d7920b83-a60a-4708-ace9-85fc4ac445b3"
+}
