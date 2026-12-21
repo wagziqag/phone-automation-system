@@ -1,6 +1,6 @@
-/* 本地与真机同一份判定：句子 → 期望(selftest_matrix.txt)；带参数则逐句执行 */
 var p=require('path'), fs=require('fs');
 var root=typeof window!=='undefined'?window:global;
+/* 本地与真机同一份判定：句子 → 期望(selftest_matrix.txt)；带参数则逐句执行 */
 ['parse_intent.js','world_core.js','world_bridge.js'].forEach(function(f){ require(p.join(__dirname,'..',f)); });
 var WB=root.WorldBridge, WC=root.WorldCore;
 function show(r){r=r||{};return 'ok='+r.ok+' intent='+r.intent+' reason='+(r.reason||'')+' changes='+JSON.stringify(r.changes||[])+' undo='+(r.world_unchanged===true?1:0)+' fx='+((r.scene||{}).fx||'-')+' light='+((r.scene||{}).light);}
