@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 90 sh -c \"echo ==LOCATE; find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media -maxdepth 6 -type f \\( -name auto_research_evidence.jsonl -o -name research_state.json -o -name MARVIS_BOOTSTRAP.md -o -name security_guard.py -o -name antirisk_ledger.json -o -name AntiRiskGate.java \\) 2>/dev/null | head -25; echo ==STATE; find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media -name research_state.json 2>/dev/null | head -1 | xargs -r head -c 800; echo; echo ==EVID_HEAD; find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media -name auto_research_evidence.jsonl 2>/dev/null | head -1 | xargs -r head -c 900; echo; echo END\" </dev/null | head -c 3600; echo END",
+  "cmd": "timeout 90 sh -c \"echo ==LOCATE; find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media -maxdepth 6 -type f \\( -name auto_research_evidence.jsonl -o -name research_state.json -o -name MARVIS_BOOTSTRAP.md -o -name security_guard.py -o -name antirisk_ledger.json -o -name AntiRiskGate.java \\) 2>/dev/null | head -25; echo ==STATE; find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media -name research_state.json 2>/dev/null | head -1 | xargs -r head -c 800; echo; echo ==EVID_HEAD; find /data/data/com.termux/files/home/Sesame-AG /sdcard/Android/media -name auto_research_evidence.jsonl 2>/dev/null | head -1 | xargs -r head -c 900; echo; echo END\" </dev/null | head -c 3600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:02:42Z",
+  "request_id": "94cb195e-416c-492c-9958-06d880bd680d"
+}
