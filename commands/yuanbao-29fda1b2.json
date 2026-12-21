@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; echo [MQTT_CONF]; cat mqtt.conf 2>/dev/null | head -c 300; echo; echo [MICPULL]; cat micpull.sh 2>/dev/null | head -c 1300; echo; echo [DEVBUS]; head -45 devbus.py 2>/dev/null | head -c 1400; echo; echo [ASRD]; grep -nE \"port|PORT|HTTPServer|serve_forever|--|health|18914|18913\" lx04/asrd.py 2>/dev/null | head -25; echo [WORLDGEN]; grep -nE \"port|PORT|loop|argparse|--|sleep|def main\" worldgen.py 2>/dev/null | head -20; echo [DESK]; head -30 lx04_desk.sh 2>/dev/null | head -c 1000; echo; echo [END_ALL]",
+  "cmd": "cd ~; echo [MQTT_CONF]; cat mqtt.conf 2>/dev/null | head -c 300; echo; echo [MICPULL]; cat micpull.sh 2>/dev/null | head -c 1300; echo; echo [DEVBUS]; head -45 devbus.py 2>/dev/null | head -c 1400; echo; echo [ASRD]; grep -nE \"port|PORT|HTTPServer|serve_forever|--|health|18914|18913\" lx04/asrd.py 2>/dev/null | head -25; echo [WORLDGEN]; grep -nE \"port|PORT|loop|argparse|--|sleep|def main\" worldgen.py 2>/dev/null | head -20; echo [DESK]; head -30 lx04_desk.sh 2>/dev/null | head -c 1000; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:09:23Z",
+  "request_id": "29fda1b2-f618-4894-b732-8aed08aa0bf3"
+}
