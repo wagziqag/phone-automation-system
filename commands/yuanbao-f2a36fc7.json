@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack; curl -fsS -m 25 \"$R/start-gateways.sh\" -o _pull.json </dev/null && python3 -c \"import json,base64;open('start-gateways.sh','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\"; chmod +x start-gateways.sh; echo [SIZE]; wc -c < start-gateways.sh; echo [BASH_N]; bash -n start-gateways.sh && echo BASH_N_OK; echo [LIST]; bash start-gateways.sh --list 2>&1 | head -c 1600; echo; echo [BASHRC_HOOK]; grep -n \"start-gateways\" ~/.bashrc 2>/dev/null; echo [BOOT_REUSE]; printf '%s\\n' '#!/data/data/com.termux/files/usr/bin/bash' '# Termux:Boot 场景复用统一入口；实现只在 ~/start-gateways.sh 一处，防逻辑漂移' 'bash \"$HOME/start-gateways.sh\" >/dev/null 2>&1 < /dev/null' > ~/.termux/boot/90-lx04-unified-autostart.sh; chmod +x ~/.termux/boot/90-lx04-unified-autostart.sh; ls -l ~/.termux/boot/90-lx04-unified-autostart.sh; echo [END_ALL]",
+  "cmd": "cd ~; R=https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack; curl -fsS -m 25 \"$R/start-gateways.sh\" -o _pull.json </dev/null && python3 -c \"import json,base64;open('start-gateways.sh','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\"; chmod +x start-gateways.sh; echo [SIZE]; wc -c < start-gateways.sh; echo [BASH_N]; bash -n start-gateways.sh && echo BASH_N_OK; echo [LIST]; bash start-gateways.sh --list 2>&1 | head -c 1600; echo; echo [BASHRC_HOOK]; grep -n \"start-gateways\" ~/.bashrc 2>/dev/null; echo [BOOT_REUSE]; printf '%s\\n' '#!/data/data/com.termux/files/usr/bin/bash' '# Termux:Boot 场景复用统一入口；实现只在 ~/start-gateways.sh 一处，防逻辑漂移' 'bash \"$HOME/start-gateways.sh\" >/dev/null 2>&1 < /dev/null' > ~/.termux/boot/90-lx04-unified-autostart.sh; chmod +x ~/.termux/boot/90-lx04-unified-autostart.sh; ls -l ~/.termux/boot/90-lx04-unified-autostart.sh; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 75,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:11:22Z",
+  "request_id": "f2a36fc7-9d65-48f2-814b-ff8d5609397b"
+}
