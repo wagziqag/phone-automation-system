@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T01:21:36Z",
+  "schema_version": "2",
+  "cmd_id": "036633a5ebb7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "036633a5ebb7",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==HALT_CHECK\nrunning= True iteration= 1359 inconclusive= 15678 halt= None\n==Q5_SEENOF\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LessonBook.java:46:        HistEntry e = new HistEntry(r.candidate, r.verdict, r.score, r.seenDelta,\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:42:        public final int seenDelta;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:50:                    int seenDelta, int featureDelta, int cooldownDelta, double score, String reason) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:51:            this(candidate, measurable, riskHit, enabledBefore, seenDelta, featureDelta, cooldownDelta,\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:56:                    int seenDelta, int featureDelta, int cooldownDelta, double score, String reason, String verdict) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:61:            this.seenDelta = seenDelta;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:75:                o.put(\"seenDelta\", seenDelta);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:108:        int prev = seenOf(candidate);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:116:            int cur = seenOf(candidate);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:130:        prev = seenOf(candidate);\n==A_SRC\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailWireSelfTest.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchStatus.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailLedger.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailWire.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailLedgerSelfTest.java\n==METRICS\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/var/metrics.jsonl\n/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/metrics.jsonl\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T01:21:30Z",
+    "elapsed_ms": 6840,
+    "via": "relay",
+    "attempt_id": "036633a5ebb7",
+    "fence_seen": 25502,
+    "cmd_sha256": "14877e97585fa660",
+    "cmd_len": 793,
+    "cmd_head": "cd /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-"
+  }
+}
