@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T06:51:37Z",
+  "schema_version": "2",
+  "cmd_id": "ce78dd1b5865",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ce78dd1b5865",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TOOLS]\n/system/bin/tinyplay\n/system/bin/tinycap\n[VOL]\nNo shell command implementation.\n[PCM3C_INFO]\ncard: 0\ndevice: 3\nsubdevice: 0\nstream: CAPTURE\nid: DL1_AWB_Record (*)\nname: \nsubname: subdevice #0\nclass: 0\nsubclass: 0\nsubdevices_count: 1\nsubdevices_avail: 1\n[PCM8C_INFO]\ncard: 0\ndevice: 8\nsubdevice: 0\nstream: CAPTURE\nid: MRGRX_CAPTURE (*)\nname: \nsubname: subdevice #0\nclass: 0\nsubclass: 0\nsubdevices_count: 1\nsubdevices_avail: 1\n[PCM1C_INFO]\ncard: 0\ndevice: 1\nsubdevice: 0\nstream: CAPTURE\nid: MultiMedia1_Capture (*)\nname: \nsubname: subdevice #0\nclass: 0\nsubclass: 0\nsubdevices_count: 1\nsubdevices_avail: 0\n[AP_CONF]\n/vendor/etc/audio_policy.conf\n/vendor/etc/audio_policy_configuration.xml\n/vendor/etc/audio_policy_volumes.xml\n30:        “devicePorts”: a list of device descriptors for all input and output devices accessible via this\n33:        “mixPorts”: listing all output and input streams exposed by the audio HAL\n34:        “routes”: list of possible connections between input and output devices or between stream and\n62:                <mixPort name=\"primary input\" role=\"sink\">\n124:                <route type=\"mix\" sink=\"primary input\"\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T06:51:31Z",
+    "elapsed_ms": 329,
+    "via": "relay",
+    "attempt_id": "ce78dd1b5865",
+    "fence_seen": 27093,
+    "cmd_sha256": "8e93eada70ccce95",
+    "cmd_len": 575,
+    "cmd_head": "timeout 20 adb -s 192.168.43.103:5555 shell 'echo [TOOLS]; c"
+  }
+}
