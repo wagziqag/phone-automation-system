@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T00:03:38Z",
+  "schema_version": "2",
+  "cmd_id": "0bbf253d35c3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "0bbf253d35c3",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "STAMP=20261221T000306Z\n目标: /data/data/com.termux/files/home/Sesame-AG | 模式: 含闸门挂载 | 结果: ok | 缺条款: [] | 自检: passed\n  - MARVIS_BOOTSTRAP.md → MARVIS_BOOTSTRAP.md(未变化)\n  - MARVIS_ANTIRISK_BLOCK.md → MARVIS_ANTIRISK_BLOCK.md(未变化)\n  - MARVIS_ANTIRISK_BLOCK.md → docs/MARVIS_ANTIRISK_BLOCK.md(未变化)\n  - security_guard_skeleton.py → core/security_guard.py(未变化)\n  - state.json: 已有 security 段，原值保留\n  - 闸门: 已挂载(幂等跳过)；仍需在执行前调用 consent(action) 并按 v.blocked 拦截\n  - 自测: passed 5 用例（C1放行/C2放行/C3·空动作·资金RPC拦下；C3后熔断、只读也被拦，全部在临时目录内）\nRC=0\n-rwx------. 1 u0_a264 u0_a264  2283 Dec 21 08:03 Sesame-AG/MARVIS_ANTIRISK_BLOCK.md\n-rwx------. 1 u0_a264 u0_a264 41996 Dec 21 08:03 Sesame-AG/MARVIS_BOOTSTRAP.md\n-rwx------. 1 u0_a264 u0_a264  7929 Dec 21 08:03 Sesame-AG/core/security_guard.py\nprobe confirm_pay blocked= True\nANYEOF20261221T000306ZANYEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T00:03:33Z",
+    "elapsed_ms": 354,
+    "via": "relay",
+    "attempt_id": "0bbf253d35c3",
+    "fence_seen": 25190,
+    "cmd_sha256": "d90328a52304ddb1",
+    "cmd_len": 36747,
+    "cmd_head": "cd /data/data/com.termux/files/home && mkdir -p _antirisk_in"
+  }
+}
