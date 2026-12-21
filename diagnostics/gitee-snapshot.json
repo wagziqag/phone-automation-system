@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-21T09:28:22Z",
+  "ts": "2026-12-21T09:33:09Z",
   "target_id": "",
   "contract": {
     "schema_version": "2",
-    "queue_items": 1,
+    "queue_items": 2,
     "invalid_items": 0,
     "invalid_keys_sample": [],
     "expired_items": [],
@@ -13,17 +13,28 @@
   "cmd_queue": {
     "type": "dict",
     "keys": [
-      "queue"
+      "queue",
+      "updated"
     ],
     "list_fields": {
-      "queue": 1
+      "queue": 2
     },
-    "count": 1,
+    "count": 2,
     "last": [
       {
         "cmd_id": "e3294b2297a5",
         "_ts": "1797845203",
         "command_len": 1890,
+        "_keys": [
+          "cmd_id",
+          "command",
+          "_ts"
+        ]
+      },
+      {
+        "cmd_id": "ffc0eddb6d8d",
+        "_ts": "1797845378",
+        "command_len": 991,
         "_keys": [
           "cmd_id",
           "command",
@@ -154,7 +165,7 @@
         "method": "auto",
         "via": "relay",
         "attempt_id": "59708bc467f5",
-        "timestamp": "2026-12-21T09:27:52Z",
+        "timestamp": "2026-12-21T09:31:53Z",
         "stdout_len": 0,
         "stderr_len": 13,
         "cmd_head_len": 60,
