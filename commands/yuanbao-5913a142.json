@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; curl -fsS -m 25 https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack/mic_upstream_bridge.py -o _pull.json </dev/null && python3 -c \"import json,base64;open('mic_upstream_bridge.py','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\"; echo [SELFTEST]; python3 mic_upstream_bridge.py --selftest 2>&1 | tail -1; echo [OLDPID]; pgrep -f \"^python3 .*mic_upstream_bridge.py\" 2>/dev/null | head -3; P=$(pgrep -f \"^python3 .*mic_upstream_bridge.py\" 2>/dev/null | head -1); if [ -n \"$P\" ]; then kill -TERM \"$P\" 2>/dev/null && echo \"[KILL] $P\"; fi; sleep 2; setsid nohup python3 $HOME/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3 >> $HOME/mic_bridge_run.log 2>&1 < /dev/null & echo \"[SPAWN] pid=$!\"; sleep 6; echo [READBACK]; pgrep -f \"^python3 .*mic_upstream_bridge.py\" 2>/dev/null | head -3; echo [LOG]; tail -3 ~/mic_bridge_run.log 2>/dev/null | head -c 400; echo; echo [END_ALL]",
+  "cmd": "cd ~; curl -fsS -m 25 https://api.github.com/repos/wagziqag/phone-automation-system/contents/relay_speed_pack/mic_upstream_bridge.py -o _pull.json </dev/null && python3 -c \"import json,base64;open('mic_upstream_bridge.py','wb').write(base64.b64decode(json.load(open('_pull.json'))['content']))\"; echo [SELFTEST]; python3 mic_upstream_bridge.py --selftest 2>&1 | tail -1; echo [OLDPID]; pgrep -f \"^python3 .*mic_upstream_bridge.py\" 2>/dev/null | head -3; P=$(pgrep -f \"^python3 .*mic_upstream_bridge.py\" 2>/dev/null | head -1); if [ -n \"$P\" ]; then kill -TERM \"$P\" 2>/dev/null && echo \"[KILL] $P\"; fi; sleep 2; setsid nohup python3 $HOME/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3 >> $HOME/mic_bridge_run.log 2>&1 < /dev/null & echo \"[SPAWN] pid=$!\"; sleep 6; echo [READBACK]; pgrep -f \"^python3 .*mic_upstream_bridge.py\" 2>/dev/null | head -3; echo [LOG]; tail -3 ~/mic_bridge_run.log 2>/dev/null | head -c 400; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T09:29:20Z",
+  "request_id": "5913a142-b60c-480f-8895-50ce3aed72df"
+}
