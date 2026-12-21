@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "8a22538c970d",
+  "id": "0ec0d4124747",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "A 1\nB 3\nC 4\nPROBE_RC=0\nEND\n",
-  "output_b64": "QSAxCkIgMwpDIDQKUFJPQkVfUkM9MApFTkQK",
-  "stderr": "",
-  "received_at": "2026-12-21T04:40:29Z",
+  "output": "sleep_count=2\nPATCH2_RC=1\nEND\n",
+  "output_b64": "c2xlZXBfY291bnQ9MgpQQVRDSDJfUkM9MQpFTkQK",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import base64;D=\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\";t=base64.b64decode(open(D+\"/p0_2_all.b64\").read()).decode();t=t.replace(\"assert s.count(B)==1,\\\"sleep_anchor=\\\"+str(s.count(B))\",\"print(\\\"sleep_count=\\\"+str(s.count(B)))\").replace(\"s=s.replace(B,\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\",1)\",\"i=s.find(\\\"int afterSeen = seenOf(candidate);\\\");j=s.rfind(B,0,i);assert j>=0 and i-j<120;s=s[:j]+\\\"awaitSeenDelta(candidate, beforeSeen, 120000);\\\"+s[j+len(B):];print(\\\"B_NEARBY\\\",j)\");exec(t)\n                                                                                                                                                                                                                                                                                                                                                                                                 ",
+  "received_at": "2026-12-21T04:46:27Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
