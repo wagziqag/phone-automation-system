@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FINAL]; python3 -c \"import pathlib;p=pathlib.Path(\\\"$HOME/capsule/skills/model-gateway.md\\\");s=p.read_text();s=s.replace(\\\"http://192.168.43.166:18902/v1\\\",\\\"http://127.0.0.1:18901/v1（18902 已核销）\\\").replace(\\\"18902 报\\\",\\\"18901 报\\\");p.write_text(s);print(\\\"[DOC_CLEAN] ok\\\")\"; echo [GHOST_LEFT]; timeout 8 grep -rnE \"18912|18913|:8083|18900|18902|1883|18765\" $HOME/capsule/src $HOME/capsule/skills 2>/dev/null | grep -v 已核销 | head -8; echo [LX_ENDPOINTS]; for e in /health /dev /desk; do printf \"%s=\" $e; timeout 5 curl -s -m3 -o /dev/null -w %{http_code} \"http://192.168.43.103:18917$e\" </dev/null; echo; done; echo [MI9_FINAL]; for p in 1883 18900 18912 18913 18914 19050 18901; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [BOOT_UNTOUCHED]; timeout 8 stat -c \"%y %n\" $HOME/.termux/boot/90-lx04-unified-autostart.sh 2>/dev/null | head -1; echo [END]",
+  "cmd": "echo [FINAL]; python3 -c \"import pathlib;p=pathlib.Path(\\\"$HOME/capsule/skills/model-gateway.md\\\");s=p.read_text();s=s.replace(\\\"http://192.168.43.166:18902/v1\\\",\\\"http://127.0.0.1:18901/v1（18902 已核销）\\\").replace(\\\"18902 报\\\",\\\"18901 报\\\");p.write_text(s);print(\\\"[DOC_CLEAN] ok\\\")\"; echo [GHOST_LEFT]; timeout 8 grep -rnE \"18912|18913|:8083|18900|18902|1883|18765\" $HOME/capsule/src $HOME/capsule/skills 2>/dev/null | grep -v 已核销 | head -8; echo [LX_ENDPOINTS]; for e in /health /dev /desk; do printf \"%s=\" $e; timeout 5 curl -s -m3 -o /dev/null -w %{http_code} \"http://192.168.43.103:18917$e\" </dev/null; echo; done; echo [MI9_FINAL]; for p in 1883 18900 18912 18913 18914 19050 18901; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [BOOT_UNTOUCHED]; timeout 8 stat -c \"%y %n\" $HOME/.termux/boot/90-lx04-unified-autostart.sh 2>/dev/null | head -1; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T22:27:31Z",
+  "request_id": "99cd334f-878b-4101-9579-928cb4eb3675"
+}
