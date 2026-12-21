@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame || exit 1\necho ==A_SEENOF; timeout 30 sed -n '100,140p' autoresearch/ExperimentScorer.java | head -c 900\necho ==B_WIRE; timeout 30 head -c 1000 autoresearch/RpcRailWire.java\necho ==C_LEDGER; timeout 30 head -c 800 autoresearch/RpcRailLedger.java\necho ==D_CALLERS; timeout 30 grep -rn \"RpcRailWire\\|RpcRailLedger\" --include=*.java . 2>/dev/null | grep -v SelfTest | head -c 700\necho ==E_ADAPTER; timeout 30 head -c 800 hook/rpc/RpcObserveAdapter.java\necho ==F_STATE; timeout 30 ls /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/ 2>/dev/null | head -c 500\necho END",
+  "cmd": "cd /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame || exit 1\necho ==A_SEENOF; timeout 30 sed -n '100,140p' autoresearch/ExperimentScorer.java | head -c 900\necho ==B_WIRE; timeout 30 head -c 1000 autoresearch/RpcRailWire.java\necho ==C_LEDGER; timeout 30 head -c 800 autoresearch/RpcRailLedger.java\necho ==D_CALLERS; timeout 30 grep -rn \"RpcRailWire\\|RpcRailLedger\" --include=*.java . 2>/dev/null | grep -v SelfTest | head -c 700\necho ==E_ADAPTER; timeout 30 head -c 800 hook/rpc/RpcObserveAdapter.java\necho ==F_STATE; timeout 30 ls /sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/ 2>/dev/null | head -c 500\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:25:33Z",
+  "request_id": "415772b3-d56a-483b-8f93-87a06f38ce88"
+}
