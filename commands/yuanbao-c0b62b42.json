@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; P=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [LOG_TAIL]; tail -18 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null; echo [STATE]; for f in intent.txt interact.json learn.json evo.json l2d.mouth l2d.on hud.state; do echo \"--$f\"; cat /sdcard/Android/data/com.lx04.capsule/files/$f 2>/dev/null | head -c 300; echo; done; echo [END]' 2>&1 | head -c 3600",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; P=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [LOG_TAIL]; tail -18 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null; echo [STATE]; for f in intent.txt interact.json learn.json evo.json l2d.mouth l2d.on hud.state; do echo \"--$f\"; cat /sdcard/Android/data/com.lx04.capsule/files/$f 2>/dev/null | head -c 300; echo; done; echo [END]' 2>&1 | head -c 3600",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:07:09Z",
+  "request_id": "c0b62b42-818a-48c6-b555-7863ed1bfb18"
+}
