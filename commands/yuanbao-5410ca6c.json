@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [HOOK_CTX]; grep -nE \"\\[hook\\]|\\[voice\\]\" '$F'/capsule.log 2>/dev/null | tail -35; echo [FILES]; ls -la '$F'/ 2>/dev/null | tail -45; echo [PREFS]; ls -l /data/data/com.lx04.capsule/shared_prefs/ 2>/dev/null | head -20; echo [CFG]; cat '$F'/skills.json '$F'/world.json 2>/dev/null | head -c 900; echo [END]' 2>&1 | head -c 3800; echo [END_ALL]",
+  "cmd": "A=\"adb -s 192.168.43.103:5555 shell\"; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 20 $A 'echo [HOOK_CTX]; grep -nE \"\\[hook\\]|\\[voice\\]\" '$F'/capsule.log 2>/dev/null | tail -35; echo [FILES]; ls -la '$F'/ 2>/dev/null | tail -45; echo [PREFS]; ls -l /data/data/com.lx04.capsule/shared_prefs/ 2>/dev/null | head -20; echo [CFG]; cat '$F'/skills.json '$F'/world.json 2>/dev/null | head -c 900; echo [END]' 2>&1 | head -c 3800; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T07:38:06Z",
+  "request_id": "5410ca6c-0386-4d17-b3b4-d53195c5b5fc"
+}
