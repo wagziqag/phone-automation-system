@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-21T11:57:49Z",
-  "target_id": "",
+  "ts": "2026-12-21T12:02:39Z",
+  "target_id": "713f6433816f",
   "contract": {
     "schema_version": "2",
-    "queue_items": 1,
+    "queue_items": 2,
     "invalid_items": 0,
     "invalid_keys_sample": [],
     "expired_items": [],
@@ -17,14 +17,24 @@
       "updated"
     ],
     "list_fields": {
-      "queue": 1
+      "queue": 2
     },
-    "count": 1,
+    "count": 2,
     "last": [
       {
         "cmd_id": "713f6433816f",
         "_ts": "1797853989",
         "command_len": 1367,
+        "_keys": [
+          "cmd_id",
+          "command",
+          "_ts"
+        ]
+      },
+      {
+        "cmd_id": "bd800a3ccfd9",
+        "_ts": "1797854389",
+        "command_len": 288,
         "_keys": [
           "cmd_id",
           "command",
@@ -177,7 +187,7 @@
       }
     ]
   },
-  "target_in_cmd_queue": null,
-  "target_in_result_queue": null,
-  "verdict_hint": "命令没进 Gitee 队列 → 查 gitee_relay 的 PUT 与队列结构"
+  "target_in_cmd_queue": true,
+  "target_in_result_queue": false,
+  "verdict_hint": "命令进了队列但没回执 → MI9 4.py 未领走/未执行/未写 result_queue，或写到了本地 result_queue_local.json，或回执被裁剪"
 }
