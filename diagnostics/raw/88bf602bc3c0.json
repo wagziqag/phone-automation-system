@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:52:43Z",
+  "schema_version": "2",
+  "cmd_id": "88bf602bc3c0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "88bf602bc3c0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [P3] 2026-12-21T22:52:33Z ===\n--- mqtt sys -v ---\n$SYS/broker/version mosquitto version 2.1.4\n$SYS/broker/uptime 34565 seconds\n$SYS/broker/clients/total 2\n$SYS/broker/clients/disconnected 0\n$SYS/broker/clients/inactive 0\n$SYS/broker/clients/connected 2\n$SYS/broker/clients/active 2\n$SYS/broker/clients/expired 0\n$SYS/broker/clients/maximum 2\n$SYS/broker/messages/stored 59\n$SYS/broker/messages/received 5497\n$SYS/broker/messages/sent 3006\n$SYS/broker/store/messages/count 59\n$SYS/broker/store/messages/bytes 247\n$SYS/broker/subscriptions/count 6\n$SYS/broker/shared_subscriptions/count 0\n$SYS/broker/retained messages/count 59\n$SYS/broker/heap/current 856256\n$SYS/broker/heap/maximum 870040\n$SYS/broker/bytes/received 362648\n$SYS/broker/bytes/sent 73010\n$SYS/broker/publish/bytes/received 241743\n$SYS/broker/publish/bytes/sent 26205\n$SYS/broker/publish/messages/dropped 0\n$SYS/broker/publish/messages/received 4280\n\n--- 18914 root ---\n{\"ok\": false, \"err\": \"no route\"}\n--- start-gateways.sh ---\n#!/data/data/com.termux/files/usr/bin/bash\n# -*- coding: utf-8 -*-\n# start-gateways.sh — ZeroTermux 启动时「聚合网关 + 全部端口服务」统一后台自启入口\n#\n# 落点说明（2026-12-21 真机）：\n#   ~/.bashrc 已有 [ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"\n#   但该文件此前不存在 → bashrc 自启链空转，六端口长期 000。\n#   本文件补齐该落点，无需改动 .bashrc；同时由 ~/.termux/boot/90-lx04-unified-autostart.sh\n#   在 Termux:Boot 场景复用同一实现，避免两处逻辑漂移（bootvoice.sh v7 事故教训）。\n#\n# 纪律：\n#   - 幂等：先探活再拉起，已运行一律 SKIP，绝不重复起\n#   - 全部 setsid nohup 后台，脚本自身秒级返回，不卡住 bashrc\n#   - 日志 /tmp 一律不用（MI9 /tmp 不可写），全部落 $HOME\n#   - 外部命令带 timeout + </dev/null，不用 \n--- gw health body ---\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null\n--- sensitive probe ---\nsens=502\n--- nonsensitive probe (真实匿名上游一次) ---\nnonsens=200 time=3.475703\n--- markers ---\n[\"37fa582c3180ed5dd45dc79b9ca85349\"]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:52:37Z",
+    "elapsed_ms": 3800,
+    "via": "relay",
+    "attempt_id": "88bf602bc3c0",
+    "fence_seen": 30756,
+    "cmd_sha256": "98c4f18c315734ac",
+    "cmd_len": 1212,
+    "cmd_head": "{ echo \"=== [P3] $(date -u +%FT%TZ) ===\"; echo \"--- mqtt sys"
+  }
+}
