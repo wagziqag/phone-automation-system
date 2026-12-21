@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "export LC_ALL=C; P=$HOME/phone-automation-system; mkdir -p $P/scripts; cd $P; for f in receipt_publisher.py receipt_bridge.py; do timeout 25 curl -fsSL -m 20 \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/scripts/$f\" -o scripts/_p.json </dev/null && python3 -c \"import json,base64;open(\\\"scripts/$f\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"scripts/_p.json\\\"))[\\\"content\\\"]))\" || echo \"FAIL_$f\"; done; echo [FILES]; ls -l scripts/receipt_*.py 2>&1 | head -n 4; echo [SELFTEST]; timeout 20 python3 scripts/receipt_publisher.py --selftest 2>&1 | tail -n 2; timeout 20 python3 scripts/receipt_bridge.py --selftest 2>&1 | tail -n 2; echo [DRYRUN]; timeout 30 python3 scripts/receipt_bridge.py sync --dry-run 2>&1 | head -n 20; echo [STATUS]; timeout 20 python3 scripts/receipt_bridge.py status 2>&1 | head -n 20; echo [END]",
+  "cmd": "export LC_ALL=C; P=$HOME/phone-automation-system; mkdir -p $P/scripts; cd $P; for f in receipt_publisher.py receipt_bridge.py; do timeout 25 curl -fsSL -m 20 \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/scripts/$f\" -o scripts/_p.json </dev/null && python3 -c \"import json,base64;open(\\\"scripts/$f\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"scripts/_p.json\\\"))[\\\"content\\\"]))\" || echo \"FAIL_$f\"; done; echo [FILES]; ls -l scripts/receipt_*.py 2>&1 | head -n 4; echo [SELFTEST]; timeout 20 python3 scripts/receipt_publisher.py --selftest 2>&1 | tail -n 2; timeout 20 python3 scripts/receipt_bridge.py --selftest 2>&1 | tail -n 2; echo [DRYRUN]; timeout 30 python3 scripts/receipt_bridge.py sync --dry-run 2>&1 | head -n 20; echo [STATUS]; timeout 20 python3 scripts/receipt_bridge.py status 2>&1 | head -n 20; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:58:18Z",
+  "request_id": "caa724b6-5607-40ef-bec1-5f375891a9c8"
+}
