@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 20 adb -s 192.168.43.103:5555 shell 'echo [TOOLS]; command -v tinyplay; command -v tinycap; echo [VOL]; cmd media_session volume --stream 3 --get </dev/null 2>&1 | head -3; echo [PCM3C_INFO]; cat /proc/asound/card0/pcm3c/info 2>/dev/null; echo [PCM8C_INFO]; cat /proc/asound/card0/pcm8c/info 2>/dev/null; echo [PCM1C_INFO]; cat /proc/asound/card0/pcm1c/info 2>/dev/null; echo [AP_CONF]; ls /vendor/etc/audio_policy* 2>/dev/null; grep -niE \"D3|AEC|reference|echo|input\" /vendor/etc/audio_policy_configuration.xml 2>/dev/null | head -25; echo [END]' 2>&1 | head -c 3600",
+  "cmd": "timeout 20 adb -s 192.168.43.103:5555 shell 'echo [TOOLS]; command -v tinyplay; command -v tinycap; echo [VOL]; cmd media_session volume --stream 3 --get </dev/null 2>&1 | head -3; echo [PCM3C_INFO]; cat /proc/asound/card0/pcm3c/info 2>/dev/null; echo [PCM8C_INFO]; cat /proc/asound/card0/pcm8c/info 2>/dev/null; echo [PCM1C_INFO]; cat /proc/asound/card0/pcm1c/info 2>/dev/null; echo [AP_CONF]; ls /vendor/etc/audio_policy* 2>/dev/null; grep -niE \"D3|AEC|reference|echo|input\" /vendor/etc/audio_policy_configuration.xml 2>/dev/null | head -25; echo [END]' 2>&1 | head -c 3600",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T06:51:06Z",
+  "request_id": "64de7e58-81a6-4c7f-9478-72631d67ef6a"
+}
