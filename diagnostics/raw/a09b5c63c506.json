@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T20:46:16Z",
+  "schema_version": "2",
+  "cmd_id": "a09b5c63c506",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a09b5c63c506",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 04:46:09\n[KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5, \"hits\": 0, \"last_rms\": 33.9, \"vad_rms\": 600}\n[KEYWORDS]\nd òu b āo d òu b āo :1.5 #0.35 @豆包豆包\nn ǐ h ǎo d òu b āo :1.2 #0.40 @你好豆包\n[BRIDGE_PS]\nu0_a264  13422     1  0  2022 ?        00:00:12 python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\nu0_a264  13428     1  0  2022 ?        00:01:17 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3\n[BRIDGE_LOG]\n{\"round\": 12211, \"posted\": 0, \"why\": \"\"}\n{\"round\": 12212, \"posted\": 0, \"why\": \"\"}\n{\"round\": 12213, \"posted\": 0, \"why\": \"\"}\n{\"round\": 12214, \"posted\": 0, \"why\": \"\"}\n{\"round\": 12215, \"posted\": 0, \"why\": \"\"}\n[GATEWAY]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \n[RULES]\n[SELFTEST] 33/33\n[LX_STATE]\non=0\nmouth=0.0\nmodel\":\"haru/haru_greeter_t03.model3.json\"\nhb=\"ts\":1797885968 hb=\"rms\":0 hb=\"peak\":0 hb=\"quiet\":5 hb=\"thr\":200 hb=\"floor\":60 hb=\"ring\":\"0 hb=0 hb=0 hb=0 hb=0 hb=0 hb=0 hb=0\" hb=\"state\":\"idle\" hb=\"paused\":false\nMemAvailable:     306756 kB\n[L2D_LOG]\n[STAGE_FILES]\n/sdcard/Android/data/com.lx04.capsule/files/res/haru/stage.model3.json\n/sdcard/Android/data/com.lx04.capsule/files/res/haru/stage_fallback.model3.json\n/sdcard/Android/data/com.lx04.capsule/files/res/haru/互动映射与广播.json\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T20:46:10Z",
+    "elapsed_ms": 982,
+    "via": "relay",
+    "attempt_id": "a09b5c63c506",
+    "fence_seen": 30166,
+    "cmd_sha256": "08e571d05ae35b0b",
+    "cmd_len": 1178,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [KWS]; timeout 5 curl -s http"
+  }
+}
