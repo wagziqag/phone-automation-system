@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:25:38Z",
+  "schema_version": "2",
+  "cmd_id": "9073fc086987",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9073fc086987",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 05:25:31\n[KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5, \"hits\": 0, \"last_rms\": 33.9, \"vad_rms\": 600}\n[KWS_SRC]\n7:    LX04  MicFeed(tinycap D3c) → /sdcard/lx04/mic/*.raw\n8:         → capsule CtlServer /pcm → 页面 JS 每 200ms 拉取 → POST 到这里\n16:    POST http://<lx04>:18917/dev?kind=wake&state=doubao\n19:    python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917\n75:def fire(lx04, state, note=\"\"):\n76:    url = \"http://%s/dev?kind=wake&state=%s\" % (lx04, state)\n89:    def __init__(self, kws, lx04, vad_rms=600, vad_ms=600, cooldown=2.5):\n91:        self.lx04 = lx04\n101:        self.hits = 0\n126:                    self._hit(str(text).strip())\n136:                        self._hit(\"vad\")\n138:    def _hit(self, text):\n143:        self.hits += 1\n145:        threading.Thread(target=fire, args=(self.lx04, \"doubao\", text), daemon=True).start()\n172:        self.send_header(\"Access-Control-Allow-Methods\", \"POST,GET,OPTIONS\")\n177:    def do_GET(self):\n182:                \"ok\": True, \"svc\": \"lx04-kws\", \"mode\": self.mode,\n183:                \"chunks\": e.chunks, \"hits\": e.hits,\n197:    def do_POST(self):\n217:    ap.add_argument(\"--lx04\", default=\"192.168.43.103:18917\")\n226:    eng = Engine(kws, args.lx04, vad_rms=args.vad_rms)\n231:    print(\"[kws] listening :%d mode=%s lx04=%s vad_rms=%.0f\" % (args.port, mode, args.lx04, args.vad_rms))\n[BRIDGE_POST]\n6:把 mic_gain_gate.py 接在 kws_server.py 前面，形成：\n10:  MI9 拆偶数路 → 软件增益 ×16 → 门控 thr30/floor3\n11:      ↓ POST /mic  (raw int16 16k mono)\n15:  kws_server.py 已有 POST /mic、GET /health(chunks/hits/last_rms)、GET /reset；\n17:  G1 影子跑 3 段：gain1/thr200/floor60 → pass0/5 idle；gain16/thr30/floor3 → pass5/5 active；\n24:  - 一键回滚：--gain 1 --thr 200 --floor 60 或 直接 kill 本进程\n28:  python3 mic_upstream_bridge.py --once [--gain 16] [--dry-run]\n44:LOCAL_DIR = os.path.expanduser(\"~/mic_seg_cache\")\n45:STATE = os.path.expanduser(\"~/mic_bridge_state.json\")\n46:KWS_URL = os.environ.get(\"KWS_MIC_URL\", \"http://127.0.0.1:19050/mic\")\n51:# ---------------- 与 mic_gain_gate.py 同构的处理链 ----------------\n66:def gain(v, g):\n72:def gate(a, thr, floor):\n75:            \"pass\": sum(1 for x in r if x > thr),\n76:            \"quiet\": sum(1 for x in r if x < floor),\n77:            \"state\": \"active\" if any(x > thr for x in r) else \"idle\",\n82:def process(path, g, thr, floor):\n83:    return gain(load_interleaved(path), g), gate(gain(load_interleaved(path), g), thr, floor)\n123:        return False, \"connect_throttled\"\n152:    body = struct.pack(\"<%dh\" % len(a), *a)\n[ASRD_LISTEN]\n                t0 = time.time()\n                with LOCK:\n                    raw, seq, used = fetch(seg)\n                    txt, rms = recognize(raw)\n                ms = int((time.time() - t0) * 1000)\n                reason = 'ok' if txt else ('silent' if rms < 400 else 'norec')\n                if txt:\n                    LAST['text'] = txt\n                    LAST['ts'] = int(time.time())\n                return self._out({'ok': True, 'text': txt, 'segs': used, 'ms': ms,\n                                  'reason': reason, 'rms': rms, 'seq': seq, 'bytes': len(raw)})\n            return self._out({'ok': False, 'err': 'no route'}, 404)\n        except Exception as e:\n            return self._out({'ok': False, 'err': type(e).__name__ + ':' + str(e)[:120]}, 500)\n\n\nif __name__ == '__main__':\n    get_rec()\n    sys.stderr.write('asrd up port=%d\\n' % PORT)\n    sys.stderr.flush()\n    ThreadingHTTPServer(('0.0.0.0', PORT), Hd).serve_forever()\n\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T21:25:31Z",
+    "elapsed_ms": 117,
+    "via": "relay",
+    "attempt_id": "9073fc086987",
+    "fence_seen": 30336,
+    "cmd_sha256": "6bd516dc66b30f85",
+    "cmd_len": 506,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [KWS]; timeout 5 curl -s http"
+  }
+}
