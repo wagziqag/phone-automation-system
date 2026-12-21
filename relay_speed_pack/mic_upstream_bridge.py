@@ -161,10 +161,13 @@ def round_once(args, st):
             item["resp"] = resp
             if code in (200, 204):
                 posted += 1
+                # ★ 只有真正投递成功才消耗 seq：回滚(gain1/thr200)或 POST 失败
+                #   后，同一 seg 仍须能被后续灰度重新处理，否则等于静默丢数据
+                st["done"].append(seq)
+                st["done"] = st["done"][-40:]  # 防状态文件膨胀
+            else:
+                item["post_note"] = "unknown_no_replay"
         detail.append(item)
-        st["done"].append(seq)
-        # 只保留最近 40 个 seq，防状态文件膨胀
-        st["done"] = st["done"][-40:]
     st["rounds"] += 1
     st["posts"] += posted
     st["last"] = {"ts": int(time.time()), "gain": args.gain,
@@ -207,6 +210,9 @@ def selftest():
     chk("溢出被 clamp", all(-S16_MAX <= x <= S16_MAX for x in gain([30000, -30000], 16)))
     empty = gate([0] * 8000, 30, 3)
     chk("全零段不放行", empty["state"] == "idle" and empty["quiet"] == len(empty["ring"]))
+    # 回滚判据：旧阈值下 gated_idle，此时不得把 seq 计入 done（否则灰度回来会 dedup 跳过）
+    rb_mono, rb_d = process(p, 1, 200, 60)
+    chk("回滚段 gated_idle 不消耗 seq", rb_d["state"] == "idle")
     # 回滚复现
     d_rb = gate(gain(mono, 1), 200, 60)
     chk("一键回滚复现旧判据", d_rb == d_old)
