@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T07:37:00Z",
+  "schema_version": "2",
+  "cmd_id": "c9c885fb5bf9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c9c885fb5bf9",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[MI9_VOICE_CODE]\n[MI9_VOICE_FILES]\n[MI9_HOOK_ARB]\n[LX04_HOOKLOG]\n920:12-21 15:36:27 [hook] dev add type=15\n921:12-21 15:36:27 [hook] suppress dev-add (warmup)\n922:12-21 15:36:27 [hook] sco=0\n923:12-21 15:36:27 [hook] suppress sco-0 (warmup)\n924:12-21 15:36:27 [hook] prefer mic=true\n937:12-21 15:36:44 [hook] start ok\n938:12-21 15:36:44 [voice] start VOICE_COMMUNICATION 16k hook=on\n939:12-21 15:36:44 [hook] dev add type=15\n940:12-21 15:36:44 [hook] suppress dev-add (warmup)\n941:12-21 15:36:44 [hook] sco=0\n942:12-21 15:36:44 [hook] suppress sco-0 (warmup)\n943:12-21 15:36:44 [hook] prefer mic=true\n[LX04_JSON]\n-rw-rw---- 1 u0_a56 sdcard_rw 149 2026-12-21 15:36 /sdcard/Android/data/com.lx04.capsule/files/evo.json\n-rw-rw---- 1 u0_a56 sdcard_rw 164 2026-12-21 15:36 /sdcard/Android/data/com.lx04.capsule/files/interact.json\n-rw-rw---- 1 u0_a56 sdcard_rw 322 2026-12-21 15:36 /sdcard/Android/data/com.lx04.capsule/files/learn.json\n-rw-rw---- 1 u0_a56 sdcard_rw   2 2026-12-21 10:28 /sdcard/Android/data/com.lx04.capsule/files/msgs.json\n-rw-rw---- 1 u0_a56 sdcard_rw 564 2026-12-19 21:54 /sdcard/Android/data/com.lx04.capsule/files/skills.json\n-rw-rw---- 1 u0_a56 sdcard_rw 225 2026-12-20 21:07 /sdcard/Android/data/com.lx04.capsule/files/world.json\n[APK]\npackage:/data/app/com.lx04.capsule-O0tZc45Yhk-K1ABiwS0XqA==/base.apk\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T07:36:54Z",
+    "elapsed_ms": 1848,
+    "via": "relay",
+    "attempt_id": "c9c885fb5bf9",
+    "fence_seen": 27367,
+    "cmd_sha256": "d033e3fe6ae7a9c7",
+    "cmd_len": 846,
+    "cmd_head": "echo [MI9_VOICE_CODE]; grep -nE \"VOICE_COMMUNICATION|VOICE_R"
+  }
+}
