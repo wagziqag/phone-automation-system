@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T22:51:22Z",
+  "schema_version": "2",
+  "cmd_id": "6f847a758dc9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f847a758dc9",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [P2] 2026-12-21T22:51:16Z ===\n--- fallback_config FULL ---\n{\n \"entry_port\": 18901,\n \"cooldown_s\": 120,\n \"tier_timeout_s\": 30,\n \"key_file\": \"~/.our-free-model/settings.json\",\n \"sensitive_markers\": [],\n \"markers_file\": \"~/.omni_markers.json\",\n \"tiers\": [\n  {\n   \"name\": \"tier0-dsh\",\n   \"base_url\": \"http://127.0.0.1:18900/v1\",\n   \"enabled\": true,\n   \"data_class\": \"trusted\",\n   \"key_file\": \"~/.our-free-model/settings.json\",\n   \"key_field\": \"forwardKey\"\n  },\n  {\n   \"name\": \"tier1-freellmapi\",\n   \"base_url\": \"http://127.0.0.1:4000/v1\",\n   \"enabled\": false,\n   \"data_class\": \"trusted\"\n  },\n  {\n   \"name\": \"tier2-router\",\n   \"base_url\": \"http://127.0.0.1:8787/v1\",\n   \"enabled\": false,\n   \"data_class\": \"trusted\"\n  },\n  {\n   \"name\": \"tier3-kilo\",\n   \"base_url\": \"https://api.kilo.ai/v1\",\n   \"enabled\": false,\n   \"data_class\": \"anonymous\",\n   \"model\": \"kilo-auto/free\",\n   \"note\": \"api.kilo.ai/v1 实测404，待核实正确base_url后再启用\"\n  },\n  {\n   \"name\": \"tier3-llm7\",\n   \"base_url\": \"https://api.llm7.io/v1\",\n   \"enabled\": false,\n   \"data_class\": \"anonymous\",\n   \"note\": \"实测401：需免费token，暂禁用\"\n  },\n  {\n   \"name\": \"tier3-pollinations\",\n   \"base_url\": \"https://text.pollinations.ai/v1\",\n   \"enabled\": false,\n   \"data_class\": \"anonymous\",\n   \"model\": \"openai\",\n   \"note\": \"实测400：openai/openai-fast别名映射到已下架模型，provider侧故障\"\n  },\n  {\n   \"name\": \"tier3-ovh\",\n   \"base_url\": \"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1\",\n   \"enabled\": true,\n   \"data_class\": \"anonymous\",\n   \"model_prefer\": \"gpt-oss\",\n\n--- boot autostart ---\n#!/data/data/com.termux/files/usr/bin/bash\n# Termux:Boot 场景复用统一入口；实现只在 ~/start-gateways.sh 一处，防逻辑漂移\nbash \"$HOME/start-gateways.sh\" >/dev/null 2>&1 < /dev/null\n\n--- cmdlines ---\npython3 /data/data/com.termux/files/home/devbus.py <- 13413\npython3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917 <- 13422\npython3 /data/data/com.termux/files/home/omni_fallback_gateway.py <- 13424\npython3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3 <- 13428\npython3 /data/data/com.termux/files/home/lx04/asrd.py <- 13432\npython3 /data/data/com.termux/files/home/worldgen.py --loop 300 <- 13439\npython3 -u explore_server.py <- 14042\npython 4.py <- 15265\n--- service probes (/health) ---\n18900=000\n18901=200\n18912=000\n18913=000\n18914=200\n19050=200\n--- mqtt sys topics ---\nmosquitto version 2.1.4\n34485 seconds\n2\n0\n0\n2\n2\n0\n2\n59\n5486\n2943\n\n--- gateway bind source ---\n/data/data/com.termux/files/home/omni_fallback_gateway.py:4:入口 0.0.0.0:18901（OpenAI 兼容 /v1/*），对下分级兜底：\n/data/data/com.termux/files/home/omni_fallback_gateway.py:148:                \"entry_port\": self.cfg.get(\"entry_port\", 18901)}\n/data/data/com.termux/files/home/omni_fallback_gateway.py:246:        port = int(os.environ.get(\"OMNI_PORT\", gw.cfg.get(\"entry_port\", 18901)))\n/data/data/com.termux/files/home/omni_fallback_gateway.py:279:    srv = ThreadingHTTPServer((\"0.0.0.0\", port), H)\n/data/data/com.termux/files/home/omni_fallback_gateway.py:287:    print(\"omni-fallback gateway listening 0.0.0.0:%d\" % srv.server_address[1], flush=True)\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T22:51:17Z",
+    "elapsed_ms": 466,
+    "via": "relay",
+    "attempt_id": "6f847a758dc9",
+    "fence_seen": 30750,
+    "cmd_sha256": "105a24b955045272",
+    "cmd_len": 1133,
+    "cmd_head": "{ echo \"=== [P2] $(date -u +%FT%TZ) ===\"; echo \"--- fallback"
+  }
+}
