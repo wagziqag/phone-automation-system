@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [A]GHAPI; timeout 8 curl -s -o /tmp/z -w \"HTTP=%{http_code} SZ=%{size_download}\" -H \"Accept: application/vnd.github.raw\" https://api.github.com/repos/wagziqag/phone-automation-system/contents/modules/lx04_overlay_gate.zip </dev/null; echo; echo [B]GITEE; timeout 8 curl -s -o /dev/null -w \"HTTP=%{http_code}\" https://gitee.com/api/v5/repos/wagziqag/phone-automation-system </dev/null; echo; echo [C]END",
+  "cmd": "echo [A]GHAPI; timeout 8 curl -s -o /tmp/z -w \"HTTP=%{http_code} SZ=%{size_download}\" -H \"Accept: application/vnd.github.raw\" https://api.github.com/repos/wagziqag/phone-automation-system/contents/modules/lx04_overlay_gate.zip </dev/null; echo; echo [B]GITEE; timeout 8 curl -s -o /dev/null -w \"HTTP=%{http_code}\" https://gitee.com/api/v5/repos/wagziqag/phone-automation-system </dev/null; echo; echo [C]END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:06:37Z",
+  "request_id": "a35d0acf-63f6-46ad-bdaa-a51b5da5daaa"
+}
