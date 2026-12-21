@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "export LC_ALL=C; P=$HOME/phone-automation-system; echo [LOCAL_RESULT]; ls -l $P/result_queue_local.json $P/result_queue.json 2>&1 | head -n 6; timeout 5 head -c 420 $P/result_queue_local.json 2>/dev/null; echo; echo [TOKEN_FILES]; ls -l $P/.gh_token $P/gh_token $HOME/.github_pat $HOME/.config/yuanbao_relay 2>&1 | head -n 8; echo [TOKEN_ENV]; env | grep -i \"GITHUB_TOKEN\\|GH_PAT\" | sed \"s/=.*/=<set>/\" | head -n 5; echo [NET]; timeout 8 curl -s -m 5 -o /dev/null -w \"api.github.com=%{http_code}\\n\" https://api.github.com </dev/null; echo [PY]; python3 --version 2>&1; echo [SCRIPTS]; ls $P/scripts/receipt_publisher.py $P/scripts/receipt_bridge.py 2>&1 | head -n 4; echo [END]",
+  "cmd": "export LC_ALL=C; P=$HOME/phone-automation-system; echo [LOCAL_RESULT]; ls -l $P/result_queue_local.json $P/result_queue.json 2>&1 | head -n 6; timeout 5 head -c 420 $P/result_queue_local.json 2>/dev/null; echo; echo [TOKEN_FILES]; ls -l $P/.gh_token $P/gh_token $HOME/.github_pat $HOME/.config/yuanbao_relay 2>&1 | head -n 8; echo [TOKEN_ENV]; env | grep -i \"GITHUB_TOKEN\\|GH_PAT\" | sed \"s/=.*/=<set>/\" | head -n 5; echo [NET]; timeout 8 curl -s -m 5 -o /dev/null -w \"api.github.com=%{http_code}\\n\" https://api.github.com </dev/null; echo [PY]; python3 --version 2>&1; echo [SCRIPTS]; ls $P/scripts/receipt_publisher.py $P/scripts/receipt_bridge.py 2>&1 | head -n 4; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T05:55:52Z",
+  "request_id": "d90bd0e4-bb42-4d0a-9362-7204fe0814a7"
+}
