@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "a4e2eaf7a1cd",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[TS]\n2026-12-22 04:39:43\n[EXACT]\n_capsule_stage=0\nstage.model3=0\nStageReceiver=0\nMemAvailable=0\nspeakStart=4\nspeakEnd=4\n[DEGRADE]\n606:    degrade:function(lv){ DEGRADE=Math.max(0,Math.min(2,Number(lv)||0)); log('DEGRADE '+DEGRADE); return DEGRADE; },\n608:    speakStart:function(text){ speaking=true; setFpsCap(FPS_CAP); pseudoT0=performance.now(); pseudoTxt=String(text||'').length; return 'speaking'; },\n[STAGE_V3]\nno_hard_memory_limit=1\nweather_pair=1\npost_speak_protect_ms=1\nparallax=3\nwalk=2\nfb=\n1\n[STATE]\non=0\nmouth=0.0\nmodel\":\"haru/haru_greeter_t03.model3.json\"\nMemAvailable:     351608 kB\n[LOG]\n12-22 04:36:06 [voice] probe rms=1 pk=7\n12-22 04:36:36 [voice] probe rms=1 pk=7\n12-22 04:37:06 [voice] probe rms=1 pk=8\n12-22 04:37:36 [voice] probe rms=1 pk=6\n12-22 04:38:07 [voice] probe rms=0 pk=4\n12-22 04:38:37 [voice] probe rms=3 pk=11\n12-22 04:39:07 [voice] probe rms=1 pk=12\n12-22 04:39:37 [voice] probe rms=1 pk=9\n[ORIG]\nIDENTICAL\n[END_ALL]\n",
+  "output_b64": "W1RTXQoyMDI2LTEyLTIyIDA0OjM5OjQzCltFWEFDVF0KX2NhcHN1bGVfc3RhZ2U9MApzdGFnZS5tb2RlbDM9MApTdGFnZVJlY2VpdmVyPTAKTWVtQXZhaWxhYmxlPTAKc3BlYWtTdGFydD00CnNwZWFrRW5kPTQKW0RFR1JBREVdCjYwNjogICAgZGVncmFkZTpmdW5jdGlvbihsdil7IERFR1JBREU9TWF0aC5tYXgoMCxNYXRoLm1pbigyLE51bWJlcihsdil8fDApKTsgbG9nKCdERUdSQURFICcrREVHUkFERSk7IHJldHVybiBERUdSQURFOyB9LAo2MDg6ICAgIHNwZWFrU3RhcnQ6ZnVuY3Rpb24odGV4dCl7IHNwZWFraW5nPXRydWU7IHNldEZwc0NhcChGUFNfQ0FQKTsgcHNldWRvVDA9cGVyZm9ybWFuY2Uubm93KCk7IHBzZXVkb1R4dD1TdHJpbmcodGV4dHx8JycpLmxlbmd0aDsgcmV0dXJuICdzcGVha2luZyc7IH0sCltTVEFHRV9WM10Kbm9faGFyZF9tZW1vcnlfbGltaXQ9MQp3ZWF0aGVyX3BhaXI9MQpwb3N0X3NwZWFrX3Byb3RlY3RfbXM9MQpwYXJhbGxheD0zCndhbGs9MgpmYj0KMQpbU1RBVEVdCm9uPTAKbW91dGg9MC4wCm1vZGVsIjoiaGFydS9oYXJ1X2dyZWV0ZXJfdDAzLm1vZGVsMy5qc29uIgpNZW1BdmFpbGFibGU6ICAgICAzNTE2MDgga0IKW0xPR10KMTItMjIgMDQ6MzY6MDYgW3ZvaWNlXSBwcm9iZSBybXM9MSBwaz03CjEyLTIyIDA0OjM2OjM2IFt2b2ljZV0gcHJvYmUgcm1zPTEgcGs9NwoxMi0yMiAwNDozNzowNiBbdm9pY2VdIHByb2JlIHJtcz0xIHBrPTgKMTItMjIgMDQ6Mzc6MzYgW3ZvaWNlXSBwcm9iZSBybXM9MSBwaz02CjEyLTIyIDA0OjM4OjA3IFt2b2ljZV0gcHJvYmUgcm1zPTAgcGs9NAoxMi0yMiAwNDozODozNyBbdm9pY2VdIHByb2JlIHJtcz0zIHBrPTExCjEyLTIyIDA0OjM5OjA3IFt2b2ljZV0gcHJvYmUgcm1zPTEgcGs9MTIKMTItMjIgMDQ6Mzk6MzcgW3ZvaWNlXSBwcm9iZSBybXM9MSBwaz05CltPUklHXQpJREVOVElDQUwKW0VORF9BTExdCg==",
+  "stderr": "",
+  "received_at": "2026-12-21T20:39:45Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
