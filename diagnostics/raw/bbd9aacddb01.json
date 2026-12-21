@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T21:26:10Z",
+  "schema_version": "2",
+  "cmd_id": "bbd9aacddb01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bbd9aacddb01",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-22 05:26:03\n[GW_V1]\n{\"object\":\"list\",\"data\":[{\"id\":\"solaria-3\",\"created\":1794911008,\"object\":\"model\",\"owned_by\":\"Gladia\",\"pricing\":{\"currency_unit\":\"USD\",\"completion\":\"0\",\"image\":\"0\",\"prompt\":\"0\",\"request\":\"0\",\"input_cache_reads\":\"0\",\"input_cache_writes\":\"0\"},\"context_length\":0,\"max_completion_tokens\":0},{\"id\":\"whisper\n[GW_SRC]\n4:入口 0.0.0.0:18901（OpenAI 兼容 /v1/*），对下分级兜底：\n11:  · 模型名透传（调用方一律 auto 等泛指）；tier 可用 model 字段覆盖\n56:            for t in self.cfg.get(\"tiers\", []):\n62:        for kf in [self.cfg.get(\"key_file\")] + [t.get(\"key_file\") for t in self.cfg.get(\"tiers\", [])]:\n80:    def tier_key(self, t):\n98:            key = self.tier_key(t)\n125:    def alive(self, t, now):\n139:        tiers = []\n140:        for t in self.cfg.get(\"tiers\", []):\n142:            tiers.append({\"name\": t[\"name\"], \"enabled\": bool(t.get(\"enabled\", True)),\n146:        return {\"ok\": True, \"alive_tiers\": [t[\"name\"] for t in self.cfg.get(\"tiers\", []) if self.alive(t, now)],\n147:                \"tiers\": tiers, \"sensitive_policy\": \"trusted-only+503\",\n161:        candidates = [t for t in self.cfg.get(\"tiers\", []) if self.alive(t, now)]\n166:                    {\"error\": {\"message\": \"no trusted tier alive; sensitive request refused (policy: trusted-only+503)\",\n172:            if base.endswith(\"/v1\") and p.startswith(\"/v1\"):\n173:                p = p[3:]  # base_url 已含 /v1，避免 /v1/v1 重复前缀\n182:            key = self.tier_key(t)\n189:                resp = urllib.request.urlopen(req, timeout=float(self.cfg.get(\"tier_timeout_s\", 30)))\n205:                log(\"OK tier=%s path=%s ms=%d sensitive=%s stream=%s\" % (\n214:                log(\"CLIENT_ERR tier=%s code=%d (no cooldown)\" % (t[\"name\"], e.code))\n[INTENT]\nkey|back|2026-12-22 03:09:33\n\n-rw-rw---- 1 u0_a56 sdcard_rw 29 2026-12-22 03:09 /sdcard/Android/data/com.lx04.capsule/files/intent.txt\n-rw-rw---- 1 u0_a56 sdcard_rw  3 2026-12-22 05:26 /sdcard/Android/data/com.lx04.capsule/files/l2d.mouth\n-rw-rw---- 1 u0_a56 sdcard_rw  2 2026-12-21 12:27 /sdcard/Android/data/com.lx04.capsule/files/l2d.on\n[8083]\n8083/status=\n8083/scenes=\n8083/health=\n8083/dump=\n18917/status=\n18917/scenes=\n18917/health=\n18917/dump=\n18879/status=\n18879/scenes=\n18879/health=\n18879/dump=\n[TRACE]\n{\"cfg_hash\": \"trace_probe_v1\", \"chain\": {\"audio_real\": false, \"gw_ok\": true, \"hb_fresh\": true, \"kws_ok\": true, \"upstream_stalled\": true}, \"event\": \"verdict\", \"note\": \"audio_real=False 时任何 KWS 调参都在下游; 先修 seg 落盘与 hb 假零\", \"schema_version\": 2, \"trace_id\": \"6ef8354fd256\", \"ts\": 1797888365}\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T21:26:06Z",
+    "elapsed_ms": 2675,
+    "via": "relay",
+    "attempt_id": "bbd9aacddb01",
+    "fence_seen": 30339,
+    "cmd_sha256": "3cf6b2f299722219",
+    "cmd_len": 869,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; echo [GW_V1]; timeout 5 curl -s ht"
+  }
+}
