@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "policy_id": "lx04_evolution_v1",
+  "note": "把自进化 Agent 四层接到 capsule 已有六个 JSON 文件；任何演进必须压在评估、版本、回滚、权限与供应链治理之上。策略进化层在本项目禁止。",
+
+  "real_device_anchor": {
+    "ts_probe": "2026-12-22 05:02:39 (51d98a24d9e4)",
+    "evo.json": "gen=558, live 六维, hist 6 代, samples=[{s:want,ok:true}]",
+    "world.json": "rev=1797886896 刚更新, gen=558 同步, note='夜 探索 n=257', sceneBias{eat:-0.06}",
+    "learn.json": "on=false, n=0, byKind/byZone 空, suggest='样本不足（0）：继续采集'  ← 学习开关未开",
+    "skills.json": "564B, 条目 {k,label,n,t,sunk,s}, 最近 12-19, 已有 '已验证路径' 文本",
+    "interact.json": "gravity/restitution/friction/deadzone/vmax/squash 齐全, enabled=true",
+    "l2d": "on=0, mouth=0.0",
+    "audio": "seq=240314 停写, thr=200/floor=60 假零, trace audio_real=false",
+    "conclusion": "世界模拟在自跑且 gen 同步；人物/联动文件齐但渲染未开；语音真值断；自主学习进化是唯一'有骨架但开关没开'的一层"
+  },
+
+  "four_layers": [
+    {
+      "layer": "L1_context",
+      "name": "上下文进化",
+      "definition": "把执行经验、用户偏好、环境约束写回本地记忆/会话索引，下次任务检索后拼接入上下文",
+      "capsule_files": ["learn.json", "msgs.json", "intent.txt", "world.json"],
+      "mutations": ["learn.json.byKind/byZone 增计数", "learn.json.suggest 更新", "msgs.json 只留上一轮与当前", "world.json.note/greet 更新"],
+      "acl": "A0_session",
+      "allowed_to_mutate": true,
+      "gate": ["样本数 ≥ 阈值才写 suggest（不写建议幻觉）", "上下文窗口只保留上一轮与当前", "不落盘 PII/原始用户语句"],
+      "rollback": "shadow JSONL + 原子 rename，关开关即停",
+      "verdict": "工程起点，文本资产易审计、回滚成本低 → 优先做"
+    },
+    {
+      "layer": "L2_skill",
+      "name": "技能进化",
+      "definition": "把经验外化成结构化 SKILL.md/技能包/工作流脚本；依据报错或反馈改技能代码，测试集跑通后覆盖老版本，失败回滚",
+      "capsule_files": ["skills.json", "~/capsule/skills/"],
+      "mutations": ["skills.json 条目 n/t/sunk/s", "技能目录新增 skill.md"],
+      "acl": "A2_skills",
+      "allowed_to_mutate": true,
+      "gate": ["影子跑 + 回归集 + 人签", "只写已验证路径文本，不写可执行代码", "ACL 硬拦『把判断偷写成旋钮』"],
+      "rollback": "版本化 skills.json.bak_<ts> + 一键回退",
+      "verdict": "工程起点，与 L1 同为最快落地两层 → 次优先"
+    },
+    {
+      "layer": "L3_swarm",
+      "name": "群体智能进化",
+      "definition": "多 Agent/多机本地经验接入共享层，服务端去重、冲突合并、脱敏、质量验证后分发",
+      "capsule_files": ["diagnostics/", "receipts/"],
+      "mutations": [],
+      "acl": "A3_human",
+      "allowed_to_mutate": false,
+      "gate": ["数据脱敏与权限控制前置", "云端回执只留 10 条，不是持久化真相"],
+      "rollback": "不适用（本层只出报告）",
+      "verdict": "本项目禁止：引入权限/脱敏/供应链治理超出 LX04 与现有中继契约"
+    },
+    {
+      "layer": "L4_strategy",
+      "name": "策略进化",
+      "definition": "用交互轨迹与成败反馈直接改核心调度代码/工作流拓扑，或转 RL 标量奖励更新模型参数",
+      "capsule_files": [],
+      "mutations": [],
+      "acl": "A3_human_denied",
+      "allowed_to_mutate": false,
+      "gate": ["硬性禁止"],
+      "rollback": "不适用",
+      "verdict": "本项目禁止：撞红线（不动 4.py / 不复制讯飞资源 / 不引 GPL-AGPL / 不逆向 MSC），1GB 设备无训练条件"
+    }
+  ],
+
+  "acl_matrix": {
+    "A0_session": {"scope": "session", "writes": ["session_state/", "spool/"], "needs": ["trace_id", "影子副本"]},
+    "A1_device": {"scope": "device", "writes": ["learn.json 开关与阈值", "cfg_hash 档位"], "needs": ["canary", "指标门", "一键回滚"]},
+    "A2_skills": {"scope": "device", "writes": ["skills.json", "~/capsule/skills/"], "needs": ["影子跑", "回归集", "人签"]},
+    "A3_human": {"scope": "fleet", "writes": [], "needs": ["沙箱", "人批"]},
+    "forbidden_paths": ["4.py", "boot", "/system", "meta/relay_contract.py", "meta/policy.json", "queue"],
+    "rule": "作用域 session→device→fleet 逐级晋升，跳级直接按 A3 拦；层默认取更严者"
+  },
+
+  "governance": {
+    "trace_id": "贯穿 audio/kws/intent/stage/tts/receipt（trace_probe.py 已落地）",
+    "cfg_hash": "单一真源；不符拒启",
+    "req_id": "12 位 hex，用后即锁，幂等不重放",
+    "receipt": "accepted/completed/failed 三态 + unknown 不重放；schema_version=2 不变",
+    "retry": "仅『可能恢复且未确认』的网络错误指数退避+抖动；INVALID_ARGS/RESOURCE_MISSING/PERMISSION_DENIED 不重试",
+    "degrade": "only_down，五阶 ladder，never_black_actor",
+    "one_variable": "一次只改一个变量，每变量带配置哈希、开关和回滚",
+    "readback": "成功必回读；accepted 不是 completed"
+  },
+
+  "voice_upgrade_from_shared_config": [
+    {
+      "borrow": "静音门控：每帧能量连续三帧低于门限跳过推理，检测到人声 reset() 重新进入上下文",
+      "current": "hb.json thr=200/floor=60 假零；trace_probe 已把状态拆成 gated/active",
+      "action": "把『假零』显式化为 no_audio 告警，禁止在 gated 态下继续 KWS 调参",
+      "level": "只读/可回滚灰度"
+    },
+    {
+      "borrow": "半双工：云端出音频立刻 input_audio_mute；等 AudioTrack 播放头真正走到末尾（不是写缓冲完成）再 unmute",
+      "current": "voice_guard 仅固定 pre_speak_blind_ms=120 / post_speak_protect_ms=400",
+      "action": "升级为 playhead_done 事件 + 400ms 兜底；段间只在取消整句/新意图替换时 stop",
+      "level": "可回滚灰度（参数）"
+    },
+    {
+      "borrow": "设备只保存中转地址 + 一枚设备令牌；语音 Key 只在中转机",
+      "current": "MI9 直写回执的 PAT 明文风险曾被拒（不经 Gitee 队列）",
+      "action": "密钥分层写死为红线：LX04 零 Key，MI9 侧凭据文件 chmod 600，回执用匿名 GET 部署",
+      "level": "红线"
+    },
+    {
+      "borrow": "屏显字幕：识别文本+回复文本两轮推屏，状态待机/聆听/思考/说话，800×480 两行提问四行回答",
+      "current": "8083 /statusbar 真空；capsule 有三态 + msgs.json 2B 空",
+      "action": "8083 与静态服务合并为同一进程，字幕只留上一轮与当前，schema_version=2",
+      "level": "需 MI9 编译/人审"
+    },
+    {
+      "borrow": "am start-foreground-service 必须带 --user 0；cron 每两分钟检查前台服务 + 设备内守护兜底",
+      "current": "MI9 8/8 自启已盖章；LX04 侧 l2d.on=0",
+      "action": "沿用 --user 0 与看门狗 ttl，不新增 late_start 自启",
+      "level": "既有机制"
+    }
+  ],
+
+  "acceptance": [
+    "L1: learn.json.on=true 且 n 由 0 递增，byKind/byZone 有分布，suggest 不再恒为『样本不足』",
+    "L2: skills.json 新增条目带 n/t/sunk/s，且有一条经回归集验证的『已验证路径』文本",
+    "L3/L4: 任何写入尝试被拒并落审计",
+    "world: evo.gen 与 world.gen 始终一致，samples.ok 反馈进入 sceneBias，且 rev 有 trace_id 可追",
+    "全链路: trace_id 串起 audio/kws/intent/stage/tts/receipt 六段，completed 必须有业务回读"
+  ],
+
+  "redlines": [
+    "不动 4.py / boot / 分区", "不 force-stop com.xiaomi.micolauncher", "不写 mic mute=true",
+    "不引 AGPL/GPL/LGPL 进 capsule", "不复制讯飞 .so/.jet/speaker.cfg、不声明 AppID",
+    "unknown 一律不重放", "必回读才报成功", "降级只降不升",
+    "实时事件不进 Gitee 三字段队列", "LX04 零 Key", "沙盒不编译 APK，编译在 MI9"
+  ]
+}
