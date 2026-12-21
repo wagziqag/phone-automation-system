@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f5ba6f908149",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[PULL] omni_gw_keep_v2.sh bytes=1738\n[PULL] start-gateways.sh bytes=5766\n[SYNTAX]\nSYNTAX_OK\n[READBACK]\n51:preclean() {\n62:  \"omni-gw-keep|proc|omni_gw_keep_v2.sh|sh $H/omni_gw_keep_v2.sh|omni_gw_keep.out\"\n77:  \"FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\"\n114:preclean\n[STALE_LOCK]\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 21 16:17 /data/data/com.termux/files/home/.omni_gw_keep.lock\n[END_ALL]\n",
+  "output_b64": "W1BVTExdIG9tbmlfZ3dfa2VlcF92Mi5zaCBieXRlcz0xNzM4CltQVUxMXSBzdGFydC1nYXRld2F5cy5zaCBieXRlcz01NzY2CltTWU5UQVhdClNZTlRBWF9PSwpbUkVBREJBQ0tdCjUxOnByZWNsZWFuKCkgewo2MjogICJvbW5pLWd3LWtlZXB8cHJvY3xvbW5pX2d3X2tlZXBfdjIuc2h8c2ggJEgvb21uaV9nd19rZWVwX3YyLnNofG9tbmlfZ3dfa2VlcC5vdXQiCjc3OiAgIkZJWEVEICAgb21uaV9nd19rZWVwX3YyLnNoOiBwaWRmaWxlIOWIpOa0u+abv+S7oyB2MSDnm67lvZXplIHvvIjlvLrmnYDmrovnlZnlr7zoh7TlhrflkK/lv4UgRkFJTO+8ie+8jHByZWNsZWFuIOa4heWOhuWPsuiEj+mUgSIKMTE0OnByZWNsZWFuCltTVEFMRV9MT0NLXQpkcnd4LS0tLS0tLiAyIHUwX2EyNjQgdTBfYTI2NCA0MDk2IERlYyAyMSAxNjoxNyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8ub21uaV9nd19rZWVwLmxvY2sKW0VORF9BTExdCg==",
+  "stderr": "",
+  "received_at": "2026-12-21T08:45:00Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
