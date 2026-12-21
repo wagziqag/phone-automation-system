@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T05:16:03Z",
+  "schema_version": "2",
+  "cmd_id": "2889c442e473",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "2889c442e473",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "FAIL A_early_return anchor_hits 0\nFAIL B_event_driven anchor_hits 0\nSKIP C_append_methods already\n==AM_LOOP_ANCHORS\n['16:private static boolean haltRequested() {', '50:public synchronized boolean isRunning() {', '51:return state.isRunning();', '55:if (state.isRunning()) {', '59:state.setRunning(true);', '77:if (!state.isRunning()) {', '87:if (!state.isRunning() || !state.isPaused()) {', '101:state.setRunning(false);', '119:while (!stopFlag && state.isRunning()) {', '120:if (haltRequested()) break;', '245:while (!runWindow.isEmpty() && now - runWindow.get(0).longValue() > 3600_000L) {']\nPART1_PARTIAL\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T05:15:57Z",
+    "elapsed_ms": 195,
+    "via": "relay",
+    "attempt_id": "2889c442e473",
+    "fence_seen": 26633,
+    "cmd_sha256": "c707c66a4e2cb2f8",
+    "cmd_len": 4443,
+    "cmd_head": "echo aW1wb3J0IG9zLCBzaHV0aWwKUk9PVD0iL2RhdGEvZGF0YS9jb20udGV"
+  }
+}
