@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T04:13:54Z",
+  "schema_version": "2",
+  "cmd_id": "16e16fb8147e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；与 receipts/ 归一化件对照排障",
+  "fields": {
+    "cmd_id": "16e16fb8147e",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "==FIELDS 111\n==SAMPLE [('AntForest', 'ant_forest.expiredEnergy', 'expiredEnergy', '收取过期能量'), ('AntForest', 'ant_forest.collectEnergy', 'collectEnergy', '收集能量'), ('AntForest', 'ant_forest.energyRain', 'energyRain', '能量雨'), ('AntForest', 'ant_forest.collectWateringBubble', 'collectWateringBubble', '收取浇水气泡'), ('AntForest', 'ant_forest.batchRobEnergy', 'batchRobEnergy', '批量收取好友能量'), ('AntForest', 'ant_forest.balanceNetworkDelay', 'balanceNetworkDelay', '均衡网络延迟')]\n==METHODS 732\n==MSAMPLE ['queryCoinTaskPanel', 'completeExerciseTasks', 'sportsCheck_in', 'queryCoinBubbleModule', 'receiveCoinAsset', 'queryMyHomePage', 'join', 'openAndJoinFirst', 'go', 'openTreasureBox']\n==EXACT 27\n==INTER ['acceptgift', 'answerquestion', 'batchhireanimal', 'cleanocean', 'closewhackmole', 'collectenergy', 'collectinsuredgold', 'collectprop', 'combineanimalpiece', 'diarytietie', 'donation', 'exchangeprop', 'feedanimal', 'harvestproduce', 'hireanimal']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T04:13:46Z",
+    "elapsed_ms": 90,
+    "via": "relay",
+    "attempt_id": "16e16fb8147e",
+    "fence_seen": 26342,
+    "cmd_sha256": "7d6339b7571e6432",
+    "cmd_len": 720,
+    "cmd_head": "cd /data/data/com.termux/files/home/Sesame-AG && timeout 60 "
+  }
+}
