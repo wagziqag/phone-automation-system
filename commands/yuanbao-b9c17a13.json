@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd $HOME/kws-model && cp keywords.txt keywords.txt.bak_$(date +%s) && printf \"%s\\n\" \"d òu b āo d òu b āo :1.5 #0.35 @豆包豆包\" \"n ǐ h ǎo d òu b āo :1.2 #0.40 @你好豆包\" > keywords.txt && echo [READBACK]; cat keywords.txt; echo [BAK]; ls -1t keywords.txt.bak_* | head -2; echo [NOTICE]; echo 词表已改但未重启19050服务,生效需人审; echo [END_ALL]",
+  "cmd": "cd $HOME/kws-model && cp keywords.txt keywords.txt.bak_$(date +%s) && printf \"%s\\n\" \"d òu b āo d òu b āo :1.5 #0.35 @豆包豆包\" \"n ǐ h ǎo d òu b āo :1.2 #0.40 @你好豆包\" > keywords.txt && echo [READBACK]; cat keywords.txt; echo [BAK]; ls -1t keywords.txt.bak_* | head -2; echo [NOTICE]; echo 词表已改但未重启19050服务,生效需人审; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T20:12:50Z",
+  "request_id": "b9c17a13-6c92-4c82-be88-80e0b1e04f98"
+}
