@@ -1,0 +1,108 @@
+name: Relay command to Gitee
+
+permissions:
+  contents: write
+  actions: read
+
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: 'Command to deliver to MI9'
+        required: true
+        default: 'echo relay-ok'
+      timeout:
+        description: 'Timeout seconds'
+        required: false
+        default: '30'
+  push:
+    branches: [main]
+    paths:
+      - 'commands/*.json'
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    outputs:
+      id: ${{ steps.append.outputs.id }}
+      command: ${{ steps.append.outputs.command }}
+      schema_version: ${{ steps.append.outputs.schema_version }}
+      caught: ${{ steps.catch.outputs.caught }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probe Gitee reachability (read-only)
+        id: probe
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -sS -m 12 -o /dev/null -w '%{http_code}' \
+            https://gitee.com/api/v5/repos/wagziqag/phone-automation-system || echo 000)
+          echo "gitee_http=$code" >> "$GITHUB_OUTPUT"
+          echo "::notice title=gitee reachability::HTTP $code"
+          echo "runner → gitee.com HTTP $code (401/200=网络通, 000=出境被挡)"
+          PROBE_HTTP="$code" python3 scripts/probe_runner.py
+
+      - name: Append command to Gitee queue
+        id: append
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          INPUT_COMMAND: ${{ inputs.command }}
+          INPUT_TIMEOUT: ${{ inputs.timeout }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_PATH: ${{ github.event.path }}
+        run: python3 scripts/gitee_relay.py
+
+      # 兼容 4.py 原版：投递瞬间同 job 高频抓 Gitee result_queue.json，
+      # 命中即固化到 GitHub receipts/，不受云端只留 10 条被裁剪影响。
+      # 关键：零 job 启动间隙（实测 await-result 晚 34s 起），2s 轮询。
+      - name: Catch MI9 receipt (live, 4.py untouched)
+        id: catch
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          RELAY_ID: ${{ steps.append.outputs.id }}
+          CATCH_WAIT_SECONDS: '260'
+          CATCH_POLL_SECONDS: '2'
+        run: python3 scripts/relay_catcher.py
+
+  await-result:
+    needs: relay
+    # catcher 命中即完成 publish，不再重复等；未命中才由本 job 兜底
+    if: needs.relay.outputs.id != '' && needs.relay.outputs.caught != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wait for MI9 receipt
+        id: await
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          RELAY_ID: ${{ needs.relay.outputs.id }}
+          RESULT_WAIT_SECONDS: '180'
+          RELAY_HMAC_KEY: ${{ secrets.RELAY_HMAC_KEY }}
+        run: python3 scripts/await_result.py
+
+      - name: Publish receipt to GitHub relay
+        id: publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RELAY_ID: ${{ needs.relay.outputs.id }}
+          RESULT_EXIT_CODE: ${{ steps.await.outputs.exit_code }}
+          RESULT_OUTPUT_B64: ${{ steps.await.outputs.output_b64 }}
+          RESULT_STATUS: ${{ steps.await.outputs.status }}
+          RESULT_REASON: ${{ steps.await.outputs.reason }}
+          RESULT_SCHEMA_VERSION: ${{ steps.await.outputs.schema_version }}
+          RESULT_COMMAND: ${{ needs.relay.outputs.command }}
+        run: python3 scripts/publish_receipt.py

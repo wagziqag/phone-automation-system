@@ -4,6 +4,10 @@ permissions:
   contents: write
   actions: read
 
+concurrency:
+  group: relay-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   workflow_dispatch:
     inputs:
@@ -25,6 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       id: ${{ steps.append.outputs.id }}
+      ids: ${{ steps.append.outputs.ids }}
       command: ${{ steps.append.outputs.command }}
       schema_version: ${{ steps.append.outputs.schema_version }}
       caught: ${{ steps.catch.outputs.caught }}
@@ -57,7 +62,7 @@ jobs:
           INPUT_TIMEOUT: ${{ inputs.timeout }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_PATH: ${{ github.event.path }}
-        run: python3 scripts/gitee_relay.py
+        run: python3 scripts/gitee_relay_batch.py
 
       # 兼容 4.py 原版：投递瞬间同 job 高频抓 Gitee result_queue.json，
       # 命中即固化到 GitHub receipts/，不受云端只留 10 条被裁剪影响。
@@ -70,9 +75,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           RELAY_ID: ${{ steps.append.outputs.id }}
+          CATCH_IDS: ${{ steps.append.outputs.ids }}
           CATCH_WAIT_SECONDS: '260'
           CATCH_POLL_SECONDS: '2'
-        run: python3 scripts/relay_catcher.py
+        run: python3 scripts/relay_catcher_batch.py
 
   await-result:
     needs: relay
