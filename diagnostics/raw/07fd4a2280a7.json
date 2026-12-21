@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-21T14:07:38Z",
+  "schema_version": "2",
+  "cmd_id": "07fd4a2280a7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "07fd4a2280a7",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TS]\n2026-12-21 22:07:31\n[PREFS]\nWebViewChromiumPrefs.xml\ncom.iflytek.id.xml\ncom.iflytek.msc.xml\ncom.iflytek.pluswebconfig.xml\ncom.iflytek.vnoteconfig.xml\nifly_push_sdk.xml\niflytek_state_com.iflytek.vflynote.xml\nlxdMoblieAgent_event_com.iflytek.vflynote.xml\nlxdMoblieAgent_sys_config.xml\nlxdMoblieAgent_upload_com.iflytek.vflynote.xml\nmob_sdk_exception_1.xml\nshare_sdk_1.xml\n/data/data/com.iflytek.vflynote/shared_prefs/iflytek_state_com.iflytek.vflynote.xml\n/data/data/com.iflytek.vflynote/shared_prefs/com.iflytek.vnoteconfig.xml\n[RES]\n[SVC]\nACTIVITY MANAGER SERVICES (dumpsys activity services)\n  User 0 active services:\n  * ServiceRecord{fcdf5c7 u0 com.iflytek.vflynote/com.iflytek.business.PlusBusinessService}\n    intent={act=com.iflytek.vflynote.plusbusinessservice pkg=com.iflytek.vflynote}\n    packageName=com.iflytek.vflynote\n    processName=com.iflytek.vflynote\n    baseDir=/data/app/com.iflytek.vflynote-sqXgohPE-cYZD_3wH7zW2A==/base.apk\n    dataDir=/data/user/0/com.iflytek.vflynote\n    app=ProcessRecord{d8135cf 7435:com.iflytek.vflynote/u0a54}\n    createTime=-14m55s322ms startingBgTimeout=--\n    lastActivity=-8m9s633ms restartTime=-14m55s322ms createdFromFg=true\n    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=5\n\n  * ServiceRecord{4aa2763 u0 com.iflytek.vflynote/com.iflytek.pushclient.manager.PushService}\n    intent={cmp=com.iflytek.vflynote/com.iflytek.pushclient.manager.PushService}\n    packageName=com.iflytek.vflynote\n    processName=com.iflytek.vflynote:xpush\n    baseDir=/data/app/com.iflytek.vflynote-sqXgohPE-cYZD_3wH7zW2A==/base.apk\n    dataDir=/data/user/0/com.iflytek.vflynote\n    app=ProcessRecord{6bfd5d2 7487:com.iflytek.vflynote:xpush/u0a54}\n    createTime=-14m55s160ms startingBgTimeout=--\n    lastActivity=-4m51s451ms restartTime=-14m55s70ms createdFromFg=true\n    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=6\n[18917]\n\n[APPOPS]\nSYSTEM_ALERT_WINDOW: ignore; rejectTime=+50m9s764ms ago\n[END_ALL]\n",
+    "stderr": "",
+    "timestamp": "2026-12-21T14:07:32Z",
+    "elapsed_ms": 649,
+    "via": "relay",
+    "attempt_id": "07fd4a2280a7",
+    "fence_seen": 28653,
+    "cmd_sha256": "b38ea28051716575",
+    "cmd_len": 839,
+    "cmd_head": "echo [TS]; date \"+%F %T\"; A=\"adb -s 192.168.43.103:5555\"; ec"
+  }
+}
