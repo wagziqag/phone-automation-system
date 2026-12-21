@@ -25,6 +25,7 @@ def enrich_receipt(rec):
     out["root_cause"] = cause
     out["retryable"] = bool(cat.get("retry"))
     out["retry_action"] = cat.get("action")
+    out["wire_phase"] = R.wire_phase(stderr)
     out["schema_version"] = 2          # 对外恒 2，绝不升版本
     return out
 
@@ -70,6 +71,8 @@ def selftest():
     ck(enrich_receipt({"status": "error", "stderr": "no_such"})["root_cause"] == "unknown")
     ck(enrich_receipt({"status": "error", "stderr": "no_such"})["retryable"] is False)
     ck(mic_gate(4, 82)["anomalies"] == ["volume_too_low"])
+    ck(enrich_receipt({"status": "error", "stderr": "Connection refused"})["wire_phase"] == "pre_wire")
+    ck(enrich_receipt({"status": "error", "stderr": "Connection reset by peer"})["wire_phase"] == "post_wire_unknown_outcome")
     ck(len(status()["components"]) == 4)
     return a + o, b + t
 
