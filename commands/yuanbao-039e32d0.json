@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TIME]; date -u \"+%F %T\"; echo [DNS]; getprop net.dns1; getprop net.dns2; echo [A_API]; for i in 1 2 3; do timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://api.github.com/repos/wagziqag/phone-automation-system </dev/null; c=$?; echo \" #$i rc=$c\"; done; echo [B_RAW]; for i in 1 2; do timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://raw.githubusercontent.com/wagziqag/phone-automation-system/main/README.md </dev/null; c=$?; echo \" #$i rc=$c\"; done; echo [C_GITEE]; timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://gitee.com/api/v5/repos/wagziqag/phone-automation-system </dev/null; c=$?; echo \" rc=$c\"; echo [D_PROXY]; getprop | grep -iE \"proxy|dns\" | head -c 300; echo; echo [END]",
+  "cmd": "echo [TIME]; date -u \"+%F %T\"; echo [DNS]; getprop net.dns1; getprop net.dns2; echo [A_API]; for i in 1 2 3; do timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://api.github.com/repos/wagziqag/phone-automation-system </dev/null; c=$?; echo \" #$i rc=$c\"; done; echo [B_RAW]; for i in 1 2; do timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://raw.githubusercontent.com/wagziqag/phone-automation-system/main/README.md </dev/null; c=$?; echo \" #$i rc=$c\"; done; echo [C_GITEE]; timeout 9 curl -s -m 7 -o /dev/null -w \"%{http_code}/%{time_total}\" https://gitee.com/api/v5/repos/wagziqag/phone-automation-system </dev/null; c=$?; echo \" rc=$c\"; echo [D_PROXY]; getprop | grep -iE \"proxy|dns\" | head -c 300; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T03:46:28Z",
+  "request_id": "039e32d0-6b0e-46b7-85c0-5532ea4c986a"
+}
