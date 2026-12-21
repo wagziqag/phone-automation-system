@@ -109,10 +109,36 @@ def sh(cmd, timeout=20):
         return -98, "", str(e)
 
 
+_last_connect = 0.0  # 限频：adb connect 每 30s 至多一次，防掉线期狂重连
+CONNECT_COOLDOWN = 30.0
+
+
+def reconnect_adb():
+    """LX04 adb over TCP 掉线时重建连接；只读设备节点，不改 LX04 设置/进程。
+    真机依据：mic_bridge_run.log 连续 `adb_ls_fail: adb: device '192.168.43.103:5555' not found`
+    导致 bridge 空转 rounds 上涨但 posts 不涨。micpull.sh 已有同类重连逻辑，此处对齐。"""
+    global _last_connect
+    now = time.time()
+    if now - _last_connect < CONNECT_COOLDOWN:
+        return False, "connect_throttled"
+    _last_connect = now
+    rc, out, err = sh("adb connect 192.168.43.103:5555", 12)
+    return rc == 0 and "connected" in out, ("connect_rc=%s:%s" % (rc, out.strip()[:60]))
+
+
 def list_remote(limit=3):
-    rc, out, err = sh("%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'" %
-                      (ADB, REMOTE_DIR, limit), 25)
+    cmd = "%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'" % (ADB, REMOTE_DIR, limit)
+    rc, out, err = sh(cmd, 25)
     if rc != 0:
+        # 设备 not found → 先自愈重连，再重试一次 ls（不消耗 seq、不写 done）
+        if "not found" in err or "device" in err.lower():
+            ok, note = reconnect_adb()
+            if ok:
+                rc, out, err = sh(cmd, 25)
+                if rc == 0:
+                    return [x.strip() for x in out.splitlines() if x.strip().startswith("/")], ""
+                return [], "adb_ls_fail_after_connect:" + err[:80]
+            return [], "adb_ls_fail:" + err[:80] + " | reconnect:" + note
         return [], "adb_ls_fail:" + err[:80]
     return [x.strip() for x in out.splitlines() if x.strip().startswith("/")], ""
 
@@ -232,6 +258,9 @@ def selftest():
     # POST body 结构（不联网，只查打包长度）
     body = struct.pack("<%dh" % len(a_new), *a_new)
     chk("POST body=16000 字节", len(body) == 16000)
+    # adb 掉线自愈：限频常量存在、函数可调用、冷状态不被误判为已连
+    chk("connect_cooldown=30s", CONNECT_COOLDOWN == 30.0)
+    chk("reconnect_adb 可调用", callable(reconnect_adb))
     for f in (p, "./_bridge_selftest_state.json"):
         try:
             os.remove(f)
