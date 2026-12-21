@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "cd ~; P=$(cat .omni_gw_keep.pid 2>/dev/null); echo [PID] ${P:-none}; if [ -n \"$P\" ] && kill -0 \"$P\" 2>/dev/null; then kill -9 \"$P\" 2>/dev/null && echo \"[KILL] simulated hard-kill, trap suppressed\"; else echo \"[KILL] no live pid\"; fi; sleep 2; echo [PIDFILE_AFTER]; cat .omni_gw_keep.pid 2>/dev/null; echo; echo [RERUN]; timeout 70 bash start-gateways.sh 2>&1 | grep -E \"PRECLEAN|SPAWN|SKIP|OK|FAIL|END\" | head -c 1400; echo; echo [NEW_PID]; cat .omni_gw_keep.pid 2>/dev/null; echo; echo [GWLOG]; tail -5 omni_gateway.log 2>/dev/null | head -c 600; echo; echo [END_ALL]",
+  "cmd": "cd ~; P=$(cat .omni_gw_keep.pid 2>/dev/null); echo [PID] ${P:-none}; if [ -n \"$P\" ] && kill -0 \"$P\" 2>/dev/null; then kill -9 \"$P\" 2>/dev/null && echo \"[KILL] simulated hard-kill, trap suppressed\"; else echo \"[KILL] no live pid\"; fi; sleep 2; echo [PIDFILE_AFTER]; cat .omni_gw_keep.pid 2>/dev/null; echo; echo [RERUN]; timeout 70 bash start-gateways.sh 2>&1 | grep -E \"PRECLEAN|SPAWN|SKIP|OK|FAIL|END\" | head -c 1400; echo; echo [NEW_PID]; cat .omni_gw_keep.pid 2>/dev/null; echo; echo [GWLOG]; tail -5 omni_gateway.log 2>/dev/null | head -c 600; echo; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 95,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T08:47:04Z",
+  "request_id": "b23fb66b-bccc-4e09-abae-3dd769fcf7bd"
+}
