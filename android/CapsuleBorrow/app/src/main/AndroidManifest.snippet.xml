@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 合入 capsule APK 的 Manifest 片段（不新增常驻进程，依附现有 capsule 进程） -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- 权限最小化：不申请 READ_PHONE_STATE / 不采 AndroidID/OAID/IMEI/IMSI（讯飞隐私清单的反面纪律） -->
+  <uses-permission android:name="android.permission.INTERNET" />
+  <!-- Android 11+ 才需要；LX04 是 API 27，无包可见性限制，保留供跨版本复用 -->
+  <queries>
+    <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+  </queries>
+  <application android:usesCleartextTraffic="true">
+    <!-- 不声明任何讯飞 AppID / apiKey / apiSecret；不复制 .so/.jet/speaker.cfg -->
+    <service android:name=".CapsuleLocalServiceEntry" android:exported="false" />
+  </application>
+</manifest>
