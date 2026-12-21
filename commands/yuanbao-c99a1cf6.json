@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [NET]; for u in https://gitcode.com https://www.apkmirror.com https://gitee.com https://api.github.com; do printf \"%s=\" \"$u\"; curl -s -m 6 -o /dev/null -w \"%{http_code}\" \"$u\" </dev/null 2>/dev/null; echo; done; echo [ADB]; adb devices </dev/null 2>/dev/null | head -4; echo [END_ALL]",
+  "cmd": "echo [NET]; for u in https://gitcode.com https://www.apkmirror.com https://gitee.com https://api.github.com; do printf \"%s=\" \"$u\"; curl -s -m 6 -o /dev/null -w \"%{http_code}\" \"$u\" </dev/null 2>/dev/null; echo; done; echo [ADB]; adb devices </dev/null 2>/dev/null | head -4; echo [END_ALL]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T11:59:32Z",
+  "request_id": "c99a1cf6-98da-4444-b027-907126775c10"
+}
