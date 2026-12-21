@@ -41,7 +41,12 @@
   function say(text) {
     var parsed = root.parseIntent(text);
     var res = {text:text, intent:parsed.intent||'UNKNOWN', ops:parsed.ops||[], ok:true, reason:'', changes:null, plan:null, scene:null, presented:false};
-    if (!res.ops.length) { res.ok = false; res.reason = res.intent === 'QUERY' ? 'query_no_side_effect' : 'no_intent'; return res; }
+    if (!res.ops.length) {
+      // 无副作用：查询 / 矛盾撤回 / 否定保持 / 无法理解 —— 一律不改世界，原样带回原因
+      res.ok = parsed.ok !== false; res.world_unchanged = true;
+      res.reason = parsed.reason || (res.intent === 'QUERY' || res.intent.indexOf('QUERY_') === 0 ? 'query_no_side_effect' : 'no_intent');
+      return res;
+    }
     var r = root.WorldCore.propose(res.ops, 'user');
     if (!r.ok) { res.ok = false; res.reason = r.reason + (r.path ? ':' + r.path : '') + (typeof r.at === 'number' ? '@' + r.at : ''); return res; }
     var snap = root.WorldCore.getState();
