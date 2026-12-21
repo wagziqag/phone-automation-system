@@ -57,11 +57,10 @@
     if (S && typeof S.setIntent === 'function') {
       try { S.setIntent({yaw:res.plan.gaze.x, pitch:res.plan.gaze.y, mood:res.plan.mood, posture:res.plan.posture, bubble:res.plan.bubble, scene:res.scene}); res.presented = true; } catch (e) {}
     }
+    if (!(res.changes && res.changes.length)) { res.world_unchanged = true; }
     return res;
   }
 
-var __say=root.WorldBridge.say;
-root.WorldBridge.say=function(t){var r=__say(t)||{};if(!(r.changes&&r.changes.length)){r.ok=r.ok===true?true:false;r.world_unchanged=true;}return r;};
   root.WorldBridge = {say:say, react:react, sceneOf:sceneOf};
   if (typeof module !== 'undefined' && module.exports) {
     require('./parse_intent.js'); require('./world_core.js');
