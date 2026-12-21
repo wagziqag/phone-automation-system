@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=192.168.43.103:5555; echo \"[A]WINTYPE\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mBaseLayer|mViewVisibility|mHasSurface|TYPE_|mAppOverlaySurfaces|mAlertWindowSurfaces|mCurrentFocus|mFocusedApp\\\" | head -c 3300\" </dev/null 2>&1 | head -c 3400; echo \"[B]APPOPS\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys appops </dev/null | grep -Ei \\\"SYSTEM_ALERT_WINDOW|TOAST_WINDOW|gkid|capsule|fennec|termux\\\" | head -c 1200\" </dev/null 2>&1 | head -c 1300; echo \"[C]END\"",
+  "cmd": "D=192.168.43.103:5555; echo \"[A]WINTYPE\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys window </dev/null | grep -Ei \\\"Window #|mAttrs|mBaseLayer|mViewVisibility|mHasSurface|TYPE_|mAppOverlaySurfaces|mAlertWindowSurfaces|mCurrentFocus|mFocusedApp\\\" | head -c 3300\" </dev/null 2>&1 | head -c 3400; echo \"[B]APPOPS\"; timeout 20 adb -s $D shell \"timeout 12 dumpsys appops </dev/null | grep -Ei \\\"SYSTEM_ALERT_WINDOW|TOAST_WINDOW|gkid|capsule|fennec|termux\\\" | head -c 1200\" </dev/null 2>&1 | head -c 1300; echo \"[C]END\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-21T01:58:39Z",
+  "request_id": "4b75f4d0-c6f1-4c6e-b0ac-68e076775d88"
+}
