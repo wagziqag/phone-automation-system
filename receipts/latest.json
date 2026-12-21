@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "b6c24e1f4a62",
-  "status": "error",
+  "id": "feb82e9da31b",
+  "status": "ok",
   "reason": "",
-  "exit_code": "2",
-  "output": "",
-  "output_b64": "",
-  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys,json,base64;open(\"/tmp/ig.sh\",\"wb\").write(base64.b64decode(json.load(sys.stdin)[\"content\"]))\n                           ~~~~^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/ig.sh'\nsh: 0: cannot open /tmp/ig.sh: No such file\n",
-  "received_at": "2026-12-21T03:08:31Z",
+  "exit_code": "0",
+  "output": "[0]MAGISK\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\nls: /data/adb/ksu: No such file or directory\n/data/adb/magisk\n/data/adb/modules\n/system/bin/md5sum\n[1]MI9_GH\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,base64;open('/tmp/lx04_gate.zip','wb').write(base64.b64decodZIP_BYTES=\n[2]PUSH\nadb: error: cannot stat '/tmp/lx04_gate.zip': No such file or directory\n[3]UNZIP\nUNZIP_RC=0\nchmod: gate_ctl.sh: No such file or directory\nchmod: service.d/overlay_gate.sh: No such file or directory\nchmod: uninstall.sh: No such file or directory\nchmod: post-fs-data.sh: No such file or directory\nlogs\nstate\n[4]SELFTEST\nsh: /data/adb/modules/lx04_overlay_gate/gate_ctl.sh: No such file or directory\n[5]STATUS\nsh: /data/adb/modules/lx04_overlay_gate/gate_ctl.sh: No such file or directory\n[6]END\n",
+  "output_b64": "WzBdTUFHSVNLCnVpZD0wKHJvb3QpIGdpZD0wKHJvb3QpIGdyb3Vwcz0wKHJvb3QpLDEwMDQoaW5wdXQpLDEwMDcobG9nKSwxMDExKGFkYiksMTAxNShzZGNhcmRfcncpLDEwMjgoc2RjYXJkX3IpLDMwMDEobmV0X2J0X2FkbWluKSwzMDAyKG5ldF9idCksMzAwMyhpbmV0KSwzMDA2KG5ldF9id19zdGF0cyksMzAwOShyZWFkcHJvYyksMzAxMSh1aGlkKSBjb250ZXh0PXU6cjpzdTpzMApsczogL2RhdGEvYWRiL2tzdTogTm8gc3VjaCBmaWxlIG9yIGRpcmVjdG9yeQovZGF0YS9hZGIvbWFnaXNrCi9kYXRhL2FkYi9tb2R1bGVzCi9zeXN0ZW0vYmluL21kNXN1bQpbMV1NSTlfR0gKVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAxLCBpbiA8bW9kdWxlPgogICAgaW1wb3J0IGpzb24sYmFzZTY0O29wZW4oJy90bXAvbHgwNF9nYXRlLnppcCcsJ3diJykud3JpdGUoYmFzZTY0LmI2NGRlY29kWklQX0JZVEVTPQpbMl1QVVNICmFkYjogZXJyb3I6IGNhbm5vdCBzdGF0ICcvdG1wL2x4MDRfZ2F0ZS56aXAnOiBObyBzdWNoIGZpbGUgb3IgZGlyZWN0b3J5ClszXVVOWklQClVOWklQX1JDPTAKY2htb2Q6IGdhdGVfY3RsLnNoOiBObyBzdWNoIGZpbGUgb3IgZGlyZWN0b3J5CmNobW9kOiBzZXJ2aWNlLmQvb3ZlcmxheV9nYXRlLnNoOiBObyBzdWNoIGZpbGUgb3IgZGlyZWN0b3J5CmNobW9kOiB1bmluc3RhbGwuc2g6IE5vIHN1Y2ggZmlsZSBvciBkaXJlY3RvcnkKY2htb2Q6IHBvc3QtZnMtZGF0YS5zaDogTm8gc3VjaCBmaWxlIG9yIGRpcmVjdG9yeQpsb2dzCnN0YXRlCls0XVNFTEZURVNUCnNoOiAvZGF0YS9hZGIvbW9kdWxlcy9seDA0X292ZXJsYXlfZ2F0ZS9nYXRlX2N0bC5zaDogTm8gc3VjaCBmaWxlIG9yIGRpcmVjdG9yeQpbNV1TVEFUVVMKc2g6IC9kYXRhL2FkYi9tb2R1bGVzL2x4MDRfb3ZlcmxheV9nYXRlL2dhdGVfY3RsLnNoOiBObyBzdWNoIGZpbGUgb3IgZGlyZWN0b3J5Cls2XUVORAo=",
+  "stderr": "ig.sh: 10: cannot open /tmp/lx04_gate.zip: No such file\n",
+  "received_at": "2026-12-21T03:10:21Z",
   "source": "gitee:result_queue.json (caught live) → github:receipts"
 }
