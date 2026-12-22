@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [CD-BRIDGE-NAME] $(date -u +%FT%TZ) ===\"; S=$HOME/capsule/src/com/lx04/capsule; ADB=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data/com.lx04.capsule/files; echo \"--- D1 JS bridge block ---\"; timeout 8 sed -n '48,98p' $S/DesktopActivity.java | head -c 1500; echo; echo D_END; echo \"--- D2 reload method ---\"; L=$(grep -n 'static String reload' $S/CtlServer.java | head -1 | cut -d: -f1); echo \"LINE=$L\"; [ -n \"$L\" ] && timeout 6 sed -n \"${L},$((L+12))p\" $S/CtlServer.java | head -c 600; echo; echo R_END; echo \"--- D3 activities ---\"; timeout 10 $ADB shell \"dumpsys activity activities 2>/dev/null | grep -i -E 'com.lx04.capsule' | head -8; echo A_END\" </dev/null; echo \"--- D4 page scripts short ---\"; timeout 8 $ADB shell \"grep -c '<script' $F/desktop_v3.html; grep -n 'outbox.js' $F/desktop_v3.html | head -3; echo P_END\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:2600])\"; echo; echo END",
+  "cmd": "{ echo \"=== [CD-BRIDGE-NAME] $(date -u +%FT%TZ) ===\"; S=$HOME/capsule/src/com/lx04/capsule; ADB=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data/com.lx04.capsule/files; echo \"--- D1 JS bridge block ---\"; timeout 8 sed -n '48,98p' $S/DesktopActivity.java | head -c 1500; echo; echo D_END; echo \"--- D2 reload method ---\"; L=$(grep -n 'static String reload' $S/CtlServer.java | head -1 | cut -d: -f1); echo \"LINE=$L\"; [ -n \"$L\" ] && timeout 6 sed -n \"${L},$((L+12))p\" $S/CtlServer.java | head -c 600; echo; echo R_END; echo \"--- D3 activities ---\"; timeout 10 $ADB shell \"dumpsys activity activities 2>/dev/null | grep -i -E 'com.lx04.capsule' | head -8; echo A_END\" </dev/null; echo \"--- D4 page scripts short ---\"; timeout 8 $ADB shell \"grep -c '<script' $F/desktop_v3.html; grep -n 'outbox.js' $F/desktop_v3.html | head -3; echo P_END\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:2600])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:28:45Z",
+  "request_id": "04ab94ee-70a8-42b8-96c2-fe93397ba18a"
+}
