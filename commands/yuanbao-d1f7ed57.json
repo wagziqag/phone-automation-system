@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DM_TAIL]; timeout 8 tail -c 3500 $HOME/direct_model.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [NOW_HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1600; echo; echo [DSH_NOW]; printf \"18900=\"; timeout 4 curl -s -m3 -o /dev/null -w %{http_code} http://127.0.0.1:18900/v1/models </dev/null; echo; echo [LIVE_REQ]; timeout 35 curl -s -m32 -o $HOME/dm_live.json -w \"HTTP=%{http_code}\\n\" -X POST http://127.0.0.1:18901/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"检查 192.168.43.103 状态，回复 OK\\\"}],\\\"max_tokens\\\":30}\" </dev/null; timeout 4 head -c 400 $HOME/dm_live.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cmd": "echo [DM_TAIL]; timeout 8 tail -c 3500 $HOME/direct_model.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [NOW_HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1600; echo; echo [DSH_NOW]; printf \"18900=\"; timeout 4 curl -s -m3 -o /dev/null -w %{http_code} http://127.0.0.1:18900/v1/models </dev/null; echo; echo [LIVE_REQ]; timeout 35 curl -s -m32 -o $HOME/dm_live.json -w \"HTTP=%{http_code}\\n\" -X POST http://127.0.0.1:18901/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"检查 192.168.43.103 状态，回复 OK\\\"}],\\\"max_tokens\\\":30}\" </dev/null; timeout 4 head -c 400 $HOME/dm_live.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T03:57:27Z",
+  "request_id": "d1f7ed57-2dcf-4d96-b41c-d4f6d5b286fc"
+}
