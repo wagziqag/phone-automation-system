@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T05:23:58Z",
+  "schema_version": "2",
+  "cmd_id": "435abf321b5f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "435abf321b5f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[AD_STEADY]\n2026-12-22T05:23:47Z\n[TAIL]\n[G] HEALTH={\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-ovh\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}], \"sensitive_polic\n[G] POLICY=2\n[G] ROLLBACK=cp /data/data/com.termux/files/home/start-gateways.sh.bak_dsh_1797916555 /data/data/com.termux/files/home/start-gateways.sh ; kill <keep pid>\n[9] DONE 2026-12-22T05:16:54Z boot_layer=UNTOUCHED\n\n[POLICY]\n2\n[STATUS_N]\n9\n[PS]\nu0_a264  29586     1  0  2022 ?        00:00:00 sh /data/data/com.termux/files/home/dsh_direct_keep.sh\nu0_a264  30392 29586  0  2022 ?        00:00:03 node packages/standalone/cli.mjs\n[PORTS]\n18900=200\n18901=200\n[MODEL]\n[HTTP]200\n{\"id\":\"chatcmpl-c2ab839e845e0dd6\",\"object\":\"chat.completion\",\"created\":1797917027,\"model\":\"big-pickle\",\"choices\":[{\"index\":0,\"message\":{\"rol\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T05:23:53Z",
+    "elapsed_ms": 6195,
+    "cmd_sha256": "b5452dce32b1e5bf",
+    "cmd_len": 962,
+    "cmd_head": "echo [AD_STEADY]; date -u +%FT%TZ; echo [TAIL]; timeout 6 ta"
+  }
+}
