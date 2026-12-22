@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:57:58Z",
+  "schema_version": "2",
+  "cmd_id": "f9dad6ed50f2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f9dad6ed50f2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AI-GRM] 2026-12-22T01:57:12Z ===\n/data/data/com.termux/files/home/_vosk_fixgrm.py:49: SyntaxWarning: \"\\|\" is an invalid escape sequence. Such sequences will not work in the future. Did you mean \"\\\\|\"? A raw string is also an option.\n  r = sh(ADB + ['shell','logcat -d | grep -i \"VOSK\\|SetGrm\\|DEBUG\" | tail -14'], 20)\n=== [AI-GRM] ===\n[PATCH] setGrammar -> stop/start rebuild (avoids SetGrm native crash)\n[B] [3] javac\n[B] classes: 205\n[B] [4] d8 (tools 35)\n[B] [5] package\n[B] packed 7564195\n[B] [6] align + sign\n[B] KEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n[B] DONE\n[INSTALL] Performing Streamed Install | Success\n[AFTER_START]\n  12-22 09:57:35.523  1429  1429 I VoskAPI : ReadDataFiles():model.cc:321) Loading winfo /sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22/grap\n  12-22 09:57:36.108  1429  1429 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"豆包豆包\", \"小豆包\", \"[unk]\"]\n  12-22 09:57:36.108  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '豆包豆包'\n  12-22 09:57:36.108  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '小豆包'\n  12-22 09:57:36.109  1429  1429 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n  12-22 09:57:36.109  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 2 states and 2 arcs.\n  12-22 09:57:36.109  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 2 states and 2 arcs.\n  12-22 09:57:36.139  1429  1429 I VOSK    : start=ok\n[BCAST] Broadcasting: Intent { act=com.lx04.capsule.VOSK_GRAMMAR flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver (has extras) } | Broadcast completed: result=0\n[AFTER_GRAMMAR]\n[VERDICT] NO_LOG\n[PROC] u0_a56        1429 12116 1547696 225468 SyS_epoll_wait a9717268 S com.lx04.capsule\n[END_AI]\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:57:53Z",
+    "elapsed_ms": 40840,
+    "cmd_sha256": "7262fd10a3046247",
+    "cmd_len": 4205,
+    "cmd_head": "{ echo \"=== [AI-GRM] $(date -u +%FT%TZ) ===\"; echo 'aW1wb3J0"
+  }
+}
