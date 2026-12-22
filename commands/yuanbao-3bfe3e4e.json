@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [B8]; timeout 8 cat $HOME/capsule/build8.sh 2>/dev/null | A | head -c 2350; echo; echo [OC]; timeout 12 grep -nE \"onCreate|setContentView|LinearLayout root|void render|refreshBgText|^    }\" $D/MenuEditActivity.java 2>/dev/null | A | head -30; echo [END]",
+  "cmd": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [B8]; timeout 8 cat $HOME/capsule/build8.sh 2>/dev/null | A | head -c 2350; echo; echo [OC]; timeout 12 grep -nE \"onCreate|setContentView|LinearLayout root|void render|refreshBgText|^    }\" $D/MenuEditActivity.java 2>/dev/null | A | head -30; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:07:51Z",
+  "request_id": "3bfe3e4e-e4be-452d-a9ee-706f970a0965"
+}
