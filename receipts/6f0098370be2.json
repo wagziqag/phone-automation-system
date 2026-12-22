@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "6f0098370be2",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[CHAIN]\n2026-12-22T00:45:06Z\n[BRIDGE]\nu0_a264  30701     1  3  2022 ?        00:02:24 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3\n{\"round\": 1397, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1398, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1399, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1400, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1401, \"posted\": 3, \"why\": \"\"}\n[KWS1]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 1728, \"hits\": 0, \"last_rms\": 45.2, \"vad_rms\": 600}\n[KWS2]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 1737, \"hits\": 0, \"last_rms\": 45.6, \"vad_rms\": 600}\n[KEYWORD_MTIME]\n2026-12-22 08:07:09.545964668 +0800\n[KWS_PID]\nu0_a264  20749     1  3  2022 ?        00:01:17 python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\n[END]\n",
+  "output_b64": "W0NIQUlOXQoyMDI2LTEyLTIyVDAwOjQ1OjA2WgpbQlJJREdFXQp1MF9hMjY0ICAzMDcwMSAgICAgMSAgMyAgMjAyMiA/ICAgICAgICAwMDowMjoyNCBweXRob24zIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL21pY191cHN0cmVhbV9icmlkZ2UucHkgLS1sb29wIC0taW50ZXJ2YWwgMiAtLW1heC1yb3VuZHMgMTAwMDAwIC0tZ2FpbiAxNiAtLXRociAzMCAtLWZsb29yIDMgLS1saW1pdCAzCnsicm91bmQiOiAxMzk3LCAicG9zdGVkIjogMywgIndoeSI6ICIifQp7InJvdW5kIjogMTM5OCwgInBvc3RlZCI6IDMsICJ3aHkiOiAiIn0KeyJyb3VuZCI6IDEzOTksICJwb3N0ZWQiOiAzLCAid2h5IjogIiJ9Cnsicm91bmQiOiAxNDAwLCAicG9zdGVkIjogMywgIndoeSI6ICIifQp7InJvdW5kIjogMTQwMSwgInBvc3RlZCI6IDMsICJ3aHkiOiAiIn0KW0tXUzFdCnsib2siOiB0cnVlLCAic3ZjIjogImx4MDQta3dzIiwgIm1vZGUiOiAia3dzIiwgImNodW5rcyI6IDE3MjgsICJoaXRzIjogMCwgImxhc3Rfcm1zIjogNDUuMiwgInZhZF9ybXMiOiA2MDB9CltLV1MyXQp7Im9rIjogdHJ1ZSwgInN2YyI6ICJseDA0LWt3cyIsICJtb2RlIjogImt3cyIsICJjaHVua3MiOiAxNzM3LCAiaGl0cyI6IDAsICJsYXN0X3JtcyI6IDQ1LjYsICJ2YWRfcm1zIjogNjAwfQpbS0VZV09SRF9NVElNRV0KMjAyNi0xMi0yMiAwODowNzowOS41NDU5NjQ2NjggKzA4MDAKW0tXU19QSURdCnUwX2EyNjQgIDIwNzQ5ICAgICAxICAzICAyMDIyID8gICAgICAgIDAwOjAxOjE3IHB5dGhvbjMgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUva3dzX3NlcnZlci5weSAtLXBvcnQgMTkwNTAgLS1seDA0IDE5Mi4xNjguNDMuMTAzOjE4OTE3CltFTkRdCg==",
+  "stderr": "",
+  "received_at": "2026-12-22T00:45:15Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
