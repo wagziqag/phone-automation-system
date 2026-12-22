@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [SRC2]; date -u +%FT%TZ; echo [FILES]; timeout 12 find $HOME/capsule/src -type f -name \"*.java\" 2>/dev/null | sed \"s|$HOME/capsule/src/||\" | head -70; echo [MENUSTORE]; F=$(timeout 6 find $HOME/capsule/src -name MenuStore.java 2>/dev/null | head -1); echo \"F=$F\"; timeout 10 cat \"$F\" 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3400; echo [END]",
+  "cmd": "echo [SRC2]; date -u +%FT%TZ; echo [FILES]; timeout 12 find $HOME/capsule/src -type f -name \"*.java\" 2>/dev/null | sed \"s|$HOME/capsule/src/||\" | head -70; echo [MENUSTORE]; F=$(timeout 6 find $HOME/capsule/src -name MenuStore.java 2>/dev/null | head -1); echo \"F=$F\"; timeout 10 cat \"$F\" 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3400; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T06:56:36Z",
+  "request_id": "578b2fc3-6dc1-4e5f-9269-8cadb9fefd33"
+}
