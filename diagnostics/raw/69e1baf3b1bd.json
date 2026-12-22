@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:07:29Z",
+  "schema_version": "2",
+  "cmd_id": "69e1baf3b1bd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "69e1baf3b1bd",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [P-APPLY] 2026-12-22T00:07:09Z ===\n[SPELL] [True, True]\n[WRITE] kws-model/keywords.txt (main chain)\n[WRITE] keywords_raw.txt\n[KWS_PID] 18968\n[RESTART_RC] 0\n[LOG_LOADED] False [LOG_FAIL] False\n=== [P-VERIFY] ===\n[CHK] kws-model/keywords.txt lines=2 main=1 alt=1 bad=0 b64=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gOjEuNSAjMC4zNSBA6LGG5YyF6LGG5YyFCnggaceObyBkIMOydSBiIMSBbyA6MS4yICMwLjQwIEDlsI/osYbljIUK\n[CHK] asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords.txt lines=2 main=1 alt=1 bad=0 b64=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\n[CHK] asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt lines=2 main=1 alt=1 bad=0 b64=6LGG5YyF6LGG5YyFCuWwj+ixhuWMhQo=\n[CHK] lx04voice/keywords.txt lines=2 main=1 alt=1 bad=0 b64=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\n[HTTP] 19050=200\n[HTTP] 18901=200\n[HTTP] 18914=200\n[END]\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:07:22Z",
+    "elapsed_ms": 12968,
+    "via": "relay",
+    "attempt_id": "69e1baf3b1bd",
+    "fence_seen": 31091,
+    "cmd_sha256": "32a5d3549e5e3e6b",
+    "cmd_len": 4616,
+    "cmd_head": "{ echo \"=== [P-APPLY] $(date -u +%FT%TZ) ===\"; echo 'aW1wb3J"
+  }
+}
