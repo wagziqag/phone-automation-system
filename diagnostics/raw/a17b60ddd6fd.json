@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:33:20Z",
+  "schema_version": "2",
+  "cmd_id": "a17b60ddd6fd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a17b60ddd6fd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BE-VOICESVC] 2026-12-22T03:33:01Z ===\n--- BE0 before ---\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254088.pcm\nB_END\n--- BE1 start VoiceService ---\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\nS_END\n--- BE2 wait ---\n--- BE3 after ---\n  * ServiceRecord{988b417 u0 com.lx04.capsule/.VoiceService}\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 11:33 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254114.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 11:33 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254112.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 11:33 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254113.pcm\nTue Dec 22 11:33:13 CST 2026\nA_END\n--- BE4 tinycap ---\nCaptured 0 frames\nC_END\n/sdcard/_be.wav: 1 file pulled, 0 skipped. 0.0 MB/s (44 bytes in 0.008s)\n[MIC] frames=0 rms=0.0 peak=0\n--- BE5 logcat ---\n12-22 11:30:08.393 12209 12507 I WindowManager: Failed to capture screenshot of Token{b846f32 ActivityRecord{ec6b3d u0 com.android.htmlviewer/.HTMLViewerActivity t6079 f}} appWin=Window{c4c7e8e u0 com.android.htmlviewer/com.android.htmlviewer.HTMLViewerActivity} drawState=4\n12-22 11:31:12.337 12209 12353 I WindowManager: Failed to capture screenshot of Token{17d5120 ActivityRecord{c810823 u0 com.android.htmlviewer/.HTMLViewerActivity t6080}} appWin=Window{8212d6 u0 com.android.htmlviewer/com.android.htmlviewer.HTMLViewerActivity} drawState=4\n12-22 11:32:12.560 12209 19953 I WindowManager: Failed to capture screenshot of Token{59f96e6 ActivityRecord{4295141 u0 com.lx04.capsule/.DesktopActivity t6081 f}} appWin=Window{3a85ad2 u0 com.lx04.capsule/com.lx04.capsule.DesktopActivity} drawState=4\n12-22 11:32:57.318 12209 13357 I WindowManager: Failed to capture screenshot of Token{50e298c ActivityRecord{95d8ebf u0 com.lx04.capsule/.DesktopActivity t6082 f}} appWin=Window{6818b33 u0 com.lx04.capsule/com.lx04.capsule.DesktopActivity} drawState=4\n12-22 11:33:01.272 31864 31948 W AudioRecord: dead IAudioRecord, creating a new one from start()\n12-22 11:33:01.298 12122 31954 E AudioALSACaptureDataClientMi: mCaptureDataProvider=0xb1a27f00\n12-22 11:33:01.302 12122 31955 E AudioALSACaptureDataProviderNormal: [readThread] failed, errno: 1\n12-22 11:33:01.304 12122 31956 E AudioALSACaptureDataProviderEchoRef: [readThread] failed, errno: 1\nL_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:33:14Z",
+    "elapsed_ms": 13278,
+    "cmd_sha256": "ccd84e6cbc08d48c",
+    "cmd_len": 1631,
+    "cmd_head": "{ echo \"=== [BE-VOICESVC] $(date -u +%FT%TZ) ===\"; ADB=\"adb "
+  }
+}
