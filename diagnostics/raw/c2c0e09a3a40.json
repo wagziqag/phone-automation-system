@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:34:45Z",
+  "schema_version": "2",
+  "cmd_id": "c2c0e09a3a40",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c2c0e09a3a40",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AT-CHECK] 2026-12-22T02:34:26Z ===\n[PS]\nu0_a56       24881 12116 1183300  91712 SyS_epoll_wait a9717268 S com.lx04.capsule\nP_END\n[LOG_ALL]\nL_END\n[AUDIO]\n9\n  session:153 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:17 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:169 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:21 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\nA_END\n[PCM]\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\nTue Dec 22 10:34:27 CST 2026\nM_END\n[PROBE]\nBroadcast completed: result=0\n12-22 10:34:32.787 24881 24881 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"豆\", \"包\", \"小\", \"打开\", \"关闭\", \"下雨\", \"天黑\", \"[unk]\"]\n12-22 10:34:32.787 24881 24881 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n12-22 10:34:32.791 24881 24881 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 9 states and 16 arcs.\n12-22 10:34:32.791 24881 24881 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 9 states and 16 arcs.\n12-22 10:34:32.834 24881 24881 I VOSK    : start=ok auto_stop_ms=8000\n12-22 10:34:32.834 24881 24881 I VOSK    : start=ok\nPR_END\n[PS2]\nu0_a56       24881 12116 1490728 180616 SyS_epoll_wait a9717268 S com.lx04.capsule\nP2_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:34:38Z",
+    "elapsed_ms": 11768,
+    "cmd_sha256": "8ad00755ca837dab",
+    "cmd_len": 1180,
+    "cmd_head": "{ echo \"=== [AT-CHECK] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s "
+  }
+}
