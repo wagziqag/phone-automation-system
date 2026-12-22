@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [CHAIN]; date -u +%FT%TZ; echo [BRIDGE]; timeout 6 ps -ef | grep mic_upstream_bridge | grep -v grep | head -2; timeout 6 tail -5 $HOME/mic_bridge_run.log 2>/dev/null; echo [KWS1]; timeout 4 curl -s -m2 http://127.0.0.1:19050/health </dev/null | head -c 220; echo; sleep 8; echo [KWS2]; timeout 4 curl -s -m2 http://127.0.0.1:19050/health </dev/null | head -c 220; echo; echo [KEYWORD_MTIME]; timeout 6 stat -c \"%y\" $HOME/kws-model/keywords.txt 2>/dev/null; echo [KWS_PID]; timeout 6 ps -ef | grep kws_server | grep -v grep | head -2; echo [END]",
+  "cmd": "echo [CHAIN]; date -u +%FT%TZ; echo [BRIDGE]; timeout 6 ps -ef | grep mic_upstream_bridge | grep -v grep | head -2; timeout 6 tail -5 $HOME/mic_bridge_run.log 2>/dev/null; echo [KWS1]; timeout 4 curl -s -m2 http://127.0.0.1:19050/health </dev/null | head -c 220; echo; sleep 8; echo [KWS2]; timeout 4 curl -s -m2 http://127.0.0.1:19050/health </dev/null | head -c 220; echo; echo [KEYWORD_MTIME]; timeout 6 stat -c \"%y\" $HOME/kws-model/keywords.txt 2>/dev/null; echo [KWS_PID]; timeout 6 ps -ef | grep kws_server | grep -v grep | head -2; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T00:44:32Z",
+  "request_id": "7c39b77a-9db1-46b3-a6d9-5974ad6635ac"
+}
