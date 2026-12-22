@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [CAP_MENU]; date -u +%FT%TZ; echo [ROOT]; ls -l $HOME/CapsuleMenu.java $HOME/CapsuleView.java 2>/dev/null | head -6; echo [GREP_MENU]; timeout 20 grep -rIln \"menu item\\|MenuItem\\|addMenu\\|editMenu\" $HOME/CapsuleMenu.java $HOME/CapsuleView.java $HOME/capsule --include=\"*.java\" --include=\"*.kt\" --include=\"*.js\" 2>/dev/null | head -25; echo [SWITCH]; timeout 20 grep -rIln \"Switch\\|CheckBox\\|SharedPreferences\\|getSharedPref\" $HOME/capsule --include=\"*.java\" --include=\"*.kt\" 2>/dev/null | head -20; echo [BUILD]; ls -l $HOME/capsule/build*.sh $HOME/capsule/build_ 2>/dev/null | head -12; echo [APK]; timeout 12 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule\" </dev/null 2>&1 | grep -iE \"versionName|versionCode|codePath\" | head -5; echo [END]",
+  "cmd": "echo [CAP_MENU]; date -u +%FT%TZ; echo [ROOT]; ls -l $HOME/CapsuleMenu.java $HOME/CapsuleView.java 2>/dev/null | head -6; echo [GREP_MENU]; timeout 20 grep -rIln \"menu item\\|MenuItem\\|addMenu\\|editMenu\" $HOME/CapsuleMenu.java $HOME/CapsuleView.java $HOME/capsule --include=\"*.java\" --include=\"*.kt\" --include=\"*.js\" 2>/dev/null | head -25; echo [SWITCH]; timeout 20 grep -rIln \"Switch\\|CheckBox\\|SharedPreferences\\|getSharedPref\" $HOME/capsule --include=\"*.java\" --include=\"*.kt\" 2>/dev/null | head -20; echo [BUILD]; ls -l $HOME/capsule/build*.sh $HOME/capsule/build_ 2>/dev/null | head -12; echo [APK]; timeout 12 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule\" </dev/null 2>&1 | grep -iE \"versionName|versionCode|codePath\" | head -5; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:40:27Z",
+  "request_id": "dd6e7ca9-42ab-43a2-b8b3-0bacd67f17f4"
+}
