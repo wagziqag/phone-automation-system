@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [CAP_SRC]; date -u +%FT%TZ; echo [MENU_FILE]; timeout 10 cat $HOME/CapsuleMenu.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3600; echo; echo [CAP_TREE]; timeout 10 ls -1 $HOME/capsule 2>/dev/null | head -70; echo [SRC_FILES]; timeout 12 find $HOME/capsule -type f \\( -name \"*.java\" -o -name \"*.kt\" -o -name \"build*.sh\" -o -name \"*.gradle\" \\) 2>/dev/null | head -70; echo [END]",
+  "cmd": "echo [CAP_SRC]; date -u +%FT%TZ; echo [MENU_FILE]; timeout 10 cat $HOME/CapsuleMenu.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3600; echo; echo [CAP_TREE]; timeout 10 ls -1 $HOME/capsule 2>/dev/null | head -70; echo [SRC_FILES]; timeout 12 find $HOME/capsule -type f \\( -name \"*.java\" -o -name \"*.kt\" -o -name \"build*.sh\" -o -name \"*.gradle\" \\) 2>/dev/null | head -70; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T06:46:15Z",
+  "request_id": "217e6eef-46fa-4098-b446-1d5cc9a8b4b4"
+}
