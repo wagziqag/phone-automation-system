@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:05:28Z",
+  "schema_version": "2",
+  "cmd_id": "94a01fb4ac5e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "94a01fb4ac5e",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [O-TOKENS] 2026-12-22T00:05:21Z ===\nTOKENS_TOTAL 227\n28 '\\u0101n' 28\n29 'b' 29\n30 '\\u0101' 30\n44 'u\\u01cen' 44\n46 '\\u0101ng' 46\n47 '\\u01cen' 47\n48 'x' 48\n49 'i\\u0101n' 49\n52 '\\xf2ng' 52\n53 'd' 53\n60 '\\u01ce' 60\n68 '\\xf2u' 68\n73 '\\u0101o' 73\n80 'i\\u01cen' 80\n85 'u\\u0101' 85\n87 '\\u01ceo' 87\n92 '\\u0101i' 92\n95 '\\u01ceng' 95\n100 '\\xf2' 100\n107 'u\\xf2' 107\n110 'u\\u0101n' 110\n112 'i\\u0101o' 112\n115 'i\\u01ceo' 115\n128 'i\\u0101' 128\n134 'i\\u0101ng' 134\n144 'i\\u01ceng' 144\n147 '\\u01cei' 147\n159 'u\\u0101ng' 159\n164 'i\\u01ce' 164\n177 'u\\u0101i' 177\n185 'u\\u01ceng' 185\n186 'u\\u01ce' 186\n188 'u\\u01cei' 188\n--- old bak keywords ---\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQpkIMOydSBiIMSBbyBkIMOydSBiIMSBbyBA6LGG5YyF6LGG5YyFCm4gx5AgaCDHjm8gZCDDsnUgYiDEgW8gQOS9oOWlveixhuWMhQo=\n--- kws_server keyword parse ---\n        kws = sherpa_onnx.KeywordSpotter(\n            tokens=os.path.join(model_dir, \"tokens.txt\"),\n            encoder=os.path.join(model_dir, \"encoder.onnx\"),\n            decoder=os.path.join(model_dir, \"decoder.onnx\"),\n            joiner=os.path.join(model_dir, \"joiner.onnx\"),\n            keywords_file=os.path.join(model_dir, \"keywords.txt\"),\n            num_threads=1,\n            keywords_score=1.0,\n            keywords_threshold=0.25,\n            provider=\"cpu\",\n        )\n        print(\"[kws] sherpa-onnx KeywordSpotter 已加载\")\n        return kws\n    except Exception as e:\n        print(\"[kws] 加载失败:\", e)\n        return None\n\n\n# ---------------- 触发回调 ----------------\n\ndef fire(lx04, state, note=\"\"):\n    url = \"http://%s/dev?kind=wake&state=%s\" % (lx04, state)\n    if note:\n        url += \"&note=\" + note\n    try:\n        with urllib.request.urlopen(url, timeout=3) as r:\n\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:05:21Z",
+    "elapsed_ms": 178,
+    "via": "relay",
+    "attempt_id": "94a01fb4ac5e",
+    "fence_seen": 31083,
+    "cmd_sha256": "93ffcefb2066c921",
+    "cmd_len": 950,
+    "cmd_head": "{ echo \"=== [O-TOKENS] $(date -u +%FT%TZ) ===\"; timeout 12 p"
+  }
+}
