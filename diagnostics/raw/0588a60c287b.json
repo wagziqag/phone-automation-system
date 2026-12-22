@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:32:41Z",
+  "schema_version": "2",
+  "cmd_id": "0588a60c287b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0588a60c287b",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[SEGTRUTH_LOG]\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:32:36Z",
+    "elapsed_ms": 36,
+    "via": "relay",
+    "attempt_id": "0588a60c287b",
+    "fence_seen": 31239,
+    "cmd_sha256": "dd5b4f4572838697",
+    "cmd_len": 96,
+    "cmd_head": "echo [SEGTRUTH_LOG]; timeout 8 cat $HOME/capsule_segtruth.lo"
+  }
+}
