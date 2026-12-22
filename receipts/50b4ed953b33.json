@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "50b4ed953b33",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "=== [BS-STEP2-H1] 2026-12-22T07:58:15Z ===\n--- T1 backup page ---\nBK_OK\n--- T2 worldPoll interval ---\n4082:  setInterval(worldPoll, 90000);\nAFTER\n4082:  setInterval(worldPoll, 2000);\nI_END\n--- T3 push 6 modules to /sdcard res ---\nPUSHED=parse_intent.js\nPUSHED=world_core.js\nPUSHED=world_bridge.js\nPUSHED=lx04_verify.js\n--- T4 sync to www dir ---\nWWW=parse_intent.js\nWWW=world_core.js\nWWW=world_bridge.js\n--- T5 verify both sides ---\nSD\nparse_intent.js\nworld_bridge.js\nworld_core.js\nSee basename --help\nbasename: Needs 1 argument\nWW\nparse_intent.js\nworld_bridge.js\nworld_core.js\nSee basename --help\nbasename: Needs 1 argument\nV_END\n--- T6 worldPoll source location ---\n60:    require('./parse_intent.js'); require('./world_core.js');\nEND\n\nEND\n",
+  "output_b64": "PT09IFtCUy1TVEVQMi1IMV0gMjAyNi0xMi0yMlQwNzo1ODoxNVogPT09Ci0tLSBUMSBiYWNrdXAgcGFnZSAtLS0KQktfT0sKLS0tIFQyIHdvcmxkUG9sbCBpbnRlcnZhbCAtLS0KNDA4MjogIHNldEludGVydmFsKHdvcmxkUG9sbCwgOTAwMDApOwpBRlRFUgo0MDgyOiAgc2V0SW50ZXJ2YWwod29ybGRQb2xsLCAyMDAwKTsKSV9FTkQKLS0tIFQzIHB1c2ggNiBtb2R1bGVzIHRvIC9zZGNhcmQgcmVzIC0tLQpQVVNIRUQ9cGFyc2VfaW50ZW50LmpzClBVU0hFRD13b3JsZF9jb3JlLmpzClBVU0hFRD13b3JsZF9icmlkZ2UuanMKUFVTSEVEPWx4MDRfdmVyaWZ5LmpzCi0tLSBUNCBzeW5jIHRvIHd3dyBkaXIgLS0tCldXVz1wYXJzZV9pbnRlbnQuanMKV1dXPXdvcmxkX2NvcmUuanMKV1dXPXdvcmxkX2JyaWRnZS5qcwotLS0gVDUgdmVyaWZ5IGJvdGggc2lkZXMgLS0tClNECnBhcnNlX2ludGVudC5qcwp3b3JsZF9icmlkZ2UuanMKd29ybGRfY29yZS5qcwpTZWUgYmFzZW5hbWUgLS1oZWxwCmJhc2VuYW1lOiBOZWVkcyAxIGFyZ3VtZW50CldXCnBhcnNlX2ludGVudC5qcwp3b3JsZF9icmlkZ2UuanMKd29ybGRfY29yZS5qcwpTZWUgYmFzZW5hbWUgLS1oZWxwCmJhc2VuYW1lOiBOZWVkcyAxIGFyZ3VtZW50ClZfRU5ECi0tLSBUNiB3b3JsZFBvbGwgc291cmNlIGxvY2F0aW9uIC0tLQo2MDogICAgcmVxdWlyZSgnLi9wYXJzZV9pbnRlbnQuanMnKTsgcmVxdWlyZSgnLi93b3JsZF9jb3JlLmpzJyk7CkVORAoKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-22T07:58:16Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
