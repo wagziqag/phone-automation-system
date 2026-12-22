@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:25:09Z",
+  "schema_version": "2",
+  "cmd_id": "6fc0da66984e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6fc0da66984e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BB-RESTORE-VOICE] 2026-12-22T03:24:50Z ===\n--- BB0 before ---\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254088.pcm\n  * ServiceRecord{a00b28b u0 com.lx04.capsule/.CapsuleAccessibilityService}\nB_END\nCaptured 0 frames\nC_END\n--- BB1 startservice (watch.sh restart equivalent) ---\nStarting service: Intent { cmp=com.lx04.capsule/.OverlayService }\nS_END\n--- BB2 wait ---\n--- BB3 after services+pcm ---\n  * ServiceRecord{dd7ea4d u0 com.lx04.capsule/.OverlayService}\n  * ServiceRecord{a00b28b u0 com.lx04.capsule/.CapsuleAccessibilityService}\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254088.pcm\nTue Dec 22 11:25:01 CST 2026\nA_END\n--- BB4 tinycap after ---\nCaptured 0 frames\nC_END\n/sdcard/_bb1.wav: 1 file pulled, 0 skipped. 0.0 MB/s (44 bytes in 0.016s)\n[AFTER] frames=0 rms=0.0 peak=0\n--- BB5 pid ---\nu0_a56       24881 12116 1890308  70448 SyS_epoll_wait a9717268 S com.lx04.capsule\nP_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:25:02Z",
+    "elapsed_ms": 11350,
+    "cmd_sha256": "bdb40a7258ae5f5a",
+    "cmd_len": 1846,
+    "cmd_head": "{ echo \"=== [BB-RESTORE-VOICE] $(date -u +%FT%TZ) ===\"; ADB="
+  }
+}
