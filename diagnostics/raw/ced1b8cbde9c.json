@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:01:43Z",
+  "schema_version": "2",
+  "cmd_id": "ced1b8cbde9c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ced1b8cbde9c",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [M-AUDIT] 2026-12-22T00:01:39Z ===\n--- M1 real keyword files b64 ---\n[F] kws-model/keywords.txt\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gOjEuNSAjMC4zNSBA6LGG5YyF6LGG5YyFCm4gx5AgaCDHjm8gZCDDsnUgYiDEgW8gOjEuMiAjMC40MCBA5L2g5aW96LGG5YyFCg==\n[F] sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords.txt\nbiDHkCBoIMeObyBqIMWrbiBnIMSTIEDkvaDlpb3lhpvlk6UKZCDDoG4gZyDEkyBkIMOgbiBnIMSTIEDom4vlk6Xom4vlk6UKeCBpx45vIMOgaSB0IMOzbmcgeCB1w6kgQOWwj+eIseWQjOWtpgpuIMeQIGggx45vIHcgw6huIHcgw6huIEDkvaDlpb3pl67pl64KeCBpx45vIHkgw6wgeCBpx45vIHkgw6wgQOWwj+iJuuWwj+iJugp4IGnHjm8gbSDHkCB4IGnHjm8gbSDHkCBA5bCP57Gz5bCP57GzCmwgw61uIG0gxJtpIGwgw6wgQOael+e+juS4vQpuIMeQIGggx45vIHggxKsgeCDEqyBA5L2g5aW96KW/6KW/Cg==\n[F] sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt\n5L2g5aW95Yab5ZOlCuibi+WTpeibi+WTpQrlsI/niLHlkIzlraYK5L2g5aW96Zeu6ZeuCuWwj+iJuuWwj+iJugrlsI/nsbPlsI/nsbMK5p6X576O5Li9CuS9oOWlveilv+ilvwo=\n[F] lx04voice/keywords.txt\n5bCPIOeIsSDlsI8g54ixIEDlsI/niLHlsI/niLEK5bCPIOeIsSDlsI8g5a2mIEDlsI/niLHlsI/lraYK5bCPIOeIsSBA5bCP54ixCg==\n--- M2 kws_server keyword path ---\n4:kws_server.py —— MI9 侧自定义唤醒词服务（LX04 语音方案第 1 级）\n12:    [kws]  装了 sherpa-onnx + 模型 → 流式关键词识别，命中「豆包豆包」才触发\n19:    python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917\n21:    ~/kws-model/{tokens.txt,encoder.onnx,decoder.onnx,joiner.onnx,keywords.txt}\n36:MODEL_DIR = os.path.expanduser(\"~/kws-model\")\n40:def try_load_kws(model_dir):\n45:        print(\"[kws] sherpa_onnx 不可用:\", e)\n48:    need = [\"tokens.txt\", \"encoder.onnx\", \"decoder.onnx\", \"joiner.onnx\", \"keywords.txt\"]\n49:    missing = [n for n in need if not os.path.exists(os.path.join(model_dir, n))]\n51:        print(\"[kws] 模型不完整，缺:\", missing)\n55:        kws = sherpa_onnx.KeywordSpotter(\n56:            tokens=os.path.join(model_dir, \"tokens.txt\"),\n57:            encoder=os.path.join(model_dir, \"encoder.onnx\"),\n58:            decoder=os.path.join(model_dir, \"decoder.onnx\"),\n59:            joiner=os.path.join(model_dir, \"joiner.onnx\"),\n60:            keywords_file=os.path.join(model_dir, \"keywords.txt\"),\n62:            keyword\n--- M3 start-gateways kws line ---\n17:#   - ★ 唯一 KWS 仲裁者：只起 19050 + mic_upstream_bridge 这条带增益的链；\n65:  \"kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.log\"\n73:  \"CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\"\n76:  \"AUDIT   keywords.txt 现为 小爱小爱/豆包豆包/你好豆包；'小爱小爱' 与系统 '小爱同学' 声学近，需人审\"\n145:# 退役条件：ofm-guard.sh/omniroute/aigloo/mi9_watch.sh 落地且人审；19051-kws/micpull 永不回归（唯一 KWS 仲裁者）；lx04_desk 仅人审手动\n146:# 自启自检：网关 18901 / ASR 18914 / MQTT 1883 由 R\n--- M4 other refs lines (ascii) ---\n/data/data/com.termux/files/home/_fix_i.py:38:    fo.write('\\nkeywords.txt 含「小爱小爱」与系统「小爱同学」声学近，需人审，不自动改。\\n')\n/data/data/com.termux/files/home/_fix_i.py:71:# 自启自检：网关 18901 / ASR 18914 / MQTT 1883 由 READBACK 覆盖；keywords.txt 需人审，不自动改\n/data/data/com.termux/files/home/diag2.py:20:print('A  official0 + official_kw :', run(mk(M+'/test_wavs/test_keywords.txt'), a))\n/data/data/com.termux/files/home/diag2.py:21:print('B  official0 + doubao_kw   :', run(mk(d+'/keywords.txt'), a))\n/data/data/com.termux/files/home/diag2.py:23:print('C  tts + doubao_kw         :', run(mk(d+'/keywords.txt'), pcm))\n/data/data/com.termux/files/home/diag2.py:24:print('D  tts + doubao_kw thr0.1  :', run(mk(d+'/keywords.txt', 0.1), pcm))\n/data/data/com.termux/files/home/diag_kws.py:19:print('official \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:01:39Z",
+    "elapsed_ms": 413,
+    "via": "relay",
+    "attempt_id": "ced1b8cbde9c",
+    "fence_seen": 31068,
+    "cmd_sha256": "5ff5e0262c4f32e5",
+    "cmd_len": 1243,
+    "cmd_head": "{ echo \"=== [M-AUDIT] $(date -u +%FT%TZ) ===\"; echo \"--- M1 "
+  }
+}
