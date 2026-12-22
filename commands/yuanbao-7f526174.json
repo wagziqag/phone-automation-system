@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FIX503]; date -u +%FT%TZ; echo [GW_HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | head -c 600; echo; echo [MODELS]; timeout 5 curl -s -m3 http://127.0.0.1:18901/v1/models </dev/null | head -c 300; echo; echo [CFG]; timeout 6 cat $HOME/fallback_config.json 2>/dev/null | head -c 1600; echo; echo [TIERS]; for p in 18899 18900 4000 8787; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/v1/models </dev/null; echo; done; echo [GW_PS]; timeout 6 ps -ef 2>/dev/null | grep -E \"omni_fallback|omni_gw_keep|dsh|voice_srv|worldgen\" | grep -v grep | head -8; echo [GW_LOG]; timeout 6 tail -25 $HOME/omni_gateway.out 2>/dev/null; echo [KEEP_LOG]; timeout 6 tail -12 $HOME/omni_gw_keep.out 2>/dev/null; echo [AUTOSTART]; timeout 6 bash $HOME/start-gateways.sh --status 2>/dev/null | tail -14; echo [END]",
+  "cmd": "echo [FIX503]; date -u +%FT%TZ; echo [GW_HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | head -c 600; echo; echo [MODELS]; timeout 5 curl -s -m3 http://127.0.0.1:18901/v1/models </dev/null | head -c 300; echo; echo [CFG]; timeout 6 cat $HOME/fallback_config.json 2>/dev/null | head -c 1600; echo; echo [TIERS]; for p in 18899 18900 4000 8787; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/v1/models </dev/null; echo; done; echo [GW_PS]; timeout 6 ps -ef 2>/dev/null | grep -E \"omni_fallback|omni_gw_keep|dsh|voice_srv|worldgen\" | grep -v grep | head -8; echo [GW_LOG]; timeout 6 tail -25 $HOME/omni_gateway.out 2>/dev/null; echo [KEEP_LOG]; timeout 6 tail -12 $HOME/omni_gw_keep.out 2>/dev/null; echo [AUTOSTART]; timeout 6 bash $HOME/start-gateways.sh --status 2>/dev/null | tail -14; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T02:39:14Z",
+  "request_id": "7f526174-34f3-4037-8909-a5d5e2b04031"
+}
