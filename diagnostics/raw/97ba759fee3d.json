@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:39:57Z",
+  "schema_version": "2",
+  "cmd_id": "97ba759fee3d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "97ba759fee3d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AB-INSTALL] 2026-12-22T01:39:50Z ===\n--- AB1 build log ---\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:14: error: cannot find symbol\nCOMPILE FAILED rc=1 - abort\n--- AB2 artifacts ---\n--- AB3 dex/so check ---\n[DEX_VOSK] [APK_SO] \n--- AB4 cert gate + install ---\n[CERT]=\n[CERT_MISMATCH_OR_NOAPK] skip install\n--- AB5 model download (bg) ---\n[DL_STARTED]\n--- AB6 post-install probe ---\npackage:/data/app/com.lx04.capsule-uBAkomhnhIDPpUjWEcVegQ==/base.apk\n    versionCode=23 minSdk=26 targetSdk=27\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:39:52Z",
+    "elapsed_ms": 2025,
+    "cmd_sha256": "d8e45882d6af55bb",
+    "cmd_len": 1680,
+    "cmd_head": "{ echo \"=== [AB-INSTALL] $(date -u +%FT%TZ) ===\"; H=$HOME; A"
+  }
+}
