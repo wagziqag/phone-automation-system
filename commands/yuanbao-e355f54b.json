@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FIX503_DEPLOY]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/fix503.sh?nocache=$(date +%s)\" -o $HOME/_f503.json && python3 -c \"import json,base64;open(\\\"$HOME/fix503.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_f503.json\\\"))[\\\"content\\\"]))\"; setsid sh -c \"bash $HOME/fix503.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cmd": "echo [FIX503_DEPLOY]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/fix503.sh?nocache=$(date +%s)\" -o $HOME/_f503.json && python3 -c \"import json,base64;open(\\\"$HOME/fix503.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_f503.json\\\"))[\\\"content\\\"]))\"; setsid sh -c \"bash $HOME/fix503.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T02:55:18Z",
+  "request_id": "e355f54b-dfd0-4ce7-9be2-2183f77e66b7"
+}
