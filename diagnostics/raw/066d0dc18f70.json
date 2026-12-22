@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:12:28Z",
+  "schema_version": "2",
+  "cmd_id": "066d0dc18f70",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "066d0dc18f70",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AM-CAPTURE] 2026-12-22T02:11:02Z ===\n--- AM1 VoskAPI full log ---\n--- AM2 pcm bus (is capsule VoiceService recording?) ---\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254088.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254089.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254086.pcm\n12\n--- AM3 audio record holders ---\n  session:113 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:9 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:129 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:13 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:161 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:19 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:177 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:23 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:105 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:7 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:121 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:11 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:137 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:15 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:153 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:17 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:169 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:21 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:537 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:34 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n--- AM4 practical grammar ---\nBroadcast completed: result=0\n12-22 10:11:08.565  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 9 states and 16 arcs.\n12-22 10:11:08.565  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 9 states and 16 arcs.\n--- AM5 45s voice window ---\n[WINDOW_OPEN] SPEAK NOW: doubao doubao / dakai / xiayu\n[MID]\n12-22 10:11:25.383  9020  9025 I zygote  : Do partial code cache collection, code=26KB, data=27KB\n[FINAL]\n--- AM6 state ---\nu0_a56       11635 12116 1187580  75932 SyS_epoll_wait a9717268 S com.lx04.capsule\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:12:01Z",
+    "elapsed_ms": 58454,
+    "cmd_sha256": "b68ab661df7fa240",
+    "cmd_len": 1736,
+    "cmd_head": "{ echo \"=== [AM-CAPTURE] $(date -u +%FT%TZ) ===\"; ADB=\"adb -"
+  }
+}
