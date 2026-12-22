@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:14:17Z",
+  "schema_version": "2",
+  "cmd_id": "9eef0568d219",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9eef0568d219",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[OCBODY]\n    protected void onCreate(Bundle b) {\n        super.onCreate(b);\n        try { CtlServer.start(getApplicationContext()); } catch (Throwable ig) { }\n        ScrollView scroll = new ScrollView(this);\n        scrollRoot = scroll;\n        focusIdx = getIntent().getIntExtra(\"idx\", -1);\n        LinearLayout root = new LinearLayout(this);\n        root.setOrientation(LinearLayout.VERTICAL);\n        root.setPadding(dp(16), dp(18), dp(16), dp(18));\n        scroll.addView(root);\n\n        TextView title = new TextView(this);\n        title.setText(\"\");\n        title.setTextSize(19);\n        title.setTextColor(Color.parseColor(\"#111111\"));\n        root.addView(title);\n\n        TextView hint = new TextView(this);\n        hint.setText(\"\");\n        hint.setTextSize(12);\n        hint.setTextColor(Color.parseColor(\"#666666\"));\n        hint.setPadding(0, dp(8), 0, dp(12));\n        root.addView(hint);\n\n        //     \n        LinearLayout appBox = new LinearLayout(this);\n        appBox.setOrientation(LinearLayout.VERTICAL);\n        addDesktopSection(appBox);\n        addAppearanceSection(appBox);\n        addMsgSection(appBox);\n        addInteractSection(appBox);\n        root.addView(appBox, new LinearLayout.LayoutParams(\n                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));\n\n        listBox = new LinearLayout(this);\n        listBox.setOrientation(LinearLayout.VERTICAL);\n        root.addView(listBox, new LinearLayout.LayoutParams(\n                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));\n\n        root.addView(button(\" \", new AddBuiltin()));\n        root.addView(button(\" \", new AddApp()));\n        root.addView(button(\" \", new AddUrl()));\n        root.addView(button(\"\", new ResetDefault()));\n        root.addView(LauncherCmd.build(this));\n\n        setContentView(scroll);\n\n        if (focusIdx >= 0) {\n            scrollRoot.postDelayed(new Runnable() {\n                public void run() {\n                    try {\n                        if (listBox == null || focusIdx >= listBox.getChildCount()) return;\n                        View r = listBox.getChildAt(focusIdx);\n                        if (r == null) return;\n                        scrollRoot.smoothScrollTo(0, Math.max(0, r.getTop() - dp(60)));\n                        r.setBackgroundColor(0x33FFB020);\n                    } catch (Throwable ig) {\n                    }\n                }\n            }, 450);\n        }\n        items = MenuStore.load(this);\n        render();\n    }\n\n[INJECT]\n-rw-------. 1 u0_a264 u0_a264  922 Dec 19 12:15 /data/data/com.termux/files/home/inject3.py\n-rw-------. 1 u0_a264 u0_a264 2408 Dec 20 14:09 /data/data/com.termux/files/home/inject_st.py\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:14:12Z",
+    "elapsed_ms": 103,
+    "cmd_sha256": "83a723d2e7f14260",
+    "cmd_len": 351,
+    "cmd_head": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15"
+  }
+}
