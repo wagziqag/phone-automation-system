@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T04:23:38Z",
+  "schema_version": "2",
+  "cmd_id": "880bcdd5651d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "880bcdd5651d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[POLL_MODELS]\n**Welcome to the v1/models window!**  \nBelow, youll find a quick rundown of the main models that can help you, arranged by usecase.  \nFeel free to ask for more detail on any one of them or how they might fit your project.  \n\n| # | Model | Strengths | Typical UseCases | Quando usar (tips) |\n|---|-------|-----------|-------------------|--------------------|\n| 1 | **GPT4 Turbo (v1chat)** | Fast, costeffective, reliable generation of natural language, finetuned for chat. | Conversational agents, summarisation, light coding help. | Use when you need quick, safe responses that stay on topic. |\n| 2 | **GPT4 Turbo (v1chatfinetuned)** | Adds domainspecific knowledge (e.g., legal, medical) or tone tweaks. | Customer support in niche fields, specialized tutoring. | Great for maintaining brand voice or industry jargon. |\n| 3 | **GPT4 (v1standard)** | Base GPT4 with higher context window (8k or 32k tokens). | Deep brainstorming, complex technical writing, legal drafting. | When you need to process long documents or dense data. |\n| 4 | **GPT4 (v1standardfinetuned)** | Same as GPT4 but tuned for particular style or content edge. | Content marketing, PR messaging, brandconsistent copy. | Use when the tone must be consistent across many outputs. |\n| 5 | **CodeGenPro (v1codex)** | Optimised for code completion and generation. Supports many languages. | Autocomplete snippets, refactor code, generate tests. | Hand in hand with IDE plugins for instant coding help. |\n| 6 | **AudioV2 (v1speechtotext)** | Speakerdiarized ASR with 95%+ accuracy on tech demos. | Meeting transcription, dialogue extraction for subtitles. | Pair with a summarisation model to get a quick recap. |\n| 7 | **ImageV2 (v1generative)** | Highresolution image generator, supports text prompts. | Design mockups, artwork draft\n[TRY_OPENAI_FAST]\nHTTP=400\n{\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-20T14:22:05.959Z\"},\"status\":400}\n[TRY_NO_MODEL]\nHTTP=400\n{\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-22T04:23:33.821Z\"},\"status\":400}\n[HEALTH]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-ovh\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}], \"sensitive_policy\": \"trusted-only+503\", \"entry_port\": 18901}\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T04:23:35Z",
+    "elapsed_ms": 5424,
+    "cmd_sha256": "db3e398f98d0d727",
+    "cmd_len": 1011,
+    "cmd_head": "echo [POLL_MODELS]; timeout 15 curl -s -m12 https://text.pol"
+  }
+}
