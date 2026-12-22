@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TRUTH_RUN]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/deploy8.sh?nocache=$(date +%s)\" -o $HOME/_p8.json && python3 -c \"import json,base64;open(\\\"$HOME/deploy8.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_p8.json\\\"))[\\\"content\\\"]))\"; bash $HOME/deploy8.sh >/dev/null 2>&1; timeout 8 cat $HOME/capsule_segtruth.log 2>/dev/null | head -60; echo [END]",
+  "cmd": "echo [TRUTH_RUN]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/deploy8.sh?nocache=$(date +%s)\" -o $HOME/_p8.json && python3 -c \"import json,base64;open(\\\"$HOME/deploy8.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_p8.json\\\"))[\\\"content\\\"]))\"; bash $HOME/deploy8.sh >/dev/null 2>&1; timeout 8 cat $HOME/capsule_segtruth.log 2>/dev/null | head -60; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T00:35:56Z",
+  "request_id": "69604e91-243e-476b-8fec-c394e32c6d67"
+}
