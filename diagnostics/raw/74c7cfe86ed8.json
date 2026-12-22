@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:22:16Z",
+  "schema_version": "2",
+  "cmd_id": "74c7cfe86ed8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "74c7cfe86ed8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AQ-MIN] 2026-12-22T02:22:00Z ===\nBroadcast completed: result=0\n[LOG]\n12-22 10:22:00.952 11635 11635 I VOSK    : start=already\n[PID]\nu0_a56       11635 12116 1486028  94080 SyS_epoll_wait a9717268 S com.lx04.capsule\n[TXT]\nOK\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:22:07Z",
+    "elapsed_ms": 6958,
+    "cmd_sha256": "941b8b701285f37e",
+    "cmd_len": 732,
+    "cmd_head": "{ echo \"=== [AQ-MIN] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 19"
+  }
+}
