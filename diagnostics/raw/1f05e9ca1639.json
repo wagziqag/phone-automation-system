@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:53:01Z",
+  "schema_version": "2",
+  "cmd_id": "1f05e9ca1639",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1f05e9ca1639",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BQ-STEP1-GWURL] 2026-12-22T07:52:35Z ===\n--- S1a MI9 refs of 0.0.0.1 ---\n/data/data/com.termux/files/home/freellmapi/server/dist/lib/url-guard.js\n/data/data/com.termux/files/home/freellmapi/server/node_modules/zod/v4/core/schemas.js\n/data/data/com.termux/files/home/freellmapi/node_modules/ip-address/dist/ipv4.js\n/data/data/com.termux/files/home/freellmapi/node_modules/ip-address/dist/ipv6.js\n/data/data/com.termux/files/home/freellmapi/node_modules/ip-address/README.md\n/data/data/com.termux/files/home/freellmapi/node_modules/proxy-addr/README.md\n/data/data/com.termux/files/home/.skill/attack-chain/SKILL.md\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/playbooks/ssrf-cache-host.md\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/playbooks/intranet-postexp.md\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/playbooks/oauth-saml-jwt.md\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/payloader/tools/????.md\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/payloader/by-category/intranet/????.md\nA_END\n--- S1b fix MI9 refs (backup .bak_STEP1) ---\nFIXED=/data/data/com.termux/files/home/freellmapi/server/dist/lib/url-guard.js\nFIXED=/data/data/com.termux/files/home/freellmapi/server/node_modules/zod/v4/core/schemas.js\nFIXED=/data/data/com.termux/files/home/freellmapi/node_modules/ip-address/dist/ipv4.js\nFIXED=/data/data/com.termux/files/home/freellmapi/node_modules/ip-address/dist/ipv6.js\nFIXED=/data/data/com.termux/files/home/freellmapi/node_modules/ip-address/README.md\nFIXED=/data/data/com.termux/files/home/freellmapi/node_modules/proxy-addr/README.md\nFIXED=/data/data/com.termux/files/home/.skill/attack-chain/SKILL.md\nFIXED=/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/playbooks/ssrf-cache-host.md\nFIXED=/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/playbooks/intranet-postexp.md\nFIXED=/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/playbooks/oauth-saml-jwt.md\nFIXED=/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/payloader/tools/????.md\nFIXED=/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/payloader/by-category/intranet/????.md\nB_END\n--- S1c LX04 refs of 0.0.0.1 ---\nC_END\n--- S1d LX04 http clients ---\ncurl=NO\nwget=NO\ntoybox=/system/bin/toybox\nD_END\n--- S1e LX04 -> MI9:18901 direct ---\n/system/bin/sh: wget: not found\n\nW_END\n/system/bin/sh: curl: not found\nC2_END\n--- S1f post-scan MI9 ---\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/payloader/raw/tools.json\n/data/data/com.termux/files/home/.skill/pentest-tools/src-hunter/references/payloader/raw/web.\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:52:54Z",
+    "elapsed_ms": 18876,
+    "cmd_sha256": "7b9b6cfbc5abfa76",
+    "cmd_len": 1626,
+    "cmd_head": "{ echo \"=== [BQ-STEP1-GWURL] $(date -u +%FT%TZ) ===\"; ADB=\"a"
+  }
+}
