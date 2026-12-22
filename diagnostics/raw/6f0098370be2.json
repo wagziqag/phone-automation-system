@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:45:23Z",
+  "schema_version": "2",
+  "cmd_id": "6f0098370be2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f0098370be2",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[CHAIN]\n2026-12-22T00:45:06Z\n[BRIDGE]\nu0_a264  30701     1  3  2022 ?        00:02:24 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3\n{\"round\": 1397, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1398, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1399, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1400, \"posted\": 3, \"why\": \"\"}\n{\"round\": 1401, \"posted\": 3, \"why\": \"\"}\n[KWS1]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 1728, \"hits\": 0, \"last_rms\": 45.2, \"vad_rms\": 600}\n[KWS2]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 1737, \"hits\": 0, \"last_rms\": 45.6, \"vad_rms\": 600}\n[KEYWORD_MTIME]\n2026-12-22 08:07:09.545964668 +0800\n[KWS_PID]\nu0_a264  20749     1  3  2022 ?        00:01:17 python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:45:15Z",
+    "elapsed_ms": 8223,
+    "via": "relay",
+    "attempt_id": "6f0098370be2",
+    "fence_seen": 31304,
+    "cmd_sha256": "f4b6e7dd9485a4ff",
+    "cmd_len": 549,
+    "cmd_head": "echo [CHAIN]; date -u +%FT%TZ; echo [BRIDGE]; timeout 6 ps -"
+  }
+}
