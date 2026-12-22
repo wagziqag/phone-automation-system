@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:01:23Z",
+  "schema_version": "2",
+  "cmd_id": "40c96ab02bb4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "40c96ab02bb4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BT-STEP3-SPEAK] 2026-12-22T08:01:03Z ===\n--- U1 backup out.json ---\nBK_OK\n--- U2 write UTF-8 out.json via temp+push ---\nPUSH_OK\n--- U3 readback ---\n{\"t\": 1797926464, \"say\": \"????\", \"dur\": 4}\nO_END\n--- U4 LXVoice def in page ---\n3454:    try { if (window.LXVoice && window.LXVoice.say) { window.LXVoice.say(String(text || '')); return; } } catch (eL) { }\nV_END\n--- U5 wait then check logs/mouth ---\nMOUTH=0.0\nBEAT=1797926469 1 255\nL_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:01:10Z",
+    "elapsed_ms": 7099,
+    "cmd_sha256": "62bde785d642bdba",
+    "cmd_len": 1261,
+    "cmd_head": "{ echo \"=== [BT-STEP3-SPEAK] $(date -u +%FT%TZ) ===\"; ADB=\"a"
+  }
+}
