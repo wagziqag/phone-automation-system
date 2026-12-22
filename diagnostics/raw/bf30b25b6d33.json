@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:49:41Z",
+  "schema_version": "2",
+  "cmd_id": "bf30b25b6d33",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bf30b25b6d33",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DSH_LAUNCH]\n[GUARD]\n#!/data/data/com.termux/files/usr/bin/bash\n# Termux:Boot 开机自启入口 —— 拉起 OFM 网关 + MQTT broker 守护\ntermux-wake-lock 2>/dev/null\nsleep 5\nnohup bash \"$HOME/ofm-guard.sh\" > \"$HOME/ofm-guard.out\" 2>&1 &\n[OFM_LOG]\nour-free-model: Kilo channel listing failed (TRANSPORT); keeping its cached roster\nour-free-model: Kilo channel listing failed (TRANSPORT); keeping its cached roster\nour-free-model: model listing refresh failed (our-free-model: upstream GET timed out); keeping the cached catalog\nour-free-model: Kilo channel listing failed (TRANSPORT); keeping its cached roster\nour-free-model: model listing refresh failed (our-free-model: upstream GET timed out); keeping the cached catalog\nour-free-model: Kilo channel listing failed (TRANSPORT); keeping its cached roster\nour-free-model: Kilo channel listing failed (TRANSPORT); keeping its cached roster\nour-free-model: model listing refresh failed (our-free-model: upstream GET timed out); keeping the cached catalog\n启动失败：数据目录已有服务运行，或 service.lock 的归属无法确认；请先退出已有服务。Windows 和 Linux 会自动回收已确认进程退出的陈旧锁。\n启动失败：数据目录已有服务运行，或 service.lock 的归属无法确认；请先退出已有服务。Windows 和 Linux 会自动回收已确认进程退出的陈旧锁。\n启动失败：数据目录已有服务运行，或 service.lock 的归属无法确认；请先退出已有服务。Windows 和 Linux 会自动回收已确认进程退出的陈旧锁。\n启动失败：数据目录已有服务运行，或 service.lock 的归属无法确认；请先退出已有服务。Windows 和 Linux 会自动回收已确认进程退出的陈旧锁。\n[DSH_DIR]\nLICENSE\nPACKAGING.md\nREADME.md\nREADME_EN.md\nadapter\ncatalog\nclient.js\ncordis.patch.yml\ndocs\nfeed\nicon.svg\nindex.js\nlocale\npackage-lock.json\npackage.json\npackages\nscripts\nsrc\ntsconfig.json\nvendor\n[PIPECAT]\n__pycache__\nboot.log\nboot_05_ofm_pipecat.sh\nbus_bridge.py\nconfig.example.json\nconfig.json\nconfig.json.bak_20261129_194001\nconfig.json.bak_key_1129114658\nconfig.json.bak_marvis_20261129_111510\nframes.py\nintent_gate.py\nllm_client.py\nmqtt_client.py\npipecat.log\npipecat.pid\n[PS]\n[KEY_META]\n[KEY] ['version', 'enabled', 'exposeRegionModels', 'hiddenModelIds', 'hideFreeModels', 'hideEacModels', 'probeIntervalMinutes', 'forward'] len= 36 prefix= ofm-Q\n[MARKERS]\n[\"37fa582c3180ed5dd45dc79b9ca85349\", \"8207152\", \"3722817\", \"192.168.43.\"]\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:49:32Z",
+    "elapsed_ms": 232,
+    "cmd_sha256": "ccb4fee9b34f09a0",
+    "cmd_len": 1159,
+    "cmd_head": "echo [DSH_LAUNCH]; echo [GUARD]; timeout 6 head -40 $HOME/00"
+  }
+}
