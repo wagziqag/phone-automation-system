@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T05:47:40Z",
+  "schema_version": "2",
+  "cmd_id": "3f169429bb09",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3f169429bb09",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[IMPROVE_SCAN]\n2026-12-22T05:47:35Z\n[CFG]\ncooldown_s 30 tier_timeout_s 30 markers []\n[STATUS_N]\n9\n[PORTS]\n18900=200 18901=200 19050=200 18914=200 18903=000 18899=000 4000=000 8787=000 18912=000 18913=000 1883=000 8083=000 8022=000 \n[LX04]\n{\"ok\":true,\"vol\":4,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[KWS]\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 3572, \"hits\": 1, \"last_rms\": 100.6, \"vad_rms\": 600}\n[KEYWORDS]\n\n[GW_TIERS]\n      5 tier=tier-local-trusted\n     20 tier=tier0-dsh\n      3 tier=tier3-pollinations\n[FINAL_TAIL]\n  [UP]   dsh-direct-keep (dsh_direct_keep.sh)\n  [UP]   omni-gateway (18901:/health)\n  [UP]   omni-gw-keep (omni_gw_keep_v3.sh)\n  [UP]   mqtt-broker (mosquitto -c)\n  [UP]   deskbus (devbus.py)\n  [UP]   kws-19050 (19050:/health)\n  [UP]   mic-upstream-bridge (mic_upstream_bridge.py)\n  [UP]   lx04-asrd (18914:/health)\n  [UP]   worldgen (worldgen.py)\n[G] HEALTH={\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-ovh\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}], \"sensitive_polic\n[G] POLICY=2\n[G] PORTS=18900=200 18901=200 \n[G] ROLLBACK=cp /data/data/com.termux/files/home/start-gateways.sh.bak_gap_1797917972 /data/data/com.termux/files/home/start-gateways.sh ; kill <v3 pid> ; sh /data/data/com.termux/files/home/omni_gw_keep_v2.sh\n[9] DONE 2026-12-22T05:40:12Z boot_layer=UNTOUCHED\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T05:47:36Z",
+    "elapsed_ms": 815,
+    "cmd_sha256": "0c3803ac785b8651",
+    "cmd_len": 1235,
+    "cmd_head": "echo [IMPROVE_SCAN]; date -u +%FT%TZ; echo [CFG]; timeout 6 "
+  }
+}
