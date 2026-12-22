@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T04:31:48Z",
+  "schema_version": "2",
+  "cmd_id": "b624983bcd22",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b624983bcd22",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[CHAIN_LIVE]\n2026-12-22T04:31:44Z\n[HEALTH]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": 1797913515.2109582, \"last_error\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-ovh\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}], \"sensitive_policy\": \"trusted-only+503\", \"entry_port\": 18901}\n[PORTS]\n18899=000\n18900=000\n4000=000\n8787=000\n18903=000\n[DSL]\n[LTC]\n[PLAIN]\n[HTTP]200\n{\"id\":\"pllns_32915eaf0fd78b63d78976564dc5061d\",\"object\":\"chat.completion\",\"created\":1795877898,\"model\":\"gpt-6-luna-classic\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"ok\"},\"finish_reason\":\"stop\"}],\"us\n[SENS]\n[HTTP]503\n{\"error\": {\"message\": \"no trusted tier alive; sensitive request refused (policy: trusted-only+503)\", \"type\": \"sensitive_policy_503\"}}\n[GWLOG]\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T04:31:45Z",
+    "elapsed_ms": 1350,
+    "cmd_sha256": "96da5b8200be5780",
+    "cmd_len": 1425,
+    "cmd_head": "echo [CHAIN_LIVE]; date -u +%FT%TZ; echo [HEALTH]; timeout 5"
+  }
+}
