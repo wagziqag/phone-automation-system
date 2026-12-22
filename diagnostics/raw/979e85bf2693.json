@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:08:35Z",
+  "schema_version": "2",
+  "cmd_id": "979e85bf2693",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "979e85bf2693",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AL-VOICE] 2026-12-22T02:06:49Z ===\n--- AL1 single-char vocab probe ---\nBroadcast completed: result=0\n12-22 10:06:54.055  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 7 states and 12 arcs.\n12-22 10:06:54.055  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 7 states and 12 arcs.\n--- AL2 try spaced wake grammar ---\nBroadcast completed: result=0\n12-22 10:06:54.055  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 7 states and 12 arcs.\n12-22 10:06:54.055  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 7 states and 12 arcs.\n12-22 10:07:05.403  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 5 states and 11 arcs.\n12-22 10:07:05.403  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 5 states and 11 arcs.\n--- AL3 60s voice window ---\n[WINDOW_OPEN] speak now\n[MID]\n[FINAL]\n--- AL4 state ---\nu0_a56        1429 12116 1923464 119612 SyS_epoll_wait a9717268 S com.lx04.capsule\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:08:13Z",
+    "elapsed_ms": 83869,
+    "cmd_sha256": "7824cf007bdf3fd5",
+    "cmd_len": 1620,
+    "cmd_head": "{ echo \"=== [AL-VOICE] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s "
+  }
+}
