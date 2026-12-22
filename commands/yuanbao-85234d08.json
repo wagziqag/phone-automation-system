@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [F503_ASCII]; timeout 8 cat $HOME/fix503.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3600; echo; echo [END]",
+  "cmd": "echo [F503_ASCII]; timeout 8 cat $HOME/fix503.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3600; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T03:05:20Z",
+  "request_id": "85234d08-8b77-4cea-937c-013152369e35"
+}
