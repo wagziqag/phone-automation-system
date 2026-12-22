@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:10:58Z",
+  "schema_version": "2",
+  "cmd_id": "f2a8c1791b96",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f2a8c1791b96",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[F503_POST]\n2026-12-22T03:10:52Z\n[HEALTH]\n{\"ok\": true, \"alive_tiers\": [\"tier3-ovh\", \"tier-local-trusted\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-ovh\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": 1797908186.712461, \"last_error\": \"HTTP 429\"}, {\"name\": \"tier-local-trusted\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}], \"sensitive_policy\": \"trusted-only+503\", \"entry_port\": 18901}\n[GWLOG]\n[PLAIN2]\n[HTTP] 200\n{\"id\": \"ltc\", \"object\": \"chat.completion\", \"created\": 1797909054, \"model\": \"auto\", \"choices\": [{\"index\": 0, \"message\": {\"role\": \"assistant\", \"content\": \"[] \n[KEEP]\nu0_a264  27166     1  0  2022 ?        00:00:00 sh /data/data/com.termux/files/home/omni_gw_keep_v2.sh\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:10:54Z",
+    "elapsed_ms": 2242,
+    "cmd_sha256": "04db913e2697d773",
+    "cmd_len": 771,
+    "cmd_head": "echo [F503_POST]; date -u +%FT%TZ; echo [HEALTH]; timeout 5 "
+  }
+}
