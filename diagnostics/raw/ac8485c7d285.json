@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:53:57Z",
+  "schema_version": "2",
+  "cmd_id": "ac8485c7d285",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ac8485c7d285",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AV-VERIFY] 2026-12-22T02:53:48Z ===\n--- AV1 vosk_text.txt ---\nT_END\n--- AV2 VOSK_TEXT log ---\nL_END\n--- AV3 VoskAPI partial/fst ---\nF_END\n--- AV4 audio sessions ---\nAUDIO_SESS=9\n  session:153 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:17 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:169 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:21 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\nA_END\n--- AV5 pcm bus + clock ---\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254088.pcm\nTue Dec 22 10:53:49 CST 2026\nM_END\n--- AV6 pid ---\nu0_a56       24881 12116 1685696 110236 SyS_epoll_wait a9717268 S com.lx04.capsule\nP_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:53:50Z",
+    "elapsed_ms": 1407,
+    "cmd_sha256": "71ec76e68eca40a4",
+    "cmd_len": 1186,
+    "cmd_head": "{ echo \"=== [AV-VERIFY] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s"
+  }
+}
