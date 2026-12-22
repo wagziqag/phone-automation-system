@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [CF-CE-RETRY] $(date -u +%FT%TZ) ===\"; S=$HOME/capsule/src/com/lx04/capsule; ADB=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data/com.lx04.capsule/files; echo \"--- F1 dev method ---\"; L=$(grep -n 'String dev' $S/CtlServer.java | head -1 | cut -d: -f1); [ -n \"$L\" ] && sed -n \"${L},$((L+8))p\" $S/CtlServer.java | head -c 420; echo; echo D_END; echo \"--- F2 reload response ---\"; timeout 8 curl -s -m 6 http://192.168.43.103:18917/reload | head -c 160; echo; echo R_END; echo \"--- F3 desk.log ---\"; timeout 8 $ADB shell \"tail -5 $F/desk.log 2>/dev/null; echo L_END\" </dev/null; echo \"--- F4 ctl.js live ---\"; timeout 6 curl -s -m 5 http://192.168.43.103:18917/res/ctl.js | head -c 160; echo; echo C_END; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:1600])\"; echo; echo END",
+  "cmd": "{ echo \"=== [CF-CE-RETRY] $(date -u +%FT%TZ) ===\"; S=$HOME/capsule/src/com/lx04/capsule; ADB=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data/com.lx04.capsule/files; echo \"--- F1 dev method ---\"; L=$(grep -n 'String dev' $S/CtlServer.java | head -1 | cut -d: -f1); [ -n \"$L\" ] && sed -n \"${L},$((L+8))p\" $S/CtlServer.java | head -c 420; echo; echo D_END; echo \"--- F2 reload response ---\"; timeout 8 curl -s -m 6 http://192.168.43.103:18917/reload | head -c 160; echo; echo R_END; echo \"--- F3 desk.log ---\"; timeout 8 $ADB shell \"tail -5 $F/desk.log 2>/dev/null; echo L_END\" </dev/null; echo \"--- F4 ctl.js live ---\"; timeout 6 curl -s -m 5 http://192.168.43.103:18917/res/ctl.js | head -c 160; echo; echo C_END; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:1600])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:34:27Z",
+  "request_id": "125afb48-70e5-402d-9ec4-7b038fcf0499"
+}
