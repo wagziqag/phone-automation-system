@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:27:49Z",
+  "schema_version": "2",
+  "cmd_id": "536b7b1e059f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "536b7b1e059f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BC-INPUT-ROUTE] 2026-12-22T03:27:43Z ===\n--- BC1 asound cards+pcm ---\n 0 [mtsndcard      ]: mt-snd-card - mt-snd-card\n                      mt-snd-card\nSPLIT\n00-00: MultiMedia1_PLayback (*) :  : playback 1\n00-01: MultiMedia1_Capture (*) :  : capture 1\n00-02: HMDI_PLayback (*) :  : playback 1\n00-03: DL1_AWB_Record (*) :  : capture 1\n00-04: MultiMedia2_PLayback (*) :  : playback 1\n00-05: VOIP_Call_BT_Capture (*) :  : capture 1\n00-06: TDM_Capture (*) :  : capture 1\n00-07: MRGRX_PLayback (*) :  : playback 1\n00-08: MRGRX_CAPTURE (*) :  : capture 1\n00-09: BTCVSD_Capture snd-soc-dummy-dai-9 :  : playback 1 : capture 1\n00-10: BTCVSD_Playback snd-soc-dummy-dai-10 :  : playback 1 : capture 1\nP_END\n--- BC2 dev snd ---\ntotal 0\ncrw-rw---- 1 system audio 116,   2 2026-12-22 07:40 controlC0\ncrw-rw---- 1 system audio 116,   3 2026-12-22 07:40 pcmC0D0p\ncrw-rw---- 1 system audio 116,  15 2026-12-22 07:40 pcmC0D10c\ncrw-rw---- 1 system audio 116,  14 2026-12-22 07:40 pcmC0D10p\ncrw-rw---- 1 system audio 116,   4 2026-12-22 07:40 pcmC0D1c\ncrw-rw---- 1 system audio 116,   5 2026-12-22 07:40 pcmC0D2p\ncrw-rw---- 1 system audio 116,   6 2026-12-22 07:40 pcmC0D3c\ncrw-rw---- 1 system audio 116,   7 2026-12-22 07:40 pcmC0D4p\ncrw-rw---- 1 system audio 116,   8 2026-12-22 07:40 pcmC0D5c\ncrw-rw---- 1 system audio 116,   9 2026-12-22 07:40 pcmC0D6c\ncrw-rw---- 1 system audio 116,  10 2026-12-22 07:40 pcmC0D7p\ncrw-rw---- 1 system audio 116,  11 2026-12-22 07:40 pcmC0D8c\ncrw-rw---- 1 system audio 116,  13 2026-12-22 07:40 pcmC0D9c\ncrw-rw---- 1 system audio 116,  12 2026-12-22 07:40 pcmC0D9p\ncrw-rw---- 1 system audio 116,   1 2026-12-22 07:40 seq\ncrw-rw---- 1 system audio  14,   1 2026-12-22 07:40 sequencer\ncrw-rw---- 1 system audio  14,   8 2026-12-22 07:40 sequencer2\ncrw-rw---- 1 system audio 116,  33 2026-12-22 07:40 timer\nD_END\n--- BC3 module log tail ---\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\n[watch] Tue Dec 22 10:50:38 CST 2026 restart com.lx04.capsule (hb stale 7387s)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\n[watch] Tue Dec 22 10:55:53 CST 2026 restart com.lx04.capsule (hb stale 7702s)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\n[watch] Tue Dec 22 11:01:08 CST 2026 restart com.lx04.capsule (hb stale 8017s)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\n[watch] Tue Dec 22 11:06:23 CST 2026 restart com.lx04.capsule (hb stale 8332s)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\ncmd: Failure calling service activity: Failed transaction (2147483646)\n[watch] Tue Dec 22 11:11:38 CST 2026 restart com.lx04.capsu\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:27:45Z",
+    "elapsed_ms": 1511,
+    "cmd_sha256": "1ba3636041491025",
+    "cmd_len": 1185,
+    "cmd_head": "{ echo \"=== [BC-INPUT-ROUTE] $(date -u +%FT%TZ) ===\"; ADB=\"a"
+  }
+}
