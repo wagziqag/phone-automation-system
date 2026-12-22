@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DM_LOG]; timeout 10 cat $HOME/direct_model.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 7000; echo; echo [END]",
+  "cmd": "echo [DM_LOG]; timeout 10 cat $HOME/direct_model.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 7000; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T03:52:50Z",
+  "request_id": "c4dd483c-3d80-4b38-84c1-53e74554d7b7"
+}
