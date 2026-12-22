@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T01:32:36Z",
+  "schema_version": "2",
+  "cmd_id": "94714d1d82a7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "94714d1d82a7",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [Z2] 2026-12-22T01:32:29Z ===\n--- Z2a keystore aliases ---\nKeystore type: PKCS12\nKeystore provider: SUN\nYour keystore contains 1 entry\nlx04, Nov 27, 2026, PrivateKeyEntry, \n[KS_TRY2]\nAlias name: lx04\n\t SHA256: 18:4D:34:EC:E6:DC:5E:1A:CD:F7:70:62:39:6A:9F:1A:A8:E5:83:51:C5:67:80:A9:00:F5:FD:28:5D:07:A5:96\n[KS_TRY3_android]\nAlias name: androiddebugkey\n\t SHA256: B0:35:2E:8A:22:9B:63:47:5D:A0:D1:FE:0A:C3:8B:E5:B3:9C:89:ED:08:91:35:16:C5:74:98:DF:24:46:EB:04\n--- Z2b build8 tail b64 ---\nB8T=ZWNobyAiWzZdIGFsaWduICsgc2lnbiIKJFpBIC1mIDQgJE9VVC91bnNpZ25lZC5hcGsgJE9VVC9hbGlnbmVkLmFwawokQlQvYXBrc2lnbmVyIHNpZ24gLS1rcyAiJEtTIiAtLWtzLXBhc3MgcGFzczphbmRyb2lkIC0ta2V5LXBhc3MgcGFzczphbmRyb2lkIFwKICAtLXYxLXNpZ25pbmctZW5hYmxlZCB0cnVlIC0tdjItc2lnbmluZy1lbmFibGVkIHRydWUgXAogIC0tb3V0ICRPVVQvY2Fwc3VsZS5hcGsgJE9VVC9hbGlnbmVkLmFwawplY2hvICJLRVlTVE9SRT0kS1MiCmxzIC1sICRPVVQvY2Fwc3VsZS5hcGsKZWNobyBET05FCg==\n--- Z2c src ---\ncom/lx04/capsule/AtomicJson.java com/lx04/capsule/VersionStore.java com/lx04/capsule/EarGate.java com/lx04/capsule/CapsuleView.java com/lx04/capsule/MenuStore.java com/lx04/capsule/Bridge.java com/lx04/capsule/L2DOverlayService.java com/lx04/capsule/MenuEditActivity.java com/lx04/capsule/CapsuleAccessibilityService.java com/lx04/capsule/FaceActivity.java com/lx04/capsule/OverlayService.java com/lx04/capsule/L2DStage.java com/lx04/capsule/VoiceHook.java com/lx04/capsule/RecServer.java com/lx04/capsule/NavActions.java com/lx04/capsule/VoiceService.java com/lx04/capsule/CtlServer.java com/lx04/capsule/RootExec.java com/lx04/capsule/MemStore.java com/lx04/capsule/SettingsActivity.java com/lx04/capsule/ModelPreviewActivity.java com/lx04/capsule/MsgStore.java com/lx04/capsule/DesktopActivity.java com/lx04/capsule/DesktopBridge.java com/lx04/capsule/PlayServer.java \n--- Z2d manifest perms ---\n    <uses-permission android:name=\"android.permission.SYSTEM_ALERT_WINDOW\" />\n    <uses-permission android:name=\"android.permission.RECORD_AUDIO\" />\n    <uses-permission android:name=\"android.permission.FOREGROUND_SERVICE\" />\n    <uses-permission android:name=\"android.permission.INTERNET\" />\n    <uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\" />\n    <uses-permission android:name=\"android.permission.REORDER_TASKS\" />\n--- Z2e assets ---\n6.0M\t/data/data/com.termux/files/home/capsule/assets/\navatar.html bg haru koharu l2d.min.js live2d.min.js live2dcubismcore.min.js models.json offline.html panel pixi.min.js shizuku \n--- Z2f d8jar ---\n-rw-------. 1 u0_a264 u0_a264 16614740 Sep  5 13:58 /data/data/com.termux/files/home/android-sdk/build-tools/35.0.0/lib/d8.jar\nandroid-34 android-36 android-37.0 \nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:32:31Z",
+    "elapsed_ms": 2472,
+    "via": "relay",
+    "attempt_id": "94714d1d82a7",
+    "fence_seen": 31493,
+    "cmd_sha256": "ec011c6a18b6cf61",
+    "cmd_len": 1527,
+    "cmd_head": "{ echo \"=== [Z2] $(date -u +%FT%TZ) ===\"; H=$HOME; echo \"---"
+  }
+}
