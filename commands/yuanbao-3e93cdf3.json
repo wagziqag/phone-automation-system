@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [CHAIN_MI9]; date -u +%FT%TZ; echo [GW]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | head -c 400; echo; echo [MODELS]; timeout 5 curl -s -m3 http://127.0.0.1:18901/v1/models </dev/null | head -c 260; echo; echo [FALLBACK]; timeout 6 cat $HOME/fallback_config.json 2>/dev/null | head -c 900; echo; echo [TIERS]; for p in 18899 18900 4000 8787 18914 19050 18901 1883; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [KWS]; timeout 4 curl -s -m3 http://127.0.0.1:19050/health </dev/null | head -c 240; echo; echo [ASR]; timeout 4 curl -s -m3 http://127.0.0.1:18914/health </dev/null | head -c 240; echo; echo [BRIDGE]; timeout 6 ps -ef 2>/dev/null | grep -E \"mic_upstream_bridge|orchestrator\" | grep -v grep | head -3; timeout 6 tail -4 $HOME/mic_bridge_run.log 2>/dev/null; echo [KEYWORDS]; timeout 6 cat $HOME/kws-model/keywords.txt 2>/dev/null | head -3; echo [DB]; timeout 10 find $HOME -maxdepth 3 \\( -iname \"*.sqlite\" -o -iname \"*.lxp\" -o -iname \"*snapshot*\" \\) 2>/dev/null | head -14; echo [END]",
+  "cmd": "echo [CHAIN_MI9]; date -u +%FT%TZ; echo [GW]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | head -c 400; echo; echo [MODELS]; timeout 5 curl -s -m3 http://127.0.0.1:18901/v1/models </dev/null | head -c 260; echo; echo [FALLBACK]; timeout 6 cat $HOME/fallback_config.json 2>/dev/null | head -c 900; echo; echo [TIERS]; for p in 18899 18900 4000 8787 18914 19050 18901 1883; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [KWS]; timeout 4 curl -s -m3 http://127.0.0.1:19050/health </dev/null | head -c 240; echo; echo [ASR]; timeout 4 curl -s -m3 http://127.0.0.1:18914/health </dev/null | head -c 240; echo; echo [BRIDGE]; timeout 6 ps -ef 2>/dev/null | grep -E \"mic_upstream_bridge|orchestrator\" | grep -v grep | head -3; timeout 6 tail -4 $HOME/mic_bridge_run.log 2>/dev/null; echo [KEYWORDS]; timeout 6 cat $HOME/kws-model/keywords.txt 2>/dev/null | head -3; echo [DB]; timeout 10 find $HOME -maxdepth 3 \\( -iname \"*.sqlite\" -o -iname \"*.lxp\" -o -iname \"*snapshot*\" \\) 2>/dev/null | head -14; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T02:18:37Z",
+  "request_id": "3e93cdf3-7988-4ec8-b02f-b7fdab756b10"
+}
