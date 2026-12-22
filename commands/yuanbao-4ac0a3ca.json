@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [AQ-MIN] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 192.168.43.103:5555\"; D=/sdcard/Android/data/com.lx04.capsule/files; timeout 8 $ADB shell \"logcat -c\" </dev/null; timeout 15 $ADB shell \"am broadcast -a com.lx04.capsule.VOSK_START -n com.lx04.capsule/.VoskWakeReceiver\" </dev/null 2>&1 | tail -1; sleep 6; echo \"[LOG]\"; timeout 10 $ADB shell \"logcat -d | grep -i -E 'VOSK|VoskAPI' | tail -6\" </dev/null; echo \"[PID]\"; timeout 8 $ADB shell \"ps -A | grep -i capsule | head -1\" </dev/null; echo \"[TXT]\"; timeout 8 $ADB shell \"cat $D/vosk_text.txt 2>/dev/null | tail -3; echo OK\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:1400])\"; echo; echo END",
+  "cmd": "{ echo \"=== [AQ-MIN] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 192.168.43.103:5555\"; D=/sdcard/Android/data/com.lx04.capsule/files; timeout 8 $ADB shell \"logcat -c\" </dev/null; timeout 15 $ADB shell \"am broadcast -a com.lx04.capsule.VOSK_START -n com.lx04.capsule/.VoskWakeReceiver\" </dev/null 2>&1 | tail -1; sleep 6; echo \"[LOG]\"; timeout 10 $ADB shell \"logcat -d | grep -i -E 'VOSK|VoskAPI' | tail -6\" </dev/null; echo \"[PID]\"; timeout 8 $ADB shell \"ps -A | grep -i capsule | head -1\" </dev/null; echo \"[TXT]\"; timeout 8 $ADB shell \"cat $D/vosk_text.txt 2>/dev/null | tail -3; echo OK\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:1400])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T02:21:35Z",
+  "request_id": "4ac0a3ca-537b-4767-92f8-8d13b0cef8d4"
+}
