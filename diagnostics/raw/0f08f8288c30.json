@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:21:22Z",
+  "schema_version": "2",
+  "cmd_id": "0f08f8288c30",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0f08f8288c30",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [CA-BORROW-PROBE] 2026-12-22T08:21:09Z ===\n--- A1 CtlServer routes ---\n21: * ? Termux ? voice_turn ???????????????? root??? am broadcast?\n196:            } else if (route.startsWith(\"/res/\")) {\n211:            } else if (\"/world\".equals(route)) {\n217:            } else if (\"/dev\".equals(route)) {\n297:           } else if (\"/reload\".equals(route)) {\nA_END\n--- A2 LX04 TTS assets ---\n/data/data/com.termux/files/usr/bin/termux-tts-speak\npackage:com.termux.api\npackage:com.iflytek.vflynote\nT_END\n--- A3 avatar instances + mute + stop chain ---\n207:    <button id=\"btn-auto\">????</button>\n888:  function drawAvatar(ctx, P, x, gy, sc, theme) {\n1138:    drawAvatar(ctx, P, this.x, this.y, this.scale, this.theme);\n1266:      this.impl = kind === 'live2d' ? new Live2DAvatar(cfg) : new SpriteAvatar(cfg);\n1310:  var AUTO_MUTE = true;\n1312:  function audible() {\n1313:    if (!AUTO_MUTE) return true;\n2840:    AUTO_MUTE = !!sim.auto;\n3033:  document.getElementById('btn-auto').onclick = function () {\n3633:  var bAuto = document.getElementById('btn-auto');\n4055:  var WREV = 0;\n4056:  function worldPoll() {\n4060:          if (!w || !w.rev || w.rev === WREV) return;\n4061:          WREV = w.rev;\n4082:  setInterval(worldPoll, 2000);\n4083:  try { worldPoll(); } catch (e) { }\nV_END\n--- A4 greet persistence (2 reads, 4s gap) ---\n{\"rev\": 1797927539, \"gen\": 1452, \"note\": \"? ?? n=382\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"gen\": 1452, \"hist\": [\"GEN1449 room+\", \"GEN1450 street+\", \n{\"rev\": 1797927539, \"gen\": 1452, \"note\": \"? ?? n=382\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"gen\": 1452, \"hist\": [\"GEN1449 room+\", \"GEN1450 street+\", \nG_END\n--- A5 beat/mouth/ctl ---\nBEAT=1797927670 1 424\nMOUTH=0.0\nCTL=window.__CTL && window.__CTL(\"t\":1797927033); window.__CTL(\"act\":\"stop\");\nB_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:21:16Z",
+    "elapsed_ms": 7352,
+    "cmd_sha256": "0ba20449c690cdcc",
+    "cmd_len": 1540,
+    "cmd_head": "{ echo \"=== [CA-BORROW-PROBE] $(date -u +%FT%TZ) ===\"; ADB=\""
+  }
+}
