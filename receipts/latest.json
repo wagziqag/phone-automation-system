@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "4dd84069b212",
+  "id": "dd72ff179b08",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[FIX503_DEPLOY]\nSPAWNED=10434\n[END]\n",
-  "output_b64": "W0ZJWDUwM19ERVBMT1ldClNQQVdORUQ9MTA0MzQKW0VORF0K",
+  "output": "=== [AW-SYNC-VOICE] 2026-12-22T02:56:37Z ===\n--- AW1 mic hardware probe (3s, temp) ---\nUnable to open PCM device (cannot open device '/dev/snd/pcmC0D0c': No such file or directory)\nCaptured 0 frames\n-rw-rw---- 1 root sdcard_rw 44 2026-12-22 10:56 /sdcard/_micprobe.wav\n/sdcard/_micprobe.wav: 1 file pulled, 0 skipped. 0.0 MB/s (44 bytes in 0.023s)\n[MIC] frames=0 rms=0.0 peak=0\n--- AW2 open 60s window ---\nBroadcast completed: result=0\n[SAY_NOW] dakai / xiayu / guanbi\n--- AW3 t+20 ---\n12-22 10:56:42.432 24881 24881 I VOSK    : start=ok auto_stop_ms=60000\n12-22 10:56:42.432 24881 24881 I VOSK    : start=ok\nT1_END\n--- AW4 t+40 ---\nT2_END\n--- AW5 t+62 final ---\n12-22 10:57:42.432 24881 24881 I VOSK    : auto_stop fired ms=60000\n12-22 10:57:42.817 24881 24881 I VOSK    : stop=ok released\nT3_END\n--- AW6 state ---\nu0_a56       24881 12116 1789160 166232 SyS_epoll_wait a9717268 S com.lx04.capsule\nAUDIO_SESS=9\nS_END\nEND\n\nEND\n",
+  "output_b64": "PT09IFtBVy1TWU5DLVZPSUNFXSAyMDI2LTEyLTIyVDAyOjU2OjM3WiA9PT0KLS0tIEFXMSBtaWMgaGFyZHdhcmUgcHJvYmUgKDNzLCB0ZW1wKSAtLS0KVW5hYmxlIHRvIG9wZW4gUENNIGRldmljZSAoY2Fubm90IG9wZW4gZGV2aWNlICcvZGV2L3NuZC9wY21DMEQwYyc6IE5vIHN1Y2ggZmlsZSBvciBkaXJlY3RvcnkpCkNhcHR1cmVkIDAgZnJhbWVzCi1ydy1ydy0tLS0gMSByb290IHNkY2FyZF9ydyA0NCAyMDI2LTEyLTIyIDEwOjU2IC9zZGNhcmQvX21pY3Byb2JlLndhdgovc2RjYXJkL19taWNwcm9iZS53YXY6IDEgZmlsZSBwdWxsZWQsIDAgc2tpcHBlZC4gMC4wIE1CL3MgKDQ0IGJ5dGVzIGluIDAuMDIzcykKW01JQ10gZnJhbWVzPTAgcm1zPTAuMCBwZWFrPTAKLS0tIEFXMiBvcGVuIDYwcyB3aW5kb3cgLS0tCkJyb2FkY2FzdCBjb21wbGV0ZWQ6IHJlc3VsdD0wCltTQVlfTk9XXSBkYWthaSAvIHhpYXl1IC8gZ3VhbmJpCi0tLSBBVzMgdCsyMCAtLS0KMTItMjIgMTA6NTY6NDIuNDMyIDI0ODgxIDI0ODgxIEkgVk9TSyAgICA6IHN0YXJ0PW9rIGF1dG9fc3RvcF9tcz02MDAwMAoxMi0yMiAxMDo1Njo0Mi40MzIgMjQ4ODEgMjQ4ODEgSSBWT1NLICAgIDogc3RhcnQ9b2sKVDFfRU5ECi0tLSBBVzQgdCs0MCAtLS0KVDJfRU5ECi0tLSBBVzUgdCs2MiBmaW5hbCAtLS0KMTItMjIgMTA6NTc6NDIuNDMyIDI0ODgxIDI0ODgxIEkgVk9TSyAgICA6IGF1dG9fc3RvcCBmaXJlZCBtcz02MDAwMAoxMi0yMiAxMDo1Nzo0Mi44MTcgMjQ4ODEgMjQ4ODEgSSBWT1NLICAgIDogc3RvcD1vayByZWxlYXNlZApUM19FTkQKLS0tIEFXNiBzdGF0ZSAtLS0KdTBfYTU2ICAgICAgIDI0ODgxIDEyMTE2IDE3ODkxNjAgMTY2MjMyIFN5U19lcG9sbF93YWl0IGE5NzE3MjY4IFMgY29tLmx4MDQuY2Fwc3VsZQpBVURJT19TRVNTPTkKU19FTkQKRU5ECgpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-22T02:55:40Z",
+  "received_at": "2026-12-22T02:57:46Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
