@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FO_DEPLOY]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/verify_failover.sh?nocache=$(date +%s)\" -o $HOME/_fo.json && python3 -c \"import json,base64;open(\\\"$HOME/verify_failover.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_fo.json\\\"))[\\\"content\\\"]))\"; setsid sh -c \"bash $HOME/verify_failover.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cmd": "echo [FO_DEPLOY]; cd $HOME; curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/verify_failover.sh?nocache=$(date +%s)\" -o $HOME/_fo.json && python3 -c \"import json,base64;open(\\\"$HOME/verify_failover.sh\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_fo.json\\\"))[\\\"content\\\"]))\"; setsid sh -c \"bash $HOME/verify_failover.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T04:15:53Z",
+  "request_id": "b868168d-6ec8-455a-ab39-8e4a9a3edc81"
+}
