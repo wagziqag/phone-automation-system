@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:47:21Z",
+  "schema_version": "2",
+  "cmd_id": "9fb872217a11",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9fb872217a11",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AE-DEPLOY] 2026-12-22T01:46:59Z ===\n--- AE1 cert gate ---\n[CERT]=184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\n[CERT_MATCH]\nPerforming Streamed Install\nSuccess\n--- AE2 apk content ---\n   469480  2026-12-22 09:44   classes.dex   8985628  2026-12-22 09:44   lib/armeabi-v7a/libvosk.so \n--- AE3 receiver registered ---\n--- AE4 unzip model ---\n[MODEL] 66M\t/data/data/com.termux/files/home/_model_out/vosk-model-small-cn-0.22 \n--- AE5 push model (bg) ---\n[PUSH_STARTED]\n--- AE6 post ---\n    versionCode=23 minSdk=26 targetSdk=27\n27\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:47:07Z",
+    "elapsed_ms": 7640,
+    "cmd_sha256": "b14d392f21c78b1c",
+    "cmd_len": 1626,
+    "cmd_head": "{ echo \"=== [AE-DEPLOY] $(date -u +%FT%TZ) ===\"; H=$HOME; AD"
+  }
+}
