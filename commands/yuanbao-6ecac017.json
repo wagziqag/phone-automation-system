@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V22_RESTART]; timeout 8 cat $HOME/capsule_restart_v22.log 2>/dev/null | head -60; echo [END]",
+  "cmd": "echo [V22_RESTART]; timeout 8 cat $HOME/capsule_restart_v22.log 2>/dev/null | head -60; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T00:16:06Z",
+  "request_id": "6ecac017-b4c4-4657-b6eb-f6db346a65e9"
+}
