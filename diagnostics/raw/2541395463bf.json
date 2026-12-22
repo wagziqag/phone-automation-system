@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:26:43Z",
+  "schema_version": "2",
+  "cmd_id": "2541395463bf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2541395463bf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [CC-TTS-BRIDGE] 2026-12-22T08:26:32Z ===\n--- C1 reload route src ---\n                resp = appver(q);\n            } else if (\"/heal\".equals(route)) {\n                resp = heal(q);\n            } else if (\"/ver\".equals(route)) {\n               resp = ver(q);\n           } else if (\"/reload\".equals(route)) {\n               resp = reload(q);\n           } else if (\"/meminfo\".equals(route)) {\n               int[] m = L2DStage.memState(ctx);\n               resp = \"{\\\"ok\\\":true,\\\"lv\\\":\" + m[0] + \",\\\"availMb\\\":\" + m[1] + \"}\";\n           } else if (\"/msgread\".equals(route)) {\n                MsgStore.markAllRead(ctx);\n                resp = \"{\\\"ok\\\":true,\\\"unread\\\":0,\\\"total\\\":\" + MsgStore.total(ctx) + \"}\";\n            } else if (\"/msgclear\".equals(route)) {\n\nC_END\n--- C2 DesktopActivity TTS + JS bridge ---\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:21:    private android.speech.tts.TextToSpeech tts;\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:52:                wv.addJavascriptInterface(new Object() {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:64:                tts = new android.speech.tts.TextToSpeech(this, new android.speech.tts.TextToSpeech.OnInitListener() {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:67:                            if (st == android.speech.tts.TextToSpeech.SUCCESS) {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:69:                                int lr = tts.setLanguage(java.util.Locale.CHINA);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:70:                                if (lr == android.speech.tts.TextToSpeech.LANG_MISSING_DATA\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:71:                                        || lr == android.speech.tts.TextToSpeech.LANG_NOT_SUPPORTED) {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:72:                                    tts.setLanguage(java.util.Locale.US);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:77:                                    String eng = tts.getDefaultEngine();\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:80:                                        tts.setPitch(1.0f);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:81:                                        tts.setSp\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:26:36Z",
+    "elapsed_ms": 4374,
+    "cmd_sha256": "3223ddc8020615de",
+    "cmd_len": 1297,
+    "cmd_head": "{ echo \"=== [CC-TTS-BRIDGE] $(date -u +%FT%TZ) ===\"; S=$HOME"
+  }
+}
