@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:37:58Z",
+  "schema_version": "2",
+  "cmd_id": "9ea8ed86cb6f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9ea8ed86cb6f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AU-GUARDV2-VOICE] 2026-12-22T02:37:13Z ===\n[GUARD_V2] guard_count=1 stop=1 start=1\n--- AU2 open 30s voice window ---\nBroadcast completed: result=0\n[SAY_NOW] dakai / xiayu / doubao doubao\n[MID]\nM_END\n[FINAL]\n12-22 10:37:18.289 24881 24881 I VOSK    : start=ok auto_stop_ms=30000\n12-22 10:37:48.290 24881 24881 I VOSK    : auto_stop fired ms=30000\n12-22 10:37:48.608 24881 24881 I VOSK    : stop=ok released\nF_END\n[PS]\nu0_a56       24881 12116 1587904 169540 SyS_epoll_wait a9717268 S com.lx04.capsule\nP_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:37:51Z",
+    "elapsed_ms": 38080,
+    "cmd_sha256": "79a0dfe5f871535c",
+    "cmd_len": 2784,
+    "cmd_head": "{ echo \"=== [AU-GUARDV2-VOICE] $(date -u +%FT%TZ) ===\"; echo"
+  }
+}
