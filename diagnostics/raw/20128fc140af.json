@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:37:47Z",
+  "schema_version": "2",
+  "cmd_id": "20128fc140af",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "20128fc140af",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AA-VOSK-PREP] 2026-12-22T01:37:43Z ===\n[BACKUP] .bak_VOSK_1797903463 (build8.sh + AndroidManifest.xml)\n[BACKUP_APK] /data/data/com.termux/files/home/_cur.apk (original pulled at Z1)\n[AAR] classes.jar=16348 so=8274048\n[JNA] aar 494725\n[JNAJAR] /data/data/com.termux/files/home/_vosk_build/jna/classes.jar 208468\n[SRC] VoskBridge.java\n[SRC] VoskWakeReceiver.java\n[MANIFEST] receiver added\n[BUILD_SCRIPT] /data/data/com.termux/files/home/capsule/build_vosk.sh bytes=2666\n[DIFF_CHECK] voskjar=3 jnajar_in=3 so_in=1\n[BUILD_STARTED] log=/data/data/com.termux/files/home/vosk_build.log\n[END_PREP]\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:37:45Z",
+    "elapsed_ms": 2432,
+    "cmd_sha256": "aeb019e31ef4bd31",
+    "cmd_len": 8715,
+    "cmd_head": "{ echo \"=== [AA-VOSK-PREP] $(date -u +%FT%TZ) ===\"; echo 'aW"
+  }
+}
