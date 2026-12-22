@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:07:02Z",
+  "schema_version": "2",
+  "cmd_id": "962f7ea05f76",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "962f7ea05f76",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BW-RETRY] 2026-12-22T08:06:57Z ===\n--- X1 hex out.json ---\n7b2274223a20313739373932363436342c2022736179223a2022e8b186e58c85e59ca8e591a2222c2022647572223a20347d\nH_END\n--- X2 wiring ---\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:2:   - ??: window.__OB({\"t\":..,\"say\":\"...\",\"dur\":6,\"expr\":\"happy\",\"act\":\"nod\"})\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:9:  function mouth(dur) {\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:22:    try { if (window.LXVoice && window.LXVoice.stop) window.LXVoice.stop(); } catch (e) { }\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:25:  window.__OBS = stopAll;\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:27:  window.__OB = function (o) {\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:40:    try { if (window.LXVoice && window.LXVoice.say && o.say) window.LXVoice.say(String(o.say)); } catch (e1) { }\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:41:    mouth(o.dur || Math.min(9, 0.42 * String(o.say || '').length + 1.2));\nO_END\n--- X3 step4 idempotent ---\nRECV=$(grep -h StageReceiver /data/data/com.termux/files/home/phone-automation-system/world/deploy_inject.sh /data/data/com.termux/files/home/phone-automation-system/world/inject_one.sh | wc -l)\n--- X4 inject once ---\n/system/bin/sh: node: not found\nI_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:06:58Z",
+    "elapsed_ms": 499,
+    "cmd_sha256": "36813af10e450265",
+    "cmd_len": 1082,
+    "cmd_head": "{ echo \"=== [BW-RETRY] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s "
+  }
+}
