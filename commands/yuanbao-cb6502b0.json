@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [CMD_SRC]; date -u +%FT%TZ; echo [LAUNCHERCMD]; timeout 10 cat $D/LauncherCmd.java 2>/dev/null | A | head -c 4400; echo; echo [EDIT_METHODS]; timeout 12 grep -nE \"void |private |public |Switch|CheckBox|setOnChecked|addView|LinearLayout|TextView|Button\" $D/MenuEditActivity.java 2>/dev/null | A | tail -60; echo [END]",
+  "cmd": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [CMD_SRC]; date -u +%FT%TZ; echo [LAUNCHERCMD]; timeout 10 cat $D/LauncherCmd.java 2>/dev/null | A | head -c 4400; echo; echo [EDIT_METHODS]; timeout 12 grep -nE \"void |private |public |Switch|CheckBox|setOnChecked|addView|LinearLayout|TextView|Button\" $D/MenuEditActivity.java 2>/dev/null | A | tail -60; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:51:23Z",
+  "request_id": "cb6502b0-21f4-4ef2-9306-65a428b40a8d"
+}
