@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:54:59Z",
+  "schema_version": "2",
+  "cmd_id": "c8c4399d66a3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c8c4399d66a3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AH-VERIFY] 2026-12-22T01:54:36Z ===\n--- AH1 apk libs ---\n  8985628  2026-12-22 09:52   lib/armeabi-v7a/libvosk.so    101444  2026-12-22 09:52   lib/armeabi-v7a/libjnidispatch.so \n--- AH2 install ---\nPerforming Streamed Install\nSuccess\n--- AH3 native dir ---\ntotal 8880 -rwxr-xr-x 1 system system  101444 2026-12-22 09:52 libjnidispatch.so -rwxr-xr-x 1 system system 8985628 2026-12-22 09:52 libvosk.so \n--- AH4 clear logcat + START ---\nBroadcasting: Intent { act=com.lx04.capsule.VOSK_START flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver }\nBroadcast completed: result=0\n--- AH5 VOSK log ---\n--- AH6 grammar hot-swap ---\nBroadcasting: Intent { act=com.lx04.capsule.VOSK_GRAMMAR flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver (has extras) }\nBroadcast completed: result=0\n12-22 09:54:46.607 31970 31970 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n12-22 09:54:46.608 31970 31970 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 2 states and 2 arcs.\n12-22 09:54:46.608 31970 31970 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 2 states and 2 arcs.\n12-22 09:54:46.626 31970 31970 I VOSK    : start=ok\n12-22 09:54:51.986 31970 31970 E VoskAPI : SetGrm():recognizer.cc:278) Can't add grammar to already running recognizer\n12-22 09:54:52.137 32663 32663 F DEBUG   :     #01 pc 0055a25f  /data/app/com.lx04.capsule-AE3-5ljTlqAqq4jSMZsZPQ==/lib/arm/libvosk.so (offset 0x2f8000)\n--- AH7 state ---\nu0_a56       32676 12116 1167624  58984 SyS_epoll_wait a9717268 S com.lx04.capsule\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:54:56Z",
+    "elapsed_ms": 19853,
+    "cmd_sha256": "f37dad992f8971b9",
+    "cmd_len": 1438,
+    "cmd_head": "{ echo \"=== [AH-VERIFY] $(date -u +%FT%TZ) ===\"; H=$HOME; AD"
+  }
+}
