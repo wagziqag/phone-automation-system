@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:00:28Z",
+  "schema_version": "2",
+  "cmd_id": "c67e95351dd3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c67e95351dd3",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [L-AUDIT] 2026-12-22T00:00:06Z ===\n--- L1 keywords files ---\n/data/data/com.termux/files/home/kws-model/keywords.txt\n/data/data/com.termux/files/home/kws-model/keywords.txt.bak_1797883989\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords.txt\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt\n/data/data/com.termux/files/home/o_kws74112.txt\n/data/data/com.termux/files/home/lx04voice/keywords.txt\n--- L2 keyword content (base64, no utf8 cut) ---\n--- L3 refs (ascii paths only) ---\n/data/data/com.termux/files/home/_fix_i.py\n/data/data/com.termux/files/home/diag2.py\n/data/data/com.termux/files/home/diag_kws.py\n/data/data/com.termux/files/home/kws_server.py\n/data/data/com.termux/files/home/kwsd2.py\n/data/data/com.termux/files/home/mic_upstream_bridge.py\n/data/data/com.termux/files/home/pt_kws.py\n/data/data/com.termux/files/home/trace_probe.py\n/data/data/com.termux/files/home/deploy2.sh\n/data/data/com.termux/files/home/deploy3.sh\n/data/data/com.termux/files/home/deploy4.sh\n/data/data/com.termux/files/home/deploy_portclean.sh\n/data/data/com.termux/files/home/e2e.sh\n/data/data/com.termux/files/home/j_e275827.sh\n/data/data/com.termux/files/home/j_fx787978.sh\n/data/data/com.termux/files/home/j_kc74633.sh\n/data/data/com.termux/files/home/j_kw262481.sh\n/data/data/com.termux/files/home/j_no801826.sh\n/data/data/com.termux/files/home/j_vol786491.sh\n/data/data/com.termux/files/home/j_wk71656.sh\n/data/data/com.termux/files/home/m9mic.sh\n/data/data/com.termux/files/home/micpull.sh\n/data/data/com.termux/files/home/start-gateways.sh\n/data/data/com.termux/files/home/o_chk75630.txt\n/data/data/com.termux/files/home/o_chk75936.txt\n/data/data/com.termux/files/home/o_fin789146.txt\n/data/data/com.termux/files/home/o_fx787978.txt\n/data/data/com.termux/files/home/o_gr67432.txt\n/data/data/com.termux/files/home/o_kb74609.txt\n/data/data/com.termux/files/home/o_kw62368.txt\n/data/data/com.termux/files/home/o_kws74112.txt\n/data/data/com.termux/files/home/o_no801826.txt\n/data/data/com.termux/files/home/o_prm76413.txt\n/data/data/com.termux/files/home/o_rl274962.txt\n/data/data/com.termux/files/home/o_rl74926.txt\n/data/data/com.termux/files/home/o_rs67540.txt\n/data/data/com.termux/files/home/o_rs74838.txt\n/data/data/com.termux/files/home/o_rs77161.txt\n/data/data/com.termux/files/home/o_rv75165.txt\n/data/data/com.termux/files/home/o_say76246.txt\n--- L4 kws proc cmdline ---\n/proc/16905/cmdline :: /data/data/com.termux/files/usr/bin/sh -c { echo \"=== [L-AUDIT] $(date -u +%FT%TZ) ===\"; echo \"--- L1 keywords files ---\"; timeout 10 sh -c \"find $HOME -maxdepth 3 -iname '*keyword*' -o -iname '*kws*txt' 2>/dev/null | head -30\"; echo \"--- L2 keyword content (base64, no utf8 cut) ---\"; for f in \"$HOME/keywords.txt\" \"$HOME/kws/keywords.txt\" \"$HOME/asr14/keywords.txt\" \"$HOME/lx04/keywords.txt\"; do timeout 5 sh -c \"test -f $f && echo [F] $f && base64 -w0 $f && echo\"; done; echo \"--- L3 refs (ascii paths only) ---\"; timeout 15 sh -c \"grep -rln -E 'xiaoi|doubao|keywords|keyword_file|kws.*txt|19050|19051' $HOME/*.py $HOME/*.sh $HOME/*.txt $HOME/*.json $HOME/.termux/boot/*.sh 2>/dev/null | head -40\"; echo \"--- L4 kws proc cmdline ---\"; timeout 8 sh -c \"for f in /proc/[0-9]*/cmdline; do c=\\$(tr '\u0000' ' ' < \\$f 2>/dev/null); case \\\"\\$c\\\" in *kws_server*|*keyword*) echo \\\"\\$f :: \\$c\\\";; esac; \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:00:08Z",
+    "elapsed_ms": 1911,
+    "via": "relay",
+    "attempt_id": "c67e95351dd3",
+    "fence_seen": 31060,
+    "cmd_sha256": "799a0f463b57e202",
+    "cmd_len": 1642,
+    "cmd_head": "{ echo \"=== [L-AUDIT] $(date -u +%FT%TZ) ===\"; echo \"--- L1 "
+  }
+}
