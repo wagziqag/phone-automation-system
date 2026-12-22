@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:17:13Z",
+  "schema_version": "2",
+  "cmd_id": "01d22723b4d2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "01d22723b4d2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BN-FINAL-DIAG] 2026-12-22T07:17:04Z ===\n--- BN1 auto/say loop in desktop_v3 ---\n47:  .wrap { max-width: 1000px; margin: 0 auto; padding: 18px 16px 28px; }\n52:    position: relative; width: 100%; border-radius: 16px; overflow: hidden;\n56:  canvas#stage { display: block; width: 100%; height: auto; touch-action: none; cursor: pointer; }\n78:  .kv { display: grid; grid-template-columns: auto auto; gap: 1px 10px; }\n83:  .need i { display: block; height: 6px; background: rgba(255,255,255,.13); border-radius: 99px; overflow: hidden; }\n111:    .bar { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }\n116:    .panel.kv { font-size: 9.5px; line-height: 1.28; max-height: 42vh; overflow: hidden; }\n117:    .clockbar { left: auto; right: 12px; bottom: 10px; }\n143:<div id=\"errbox\" style=\"position:fixed;left:0;top:0;right:0;z-index:99999;background:#3a0d0d;color:#ffb3b3;font:12px/1.4 monospace;padding:6px 8px;display:none;white-space:pre-wrap;max-height:40vh;overflow:auto\"></div>\n207:    <button id=\"btn-auto\">????</button>\n278:    q: function (k) { return 1 - Math.cos(k * Math.PI * 2.2) * Math.exp(-k * 4.2) * 0.92; },\n454:    ctx.beginPath(); ctx.ellipse(-31.7, -156, 2.7, 4.2, -0.16, 0, Math.PI * 2); ctx.fill();\n455:    ctx.beginPath(); ctx.ellipse(31.7, -156, 2.7, 4.2, 0.16, 0, Math.PI * 2); ctx.fill();\n511:    drawEye(ctx, -14.2, -163.5, P, T, -1);\n512:    drawEye(ctx, 14.2, -163.5, P, T, 1);\n621:      ctx.beginPath(); ctx.ellipse(0, cy + 4.2 + mo * 3.4, 3.0, 1.8 + mo * 1.0, 0, 0, Math.PI * 2); ctx.fill();\n775:    ctx.quadraticCurveTo(-4.2, SH_Y + 13.5, 0, SH_Y + 7.5);\n776:    ctx.quadraticCurveTo(4.2, SH_Y + 13.5, 9, SH_Y + 11.5);\n1044:    this.state = 'idle';\n1059:  SpriteAvatar.prototype.mood = function (n) { this.moodName = n || 'idle'; return this.moodName; };\n1165:    this.state = 'idle';\n1182:  Live2DAvatar.prototype.mood = function (n) { this.moodName = n || 'idle'; return this.moodName; };\n1310:  var AUTO_MUTE = true;\n1313:    if (!AUTO_MUTE) return true;\n1336:      else if (name === 'eat') { this.blip(420, 0.08, 'square', 0.05); setTimeout(function () { self.blip(320, 0.1, 'square', 0.05); }, 130); }\n1337:      else if (name === 'ding') { this.blip(880, 0.1, 'triangle', 0.06); setTimeout(function () { self.blip(1180, 0.14, 'triangle', 0.05); }, 90); }\nD_END\n--- BN2 ctl.js/outbox.js keys ---\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:2:   - ??: window.__OB({\"t\":..,\"say\":\"...\",\"dur\":6,\"expr\":\"happy\",\"act\":\"nod\"})\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:9:  function mouth(dur) {\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:31:    try { if (window.LXLog) window.LXLog.log('ob_hit ' + o.t + ' ' + (o.say || '')); } catch (e) { }\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:40:    try { if (window.LXVoice && window.LXVoice.say && o.say) window.LXVoice.say(String(o.say)); } catch (e1) { }\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js:41:    mouth(o.dur || Math.min(9, 0.42 * String(o.say || '').length + 1.2));\nC_END\n--- BN3 live state ---\nMOUTH=0.0\nBEAT=1797923821 1 63\n\nVOSK=hello-outbox\n\nOUT={\"t\": 1797897596, \"say\": \"????????\", \"dur\": 5}\nE_END\n--- BN4 MI9 world dir + worldgen ---\ndeploy_inject.sh\ninject_one.sh\nlx04_verify.js\nparse_intent.js\nselftest_matrix.txt\nworld_bridge.js\nworld_core.js\n7:3. ?\"???? + ????\"????????? world.json\n9:4. ??? LX04 ? /world ??????? worldPoll ??\n12:  python3 worldgen.py            # ???\n13:  python3 worldg\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:17:07Z",
+    "elapsed_ms": 3774,
+    "cmd_sha256": "8877de66578f3d31",
+    "cmd_len": 1712,
+    "cmd_head": "{ echo \"=== [BN-FINAL-DIAG] $(date -u +%FT%TZ) ===\"; ADB=\"ad"
+  }
+}
