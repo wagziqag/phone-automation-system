@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [ML_STATE]; date -u +%FT%TZ; echo [ADB]; timeout 8 adb -s 192.168.43.103:5555 get-state 2>&1 | head -2; echo [PKGS_D]; timeout 20 adb -s 192.168.43.103:5555 shell \"pm list packages -d\" </dev/null 2>&1 | grep -iE \"mico|launcher\" | head -10; echo [DUMP]; timeout 25 adb -s 192.168.43.103:5555 shell \"dumpsys package com.xiaomi.micolauncher\" </dev/null 2>&1 | grep -iE \"enabled|disabled|hidden|suspend|stopped|versionName|codePath|firstInstall|lastUpdate|User 0\" | head -30; echo [RESTR]; timeout 20 adb -s 192.168.43.103:5555 shell \"cat /data/system/users/0/package-restrictions.xml\" </dev/null 2>&1 | grep -iE \"micolauncher|enabled\" | head -20; echo [HOME]; timeout 25 adb -s 192.168.43.103:5555 shell \"dumpsys activity activities\" </dev/null 2>&1 | grep -iE \"mHomeActivity|mResumedActivity|topResumed\" | head -8; echo [POLICY]; timeout 20 adb -s 192.168.43.103:5555 shell \"dumpsys device_policy\" </dev/null 2>&1 | grep -iE \"device_owner|admin|disabled\" | head -12; echo [END]",
+  "cmd": "echo [ML_STATE]; date -u +%FT%TZ; echo [ADB]; timeout 8 adb -s 192.168.43.103:5555 get-state 2>&1 | head -2; echo [PKGS_D]; timeout 20 adb -s 192.168.43.103:5555 shell \"pm list packages -d\" </dev/null 2>&1 | grep -iE \"mico|launcher\" | head -10; echo [DUMP]; timeout 25 adb -s 192.168.43.103:5555 shell \"dumpsys package com.xiaomi.micolauncher\" </dev/null 2>&1 | grep -iE \"enabled|disabled|hidden|suspend|stopped|versionName|codePath|firstInstall|lastUpdate|User 0\" | head -30; echo [RESTR]; timeout 20 adb -s 192.168.43.103:5555 shell \"cat /data/system/users/0/package-restrictions.xml\" </dev/null 2>&1 | grep -iE \"micolauncher|enabled\" | head -20; echo [HOME]; timeout 25 adb -s 192.168.43.103:5555 shell \"dumpsys activity activities\" </dev/null 2>&1 | grep -iE \"mHomeActivity|mResumedActivity|topResumed\" | head -8; echo [POLICY]; timeout 20 adb -s 192.168.43.103:5555 shell \"dumpsys device_policy\" </dev/null 2>&1 | grep -iE \"device_owner|admin|disabled\" | head -12; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T06:00:58Z",
+  "request_id": "bf5fc201-628c-48e8-898f-7c800dabacf5"
+}
