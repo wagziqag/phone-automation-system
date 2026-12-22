@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:10:37Z",
+  "schema_version": "2",
+  "cmd_id": "fbdc3913a206",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fbdc3913a206",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BX-STEP34-TAIL] 2026-12-22T08:10:22Z ===\n--- Y1 node bin ---\nN_END\n--- Y2 ctl.js ---\n0 /sdcard/Android/data/com.lx04.capsule/files/res/ctl.js\nwindow.__CTL && window.__CTL({\"t\":1797926663,\"act\":\"stop\"});\nC_END\n--- Y3 worldPoll body ---\n  function worldPoll() {\n    try {\n      fetch('http://127.0.0.1:18917/world', { cache: 'no-store' }).then(function (r) { return r.json(); })\n        .then(function (w) {\n          if (!w || !w.rev || w.rev === WREV) return;\n          WREV = w.rev;\n          dlog('world r' + w.rev + ' ' + (w.note || ''));\n          if (w.sceneBias) {\n            for (var k in w.sceneBias) {\n              if (evolve.live[k] != null) {\n                var nv = evolve.live[k] * (1 + (w.sceneBias[k] || 0));\n                evolve.live[k] = Math.max(0.35, Math.min(2.4, nv));\n                evoLog('wb ' + k + '=' + evolve.live[k].toFixed(2));\n              }\n            }\n            evoSave();\n          }\n          if (w.greet) { try { say(w.greet); } catch (e) { } }\n          if (w.evo && w.evo.gen != null && w.evo.gen > evolve.gen) {\n            evolve.gen = w.evo.gen;\n            if (w.evo.hist && w.evo.h\nW_END\n--- Y4 speak context ---\n      })(i);\n    }\n  }\n\n  // ???????? /res/voice/vXX.wav????????\n  function voiceSay(text) {\n    if (!audible()) return;            // ?????????????\n    // ????? TTS?LX04 ?? eSpeak NG???????? wav/babble\n    try { if (window.LXVoice && window.LXVoice.say) { window.LXVoice.say(String(text || '')); return; } } catch (eL) { }\n    var key = 7;\n    var t = String(text || '');\n    for (var i = 0; i < t.length; i++\nS_END\n--- Y5 patch node path (backup .bak_STEP4B) ---\n/data/data/com.termux/files/home/phone-automation-system/world/deploy_inject.sh:1\n/data/data/com.termux/files/home/phone-automation-system/world/inject_one.sh:1\n--- Y6 run inject once ---\n/system/bin/sh: /data/data/com.termux/files/usr/bin/node: not found\nI_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:10:23Z",
+    "elapsed_ms": 781,
+    "cmd_sha256": "d99a2a02583c6d9a",
+    "cmd_len": 1311,
+    "cmd_head": "{ echo \"=== [BX-STEP34-TAIL] $(date -u +%FT%TZ) ===\"; ADB=\"a"
+  }
+}
