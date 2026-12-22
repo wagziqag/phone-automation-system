@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DISPATCH]; date -u +%FT%TZ; S=$HOME/capsule/src/com/lx04/capsule; echo [ROOTEXEC]; timeout 8 cat $S/RootExec.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 2200; echo; echo [MENU_DISPATCH]; timeout 8 grep -n -E \"action.run|Action|setOnClick|item.type|item.target\" $S/CapsuleMenu.java 2>/dev/null | head -30; echo [FACE_ACT]; timeout 8 grep -n -E \"CapsuleMenu|Action|MenuItem|target|builtin\" $S/FaceActivity.java 2>/dev/null | head -40; echo [END]",
+  "cmd": "echo [DISPATCH]; date -u +%FT%TZ; S=$HOME/capsule/src/com/lx04/capsule; echo [ROOTEXEC]; timeout 8 cat $S/RootExec.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 2200; echo; echo [MENU_DISPATCH]; timeout 8 grep -n -E \"action.run|Action|setOnClick|item.type|item.target\" $S/CapsuleMenu.java 2>/dev/null | head -30; echo [FACE_ACT]; timeout 8 grep -n -E \"CapsuleMenu|Action|MenuItem|target|builtin\" $S/FaceActivity.java 2>/dev/null | head -40; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:01:55Z",
+  "request_id": "cbe05eb5-6625-491e-8dab-17a579566e05"
+}
