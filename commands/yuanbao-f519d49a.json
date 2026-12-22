@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [ANCHOR]; date -u +%FT%TZ; P=$HOME/capsule; echo [MANIFEST]; timeout 6 grep -n \"versionCode\\|versionName\" $P/AndroidManifest.xml 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [RESET_LINE]; timeout 6 grep -n \"new ResetDefault\" $P/src/com/lx04/capsule/MenuEditActivity.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [HELPERS]; timeout 6 grep -n \"private int dp(\\|private View button(\\|static View button(\" $P/src/com/lx04/capsule/MenuEditActivity.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [CUR_VER]; timeout 22 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule\" </dev/null 2>&1 | grep -E \"versionCode|versionName|enabled=\" | head -8; echo [ML_NOW]; timeout 22 adb -s 192.168.43.103:5555 shell \"pm list packages -d\" </dev/null 2>&1 | grep -i mico; echo [END]",
+  "cmd": "echo [ANCHOR]; date -u +%FT%TZ; P=$HOME/capsule; echo [MANIFEST]; timeout 6 grep -n \"versionCode\\|versionName\" $P/AndroidManifest.xml 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [RESET_LINE]; timeout 6 grep -n \"new ResetDefault\" $P/src/com/lx04/capsule/MenuEditActivity.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [HELPERS]; timeout 6 grep -n \"private int dp(\\|private View button(\\|static View button(\" $P/src/com/lx04/capsule/MenuEditActivity.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [CUR_VER]; timeout 22 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule\" </dev/null 2>&1 | grep -E \"versionCode|versionName|enabled=\" | head -8; echo [ML_NOW]; timeout 22 adb -s 192.168.43.103:5555 shell \"pm list packages -d\" </dev/null 2>&1 | grep -i mico; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:13:07Z",
+  "request_id": "f519d49a-5941-48cc-ae07-0538c8ab0569"
+}
