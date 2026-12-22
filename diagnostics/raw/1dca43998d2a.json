@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:45:09Z",
+  "schema_version": "2",
+  "cmd_id": "1dca43998d2a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1dca43998d2a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[LAUNCH_SRC]\n[OFM_GUARD]\n[PKG]\n  \"main\": \"./index.js\",\n  \"scripts\": {\n    \"pack:standalone\": \"node scripts/pack-standalone.mjs\",\n    \"test:package\": \"node scripts/standalone-package-test.mjs\",\n    \"start:standalone\": \"node packages/standalone/cli.mjs\",\n    \"test:standalone\": \"node scripts/standalone-test.mjs\",\n    \"test:management\": \"node scripts/standalone-management-test.mjs\",\n    \"build:standalone-channels\": \"node scripts/build-standalone-channels.mjs\",\n    \"build:standalone-ui\": \"node scripts/build-standalone-ui.mjs\",\n    \"build:magpie\": \"node scripts/build-magpie-engine.mjs\",\n    \"test:standalone-channels\": \"node scripts/standalone-channels-test.mjs\",\n    \"test\": \"node scripts/test-all.mjs\",\n    \"test:contributor\": \"node scripts/test-all.mjs --mode contributor\",\n    \"test:release\": \"node scripts/test-all.mjs --mode release\",\n    \"manifest\": \"node scripts/build-manifest.mjs\",\n    \"channel-pack\": \"node scripts/build-channel-pack.mjs\",\n    \"manifest:check\": \"node scripts/build-manifest.mjs --check\",\n    \"selftest\": \"node scripts/host-selftest.mjs\",\n    \"build:legacy-payload\": \"node scripts/build-legacy-payload.mjs\"\n[KEEP]\n#!/system/bin/sh\n# omni_gw_keep_v2.sh — 聚合网关看门狗 v2（MI9 常驻，60s 探活，失败重启+退避）\n#\n# 修 v1 的复现性缺陷（2026-12-21 冷启实证）：\n#   v1 用目录锁 `mkdir $LOCKD || exit 0` + `trap 'rmdir' EXIT`。\n#   ZeroTermux 重启时进程被强杀，trap 不执行 → 锁目录残留 →\n#   每次冷启都 `exit 0` 秒退且 omni_gw_keep.out 为 0 字节（静默 FAIL）。\n#   16:17 残留锁 → 16:33 冷启 → 7/8 OK、keep FAIL，已复现两次。\n# v2 改为 pidfile 判活：kill -0 验活进程，陈旧 pidfile 直接接管并留痕，\n#   强杀残留的只是普通文件，下次启动能自愈。\nexport HOME=/data/data/com.termux/files/home\nexport PREFIX=/data/data/com.termux/files/usr\nexport PATH=$PREFIX/bin:/system/bin\nPIDF=$HOME/.omni_gw_keep.pid\nLOG=$HOME/omni_gateway.log\nstamp() { date '+%F %T'; }\n\nif [ -f \"$PIDF\" ]; then\n  old=$(cat \"$PIDF\" 2>/dev/null)\n  if [ -n \"$old\" ] && kill -0 \"$old\" 2>/dev/null; then\n    echo \"$(stamp) KEEP v2 already running pid=$old, exit\" >> \"$LOG\"\n    exit 0\n  fi\n  echo \"$(stamp) KEEP v2 stale pidfile pid=${old:-empty}, takeover\" >> \"$LOG\"\nfi\necho $$ > \"$PIDF\"\ntrap 'rm -f \"$PIDF\" 2>/dev/null; echo \"$(date \"+%F %T\") KEEP v2 exit pid=$$\" >> \"$LOG\"' EXIT\necho \"$(stamp) KEEP v2 start pid=$$\" >> \"$LOG\"\n\nfails=0\nwhile true; do\n  if curl -s -m 6 http://127.0.0.1:18901/health >/dev/null 2>&1; then\n    fails=0\n  else\n    fails=$((fails+1))\n    echo \"$(stamp) KEEP health fail #$fails -> restart gateway\" >> \"$LOG\"\n    cd \"$HOME\" || exit 1\n    setsid nohup python3 \"$HOME/omni_fallback_gateway.py\" >> \"$HOME/omni_gateway.out\" 2>&1 < /dev/null &\n    back=$((fails*10)); [ \"$back\" -gt 60 ] && back=60\n    sleep \"$back\"\n  fi\n  sleep 60\ndone\n[GATEWAY_PS]\nu0_a264  10458     1  0  2022 ?        00:00:01 python3 /data/data/com.termux/files/home/local_trusted_chat.py 18903\nu0_a264  10515     1  0  2022 ?        00:00:01 python3 /data/data/com.termux/files/home/omni_fallback_gateway.py\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:45:06Z",
+    "elapsed_ms": 137,
+    "cmd_sha256": "f1e00cad4366dbc6",
+    "cmd_len": 426,
+    "cmd_head": "echo [LAUNCH_SRC]; echo [OFM_GUARD]; timeout 6 cat $HOME/ofm"
+  }
+}
