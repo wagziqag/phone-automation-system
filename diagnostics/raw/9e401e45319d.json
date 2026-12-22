@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T05:32:44Z",
+  "schema_version": "2",
+  "cmd_id": "9e401e45319d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9e401e45319d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[GAP_SRC]\n2026-12-22T05:32:40Z\n[KEEPV2]\n#!/system/bin/sh\n# omni_gw_keep_v2.sh   v2MI9 60s +\n#\n#  v1 2026-12-21 \n#   v1  `mkdir $LOCKD || exit 0` + `trap 'rmdir' EXIT`\n#   ZeroTermux trap    \n#    `exit 0`  omni_gw_keep.out  0  FAIL\n#   16:17   16:33   7/8 OKkeep FAIL\n# v2  pidfile kill -0  pidfile \n#   \nexport HOME=/data/data/com.termux/files/home\nexport PREFIX=/data/data/com.termux/files/usr\nexport PATH=$PREFIX/bin:/system/bin\nPIDF=$HOME/.omni_gw_keep.pid\nLOG=$HOME/omni_gateway.log\nstamp() { date '+%F %T'; }\n\nif [ -f \"$PIDF\" ]; then\n  old=$(cat \"$PIDF\" 2>/dev/null)\n  if [ -n \"$old\" ] && kill -0 \"$old\" 2>/dev/null; then\n    echo \"$(stamp) KEEP v2 already running pid=$old, exit\" >> \"$LOG\"\n    exit 0\n  fi\n  echo \"$(stamp) KEEP v2 stale pidfile pid=${old:-empty}, takeover\" >> \"$LOG\"\nfi\necho $$ > \"$PIDF\"\ntrap 'rm -f \"$PIDF\" 2>/dev/null; echo \"$(date \"+%F %T\") KEEP v2 exit pid=$$\" >> \"$LOG\"' EXIT\necho \"$(stamp) KEEP v2 start pid=$$\" >> \"$LOG\"\n\nfails=0\nwhile true; do\n  if curl -s -m 6 http://127.0.0.1:18901/health >/dev/null 2>&1; then\n    fails=0\n  else\n    fails=$((fails+1))\n    echo \"$(stamp) KEEP health fail #$fails -> restart gateway\" >> \"$LOG\"\n    cd \"$HOME\" || exit 1\n    setsid nohup python3 \"$HOME/omni_fallback_gateway.py\" >> \"$HOME/omni_gateway.out\" 2>&1 < /dev/null &\n    back=$((fails*10)); [ \"$back\" -gt 60 ] && back=60\n    sleep \"$back\"\n  fi\n  sleep 60\ndone\n\n[KEEPLOG]\n\n[KEEPLOG2]\n2026-12-22T05:15:56Z [KEEP_START] interval=20s boot_layer=UNTOUCHED\n2026-12-22T05:15:56Z [UP_AT_START] dsh already alive, keep only\n2026-12-22T05:16:36Z [DOWN] 18900 not responding, respawn\n2026-12-22T05:16:36Z [SPAWN] pid=30392 cmd=node packages/standalone/cli.mjs (port 18900)\n\n[SGTABLE]\n\n[GWOUT]\n:18901\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/omni_fallback_gateway.py\", line 285, in <module>\n    srv = make_server()\n  File \"/data/data/com.termux/files/home/omni_fallback_gateway.py\", line 279, in make_server\n    srv = ThreadingHTTPServer((\"0.0.0.0\", port), H)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 457, in __init__\n    self.server_bind()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/server.py\", line 148, in server_bind\n    socketserver.TCPServer.server_bind(self)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 478, in server_bind\n    self.socket.bind(self.server_address)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 98] Address already in use\nomni-fallback gateway listening 0.0.0.0:18901\n\n[PS]\nu0_a264   6678     1  0  2022 ?        00:00:01 python3 /data/data/com.termux/files/home/omni_fallback_gateway.py\nu0_a264  29586     1  0  2022 ?        00:00:00 sh /data/data/com.termux/files/home/dsh_direct_keep.sh\nu0_a264  30392 29586  0  2022 ?        00:00:04 node packages/standalone/cli.mjs\nu0_a264  31475     1  0  2022 ?        00:00:00 sh /data/data/com.termux/files/home/omni_gw_keep_v2.sh\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T05:32:40Z",
+    "elapsed_ms": 172,
+    "cmd_sha256": "144adb405b202cca",
+    "cmd_len": 800,
+    "cmd_head": "echo [GAP_SRC]; date -u +%FT%TZ; echo [KEEPV2]; timeout 8 ca"
+  }
+}
