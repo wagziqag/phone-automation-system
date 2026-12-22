@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:58:33Z",
+  "schema_version": "2",
+  "cmd_id": "50b4ed953b33",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "50b4ed953b33",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BS-STEP2-H1] 2026-12-22T07:58:15Z ===\n--- T1 backup page ---\nBK_OK\n--- T2 worldPoll interval ---\n4082:  setInterval(worldPoll, 90000);\nAFTER\n4082:  setInterval(worldPoll, 2000);\nI_END\n--- T3 push 6 modules to /sdcard res ---\nPUSHED=parse_intent.js\nPUSHED=world_core.js\nPUSHED=world_bridge.js\nPUSHED=lx04_verify.js\n--- T4 sync to www dir ---\nWWW=parse_intent.js\nWWW=world_core.js\nWWW=world_bridge.js\n--- T5 verify both sides ---\nSD\nparse_intent.js\nworld_bridge.js\nworld_core.js\nSee basename --help\nbasename: Needs 1 argument\nWW\nparse_intent.js\nworld_bridge.js\nworld_core.js\nSee basename --help\nbasename: Needs 1 argument\nV_END\n--- T6 worldPoll source location ---\n60:    require('./parse_intent.js'); require('./world_core.js');\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:58:16Z",
+    "elapsed_ms": 1764,
+    "cmd_sha256": "91c2db50d8978b49",
+    "cmd_len": 1734,
+    "cmd_head": "{ echo \"=== [BS-STEP2-H1] $(date -u +%FT%TZ) ===\"; ADB=\"adb "
+  }
+}
