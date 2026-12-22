@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:42:31Z",
+  "schema_version": "2",
+  "cmd_id": "a8acc48901b9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a8acc48901b9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AC-API] 2026-12-22T01:42:23Z ===\n--- AC1 0.3.32 Recognizer methods ---\nCompiled from \"Recognizer.java\"\npublic class org.vosk.Recognizer extends com.sun.jna.PointerType implements java.lang.AutoCloseable {\n  public org.vosk.Recognizer(org.vosk.Model, float);\n  public org.vosk.Recognizer(org.vosk.Model, float, org.vosk.SpeakerModel);\n  public org.vosk.Recognizer(org.vosk.Model, float, java.lang.String);\n  public void setMaxAlternatives(int);\n  public void setWords(boolean);\n  public void setSpeakerModel(org.vosk.SpeakerModel);\n  public boolean acceptWaveForm(byte[], int);\n  public boolean acceptWaveForm(short[], int);\n  public boolean acceptWaveForm(float[], int);\n  public java.lang.String getResult();\n  public java.lang.String getPartialResult();\n  public java.lang.String getFinalResult();\n  public void reset();\n  public void close();\n}\n--- AC2 0.3.75 aar ---\nhttp=200 size=13472638\n  public org.vosk.Recognizer(org.vosk.Model, float) throws java.io.IOException;\n  public org.vosk.Recognizer(org.vosk.Model, float, org.vosk.SpeakerModel) throws java.io.IOException;\n  public org.vosk.Recognizer(org.vosk.Model, float, java.lang.String) throws java.io.IOException;\n  public void setGrammar(java.lang.String);\n--- AC3 0.3.75 abi ---\n    17718  1980-02-01 00:00   classes.jar\n  8985628  1980-02-01 00:00   jni/armeabi-v7a/libvosk.so\n--- AC4 full javac log ---\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:14: error: cannot find symbol\n      if (grammar != null && grammar.length() > 2) rec.setGrammar(grammar);\n                                                      ^\n  symbol:   method setGrammar(String)\n  location: variable rec of type Recognizer\nNote: Some input files use or override a deprecated API.\nNote: Recompile with -Xlint:deprecation for details.\n1 error\n--- AC5 model dl ---\n-rw-------. 1 u0_a264 u0_a264 43898754 Dec 22 09:40 /data/data/com.termux/files/home/_vosk_model.zip\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:42:28Z",
+    "elapsed_ms": 4935,
+    "cmd_sha256": "039a5bb3fb135451",
+    "cmd_len": 1179,
+    "cmd_head": "{ echo \"=== [AC-API] $(date -u +%FT%TZ) ===\"; H=$HOME; echo "
+  }
+}
