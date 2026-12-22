@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:39:20Z",
+  "schema_version": "2",
+  "cmd_id": "62182a296985",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62182a296985",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[TRUTH_RUN]\n[0] START 2026-12-22T00:38:57Z\n[A] RESTART_CLEAN\n[A] BEFORE_PID=20576 com.lx04.capsule \nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\nStarting: Intent { cmp=com.lx04.capsule/.FaceActivity }\n[A] AFTER_PID=24993 com.lx04.capsule \n[A] VER=    versionCode=23 minSdk=26 targetSdk=27\n[B] SEG_TRUTH\n[B] LATEST=/storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/seg_253173.pcm\n/storage/emulated/0/Android/data/com.lx04.capsule/files/pcm/seg_253173.pcm: 1 file pulled, 0 skipped. 1.7 MB/s (32000 bytes in 0.018s)\n[B] BYTES=32000 N=16000 RMS=2.2 PEAK=9 CLIP=0 CLIPRATIO=0.000\n[B] HEAD=(0, 0, -1, -1, -1, -1, -1, -1, 0, -1, -1, 0)\n[B] HB={\"ts\":1797899956,\"rms\":2,\"peak\":9,\"quiet\":26,\"thr\":200,\"floor\":60,\"ring\":\"2,1,2,2,2,2,2,2\",\"state\":\"zero\",\"paused\":false}\n[B] EV:\n12-22 08:39:14 [EV] ev=seg rss_before=62 rss_after=113 switch_result=ok reason=seq=253172_n=16000_rms=2_peak=9 cfg_hash=745d30a6 avail=536\n12-22 08:39:15 [EV] ev=seg rss_before=62 rss_after=113 switch_result=ok reason=seq=253173_n=16000_rms=2_peak=9 cfg_hash=745d30a6 avail=535\n12-22 08:39:15 [EV] ev=seg rss_before=62 rss_after=113 switch_result=ok reason=seq=253174_n=16000_rms=1_peak=7 cfg_hash=745d30a6 avail=535\n12-22 08:39:16 [EV] ev=seg rss_before=62 rss_after=113 switch_result=ok reason=seq=253175_n=16000_rms=2_peak=9 cfg_hash=745d30a6 avail=535\n[C] ENDPOINTS\n[C] 18917=200\n[C] 18916=200\n[C] 18911=200\n[C] 18917_BODY={\"ok\":true,\"vol\":15,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[C] 19050={\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 1375, \"hits\": 0, \"last_rms\": 57.8, \"vad_rms\": 600}\n[C] LISTEN:\ntcp6       0      0 :::18916                :::*                    LISTEN      24993/com.lx04.capsule\ntcp6       0      0 :::18917                :::*                    LISTEN      24993/com.lx04.capsule\ntcp6       0      0 :::18911                :::*                    LISTEN      24993/com.lx04.capsule\n[9] DONE 2026-12-22T00:39:17Z\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:39:17Z",
+    "elapsed_ms": 20522,
+    "via": "relay",
+    "attempt_id": "62182a296985",
+    "fence_seen": 31274,
+    "cmd_sha256": "d0a3cb8fbad9a539",
+    "cmd_len": 434,
+    "cmd_head": "echo [TRUTH_RUN]; cd $HOME; curl -fsSL \"https://api.github.c"
+  }
+}
