@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:44:02Z",
+  "schema_version": "2",
+  "cmd_id": "3586cdf1d5c0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3586cdf1d5c0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [LX04-C] 2026-12-22T00:43:53Z ===\n--- C1 prop ---\nLX04\narmeabi-v7a\n27\n--- C2 pkg3 ---\npackage:com.termux.api package:com.termux.boot package:com.lx04.capsule package:com.termux.tasker package:com.sogou.speech.offlineservice package:com.termux \n--- C3 capsule svc cnt ---\n1\n--- C4 http ---\n18917=/system/bin/sh: curl: not found\n 18916=/system/bin/sh: curl: not found\n 18911=/system/bin/sh: curl: not found\n 18920=/system/bin/sh: curl: not found\n \n--- C5 pcm ---\nhb.json seg_253656.pcm seg_253657.pcm \n--- C6 mem ---\nMemTotal:         996900 kB MemFree:           67280 kB MemAvailable:     453948 kB \n--- C7 termux asr assets ---\ndl.log dl.out kw sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01 sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared t9.log tts \nsherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01 sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared kw1.txt kw1.txt.bak1 kw1.txt.bak_xiaoai kw2.txt /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01: decoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx decoder-epoch-12-avg-2-chunk-16-left-64.onnx decoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx decoder-epoch-99-avg-1-chunk-16-left-64.onnx encoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx encoder-epoch-12-avg-2-chunk-16-left-64.onnx encoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx encoder-epoch-99-avg-1-chunk-16-left-64.onnx joiner-epoch-12-avg-2-chunk-16-left-64.int8.onnx joiner-epoch-12-avg-2-chunk-16-left-64.onnx joiner-epoch-99-avg-1-chunk-16-left-64.int8.onnx \n--- C8 sherpa import ---\nsherpa_ok 2.0.4\n--- C9 asrtest ---\naW1wb3J0IHRpbWUsIHVybGxpYi5yZXF1ZXN0LCBqc29uCmZvciBzZWcgaW4gKDEsIDIpOgogICAgdSA9ICJodHRwOi8vMTkyLjE2OC40My4xNjY6MTg5MTQvbGlzdGVuP3NlZz0lZCIgJSBzZWcKICAgIHQwID0gdGltZS50aW1lKCkKICAgIHRyeToKICAgICAgICBib2R5ID0gdXJsbGliLnJlcXVlc3QudXJsb3Blbih1LCB0aW1lb3V0PTI1KS5yZWFkKCkuZGVjb2RlKCJ1dGYtOCIsImlnbm9yZSIpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgYm9keSA9ICJFUlIgIiArIHN0cihlKQogICAgZHQgPSAodGltZS50aW1lKCktdDApKjEwMDAKICAgIHByaW50KCJzZWc9JWQgICUuMGZtcyAgJXMiICUgKHNlZywgZHQsIGJvZHlbOjEyMF0pKQo=\n--- C10 tts engines ---\npackage:com.xiaomi.mesh.gateway package:com.xiaomi.mico.gallery package:com.xiaomi.micolauncher package:com.xiaomi.blank package:com.sogou.speech.offlineservice package:com.xiaomi.mico.mqtt.service.application package:com.xiaomi.smarthome \n--- C11 secure/mod ---\n\ncom.termux/.x11.utils.KeyInterceptor\nlx04-addon lx04-capsule-guard lx04-overlay-gate lx04-tune lx04-voice lx04_overlay_gate \n--- C12 capfiles ---\na1.wav a2.wav ahc_a.wav ahc_b.wav bg capsule.log desk.log desktop.html desktop_v3.html e2e2.wav e2e_loop.wav evo.json hud.dbg hud.state intent.txt interact.json l2d.mouth l2d.on learn.json learn.json.bak loop.wav loop2.wav loop3.wav memory.md msgs.json p1.wav p2.wav p3.wav pcm pga8_1.wav pga8_2.wav pga8_3.wav pr_def_0.wav pr_def_1.wav pr_mic_0.wav pr_mic_1.wav pr_vc_0.wav pr_vc_1.wav probe.html probe.log probe_def.wav probe_mic.wav probe_vc.wav pv_def_control.wav pv_mic_control.wav pv_nosrc_default.wav pv_vrec_default_legacy.wav q1.wav q2.wav q3.wav q_def.wav q_mic.wav q_vc.wav q_vrec.wav rec.wav rec1.wav rec2.wav rec3.wav rec7.wav res selfheal.log skills.json t.wav t1.wav t2.wav t3.wav t4.wav t_def.wav t_mic.wav t_vc.wav t_vrec.wav tts.wav tts_probe.wav vcloo\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:43:58Z",
+    "elapsed_ms": 5110,
+    "via": "relay",
+    "attempt_id": "3586cdf1d5c0",
+    "fence_seen": 31294,
+    "cmd_sha256": "08cc662e5a4153b4",
+    "cmd_len": 2230,
+    "cmd_head": "{ echo \"=== [LX04-C] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 19"
+  }
+}
