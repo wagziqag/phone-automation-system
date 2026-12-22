@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:59:59Z",
+  "schema_version": "2",
+  "cmd_id": "cdd10d04d25c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cdd10d04d25c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AJ-FINAL] 2026-12-22T01:59:52Z ===\n--- AJ1 full vosk log ---\n12-22 09:57:36.108  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '豆包豆包'\n12-22 09:57:36.108  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '小豆包'\n12-22 09:57:36.109  1429  1429 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n12-22 09:57:36.109  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 2 states and 2 arcs.\n12-22 09:57:36.109  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 2 states and 2 arcs.\n12-22 09:57:36.139  1429  1429 I VOSK    : start=ok\n12-22 09:57:42.958  1429  1429 I VoskAPI : ReadDataFiles():model.cc:223) Decoding params beam=12 max-active=5000 lattice-beam=4\n12-22 09:57:42.958  1429  1429 I VoskAPI : ReadDataFiles():model.cc:226) Silence phones 1:2:3:4:5:6:7:8:9:10\n12-22 09:57:43.425  1429  1429 I VoskAPI : RemoveOrphanNodes():nnet-nnet.cc:948) Removed 0 orphan nodes.\n12-22 09:57:43.426  1429  1429 I VoskAPI : RemoveOrphanComponents():nnet-nnet.cc:847) Removing 0 orphan components.\n12-22 09:57:44.239  1429  1429 I VoskAPI : ReadDataFiles():model.cc:259) Loading i-vector extractor from /sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22/ivector/final.ie\n12-22 09:57:44.303  1429  1429 I VoskAPI : ComputeDerivedVars():ivector-extractor.cc:183) Computing derived variables for iVector extractor\n12-22 09:57:44.727  1429  1429 I VoskAPI : ComputeDerivedVars():ivector-extractor.cc:204) Done.\n12-22 09:57:44.727  1429  1429 I VoskAPI : ReadDataFiles():model.cc:295) Loading HCL and G from /sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22/graph/HCLr.fst /sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22/graph/Gr.fst\n12-22 09:57:46.172  1429  1429 I VoskAPI : ReadDataFiles():model.cc:321) Loading winfo /sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22/graph/phones/word_boundary.int\n12-22 09:57:46.752  1429  1429 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"豆包豆包\", \"小豆包\", \"[unk]\"]\n12-22 09:57:46.752  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '豆包豆包'\n12-22 09:57:46.752  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '小豆包'\n12-22 09:57:46.752  1429  1429 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n12-22 09:57:46.752  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 2 states and 2 arcs.\n12-22 09:57:46.753  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 2 states and 2 arcs.\n12-22 09:57:46.762  1429  1429 I VOSK    : setGrammar=rebuild(ok):ok\n--- AJ2 crash check ---\n--- AJ3 vocab probe ---\n--- AJ4 text + proc ---\nu0_a56        1429 12116 1556300 233360 SyS_epoll_wait a9717268 S com.lx04.capsule\n--- AJ5 apk cert ---\nV3.0 Signer: certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:59:53Z",
+    "elapsed_ms": 1414,
+    "cmd_sha256": "cb87ad35050a9f15",
+    "cmd_len": 1109,
+    "cmd_head": "{ echo \"=== [AJ-FINAL] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s "
+  }
+}
