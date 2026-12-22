@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [VOSK_DEP]; date -u +%FT%TZ; echo [JARS]; timeout 15 find $HOME -type f \\( -iname \"*vosk*.jar\" -o -iname \"*vosk*.aar\" -o -iname \"*jna*.jar\" \\) 2>/dev/null | head -20; echo [BUILD_VOSK]; timeout 8 cat $HOME/capsule/build_vosk.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 2600; echo; echo [BUILD8_DIFF]; timeout 8 grep -n \"classpath\\|lib\\|jar\\|d8\\|--lib\" $HOME/capsule/build8.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [MANIFEST_VOSK]; timeout 6 grep -n -i \"vosk\\|lib\" $HOME/capsule/AndroidManifest.xml 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -12; echo [END]",
+  "cmd": "echo [VOSK_DEP]; date -u +%FT%TZ; echo [JARS]; timeout 15 find $HOME -type f \\( -iname \"*vosk*.jar\" -o -iname \"*vosk*.aar\" -o -iname \"*jna*.jar\" \\) 2>/dev/null | head -20; echo [BUILD_VOSK]; timeout 8 cat $HOME/capsule/build_vosk.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 2600; echo; echo [BUILD8_DIFF]; timeout 8 grep -n \"classpath\\|lib\\|jar\\|d8\\|--lib\" $HOME/capsule/build8.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [MANIFEST_VOSK]; timeout 6 grep -n -i \"vosk\\|lib\" $HOME/capsule/AndroidManifest.xml 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -12; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:28:27Z",
+  "request_id": "89f27676-d6af-4594-8134-5940b0a875db"
+}
