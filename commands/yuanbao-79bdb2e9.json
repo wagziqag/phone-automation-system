@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [TIER_PROBE]; date -u +%FT%TZ; echo [OVH_DIRECT]; timeout 25 curl -s -m22 -o $HOME/tp_ovh.json -w \"HTTP=%{http_code}\\n\" -X POST https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"gpt-oss-120b\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say OK\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 200 $HOME/tp_ovh.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [DSH_LOCK]; timeout 6 ls -l $HOME/.our-free-model/service.lock 2>/dev/null; timeout 6 cat $HOME/.our-free-model/service.lock 2>/dev/null | head -c 200; echo; echo [DSH_PORT]; for p in 18900 18899 4000 8787 18901 18903; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/v1/models </dev/null; echo; done; echo [CFG_ENABLED]; python3 -c \"import json;d=json.load(open(\\\"$HOME/fallback_config.json\\\"));[print(t[\\\"name\\\"],t[\\\"enabled\\\"],t[\\\"data_class\\\"],t.get(\\\"base_url\\\",\\\"\\\")) for t in d[\\\"tiers\\\"]]\" 2>/dev/null; echo [END]",
+  "cmd": "echo [TIER_PROBE]; date -u +%FT%TZ; echo [OVH_DIRECT]; timeout 25 curl -s -m22 -o $HOME/tp_ovh.json -w \"HTTP=%{http_code}\\n\" -X POST https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"gpt-oss-120b\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say OK\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 200 $HOME/tp_ovh.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [DSH_LOCK]; timeout 6 ls -l $HOME/.our-free-model/service.lock 2>/dev/null; timeout 6 cat $HOME/.our-free-model/service.lock 2>/dev/null | head -c 200; echo; echo [DSH_PORT]; for p in 18900 18899 4000 8787 18901 18903; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/v1/models </dev/null; echo; done; echo [CFG_ENABLED]; python3 -c \"import json;d=json.load(open(\\\"$HOME/fallback_config.json\\\"));[print(t[\\\"name\\\"],t[\\\"enabled\\\"],t[\\\"data_class\\\"],t.get(\\\"base_url\\\",\\\"\\\")) for t in d[\\\"tiers\\\"]]\" 2>/dev/null; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T03:39:30Z",
+  "request_id": "79bdb2e9-48b7-425c-94b4-e5d3d6fb30d9"
+}
