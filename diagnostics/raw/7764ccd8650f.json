@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:02:23Z",
+  "schema_version": "2",
+  "cmd_id": "7764ccd8650f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7764ccd8650f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DISPATCH]\n2026-12-22T07:02:17Z\n[ROOTEXEC]\npackage com.lx04.capsule;\n\nimport android.util.Log;\n\n/** root  su -c2000ms  false */\npublic class RootExec {\n\n    private static final String TAG = \"lx04root\";\n\n    /**  */\n    public static boolean sh(String cmd) {\n        Process p = null;\n        try {\n            p = new ProcessBuilder(\"su\", \"-c\", cmd).redirectErrorStream(true).start();\n            Drain d = new Drain(p);\n            Thread td = new Thread(d);\n            td.setDaemon(true);\n            td.start();\n            Waiter w = new Waiter(p);\n            Thread tw = new Thread(w);\n            tw.setDaemon(true);\n            tw.start();\n            tw.join(2000);\n            if (tw.isAlive()) {\n                d.destroy();\n                Log.i(TAG, \"timeout \" + cmd);\n                return false;\n            }\n            boolean ok = w.exit == 0;\n            Log.i(TAG, (ok ? \"ok \" : \"fail \") + cmd + \" rc=\" + w.exit + \" out=\" + d.text());\n            return ok;\n        } catch (Throwable e) {\n            Log.i(TAG, \"exec error \" + e + \" cmd=\" + cmd);\n            return false;\n        } finally {\n            try {\n                if (p != null) p.destroy();\n            } catch (Throwable ignored) {\n            }\n        }\n    }\n\n    /**  R8  */\n    private static class Waiter implements Runnable {\n        private final Process p;\n        volatile int exit = -1;\n\n        Waiter(Process p) {\n            this.p = p;\n        }\n\n        @Override\n        public void run() {\n            try {\n                exit = p.waitFor();\n            } catch (Throwable ignored) {\n            }\n        }\n    }\n\n    /**  stdout */\n    private static class Drain implements Runnable {\n        private final Process p;\n        private final StringBuilder sb = new StringBuilder();\n\n        Drain(Process p) {\n            this.p = p;\n        }\n\n        @Override\n        public void run() {\n            try {\n                java.io.InputStream in = p.getInputStream();\n                byte[] b = new byte[256];\n                int n;\n                while ((n = in.read(b)) > 0) {\n                    if (sb.length() < 400) {\n                        sb.append(new String(b, 0, n));\n                    }\n                }\n         \n[MENU_DISPATCH]\n30:    public interface Action {\n86:    public void show(int anchorX, int anchorY, boolean anchorLeft, int anchorW, final Action action) {\n155:            edit.setOnClickListener(new View.OnClickListener() {\n158:                    action.run(new MenuItem(\"编辑\", \"edit\", \"edit\"));\n162:            reset.setOnClickListener(new View.OnClickListener() {\n245:    private TextView cell(final MenuItem it, final Action action) {\n266:        tv.setOnClickListener(new View.OnClickListener() {\n269:                action.run(it);\n281:            int a = e.getActionMasked();\n[FACE_ACT]\n418:        if (e.getActionMasked() == MotionEvent.ACTION_DOWN) {\n422:        if (e.getActionMasked() == MotionEvent.ACTION_UP\n423:                || e.getActionMasked() == MotionEvent.ACTION_CANCEL) {\n505:        private void target(String s) {\n584:                target(st);\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:02:17Z",
+    "elapsed_ms": 147,
+    "cmd_sha256": "2b9c045e38f664ac",
+    "cmd_len": 461,
+    "cmd_head": "echo [DISPATCH]; date -u +%FT%TZ; S=$HOME/capsule/src/com/lx"
+  }
+}
