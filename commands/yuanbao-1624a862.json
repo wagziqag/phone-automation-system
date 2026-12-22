@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [SENS_SRC]; G=$HOME/omni_fallback_gateway.py; timeout 8 grep -nE \"sensitive|markers|data_class|X-Data-Class|503|trusted|cooldown|alive_tiers|def .*class|key_file\" $G | head -90; echo [DSH_FILES]; timeout 10 find $HOME -maxdepth 3 \\( -iname \"*dsh*\" -o -iname \"*our-free*\" -o -iname \"*ofm*\" -o -iname \"settings.json\" -o -iname \"omni_markers*\" \\) 2>/dev/null | head -25; echo [KEYMETA]; python3 - <<PY\nimport os,json\np=os.path.expanduser(\"~/.our-free-model/settings.json\")\ntry:\n d=json.load(open(p)); k=str(d.get(\"forwardKey\",\"\"))\n print(\"[KEYMETA] exists=True keys=\",list(d.keys())[:8],\" keylen=\",len(k),\" prefix=\",k[:5])\nexcept Exception as e: print(\"[KEYMETA] exists=False\",str(e)[:100])\np=os.path.expanduser(\"~/.omni_markers.json\")\ntry: print(\"[MARKERS]\",open(p).read()[:300])\nexcept Exception as e: print(\"[MARKERS] none\",str(e)[:60])\nPY\necho [KEEP_SRC]; timeout 6 cat $HOME/omni_gw_keep_v2.sh 2>/dev/null | head -45; echo [END]",
+  "cmd": "echo [SENS_SRC]; G=$HOME/omni_fallback_gateway.py; timeout 8 grep -nE \"sensitive|markers|data_class|X-Data-Class|503|trusted|cooldown|alive_tiers|def .*class|key_file\" $G | head -90; echo [DSH_FILES]; timeout 10 find $HOME -maxdepth 3 \\( -iname \"*dsh*\" -o -iname \"*our-free*\" -o -iname \"*ofm*\" -o -iname \"settings.json\" -o -iname \"omni_markers*\" \\) 2>/dev/null | head -25; echo [KEYMETA]; python3 - <<PY\nimport os,json\np=os.path.expanduser(\"~/.our-free-model/settings.json\")\ntry:\n d=json.load(open(p)); k=str(d.get(\"forwardKey\",\"\"))\n print(\"[KEYMETA] exists=True keys=\",list(d.keys())[:8],\" keylen=\",len(k),\" prefix=\",k[:5])\nexcept Exception as e: print(\"[KEYMETA] exists=False\",str(e)[:100])\np=os.path.expanduser(\"~/.omni_markers.json\")\ntry: print(\"[MARKERS]\",open(p).read()[:300])\nexcept Exception as e: print(\"[MARKERS] none\",str(e)[:60])\nPY\necho [KEEP_SRC]; timeout 6 cat $HOME/omni_gw_keep_v2.sh 2>/dev/null | head -45; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T02:44:10Z",
+  "request_id": "1624a862-e2d4-4f22-a667-a92babde5b26"
+}
