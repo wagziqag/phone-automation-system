@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "66bb7c19f25e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "=== [BF-E2E] 2026-12-22T03:35:36Z ===\n--- BF1 newest seg ---\nSEG=/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254378.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254378.pcm: 1 file pulled, 0 skipped. 0.9 MB/s (32000 bytes in 0.033s)\n[PCM] bytes=32000 rms=2.7 peak=12 nz=10804\n--- BF2 MI9 asrd ---\n{\"ok\": true, \"svc\": \"lx04-asrd\", \"port\": 18914, \"model\": \"asr14\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"192.168.43.103:5555\"}\n{\"ok\": true, \"text\": \"\", \"segs\": 2, \"ms\": 2785, \"reason\": \"silent\", \"rms\": 0, \"seq\": 2, \"bytes\": 65536}\n--- BF3 kws 19050 ---\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 162, \"hits\": 0, \"last_rms\": 51.9, \"vad_rms\": 600}\n--- BF4 MI9 procs ---\nEND\n\nEND\n",
+  "output_b64": "PT09IFtCRi1FMkVdIDIwMjYtMTItMjJUMDM6MzU6MzZaID09PQotLS0gQkYxIG5ld2VzdCBzZWcgLS0tClNFRz0vc2RjYXJkL0FuZHJvaWQvZGF0YS9jb20ubHgwNC5jYXBzdWxlL2ZpbGVzL3BjbS9zZWdfMjU0Mzc4LnBjbQovc2RjYXJkL0FuZHJvaWQvZGF0YS9jb20ubHgwNC5jYXBzdWxlL2ZpbGVzL3BjbS9zZWdfMjU0Mzc4LnBjbTogMSBmaWxlIHB1bGxlZCwgMCBza2lwcGVkLiAwLjkgTUIvcyAoMzIwMDAgYnl0ZXMgaW4gMC4wMzNzKQpbUENNXSBieXRlcz0zMjAwMCBybXM9Mi43IHBlYWs9MTIgbno9MTA4MDQKLS0tIEJGMiBNSTkgYXNyZCAtLS0KeyJvayI6IHRydWUsICJzdmMiOiAibHgwNC1hc3JkIiwgInBvcnQiOiAxODkxNCwgIm1vZGVsIjogImFzcjE0IiwgInBjbSI6ICIvc2RjYXJkL0FuZHJvaWQvZGF0YS9jb20ubHgwNC5jYXBzdWxlL2ZpbGVzL3BjbSIsICJkZXYiOiAiMTkyLjE2OC40My4xMDM6NTU1NSJ9Cnsib2siOiB0cnVlLCAidGV4dCI6ICIiLCAic2VncyI6IDIsICJtcyI6IDI3ODUsICJyZWFzb24iOiAic2lsZW50IiwgInJtcyI6IDAsICJzZXEiOiAyLCAiYnl0ZXMiOiA2NTUzNn0KLS0tIEJGMyBrd3MgMTkwNTAgLS0tCnsib2siOiB0cnVlLCAic3ZjIjogImx4MDQta3dzIiwgIm1vZGUiOiAia3dzIiwgImNodW5rcyI6IDE2MiwgImhpdHMiOiAwLCAibGFzdF9ybXMiOiA1MS45LCAidmFkX3JtcyI6IDYwMH0KLS0tIEJGNCBNSTkgcHJvY3MgLS0tCkVORAoKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-22T03:35:39Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
