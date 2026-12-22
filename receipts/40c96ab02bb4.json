@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "40c96ab02bb4",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "=== [BT-STEP3-SPEAK] 2026-12-22T08:01:03Z ===\n--- U1 backup out.json ---\nBK_OK\n--- U2 write UTF-8 out.json via temp+push ---\nPUSH_OK\n--- U3 readback ---\n{\"t\": 1797926464, \"say\": \"????\", \"dur\": 4}\nO_END\n--- U4 LXVoice def in page ---\n3454:    try { if (window.LXVoice && window.LXVoice.say) { window.LXVoice.say(String(text || '')); return; } } catch (eL) { }\nV_END\n--- U5 wait then check logs/mouth ---\nMOUTH=0.0\nBEAT=1797926469 1 255\nL_END\nEND\n\nEND\n",
+  "output_b64": "PT09IFtCVC1TVEVQMy1TUEVBS10gMjAyNi0xMi0yMlQwODowMTowM1ogPT09Ci0tLSBVMSBiYWNrdXAgb3V0Lmpzb24gLS0tCkJLX09LCi0tLSBVMiB3cml0ZSBVVEYtOCBvdXQuanNvbiB2aWEgdGVtcCtwdXNoIC0tLQpQVVNIX09LCi0tLSBVMyByZWFkYmFjayAtLS0KeyJ0IjogMTc5NzkyNjQ2NCwgInNheSI6ICI/Pz8/IiwgImR1ciI6IDR9Ck9fRU5ECi0tLSBVNCBMWFZvaWNlIGRlZiBpbiBwYWdlIC0tLQozNDU0OiAgICB0cnkgeyBpZiAod2luZG93LkxYVm9pY2UgJiYgd2luZG93LkxYVm9pY2Uuc2F5KSB7IHdpbmRvdy5MWFZvaWNlLnNheShTdHJpbmcodGV4dCB8fCAnJykpOyByZXR1cm47IH0gfSBjYXRjaCAoZUwpIHsgfQpWX0VORAotLS0gVTUgd2FpdCB0aGVuIGNoZWNrIGxvZ3MvbW91dGggLS0tCk1PVVRIPTAuMApCRUFUPTE3OTc5MjY0NjkgMSAyNTUKTF9FTkQKRU5ECgpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-22T08:01:10Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
