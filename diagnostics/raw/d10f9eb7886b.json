@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T04:44:33Z",
+  "schema_version": "2",
+  "cmd_id": "d10f9eb7886b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d10f9eb7886b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[SWITCH_VERIFY]\n2026-12-22T04:43:53Z\n[MARKERS]\n[\"37fa582c3180ed5dd45dc79b9ca85349\", \"8207152\", \"3722817\", \"192.168.43.\"]\n[SENS_FULL]\n{\"id\":\"chatcmpl-b2674d6f745d9c87\",\"object\":\"chat.completion\",\"created\":1797914261,\"model\":\"big-pickle\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"I dont have working tools to inspect the environment right now. What status do you want to check (e.g., `git status`, a running process/service, or project/build status)? If you paste the relevant command output, I can help interpret \n[DSH]\nu0_a264   6433     1  0  2022 ?        00:00:03 node packages/standalone/cli.mjs\n18900=200\n18901=200\n[BURST]\n[R1]200 big-pickle\n[R2]200 big-pickle\n[R3]200 big-pickle\n[R4]200 big-pickle\n[R5]200 big-pickle\n[R6]200 big-pickle\n[HEALTH_END]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-ovh\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}], \"sensitive_policy\": \"trusted-only+503\", \"entry_port\": 18901}\n[GWLOG]\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T04:44:26Z",
+    "elapsed_ms": 32106,
+    "cmd_sha256": "0ea27ee4e61b6e98",
+    "cmd_len": 1232,
+    "cmd_head": "echo [SWITCH_VERIFY]; date -u +%FT%TZ; echo [MARKERS]; timeo"
+  }
+}
