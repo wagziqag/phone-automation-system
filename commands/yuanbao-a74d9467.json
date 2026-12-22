@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [BU-STEP4-INJECT] $(date -u +%FT%TZ) ===\"; W=$HOME/phone-automation-system/world; ADB=\"adb -s 192.168.43.103:5555\"; echo \"--- V1 backup both scripts ---\"; for f in deploy_inject.sh inject_one.sh; do cp \"$W/$f\" \"$W/$f.bak_STEP4\"; done; echo BK_OK; echo \"--- V2 remove dead StageReceiver broadcast ---\"; for f in deploy_inject.sh inject_one.sh; do sed -i '/am broadcast -n com.lx04.capsule\\/.StageReceiver/d' \"$W/$f\"; echo \"EDITED=$f\"; done; echo \"--- V3 verify ---\"; grep -c 'StageReceiver' $W/deploy_inject.sh $W/inject_one.sh; echo \"--- V4 run inject_one once (node side only) ---\"; timeout 45 bash $W/inject_one.sh \"xiayu le\" 2>&1 | head -6; echo I_END; echo \"--- V5 world_last.json ---\"; timeout 10 $ADB shell \"head -c 260 /data/data/com.lx04.capsule/files/world_last.json 2>/dev/null; echo; echo W_END\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:2400])\"; echo; echo END",
+  "cmd": "{ echo \"=== [BU-STEP4-INJECT] $(date -u +%FT%TZ) ===\"; W=$HOME/phone-automation-system/world; ADB=\"adb -s 192.168.43.103:5555\"; echo \"--- V1 backup both scripts ---\"; for f in deploy_inject.sh inject_one.sh; do cp \"$W/$f\" \"$W/$f.bak_STEP4\"; done; echo BK_OK; echo \"--- V2 remove dead StageReceiver broadcast ---\"; for f in deploy_inject.sh inject_one.sh; do sed -i '/am broadcast -n com.lx04.capsule\\/.StageReceiver/d' \"$W/$f\"; echo \"EDITED=$f\"; done; echo \"--- V3 verify ---\"; grep -c 'StageReceiver' $W/deploy_inject.sh $W/inject_one.sh; echo \"--- V4 run inject_one once (node side only) ---\"; timeout 45 bash $W/inject_one.sh \"xiayu le\" 2>&1 | head -6; echo I_END; echo \"--- V5 world_last.json ---\"; timeout 10 $ADB shell \"head -c 260 /data/data/com.lx04.capsule/files/world_last.json 2>/dev/null; echo; echo W_END\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:2400])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:00:41Z",
+  "request_id": "a74d9467-b696-40ee-a55e-a5eff3e9c47b"
+}
