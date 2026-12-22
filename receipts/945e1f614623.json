@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "945e1f614623",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "=== [BR-STEP1-REDO] 2026-12-22T07:55:29Z ===\n--- R1 rollback 12 mis-fixed files ---\nROLLED_BACK=12\n--- R2 narrow scan (capsule/gateway related only) ---\nN_END\n--- R3 LX04 termux python3 exists ---\n/data/data/com.termux/files/usr/bin/python3\nP_END\n--- R4 LX04 -> MI9 gw via termux python3 ---\nGW_CODE=200\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\":\nG_END\n--- R5 verify no residual bak_STEP1 ---\nB_END\nEND\n\nEND\n",
+  "output_b64": "PT09IFtCUi1TVEVQMS1SRURPXSAyMDI2LTEyLTIyVDA3OjU1OjI5WiA9PT0KLS0tIFIxIHJvbGxiYWNrIDEyIG1pcy1maXhlZCBmaWxlcyAtLS0KUk9MTEVEX0JBQ0s9MTIKLS0tIFIyIG5hcnJvdyBzY2FuIChjYXBzdWxlL2dhdGV3YXkgcmVsYXRlZCBvbmx5KSAtLS0KTl9FTkQKLS0tIFIzIExYMDQgdGVybXV4IHB5dGhvbjMgZXhpc3RzIC0tLQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9weXRob24zClBfRU5ECi0tLSBSNCBMWDA0IC0+IE1JOSBndyB2aWEgdGVybXV4IHB5dGhvbjMgLS0tCkdXX0NPREU9MjAwCnsib2siOiB0cnVlLCAiYWxpdmVfdGllcnMiOiBbInRpZXIwLWRzaCIsICJ0aWVyMy1sbG03IiwgInRpZXIzLXBvbGxpbmF0aW9ucyIsICJ0aWVyMy1vdmgiXSwgInRpZXJzIjogW3sibmFtZSI6CkdfRU5ECi0tLSBSNSB2ZXJpZnkgbm8gcmVzaWR1YWwgYmFrX1NURVAxIC0tLQpCX0VORApFTkQKCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-22T07:55:32Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
