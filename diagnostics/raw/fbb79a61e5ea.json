@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:30:22Z",
+  "schema_version": "2",
+  "cmd_id": "fbb79a61e5ea",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fbb79a61e5ea",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BD-SERVICE-ROUTE] 2026-12-22T03:30:15Z ===\n--- BD1 manifest services (MI9 src) ---\nandroid:name=\".CapsuleAccessibilityService\"\nandroid:name=\".DesktopActivity\"\nandroid:name=\".FaceActivity\"\nandroid:name=\".GuardService\"\nandroid:name=\".L2DOverlayService\"\nandroid:name=\".MenuEditActivity\"\nandroid:name=\".ModelPreviewActivity\"\nandroid:name=\".OverlayService\"\nandroid:name=\".PanelActivity\"\nandroid:name=\".RecProbe\"\nandroid:name=\".SettingsActivity\"\nandroid:name=\".VoiceHudActivity\"\nandroid:name=\".VoiceService\"\nandroid:name=\".VoskWakeReceiver\"\n        <activity\n<activity android:name=\".PanelActivity\" android:exported=\"true\" android:label=\"@string/panel_name\" android:icon=\"@drawable/ic_panel\" android:screenOrientation=\"landscape\" android:configChanges=\"orientation|screenSize|keyboardHidden\" android:theme=\"@android:style/Theme.NoTitleBar.Fullscreen\"></activity>\n        <activity\n        <service\n        <service\n        <service\n        <service android:name=\".RecProbe\" android:exported=\"true\" />\n        <service android:name=\".VoiceService\" android:exported=\"true\" />\n            <activity android:name=\".VoiceHudActivity\" android:exported=\"true\" android:configChanges=\"orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|density\" android:excludeFromRecents=\"true\" android:launchMode=\"singleTop\" android:taskAffinity=\"com.lx04.capsule.hud\" android:theme=\"@android:style/Theme.Translucent.NoTitleBar\" />\n        <activity android:name=\".FaceActivity\" android:hardwareAccelerated=\"true\" android:exported=\"true\" android:launchMode=\"singleTask\" android:screenOrientation=\"landscape\" android:configChanges=\"orientation|screenSize|keyboardHidden\" android:excludeFromRecents=\"true\" android:theme=\"@android:style/Theme.Translucent.NoTitleBar\"></activity>\n        <activity android:name=\".ModelPreviewActivity\" android:hardwareAccelerated=\"true\" android:exported=\"false\" android:launchMode=\"singleTop\" android:screenOrientation=\"landscape\" android:configChanges=\"orientation|screenSize|keyboardHidden\" android:excludeFromRecents=\"true\" android:theme=\"@android:style/Theme.DeviceDefault.NoActionBar\"></activity>\n        <service android:name=\".GuardService\" android:process=\":guard\" android:exported=\"false\"/>\n    <activity android:launchMode=\"singleTask\" android:name=\".DesktopActivity\" android:exported=\"true\" android:screenOrientation=\"landscape\" android:hardwareAccelerated=\"true\" android:configChanges=\"orientation|screenSize|keyboardHidden\" android:theme=\"@android:style/Theme.NoTitleBar.Fullscreen\" >\n--- BD2 mixer keys ---\n8\tENUM\t1\tbtcvsd_tx_mute                           Off\n12\tENUM\t1\tbtcvsd_tx_timeout                        No\n14\tBYTE\t16\tbtcvsd_tx_timestamp                       00  00  00  00  00  00  00  00  00  00  00  00  00  00  00  00\n17\tINT\t2\tPGA Capture Volume                       5 5\n26\tINT\t2\tDmic Ch Phase                            0 0\n27\tBOOL\t1\tDmic Rate Mode                           Off\n67\tENUM\t1\tAIN Mux                                  INT ADC\n68\tENUM\t1\t\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:30:16Z",
+    "elapsed_ms": 773,
+    "cmd_sha256": "f83fd94bcc76a2fd",
+    "cmd_len": 1261,
+    "cmd_head": "{ echo \"=== [BD-SERVICE-ROUTE] $(date -u +%FT%TZ) ===\"; ADB="
+  }
+}
