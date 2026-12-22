@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:04:09Z",
+  "schema_version": "2",
+  "cmd_id": "1f49d903608d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1f49d903608d",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [N-APPLY] 2026-12-22T00:03:52Z ===\n=== [N-KEYWORDS] ===\n[BACKUP] /data/data/com.termux/files/home/kws-model/keywords.txt.bak_N1797897832\n[WARN] tokens not spellable, keep original: /data/data/com.termux/files/home/kws-model/keywords.txt\n[BACKUP] /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords.txt.bak_N1797897832\n[WRITE] /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords.txt style=plain lines=2 tokens=checked\n[BACKUP] /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt.bak_N1797897832\n[WARN] tokens not spellable, keep original: /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt\n[BACKUP] /data/data/com.termux/files/home/lx04voice/keywords.txt.bak_N1797897832\n[WRITE] /data/data/com.termux/files/home/lx04voice/keywords.txt style=plain lines=2 tokens=none\n[MAIN] AUDIT line updated\n[RETIRED.md] review appended\n[KWS_PID] 30698\n[RESTART_RC] 0\n=== [N-VERIFY] ===\n[CHK] kws-model/keywords.txt lines=2 main=1 alt=0 bad=1 b64=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gOjEuNSAjMC4zNSBA6LGG5YyF6LGG5YyFCm4gx5AgaCDHjm8gZCDDsnUgYiDEgW8gOjEuMiAjMC40MCBA5L2g5aW96LGG5YyFCg==\n[CHK] asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords.txt lines=2 main=1 alt=1 bad=0 b64=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\n[CHK] asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt lines=8 main=0 alt=0 bad=2 b64=5L2g5aW95Yab5ZOlCuibi+WTpeibi+WTpQrlsI/niLHlkIzlraYK5L2g5aW96Zeu6ZeuCuWwj+iJuuWwj+iJugrlsI/nsbPlsI/nsbMK5p6X576O5Li9CuS9oOWlveilv+ilvwo=\n[CHK] lx04voice/keywords.txt lines=2 main=1 alt=1 bad=0 b64=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\n[KWS_HEALTH] 200\n[END]\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:04:03Z",
+    "elapsed_ms": 11179,
+    "via": "relay",
+    "attempt_id": "1f49d903608d",
+    "fence_seen": 31077,
+    "cmd_sha256": "2da133eeea5dc0c0",
+    "cmd_len": 6372,
+    "cmd_head": "{ echo \"=== [N-APPLY] $(date -u +%FT%TZ) ===\"; echo 'aW1wb3J"
+  }
+}
