@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T01:30:21Z",
+  "schema_version": "2",
+  "cmd_id": "e1aad62293ff",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1aad62293ff",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [Z-GATES] 2026-12-22T01:30:07Z ===\n--- Z1 apk cert vs keystore ---\nP=/data/app/com.lx04.capsule-uBAkomhnhIDPpUjWEcVegQ==/base.apk\n/data/app/com.lx04.capsule-uBAkomhnhIDPpUjWEcVegQ==/base.apk: 1 file pulled, 0 skipped. 2.0 MB/s (4297659 bytes in 2.020s)\n[APK_CERT] V3.0 Signer: certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\n[KS_CERT] --- Z2 maven AAR ---\naar_http=200 size=12287124\n[AAR_CONTENT]\n    16348  1980-02-01 00:00   classes.jar\n        0  1980-02-01 00:00   jni/\n        0  1980-02-01 00:00   jni/arm64-v8a/\n  8860216  1980-02-01 00:00   jni/arm64-v8a/libvosk.so\n        0  1980-02-01 00:00   jni/armeabi-v7a/\n  8274048  1980-02-01 00:00   jni/armeabi-v7a/libvosk.so\n        0  1980-02-01 00:00   jni/x86/\n  9664348  1980-02-01 00:00   jni/x86/libvosk.so\n        0  1980-02-01 00:00   jni/x86_64/\n  9718608  1980-02-01 00:00   jni/x86_64/libvosk.so\n        0  1980-02-01 00:00   armeabi-v7a/\n--- Z3 model HEAD ---\nHTTP/1.1 200 OK\nContent-Type: application/zip\nContent-Length: 43898754\n--- Z4 build8.sh b64 ---\nB8=IyEvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9iYXNoCiMgYnVpbGQ2LnNoIC0gTFgwNCBjYXBzdWxlIEFQSyDlhajpk77ot6/mnoTlu7rvvIhkOCDmjaLnlKggYnVpbGQtdG9vbHMgMzUuMC4wIOinhOmBvyA4LjIuMiBOUEXvvIkKc2V0IC1lClNESz0kSE9NRS9hbmRyb2lkLXNkawpCVD0kU0RLL2J1aWxkLXRvb2xzLzM0LjAuMApCVDM1PSRTREsvYnVpbGQtdG9vbHMvMzUuMC4wClpBPSRQUkVGSVgvYmluL3ppcGFsaWduClsgLXggIiRaQSIgXSB8fCBaQT0kQlQzNS96aXBhbGlnbgpbIC14ICIkWkEiIF0gfHwgWkE9JFBSRUZJWC9iaW4vemlwYWxpZ24KSkFSPSRTREsvcGxhdGZvcm1zL2FuZHJvaWQtMzQvYW5kcm9pZC5qYXIKRDg9JEJUMzUvbGliL2Q4LmphcgpQUk9KPSR7MTotJEhPTUUvY2Fwc3VsZX0KT1VUPSRQUk9KL2J1aWxkCktTPSRIT01FL2NhcHN1bGUvZGVidWcua2V5c3RvcmUKWyAtZiAiJEtTIiBdIHx8IEtTPSRIT01FLy5hbmRyb2lkL2RlYnVnLmtleXN0b3JlCnJtIC1yZiAkT1VUCm1rZGlyIC1wICRPVVQvZmxhdCAkT1VUL2NsYXNzZXMgJE9VVC9kZXggJE9VVC9nZW4KCmVjaG8gIlsxXSBhYXB0MiBjb21waWxlIgphYXB0MiBjb21waWxlIC0tZGlyICRQUk9KL3JlcyAtbyAkT1VUL2ZsYXQvcmVzLnppcAoKZWNobyAiWzJdIGFhcHQyIGxpbmsiCmFhcHQyIGxpbmsgLW8gJE9VVC9iYXNlLmFwayAtQSAkUFJPSi9hc3NldHMgLUkgJEpBUiAtLW1hbmlmZXN0ICRQUk9KL0FuZHJvaWRNYW5pZmVzdC54bWwgXAogIC0tbWluLXNkay12ZXJzaW9uIDI2IC0tdGFyZ2V0LXNkay12ZXJzaW9uIDI3IC0tamF2YSAkT1VUL2dlbiAkT1VUL2ZsYXQvcmVzLnppcAoKZWNobyAiWzNdIGphdmFjIgpmaW5kICRQUk9KL3NyYyAkT1VUL2dlbiAtbmFtZSAnKi5qYXZhJyA+ICRPVVQvc291cmNlcy50eHQKc2V0ICtlCmphdmFjIC1ub3dhcm4gLWVuY29kaW5nIFVURi04IC1zb3VyY2UgOCAtdGFyZ2V0IDggLWNsYXNzcGF0aCAiJEpBUiIgLWJvb3RjbGFzc3BhdGggIiRKQVIiIC1kICRPVVQvY2xhc3NlcyBAJE9VVC9zb3VyY2VzLnR4dCA+ICRPVVQvamF2YWMubG9nIDI+JjEKUkM9JD8Kc2V0IC1lCmdyZXAgLUUgJ2Vycm9yOicgJE9VVC9qYXZhYy5sb2cgfCBoZWFkIC01IHx8IHRydWUKaWYgWyAkUkMgLW5lIDAgXTsgdGhlbiBlY2hvICJDT01QSUxFIEZBSUxFRCByYz0kUkMgLSBhYm9ydCI7IGV4aXQgMjsgZmkKZWNobyAiY2xhc3NlczogJChmaW5kICRPVVQvY2xhc3NlcyAtbmFtZSAnKi5jbGFzcycgfCB3YyAtbCkiCgplY2hvICJbNF0gZDggKHRvb2xzIDM1KSIKamF2YSAtWG14NzAwbSAtY3AgJEQ4IGNvbS5hbmRyb2lkLnRvb2xzLnI4LkQ4IC0tbWluLWFwaSAyNiAtLWxpYiAkSkFSIC0tcmVsZWFzZSBcCiAgLS1vdXRwdXQgJE9VVC9kZXggJChmaW5kICRPVVQvY2xhc3NlcyAtbmFtZSAnKi5jbGFzcycgfCB0ciAnXG4nICcgJykKCmVjaG8gIls0Yl0gdmVyaWZ5IGNsYXNzZXMiCmZvciBDIGluIFJlY1NlcnZlciBSZWNQcm9iZSBEZXNrdG9wQWN0aXZpdHkgRmFjZUFjdGl2aXR5IENhcHN1bGVBY2Nlc3NpYmlsaXR5U2VydmljZTsgZG8KICBpZiBncmVwIC1hcSAiTGNvbS9seDA0L2NhcHN1bGUvJEM7IiAkT1VUL2RleC9jbGFzc2VzLmRleDsgdGhlbiBlY2hvICIgIE9LICAgJEMiOyBlbHNlIGVjaG8gIiAgTUlTUyAkQyI7IGV4aXQgMzsgZmkKZG9uZQplY2hvICJbNV0gcGFja2FnZSIKcHl0aG9uMyAtICIkT1VUIiA8PCdFT0YnCmltcG9ydCBzeXMsIHppcGZpbGUsIHNodXRpbCwgb3MKb3V0ID0gc3lzLmFyZ3ZbMV0Kc3JjID0gb3MucGF0aC5qb2luKG91dCwgJ2Jhc2UuYXBrJyk7IGRzdCA9IG9zLnBhdGguam9pbihvdXQsICd1bnNpZ25lZC5hcGsnKQpzaHV0aWwuY29weShzcmMsIGRzdCkKd2l0aCB6aXBmaWxlLlpp\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:30:18Z",
+    "elapsed_ms": 10432,
+    "via": "relay",
+    "attempt_id": "e1aad62293ff",
+    "fence_seen": 31484,
+    "cmd_sha256": "fb977922618a3a30",
+    "cmd_len": 1682,
+    "cmd_head": "{ echo \"=== [Z-GATES] $(date -u +%FT%TZ) ===\"; H=$HOME; ADB="
+  }
+}
