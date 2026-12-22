@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [MARK_SRC]; timeout 8 sed -n \"55,90p\" $HOME/omni_fallback_gateway.py 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [DSH_PORT]; printf \"18900=\"; timeout 4 curl -s -m3 -o /dev/null -w %{http_code} http://127.0.0.1:18900/v1/models </dev/null; echo; echo [DSH_CHAT]; KEY=$(python3 -c \"import json;print(json.load(open(\\\"$HOME/.our-free-model/settings.json\\\"))[\\\"forward\\\"][\\\"key\\\"])\" 2>/dev/null); echo KEYLEN=${#KEY}; timeout 30 curl -s -m27 -o $HOME/dsh_chat.json -w \"HTTP=%{http_code}\\n\" -X POST http://127.0.0.1:18900/v1/chat/completions -H \"Content-Type: application/json\" -H \"Authorization: Bearer $KEY\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say OK\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 350 $HOME/dsh_chat.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [KEYMETA]; python3 -c \"import json;d=json.load(open(\\\"$HOME/.our-free-model/settings.json\\\"));print(list(d.keys()));print(str(d.get(\\\"forward\\\"))[:300])\" 2>/dev/null; echo [END]",
+  "cmd": "echo [MARK_SRC]; timeout 8 sed -n \"55,90p\" $HOME/omni_fallback_gateway.py 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [DSH_PORT]; printf \"18900=\"; timeout 4 curl -s -m3 -o /dev/null -w %{http_code} http://127.0.0.1:18900/v1/models </dev/null; echo; echo [DSH_CHAT]; KEY=$(python3 -c \"import json;print(json.load(open(\\\"$HOME/.our-free-model/settings.json\\\"))[\\\"forward\\\"][\\\"key\\\"])\" 2>/dev/null); echo KEYLEN=${#KEY}; timeout 30 curl -s -m27 -o $HOME/dsh_chat.json -w \"HTTP=%{http_code}\\n\" -X POST http://127.0.0.1:18900/v1/chat/completions -H \"Content-Type: application/json\" -H \"Authorization: Bearer $KEY\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say OK\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 350 $HOME/dsh_chat.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [KEYMETA]; python3 -c \"import json;d=json.load(open(\\\"$HOME/.our-free-model/settings.json\\\"));print(list(d.keys()));print(str(d.get(\\\"forward\\\"))[:300])\" 2>/dev/null; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T04:02:38Z",
+  "request_id": "51d41d63-d05e-47d3-982d-cb972400a968"
+}
