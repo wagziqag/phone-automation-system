@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:13:36Z",
+  "schema_version": "2",
+  "cmd_id": "6fcea4a70e67",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6fcea4a70e67",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BY-HOT-CHAIN] 2026-12-22T08:12:54Z ===\n--- Z1 18917 endpoints from MI9 ---\n/world=200\n/health=200\n/res/outbox.js=200\n/res/ctl.js=200\nE_END\n--- Z2 /world body ---\n{\"rev\": 1797926938, \"gen\": 1421, \"note\": \"? ?? n=380\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"gen\": 1421, \"hist\": [\"GEN1418 street+\", \"GEN1419 balcony+\", \"GEN1420 balcony+\", \"GEN1421 forest+\"]}}\nB_END\n--- Z3 world.json on LX04 ---\n/sdcard/Android/data/com.lx04.capsule/files/world.json\nW_END\n--- Z4 CtlServer routes ---\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:196:            } else if (route.startsWith(\"/res/\")) {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:211:            } else if (\"/world\".equals(route)) {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:278:                } else if (\"revoke\".equals(gop)) {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:280:                    audit(\"gate.revoke\", \"*\", \"ok\");\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:489:    // ===== ???????Fennec/WebView ???? files/res/?=====\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:557:            \"/sdcard/Android/data/com.lx04.capsule/files/world.json\";\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:581:        return worldJson.length() > 0 ? worldJson : \"{\\\"rev\\\":0}\";\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1266:        if (\"revert\".equals(op)) return VersionStore.revert(ctx);\nC_END\n--- Z5 WREV init in page ---\nV_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:12:55Z",
+    "elapsed_ms": 646,
+    "cmd_sha256": "9a4fbe6c5e46fb9c",
+    "cmd_len": 1291,
+    "cmd_head": "{ echo \"=== [BY-HOT-CHAIN] $(date -u +%FT%TZ) ===\"; ADB=\"adb"
+  }
+}
