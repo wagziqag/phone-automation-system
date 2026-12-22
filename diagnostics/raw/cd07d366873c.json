@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:32:20Z",
+  "schema_version": "2",
+  "cmd_id": "cd07d366873c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cd07d366873c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AS-GUARD-VOICE] 2026-12-22T02:31:19Z ===\n--- AS1 boot guard (idempotent) ---\n[GUARD_ADDED]\n[GUARD_COUNT] 1\n--- AS2 open 45s voice window ---\nBroadcast completed: result=0\n[SAY_NOW] doubao doubao / dakai / xiayu\n--- AS3 mid ---\nAUDIO_SESS=10\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:47 /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm\nMID_END\n--- AS4 final ---\nFIN_END\n--- AS5 state ---\nST_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:32:13Z",
+    "elapsed_ms": 54087,
+    "cmd_sha256": "90a416bd86fd37ca",
+    "cmd_len": 1789,
+    "cmd_head": "{ echo \"=== [AS-GUARD-VOICE] $(date -u +%FT%TZ) ===\"; H=$HOM"
+  }
+}
