@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [T-B64] $(date -u +%FT%TZ) ===\"; echo -n \"SERVICES=\"; timeout 8 sh -c \"sed -n '58,72p' $HOME/start-gateways.sh | base64 -w0\"; echo; for f in 05-ofm-pipecat.sh 10-lx04-deskbus.sh 25-lx04-asrd.sh; do echo -n \"BOOT_$f=\"; timeout 6 sh -c \"base64 -w0 $HOME/.termux/boot/$f\"; echo; done; echo -n \"MQBROKER=\"; timeout 6 sh -c \"base64 -w0 $HOME/mq-broker.sh 2>/dev/null\"; echo; echo -n \"ASRD_SEG=\"; timeout 8 sh -c \"grep -n -E 'seg|listen|SEQ|seq|glob|DIR' $HOME/lx04/asrd.py | head -35 | base64 -w0\"; echo; echo -n \"BRIDGE_OUT=\"; timeout 8 sh -c \"grep -n -E '18914|18917|seg|url|POST' $HOME/mic_upstream_bridge.py | head -25 | base64 -w0\"; echo; echo -n \"SEGFILES=\"; timeout 8 sh -c \"ls -lt $HOME/seg*.pcm $HOME/.seg.pcm $HOME/.ofmtmp/*.pcm 2>/dev/null | head -10 | base64 -w0\"; echo; echo END; } 2>&1; echo END",
+  "cmd": "{ echo \"=== [T-B64] $(date -u +%FT%TZ) ===\"; echo -n \"SERVICES=\"; timeout 8 sh -c \"sed -n '58,72p' $HOME/start-gateways.sh | base64 -w0\"; echo; for f in 05-ofm-pipecat.sh 10-lx04-deskbus.sh 25-lx04-asrd.sh; do echo -n \"BOOT_$f=\"; timeout 6 sh -c \"base64 -w0 $HOME/.termux/boot/$f\"; echo; done; echo -n \"MQBROKER=\"; timeout 6 sh -c \"base64 -w0 $HOME/mq-broker.sh 2>/dev/null\"; echo; echo -n \"ASRD_SEG=\"; timeout 8 sh -c \"grep -n -E 'seg|listen|SEQ|seq|glob|DIR' $HOME/lx04/asrd.py | head -35 | base64 -w0\"; echo; echo -n \"BRIDGE_OUT=\"; timeout 8 sh -c \"grep -n -E '18914|18917|seg|url|POST' $HOME/mic_upstream_bridge.py | head -25 | base64 -w0\"; echo; echo -n \"SEGFILES=\"; timeout 8 sh -c \"ls -lt $HOME/seg*.pcm $HOME/.seg.pcm $HOME/.ofmtmp/*.pcm 2>/dev/null | head -10 | base64 -w0\"; echo; echo END; } 2>&1; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T00:15:54Z",
+  "request_id": "4d117a56-786a-45ce-a797-23a1b5c84ded"
+}
