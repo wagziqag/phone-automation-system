@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [AUTOSTART_SRC]; date -u +%FT%TZ; echo [SG_ALL]; timeout 8 cat $HOME/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 6000; echo; echo [KEEP_V2]; timeout 8 cat $HOME/omni_gw_keep_v2.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 2500; echo; echo [BASHRC]; timeout 6 grep -n \"start-gateways\" $HOME/.bashrc 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [DSH_NOW]; timeout 6 ps -ef 2>/dev/null | grep \"standalone/cli.mjs\" | grep -v grep | head -3; timeout 4 ls -l $HOME/.our-free-model/service.lock 2>/dev/null; echo [END]",
+  "cmd": "echo [AUTOSTART_SRC]; date -u +%FT%TZ; echo [SG_ALL]; timeout 8 cat $HOME/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 6000; echo; echo [KEEP_V2]; timeout 8 cat $HOME/omni_gw_keep_v2.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 2500; echo; echo [BASHRC]; timeout 6 grep -n \"start-gateways\" $HOME/.bashrc 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [DSH_NOW]; timeout 6 ps -ef 2>/dev/null | grep \"standalone/cli.mjs\" | grep -v grep | head -3; timeout 4 ls -l $HOME/.our-free-model/service.lock 2>/dev/null; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T05:09:34Z",
+  "request_id": "7aeecf2d-5627-45e8-bd40-f73e96ed9698"
+}
