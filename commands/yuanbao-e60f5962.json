@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [EDITUI]; date -u +%FT%TZ; S=$HOME/capsule/src/com/lx04/capsule; echo [LINES]=$(timeout 6 wc -l < $S/MenuEditActivity.java); timeout 10 cat $S/MenuEditActivity.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3700; echo [END]",
+  "cmd": "echo [EDITUI]; date -u +%FT%TZ; S=$HOME/capsule/src/com/lx04/capsule; echo [LINES]=$(timeout 6 wc -l < $S/MenuEditActivity.java); timeout 10 cat $S/MenuEditActivity.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3700; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:07:09Z",
+  "request_id": "e60f5962-fcfd-4f9d-b3d6-e810952ec0c0"
+}
