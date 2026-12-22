@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:19:30Z",
+  "schema_version": "2",
+  "cmd_id": "08e07bddb668",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "08e07bddb668",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AZ-VOICE-AUDIT] 2026-12-22T03:19:23Z ===\n--- AZ1 module dir ---\ntotal 36\ndrwxr-xr-x 3 root root 4096 2026-12-22 05:48 .\ndrwxr-xr-x 8 root root 4096 2026-12-21 11:10 ..\ndrwxr-xr-x 3 root root 4096 2026-12-21 08:45 META-INF\n-rwxr-xr-x 1 root root  202 2026-12-21 08:45 module.prop\n-rwxr-xr-x 1 root root  512 2026-12-21 09:13 post-fs-data.sh\n-rwxr-xr-x 1 root root  951 2026-12-21 09:49 service.sh\n-rwxr-xr-x 1 root root  110 2026-12-21 08:45 uninstall.sh\n-rwxr-xr-x 1 root root 2035 2026-12-22 05:58 watch.sh\n-rwxr-xr-x 1 root root  755 2026-12-22 05:48 watch.sh.bak\nM_END\n--- AZ2 module scripts (ascii keys) ---\nFILE=/data/adb/modules/lx04-voice/service.sh\nwhile [ \"$(getprop sys.boot_completed)\" != \"1\" ] && [ $i -lt 90 ]; do sleep 2; i=$((i+1)); done\nsleep 6\npm grant $PKG android.permission.RECORD_AUDIO >>$LOG 2>&1\n# RECORD_AUDIO ? pm grant ???appops ? 8.1 ?? cmd ????????\n  sleep 3\nFILE=/data/adb/modules/lx04-voice/post-fs-data.sh\n# ?? DMIC ?????????????????????????????\n  if tinymix 2>/dev/null | grep -q \"AIF TX Mux\"; then\n    echo \"[pfd] mux=$(tinymix \"AIF TX Mux\" 2>/dev/null | tr -d '\\n')\" >> $LOG\n  sleep 1\nFILE=/data/adb/modules/lx04-voice/module.prop\ndescription=???????DMIC ???? / Doze ?? / ?????? / CtlServer ?? / ????\nFILE=/data/adb/modules/lx04-voice/system.prop\nF_END\n--- AZ3 disable/remove flag ---\nD_END\n--- AZ4 ctl/voice procs ---\naudioserver    228     1    7696   3012 binder_thread_read b46e93a8 S android.hardware.broadcastradio@1.1-service\naudioserver  12117     1   52380   6868 binder_thread_read b18653a8 S audioserver\naudioserver  12122     1   46140   7524 binder_thread_read b40503a8 S android.hardware.audio@2.0-service-mediatek\nP_END\n--- AZ5 audio input + sessions ---\n  session:113 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:9 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:129 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:13 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:161 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:19 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:177 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:23 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:105 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:7 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:121 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:11 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:137 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:15 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:153 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:17 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:169 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:21 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\nA_END\n--- AZ6 logcat audio errs ---\n12-22 11:16:53.624 23061 23061 W cmd     : type=1400 audit(0.0:1181): avc\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:19:25Z",
+    "elapsed_ms": 1404,
+    "cmd_sha256": "f762aaf14770396d",
+    "cmd_len": 1663,
+    "cmd_head": "{ echo \"=== [AZ-VOICE-AUDIT] $(date -u +%FT%TZ) ===\"; ADB=\"a"
+  }
+}
