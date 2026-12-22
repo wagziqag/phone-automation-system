@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:29:30Z",
+  "schema_version": "2",
+  "cmd_id": "ccb3e2501eed",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ccb3e2501eed",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [CD-BRIDGE-NAME] 2026-12-22T08:29:25Z ===\n--- D1 JS bridge block ---\n            WebSettings s = wv.getSettings();\n            s.setJavaScriptEnabled(true);\n            try {\n                final java.io.File lf = new java.io.File(getExternalFilesDir(null), \"desk.log\");\n                wv.addJavascriptInterface(new Object() {\n                    @android.webkit.JavascriptInterface\n                    public void log(String m) {\n                        try {\n                            java.io.FileOutputStream o = new java.io.FileOutputStream(lf, true);\n                            o.write((m + \"\\n\").getBytes(\"UTF-8\"));\n                            o.close();\n                        } catch (Throwable t) { }\n                    }\n                }, \"LXLog\");\n            } catch (Throwable _b) { }\n            try {\n                tts = new android.speech.tts.TextToSpeech(this, new android.speech.tts.TextToSpeech.OnInitListener() {\n                    public void onInit(int st) {\n                        try {\n                            if (st == android.speech.tts.TextToSpeech.SUCCESS) {\n                                /* PATCH9 ??????? espeak_SetParameter internal error */\n                                int lr = tts.setLanguage(java.util.Locale.CHINA);\n                                if (lr == android.speech.tts.TextToSpeech.LANG_MISSING_DATA\n                                        || lr == android.speech.tts.TextToSpeech.LANG_NOT_SUPPORTED) {\n                                    tts.setLanguage(java.util.Locale.US);\n             \nD_END\n--- D2 reload method ---\nLINE=1235\n    private static String reload(String q) {\n        StringBuilder sb = new StringBuilder(\"{\\\"ok\\\":true\");\n        L2DStage st = L2DStage.current();\n        if (st != null) {\n            try {\n                st.reload();\n                sb.append(\",\\\"stage\\\":\\\"reload\\\"\");\n            } catch (Throwable e) {\n                sb.append(\",\\\"stage\\\":\\\"fail:\").append(esc(String.valueOf(e))).append(\"\\\"\");\n            }\n        } else {\n            sb.append(\",\\\"stage\\\":\\\"none\\\"\");\n        }\n\nR_END\n--- D3 activities ---\n    * TaskRecord{21dadb #6187 A=com.lx04.capsule U=0 StackId=1 sz=2}\n      affinity=com.lx04.capsule\n      intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lx04.capsule/.SettingsActivity}\n      realActivity=com.lx04.capsule/.SettingsActivity\n      Activities=[ActivityRecord{f6b68c5 u0 com.lx04.capsule/.SettingsActivity t6187}, ActivityRecord{7d425f6 u0 com.lx04.capsule/.DesktopActivity t6187}]\n      * Hist #1: ActivityRecord\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:29:25Z",
+    "elapsed_ms": 532,
+    "cmd_sha256": "941741e3de6bfc00",
+    "cmd_len": 1049,
+    "cmd_head": "{ echo \"=== [CD-BRIDGE-NAME] $(date -u +%FT%TZ) ===\"; S=$HOM"
+  }
+}
