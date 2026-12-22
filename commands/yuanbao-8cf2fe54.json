@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [AD_STEADY]; date -u +%FT%TZ; echo [TAIL]; timeout 6 tail -4 $HOME/autostart_dsh.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [POLICY]; timeout 6 grep -c \"trusted-only+503\" $HOME/omni_fallback_gateway.py 2>/dev/null; echo [STATUS_N]; timeout 20 bash $HOME/start-gateways.sh --status 2>/dev/null | grep -c \"\\[UP\\]\"; echo [PS]; timeout 6 ps -ef 2>/dev/null | grep -E \"dsh_direct_keep.sh|standalone/cli.mjs\" | grep -v grep | head -3; echo [PORTS]; for p in 18900 18901; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [MODEL]; timeout 25 curl -s -m22 -o $HOME/ad_steady.json -w \"[HTTP]%{http_code}\\n\" -X POST http://127.0.0.1:18901/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"hi\\\"}]}\" </dev/null; timeout 3 head -c 140 $HOME/ad_steady.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cmd": "echo [AD_STEADY]; date -u +%FT%TZ; echo [TAIL]; timeout 6 tail -4 $HOME/autostart_dsh.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [POLICY]; timeout 6 grep -c \"trusted-only+503\" $HOME/omni_fallback_gateway.py 2>/dev/null; echo [STATUS_N]; timeout 20 bash $HOME/start-gateways.sh --status 2>/dev/null | grep -c \"\\[UP\\]\"; echo [PS]; timeout 6 ps -ef 2>/dev/null | grep -E \"dsh_direct_keep.sh|standalone/cli.mjs\" | grep -v grep | head -3; echo [PORTS]; for p in 18900 18901; do printf \"%s=\" $p; timeout 3 curl -s -m1 -o /dev/null -w %{http_code} http://127.0.0.1:$p/health </dev/null; echo; done; echo [MODEL]; timeout 25 curl -s -m22 -o $HOME/ad_steady.json -w \"[HTTP]%{http_code}\\n\" -X POST http://127.0.0.1:18901/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"hi\\\"}]}\" </dev/null; timeout 3 head -c 140 $HOME/ad_steady.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T05:23:16Z",
+  "request_id": "8cf2fe54-e6f3-49e4-9147-67b7d3aa4f0c"
+}
