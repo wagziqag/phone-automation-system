@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=$HOME/capsule/src/com/lx04/capsule; echo [MENUSRC]; date -u +%FT%TZ; echo [SIZES]; ls -l $D/MenuStore.java $D/MenuEditActivity.java $D/CapsuleMenu.java $D/LauncherCmd.java $HOME/capsule/build8.sh 2>/dev/null | awk \"{print \\$5,\\$9}\"; echo [MENU_STORE]; timeout 10 cat $D/MenuStore.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3800; echo; echo [END]",
+  "cmd": "D=$HOME/capsule/src/com/lx04/capsule; echo [MENUSRC]; date -u +%FT%TZ; echo [SIZES]; ls -l $D/MenuStore.java $D/MenuEditActivity.java $D/CapsuleMenu.java $D/LauncherCmd.java $HOME/capsule/build8.sh 2>/dev/null | awk \"{print \\$5,\\$9}\"; echo [MENU_STORE]; timeout 10 cat $D/MenuStore.java 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3800; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T07:46:02Z",
+  "request_id": "987219b0-a093-447d-bbde-6f42f9c3d5e5"
+}
