@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FG_LOG]; timeout 8 cat $HOME/fix_keep_gap.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 6500; echo; echo [END]",
+  "cmd": "echo [FG_LOG]; timeout 8 cat $HOME/fix_keep_gap.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 6500; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T05:41:55Z",
+  "request_id": "e0328836-339b-44dd-9965-a5cda586afd6"
+}
