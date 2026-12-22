@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [OCBODY]; timeout 10 sed -n \"53,116p\" $D/MenuEditActivity.java 2>/dev/null | A | head -c 3300; echo; echo [INJECT]; ls -l $HOME/*inject* $HOME/capsule/*inject* 2>/dev/null | A | head -8; timeout 8 cat $HOME/deploy_inject.sh 2>/dev/null | A | head -c 1400; echo; echo [END]",
+  "cmd": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [OCBODY]; timeout 10 sed -n \"53,116p\" $D/MenuEditActivity.java 2>/dev/null | A | head -c 3300; echo; echo [INJECT]; ls -l $HOME/*inject* $HOME/capsule/*inject* 2>/dev/null | A | head -8; timeout 8 cat $HOME/deploy_inject.sh 2>/dev/null | A | head -c 1400; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:13:24Z",
+  "request_id": "b4216669-69d9-4795-9914-7d0c3c4ff9ec"
+}
