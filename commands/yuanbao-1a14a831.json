@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [TAIL]; date -u +%FT%TZ; echo [EDIT_TAIL]; timeout 10 tail -70 $D/MenuEditActivity.java 2>/dev/null | A | head -c 3400; echo; echo [EDIT_HEAD]; timeout 10 sed -n \"1,60p\" $D/MenuEditActivity.java 2>/dev/null | A | head -c 2100; echo; echo [BUILD8]; timeout 8 cat $HOME/capsule/build8.sh 2>/dev/null | A | head -c 2300; echo; echo [END]",
+  "cmd": "D=$HOME/capsule/src/com/lx04/capsule; A(){ tr -cd \"\\11\\12\\15\\40-\\176\"; }; echo [TAIL]; date -u +%FT%TZ; echo [EDIT_TAIL]; timeout 10 tail -70 $D/MenuEditActivity.java 2>/dev/null | A | head -c 3400; echo; echo [EDIT_HEAD]; timeout 10 sed -n \"1,60p\" $D/MenuEditActivity.java 2>/dev/null | A | head -c 2100; echo; echo [BUILD8]; timeout 8 cat $HOME/capsule/build8.sh 2>/dev/null | A | head -c 2300; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:02:22Z",
+  "request_id": "1a14a831-9849-4317-a000-92dc3448ab1e"
+}
