@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:29:30Z",
+  "schema_version": "2",
+  "cmd_id": "6c1fcfa7c590",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6c1fcfa7c590",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AR-ONDEMAND] 2026-12-22T02:28:30Z ===\n=== [AR-ONDEMAND] ===\n[BACKUP] .bak_ONDEMAND_1797906510\n[SRC] VoskBridge + VoskWakeReceiver rewritten (on-demand)\n[MANIFEST] VOSK_STOP added\n[B] [3] javac\n[B] classes: 206\n[B] [4] d8 (tools 35)\n[B] [5] package\n[B] packed 7564740\n[B] [6] align + sign\n[B] DONE\n[INSTALL] Performing Streamed Install | Success\n[AT_START]\n  12-22 10:28:56.483 19694 19694 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"豆\", \"包\", \"小\", \"打开\", \"关闭\", \"下雨\", \"天黑\", \"[unk]\"]\n  12-22 10:28:56.483 19694 19694 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n  12-22 10:28:56.483 19694 19694 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 9 states and 16 arcs.\n  12-22 10:28:56.483 19694 19694 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 9 states and 16 arcs.\n  12-22 10:28:56.497 19694 19694 I VOSK    : start=ok auto_stop_ms=12000\n  12-22 10:28:56.497 19694 19694 I VOSK    : start=ok\n[AFTER_AUTO_STOP]\n  12-22 10:28:56.483 19694 19694 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"豆\", \"包\", \"小\", \"打开\", \"关闭\", \"下雨\", \"天黑\", \"[unk]\"]\n  12-22 10:28:56.483 19694 19694 I VoskAPI : Estimate():language_model.cc:140) Estimating language model with ngram-order=2, discount=0.5\n  12-22 10:28:56.483 19694 19694 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 9 states and 16 arcs.\n  12-22 10:28:56.483 19694 19694 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 9 states and 16 arcs.\n  12-22 10:28:56.497 19694 19694 I VOSK    : start=ok auto_stop_ms=12000\n  12-22 10:28:56.497 19694 19694 I VOSK    : start=ok\n  12-22 10:29:08.497 19694 19694 I VOSK    : auto_stop fired ms=12000\n  12-22 10:29:08.820 19694 19694 I VOSK    : stop=ok released\n[RESTART_PROBE] Broadcasting: Intent { act=com.lx04.capsule.VOSK_START flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver (has extras) \n[SECOND_CYCLE]\n  12-22 10:29:17.264 19694 19694 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 9 states and 16 arcs.\n  12-22 10:29:17.264 19694 19694 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 9 states and 16 arcs.\n  12-22 10:29:17.274 19694 19694 I VOSK    : start=ok auto_stop_ms=5000\n  12-22 10:29:17.274 19694 19694 I VOSK    : start=ok\n  12-22 10:29:22.274 19694 19694 I VOSK    : auto_stop fired ms=5000\n  12-22 10:29:22.491 19694 19694 I VOSK    : stop=ok released\n[PID] u0_a56       19694 12116 1729960 168916 SyS_epoll_wait a9717268 S com.lx04.capsule\n[END_AR]\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:29:25Z",
+    "elapsed_ms": 54839,
+    "cmd_sha256": "92c99353f43b5d5d",
+    "cmd_len": 8858,
+    "cmd_head": "{ echo \"=== [AR-ONDEMAND] $(date -u +%FT%TZ) ===\"; echo 'aW1"
+  }
+}
