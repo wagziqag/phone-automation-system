@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "784127844f83",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[TIER_PROBE]\n2026-12-22T03:39:54Z\n[OVH_DIRECT]\nHTTP=429\n{\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"5cebc87d4b311d1d39a98d4560918469\"\n}\n[DSH_LOCK]\n-rw-------. 1 u0_a264 u0_a264 97 Dec 20 13:21 /data/data/com.termux/files/home/.our-free-model/service.lock\n{\"pid\":9616,\"product\":\"our-free-model-standalone\",\"token=***\"}\n[DSH_PORT]\n18900=000\n18899=000\n4000=000\n8787=000\n18901=000\n18903=200\n[CFG_ENABLED]\ntier0-dsh False trusted http://127.0.0.1:18900/v1\ntier1-freellmapi False trusted http://127.0.0.1:4000/v1\ntier2-router False trusted http://127.0.0.1:8787/v1\ntier3-kilo False anonymous https://api.kilo.ai/v1\ntier3-llm7 False anonymous https://api.llm7.io/v1\ntier3-pollinations False anonymous https://text.pollinations.ai/v1\ntier3-ovh True anonymous https://oai.endpoints.kepler.ai.cloud.ovh.net/v1\ntier-local-trusted True trusted http://127.0.0.1:18903/v1\n[END]\n",
+  "output_b64": "W1RJRVJfUFJPQkVdCjIwMjYtMTItMjJUMDM6Mzk6NTRaCltPVkhfRElSRUNUXQpIVFRQPTQyOQp7CiAgIm1lc3NhZ2UiOiJBUEkgcmF0ZSBsaW1pdCBleGNlZWRlZCIsCiAgInJlcXVlc3RfaWQiOiI1Y2ViYzg3ZDRiMzExZDFkMzlhOThkNDU2MDkxODQ2OSIKfQpbRFNIX0xPQ0tdCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDk3IERlYyAyMCAxMzoyMSAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8ub3VyLWZyZWUtbW9kZWwvc2VydmljZS5sb2NrCnsicGlkIjo5NjE2LCJwcm9kdWN0Ijoib3VyLWZyZWUtbW9kZWwtc3RhbmRhbG9uZSIsInRva2VuPSoqKiJ9CltEU0hfUE9SVF0KMTg5MDA9MDAwCjE4ODk5PTAwMAo0MDAwPTAwMAo4Nzg3PTAwMAoxODkwMT0wMDAKMTg5MDM9MjAwCltDRkdfRU5BQkxFRF0KdGllcjAtZHNoIEZhbHNlIHRydXN0ZWQgaHR0cDovLzEyNy4wLjAuMToxODkwMC92MQp0aWVyMS1mcmVlbGxtYXBpIEZhbHNlIHRydXN0ZWQgaHR0cDovLzEyNy4wLjAuMTo0MDAwL3YxCnRpZXIyLXJvdXRlciBGYWxzZSB0cnVzdGVkIGh0dHA6Ly8xMjcuMC4wLjE6ODc4Ny92MQp0aWVyMy1raWxvIEZhbHNlIGFub255bW91cyBodHRwczovL2FwaS5raWxvLmFpL3YxCnRpZXIzLWxsbTcgRmFsc2UgYW5vbnltb3VzIGh0dHBzOi8vYXBpLmxsbTcuaW8vdjEKdGllcjMtcG9sbGluYXRpb25zIEZhbHNlIGFub255bW91cyBodHRwczovL3RleHQucG9sbGluYXRpb25zLmFpL3YxCnRpZXIzLW92aCBUcnVlIGFub255bW91cyBodHRwczovL29haS5lbmRwb2ludHMua2VwbGVyLmFpLmNsb3VkLm92aC5uZXQvdjEKdGllci1sb2NhbC10cnVzdGVkIFRydWUgdHJ1c3RlZCBodHRwOi8vMTI3LjAuMC4xOjE4OTAzL3YxCltFTkRdCg==",
+  "stderr": "",
+  "received_at": "2026-12-22T03:39:56Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
