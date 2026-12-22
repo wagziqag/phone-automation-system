@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T03:40:01Z",
+  "schema_version": "2",
+  "cmd_id": "784127844f83",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "784127844f83",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TIER_PROBE]\n2026-12-22T03:39:54Z\n[OVH_DIRECT]\nHTTP=429\n{\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"5cebc87d4b311d1d39a98d4560918469\"\n}\n[DSH_LOCK]\n-rw-------. 1 u0_a264 u0_a264 97 Dec 20 13:21 /data/data/com.termux/files/home/.our-free-model/service.lock\n{\"pid\":9616,\"product\":\"our-free-model-standalone\",\"token=***\"}\n[DSH_PORT]\n18900=000\n18899=000\n4000=000\n8787=000\n18901=000\n18903=200\n[CFG_ENABLED]\ntier0-dsh False trusted http://127.0.0.1:18900/v1\ntier1-freellmapi False trusted http://127.0.0.1:4000/v1\ntier2-router False trusted http://127.0.0.1:8787/v1\ntier3-kilo False anonymous https://api.kilo.ai/v1\ntier3-llm7 False anonymous https://api.llm7.io/v1\ntier3-pollinations False anonymous https://text.pollinations.ai/v1\ntier3-ovh True anonymous https://oai.endpoints.kepler.ai.cloud.ovh.net/v1\ntier-local-trusted True trusted http://127.0.0.1:18903/v1\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T03:39:56Z",
+    "elapsed_ms": 2296,
+    "cmd_sha256": "8534640b7db429df",
+    "cmd_len": 1001,
+    "cmd_head": "echo [TIER_PROBE]; date -u +%FT%TZ; echo [OVH_DIRECT]; timeo"
+  }
+}
