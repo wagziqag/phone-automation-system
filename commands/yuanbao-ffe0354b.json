@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [AUTOSTART_DSH_DEPLOY]; cd $HOME; for f in dsh_direct_keep.sh autostart_dsh.sh; do curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/$f?nocache=$(date +%s)\" -o $HOME/_ad.json && python3 -c \"import json,base64;open(\\\"$HOME/$f\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_ad.json\\\"))[\\\"content\\\"]))\"; done; echo [PULLED]=$(stat -c%s $HOME/dsh_direct_keep.sh),$(stat -c%s $HOME/autostart_dsh.sh); setsid sh -c \"bash $HOME/autostart_dsh.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cmd": "echo [AUTOSTART_DSH_DEPLOY]; cd $HOME; for f in dsh_direct_keep.sh autostart_dsh.sh; do curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/$f?nocache=$(date +%s)\" -o $HOME/_ad.json && python3 -c \"import json,base64;open(\\\"$HOME/$f\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_ad.json\\\"))[\\\"content\\\"]))\"; done; echo [PULLED]=$(stat -c%s $HOME/dsh_direct_keep.sh),$(stat -c%s $HOME/autostart_dsh.sh); setsid sh -c \"bash $HOME/autostart_dsh.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T05:15:29Z",
+  "request_id": "ffe0354b-ffbc-4a74-ae36-e570e0cc3132"
+}
