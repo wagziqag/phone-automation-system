@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T04:46:35Z",
+  "schema_version": "2",
+  "cmd_id": "a0a7e9606eb9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a0a7e9606eb9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BH-HOTWORD] 2026-12-22T04:46:29Z ===\n--- BH1 soundtrigger ---\nS_END\n--- BH2 soundtrigger hal ---\nH_END\n--- BH3 logcat wake ---\n12-22 12:34:26.775 12209 12223 W VoiceInteractionManagerService: no available voice interaction services found for user 0\n12-22 12:35:53.940 12209 12223 W VoiceInteractionManagerService: no available voice interaction services found for user 0\nL_END\n--- BH4 getprop ---\n[mi.mico_cust]: [CUST_RETAIL]\n[mi.mico_cust_id]: []\n[net.hostname]: [Xiaoai-LX04]\n[ro.bootimage.build.fingerprint]: [XiaoAiTongXue/mi_lx04/mi_lx04:8.1.0/O11019/1616131169:userdebug/test-keys]\n[ro.build.fingerprint]: [XiaoAiTongXue/mi_lx04/mi_lx04:8.1.0/O11019/1616131169:userdebug/test-keys]\n[ro.product.brand]: [XiaoAiTongXue]\n[ro.vendor.build.fingerprint]: [XiaoAiTongXue/mi_lx04/mi_lx04:8.1.0/O11019/1616131169:userdebug/test-keys]\n[ro.vendor.product.brand]: [XiaoAiTongXue]\nG_END\n--- BH5 launcher procs+svc ---\nsystem         249     1    4628   2028 poll_schedule_timeout b1450440 S wmt_launcher\nu0_a32       20426 12116 1172160  54900 SyS_epoll_wait a9717268 S com.xiaomi.mico.mqtt.service.application\nP_END\n--- BH6 global settings ---\nassisted_gps_enabled=1\nwifi_wakeup_available=0\nwifi_wakeup_enabled=1\nE_END\n--- BH7 capsule session count ---\nVR_SESS=11\nu0_a56       10637 12116 1603112 211012 SyS_epoll_wait a9717268 S com.lx04.capsule\nC_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T04:46:31Z",
+    "elapsed_ms": 1723,
+    "cmd_sha256": "b3060c11bd84ba95",
+    "cmd_len": 1537,
+    "cmd_head": "{ echo \"=== [BH-HOTWORD] $(date -u +%FT%TZ) ===\"; ADB=\"adb -"
+  }
+}
