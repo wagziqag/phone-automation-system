@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T01:03:15Z",
+  "schema_version": "2",
+  "cmd_id": "8aa11e485689",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8aa11e485689",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [X-BUILD] 2026-12-22T01:03:06Z ===\n--- X1 current apk certs ---\nException in thread \"main\" java.io.FileNotFoundException: /data/data/com.termux/files/home/_cur.apk (No such file or directory)\n\tat java.base/java.io.RandomAccessFile.open0(Native Method)\n\tat java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)\n\tat java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)\n\tat java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)\n\tat com.android.apksig.ApkVerifier.verify(ApkVerifier.java:160)\n\tat com.android.apksigner.ApkSignerTool.verify(ApkSignerTool.java:678)\n\tat com.android.apksigner.ApkSignerTool.main(ApkSignerTool.java:97)\n--- X2 keystore ---\n/data/data/com.termux/files/home/.gradle/caches/9.4.0-milestone-3/cc-keystore/gradle.keystore\n/data/data/com.termux/files/home/capsule/debug.keystore\n/data/data/com.termux/files/home/.android/debug.keystore\n/data/data/com.termux/files/home/lx04/lx04panel.jks\n/data/data/com.termux/files/home/zt-src/phone.jks\n/data/data/com.termux/files/home/zt-src/app/dev_keystore.jks\n--- X3 build scripts ---\n/data/data/com.termux/files/home/capsule/_cleanup/FaceActivity_v3.java\n/data/data/com.termux/files/home/capsule/FaceActivity.java\n/data/data/com.termux/files/home/capsule/build8.sh\n/data/data/com.termux/files/home/capsule/AndroidManifest.xml\n/data/data/com.termux/files/home/capsule/build_l2dt1.sh\n/data/data/com.termux/files/home/capsule/restart_wd.sh\n/data/data/com.termux/files/home/capsule/build6.sh\n/data/data/com.termux/files/home/capsule/build_verify.sh\n/data/data/com.termux/files/home/capsule/LX04/u4.xml\n/data/data/com.termux/files/home/capsule/LX04/w15.sh\n/data/data/com.termux/files/home/capsule/LX04/lw4.sh\n/data/data/com.termux/files/home/capsule/LX04/perf2.sh\n/data/data/com.termux/files/home/capsule/LX04/deploy19.sh\n/data/data/com.termux/files/home/capsule/LX04/a6.sh\n/data/data/com.termux/files/home/capsule/LX04/d2.sh\n/data/data/com.termux/files/home/capsule/LX04/test2.sh\n/data/data/com.termux/files/home/capsule/LX04/b3.sh\n/data/data/com.termux/files/home/capsule/LX04/b4.sh\n/data/data/com.termux/files/home/capsule/LX04/restart.sh\n/data/data/com.termux/files/home/capsule/LX04/a1.sh\n/data/data/com.termux/files/home/capsule/LX04/u6.xml\n/data/data/com.termux/files/home/capsule/LX04/a2.sh\n/data/data/com.termux/files/home/capsule/LX04/a3.sh\n/data/data/com.termux/files/home/capsule/LX04/g4.sh\n/data/data/com.termux/files/home/capsule/LX04/c1.sh\n/data/data/com.termux/files/home/capsule/LX04/verify.sh\n/data/data/com.termux/files/home/capsule/LX04/on_wake_v9.sh\n/data/data/com.termux/files/home/capsule/LX04/test1.sh\n/data/data/com.termux/files/home/capsule/LX04/apc_vendor.xml\n/data/data/com.termux/files/home/capsule/LX04/f1.sh\n--- X4 capsule dir ---\ntotal 3144\ndrwx------.  12 u0_a264 u0_a264    4096 Dec 22 08:21 .\ndrwx------. 135 u0_a264 u0_a264  126976 Dec 22 09:03 ..\n-rw-------.   1 u0_a264 u0_a264    4917 Dec 22 08:21 AndroidManifest.xml\n-rw-------.   1 u0_a264 u0_a264   19077 Dec  3 15:05 FaceActivity.java\ndrwx------.   9 u0_a264 u0_a264    4096 Dec 21 09:49 LX04\ndrwx------.   3 u0_a264 u0_a264    4096 Dec 20 20:28 _cleanup\ndrwx------.   7 u0_a264 u0_a264    4096 Dec 20 20:28 assets\n-rw-------.   1 u0_a264 u0_a264   60119 Dec 17 10:40 av.json\ndrwx------.   6 u0_a264 u0_a2\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:03:12Z",
+    "elapsed_ms": 6242,
+    "via": "relay",
+    "attempt_id": "8aa11e485689",
+    "fence_seen": 31382,
+    "cmd_sha256": "2aae8a030a3adb87",
+    "cmd_len": 1510,
+    "cmd_head": "{ echo \"=== [X-BUILD] $(date -u +%FT%TZ) ===\"; H=$HOME; ADB="
+  }
+}
