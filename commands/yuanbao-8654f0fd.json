@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [POLL_MODELS]; timeout 15 curl -s -m12 https://text.pollinations.ai/v1/models </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1800; echo; echo [TRY_OPENAI_FAST]; timeout 25 curl -s -m22 -o $HOME/pm1.json -w \"HTTP=%{http_code}\\n\" -X POST https://text.pollinations.ai/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"openai-fast\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say hi\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 250 $HOME/pm1.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [TRY_NO_MODEL]; timeout 25 curl -s -m22 -o $HOME/pm2.json -w \"HTTP=%{http_code}\\n\" -X POST https://text.pollinations.ai/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say hi\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 250 $HOME/pm2.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1100; echo; echo [END]",
+  "cmd": "echo [POLL_MODELS]; timeout 15 curl -s -m12 https://text.pollinations.ai/v1/models </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1800; echo; echo [TRY_OPENAI_FAST]; timeout 25 curl -s -m22 -o $HOME/pm1.json -w \"HTTP=%{http_code}\\n\" -X POST https://text.pollinations.ai/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"openai-fast\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say hi\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 250 $HOME/pm1.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [TRY_NO_MODEL]; timeout 25 curl -s -m22 -o $HOME/pm2.json -w \"HTTP=%{http_code}\\n\" -X POST https://text.pollinations.ai/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say hi\\\"}],\\\"max_tokens\\\":20}\" </dev/null; timeout 4 head -c 250 $HOME/pm2.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1100; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T04:23:00Z",
+  "request_id": "8654f0fd-95c5-4036-9c61-dcb8496f49cb"
+}
