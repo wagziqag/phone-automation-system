@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [BW-RETRY] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data/com.lx04.capsule/files; W=$HOME/phone-automation-system/world; echo \"--- X1 hex out.json ---\"; timeout 8 $ADB shell \"od -An -tx1 -N80 $F/res/out.json 2>/dev/null | tr -d ' \\n'; echo; echo H_END\" </dev/null; echo \"--- X2 wiring ---\"; timeout 10 $ADB shell \"grep -nE '__OB|LXVoice|out.json|fetch|mouth' $F/res/outbox.js $F/res/ctl.js 2>/dev/null | head -16; echo O_END\" </dev/null; echo \"--- X3 step4 idempotent ---\"; for f in deploy_inject.sh inject_one.sh; do [ -f \"$W/$f.bak_STEP4\" ] || cp \"$W/$f\" \"$W/$f.bak_STEP4\"; sed -i '/am broadcast -n com.lx04.capsule\\/.StageReceiver/d' \"$W/$f\"; done; echo \"RECV=\\$(grep -h StageReceiver $W/deploy_inject.sh $W/inject_one.sh | wc -l)\"; echo \"--- X4 inject once ---\"; timeout 40 bash $W/inject_one.sh \"xiayu le\" 2>&1 | head -4; echo I_END; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:1800])\"; echo; echo END",
+  "cmd": "{ echo \"=== [BW-RETRY] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 192.168.43.103:5555\"; F=/sdcard/Android/data/com.lx04.capsule/files; W=$HOME/phone-automation-system/world; echo \"--- X1 hex out.json ---\"; timeout 8 $ADB shell \"od -An -tx1 -N80 $F/res/out.json 2>/dev/null | tr -d ' \\n'; echo; echo H_END\" </dev/null; echo \"--- X2 wiring ---\"; timeout 10 $ADB shell \"grep -nE '__OB|LXVoice|out.json|fetch|mouth' $F/res/outbox.js $F/res/ctl.js 2>/dev/null | head -16; echo O_END\" </dev/null; echo \"--- X3 step4 idempotent ---\"; for f in deploy_inject.sh inject_one.sh; do [ -f \"$W/$f.bak_STEP4\" ] || cp \"$W/$f\" \"$W/$f.bak_STEP4\"; sed -i '/am broadcast -n com.lx04.capsule\\/.StageReceiver/d' \"$W/$f\"; done; echo \"RECV=\\$(grep -h StageReceiver $W/deploy_inject.sh $W/inject_one.sh | wc -l)\"; echo \"--- X4 inject once ---\"; timeout 40 bash $W/inject_one.sh \"xiayu le\" 2>&1 | head -4; echo I_END; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();s=d.decode('utf8','replace');s=s.encode('ascii','replace').decode('ascii','replace');sys.stdout.write(s[:1800])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T08:06:29Z",
+  "request_id": "399014d7-9603-4fe1-bc25-9a7c2f5ac2ce"
+}
