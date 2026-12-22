@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:41:43Z",
+  "schema_version": "2",
+  "cmd_id": "3fb3a8c23b26",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3fb3a8c23b26",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BO-HOTRELOAD-ASSETS] 2026-12-22T07:41:34Z ===\n--- BO1 deploy_inject.sh ---\n#!/data/data/com.termux/files/usr/bin/bash\n# ??: inject_one.sh \"??\"  ?? ?? base64 ???????/??/????\nset -u; TXT_B64=$(printf '%s' \"$1\" | base64 | tr -d '\\n')\nD=/data/data/com.lx04.capsule/files/www\nRUN=\"cd $D && TEXT=\\$(echo $TXT_B64 | base64 -d) && node -e \\\"\\var t=process.env.TEXT||'';['parse_intent.js','world_core.js','world_bridge.js'].forEach(require);var W=global.WorldBridge,r=W.say(t);console.log('WORLD_IN result='+JSON.stringify({ok:r.ok,intent:r.intent,reason:r.reason,changes:r.changes,scene:r.scene,plan:r.plan}));var fs=require('fs');fs.writeFileSync('/data/data/com.lx04.capsule/files/world_last.json',JSON.stringify(r));if(global.CapsuleStage&&global.CapsuleStage.setIntent&&r.plan)global.CapsuleStage.setIntent({mood:r.plan.mood,gaze:r.plan.gaze,posture:r.plan.posture,bubble:r.plan.bubble,scene:r.scene});\\\"\"\ntimeout 40 adb shell \"$RUN\" </dev/null\nadb shell am broadcast -n com.lx04.capsule/.StageReceiver --es intent WORLD_INJECT --es world_bus /data/data/com.lx04.capsule/files/world_last.json </dev/null\n--- BO2 inject_one.sh ---\n#!/data/data/com.termux/files/usr/bin/bash\n# ??: inject_one.sh \"??\"  ?? ?? base64 ???????/??/????\nset -u; TXT_B64=$(printf '%s' \"$1\" | base64 | tr -d '\\n')\nD=/data/data/com.lx04.capsule/files/www\nRUN=\"cd $D && TEXT=\\$(echo $TXT_B64 | base64 -d) && node -e \\\"\\var t=process.env.TEXT||'';['parse_intent.js','world_core.js','world_bridge.js'].forEach(require);var W=global.WorldBridge,r=W.say(t);console.log('WORLD_IN result='+JSON.stringify({ok:r.ok,intent:r.intent,reason:r.reason,changes:r.changes,scene:r.scene,plan:r.plan}));var fs=require('fs');fs.writeFileSync('/data/data/com.lx04.capsule/files/world_last.json',JSON.stringify(r));if(global.CapsuleStage&&global.CapsuleStage.setIntent&&r.plan)global.CapsuleStage.setIntent({mood:r.plan.mood,gaze:r.plan.gaze,posture:r.plan.posture,bubble:r.plan.bubble,scene:r.scene});\\\"\"\ntimeout 40 adb shell \"$RUN\" </dev/null\nadb shell am broadcast -n com.lx04.capsule/.StageReceiver --es intent WORLD_INJECT --es world_bus /data/data/com.lx04.capsule/files/world_last.json </dev/null\n--- BO3 lxp / sqlite / snapshot assets ---\n/data/data/com.termux/files/home/freellmapi/node_modules/better-sqlite3\n/data/data/com.termux/files/home/freellmapi/node_modules/undici-types/snapshot-agent.d.ts\n/data/data/com.termux/files/home/freellmapi/node_modules/@types/better-sqlite3\n/data/data/com.termux/files/home/freellmapi/cli/src/__snapshots__\n/data/data/com.termux/files/home/capsule/_cleanup/old_baks_and_snapshots.tgz\n/data/data/com.termux/files/home/sbx_m43_000212/sh/state/method_snapshot.json\n/data/data/com.termux/files/home/sbx_m43_000212/sh/state/snapshots\n/data/data/com.termux/files/home/sbx_m43_000212/sh/state/latest_snapshot.json\n/data/data/com.termux/files/home/.omniroute/storage.sqlite\n/data/data/com.termux/files/home/.memory/snapshot.json\n/data/data/com.termux/files/home/sbx_m48_000749/sh/state/method_snapshot.json\n/data/data/com.termux/files/home/sbx_m48_000749/sh/state/snapshots\n/data/data/com.termux/files/home/sbx_m48_000749/sh/state/latest_snapshot.json\n/data/data/com.termux/files/home/phone-automation-system/upload/f29/state_method_snapshot.json\n/data/data/com.termux/files/home/phone-automation-system/upload/f29/state_latest_snapshot.json\n/data/data/com.termux/files/home/phone-automation-system/uploads/transit/e523c50acd699732_VersionSnapshotter.java\n/data/data/com.termux/files/home/phone-automation-sys\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:41:37Z",
+    "elapsed_ms": 2486,
+    "cmd_sha256": "ea2e8e7a72b95c15",
+    "cmd_len": 1940,
+    "cmd_head": "{ echo \"=== [BO-HOTRELOAD-ASSETS] $(date -u +%FT%TZ) ===\"; A"
+  }
+}
