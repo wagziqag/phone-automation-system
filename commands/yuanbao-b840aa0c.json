@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [MLQ]; date -u +%FT%TZ; timeout 18 adb -s 192.168.43.103:5555 shell \"pm list packages -d\" </dev/null 2>&1 | head -30; echo [ESTATE]; timeout 22 adb -s 192.168.43.103:5555 shell \"dumpsys package com.xiaomi.micolauncher\" </dev/null 2>&1 | grep -iE \"enabled|disabled|stopped|hidden|suspend|User 0\" | head -22; echo [END]",
+  "cmd": "echo [MLQ]; date -u +%FT%TZ; timeout 18 adb -s 192.168.43.103:5555 shell \"pm list packages -d\" </dev/null 2>&1 | head -30; echo [ESTATE]; timeout 22 adb -s 192.168.43.103:5555 shell \"dumpsys package com.xiaomi.micolauncher\" </dev/null 2>&1 | grep -iE \"enabled|disabled|stopped|hidden|suspend|User 0\" | head -22; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T06:14:38Z",
+  "request_id": "b840aa0c-2626-4bae-a2dd-a7bb7d706528"
+}
