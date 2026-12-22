@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:23:59Z",
+  "schema_version": "2",
+  "cmd_id": "3ef3a2117153",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3ef3a2117153",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [CB-RELOAD-SRC] 2026-12-22T08:23:53Z ===\n--- B1 CtlServer 190-320 ---\n                        + \",\\\"hud\\\":\\\"\" + hud.getAbsolutePath() + \"\\\"}\";\n            } else if (\"/desk\".equals(route)) {\n                resp = deskHtml();\n                ctype = \"text/html; charset=utf-8\";\n            } else if (\"/log\".equals(route)) {\n                resp = pageLog(q);\n            } else if (route.startsWith(\"/res/\")) {\n                String rel = route.substring(5);\n                if (rel.indexOf(\"..\") >= 0) {\n                    resp = \"bad res\";\n                } else {\n                    byte[] rb = resFile(rel);\n                    if (rb == null) {\n                        resp = \"no res\";\n                    } else {\n                        respBin = rb;\n                        ctype = mimeOf(rel);\n                    }\n                }\n            } else if (\"/avpos\".equals(route)) {\n                resp = avpos(q);\n            } else if (\"/world\".equals(route)) {\n                resp = world(q);\n            } else if (\"/evo\".equals(route)) {\n                resp = evo(q);\n            } else if (\"/ear\".equals(route)) {   /* PATCH10 ??MI9 ???? */\n                resp = ear(q);\n            } else if (\"/dev\".equals(route)) {\n                resp = dev(q);\n            } else if (MemStore.estop() && (route.indexOf(\"/tap\") == 0 || route.indexOf(\"/long\") == 0\n                    || route.indexOf(\"/swipe\") == 0 || route.indexOf(\"/key\") == 0\n                    || route.indexOf(\"/launch\") == 0 || route.indexOf(\"/click\") == 0\n                    || route.indexOf(\"/hit\") == 0 || route.indexOf(\"/nav\") == 0\n                    || route.indexOf(\"/throw\") == 0 || route.indexOf(\"/walk\") == 0)) {\n                resp = \"{\\\"ok\\\":false,\\\"err\\\":\\\"estop\\\",\\\"why\\\":\\\"????????????\\\"}\";\n                Log.w(TAG, \"ESTOP DENY \" + route);\n            } else if (\"/face\".equals(route)) {\n                resp = face(q);\n            } else if (\"/vol\".equals(route)) {\n                resp = vol(q);\n            } else if (\"/nav\".equals(route)) {\n                resp = nav(q);\n            } else if (\"/tap\".equals(route)) {\n        \nB_END\n--- B2 TTS/say/broadcast in src ---\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:21: * ? Termux ? voice_turn ???????????????? root??? am broadcast?\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:21:    private android.speech.tts.TextToSpeech tts;\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:64:                tts = new android.speech.tts.TextToSpeech(this, new android.speech.tts.TextToSpeech.OnInitListener() {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:67:                            if (st == android.speech.tts.TextToSpeech.SUCCESS) {\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/DesktopActivity.java:69:                                int lr = tts.setLanguage(java.util.Locale.CHINA);\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:23:53Z",
+    "elapsed_ms": 344,
+    "cmd_sha256": "980698cd75d88338",
+    "cmd_len": 1028,
+    "cmd_head": "{ echo \"=== [CB-RELOAD-SRC] $(date -u +%FT%TZ) ===\"; S=$HOME"
+  }
+}
