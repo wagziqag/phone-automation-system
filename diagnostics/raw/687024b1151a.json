@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T04:26:45Z",
+  "schema_version": "2",
+  "cmd_id": "687024b1151a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "687024b1151a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DIRECT_MODEL]\n2026-12-22T04:26:29Z\n[GUARD]\n[PKG]\n{'pack:standalone': 'node scripts/pack-standalone.mjs', 'test:package': 'node scripts/standalone-package-test.mjs', 'start:standalone': 'node packages/standalone/cli.mjs', 'test:standalone': 'node scripts/standalone-test.mjs', 'test:management': 'node scripts/standalone-management-test.mjs', 'build: None\n[LOCK]\n/data/data/com.termux/files/home/.our-free-model/service.lock\n[SETTINGS]\nversion 1 forward {'enabled': False, 'host': '127.0.0.1', 'port': 18899, 'lan': {'enabled': False, 'port': 0}}\n[ANON_PROBE]\nhttps://api.kilo.ai/v1/models=000\nhttps://api.llm7.io/v1/models=200\nhttps://text.pollinations.ai/v1/models=200\nhttps://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models=200\n[CFG_NOW]\n[('tier0-dsh', True, 'trusted'), ('tier1-freellmapi', False, 'trusted'), ('tier2-router', False, 'trusted'), ('tier3-kilo', False, 'anonymous'), ('tier3-llm7', False, 'anonymous'), ('tier3-pollinations', True, 'anonymous'), ('tier3-ovh', True, 'anonymous')]\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T04:26:38Z",
+    "elapsed_ms": 9411,
+    "cmd_sha256": "1194a4b69be005f2",
+    "cmd_len": 1081,
+    "cmd_head": "echo [DIRECT_MODEL]; date -u +%FT%TZ; echo [GUARD]; timeout "
+  }
+}
