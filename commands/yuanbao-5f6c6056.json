@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [GAP_SRC]; date -u +%FT%TZ; echo [KEEPV2]; timeout 8 cat $HOME/omni_gw_keep_v2.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3000; echo; echo [KEEPLOG]; timeout 6 tail -20 $HOME/omni_gw_keep.out 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [KEEPLOG2]; timeout 6 tail -20 $HOME/dsh_direct_keep.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [SGTABLE]; timeout 6 grep -n \"omni-gateway|omni-gw-keep|dsh-direct-keep|^SERVICES=(\" $HOME/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [GWOUT]; timeout 6 tail -18 $HOME/omni_gateway.out 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | tail -c 900; echo; echo [PS]; timeout 6 ps -ef 2>/dev/null | grep -E \"omni_fallback_gateway|omni_gw_keep|dsh_direct_keep|standalone/cli\" | grep -v grep | head -8; echo [END]",
+  "cmd": "echo [GAP_SRC]; date -u +%FT%TZ; echo [KEEPV2]; timeout 8 cat $HOME/omni_gw_keep_v2.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 3000; echo; echo [KEEPLOG]; timeout 6 tail -20 $HOME/omni_gw_keep.out 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [KEEPLOG2]; timeout 6 tail -20 $HOME/dsh_direct_keep.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [SGTABLE]; timeout 6 grep -n \"omni-gateway|omni-gw-keep|dsh-direct-keep|^SERVICES=(\" $HOME/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [GWOUT]; timeout 6 tail -18 $HOME/omni_gateway.out 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | tail -c 900; echo; echo [PS]; timeout 6 ps -ef 2>/dev/null | grep -E \"omni_fallback_gateway|omni_gw_keep|dsh_direct_keep|standalone/cli\" | grep -v grep | head -8; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T05:32:14Z",
+  "request_id": "5f6c6056-8327-411c-85a5-549546a84d54"
+}
