@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [GAP_DEPLOY]; cd $HOME; for f in omni_gw_keep_v3.sh fix_keep_gap.sh; do curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/$f?nocache=$(date +%s)\" -o $HOME/_fg.json && python3 -c \"import json,base64;open(\\\"$HOME/$f\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_fg.json\\\"))[\\\"content\\\"]))\"; done; echo [PULLED]=$(stat -c%s $HOME/omni_gw_keep_v3.sh),$(stat -c%s $HOME/fix_keep_gap.sh); setsid sh -c \"bash $HOME/fix_keep_gap.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cmd": "echo [GAP_DEPLOY]; cd $HOME; for f in omni_gw_keep_v3.sh fix_keep_gap.sh; do curl -fsSL \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/lx04_portclean/$f?nocache=$(date +%s)\" -o $HOME/_fg.json && python3 -c \"import json,base64;open(\\\"$HOME/$f\\\",\\\"wb\\\").write(base64.b64decode(json.load(open(\\\"$HOME/_fg.json\\\"))[\\\"content\\\"]))\"; done; echo [PULLED]=$(stat -c%s $HOME/omni_gw_keep_v3.sh),$(stat -c%s $HOME/fix_keep_gap.sh); setsid sh -c \"bash $HOME/fix_keep_gap.sh\" </dev/null >/dev/null 2>&1 & echo SPAWNED=$!; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T05:39:09Z",
+  "request_id": "d696aa46-70b3-4088-98e4-2099f6bbc8fb"
+}
