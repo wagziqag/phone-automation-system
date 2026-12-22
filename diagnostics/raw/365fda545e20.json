@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:42:12Z",
+  "schema_version": "2",
+  "cmd_id": "365fda545e20",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "365fda545e20",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [LX04-A] 2026-12-22T00:42:05Z ===\n--- A0 adb ---\ndevice\n--- A1 props ---\nLX04\narmeabi-v7a\n27\n8.1.0\n\n--- A2 3rd packages ---\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.lx04.capsule\npackage:com.termux.tasker\npackage:com.sogou.speech.offlineservice\npackage:com.termux\n--- A3 capsule svc ---\n  * ServiceRecord{674a645 u0 com.lx04.capsule/.VoiceService}\n    intent={cmp=com.lx04.capsule/.VoiceService}\n--- A4 local http ---\n[U] http://127.0.0.1:18917/dev?kind=wake&state=ping => /system/bin/sh: curl: not found\n\n[U] http://127.0.0.1:18920/pcm?seg=1 => /system/bin/sh: curl: not found\n\n[U] http://127.0.0.1:18916/health => /system/bin/sh: curl: not found\n\n--- A5 pcm dir ---\ntotal 392\n-rw-rw---- 1 u0_a56 sdcard_rw   128 2026-12-22 08:42 hb.json\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:42 seg_253442.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-22 08:42 seq\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:42 seg_253440.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:42 seg_253441.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:42 seg_253438.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-22 08:42 seg_253439.pcm\n--- A6 mem/disk ---\nMemTotal:         996900 kB\nMemFree:           31740 kB\nMemAvailable:     474464 kB\n/sbin/.magisk/block/data 4.6G  3.5G  1.0G  77% /sbin/.magisk/modules\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:42:08Z",
+    "elapsed_ms": 2472,
+    "via": "relay",
+    "attempt_id": "365fda545e20",
+    "fence_seen": 31285,
+    "cmd_sha256": "b6f2a111f78cc278",
+    "cmd_len": 1349,
+    "cmd_head": "{ echo \"=== [LX04-A] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 19"
+  }
+}
