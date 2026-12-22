@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FO_LOG]; timeout 10 cat $HOME/verify_failover.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 6500; echo; echo [END]",
+  "cmd": "echo [FO_LOG]; timeout 10 cat $HOME/verify_failover.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 6500; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T04:18:18Z",
+  "request_id": "2757128d-1fbf-44b1-9180-b757d520296f"
+}
