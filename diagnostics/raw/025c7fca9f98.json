@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:46:00Z",
+  "schema_version": "2",
+  "cmd_id": "025c7fca9f98",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "025c7fca9f98",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [LX04-D] 2026-12-22T00:45:50Z ===\n--- D1 kw b64 ---\nkw/kw1.txt=ZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\nkw/kw2.txt=eCBpx45vIMOgaSB4IGnHjm8gw6BpIEDlsI/niLHlsI/niLEKeCBpx45vIMOgaSB0IMOzbmcgeCB1w6kgQOWwj+eIseWQjOWtpgo=\nkw1.txt=\nkw2.txt=\n--- D2 lx04-voice module ---\nid=lx04-voice\nname=LX04 Voice Link\nversion=v1.0\nversionCode=1\nauthor=lx04-capsule\ndescription=语音链路自愈：DMIC 路由固化 / Doze 豁免 / 录音权限兜底 / CtlServer 守护 / 唤醒提示\nFILES:\n/data/adb/modules/lx04-voice/watch.sh\n/data/adb/modules/lx04-voice/uninstall.sh\n/data/adb/modules/lx04-voice/post-fs-data.sh\n/data/adb/modules/lx04-voice/module.prop\n/data/adb/modules/lx04-voice/service.sh\n/data/adb/modules/lx04-voice/watch.sh.bak\n--- D3 shared dir ---\ntotal 12\ndrwxr-xr-x 2 u0_a44 u0_a44 4096 2026-11-22 18:57 bin\ndrwxr-xr-x 3 u0_a44 u0_a44 4096 2026-11-22 18:57 include\ndrwxr-xr-x 2 u0_a44 u0_a44 4096 2026-12-01 18:17 lib\n--- D4 procs ---\nroot          2753     1   22016   5648 poll_schedule_timeout b6a8e440 S python3\nu0_a44       13253 12116 1277760 152044 SyS_epoll_wait a9717268 S com.termux\n--- D5 sogou svc ---\npackage:/data/app/com.sogou.speech.offlineservice-BgnrN1JHMwHPMqTUmWYLBQ==/base.apk\nService Resolver Table:\n      com.sogou.speech.offlineservice.OfflineService:\n        4fbe161 com.sogou.speech.offlineservice/.OfflineService filter 64914c0\n          Action: \"com.sogou.speech.offlineservice.OfflineService\"\n  [com.sogou.speech.offlineservice]\n  Package [com.sogou.speech.offlineservice] (ff0b486):\n    pkg=Package{621e147 com.sogou.speech.offlineservice}\n    codePath=/data/app/com.sogou.speech.offlineservice-BgnrN1JHMwHPMqTUmWYLBQ==\n    resourcePath=/data/app/com.sogou.speech.offlineservice-BgnrN1JHMwHPMqTUmWYLBQ==\n    legacyNativeLibraryDir=/data/app/com.sogou.speech.offlineservice-BgnrN1JHMwHPMqTUmWYLBQ==/lib\n--- D6 loopback via termux curl ---\n18917=200 18916=200 18911=200 18920=000 \n--- D7 tts engines ---\n[\n  {\n    \"name\": \"com.iflytek.vflynote\",\n    \"label\": \"讯飞语记\",\n    \"default\": true\n  }\n]--- D8 kw trace in capsule ---\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:45:55Z",
+    "elapsed_ms": 4933,
+    "via": "relay",
+    "attempt_id": "025c7fca9f98",
+    "fence_seen": 31308,
+    "cmd_sha256": "0d387fce91c5f3a2",
+    "cmd_len": 1746,
+    "cmd_head": "{ echo \"=== [LX04-D] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 19"
+  }
+}
