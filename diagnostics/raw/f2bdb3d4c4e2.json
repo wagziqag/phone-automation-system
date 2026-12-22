@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:52:55Z",
+  "schema_version": "2",
+  "cmd_id": "f2bdb3d4c4e2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f2bdb3d4c4e2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AG-FIXJNA] 2026-12-22T01:52:10Z ===\n=== [AG-JNA] ===\n[EXC_HEAD] 12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1033) | 12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:989) | 12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.sun.jna.Native.<clinit>(Native.java:195) | 12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.sun.jna.Native.register(Native.java:1722) | 12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.LibVosk.<clinit>(LibVosk.java:16)\n[DEVICE_LIB] total 8776 | -rwxr-xr-x 1 system system 8985628 2026-12-22 09:44 libvosk.so\n[JNA_AAR]\n  102136  2021-01-17 15:05   jni/arm64-v8a/libjnidispatch.so\n  106028  2021-01-17 15:05   jni/armeabi/libjnidispatch.so\n  0  2021-02-08 19:31   jni/armeabi-v7a/\n  101444  2021-01-17 15:05   jni/armeabi-v7a/libjnidispatch.so\n  150420  2021-01-17 15:05   jni/mips/libjnidispatch.so\n  133040  2021-01-17 15:05   jni/mips64/libjnidispatch.so\n  101720  2021-01-17 15:05   jni/x86_64/libjnidispatch.so\n  103428  2021-01-17 15:06   jni/x86/libjnidispatch.so\n[JNA_SO] found=True size=101444\n[PATCHED] build_vosk.sh (jna so into apk)\n[CHECK] jnidispatch_in_script=1\n[REBUILD_STARTED]\n[END_AG]\n--- build log ---\n[4b] verify classes\n  OK   RecServer\n  OK   RecProbe\n  OK   DesktopActivity\n  OK   FaceActivity\n  OK   CapsuleAccessibilityService\n[5] package\npacked 7564122\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 7582802 Dec 22 09:52 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:52:35Z",
+    "elapsed_ms": 25540,
+    "cmd_sha256": "e15acb84e0a538b3",
+    "cmd_len": 3833,
+    "cmd_head": "{ echo \"=== [AG-FIXJNA] $(date -u +%FT%TZ) ===\"; echo 'aW1wb"
+  }
+}
