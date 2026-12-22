@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [Z3] $(date -u +%FT%TZ) ===\"; H=$HOME; echo \"--- Z3a build8 [5] b64 ---\"; echo -n \"B85=\"; timeout 8 sh -c \"sed -n '38,58p' $H/capsule/build8.sh | base64 -w0\"; echo; echo \"--- Z3b aar classes ---\"; timeout 20 sh -c \"cd $H && unzip -p _vosk.aar classes.jar > _vosk_classes.jar; unzip -l _vosk_classes.jar | grep -Ei '\\.class' | head -25\" </dev/null; echo \"--- Z3c aar pom deps ---\"; timeout 20 curl -sL https://repo1.maven.org/maven2/com/alphacephei/vosk-android/0.3.32/vosk-android-0.3.32.pom </dev/null | grep -Ei 'artifactId|groupId|version' | head -20; echo \"--- Z3d VoiceService head b64 ---\"; echo -n \"VS=\"; timeout 8 sh -c \"head -60 $H/capsule/src/com/lx04/capsule/VoiceService.java | base64 -w0\"; echo; echo \"--- Z3e manifest service lines ---\"; timeout 8 sh -c \"grep -n -Ei 'service|VoiceHook|CtlServer' $H/capsule/AndroidManifest.xml | head -18\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:3400])\"; echo; echo END",
+  "cmd": "{ echo \"=== [Z3] $(date -u +%FT%TZ) ===\"; H=$HOME; echo \"--- Z3a build8 [5] b64 ---\"; echo -n \"B85=\"; timeout 8 sh -c \"sed -n '38,58p' $H/capsule/build8.sh | base64 -w0\"; echo; echo \"--- Z3b aar classes ---\"; timeout 20 sh -c \"cd $H && unzip -p _vosk.aar classes.jar > _vosk_classes.jar; unzip -l _vosk_classes.jar | grep -Ei '\\.class' | head -25\" </dev/null; echo \"--- Z3c aar pom deps ---\"; timeout 20 curl -sL https://repo1.maven.org/maven2/com/alphacephei/vosk-android/0.3.32/vosk-android-0.3.32.pom </dev/null | grep -Ei 'artifactId|groupId|version' | head -20; echo \"--- Z3d VoiceService head b64 ---\"; echo -n \"VS=\"; timeout 8 sh -c \"head -60 $H/capsule/src/com/lx04/capsule/VoiceService.java | base64 -w0\"; echo; echo \"--- Z3e manifest service lines ---\"; timeout 8 sh -c \"grep -n -Ei 'service|VoiceHook|CtlServer' $H/capsule/AndroidManifest.xml | head -18\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:3400])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T01:34:25Z",
+  "request_id": "223616aa-fd9f-41b7-83ac-4a11a65992d0"
+}
