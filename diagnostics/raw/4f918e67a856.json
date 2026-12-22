@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:04:50Z",
+  "schema_version": "2",
+  "cmd_id": "4f918e67a856",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4f918e67a856",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AK-VOCAB] 2026-12-22T02:04:13Z ===\n--- AK1 graph files ---\ntotal 41268\n-rw-rw---- 1 u0_a56 sdcard_rw 26082259 2022-05-02 01:28 Gr.fst\n-rw-rw---- 1 u0_a56 sdcard_rw 16158762 2022-05-02 01:28 HCLr.fst\n-rw-rw---- 1 u0_a56 sdcard_rw      234 2022-05-02 01:28 disambig_tid.int\ndrwxrwx--x 2 u0_a56 sdcard_rw     4096 2026-12-22 09:47 phones\n--- AK2 words head b64 ---\nWORDS=\n--- AK3 word count ---\n\n--- AK4 use REAL words grammar ---\nBroadcasting: Intent { act=com.lx04.capsule.VOSK_GRAMMAR flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver (has extras) }\nBroadcast completed: result=0\n--- AK5 FST evidence ---\n12-22 09:57:46.752  1429  1429 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"豆包豆包\", \"小豆包\", \"[unk]\"]\n12-22 09:57:46.752  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '豆包豆包'\n12-22 09:57:46.752  1429  1429 W VoskAPI : UpdateGrammarFst():recognizer.cc:351) Ignoring word missing in vocabulary: '小豆包'\n12-22 09:57:46.752  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 2 states and 2 arcs.\n12-22 09:57:46.753  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 2 states and 2 arcs.\n12-22 09:57:46.762  1429  1429 I VOSK    : setGrammar=rebuild(ok):ok\n12-22 10:04:18.062  1429  1429 I VoskAPI : UpdateGrammarFst():recognizer.cc:330) [\"打开\", \"关闭\", \"小\", \"[unk]\"]\n12-22 10:04:18.062  1429  1429 I VoskAPI : OutputToFst():language_model.cc:207) Created language model with 5 states and 8 arcs.\n12-22 10:04:18.062  1429  1429 I VoskAPI : OutputToFst():language_model.cc:209) Originally language model with 5 states and 8 arcs.\n12-22 10:04:18.074  1429  1429 I VOSK    : setGrammar=rebuild(ok):ok\n--- AK6 crash ---\n--- AK7 human voice window (speak now) ---\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:04:46Z",
+    "elapsed_ms": 32734,
+    "cmd_sha256": "a544baf4fc4bb06e",
+    "cmd_len": 1516,
+    "cmd_head": "{ echo \"=== [AK-VOCAB] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s "
+  }
+}
