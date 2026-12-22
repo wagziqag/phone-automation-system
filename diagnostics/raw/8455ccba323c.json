@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T01:49:58Z",
+  "schema_version": "2",
+  "cmd_id": "8455ccba323c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8455ccba323c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AF-TEST] 2026-12-22T01:49:30Z ===\n--- AF1 push status ---\n/data/data/com.termux/files/home/_model_out/vosk-model-small-cn-0.22/: 14 files pushed, 0 skipped. 1.9 MB/s (68292271 bytes in 33.660s)\n[LX04_MODEL] README am conf graph ivector \n--- AF2 receiver check ---\n        d450362 com.lx04.capsule/.VoskWakeReceiver filter a816d11\n          Action: \"com.lx04.capsule.VOSK_START\"\n          Action: \"com.lx04.capsule.VOSK_GRAMMAR\"\n--\n        d450362 com.lx04.capsule/.VoskWakeReceiver filter a816d11\n          Action: \"com.lx04.capsule.VOSK_START\"\n          Action: \"com.lx04.capsule.VOSK_GRAMMAR\"\n--- AF3 broadcast START ---\nBroadcasting: Intent { act=com.lx04.capsule.VOSK_START flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver }\nBroadcast completed: result=0\n--- AF4 logcat ---\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.LibVosk.<clinit>(LibVosk.java:16)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.LibVosk.vosk_model_new(Native Method)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.Model.<init>(Model.java:11)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.lx04.capsule.VoskBridge.start(VoskBridge.java:12)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.lx04.capsule.VoskWakeReceiver.onReceive(VoskWakeReceiver.java:17)\n--- AF5 grammar hot-swap ---\nBroadcasting: Intent { act=com.lx04.capsule.VOSK_GRAMMAR flg=0x400000 cmp=com.lx04.capsule/.VoskWakeReceiver (has extras) }\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.LibVosk.<clinit>(LibVosk.java:16)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.LibVosk.vosk_model_new(Native Method)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat org.vosk.Model.<init>(Model.java:11)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.lx04.capsule.VoskBridge.start(VoskBridge.java:12)\n12-22 09:49:31.168 28598 28598 E AndroidRuntime: \tat com.lx04.capsule.VoskWakeReceiver.onReceive(VoskWakeReceiver.java:17)\n--- AF6 text file ---\n--- AF7 procs ---\nu0_a56       28598 12116 1174180  63224 binder_thread_read a97173a8 S com.lx04.capsule\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:49:52Z",
+    "elapsed_ms": 21576,
+    "cmd_sha256": "f0e1bc3a539f1e5f",
+    "cmd_len": 1552,
+    "cmd_head": "{ echo \"=== [AF-TEST] $(date -u +%FT%TZ) ===\"; H=$HOME; ADB="
+  }
+}
