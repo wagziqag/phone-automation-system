@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "97ba759fee3d",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "=== [AB-INSTALL] 2026-12-22T01:39:50Z ===\n--- AB1 build log ---\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:14: error: cannot find symbol\nCOMPILE FAILED rc=1 - abort\n--- AB2 artifacts ---\n--- AB3 dex/so check ---\n[DEX_VOSK] [APK_SO] \n--- AB4 cert gate + install ---\n[CERT]=\n[CERT_MISMATCH_OR_NOAPK] skip install\n--- AB5 model download (bg) ---\n[DL_STARTED]\n--- AB6 post-install probe ---\npackage:/data/app/com.lx04.capsule-uBAkomhnhIDPpUjWEcVegQ==/base.apk\n    versionCode=23 minSdk=26 targetSdk=27\nEND\n\nEND\n",
+  "output_b64": "PT09IFtBQi1JTlNUQUxMXSAyMDI2LTEyLTIyVDAxOjM5OjUwWiA9PT0KLS0tIEFCMSBidWlsZCBsb2cgLS0tClsxXSBhYXB0MiBjb21waWxlClsyXSBhYXB0MiBsaW5rClszXSBqYXZhYwovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlL3NyYy9jb20vbHgwNC9jYXBzdWxlL1Zvc2tCcmlkZ2UuamF2YToxNDogZXJyb3I6IGNhbm5vdCBmaW5kIHN5bWJvbApDT01QSUxFIEZBSUxFRCByYz0xIC0gYWJvcnQKLS0tIEFCMiBhcnRpZmFjdHMgLS0tCi0tLSBBQjMgZGV4L3NvIGNoZWNrIC0tLQpbREVYX1ZPU0tdIFtBUEtfU09dIAotLS0gQUI0IGNlcnQgZ2F0ZSArIGluc3RhbGwgLS0tCltDRVJUXT0KW0NFUlRfTUlTTUFUQ0hfT1JfTk9BUEtdIHNraXAgaW5zdGFsbAotLS0gQUI1IG1vZGVsIGRvd25sb2FkIChiZykgLS0tCltETF9TVEFSVEVEXQotLS0gQUI2IHBvc3QtaW5zdGFsbCBwcm9iZSAtLS0KcGFja2FnZTovZGF0YS9hcHAvY29tLmx4MDQuY2Fwc3VsZS11QkFrb21obmhJRFBwVWpXRWNWZWdRPT0vYmFzZS5hcGsKICAgIHZlcnNpb25Db2RlPTIzIG1pblNkaz0yNiB0YXJnZXRTZGs9MjcKRU5ECgpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-22T01:39:52Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
