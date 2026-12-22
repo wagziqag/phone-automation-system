@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T01:34:54Z",
+  "schema_version": "2",
+  "cmd_id": "0bd66b981399",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0bd66b981399",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [Z3] 2026-12-22T01:34:49Z ===\n--- Z3a build8 [5] b64 ---\nB85=ICAtLW91dHB1dCAkT1VUL2RleCAkKGZpbmQgJE9VVC9jbGFzc2VzIC1uYW1lICcqLmNsYXNzJyB8IHRyICdcbicgJyAnKQoKZWNobyAiWzRiXSB2ZXJpZnkgY2xhc3NlcyIKZm9yIEMgaW4gUmVjU2VydmVyIFJlY1Byb2JlIERlc2t0b3BBY3Rpdml0eSBGYWNlQWN0aXZpdHkgQ2Fwc3VsZUFjY2Vzc2liaWxpdHlTZXJ2aWNlOyBkbwogIGlmIGdyZXAgLWFxICJMY29tL2x4MDQvY2Fwc3VsZS8kQzsiICRPVVQvZGV4L2NsYXNzZXMuZGV4OyB0aGVuIGVjaG8gIiAgT0sgICAkQyI7IGVsc2UgZWNobyAiICBNSVNTICRDIjsgZXhpdCAzOyBmaQpkb25lCmVjaG8gIls1XSBwYWNrYWdlIgpweXRob24zIC0gIiRPVVQiIDw8J0VPRicKaW1wb3J0IHN5cywgemlwZmlsZSwgc2h1dGlsLCBvcwpvdXQgPSBzeXMuYXJndlsxXQpzcmMgPSBvcy5wYXRoLmpvaW4ob3V0LCAnYmFzZS5hcGsnKTsgZHN0ID0gb3MucGF0aC5qb2luKG91dCwgJ3Vuc2lnbmVkLmFwaycpCnNodXRpbC5jb3B5KHNyYywgZHN0KQp3aXRoIHppcGZpbGUuWmlwRmlsZShkc3QsICdhJywgemlwZmlsZS5aSVBfREVGTEFURUQpIGFzIHo6CiAgICB6LndyaXRlKG9zLnBhdGguam9pbihvdXQsICdkZXgnLCAnY2xhc3Nlcy5kZXgnKSwgJ2NsYXNzZXMuZGV4JykKcHJpbnQoJ3BhY2tlZCcsIG9zLnBhdGguZ2V0c2l6ZShkc3QpKQpFT0YKCmVjaG8gIls2XSBhbGlnbiArIHNpZ24iCiRaQSAtZiA0ICRPVVQvdW5zaWduZWQuYXBrICRPVVQvYWxpZ25lZC5hcGsKJEJUL2Fwa3NpZ25lciBzaWduIC0ta3MgIiRLUyIgLS1rcy1wYXNzIHBhc3M6YW5kcm9pZCAtLWtleS1wYXNzIHBhc3M6YW5kcm9pZCBcCiAgLS12MS1zaWduaW5nLWVuYWJsZWQgdHJ1ZSAtLXYyLXNpZ25pbmctZW5hYmxlZCB0cnVlIFwK\n--- Z3b aar classes ---\n      441  1981-01-01 01:01   org/vosk/BuildConfig.class\n     2188  1981-01-01 01:01   org/vosk/LibVosk.class\n     1222  1981-01-01 01:01   org/vosk/LogLevel.class\n      744  1981-01-01 01:01   org/vosk/Model.class\n     3161  1981-01-01 01:01   org/vosk/Recognizer.class\n      773  1981-01-01 01:01   org/vosk/SpeakerModel.class\n      388  1981-01-01 01:01   org/vosk/android/RecognitionListener.class\n     4549  1981-01-01 01:01   org/vosk/android/SpeechService$RecognizerThread.class\n     3759  1981-01-01 01:01   org/vosk/android/SpeechService.class\n     4065  1981-01-01 01:01   org/vosk/android/SpeechStreamService$RecognizerThread.class\n     2768  1981-01-01 01:01   org/vosk/android/SpeechStreamService.class\n      378  1981-01-01 01:01   org/vosk/android/StorageService$Callback.class\n     7593  1981-01-01 01:01   org/vosk/android/StorageService.class\n--- Z3c aar pom deps ---\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n  <modelVersion>4.0.0</modelVersion>\n  <groupId>com.alphacephei</groupId>\n  <artifactId>vosk-android</artifactId>\n  <version>0.3.32</version>\n      <name>The Apache License, Version 2.0</name>\n--- Z3d VoiceService head b64 ---\nVS=cGFja2FnZSBjb20ubHgwNC5jYXBzdWxlOwoKaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbjsKaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbkNoYW5uZWw7CmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC5hcHAuU2VydmljZTsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQ7CmltcG9ydCBhbmRyb2lkLm1lZGlhLkF1ZGlvRm9ybWF0OwppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb1JlY29yZDsKaW1wb3J0IGFuZHJvaWQubWVkaWEuTWVkaWFSZWNvcmRlcjsKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQ7CmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXI7CgppbXBvcnQgamF2YS5pby5GaWxlOwppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS51dGlsLkxvY2FsZTsKCi8qKgogKiDluLjpqbvor63pn7Pph4fpm4bvvJpMWDA0IOS4iuWPquaciSBWT0lDRV9DT01NVU5JQ0FUSU9OIOmAmui3r+iDveaLv+WIsOecn+Wunum6puWFi+mjjuaVsOaNrgogKiDvvIhNSUMvVk9JQ0VfUkVDT0dOSVRJT04vQ0FNQ09SREVSL0RFRkFVTFQg5Z2H5Li66L+R5LmO5YWo6Z2Z6Z+z77yJ77yMCiAqIOWboOatpOe7n+S4gOi1sCBWT0lDRV9DT01NVU5JQ0FUSU9O77yM5oqKIDE2ay9tb25vL3MxNmxlIOmfs+mikeWIh+aIkCAycyDmrrXokL3nm5jvvIwKICog55SxIFRlcm11eCDkvqcga3dzZC5weSDova7or6LmrrXmlofku7b\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T01:34:51Z",
+    "elapsed_ms": 998,
+    "via": "relay",
+    "attempt_id": "0bd66b981399",
+    "fence_seen": 31503,
+    "cmd_sha256": "eef5b884f99d0568",
+    "cmd_len": 1014,
+    "cmd_head": "{ echo \"=== [Z3] $(date -u +%FT%TZ) ===\"; H=$HOME; echo \"---"
+  }
+}
