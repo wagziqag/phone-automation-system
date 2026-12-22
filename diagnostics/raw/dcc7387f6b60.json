@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:16:57Z",
+  "schema_version": "2",
+  "cmd_id": "dcc7387f6b60",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dcc7387f6b60",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "[V22_RESTART]\n[0] START 2026-12-22T00:14:50Z boot_layer=UNTOUCHED\n[A] BEFORE_PID=30777 com.lx04.capsule \n[A] BEFORE_HB={\"ts\":1797898489,\"rms\":32768,\"peak\":32768,\"quiet\":0,\"thr\":1126,\"floor\":512,\"ring\":\"32768,32768,32768,32768,32768,32768,32768,32768\",\"state\":\"active\",\"paused\":false}\n[A] BEFORE_18917={\"ok\":true,\"vol\":13,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[A] SERVICES:\n  * ServiceRecord{190f7b5 u0 com.lx04.capsule/.VoiceService}\n    app=ProcessRecord{ffb7ab4 30777:com.lx04.capsule/u0a56}\n  * ServiceRecord{a9a5b1 u0 com.lx04.capsule/.CapsuleAccessibilityService}\n    app=ProcessRecord{ffb7ab4 30777:com.lx04.capsule/u0a56}\n[B] RESTART\n[B] AFTER_STOP_PID=\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[B] AFTER_START_PID= 5584 com.lx04.capsule \n[C] READBACK\n[C] VER=    versionCode=22 minSdk=26 targetSdk=27\n[C] HB={\"ts\":1797898502,\"rms\":32768,\"peak\":32768,\"quiet\":0,\"thr\":1126,\"floor\":512,\"ring\":\"32768,32768,32768,32768,32768,32768,32768,32768\",\"state\":\"active\",\"paused\":false}\n[C] EV:\n12-22 08:15:00 [EV] ev=seg rss_before=39 rss_after=41 switch_result=ok reason=seq=251477_n=16000_rms=32768_peak=32768 cfg_hash=745d30a6 avail=368\n12-22 08:15:00 [EV] ev=seg rss_before=39 rss_after=41 switch_result=ok reason=seq=251478_n=16000_rms=32768_peak=32768 cfg_hash=745d30a6 avail=365\n12-22 08:15:01 [EV] ev=seg rss_before=39 rss_after=41 switch_result=ok reason=seq=251479_n=16000_rms=32768_peak=32768 cfg_hash=745d30a6 avail=366\n12-22 08:15:01 [EV] ev=seg rss_before=39 rss_after=42 switch_result=ok reason=seq=251480_n=16000_rms=32768_peak=32768 cfg_hash=745d30a6 avail=365\n12-22 08:15:02 [EV] ev=seg rss_before=39 rss_after=42 switch_result=ok reason=seq=251481_n=16000_rms=32768_peak=32768 cfg_hash=745d30a6 avail=365\n[C] 18917=\n[C] 18916=\n[C] LISTEN:\n[C] 19050={\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 476, \"hits\": 0, \"last_rms\": 32767.0, \"vad_rms\": 600}\n[C] VERDICT: hb_rms 不再 32768 且 18917=200 → v22 进程生效；仍 32768 → 增益过强需降档\n[9] DONE 2026-12-22T00:15:03Z boot_layer=UNTOUCHED\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:16:55Z",
+    "elapsed_ms": 32,
+    "via": "relay",
+    "attempt_id": "dcc7387f6b60",
+    "fence_seen": 31141,
+    "cmd_sha256": "333b03b393591251",
+    "cmd_len": 98,
+    "cmd_head": "echo [V22_RESTART]; timeout 8 cat $HOME/capsule_restart_v22."
+  }
+}
