@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:11:05Z",
+  "schema_version": "2",
+  "cmd_id": "eee3b0f9728a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eee3b0f9728a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BL-ACTOR-RUNTIME] 2026-12-22T07:10:55Z ===\n--- BL1 procs+svc ---\nu0_a56        5100   349 1631012 115048 0            a66acd9c S com.lx04.capsule\n  * ServiceRecord{686a496 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{7114a15 u0 com.lx04.capsule/.CapsuleAccessibilityService}\nP_END\n--- BL2 files (nonpcm) ---\n/sdcard/Android/data/com.lx04.capsule/files/voice.beat\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html.bak_1222\n/sdcard/Android/data/com.lx04.capsule/files/probe.html\n/sdcard/Android/data/com.lx04.capsule/files/msgs.json\n/sdcard/Android/data/com.lx04.capsule/files/probe.log\n/sdcard/Android/data/com.lx04.capsule/files/hud.dbg\n/sdcard/Android/data/com.lx04.capsule/files/learn.json.bak\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\n/sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22/README\n/sdcard/Android/data/com.lx04.capsule/files/memory.md\n/sdcard/Android/data/com.lx04.capsule/files/res/ctl.js\n/sdcard/Android/data/com.lx04.capsule/files/res/live2dcubismcore.min.js\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n/sdcard/Android/data/com.lx04.capsule/files/res/out.js\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html.bak_1222\n/sdcard/Android/data/com.lx04.capsule/files/res/live2d.min.js\n/sdcard/Android/data/com.lx04.capsule/files/res/pixi.min.js\n/sdcard/Android/data/com.lx04.capsule/files/res/out.json\n/sdcard/Android/data/com.lx04.capsule/files/res/l2d.min.js\n/sdcard/Android/data/com.lx04.capsule/files/res/scene.json\n/sdcard/Android/data/com.lx04.capsule/files/res/outbox.js\n/sdcard/Android/data/com.lx04.capsule/files/res/models.json\n/sdcard/Android/data/com.lx04.capsule/files/vosk_text.txt\n/sdcard/Android/data/com.lx04.capsule/files/bg/testbg.png\n/sdcard/Android/data/com.lx04.capsule/files/capsule.log\n/sdcard/Android/data/com.lx04.capsule/files/l2d.mouth\n/sdcard/Android/data/com.lx04.capsule/files/learn.json\n/sdcard/Android/data/com.lx04.capsule/files/evo.json\nF_END\n--- BL3 state/log ---\nidle\n\n\n12-22 15:10:49 [EV] ev=seg rss_before=75 rss_after=110 switch_result=ok reason=seq=270895_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=230\n12-22 15:10:50 [EV] ev=seg rss_before=75 rss_after=110 switch_result=ok reason=seq=270896_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=229\n12-22 15:10:50 [EV] ev=seg rss_before=75 rss_after=110 switch_result=ok reason=seq=270897_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=229\n12-22 15:10:51 [EV] ev=seg rss_before=75 rss_after=111 switch_result=ok reason=seq=270898_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=229\n12-22 15:10:51 [EV] ev=seg rss_before=75 rss_after=111 switch_result=ok reason=seq=270899_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=229\n12-22 15:10:52 [EV] ev=seg rss_before=75 rss_after=111 switch_result=ok reason=seq=270900_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=228\n12-22 15:10:52 [EV] ev=seg rss_before=75 rss_after=111 switch_result=ok reason=seq=270901_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=228\n12-22 15:10:53 [EV] ev=seg rss_before=75 rss_after=112 switch_result=ok reason=seq=270902_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=228\n12-22 15:10:53 [EV] ev=seg rss_before=75 rss_after=112 switch_result=ok reason=seq=270903_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=228\n12-22 15:10:54 [EV] ev=seg rss_before=75 rss_after=112 switch_result=ok reason=seq=270904_n=16000_rms=0_peak=3 cfg_hash=920a2105 avail=227\n12-22 15:10:54 [EV] ev=seg rss_before=75 rss_after=112 switch_result=ok reason=seq=270905_n=16000_rms=0_pe\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:10:57Z",
+    "elapsed_ms": 1588,
+    "cmd_sha256": "ee4a821dd684e227",
+    "cmd_len": 1461,
+    "cmd_head": "{ echo \"=== [BL-ACTOR-RUNTIME] $(date -u +%FT%TZ) ===\"; ADB="
+  }
+}
