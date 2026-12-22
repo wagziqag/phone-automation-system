@@ -1,0 +1,33 @@
+name: relay-runner
+
+# GitHub → Actions → Gitee runner_queue.json → MI9 relay(runner lane) → 执行
+# 用途：Gitee 主通道拥堵/限流时的兜底派发通道；与 gitee 通道各跑各的，互不阻塞。
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: '要在 MI9 上执行的命令'
+        required: true
+        type: string
+      timeout:
+        description: '超时秒数'
+        required: false
+        default: '120'
+        type: string
+
+concurrency:
+  group: relay-runner
+  cancel-in-progress: false
+
+jobs:
+  enqueue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 追加到 Gitee runner_queue.json
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_USER: ${{ secrets.GITEE_USER }}
+          CMD: ${{ inputs.command }}
+          TMO: ${{ inputs.timeout }}
+        run: python3 .github/scripts/runner_enqueue.py
