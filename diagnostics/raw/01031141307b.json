@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:23:36Z",
+  "schema_version": "2",
+  "cmd_id": "01031141307b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "01031141307b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DC_LOG]\n2026-12-22T07:20:26Z [0] START boot_layer=UNTOUCHED\n2026-12-22T07:20:26Z [A] BEFORE\n    versionCode=23 minSdk=26 targetSdk=27\n    versionName=1.7-alpha\n2026-12-22T07:20:27Z [A] ML_DISABLED_LIST:\npackage:com.xiaomi.micolauncher\n2026-12-22T07:20:28Z [B] PULL_FROM_GITHUB\n2026-12-22T07:20:30Z [B] SHA_LOCAL=3eeabc979a5ec4c4 SIZE=4539\n2026-12-22T07:20:30Z [C] BACKUP_LX04_APK\n2026-12-22T07:20:31Z [C] APK_PATH=/data/app/com.lx04.capsule-PwgmMb_5KE5F76KfbK36lw==/base.apk\n/data/app/com.lx04.capsule-PwgmMb_5KE5F76KfbK36lw==/base.apk: 1 file pulled, 0 skipped. 2.8 MB/s (7582802 bytes in 2.605s)\n2026-12-22T07:20:34Z [C] BACKUP_SIZE=7582802\n2026-12-22T07:20:34Z [D] PATCH\n[0] PATCH_START ts=1797924034\n[0] NEW_JAVA bytes=4539\n[1] BACKUP ok bak_cmd_1797924034\n[2] MENU_PATCHED after line 95\n[2] VERIFY LauncherCmd.build=True root.addView line=['root.addView(LauncherCmd.build(this));']\n[3] VERSION 23 -> 24\n[4] PATCH_OK\n2026-12-22T07:20:34Z [E] BUILD_ON_MI9\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:2: error: package org.vosk does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:3: error: package org.vosk does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:4: error: package org.vosk.android does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:5: error: package org.vosk.android does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:8: error: cannot find symbol\nCOMPILE FAILED rc=1 - abort\n2026-12-22T07:20:39Z [E] BUILD_RC=2\n2026-12-22T07:20:39Z [E] APK=MISSING\n2026-12-22T07:20:39Z [E] DEX_HAS_LAUNCHERCMD=\n2026-12-22T07:20:39Z [E] ABORT no apk\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:23:30Z",
+    "elapsed_ms": 47,
+    "cmd_sha256": "673952fe57f12571",
+    "cmd_len": 130,
+    "cmd_head": "echo [DC_LOG]; timeout 8 cat $HOME/deploy_cmd_switch.log 2>/"
+  }
+}
