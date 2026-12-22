@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T04:03:22Z",
+  "schema_version": "2",
+  "cmd_id": "fb4cfb3b30cd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fb4cfb3b30cd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[MARK_SRC]\n            self.cfg = load_json(self.config_path) or {}\n            for t in self.cfg.get(\"tiers\", []):\n                self.state.setdefault(t[\"name\"], {\"cooldown_until\": 0, \"last_error\": \"\", \"fails\": 0})\n\n    def markers(self):\n        ms = list(GENERIC_MARKERS)\n        ms += self.cfg.get(\"sensitive_markers\", [])\n        for kf in [self.cfg.get(\"key_file\")] + [t.get(\"key_file\") for t in self.cfg.get(\"tiers\", [])]:\n            if kf:\n                d = load_json(kf) or {}\n                for v in d.values():\n                    if isinstance(v, str) and len(v) >= 8:\n                        ms.append(v)\n        mf = self.cfg.get(\"markers_file\")\n        if mf:\n            extra = load_json(mf)\n            if isinstance(extra, list):\n                ms += [x for x in extra if isinstance(x, str) and x]\n        return ms\n\n    def is_sensitive(self, headers, body_text):\n        if (headers.get(\"X-Data-Class\") or \"\").lower() == \"sensitive\":\n            return True\n        return any(m in body_text for m in self.markers())\n\n    def tier_key(self, t):\n        kf, field = t.get(\"key_file\"), t.get(\"key_field\")\n        if kf and field:\n            d = load_json(kf) or {}\n            return d.get(field) or \"\"\n        return t.get(\"api_key\") or \"\"\n\n    _catalog = {}  # name -> (ts, [model_ids])\n\n    def catalog(self, t):\n        \"\"\"300s auto \"\"\"\n[DSH_PORT]\n18900=000\n[DSH_CHAT]\nKEYLEN=0\nHTTP=000\n\n[KEYMETA]\n['version', 'enabled', 'exposeRegionModels', 'hiddenModelIds', 'hideFreeModels', 'hideEacModels', 'probeIntervalMinutes', 'forward', 'egress', 'chanGateway', 'defaultMaxTokens', 'streamRecovery', 'tokenSaver', 'aggregate', 'combos', 'localOptimize', 'announcementAck', 'disclaimerAck', 'catalogSyncedAt', 'feedUrl', 'feedPollMinutes', 'notifyOs', 'announcementsAcked', 'updateCheckHours', 'updateNotifiedFor', 'autoReloadWatch', 'distribution', 'reloadedAt', 'reloadCount', 'installedVersion', 'forwardKey', 'managementKey', 'standaloneLanEnabled', 'standaloneLanPort', 'standalonePort', 'standaloneLanKey']\n{'enabled': False, 'host': '127.0.0.1', 'port': 18899, 'lan': {'enabled': False, 'port': 0}}\n[END]\n",
+    "stderr": "head: cannot open '/data/data/com.termux/files/home/dsh_chat.json' for reading: No such file or directory\n",
+    "timestamp": "2026-12-22T04:03:16Z",
+    "elapsed_ms": 312,
+    "cmd_sha256": "eea403dd5c9e18bf",
+    "cmd_len": 986,
+    "cmd_head": "echo [MARK_SRC]; timeout 8 sed -n \"55,90p\" $HOME/omni_fallba"
+  }
+}
