@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [AX-USER-VOICE-VERIFY] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 192.168.43.103:5555\"; D=/sdcard/Android/data/com.lx04.capsule/files; echo \"--- AX1 vosk_text.txt ---\"; timeout 8 $ADB shell \"ls -l $D/vosk_text.txt 2>/dev/null; cat $D/vosk_text.txt 2>/dev/null | tail -10; echo T_END\" </dev/null; echo \"--- AX2 VOSK_TEXT log ---\"; timeout 10 $ADB shell \"logcat -d | grep -i 'VOSK_TEXT' | tail -10; echo L_END\" </dev/null; echo \"--- AX3 start/stop timeline ---\"; timeout 10 $ADB shell \"logcat -d | grep -i -E 'VOSK.*(start=ok|start=already|auto_stop|stop=ok)' | tail -12; echo TL_END\" </dev/null; echo \"--- AX4 pid+clock ---\"; timeout 8 $ADB shell \"ps -A | grep -i capsule | head -1; date; echo P_END\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:2200])\"; echo; echo END",
+  "cmd": "{ echo \"=== [AX-USER-VOICE-VERIFY] $(date -u +%FT%TZ) ===\"; ADB=\"adb -s 192.168.43.103:5555\"; D=/sdcard/Android/data/com.lx04.capsule/files; echo \"--- AX1 vosk_text.txt ---\"; timeout 8 $ADB shell \"ls -l $D/vosk_text.txt 2>/dev/null; cat $D/vosk_text.txt 2>/dev/null | tail -10; echo T_END\" </dev/null; echo \"--- AX2 VOSK_TEXT log ---\"; timeout 10 $ADB shell \"logcat -d | grep -i 'VOSK_TEXT' | tail -10; echo L_END\" </dev/null; echo \"--- AX3 start/stop timeline ---\"; timeout 10 $ADB shell \"logcat -d | grep -i -E 'VOSK.*(start=ok|start=already|auto_stop|stop=ok)' | tail -12; echo TL_END\" </dev/null; echo \"--- AX4 pid+clock ---\"; timeout 8 $ADB shell \"ps -A | grep -i capsule | head -1; date; echo P_END\" </dev/null; echo END; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:2200])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T03:05:53Z",
+  "request_id": "8da8a5bb-fa34-4cd6-a8d4-9fe9f1eaf1da"
+}
