@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [F503_POST]; date -u +%FT%TZ; echo [HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1500; echo; echo [GWLOG]; timeout 6 tail -30 $HOME/omni_gateway.out 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | grep -E \"OK tier|COOLDOWN|CLIENT_ERR|OK \" | tail -12; echo [PLAIN2]; timeout 20 curl -s -m18 -o $HOME/f503_plain2.json -w \"[HTTP] %{http_code}\\n\" -X POST http://127.0.0.1:18901/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say ok\\\"}]}\" </dev/null; timeout 4 head -c 180 $HOME/f503_plain2.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [KEEP]; timeout 6 ps -ef 2>/dev/null | grep omni_gw_keep | grep -v grep | head -2; echo [END]",
+  "cmd": "echo [F503_POST]; date -u +%FT%TZ; echo [HEALTH]; timeout 5 curl -s -m3 http://127.0.0.1:18901/health </dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | head -c 1500; echo; echo [GWLOG]; timeout 6 tail -30 $HOME/omni_gateway.out 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\" | grep -E \"OK tier|COOLDOWN|CLIENT_ERR|OK \" | tail -12; echo [PLAIN2]; timeout 20 curl -s -m18 -o $HOME/f503_plain2.json -w \"[HTTP] %{http_code}\\n\" -X POST http://127.0.0.1:18901/v1/chat/completions -H \"Content-Type: application/json\" -d \"{\\\"model\\\":\\\"auto\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"say ok\\\"}]}\" </dev/null; timeout 4 head -c 180 $HOME/f503_plain2.json | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [KEEP]; timeout 6 ps -ef 2>/dev/null | grep omni_gw_keep | grep -v grep | head -2; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T03:10:19Z",
+  "request_id": "796b9b39-83e0-4fec-b02c-207926f8a8b4"
+}
