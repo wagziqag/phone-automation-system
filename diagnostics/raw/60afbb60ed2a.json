@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T02:17:20Z",
+  "schema_version": "2",
+  "cmd_id": "60afbb60ed2a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60afbb60ed2a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [AO-ROOT-RETRY] 2026-12-22T02:16:32Z ===\n--- AO1 restart/lmk/anr ---\n12-22 10:11:24.374 12209 13353 I ActivityManager: Process com.sohu.inputmethod.sogou.tv (pid 11416) has died: prcp IMPB\n12-22 10:11:24.375 12209 13353 W ActivityManager: Scheduling restart of crashed service com.sohu.inputmethod.sogou.tv/.SogouIME in 4000ms\n12-22 10:11:25.350 12209 20590 I ActivityManager: Process android.process.media (pid 11287) has died: vis  TOP \n12-22 10:11:25.351 12209 20590 W ActivityManager: Scheduling restart of crashed service com.android.providers.media/.MediaScannerService in 13024ms\n12-22 10:11:25.418 12209 20590 I ActivityManager: Process com.termux (pid 13253) has died: vis  BFGS\n12-22 10:11:25.419 12209 20590 W ActivityManager: Scheduling restart of crashed service com.termux/.zerocore.workstation.ZtWorkstationService in 22957ms\n12-22 10:11:25.419 12209 20590 W ActivityManager: Scheduling restart of crashed service com.termux/.zerocore.config.ztcommand.ZTSocketService in 52296ms\n12-22 10:11:25.419 12209 20590 W ActivityManager: Scheduling restart of crashed service com.termux/.x11.utils.KeyInterceptor in 62296ms\n12-22 10:11:25.419 12209 20590 W ActivityManager: Scheduling restart of crashed service com.termux/.app.TermuxService in 72296ms\n12-22 10:11:25.419 12209 20590 W ActivityManager: Scheduling restart of crashed service com.termux/.zerocore.aidebug.ZtAiDebugService in 72296ms\n12-22 10:11:25.726 12209 32675 I ActivityManager: Process com.lx04.capsule (pid 1429) has died: vis  BFGS\n12-22 10:11:25.727 12209 32675 W ActivityManager: Scheduling restart of crashed service com.lx04.capsule/.CapsuleAccessibilityService in 81988ms\n12-22 10:11:40.440 12209 20590 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lx04.capsule/.SettingsActivity} from uid 0\n12-22 10:11:40.498 12209 13358 I ActivityManager: Start proc 11635:com.lx04.capsule/u0a56 for activity com.lx04.capsule/.SettingsActivity\n--- AO2 audio sessions (ids) ---\n  session:113 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:9 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:129 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:13 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:161 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:19 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:177 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:23 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:105 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:7 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:121 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:11 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:137 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:15 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev=1ch 16000Hz ENCODING_PCM_16BIT\n  session:153 -- source:VOICE_RECOGNITION -- uid:10056 -- patch:17 -- pack:com.lx04.capsule -- format client=1ch 16000Hz ENCODING_PCM_16BIT, dev\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T02:17:01Z",
+    "elapsed_ms": 29245,
+    "cmd_sha256": "ed69699d507b179d",
+    "cmd_len": 1365,
+    "cmd_head": "{ echo \"=== [AO-ROOT-RETRY] $(date -u +%FT%TZ) ===\"; ADB=\"ad"
+  }
+}
