@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [FIX503_LOG]; timeout 8 cat $HOME/fix503.log 2>/dev/null | head -80; echo [END]",
+  "cmd": "echo [FIX503_LOG]; timeout 8 cat $HOME/fix503.log 2>/dev/null | head -80; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T02:57:11Z",
+  "request_id": "007c06ca-8e61-429f-8848-1a72f2edea73"
+}
