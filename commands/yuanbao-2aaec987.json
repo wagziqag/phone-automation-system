@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "{ echo \"=== [O-TOKENS] $(date -u +%FT%TZ) ===\"; timeout 12 python3 -c \"\nimport os\np=os.path.expanduser('~/kws-model/tokens.txt')\nls=open(p,encoding='utf8',errors='replace').read().splitlines()\nprint('TOKENS_TOTAL',len(ls))\nfor i,ln in enumerate(ls):\n    q=ln.split(); t=q[0] if q else ''\n    if t in ('x','d','b') or any(c in t for c in ('\\u01ce','\\u0101','\\u00f2')) or t.startswith('xi') or t in ('\\u01ceo','\\u0101o','\\u01011'):\n        print(i, ascii(t), (q[1] if len(q)>1 else ''))\n\" </dev/null | head -70; echo \"--- old bak keywords ---\"; timeout 6 sh -c \"base64 -w0 $HOME/kws-model/keywords.txt.bak_1797883989\"; echo; echo \"--- kws_server keyword parse ---\"; timeout 8 sh -c \"sed -n '55,80p' $HOME/kws_server.py\" | python3 -c \"import sys;sys.stdout.write(sys.stdin.buffer.read().decode('utf8','replace')[:900])\"; echo; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:2600])\"; echo; echo END",
+  "cmd": "{ echo \"=== [O-TOKENS] $(date -u +%FT%TZ) ===\"; timeout 12 python3 -c \"\nimport os\np=os.path.expanduser('~/kws-model/tokens.txt')\nls=open(p,encoding='utf8',errors='replace').read().splitlines()\nprint('TOKENS_TOTAL',len(ls))\nfor i,ln in enumerate(ls):\n    q=ln.split(); t=q[0] if q else ''\n    if t in ('x','d','b') or any(c in t for c in ('\\u01ce','\\u0101','\\u00f2')) or t.startswith('xi') or t in ('\\u01ceo','\\u0101o','\\u01011'):\n        print(i, ascii(t), (q[1] if len(q)>1 else ''))\n\" </dev/null | head -70; echo \"--- old bak keywords ---\"; timeout 6 sh -c \"base64 -w0 $HOME/kws-model/keywords.txt.bak_1797883989\"; echo; echo \"--- kws_server keyword parse ---\"; timeout 8 sh -c \"sed -n '55,80p' $HOME/kws_server.py\" | python3 -c \"import sys;sys.stdout.write(sys.stdin.buffer.read().decode('utf8','replace')[:900])\"; echo; } 2>&1 | python3 -c \"import sys;d=sys.stdin.buffer.read();sys.stdout.write(d.decode('utf8','replace')[:2600])\"; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T00:04:56Z",
+  "request_id": "2aaec987-3096-4ea2-a1dc-2d4cebf1ba0d"
+}
