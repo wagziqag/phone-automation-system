@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "1088facab296",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "=== [BZ-HOT-E2E] 2026-12-22T08:16:00Z ===\n--- E1 retire node scripts ---\nRETIRED=deploy_inject.sh\nRETIRED=inject_one.sh\n--- E2 backup world.json ---\nBK_OK\n--- E3 inject greet via world.json ---\nGEN=1436\nPUSH_OK\n--- E4 wait 6s then read /world + log ---\n{\"rev\": 1797927239, \"gen\": 1436, \"note\": \"? ?? n=381\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"??????????????\", \"evo\": {\"gen\": 1436, \"hist\": [\"GEN1433 balcony+\", \"GEN1434 forest+\", \"GEN1\nMOUTH=0.0\nL_END\n--- E5 AUTO_MUTE + audible ---\nA_END\nEND\n\nEND\n",
+  "output_b64": "PT09IFtCWi1IT1QtRTJFXSAyMDI2LTEyLTIyVDA4OjE2OjAwWiA9PT0KLS0tIEUxIHJldGlyZSBub2RlIHNjcmlwdHMgLS0tClJFVElSRUQ9ZGVwbG95X2luamVjdC5zaApSRVRJUkVEPWluamVjdF9vbmUuc2gKLS0tIEUyIGJhY2t1cCB3b3JsZC5qc29uIC0tLQpCS19PSwotLS0gRTMgaW5qZWN0IGdyZWV0IHZpYSB3b3JsZC5qc29uIC0tLQpHRU49MTQzNgpQVVNIX09LCi0tLSBFNCB3YWl0IDZzIHRoZW4gcmVhZCAvd29ybGQgKyBsb2cgLS0tCnsicmV2IjogMTc5NzkyNzIzOSwgImdlbiI6IDE0MzYsICJub3RlIjogIj8gPz8gbj0zODEiLCAic2NlbmVCaWFzIjogeyJyb29tIjogLTAuMDZ9LCAiZ3JlZXQiOiAiPz8/Pz8/Pz8/Pz8/Pz8iLCAiZXZvIjogeyJnZW4iOiAxNDM2LCAiaGlzdCI6IFsiR0VOMTQzMyBiYWxjb255KyIsICJHRU4xNDM0IGZvcmVzdCsiLCAiR0VOMQpNT1VUSD0wLjAKTF9FTkQKLS0tIEU1IEFVVE9fTVVURSArIGF1ZGlibGUgLS0tCkFfRU5ECkVORAoKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-22T08:16:07Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
