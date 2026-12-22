@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:58:01Z",
+  "schema_version": "2",
+  "cmd_id": "f5234b493ab0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f5234b493ab0",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [W-ONCE+VOSK] 2026-12-22T00:57:35Z ===\n--- W1 LX04 local sherpa KWS --once (read only) ---\n/data/data/com.termux/files/home/_kwonce.py: 1 file pushed, 0 skipped. 0.8 MB/s (3070 bytes in 0.004s)\n=== [KWONCE] ===\ntokens=['/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/tokens.txt']\nenc=['/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx']\ndec=['/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/decoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx']\njoi=['/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/joiner-epoch-12-avg-2-chunk-16-left-64.int8.onnx']\nkw=['/data/data/com.termux/files/home/asr/kw/kw1.txt']\npcm=['/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_254090.pcm']\nsherpa=2.0.4\nkwlines=2\n  spell=True toks=[]\n  spell=True toks=[]\n[SPOTTER] LOADED\n[FED] seg_254090.pcm n=16000\n[FED] seg_254089.pcm n=16000\n[FED] seg_254088.pcm n=16000\n[FED] seg_254087.pcm n=16000\n[FED] seg_254086.pcm n=16000\n[FED] seg_254085.pcm n=16000\n[SUMMARY] files=6 chunks=60 hits=0\n[VERDICT] SPOTTER_OK_BUT_NO_HIT_ON_SILENT_PCM\n[END]\n--- W2 Vosk / capsule build assets on MI9 ---\n[TOOLS]\njava=/data/data/com.termux/files/usr/bin/java\njavac=/data/data/com.termux/files/usr/bin/javac\ngradle=/data/data/com.termux/files/usr/bin/gradle\naapt2=/data/data/com.termux/files/usr/bin/aapt2\napksigner=/data/data/com.termux/files/usr/bin/apksigner\nzipalign=/data/data/com.termux/files/usr/bin/zipalign\nd8=NO\ndx=/data/data/com.termux/files/usr/bin/dx\nkeytool=/data/data/com.termux/files/usr/bin/keytool\n[CAPSULE_APK]\npackage:/data/app/com.lx04.capsule-uBAkomhnhIDPpUjWEcVegQ==/base.apk\n[BUILD_TREE]\n/data/data/com.termux/files/home/capsule/_cleanup/apk_archive/capsule_backup_prehook.apk\n/data/data/com.termux/files/home/capsule/_cleanup/apk_archive/capsule-v1.4-live.apk\n/data/data/com.termux/files/home/capsule/_cleanup/apk_archive/capsule_v15.apk\n/data/data/com.termux/files/home/capsule/_cleanup/apk_archive/after17.apk\n/data/data/com.termux/files/home/capsule/_cleanup/apk_archive/after16.apk\n/data/data/com.termux/files/home/capsule/_cleanup/apk_archive/capsule_backup_v12.apk\n/data/data/com.termux/files/home/capsule/AndroidManifest.xml\n/data/data/com.termux/files/home/capsule/LX04/capsule_v10.apk\n/data/data/com.termux/files/home/capsule/LX04/capsule_v9_backup.apk\n/data/data/com.termux/files/home/capsule/build/aligned.apk\n/data/data/com.termux/files/home/capsule/build/base.apk\n/data/data/com.termux/files/home/capsule/build/capsule.apk\n/data/data/com.termux/files/home/capsule/build/unsigned.apk\n/data/data/com.termux/files/home/live.apk\n/data/data/com.termux/files/home/cap_now.apk\n/data/data/com.termux/files/home/vfly.apk\n/data/data/com.termux/files/home/fennec.apk\n/data/data/com.termux/files/home/.ofmtmp/c.apk\n/data/data/com.termux/files/home/phone-automation-system/upload/diag2/AndroidManifest.xml\n/data/data/com.termux/files/home/phone-automation-system/upload/ag_t3/AndroidManifest.xml\n/data/data/com.termux/files/home/backup_v13/AndroidManifest.xml\n/data/data/com.termux/files/home/lx04mod/lx.apk\n/data/data/com.termux/files/home/Sesame-AG/app/libs/interface-100.aar\n/data/data/com.termux/files/home/Sesame-AG/app/libs/service-100-1.0.0.aar\n/data/data/com.termux/files/home/Sesame-AG/app/libs/api-100.aar\n/data/data/com.termux/files/home/Sesame-AG/app/libs/helper-100.aar\n/data/data/com.termux/files/home/l2dtest/AndroidManifest.xml\n/data/data/com.termux/files/home/l2dtest/out/sig\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:57:57Z",
+    "elapsed_ms": 21799,
+    "via": "relay",
+    "attempt_id": "f5234b493ab0",
+    "fence_seen": 31359,
+    "cmd_sha256": "bfae2096d4d3aa1c",
+    "cmd_len": 5626,
+    "cmd_head": "{ echo \"=== [W-ONCE+VOSK] $(date -u +%FT%TZ) ===\"; ADB=\"adb "
+  }
+}
