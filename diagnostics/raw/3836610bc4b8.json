@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T08:23:22Z",
+  "schema_version": "2",
+  "cmd_id": "3836610bc4b8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3836610bc4b8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[MT_LOG]\n[0] START 2026-12-22T08:20:18Z boot_layer=UNTOUCHED no_src_edit=true\n[A] BEFORE\n[A] DEV=device\n[A] INSTALLED:\n    codePath=/data/app/com.lx04.capsule-PwgmMb_5KE5F76KfbK36lw==\n    versionCode=23 minSdk=26 targetSdk=27\n    versionName=1.7-alpha\n[A] SRC_WIRE=1\n[A] SRC_LAUNCHER=3\n[A] ROOTEXEC=1\n[A] MANIFEST_BEFORE=android:versionCode=\"24\" android:versionName=\"1.7-alpha\" \n[A] MICO_DISABLED=1\n[B] BACKUP_INSTALLED_APK\n[B] CODEPATH=/data/app/com.lx04.capsule-PwgmMb_5KE5F76KfbK36lw\nadb: error: failed to stat remote object '/data/app/com.lx04.capsule-PwgmMb_5KE5F76KfbK36lw/base.apk': No such file or directory\n[B] BACKUP_SIZE=0\n[B] BACKUP_CERT=\n[C] VERSION_BUMP (exact, backup)\n[C] BUMPED 24 -> 25\n[C] MANIFEST_AFTER=android:versionCode=\"25\" android:versionName=\"24-menu-toggle\" \n[D] BUILD (build8.sh full javac+d8)\n[D] BUILD_RC=2\n[D] BUILD_TAIL:\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:2: error: package org.vosk does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:3: error: package org.vosk does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:4: error: package org.vosk.android does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:5: error: package org.vosk.android does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:8: error: cannot find symbol\nCOMPILE FAILED rc=1 - abort\n[D] JAVAC_ERR=11\n[D] CLASS_COUNT=0\n[D] DEX_LAUNCHERCMD=NO\n[D] DEX_ROOTEXEC=NO\n[D] APK_SIZE=0\n[D] NEW_CERT=\n[E] INSTALL\nadb: failed to stat /data/data/com.termux/files/home/capsule/build/capsule.apk: No such file or directory\nPerforming Streamed Install\n[E] INSTALL_RC=0\n[F] READBACK\n[F] INSTALLED:\n    codePath=/data/app/com.lx04.capsule-PwgmMb_5KE5F76KfbK36lw==\n    versionCode=23 minSdk=26 targetSdk=27\n    versionName=1.7-alpha\n[F] ENABLED_STATE=    User 0: ceDataInode=-4294731735 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=1 instant=false virtual=false\n  User 0:\n[F] PKG_PRESENT=1\n[F] LOGCAT:\n[F] MICO_DISABLED_AFTER=1\n[G] ROLLBACK_INFO\n[G] ROLLBACK=adb -s 192.168.43.103:5555 install -r -t /data/data/com.termux/files/home/capsule_v23_backup.apk ; cp /data/data/com.termux/files/home/AndroidManifest.xml.bak_menu_1797927618 /data/data/com.termux/files/home/capsule/AndroidManifest.xml\n[G] SRC_WIRE_STILL=1\n[G] NOTE=toggle UI not clicked; user chooses on/off in edit menu\n[9] DONE 2026-12-22T08:20:31Z\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T08:23:17Z",
+    "elapsed_ms": 34,
+    "cmd_sha256": "f88763ce82d9473f",
+    "cmd_len": 131,
+    "cmd_head": "echo [MT_LOG]; timeout 8 cat $HOME/menu_toggle_deploy.log 2>"
+  }
+}
