@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [SEGTRUTH_LOG]; timeout 8 cat $HOME/capsule_segtruth.log 2>/dev/null | head -70; echo [END]",
+  "cmd": "echo [SEGTRUTH_LOG]; timeout 8 cat $HOME/capsule_segtruth.log 2>/dev/null | head -70; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-22T00:28:24Z",
+  "request_id": "ef117d1f-8a63-49c5-814e-04f9cd37f606"
+}
