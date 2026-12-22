@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-22T00:18:43Z",
+  "schema_version": "2",
+  "cmd_id": "f7b843399785",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f7b843399785",
+    "method": "auto",
+    "rc": 0,
+    "stdout": "=== [U-APPLY] 2026-12-22T00:18:40Z ===\n[BACKUP] /data/data/com.termux/files/home/boot_backup_U1797898720\n[RETIRE] 25-lx04-asrd.sh\n[RETIRE] 05-ofm-pipecat.sh\n[FIX] 10-lx04-deskbus.sh (no su 0, no dup spawn)\n[RETIRED.md] U-review appended\n=== [U-VERIFY] ===\n[BOOT] 10-lx04-deskbus.sh 15-mi9-agent-ai.sh 20-llm-warm.sh 30-marvis-keeper.sh 80-marvis-up.sh 90-lx04-unified-autostart.sh explore-autostart.sh marvis_boot.sh mount-sesame.sh retired\n[RETIRED] 00-ofm-guard.sh 05-ofm-pipecat.sh 20-lx04-desk.sh 25-lx04-asrd.sh 30-lx04-kws.sh 35-lx04-micpull.sh 60-asr-tts.sh RETIRED.md start-gateways.sh\n[SU0] 1 [DUP] 1 [OVERLAY] 2\n[B10_B64] IyEvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9zaAojIExYMDQgRGVza0J1czogTVFUVCBicm9rZXIgKyBicmlkZ2UgKyDml6Dpmpznoo3oh6rmhIjvvIjlvIDmnLroh6rlkK/vvIkKdGVybXV4LXdha2UtbG9jayAyPi9kZXYvbnVsbAoKIyBbVV0gbW9zcXVpdHRvIC1jIC8gZGV2YnVzLnB5IOW3sueUsee7n+S4gOWFpeWPoyBTRVJWSUNFUyDotJ/otKPvvIzmraTlpITkuI3ph43lpI3mi4notbcKCiMgMykgTFgwNCDml6Dpmpznoo3oh6rmhIjvvIjmoYzpnaIgbmF2T3Ag5L6d6LWW77yJCnNsZWVwIDIwCmFkYiBjb25uZWN0IDE5Mi4xNjguNDMuMTAzOjU1NTUgPi9kZXYvbnVsbCAyPiYxCmlmIGFkYiAtcyAxOTIuMTY4LjQzLjEwMzo1NTU1IHNoZWxsIHRydWUgPi9kZXYvbnVsbCAyPiYxOyB0aGVuCiAgYWRiIC1zIDE5Mi4xNjguNDMuMTAzOjU1NTUgc2hlbGwgInNldHRpbmdzIHB1dCBzZWN1cmUgZW5hYmxlZF9hY2Nlc3NpYmlsaXR5X3NlcnZpY2VzIGNvbS50ZXJtdXgvLngxMS51dGlscy5LZXlJbnRlcmNlcHRvcjpjb20ubHgwNC5jYXBzdWxlLy5DYXBzdWxlQWNjZXNzaWJpbGl0eVNlcnZpY2UiID4vZGV2L251bGwgMj4mMQogIGFkYiAtcyAxOTIuMTY4LjQzLjEwMzo1NTU1IHNoZWxsICJzZXR0aW5ncyBwdXQgc2VjdXJlIGFjY2Vzc2liaWxpdHlfZW5hYmxlZCAxIiA+L2Rldi9udWxsIDI+JjEKICBhZGIgLXMgMTkyLjE2OC40My4xMDM6NTU1NSBzaGVsbCAiYW0gc3RhcnQtZm9yZWdyb3VuZC1zZXJ2aWNlIC1uIGNvbS5seDA0LmNhcHN1bGUvLk92ZXJsYXlTZXJ2aWNlIiA+L2Rldi9udWxsIDI+JjEKZmkKCiMgW1UxNzk3ODk4NzIwXSBzdSAwIOW3suenu+mZpO+8m+mHjeWkjeauteW3suWIoO+8m+S7heS/neeVmSBMWDA0IOaXoOmanOeijeiHquaEiCArIE92ZXJsYXlTZXJ2aWNlIOaLiei1two=\n[HTTP] 18901=200\n[HTTP] 18914=200\n[HTTP] 19050=200\n[KWS_HEALTH] {\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 704, \"hits\": 0, \"last_rms\": 32767.0, \"vad_rms\": 600}\n[END]\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T00:18:40Z",
+    "elapsed_ms": 257,
+    "via": "relay",
+    "attempt_id": "f7b843399785",
+    "fence_seen": 31154,
+    "cmd_sha256": "6d8f18503c69913a",
+    "cmd_len": 5076,
+    "cmd_head": "{ echo \"=== [U-APPLY] $(date -u +%FT%TZ) ===\"; echo 'aW1wb3J"
+  }
+}
