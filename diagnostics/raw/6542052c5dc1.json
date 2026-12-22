@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-22T07:44:04Z",
+  "schema_version": "2",
+  "cmd_id": "6542052c5dc1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6542052c5dc1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== [BP-HOTRELOAD-2] 2026-12-22T07:43:57Z ===\n--- BP1 worldgen keys ---\n6:2. ? sqlite?snapshots ??????????\n7:3. ?\"???? + ????\"????????? world.json\n17:import sqlite3\n47:    con = sqlite3.connect(DB)\n71:        (int(time.time()), gen, json.dumps(live), len(samples), json.dumps(evo.get(\"hist\") or [])),\n99:    q = urllib.parse.quote(json.dumps(world, ensure_ascii=False), safe=\"\")\n--- BP2 gw health ---\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true,\n--- BP3 page refs ---\n3454:    try { if (window.LXVoice && window.LXVoice.say) { window.LXVoice.say(String(text || '')); return; } } catch (eL) { }\n4056:  function worldPoll() {\n4082:  setInterval(worldPoll, 90000);\n4083:  try { worldPoll(); } catch (e) { }\n4422:  <script src=\"http://127.0.0.1:18917/res/outbox.js?v=21\"></script>\nP_END\n--- BP4 res modules ---\nctl.js\noutbox.js\nSee basename --help\nbasename: Needs 1 argument\nR_END\n--- BP5 lx04->mi9 gw ---\nX_END\n--- BP6 scene/models ---\n{\"mode\":\"haru\"}\n\nmodels=[\n {\n  \"label\": \"haru_greeter_t03\",\n  \"url\": \"haru/haru_greeter_t03.model3.json\",\n  \"kScale\": 1.0\n },\n {\n  \"la\nS_END\n--- BP7 www dir exists? ---\n/data/data/com.lx04.capsule/files/www\nW_END\n--- BP8 StageReceiver in apk ---\n0\nZ_END\nEND\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-22T07:43:59Z",
+    "elapsed_ms": 1344,
+    "cmd_sha256": "927e1dc51abb88b0",
+    "cmd_len": 1620,
+    "cmd_head": "{ echo \"=== [BP-HOTRELOAD-2] $(date -u +%FT%TZ) ===\"; ADB=\"a"
+  }
+}
