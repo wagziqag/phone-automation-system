@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V15ALL_BEGIN]; cd $HOME; timeout 60 bash $HOME/termux-agent/scripts/deploy.sh artifacts/termux-agent-v15.zip.b64 --force 2>&1 | tail -2; export AGENT_HOME=$HOME/.agt_v15 AGT_CLI_HOME=$HOME/.agt_v15cli AGT_CLI_MEM=$HOME/.agt_v15mem; mkdir -p $AGENT_HOME/lx04; export SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901; cd $HOME/termux-agent; echo [UNIT]; timeout 70 python3 tests/run_all.py 2>&1 | tail -2; echo [CLI]; timeout 50 python3 tests/cli_probe.py 2>&1 | tail -3; echo [BOARD]; timeout 12 python3 agt --dashboard 2>&1 | tail -5; echo [CHAIN]; AGENT_GATEWAY_TEXT=\"请写入\" timeout 12 python3 agt -y \"新建 lx04/v15all.txt 文件\" 2>&1 | tail -2; echo [RECALL]; AGENT_GATEWAY_TEXT=\"x\" timeout 12 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -3; echo [DOCTOR]; timeout 12 python3 agt --doctor 2>&1 | tail -4; echo [V15ALL_END]; echo END"
+}
