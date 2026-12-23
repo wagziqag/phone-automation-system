@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:15:45Z",
+  "schema_version": "2",
+  "cmd_id": "d7a433cc2d80",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d7a433cc2d80",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[REAL_CHAIN]\n[1_CHAT]\n[small_model|only-answer] 我无法直接获取你当前位置的实时天气。请告诉我你所在的城市（或具体地区），我可以帮你查询今天的天气情况。\n[2_WRITE]\nREFUSE route=gw_down status=refuse reason=TimeoutError\n[3_READ]\nREFUSE route=gw_http status=refuse reason=http 402\n[4_RECALL]\nREFUSE route=gw_http status=refuse reason=http 402\n[STATS]\n成功步骤 0 条（存于 /data/data/com.termux/files/home/.agt_real/skills.json）：\n[LLAMA]\n/data/data/com.termux/files/usr/bin/llama-cli\n/data/data/com.termux/files/usr/bin/llama-server\n/data/data/com.termux/files/home/models/Qwen3-0.6B-Q4_K_M.gguf\n/data/data/com.termux/files/home/models/Qwen3-1.7B-Q4_K_M.gguf\n[END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:15:40Z",
+    "elapsed_ms": 43345,
+    "cmd_sha256": "6242cdac31143ecb",
+    "cmd_len": 662,
+    "cmd_head": "cd $HOME/termux-agent; export AGENT_HOME=$HOME/.agt_real AGE"
+  }
+}
