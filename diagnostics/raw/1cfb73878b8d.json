@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:06:30Z",
+  "schema_version": "2",
+  "cmd_id": "1cfb73878b8d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1cfb73878b8d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V11A_BEGIN]\nZIP 42096 ENTRIES 25\n[UNIT]\n[PASS] V11 N7 file_lock 上下文可用\n\n合计 54 项：PASS 54 / FAIL 0\n[CLI]\nOK   记忆二次命中(断网关) :: (0, '[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v11mem/lx04\"} |  | [trace:6403f6e37710]') -> (0, 'MEMORY hit (score=1.0) | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v11mem/lx04\"} |  | [trace:0d5a86a91818]')\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[PORT_CHK]\n[CHK] 18200 空闲或已纳管\n[SKIP] 已纳管，未改动\n[SYNTAX] bash -n OK\n[PROC_NET]\n4708 hex = [STATUS]\n  [UP]   omni-gateway (18901:/health)\n  [UP]   llama-small (18200:/health)\n[WHY]\n \"cmd_schema\": {\n \"cmd_limits\": {\n \"markers_count\": 4,\n \"recover_throttle_s\": 10,\n \"backoff_s\": 30,\n \"fail_source\": \"runtime\",\n[V11A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:06:24Z",
+    "elapsed_ms": 6272,
+    "cmd_sha256": "ffea0e05e85afbd4",
+    "cmd_len": 1362,
+    "cmd_head": "echo [V11A_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https"
+  }
+}
