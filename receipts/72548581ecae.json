@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "72548581ecae",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V7_BEGIN]\nZIP 81136 ENTRIES 35\n[HEALTH]=200\n[SMALL_DIRECT]\n{\"command\": \"list_dir\", \"args\": {\"path\": \"lx04\"}}\n[GW_CHAT]\n[REPLAY_WRITE]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04/v7.txt\", \"text\": \"请写入文件\"}\nwritten 15 bytes -> /data/data/com.termux/files/home/.agt_v7/lx04/v7.txt (verified)\n[REPLAY_READ]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04\"}\nv7.txt\n[REPLAY_RECALL]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04\"}\nv7.txt\n[STATS]\n成功步骤 2 条（存于 /data/data/com.termux/files/home/.agt_v7/skills.json）：\n- [2 次] 2026-12-23 12:33:02 | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04\"}\n- [1 次] 2026-12-23 12:33:00 | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04/v7.txt\", \"text\": \"请写入文件\"}\n[V7_END]\nEND\n",
+  "output_b64": "W1Y3X0JFR0lOXQpaSVAgODExMzYgRU5UUklFUyAzNQpbSEVBTFRIXT0yMDAKW1NNQUxMX0RJUkVDVF0KeyJjb21tYW5kIjogImxpc3RfZGlyIiwgImFyZ3MiOiB7InBhdGgiOiAibHgwNCJ9fQpbR1dfQ0hBVF0KW1JFUExBWV9XUklURV0KW3NtYWxsX21vZGVsXSB3cml0ZV90ZXh0IHsicGF0aCI6ICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3Y3L2x4MDQvdjcudHh0IiwgInRleHQiOiAi6K+35YaZ5YWl5paH5Lu2In0Kd3JpdHRlbiAxNSBieXRlcyAtPiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3Y3L2x4MDQvdjcudHh0ICh2ZXJpZmllZCkKW1JFUExBWV9SRUFEXQpbc21hbGxfbW9kZWxdIGxpc3RfZGlyIHsicGF0aCI6ICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3Y3L2x4MDQifQp2Ny50eHQKW1JFUExBWV9SRUNBTExdCk1FTU9SWSBoaXQgKHNjb3JlPTEuMCkKbGlzdF9kaXIgeyJwYXRoIjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfdjcvbHgwNCJ9CnY3LnR4dApbU1RBVFNdCuaIkOWKn+atpemqpCAyIOadoe+8iOWtmOS6jiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3Y3L3NraWxscy5qc29u77yJ77yaCi0gWzIg5qyhXSAyMDI2LTEyLTIzIDEyOjMzOjAyIHwgbGlzdF9kaXIgeyJwYXRoIjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfdjcvbHgwNCJ9Ci0gWzEg5qyhXSAyMDI2LTEyLTIzIDEyOjMzOjAwIHwgd3JpdGVfdGV4dCB7InBhdGgiOiAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLmFndF92Ny9seDA0L3Y3LnR4dCIsICJ0ZXh0IjogIuivt+WGmeWFpeaWh+S7tiJ9CltWN19FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-23T04:33:03Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
