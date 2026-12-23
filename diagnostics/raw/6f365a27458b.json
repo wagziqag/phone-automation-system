@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:44:05Z",
+  "schema_version": "2",
+  "cmd_id": "6f365a27458b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f365a27458b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V9_BEGIN]\nZIP 33767 ENTRIES 23\n[UNIT]\n\n合计 31 项：PASS 31 / FAIL 0\n[CLI]\nOK   记忆二次命中(断网关) :: (0, '[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v9mem/lx04\"}') -> (0, 'MEMORY hit (score=1.0) | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v9mem/lx04\"}')\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[STATUS]\n  [UP]   omni-gateway (18901:/health)\n  [UP]   llama-small (18200:/health)\n[CHAIN]\nnative.txt\nr.txt\n[RECALL]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v9/lx04\"}\n[DOCTOR]\ngateway  : http://127.0.0.1:18901\nsmall    : 已配置: python3 /data/data/com.termux/files/home/termux-agent/tests/small_llama.py\ngw_alive : True\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 5 (last=http_403 2026-12-23 12:43:51)\nmem_items: 1\n结论     : OK\n[V9_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:44:00Z",
+    "elapsed_ms": 11398,
+    "cmd_sha256": "b28bd16853be4085",
+    "cmd_len": 1207,
+    "cmd_head": "echo [V9_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https:/"
+  }
+}
