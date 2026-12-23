@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:22:51Z",
+  "schema_version": "2",
+  "cmd_id": "6e62b83abf12",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6e62b83abf12",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[C3K2_BEGIN]\n[C3_BEGIN]\n[D14]\n[SEED] 1\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"lx04\"}\n[SIX_RATE]\n== 六率看板 (窗口 3600s, 0 事件) ==\n样本不足（requests=0 <5），比率仅供占位\n重复投递: 0 / 恢复: 0\n[CHAIN]\n[E2E_WRITE]\nREFUSE route=small_model status=deny reason=schema: write_text path must be a file (got 'lx04')\n[trace:a9ca480f5ce8]\n[RECALL]\nREFUSE route=small_model status=deny reason=schema: write_text path must be a file (got 'lx04')\n[trace:b02a44e75752]\n[RECONCILE]\n云端侧: receipts_ids=534 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['007b3a4086bd', '01031141307b', '013f69170dd3']\n结论: 只读完成，未写任何文件/队列\n[DOCTOR]\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 0\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[C3_END]\nEND\n[C3K2_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys;sys.path.insert(0,\"lib\");import audit_chain as A;r=A.check();print(\"[CHAIN]\",r[\"lines\"],r[\"traces\"],r[\"rolling_sha256\"],list(r[\"events\"].items())[:4])\n                                                                                                       ~^^^^^^^^^^\nKeyError: 'traces'\n",
+    "timestamp": "2026-12-23T08:22:45Z",
+    "elapsed_ms": 9216,
+    "cmd_sha256": "e3e1163200a80a5e",
+    "cmd_len": 1496,
+    "cmd_head": "echo [C3K2_BEGIN]; echo [C3_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
