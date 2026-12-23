@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:52:41Z",
+  "schema_version": "2",
+  "cmd_id": "895d7740e2d1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "895d7740e2d1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V17B6_BEGIN]\n[V17B_BEGIN]\n[VERIFY] 包内 VERSION=v17.1 cfg_hash=44ac43e4a3ebbba1e35059017a426129338364d197b3851cebd47c07d5ffd8eb\n[END]\n[UNIT]\n\n合计 123 项：PASS 123 / FAIL 0\n[SCAN]\n{\"n\": 20, \"min\": 0.020882863400875265, \"p10\": 0.029029678413101747, \"p50\": 0.045852613796796206, \"p90\": 0.14819694426751387, \"max\": 0.1727922449680095, \"current_threshold\": 0.55, \"prob_gate\": \"soft (AGENT_LABEL_PROB_GATE=1 才启用)\", \"calibration\": {\"0.00-0.40\": {\"n\": 20, \"ok\": 19, \"rate\": 0.95}}, \"suggest\": \"用 p10 作保守闸门，校准后再调（D3）；本次不改默认\"}\n[ARCHIVE]\n{\"commands\": 570, \"receipts\": 523, \"artifacts\": 23, \"contents_limit_hint\": 1000, \"plan\": \"超 800 时按月份归档到 archive/<yyyy-mm>/，保留最近 200；执行需人审\", \"applied\": false}\n[MX1]\n[MX1_AB] HOME=/data/data/com.termux/files/home/.agt_v17b\n[ACTION_JSON]  {\"proto\": \"json\", \"n\": 10, \"avg_s\": 1.551, \"p50_s\": 1.479, \"max_s\": 2.384, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0}\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.732, \"p50_s\": 0.516, \"max_s\": 2.719, \"via_small\": 10, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 3.147, \"p50_s\": 2.431, \"max_s\": 5.834, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 1.287, \"p50_s\": 0.56, \"max_s\": 4.205, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[SHADOW] {\"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[PROMOTE_DRY] {\"promote\": false, \"reason\": \"影子证据不足\", \"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[LONGRUN]\nLONGRUN_STARTED minutes=0.05 prefix=/data/data/com.termux/files/home/.agt_v17b/lr pid_log=/data/data/com.termux/files/home/.agt_v17b/longrun.log\nLONGRUN_JOIN rows=1 parts=1 temp=(45.5, 45.5) mem=(0, 0) audit=(24110, 24110)\n[PRESENT]\n[PUSH] True 1\n[D14_CROSS]\n[small_model|only-answer] NO_ACTION x\n[trace:16642baf2557]\n[E2E]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v17b/lx04/done.txt\", \"text\": \"done.txt\"}\nwritten 8 bytes -> /data/data/com.termux/files/home/.agt_v17b/lx04/done.txt (verified)\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_v17b/lx04/done.txt\", \"text\": \"done.txt\"}\n[RECONCILE]\n云端侧: receipts_ids=521 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['007b3a4086bd', '01031141307b', '013f69170dd3']\n结论: 只读完成，未写任何文件/队列\n[DOCTOR]\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\n结论     : OK\n[V17B_END]\nEND\n[V17B6_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:52:38Z",
+    "elapsed_ms": 98776,
+    "cmd_sha256": "7b230c33df55d1ea",
+    "cmd_len": 2052,
+    "cmd_head": "echo [V17B6_BEGIN]; echo [V17B_BEGIN]; cd $HOME; timeout 30 "
+  }
+}
