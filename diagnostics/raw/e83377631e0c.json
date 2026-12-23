@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:58:20Z",
+  "schema_version": "2",
+  "cmd_id": "e83377631e0c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e83377631e0c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[F3R6_BEGIN]\n[F3_BEGIN]\n[LONGRUN]\nLONGRUN_STARTED minutes=0.25 prefix=/data/data/com.termux/files/home/.agt_f3/lr pid_log=/data/data/com.termux/files/home/.agt_f3/longrun.log\nLONGRUN_JOIN rows=5 parts=1 temp=(28.1, 32.4) mem=(0, 0) audit=(0, 0)\n[CHAIN]\n[AUDIT] False 0 0\n[WRITE_RECALL]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_f3/lx04/f.txt\", \"text\": \"请执行 write_text 写入 lx04/f.txt 文件\"}\nwritten 45 bytes -> /data/data/com.termux/files/home/.agt_f3/lx04/f.txt (verified)\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_f3/lx04/f.txt\", \"text\": \"请执行 write_text 写入 lx04/f.txt 文件\"}\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[F3_END]\nEND\n[F3R6_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:58:14Z",
+    "elapsed_ms": 37803,
+    "cmd_sha256": "d4874d93c57c781f",
+    "cmd_len": 1025,
+    "cmd_head": "echo [F3R6_BEGIN]; echo [F3_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
