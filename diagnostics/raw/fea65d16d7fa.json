@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:05:31Z",
+  "schema_version": "2",
+  "cmd_id": "fea65d16d7fa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fea65d16d7fa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]MIX_BEFORE '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux             \n[2]MIX_AFTER '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             CH0\\n74\\tENUM\\t1\\tRight PGA Mux                            CH1\\n75\\tENUM\\t1\\tAIF TX Mux               \n[3]HB '{\"ts\":1798005910,\"rms\":20706,\"peak\":29283,\"quiet\":3984,\"thr\":3300,\"floor\":1500,\"ring\":\"20706,20706,20706,20706,20706,20706,6118,5\",\"state\":\"active\",\"paused\":false}'\n[4]SEG 'total 392\\n-rw-rw---- 1 u0_a56 sdcard_rw   163 2026-12-23 14:05 hb.json\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-23 14:05 seg_434882.pcm\\n-rw-rw---- 1 u0_a\n[5]GUARD ''\n[6]DOUT \"2026-12-23 14:00:55 [asr-listen +12s] segs=16 ms=592 reason=silent rms=0 peak=0 gain=1.0 voiced=6.0 cut=0.0..0.0 sec=0.0\\n2026-12-23 14:00:55 [fb-listen +12s] try=2 reason=silent txt=''\\n2026-12-23 14:00:56 [hud-face +12s] idle(stop)\\n2026-12-23 14:00:56 [fb-empty +12s] ms=1606 reason=silent\\n2026-12-23 14:05:11 [wake +0s] arg=[doubao] gen=5\\n2026-12-23 14:05:11 [dispatch +268s] gen=5 nb_in=0.0s arg=[doubao]\\n2026-12-23 14:05:11 [hud-face +0s] listen(thr)\\n2026-12-23 14:05:11 [hud-face +0s] say(thr)\\n2026-12-23 14:05:11 [ack-ding +0s] chime\\n2026-12-23 \n[7]SDEAD '5'\n[8]KWLOG '2026-12-23 10:49:10 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305'\nR0F_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:05:24Z",
+    "elapsed_ms": 17326,
+    "cmd_sha256": "bcc79dc5b1996b22",
+    "cmd_len": 2018,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx0aW1lCmRlZiBBKGMpOgogdHJ"
+  }
+}
