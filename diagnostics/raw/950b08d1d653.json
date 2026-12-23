@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:38:50Z",
+  "schema_version": "2",
+  "cmd_id": "950b08d1d653",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "950b08d1d653",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V15PROB4577_BEGIN]\n[Y3_GRAY]\nRECOVER_CHAT= True TEXT= 只回复两个字：正常\n[Y6_RECONCILE]\n== 跨端对账（只读） ==\n设备侧: events=5 ok=1 duplicate=0 trace=3\n云端侧: 未取到 (GITHUB_TOKEN 未设置（只读对账跳过云端侧）)\n结论: 只读完成，未写任何文件/队列\n[Y4_DRYRUN]\n[Y4] 备份可还原+bash -n OK+逐字节一致(真文件未动)\n[Y5_PREVIEW]\n4:[ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"\nservices=4\n[Y11_T0]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_ver/lx04\"}\n[Y11_T5]\nDUPLICATE msg_id 已处理过，未重复执行\n[trace:2b8f59c8ffc8]\n[Y11_WAIT61]\n[Y11_T61]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_ver/lx04\"}\n[STATUS]\n  [UP]   omni-gateway (18901:/health)\n  [UP]   llama-small (18200:/health)\n[V15PROB4577_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:38:45Z",
+    "elapsed_ms": 62182,
+    "cmd_sha256": "c37f3c4f1dc651a2",
+    "cmd_len": 1508,
+    "cmd_head": "echo [V15PROB4577_BEGIN]; cd $HOME/termux-agent; export AGEN"
+  }
+}
