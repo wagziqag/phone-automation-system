@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:14:32Z",
+  "schema_version": "2",
+  "cmd_id": "50b05b7d956a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "50b05b7d956a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[KWCMD] '9253\\n/system/bin/sh -c timeout 10 sh -c \\'for p in /proc/[0-9]*/cmdline; do c=$(cat $p 2>/dev/null|tr \"\\x00\" \" \"); case \"$c\" in *kwsd2.py*) echo ${p#/proc/}|cut -d/ -f1; echo $c;; esac; done\\'\\n9255\\ntimeout 10 sh -c for p in /proc/[0-9]*/cmdline; do c=$(cat $p 2>/dev/null|tr \"\\x00\" \" \"); case \"$c\" in *kwsd2.py*) echo ${p#/proc/}|cut -d/ -f1; echo $c;; esac; done\\n9256\\nsh -c for p in /proc/[0-9]*/cmdline; do c=$(c\n[VADFLOOR] '47:        (\"keywords_score\", C.c_float), (\"keywords_threshold\", C.c_float),\\n74:    def __init__(self, kwfile, score=1.5, th=0.25, threads=2):\\n88:        cfg.keywords_score = float(score)\\n89:        cfg.keywords_threshold = float(th)\\n172:def decode_m4a(path):\\n192:    def recorder():\\n195:            f = \"/sdcard/kws/cap%d.m4a\" % (i % 2)\\n206:    print(\"LISTEN seg=%ds th=%.2f\" % (a.seg, a.threshold), flush=True)\n[KW1] 'd \\xf2u b \\u0101o d \\xf2u b \\u0101o @\\u8c46\\u5305\\u8c46\\u5305\\nx i\\u01ceo d \\xf2u b \\u0101o @\\u5c0f\\u8c46\\u5305'\n[M4A] ''\n[SEG] '/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_442543.pcm\\n/sdcard/Android/data/com.lx04.capsule/files/p\n[MIX] '17\\tINT\\t2\\tPGA Capture Volume                       5 5\\n73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux                               Digital\n[HB] '{\"ts\":1798010062,\"rms\":20359,\"peak\":28814,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"20359,20359,20358,20358,20358,20358,20358,20359\",\"state\":\"active\",\"paused\":false}'\n[GLOG] '[2026-12-23 15:12:52] R2 mux drift -> 73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n[2026-12-23 15:13:12] R2 mux drift -> 73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n[2026-12-23 15:13:33] R2 mux drift -> 73\\tENUM\\t1\\tLeft PGA Mux                    \n[GOUT] ''\n[KWLOG] '2026-12-23 10:49:10 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305'\n[18915] ''\nKWS_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:14:25Z",
+    "elapsed_ms": 10050,
+    "cmd_sha256": "d49e24d8e10475c9",
+    "cmd_len": 2074,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxyZQpkZWYgQShjKToKIHRyeTo"
+  }
+}
