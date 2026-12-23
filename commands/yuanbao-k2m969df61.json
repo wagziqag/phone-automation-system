@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [K2M9_BEGIN]; echo [K2_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/artifacts/termux-agent-v21_1.zip.b64?ref=main\" -o _v211.json </dev/null; timeout 30 bash $HOME/termux-agent/scripts/deploy.sh artifacts/termux-agent-v21_1.zip.b64 2>&1 | tail -n 2; export AGENT_HOME=$HOME/.agt_k2 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [PROB_GATE]; timeout 45 python3 scripts/prob_gate_diag.py 2>&1 | tail -n 1; echo [ARCHIVE]; timeout 25 python3 scripts/archive_candidates.py 2>&1 | head -c 600; echo; echo [LONGRUN_START]; LONGRUN_INTERVAL_S=10 timeout 20 python3 scripts/longrun.py start 30 $AGENT_HOME/lr 2>&1 | tail -n 1; echo [K2_END]; echo END; echo [K2M9_END]; echo END"
+}
