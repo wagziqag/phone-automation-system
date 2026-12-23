@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:45:58Z",
+  "schema_version": "2",
+  "cmd_id": "fafa65745907",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fafa65745907",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]SEGLEV 'seg_425865.pcm L=9.2/35 R=0.8/3\\nseg_425866.pcm L=9.0/27 R=0.7/3\\nseg_425867.pcm L=9.1/23 R=0.7/3\\nseg_425868.pcm L=10.8/32 R=0.7/3\\nseg_425869.pcm L=10.6/37 R=0.7/3'\n[2]KWPARAM '217:            hits += eng.feed([x / 32768.0 for x in pcm[i:i + a.chunk]])\\n228:    print(\"LISTEN dir=%s th=%.2f\" % (d, a.threshold), flush=True)\\n243:            p = os.path.join(d, \"seg_%06d.pcm\" % last)\\n263:                        print(\"rms avg %.1f seg %d sil=%d\" % (rms_acc / cnt, last, _SIL[0]), flush=True)\\n267:                 \n[3]KSERV '66:        print(\"[kws] sherpa-onnx KeywordSpotter \\u5df2\\u52a0\\u8f7d\")\\n75:def fire(lx04, state, note=\"\"):\\n81:            print(\"[fire] %s -> %s\" % (url, r.status))\\n83:        print(\"[fire] fail %s: %s\" % (url, e))\\n89:    def __init__(self, kws, lx04, vad_rms=600, vad_ms=600, cooldown=2.5):\\n92:        self.vad_rms = vad_rms\\n95:    \n[4]ASRD \"11:#      \\u4fdd\\u7559\\u6574\\u9f50\\u7684 /listen \\u5951\\u7ea6\\u4e0e reason/rms/peak/ms \\u8bca\\u65ad\\u5b57\\u6bb5\\u3002\\n64:def _trim(raw, head=0.0, vad=True):\\n74:    if (not vad) or len(a) < 1600:\\n107:    rms = int(math.sqrt(sum(x * x for x in a) / n))\\n108:    peak = max(1, max(max(a), -min(a)))\\n109:    if rms < 30 or peak < 60:\\n110:\n[5]LXPROC '/proc/17607/cmdline /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/kwsd2.py --pcm-dir /sdcard/Android/data/com.lx04.capsule/files/pcm --kw /data/data/com.termux/files/home/asr/kw/kw1.txt --on-wake /data/data/com.termux/files/home/on_wake.sh --log /sdcard/LX04/kwsd.log --seg 2 --score 3.0 --threshold 0.1 --th\n[6]HB '{\"ts\":1798001151,\"rms\":7,\"peak\":34,\"quiet\":2650,\"thr\":200,\"floor\":60,\"ring\":\"7,8,6,8,6,7,8,8\",\"state\":\"gated\",\"paused\":false}'\n[7]KWLOG '2026-12-23 10:44:35 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:46:28 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:48:33 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 10:49:10 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305'\n[8]DOUT '2026-12-23 11:46:14 [boot +0s] daemon up pid=16697 asr=True say=True agent=True stream=0\\n2026-12-23 12:15:43 [boot +0s] daemon up pid=2411 asr=True say=False agent=False stream=0\\n2026-12-23 12:15:43 [boot +0s] another instance alive, exit\\n2026-12-23 12:23:18 [boot +0s] daemon up pid=2827 asr=True say=False agent=False stream=0\\n2026-1\n[9]SAY '{\"api\": 0, \"hit\": 0, \"miss\": 0, \"synth_ms\": 0, \"play_ms\": 0, \"interrupt\": 0}'\n[10]KWS50 '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 19242, \"hits\": 3, \"last_rms\": 189.7, \"vad_rms\": 600}'\n[11]DEV '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}'\n[12]MIX '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux                               Digital MIC'\nP8_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:45:53Z",
+    "elapsed_ms": 10333,
+    "cmd_sha256": "b7b703cb8529a5de",
+    "cmd_len": 3070,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcyx1cmxsaWIucmVxdWVzdCB"
+  }
+}
