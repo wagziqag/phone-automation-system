@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "c1aef0462c11",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[EXEC] BAK 99-lxmicguard.sh.off.bak_R2_1798008038\nJUDGE 1\nANCHOR 1\nWROTE 1392\nRESTORE_DONE\nGUARD_LAUNCHED\n\n[MIX] 73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\n\n[GUARD] -rwxr-xr-x 1 root root 1392 2026-12-23 14:40 /data/adb/service.d/99-lxmicguard.sh\n-rwxr-xr-x 1 root root 1048 2026-12-22 19:32 /data/adb/service.d/99-lxmicguard.sh.off\n-rwxr-xr-x 1 root root 1048 2026-12-23 14:40 /data/adb/service.d/99-lxmicguard.sh.off.bak_R2\n[LOG] [2026-12-23 12:57:54] micguard start\n[2026-12-23 13:32:26] micguard start\n[2026-12-23 14:40:39] micguard start\n\n[HB] {\"ts\":1798008043,\"rms\":13483,\"peak\":32768,\"quiet\":8157,\"thr\":3300,\"floor\":1500,\"ring\":\"13483,13145,13400,13306,13208,13464,13121,13458\",\"state\":\"active\",\"paused\":false}\nR2F_END\nEND\n",
+  "output_b64": "W0VYRUNdIEJBSyA5OS1seG1pY2d1YXJkLnNoLm9mZi5iYWtfUjJfMTc5ODAwODAzOApKVURHRSAxCkFOQ0hPUiAxCldST1RFIDEzOTIKUkVTVE9SRV9ET05FCkdVQVJEX0xBVU5DSEVECgpbTUlYXSA3MwlFTlVNCTEJTGVmdCBQR0EgTXV4ICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDSDAKNzQJRU5VTQkxCVJpZ2h0IFBHQSBNdXggICAgICAgICAgICAgICAgICAgICAgICAgICAgQ0gxCjc1CUVOVU0JMQlBSUYgVFggTXV4ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFuYWxvZyBNSUMKCltHVUFSRF0gLXJ3eHIteHIteCAxIHJvb3Qgcm9vdCAxMzkyIDIwMjYtMTItMjMgMTQ6NDAgL2RhdGEvYWRiL3NlcnZpY2UuZC85OS1seG1pY2d1YXJkLnNoCi1yd3hyLXhyLXggMSByb290IHJvb3QgMTA0OCAyMDI2LTEyLTIyIDE5OjMyIC9kYXRhL2FkYi9zZXJ2aWNlLmQvOTktbHhtaWNndWFyZC5zaC5vZmYKLXJ3eHIteHIteCAxIHJvb3Qgcm9vdCAxMDQ4IDIwMjYtMTItMjMgMTQ6NDAgL2RhdGEvYWRiL3NlcnZpY2UuZC85OS1seG1pY2d1YXJkLnNoLm9mZi5iYWtfUjIKW0xPR10gWzIwMjYtMTItMjMgMTI6NTc6NTRdIG1pY2d1YXJkIHN0YXJ0ClsyMDI2LTEyLTIzIDEzOjMyOjI2XSBtaWNndWFyZCBzdGFydApbMjAyNi0xMi0yMyAxNDo0MDozOV0gbWljZ3VhcmQgc3RhcnQKCltIQl0geyJ0cyI6MTc5ODAwODA0Mywicm1zIjoxMzQ4MywicGVhayI6MzI3NjgsInF1aWV0Ijo4MTU3LCJ0aHIiOjMzMDAsImZsb29yIjoxNTAwLCJyaW5nIjoiMTM0ODMsMTMxNDUsMTM0MDAsMTMzMDYsMTMyMDgsMTM0NjQsMTMxMjEsMTM0NTgiLCJzdGF0ZSI6ImFjdGl2ZSIsInBhdXNlZCI6ZmFsc2V9ClIyRl9FTkQKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-23T06:40:43Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
