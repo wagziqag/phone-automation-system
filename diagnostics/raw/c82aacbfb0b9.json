@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:58:51Z",
+  "schema_version": "2",
+  "cmd_id": "c82aacbfb0b9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c82aacbfb0b9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]CODE 'FETCH \\'def fetch(url, timeout=25):\\\\n    \"\"\"\\\\u8fd4\\\\u56de (status_code, body)\\\\uff1b0 \\\\u8868\\\\u793a\\\\u8fde\\\\u63a5\\\\u5c42\\\\u5931\\\\u8d25\\\\u3002\\\\u540c host:port \\\\u4e32\\\\u884c\\\\uff08F4\\\\uff09\"\"\"\\\\n    p = urllib.parse.urlsplit(url)\\\\n    key = (p.hostname, p.port or 80)\\\\n    path = p.path + ((\"?\" + p.query) if p.query else \"\")\\\\n    with _klock(key):\\\\n        for attempt in (0, 1):\\\\n            try:\\\\n                c = _POOL.get(key)\\\\n                if c is None:\\\\n                    c = _HC(key[0], key[1], ti\\'\\nSAY \\'def _say(text, tag=\"say\"):\\\\n    \"\"\"\\\\u64ad\\\\u62a5\\\\uff1a\\\\u6210\\\\u529f True\\\\uff1b\\\\u5931\\\\u8d25 HUD \\\\u515c\\\\u5e95 + \\\\u7194\\\\u65ad\\\\uff0c\\\\u7194\\\\u65ad\\\\u671f\\\\u5185\\\\u534a\\\\u5f00\\\\u8bd5\\\\u63a2\\\\uff08F6\\\\uff09\"\"\"\\\\n    _t = (text or \"\").strip()\\\\n    if 0 < len(_t) <= 2 and not any(c in _t for c in \"\\\\uff0c\\\\u3002\\\\uff01\\\\uff1f,.!?\\\\u2026\"):\\\\n        text = _t + \"\\\\u5440\"   # \\\\u8baf\\\\u98de\\\\u8bed\\\\u8bb0 <=2 \\\\u97f3\\\\u8282\\\\u4f1a\\\\u9759\\\\u9ed8\\\\u4e0d\\\\u51fa\\\\u58f0\\\\uff08\\\\u5b9e\\\\u6d4b\"\\\\u6211\\\\u5728\"\\\\u65e0\\\\u58f0\\\\uff09\\\\n    hud(\"say\", text)\\\\n    now =\n[2]DOUT \"2026-12-23 13:51:13 [hud-face +0s] listen(thr)\\n2026-12-23 13:51:13 [asr +0s] text=[\\u73b0\\u5728\\u51e0\\u70b9\\u4e86]\\n2026-12-23 13:51:13 [hud-face +0s] think(thr)\\n2026-12-23 13:51:13 [reply +0s] [\\u73b0\\u5728\\u662f 13\\u70b951\\u5206]\\n2026-12-23 13:51:13 [hud-face +0s] say(thr)\\n2026-12-23 13:51:13 [say-halfopen +0s] probe\\n2026-12-23 13:52:41 [say-dead +88s] code=0 RemoteDisconnected('Remote end closed connection without response')\\n2026-12-23 13:52:41 [degraded +88s] say-down, hud-only\\n2026-\n[3]TURN '{\"ts\": 1797996750, \"text\": \"\\u9ea6\\u514b\\u98ce\\u6b63\\u5e38\\uff0c\\u91c7\\u96c6\\u901a\\u9053\\u6b63\\u5e38\\uff0c\\u8bc6\\u522b\\u670d\\u52a1\\u5728\\u7ebf\\u3002\", \"clauses\": 3, \"first_ms\": 4892, \"total_ms\": 1649\n[4]WAKELOG \"2026-12-23 13:52:41 [say-dead +88s] code=0 RemoteDisconnected('Remote end closed connection without response')\\n2026-12-23 13:52:41 [degraded +88s] say-down, hud-only\\n2026-12-23 13:52:44 [hud-face +91s] idle(stop)\\n202\n[5]SAYDEAD '5'\nR0C2_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:58:42Z",
+    "elapsed_ms": 1003,
+    "cmd_sha256": "6ad03a917aeefd24",
+    "cmd_len": 1441,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxiYXNlNjQKZGVmIEEoYyk6CiB"
+  }
+}
