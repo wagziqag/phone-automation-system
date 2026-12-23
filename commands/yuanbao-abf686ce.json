@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo MIX; timeout 8 tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo GPID; timeout 12 sh -c 'for p in /proc/[0-9]*/cmdline; do c=$(cat $p 2>/dev/null|tr \"\\0\" \" \"); case \"$c\" in *micguard.sh*) echo ${p#/proc/}|cut -d/ -f1;; esac; done'; echo GLOG; timeout 6 tail -n 3 /sdcard/LX04/micguard.log 2>/dev/null; echo HB; timeout 5 cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; echo LIGHT_END",
+  "cmd": "echo MIX; timeout 8 tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo GPID; timeout 12 sh -c 'for p in /proc/[0-9]*/cmdline; do c=$(cat $p 2>/dev/null|tr \"\\0\" \" \"); case \"$c\" in *micguard.sh*) echo ${p#/proc/}|cut -d/ -f1;; esac; done'; echo GLOG; timeout 6 tail -n 3 /sdcard/LX04/micguard.log 2>/dev/null; echo HB; timeout 5 cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; echo LIGHT_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T07:11:57Z",
+  "request_id": "abf686ce-7893-4a07-955f-ea3635262281"
+}
