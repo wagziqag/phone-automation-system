@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [PGQ3_BEGIN]; echo [PG_BEGIN]; export AGENT_HOME=$HOME/.agt_pg SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [RUN]; timeout 45 python3 scripts/prob_gate_diag.py 2>&1 | tail -n 20; echo [POST]; timeout 10 python3 -c 'import sys;sys.path.insert(0,\"tests\");import small_llama as S;print(\"[HAS_POST]\",hasattr(S,\"post\"))' </dev/null; echo [PG_END]; echo END; echo [PGQ3_END]; echo END"
+}
