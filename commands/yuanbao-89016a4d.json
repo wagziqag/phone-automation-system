@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SD; timeout 6 ls -l /data/adb/service.d/ 2>/dev/null; echo BOOT; timeout 6 ls -l /data/data/com.termux/files/home/.termux/boot/ 2>/dev/null; echo MIX; timeout 8 tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo HB; timeout 5 cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; echo PS; timeout 8 ps -A -o PID,ARGS 2>/dev/null|grep -iE \"micguard|lx_recover|lxwatch|watch.sh\"|head -8; echo GLOG; timeout 6 tail -n 2 /sdcard/LX04/micguard.log 2>/dev/null; echo ST_END",
+  "cmd": "echo SD; timeout 6 ls -l /data/adb/service.d/ 2>/dev/null; echo BOOT; timeout 6 ls -l /data/data/com.termux/files/home/.termux/boot/ 2>/dev/null; echo MIX; timeout 8 tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo HB; timeout 5 cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; echo PS; timeout 8 ps -A -o PID,ARGS 2>/dev/null|grep -iE \"micguard|lx_recover|lxwatch|watch.sh\"|head -8; echo GLOG; timeout 6 tail -n 2 /sdcard/LX04/micguard.log 2>/dev/null; echo ST_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T07:25:28Z",
+  "request_id": "89016a4d-3f62-4fcc-8d5e-35b1d54ed14e"
+}
