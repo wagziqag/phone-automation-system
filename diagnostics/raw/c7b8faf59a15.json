@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:04:16Z",
+  "schema_version": "2",
+  "cmd_id": "c7b8faf59a15",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c7b8faf59a15",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]CONN 1797738290: New client connected from 192.168.43.132:54404 as esp32s3-cam-dba172e0 (p4, c1, k60).\n1797738432: New client connected from 192.168.43.132:63028 as esp32s3-cam-dba172e0 (p4, c1, k60).\n1797738576: New client connected from 192.168.43.132:58025 as esp32s3-cam-dba172e0 (p4, c1, k60).\n1797738719: New client connected from 192.168.43.132:50704 as esp32s3-cam-dba172e0 (p4, c1, k60).\n1797738863: New client connected from 192.168.43.132:53242 as esp32s3-cam-dba172e0 (p4, c1, k60).\n1797739006\n[2]TAIL 1797749370: Received PUBLISH from esp32s3-cam-dba172e0 (d0, q0, r0, m0, 'cam/livingroom/eye', ... (106 bytes))\n1797749370: Received PUBLISH from esp32s3-cam-dba172e0 (d0, q0, r0, m0, 'cam/livingroom/say', ... (24 bytes))\n1797749370: Received PUBLISH from esp32s3-cam-dba172e0 (d0, q0, r0, m0, 'cam/livingroom/cmd_ack', ... (56 bytes))\n1797749374: Received PUBLISH from GOOUUU-Car-858428 (d0, q0, r1, m0, 'cam/livingroom/status', ... (154 bytes))\n1797749376: Received PINGREQ from GOOUUU-Car-858428\n17\n[3]LS -rw-------. 1 u0_a264 u0_a264 1482476 Dec 20 14:49 /data/data/com.termux/files/home/mosquitto/log/mosquitto.log\n\n/data/data/com.termux/files/home/mosquitto/log/:\ntotal 1456\n-rw-------. 1 u0_a264 u0_a2\n[4]LXPS root          1899     1   12108   4460 hrtimer_nanosleep b5d6d068 S python3\nroot          8461     1   77592  27432 0            abb2eae0 R python3\nroot         16697  1899   22132  16612 hrtimer_nanosleep ae26c068 S python3\nroot         22951     1   22120   7808 poll_schedule_timeout ac9d8440 S python3\nroot         28211  2735   23296   7056 poll_schedule_timeout ae74e440 S python3\n[5]LXCMD /proc/16697/cmdline /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/wake_daemon.py \n/proc/1899/cmdline /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/lx04_guard.py \n/proc/22951/cmdline /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/sayd.py\n[6]KW90 E_HTTPError E_HTTPError\n[7]SAY12 {\"api\": 0, \"hit\": 0, \"miss\": 0, \"synth_ms\": 0, \"play_ms\": 0, \"interrupt\": 6}\n[8]SUBID cam/livingroom/status {\"dev\":\"GOOUUU\",\"ip\":\"192.168.43.208\",\"state\":0,\"spd\":220,\"task\":0,\"idx\":-1,\"len\":0,\"rssi\":-31,\"uptime\":2385,\"cam\":1,\"mqtt\":1,\"clean\":0,\"hold\":0,\"mqr\":0}\ncam/livingroom/availability online\ncam/livingroom/motion_state on\ncam/livingroom/armed armed\ncam/livingroom/status {\"dev\":\"G\nP4_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:04:12Z",
+    "elapsed_ms": 17329,
+    "cmd_sha256": "82a4e846699c147d",
+    "cmd_len": 1758,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcyx1cmxsaWIucmVxdWVzdCB"
+  }
+}
