@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo ROOT; timeout 12 adb -s 192.168.43.103:5555 root 2>/dev/null; sleep 4; echo ID; timeout 6 adb -s 192.168.43.103:5555 shell id 2>/dev/null; echo SD; timeout 6 adb -s 192.168.43.103:5555 shell \"ls /data/adb/service.d/\" 2>/dev/null; echo MIX; timeout 8 adb -s 192.168.43.103:5555 shell \"tinymix 2>/dev/null|grep -iE \\\"PGA Mux|AIF TX Mux\\\"\" 2>/dev/null; echo HB; timeout 6 adb -s 192.168.43.103:5555 shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" 2>/dev/null; echo ROOT_END",
+  "cmd": "echo ROOT; timeout 12 adb -s 192.168.43.103:5555 root 2>/dev/null; sleep 4; echo ID; timeout 6 adb -s 192.168.43.103:5555 shell id 2>/dev/null; echo SD; timeout 6 adb -s 192.168.43.103:5555 shell \"ls /data/adb/service.d/\" 2>/dev/null; echo MIX; timeout 8 adb -s 192.168.43.103:5555 shell \"tinymix 2>/dev/null|grep -iE \\\"PGA Mux|AIF TX Mux\\\"\" 2>/dev/null; echo HB; timeout 6 adb -s 192.168.43.103:5555 shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" 2>/dev/null; echo ROOT_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T07:27:38Z",
+  "request_id": "b9c3ca19-6893-4c61-866a-6567387d719d"
+}
