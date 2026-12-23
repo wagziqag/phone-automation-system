@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:58:14Z",
+  "schema_version": "2",
+  "cmd_id": "6debbb6282c8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6debbb6282c8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V15C_BEGIN]\n[Y11_T0]\nREFUSE route=small_model status=error reason=FileNotFoundError\n[trace:bbb45244dc4e]\n[Y11_T5]\nDUPLICATE msg_id 已处理过，未重复执行\n[trace:84a3da7620bf]\n[Y11_WAIT61]\n[Y11_T61]\nREFUSE route=small_model status=error reason=FileNotFoundError\n[trace:7f598ed731eb]\n[V15C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:58:08Z",
+    "elapsed_ms": 69081,
+    "cmd_sha256": "e9d23460362dbf50",
+    "cmd_len": 631,
+    "cmd_head": "echo [V15C_BEGIN]; cd $HOME/termux-agent; export AGENT_HOME="
+  }
+}
