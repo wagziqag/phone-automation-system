@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:26:06Z",
+  "schema_version": "2",
+  "cmd_id": "5a7bac09d771",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5a7bac09d771",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SD\nBOOT\ntotal 40\n-rwx------. 1 u0_a264 u0_a264  917 Dec 22 08:18 10-lx04-deskbus.sh\n-rwx------. 1 u0_a264 u0_a264  216 Nov 28 19:10 15-mi9-agent-ai.sh\n-rwx------. 1 u0_a264 u0_a264  538 Dec  5 11:21 20-llm-warm.sh\n-rwx------. 1 u0_a264 u0_a264  172 Dec 14 09:32 30-marvis-keeper.sh\n-rwx------. 1 u0_a264 u0_a264  225 Dec 20 08:01 80-marvis-up.sh\n-rwx------. 1 u0_a264 u0_a264  461 Dec 22 07:48 90-lx04-unified-autostart.sh\n-rwx------. 1 u0_a264 u0_a264 1602 Nov  5 04:02 explore-autostart.sh\n-rwx------. 1 u0_a264 u0_a264  346 Nov 28 16:26 marvis_boot.sh\n-rwx------. 1 u0_a264 u0_a264  158 Sep  5 18:34 mount-sesame.sh\ndrwx------. 2 u0_a264 u0_a264 4096 Dec 22 08:18 retired\nMIX\nHB\nPS\nGLOG\nST_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:25:57Z",
+    "elapsed_ms": 153,
+    "cmd_sha256": "238129a29369284c",
+    "cmd_len": 496,
+    "cmd_head": "echo SD; timeout 6 ls -l /data/adb/service.d/ 2>/dev/null; e"
+  }
+}
