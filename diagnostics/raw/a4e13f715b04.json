@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:04:57Z",
+  "schema_version": "2",
+  "cmd_id": "a4e13f715b04",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a4e13f715b04",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]REC '        with open(logf, \"a\") as f:\\n            f.write(line + \"\\\\n\")\\n    except Exception:\\n        pass\\n    if on_wake:\\n        try:\\n            subprocess.Popen([\"/data/data/com.termux/files/usr/bin/bash\", on_wake, kw or \"\"],\\n                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)\\n        except Exception as e:\\n            print(\"on_wake failed\", e, flush=True)\\n\\n\\ndef decode_m4a(path):\\n\n[2]MAIN '                print(\"HIT %s seg %d\" % (h, last), flush=True)\\n                fire(a.on_wake, h, a.log)\\n        time.sleep(0.02)\\n\\n\\n# === VAD \\u9759\\u97f3\\u95e8\\u63a7\\u5e38\\u91cf v2\\uff082026-12-10 \\u8865\\u4e01\\uff09===\\nVAD_ON = os.environ.get(\"KWS_VAD\", \"1\") != \"0\"\\nVAD_RATIO = float(os.environ.get(\"KWS_VAD_RATIO\", \"1.6\"))\\nVAD_FLOOR = float(os.environ.get(\"KWS_VAD_FLOOR\", \"250\"))\\nVAD_CEIL = float(os.environ.get(\"KWS_\n[3]DEC '172:def decode_m4a(path):\\n174:    subprocess.run([PREFIX + \"/bin/ffmpeg\", \"-y\", \"-i\", path, \"-ar\", \"16000\",\\n192:    def recorder():\\n195:            f = \"/sdcard/kws/cap%d.m4a\" % (i % 2)\\n201:                q.put(f, timeout=5)\\n212:        pcm = decode_m4a(f)\\n224:    d = a.pcm_dir\\n362:    global _KWS_DEBOUNCE\\n386:    if a.pcm_dir:\\n'\n[4]FILES 'total 392\\n-rw-rw---- 1 u0_a56 sdcard_rw   131 2026-12-23 13:04 hb.json\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-23 13:04 seg_427975.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-23 13:04 seg_427976.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-23 13:04 seq\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-23 13:04 seg_427\n[5]M4A ''\n[6]HB '{\"ts\":1798002289,\"rms\":7,\"peak\":24,\"quiet\":803,\"thr\":200,\"floor\":60,\"ring\":\"7,5,11,12,13,12,15,13\",\"state\":\"gated\",\"paused\":false}'\n[7]TOK 'kw1.txt\\nkw1.txt.bak1\\nkw1.txt.bak_xiaoai\\nkw2.txt\\nkw_ai.txt\\nxa.log'\n[8]LOG '2026-12-23 10:49:10 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 12:58:03 [boot +0s] another instance alive, exit\\n2026-12-23 12:58:03 [boot +0s] daemon up pid=2858 asr=True say=True agent=False stream=0'\n[9]LXVOICE '5:#   \\u4e0d\\u662f\\u5408\\u6cd5 sh\\u3002\\u5b9e\\u6d4b /system/bin/sh \\u6267\\u884c\\u65f6\\u6bcf\\u884c\\u90fd\\u62a5 \"not found\"\\uff0c\\u4e14\\u7528\\u7684 am startservice \\u5bf9'\n[10]MIX '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux                               Digital MIC'\n[11]SVC '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 20380, \"hits\": 3, \"last_rms\": 348.9, \"vad_rms\": 600}' '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}'\nP10_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:04:51Z",
+    "elapsed_ms": 1714,
+    "cmd_sha256": "ba815ab7260e636b",
+    "cmd_len": 2369,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcyx1cmxsaWIucmVxdWVzdCB"
+  }
+}
