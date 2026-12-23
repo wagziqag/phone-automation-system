@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "7e5d87b0da09",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[C1W9_BEGIN]\n[C1_BEGIN]\n[ZIP] 99602\n[VERIFY] 包内 VERSION=v18.1 cfg_hash=6dcc7d715b69f4e7e568eacb7100022c0c3999ce39d23acbcbfbe69f4e8740bd\n[END]\n[UNIT]\n\n合计 144 项：PASS 144 / FAIL 0\n[MANIFEST]\n{\"version\": \"v18.1\", \"declared\": 55, \"verified\": 55, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[BUDGET]\n{\"timeouts\": 0, \"sum_timeout_s\": 0, \"window_s\": 90, \"safe_s\": 75, \"risk\": false, \"suggest_split\": 1, \"note\": \"timeout 累加远超窗口时须错峰拆条；实测以回执 exit/stderr 为准\"}\n[GRAY]\n{\"version\": \"v18.1\", \"cfg_hash\": true, \"verify_readback\": true, \"skip_idempotent\": true, \"force_rollback\": true, \"manifest\": true, \"applied\": false, \"note\": \"清单核对，不动 APK签名/versionCode/备份\", \"ready\": true}\n[C1_END]\nEND\n[C1W9_END]\nEND\n",
+  "output_b64": "W0MxVzlfQkVHSU5dCltDMV9CRUdJTl0KW1pJUF0gOTk2MDIKW1ZFUklGWV0g5YyF5YaFIFZFUlNJT049djE4LjEgY2ZnX2hhc2g9NmRjYzdkNzE1YjY5ZjRlN2U1NjhlYWNiNzEwMDAyMmMwYzM5OTljZTM5ZDIzYWNiY2JmYmU2OWY0ZTg3NDBiZApbRU5EXQpbVU5JVF0KCuWQiOiuoSAxNDQg6aG577yaUEFTUyAxNDQgLyBGQUlMIDAKW01BTklGRVNUXQp7InZlcnNpb24iOiAidjE4LjEiLCAiZGVjbGFyZWQiOiA1NSwgInZlcmlmaWVkIjogNTUsICJiYWQiOiBbXSwgImJhZF9uIjogMCwgInJlc3VsdCI6ICJPSyJ9CltCVURHRVRdCnsidGltZW91dHMiOiAwLCAic3VtX3RpbWVvdXRfcyI6IDAsICJ3aW5kb3dfcyI6IDkwLCAic2FmZV9zIjogNzUsICJyaXNrIjogZmFsc2UsICJzdWdnZXN0X3NwbGl0IjogMSwgIm5vdGUiOiAidGltZW91dCDntK/liqDov5zotoXnqpflj6Pml7bpobvplJnls7Dmi4bmnaHvvJvlrp7mtYvku6Xlm57miacgZXhpdC9zdGRlcnIg5Li65YeGIn0KW0dSQVldCnsidmVyc2lvbiI6ICJ2MTguMSIsICJjZmdfaGFzaCI6IHRydWUsICJ2ZXJpZnlfcmVhZGJhY2siOiB0cnVlLCAic2tpcF9pZGVtcG90ZW50IjogdHJ1ZSwgImZvcmNlX3JvbGxiYWNrIjogdHJ1ZSwgIm1hbmlmZXN0IjogdHJ1ZSwgImFwcGxpZWQiOiBmYWxzZSwgIm5vdGUiOiAi5riF5Y2V5qC45a+577yM5LiN5YqoIEFQS+etvuWQjS92ZXJzaW9uQ29kZS/lpIfku70iLCAicmVhZHkiOiB0cnVlfQpbQzFfRU5EXQpFTkQKW0MxVzlfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-23T08:19:46Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
