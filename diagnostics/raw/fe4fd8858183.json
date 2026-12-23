@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:22:40Z",
+  "schema_version": "2",
+  "cmd_id": "fe4fd8858183",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fe4fd8858183",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[REFS] 'E'\n[LOOPS] '/data/data/com.termux/files/home/audio_fix.sh:4:tinymix 15 7 7 2>/dev/null || tinymix \"Audio Amp Playback Volume\" 7 7 2>/dev/null\\n/data/data/com.termux/files/home/audio_fix.sh:5:tinymix \"Int Spk Amp Switch\" On 2>/dev/null\\n/data/data/com.termux/files/home/audio_fix.sh:6:tinymix \"Int Spk Amp Playback Volume\" 10 2>/dev/null\\n/data/data/com.termux/files/home/audio_fix.sh:7:tinymix 15 2>&1 | tail -1\\n/data/data/com.termux/files/home/force_daemon_asr14.sh:14:sleep 2\\n/data/data/com.termux/files/home/force_daemon_asr14.sh:17:sleep 4\\n/data/data/com.termux/files/home/lx_api.sh:12:sleep 4\\n/data/data/com.termux/files/home/lx_dl.sh:19:sleep 2; echo launched\\n/data/data/com.termux/files/home/lx_recover.sh:14:while [ \"$(getprop sys.boot_completed)\" != \"1\" ] &\n[AF] '#!/system/bin/sh\\n# LX04 \\u97f3\\u9891\\u529f\\u653e\\u97f3\\u91cf\\u4fee\\u590d\\uff1a\\u91cd\\u542f\\u540e Audio Amp Playback Volume \\u4f1a\\u56de\\u5230 0\\uff0c\\u5bfc\\u81f4\\u5168\\u7a0b\\u65e0\\u58f0\\nexport PATH=/data/data/com.termux/files/usr/bin:/system/bin:/system/xbin\\ntinymix 15 7 7 2>/dev/null || tinymix \"Audio Amp Playback Volume\" 7 7 2>/dev/null\\ntinymix \"Int Spk Amp Switch\" On 2>\n[PROCS] 'cut: not integer: 1:'\n[MIX] '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux   \n[GLOG] '[2026-12-23 15:15:33] R2 mux drift -> 73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n[2026-12-23 15:18:22] micguard start\\n[2026-12-23 15:18:22] micguard start\\n[2026-12-23 15:18:22] micguard start\\n[2026-12-23 15:18:22] R2 mux drift -> 73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n[2026-12-23 15:21:23] R2 mux drift -> 73\\tENUM\\t1\\tLeft PGA Mux                          \nSRC_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:22:37Z",
+    "elapsed_ms": 28782,
+    "cmd_sha256": "94bad1d1e23b0933",
+    "cmd_len": 1694,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUwpkZWYgQShjKToKIHRyeToKICB"
+  }
+}
