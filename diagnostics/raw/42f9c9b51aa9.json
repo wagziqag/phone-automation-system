@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:04:06Z",
+  "schema_version": "2",
+  "cmd_id": "42f9c9b51aa9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "42f9c9b51aa9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[H1K7_BEGIN]\n[H1_BEGIN]\n[ZIP] 111576\n[VERIFY] 包内 VERSION=v20.1 cfg_hash=37827103efcfe58172a1535c61fccdd7688a6d53ee2129091ff180d47b525cc9\n[END]\n[UNIT]\n\n合计 168 项：PASS 168 / FAIL 0\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"version\": \"v20.1\", \"declared\": 62, \"verified\": 62, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[H1_END]\nEND\n[H1K7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T09:04:02Z",
+    "elapsed_ms": 5511,
+    "cmd_sha256": "0f9953ead3f71f95",
+    "cmd_len": 1008,
+    "cmd_head": "echo [H1K7_BEGIN]; echo [H1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
