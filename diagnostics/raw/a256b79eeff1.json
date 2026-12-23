@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:22:46Z",
+  "schema_version": "2",
+  "cmd_id": "a256b79eeff1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a256b79eeff1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]ONWAKE '17 /data/data/com.termux/files/home/on_wake.sh\\n7:: > /sdcard/LX04/say.stop 2>/dev/null\\n9:PID=$(cat $D/daemon.pid 2>/dev/null)\\n11:  echo \"$(date +%s) $ARG\" > $D/wake.req.tmp 2>/dev/null && mv $D/wake.req.tmp $D/wake.req 2>/dev/null\\n14:if [ -f /data/data/com.termux/files/home/on_wake_fallback.sh \n[2]DSRC '26:    \\u7ebf\\u7a0b\\u5171\\u7528\\u540c\\u4e00\\u4e2a\\u5230 18912/18913 \\u7684\\u8fde\\u63a5\\uff0c\\u4f1a\\u8bfb\\u5230\\u4e0a\\u4e00\\u4e2a\\u8bf7\\u6c42\\u7684\\u54cd\\u5e94 -> \\u6587\\u672c\\u9519\\u4f4d\\u3002\\n42:F8  \\u7aef\\u53e3\\u786c\\u7f16\\u7801\\uff08v18:407 probe(\"127.0.0.1\", 18099)\\uff09\\n93:SAY_PORT = int(os.\n[3]DOUT '2026-12-23 11:37:46 [hud-face +0s] listen(thr)\\n2026-12-23 11:37:46 [asr +0s] text=[\\u5e2e\\u6211\\u81ea\\u68c0\\u4e00\\u4e0b]\\n2026-12-23 11:37:47 [hud-face +0s] say(thr)\\n2026-12-23 11:37:47 [selfcheck +0s] bad=[] -> \\u6211\\u4e00\\u5207\\u6b63\\u5e38\\u5440\\n2026-12-23 11:37:47 [hud-face +0s] say(thr)\\n20\n[4]TURN '{\"ts\": 1797996624, \"text\": \"\\u73b0\\u5728\\u662f 11\\u70b930\\u5206\", \"clauses\": 1, \"first_ms\": 3080, \"total_ms\": 3081, \"interrupted\": false, \"engine\": \"auto\"}\\n{\"ts\": 1797996750, \"text\": \"\\u9ea6\\u514b\\u98ce\\u6b63\\u5e38\\uff0c\\u91c7\\u96c6\\u901a\\u9053\\u6b63\\u5e38\\uff0c\\u8bc6\\u522b\\u670d\\u52a1\\u5728\\u7ebf\n[5]KWLOG '-rw-rw---- 1 root sdcard_rw 2409 2026-12-23 10:49 /sdcard/LX04/kwsd.log\\n2026-12-23 10:15:56 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 10:22:26 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:22:52 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:22:54 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 10:44:3\n[6]SAYSTAT 'E_URLError'\n[7]KWSCMD ''\n[8]FIRE '7:    LX04  MicFeed(tinycap D3c) \\u2192 /sdcard/lx04/mic/*.raw\\n16:    POST http://<lx04>:18917/dev?kind=wake&state=doubao\\n19:    python3 kws_server.py --port 19050 --lx04 192.168.43.103:18917\\n75:def fire(lx04, state, note=\"\"):\\n76:    url = \"http://%s/dev?kind=wake&state=%s\" % (lx04, state)\\n81:\n[9]MICLOG '[2026-12-22 19:32:27] micguard start\\n[2026-12-23 12:15:32] micguard start'\n[10]HB '{\"ts\":1797999712,\"rms\":27,\"peak\":135,\"quiet\":536,\"thr\":200,\"floor\":60,\"ring\":\"27,27,27,27,27,27,27,27\",\"state\":\"gated\",\"paused\":false}'\nP7_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:22:40Z",
+    "elapsed_ms": 1284,
+    "cmd_sha256": "c6ef0f5aab75b91a",
+    "cmd_len": 2210,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcyx1cmxsaWIucmVxdWVzdCB"
+  }
+}
