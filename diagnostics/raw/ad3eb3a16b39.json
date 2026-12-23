@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:16:15Z",
+  "schema_version": "2",
+  "cmd_id": "ad3eb3a16b39",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ad3eb3a16b39",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V12A_BEGIN]\nZIP 43048 ENTRIES 25\n[UNIT]\n[PASS] W6 O4 反例库结构化字段（走 _run 的 Deny 分支）\n\n合计 60 项：PASS 60 / FAIL 0\n[CLI]\nOK   记忆二次命中(断网关) :: (0, '[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v12mem/lx04\"} |  | [trace:cb9582c5bc15]') -> (0, 'MEMORY hit (score=1.0) | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v12mem/lx04\"} |  | [trace:e8b04566c769]')\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[PORT_CHK]\n[CHK] 18200 /health 200 -> 本服务(llama-small)已在跑，正常\n[SKIP] 已纳管，未改动\n[SYNTAX] bash -n OK\n[CHK_LOG]\n2026-12-22 19:39:07 FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\n2026-12-22 19:39:07 ===== AUTOSTART END fail=0 =====\n[2026-12-23 13:16:09] [CHK] 18200 /health 200 -> 本服务(llama-small)已在跑，正常\n[STATUS]\n  [UP]   omni-gateway (18901:/health)\n  [UP]   llama-small (18200:/health)\n[V12A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:16:10Z",
+    "elapsed_ms": 6275,
+    "cmd_sha256": "2cacb3810f786182",
+    "cmd_len": 1174,
+    "cmd_head": "echo [V12A_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https"
+  }
+}
