@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:56:52Z",
+  "schema_version": "2",
+  "cmd_id": "193fa35bfe2f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "193fa35bfe2f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[F2V4_BEGIN]\n[F2_BEGIN]\n[MX1]\n[MX1_AB] HOME=/data/data/com.termux/files/home/.agt_f2\n[ACTION_JSON]  {\"proto\": \"json\", \"n\": 10, \"avg_s\": 1.886, \"p50_s\": 1.409, \"max_s\": 6.763, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.495, \"p50_s\": 0.494, \"max_s\": 0.557, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 1.429, \"p50_s\": 1.363, \"max_s\": 1.637, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 0.478, \"p50_s\": 0.488, \"max_s\": 0.514, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[SHADOW] {\"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[PROMOTE_DRY] {\"promote\": false, \"reason\": \"影子证据不足\", \"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[MANIFEST]\n[ZIP_FILE] skip\n[F2_END]\nEND\n[F2V4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:56:47Z",
+    "elapsed_ms": 33663,
+    "cmd_sha256": "1f307c5274ce9fb0",
+    "cmd_len": 593,
+    "cmd_head": "echo [F2V4_BEGIN]; echo [F2_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
