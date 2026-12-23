@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "8fe628cdd4f8",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[H2J4_BEGIN]\n[H2_BEGIN]\n[SHADOW_HEALTH]\n[SHADOW] 52 1.0 True json\n记忆 0 条 | 协议 json dyn=1 prob_gate=False\n[E2E_LABEL]\n[WRITE_RECALL]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_h2/lx04/h.txt\", \"text\": \"请执行 write_text 写入 lx04/h.txt 文件\"}\nwritten 45 bytes -> /data/data/com.termux/files/home/.agt_h2/lx04/h.txt (verified)\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_h2/lx04/h.txt\", \"text\": \"请执行 write_text 写入 lx04/h.txt 文件\"}\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=True (52/50, agree=1.0)\n结论     : OK\n[H2_END]\nEND\n[H2J4_END]\nEND\n",
+  "output_b64": "W0gySjRfQkVHSU5dCltIMl9CRUdJTl0KW1NIQURPV19IRUFMVEhdCltTSEFET1ddIDUyIDEuMCBUcnVlIGpzb24K6K6w5b+GIDAg5p2hIHwg5Y2P6K6uIGpzb24gZHluPTEgcHJvYl9nYXRlPUZhbHNlCltFMkVfTEFCRUxdCltXUklURV9SRUNBTExdCltzbWFsbF9tb2RlbF0gd3JpdGVfdGV4dCB7InBhdGgiOiAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLmFndF9oMi9seDA0L2gudHh0IiwgInRleHQiOiAi6K+35omn6KGMIHdyaXRlX3RleHQg5YaZ5YWlIGx4MDQvaC50eHQg5paH5Lu2In0Kd3JpdHRlbiA0NSBieXRlcyAtPiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X2gyL2x4MDQvaC50eHQgKHZlcmlmaWVkKQpNRU1PUlkgaGl0IChzY29yZT0xLjApCndyaXRlX3RleHQgeyJwYXRoIjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfaDIvbHgwNC9oLnR4dCIsICJ0ZXh0IjogIuivt+aJp+ihjCB3cml0ZV90ZXh0IOWGmeWFpSBseDA0L2gudHh0IOaWh+S7tiJ9CltET0NUT1JdCmNoYXQgICAgIDogSFRUUCAyMDAgLyDmraPluLgKZ3dfZmFpbHMgOiAwIChydW50aW1lPTAgdGVzdD0wLCBsYXN0PU5vbmUgTm9uZSkKbWVtX2l0ZW1zOiAxCnByb3RvY29sIDoganNvbiAvIGR5bj0xIC8gcHJvYl9nYXRlPUZhbHNlCmdyYXkgICAgIDogcmVhZHk9VHJ1ZSAoNTIvNTAsIGFncmVlPTEuMCkK57uT6K66ICAgICA6IE9LCltIMl9FTkRdCkVORApbSDJKNF9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-23T09:05:41Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
