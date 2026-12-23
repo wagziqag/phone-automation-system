@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:33:58Z",
+  "schema_version": "2",
+  "cmd_id": "3b490dd4d17b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3b490dd4d17b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V161R3_BEGIN]\n[V161_BEGIN]\n[ZIP] 67476 entries 31\n[DOCS] ['termux-agent/docs/PORTS.md', 'termux-agent/docs/SELECTION_NOTES.md']\n[DEPLOY] 已解压并写入 cfg_hash=1f9b7274604e6f0d794d3ea9036caa8a3258e11a768be0f10e3bc5ed0080e67b (force=0)\n[VERIFY] 包内 VERSION=v16.1 cfg_hash=1f9b7274604e6f0d794d3ea9036caa8a3258e11a768be0f10e3bc5ed0080e67b\n[END]\n[UNIT]\n\n合计 102 项：PASS 98 / FAIL 4\n[CLI]\nOK   记忆二次命中(断网关) :: (0, '[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v161mem/lx04\"} |  | [trace:633b74697dd7]') -> (0, 'MEMORY hit (score=1.0) | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v161mem/lx04\"} |  | [trace:f25eb8295d87]')\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 2\n[PANEL]\n决策一致: 20/20 · 100.00%\n口径: 复用开发面板、非盲测；只测标签→命令→参数一致性，不是端到端成功率\n[MX1_AB]\n[MX1_AB] HOME=/data/data/com.termux/files/home/.agt_v161\n[ACTION_JSON]  {\"proto\": \"json\", \"n\": 10, \"avg_s\": 1.334, \"p50_s\": 1.365, \"max_s\": 1.505, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0}\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.492, \"p50_s\": 0.493, \"max_s\": 0.548, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 1.465, \"p50_s\": 1.463, \"max_s\": 1.564, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 0.431, \"p50_s\": 0.432, \"max_s\": 0.47, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[E2E]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v161/lx04/fix.txt\", \"text\": \"fix.txt\"}\nwritten 7 bytes -> /data/data/com.termux/files/home/.agt_v161/lx04/fix.txt (verified)\n[trace:f76ffecbcecf]\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_v161/lx04/fix.txt\", \"text\": \"fix.txt\"}\nwritten 7 bytes -> /data/data/com.termux/files/home/.agt_v161/lx04/fix.txt (verified)\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\n结论     : OK\n[V161_END]\nEND\n[V161R3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:33:53Z",
+    "elapsed_ms": 59959,
+    "cmd_sha256": "a39cd06766af6fa8",
+    "cmd_len": 1506,
+    "cmd_head": "echo [V161R3_BEGIN]; echo [V161_BEGIN]; cd $HOME; timeout 30"
+  }
+}
