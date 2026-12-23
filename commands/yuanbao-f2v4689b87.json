@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [F2V4_BEGIN]; echo [F2_BEGIN]; export AGENT_HOME=$HOME/.agt_f2 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_GATEWAY_TEXT=x AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [MX1]; timeout 70 python3 tests/mx1_ab.py 2>&1 | tail -n 8; echo [MANIFEST]; AGENT_ZIP=$HOME/_f19.json timeout 15 python3 -c 'print(\"[ZIP_FILE]\",__import__(\"os\").path.getsize(os.environ[\"AGENT_ZIP\"]) if False else \"skip\")' 2>/dev/null || true; echo [F2_END]; echo END; echo [F2V4_END]; echo END"
+}
