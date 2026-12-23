@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:57:27Z",
+  "schema_version": "2",
+  "cmd_id": "c95bcd666026",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c95bcd666026",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V15SMP_BEGIN]\n[Y8_SAMPLE]\nt=10s MemAvailable=2202832 load=null temp=21200 up=10 audit_bytes=1469\nt=20s MemAvailable=2002112 load=null temp=22000 up=10 audit_bytes=1469\nt=30s MemAvailable=1841340 load=null temp=23100 up=10 audit_bytes=1469\nt=40s MemAvailable=1643040 load=null temp=23100 up=10 audit_bytes=1469\nt=50s MemAvailable=2200412 load=null temp=21600 up=10 audit_bytes=1469\nt=60s MemAvailable=2193444 load=null temp=22000 up=10 audit_bytes=1469\n[STATUS]\n10\n[V15SMP_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:57:21Z",
+    "elapsed_ms": 61856,
+    "cmd_sha256": "7b514f2a36db689d",
+    "cmd_len": 693,
+    "cmd_head": "echo [V15SMP_BEGIN]; cd $HOME/termux-agent; echo [Y8_SAMPLE]"
+  }
+}
