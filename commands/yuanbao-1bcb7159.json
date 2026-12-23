@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "P=/data/adb/modules/lx04-voice/watch.sh; cp $P.bak_R3 $P; echo SIZE=$(wc -c < $P); timeout 6 sed \"s|am force-stop \\$PKG|am startservice -n \\$PKG/.VoiceService|\" $P > $P.tmp; echo SEDRC=$?; mv $P.tmp $P; timeout 6 grep -n \"VoiceService\" $P; timeout 6 grep -n \"force-stop\" $P; echo E2_END",
+  "cmd": "P=/data/adb/modules/lx04-voice/watch.sh; cp $P.bak_R3 $P; echo SIZE=$(wc -c < $P); timeout 6 sed \"s|am force-stop \\$PKG|am startservice -n \\$PKG/.VoiceService|\" $P > $P.tmp; echo SEDRC=$?; mv $P.tmp $P; timeout 6 grep -n \"VoiceService\" $P; timeout 6 grep -n \"force-stop\" $P; echo E2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T06:32:19Z",
+  "request_id": "1bcb7159-3537-4ef0-98c2-08b403ff253f"
+}
