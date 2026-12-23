@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "8f821c5406c9",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[H4N2_BEGIN]\n[H4_BEGIN]\n[LONGRUN]\nLONGRUN_STARTED minutes=0.2 prefix=/data/data/com.termux/files/home/.agt_h4/lr pid_log=/data/data/com.termux/files/home/.agt_h4/longrun.log\nLONGRUN_JOIN rows=4 parts=1 temp=(27.0, 28.1) mem=(0, 0) audit=(0, 0) up_stable=True up={'18200': 200, '18901': 200}\n[NOTE] 采样行只入分片文件，不写 audit.jsonl（避免污染运行时统计）\n[CHAIN]\n[RECONCILE]\n云端侧: receipts_ids=546 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['007b3a4086bd', '01031141307b', '013f69170dd3']\n结论: 只读完成，未写任何文件/队列\n[H4_END]\nEND\n[H4N2_END]\nEND\n",
+  "output_b64": "W0g0TjJfQkVHSU5dCltINF9CRUdJTl0KW0xPTkdSVU5dCkxPTkdSVU5fU1RBUlRFRCBtaW51dGVzPTAuMiBwcmVmaXg9L2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLmFndF9oNC9sciBwaWRfbG9nPS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfaDQvbG9uZ3J1bi5sb2cKTE9OR1JVTl9KT0lOIHJvd3M9NCBwYXJ0cz0xIHRlbXA9KDI3LjAsIDI4LjEpIG1lbT0oMCwgMCkgYXVkaXQ9KDAsIDApIHVwX3N0YWJsZT1UcnVlIHVwPXsnMTgyMDAnOiAyMDAsICcxODkwMSc6IDIwMH0KW05PVEVdIOmHh+agt+ihjOWPquWFpeWIhueJh+aWh+S7tu+8jOS4jeWGmSBhdWRpdC5qc29ubO+8iOmBv+WFjeaxoeafk+i/kOihjOaXtue7n+iuoe+8iQpbQ0hBSU5dCltSRUNPTkNJTEVdCuS6keerr+S+pzogcmVjZWlwdHNfaWRzPTU0NiBhcGlfY2FsbHM9MSB0b2tlbl91c2VkPUZhbHNlCuWPo+W+hDog6K6+5aSH5L6nIG1zZ19pZCDkuI7pk77ot6/kvqcgY21kX2lkIOS4jea3t+eUqO+8m+S6keerryBpZCDlj5YgcmVjZWlwdHMvPGlkPi5qc29uIOaWh+S7tuWQjQpjbWRfaWQg5qC35L6LOiBbJzAwN2IzYTQwODZiZCcsICcwMTAzMTE0MTMwN2InLCAnMDEzZjY5MTcwZGQzJ10K57uT6K66OiDlj6ror7vlrozmiJDvvIzmnKrlhpnku7vkvZXmlofku7Yv6Zif5YiXCltINF9FTkRdCkVORApbSDROMl9FTkRdCkVORAo=",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys;sys.path.insert(0,\"lib\");import audit_chain as A;r=A.check();print(\"[AUDIT]\",r[\"exists\"],r[\"lines\"],r[\"traces\"],r[\"bad_kinds\"],r[\"rotation_break\"])\n                                                                                                                               ~^^^^^^^^^^^^^\nKeyError: 'bad_kinds'\n",
+  "received_at": "2026-12-23T09:08:36Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
