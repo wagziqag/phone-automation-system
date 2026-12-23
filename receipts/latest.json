@@ -1,11 +1,12 @@
 {
   "schema_version": "2",
-  "id": "254d67129dc0",
-  "exit_code": "",
-  "output": "",
-  "output_b64": "",
-  "status": "timeout",
-  "reason": "receipt_missing_or_trimmed",
-  "received_at": "2026-12-23T05:56:28Z",
-  "source": "mi9:4.py → gitee → github:receipts"
+  "id": "6debbb6282c8",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V15C_BEGIN]\n[Y11_T0]\nREFUSE route=small_model status=error reason=FileNotFoundError\n[trace:bbb45244dc4e]\n[Y11_T5]\nDUPLICATE msg_id 已处理过，未重复执行\n[trace:84a3da7620bf]\n[Y11_WAIT61]\n[Y11_T61]\nREFUSE route=small_model status=error reason=FileNotFoundError\n[trace:7f598ed731eb]\n[V15C_END]\nEND\n",
+  "output_b64": "W1YxNUNfQkVHSU5dCltZMTFfVDBdClJFRlVTRSByb3V0ZT1zbWFsbF9tb2RlbCBzdGF0dXM9ZXJyb3IgcmVhc29uPUZpbGVOb3RGb3VuZEVycm9yClt0cmFjZTpiYmI0NTI0NGRjNGVdCltZMTFfVDVdCkRVUExJQ0FURSBtc2dfaWQg5bey5aSE55CG6L+H77yM5pyq6YeN5aSN5omn6KGMClt0cmFjZTo4NGEzZGE3NjIwYmZdCltZMTFfV0FJVDYxXQpbWTExX1Q2MV0KUkVGVVNFIHJvdXRlPXNtYWxsX21vZGVsIHN0YXR1cz1lcnJvciByZWFzb249RmlsZU5vdEZvdW5kRXJyb3IKW3RyYWNlOjdmNTk4ZWQ3MzFlYl0KW1YxNUNfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-23T05:58:08Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
