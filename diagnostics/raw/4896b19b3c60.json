@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:44:20Z",
+  "schema_version": "2",
+  "cmd_id": "4896b19b3c60",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4896b19b3c60",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[BEFORE] '{\"ts\":1798008245,\"rms\":13264,\"peak\":32768,\"quiet\":7752,\"thr\":3300,\"floor\":1500,\"ring\":\"13264,13246,13443,13128,13469,13197,13326,13374\",\"state\":\"active\",\"paused\":false}'\n[DIGITAL] '{\"ts\":1798008250,\"rms\":8742,\"peak\":32641,\"quiet\":7743,\"thr\":3300,\"floor\":1500,\"ring\":\"8742,8910,8754,8843,8837,8758,8909,9644\",\"state\":\"active\",\"paused\":false}'\n[ANALOG] '{\"ts\":1798008254,\"rms\":13394,\"peak\":32768,\"quiet\":7734,\"thr\":3300,\"floor\":1500,\"ring\":\"13394,13313,13208,13467,13124,13454,13225,13157\",\"state\":\"active\",\"paused\":false}'\n[MIX] '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             CH0\\n74\\tENUM\\t1\\tRight PGA Mux                            CH1\\n75\\tENUM\\t1\\tAIF T\n[AUDIOIN] 'Standby Time mSec: 3000\\n  Standby: yes\\n  Standby delay ns=3000000000\\n  Standby: yes\\n  Standby delay ns=3000000000\\n   12-23 13:35:07.042 threadLoop_standby: framesWritten:1948416  suspendedFrames:0  monoPipeWritten:1948416  monoPipeLeft:1024'\nAB_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:44:15Z",
+    "elapsed_ms": 9551,
+    "cmd_sha256": "b6d88f042a76c7a1",
+    "cmd_len": 1291,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx0aW1lCmRlZiBBKGMpOgogdHJ"
+  }
+}
