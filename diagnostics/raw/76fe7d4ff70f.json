@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:34:53Z",
+  "schema_version": "2",
+  "cmd_id": "76fe7d4ff70f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "76fe7d4ff70f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "MIX1\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\nHB1\n{\"ts\":1798011280,\"rms\":5747,\"peak\":21462,\"quiet\":986,\"thr\":3181,\"floor\":1446,\"ring\":\"5747,5751,5751,5747,5757,2667,5,5\",\"state\":\"active\",\"paused\":false}HB2\n{\"ts\":1798011287,\"rms\":5754,\"peak\":21488,\"quiet\":973,\"thr\":3300,\"floor\":1500,\"ring\":\"5754,5747,5751,5750,5751,5752,5748,5749\",\"state\":\"active\",\"paused\":false}MIX2\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\nSD\n99-lx-sayd.sh.off\n99-lxvoice.sh\n99-lxvoice.sh.bak.20261210\n99-lxvoice.sh.bak.v7.1796884249\nKWSD\n 5346 sh -c tinymix \"Left PGA Mux\" CH0; tinymix \"Right PGA Mux\" CH1; tinymix \"AIF TX Mux\" \"Analog MIC\"; tinymix \"AIN Mux\" \"INT ADC\"; echo MIX1; tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; sleep 3; echo HB1; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; sleep 6; echo HB2; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; echo MIX2; tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo SD; ls /data/adb/service.d/; echo KWSD; ps -A -o PID,ARGS 2>/dev/null|grep kwsd2|head -3; echo FIX_END\n 5399 grep kwsd2\nFIX_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:34:49Z",
+    "elapsed_ms": 9556,
+    "cmd_sha256": "51e735790eeff9e0",
+    "cmd_len": 558,
+    "cmd_head": "timeout 70 adb -s 192.168.43.103:5555 shell 'tinymix \"Left P"
+  }
+}
