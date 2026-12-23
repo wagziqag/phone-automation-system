@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:35:50Z",
+  "schema_version": "2",
+  "cmd_id": "8365c14409ee",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8365c14409ee",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[D161W7_BEGIN]\n[D161_BEGIN]\n[WITH_REPLAY]\n16:[FAIL] M1 网关原生工具 → 直通执行 -> AssertionError: {'route': 'small_model', 'status': 'answer', 'why': 'replay:text', 'text': 'x'}\n23:[FAIL] M8 网关不通 → 拒绝执行 -> AssertionError: {'route': 'small_model', 'status': 'need_confirm', 'command': 'write_text', 'args': {'path': '/data/data/com.termux/files/home/.agt_d161/.unit/lx04/m8.txt', 'text': 'hi'}}\n24:[FAIL] M9 网关 502 → 拒绝执行 -> AssertionError: {'route': 'small_model', 'status': 'need_confirm', 'command': 'write_text', 'args': {'path': '/data/data/com.termux/files/home/.agt_d161/.unit/lx04/m9.txt', 'text': 'hi'}}\n100:[FAIL] Z26 R13 对账标题跟随 VERSION、R14 选型文档存在 -> AssertionError: docs 含中文名\n105:合计 102 项：PASS 98 / FAIL 4\n[CLI_BAD]\n8:BAD  网关502→拒绝 rc=3 expect=4 :: NEED_CONFIRM route=small_model | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_d161cli/lx04/x.txt\", \"text\": \"hi\"} | [trace:f43ccf844a2e]\n9:BAD  网关不通→拒绝 rc=3 expect=4 :: NEED_CONFIRM route=small_model | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_d161cli/lx04/z.txt\", \"text\": \"hi\"} | [trace:a1a3625fdbe2]\n14:失败用例数: 2\n[NO_REPLAY]\n36:[FAIL] P4 #13 同一 msg_id 不重复执行 -> AssertionError: ({'route': 'duplicate', 'status': 'duplicate', 'reason': 'msg_id already seen', 'trace_id': 'db0c2ad13add'}, {'route': 'duplicate', 'status': 'duplicate', 'reason': 'msg_id already seen', 'trace_id': '989e208cd8db'})\n37:[FAIL] P5 #13 不同 msg_id 正常放行 -> AssertionError: {'route': 'duplicate', 'status': 'duplicate', 'reason': 'msg_id already seen', 'trace_id': 'ba6081ecd4a1'}\n100:[FAIL] Z26 R13 对账标题跟随 VERSION、R14 选型文档存在 -> AssertionError: docs 含中文名\n105:合计 102 项：PASS 99 / FAIL 3\n[D161_END]\nEND\n[D161W7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:35:45Z",
+    "elapsed_ms": 7336,
+    "cmd_sha256": "76bdc33ae2d672f3",
+    "cmd_len": 697,
+    "cmd_head": "echo [D161W7_BEGIN]; echo [D161_BEGIN]; export AGENT_HOME=$H"
+  }
+}
