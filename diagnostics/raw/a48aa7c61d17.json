@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:10:45Z",
+  "schema_version": "2",
+  "cmd_id": "a48aa7c61d17",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a48aa7c61d17",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[G1A7_BEGIN]\n[G1A_BEGIN]\n[ZIP] 97907\n[VERIFY] 包内 VERSION=v18.0 cfg_hash=0ec8cb63030c7240df0f82d0dff0bae8bcdd172061b7c8b307603c6a65d28232\n[END]\n[UNIT]\n\n合计 143 项：PASS 143 / FAIL 0\n[MANIFEST]\n{\"version\": \"v18.0\", \"declared\": 53, \"verified\": 53, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[GRAY]\n{\"version\": \"v18.0\", \"cfg_hash\": true, \"verify_readback\": true, \"skip_idempotent\": true, \"force_rollback\": true, \"manifest\": true, \"applied\": false, \"note\": \"清单核对，不动 APK签名/versionCode/备份\", \"ready\": true}\n[SNAPSHOT]\n{\"ports\": {\"18200\": 200, \"18901\": 200, \"18900\": 200}, \"temp_c\": 33.9, \"MemAvailable_kB\": 1777076, \"mem_items\": 0, \"audit_bytes\": 0}\n[HEALTH]\n== 健康聚合 v18.0 ==\n网关 http://127.0.0.1:18901 alive=True tools=False fails=0/0(None)\n记忆 0 条 | 协议 label dyn=1 prob_gate=False\n灰度 ready=False(0/50) promoted=False | 校准桶 0\n四率 req=0 mem=None ok=None guard=None gwf=None | 档位 {}\n红线 {\"sensitive_policy\": \"unchanged\", \"boot_magisk_4py\": \"untouched\", \"bind\": \"127.0.0.1 only\", \"unknown_replay\": false}\n[PANEL]\n[FULL] 90 100.0 [NEG] 10 100.0\n[AUDIT_CHAIN]\n{\"exists\": false, \"lines\": 0}\n[FAULTS]\nFAULT_INJECTION_OK\n[CLI]\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[G1A_END]\nEND\n[G1A7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:10:40Z",
+    "elapsed_ms": 9315,
+    "cmd_sha256": "cb8bb9bb598e6e39",
+    "cmd_len": 1880,
+    "cmd_head": "echo [G1A7_BEGIN]; echo [G1A_BEGIN]; cd $HOME; timeout 30 cu"
+  }
+}
