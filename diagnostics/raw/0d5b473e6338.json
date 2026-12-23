@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:56:52Z",
+  "schema_version": "2",
+  "cmd_id": "0d5b473e6338",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0d5b473e6338",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V17C9_BEGIN]\n[V17C_BEGIN]\n[VERIFY] 包内 VERSION=v17.2 cfg_hash=572c5a61dc6e288255c6a95655d377f4d62ce9dd507474f43212f444104fd281\n[END]\n[UNIT]\n\n合计 125 项：PASS 125 / FAIL 0\n[PANEL]\n决策一致: 90/90 · 100.00%\n口径: 复用开发面板、非盲测；只测标签→命令→参数一致性，不是端到端成功率\n[MX1]\n[MX1_AB] HOME=/data/data/com.termux/files/home/.agt_v17c\n[ACTION_JSON]  {\"proto\": \"json\", \"n\": 10, \"avg_s\": 1.604, \"p50_s\": 1.57, \"max_s\": 2.715, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.509, \"p50_s\": 0.492, \"max_s\": 0.692, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 1.538, \"p50_s\": 1.511, \"max_s\": 1.897, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 0.437, \"p50_s\": 0.434, \"max_s\": 0.471, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[SHADOW] {\"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[PROMOTE_DRY] {\"promote\": false, \"reason\": \"影子证据不足\", \"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[DIRECT]\n{\"command\": \"list_dir\", \"args\": {\"path\": \"lx04\"}}\n[D14_CROSS]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v17cg/lx04\"}\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/termux-agent/agt\", line 156, in <module>\n[CLI]\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[E2E]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v17c/lx04/ok.txt\", \"text\": \"ok.txt\"}\nwritten 6 bytes -> /data/data/com.termux/files/home/.agt_v17c/lx04/ok.txt (verified)\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_v17c/lx04/ok.txt\", \"text\": \"ok.txt\"}\n[FAULT]\nFAULT_INJECTION_OK\n[RECONCILE]\n云端侧: receipts_ids=523 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['007b3a4086bd', '01031141307b', '013f69170dd3']\n结论: 只读完成，未写任何文件/队列\n[DOCTOR]\ngw_fails : 3 (runtime=0 test=3, last=recovered 2026-12-23 15:56:43)\nmem_items: 1\n结论     : OK\n[V17C_END]\nEND\n[V17C9_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:56:49Z",
+    "elapsed_ms": 59246,
+    "cmd_sha256": "10cc2ef3372ff9d5",
+    "cmd_len": 1873,
+    "cmd_head": "echo [V17C9_BEGIN]; echo [V17C_BEGIN]; cd $HOME; timeout 30 "
+  }
+}
