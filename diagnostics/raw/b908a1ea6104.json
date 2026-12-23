@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:43:12Z",
+  "schema_version": "2",
+  "cmd_id": "b908a1ea6104",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b908a1ea6104",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[GAIN] '15\\tINT\\t2\\tAudio Amp Playback Volume                0 0\\n16\\tINT\\t1\\tVoice Amp Playback Volume                10\\n17\\tINT\\t2\\tPGA Capture Volume                       5 5\\n21\\tENUM\\t1\\tAudio_PGA1_Setting                       +24dB\\n22\\tENUM\\t1\\tAudio_PGA2_Setting                       +24dB\\n28\\tINT\\t1\\tInt Spk Amp Playback Volume              10\\n30\\tENUM\\t1\\tInt Spk Amp Mo\n[MIX] '67\\tENUM\\t1\\tAIN Mux                                  INT ADC\\n73\\tENUM\\t1\\tLeft PGA Mux                             CH0\\n74\\tENUM\\t1\\tRight PGA Mux                            CH1\\n75\\tENUM\\t1\\tAIF T\n[HBB] '{\"ts\":1798008185,\"rms\":13482,\"peak\":32768,\"quiet\":7872,\"thr\":3300,\"floor\":1500,\"ring\":\"13482,13161,13369,13335,13186,13470,13138,13429\",\"state\":\"active\",\"paused\":false}'\n[ASR_MI9] '{\"ok\": true, \"text\": \"\", \"segs\": 2, \"ms\": 332, \"reason\": \"norec\", \"rms\": 18841, \"peak\": 32768, \"gain\": 1.0, \"bytes\": 32000, \"cut\": {\"head\": 0.0, \"voiced\": 1.0, \"cut0\": 0.0, \"cut1\": 1.0}, \"sec\": 1.0}'\n[GW] '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"tru\nGAIN_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:43:06Z",
+    "elapsed_ms": 1127,
+    "cmd_sha256": "bdd5bc2bb1254bc1",
+    "cmd_len": 1267,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcyx0aW1lCmRlZiBBKGMpOgo"
+  }
+}
