@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [G1B5_BEGIN]; echo [G1B_BEGIN]; export AGENT_HOME=$HOME/.agt_g1b SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [REDLINE]; timeout 15 python3 scripts/redline_check.py 2>&1 | tail -n 1; echo [ACCEPT]; timeout 15 python3 scripts/accept.py 2>&1 | head -n 3; echo [GRAY]; timeout 15 python3 scripts/gray_check.py 2>&1 | tail -n 1; echo [DRILL3]; timeout 15 python3 scripts/drill3.py 2>&1 | tail -n 1; echo [G1B_END]; echo END; echo [G1B5_END]; echo END"
+}
