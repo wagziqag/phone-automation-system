@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:51:51Z",
+  "schema_version": "2",
+  "cmd_id": "087fcadf6fd9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "087fcadf6fd9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V15R2_BEGIN]\nZIP 56574 ENTRIES 31\n[VERSION]\nv15.2\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=1c8471599e57ad29f981ac60db85abddf4c680fe20767c78767b366b1b551ef4 (force=0)\n[VERIFY] 包内 VERSION=v15.2 cfg_hash=1c8471599e57ad29f981ac60db85abddf4c680fe20767c78767b366b1b551ef4\n[END]\n[UNIT]\n\n合计 86 项：PASS 86 / FAIL 0\n[RECONCILE]\n== 跨端对账（只读 v15.2） ==\n设备侧: events=0 ok=0 duplicate=0 trace=0\n云端侧: receipts_ids=493 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['01031141307b', '013f69170dd3', '01d22723b4d2']\n结论: 只读完成，未写任何文件/队列\n[Y7_E2E]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_r2/lx04/e2e2.txt\", \"text\": \"e2e2.txt\"}\nwritten 8 bytes -> /data/data/com.termux/files/home/.agt_r2/lx04/e2e2.txt (verified)\n[trace:5776ce1b731d]\n[CLI]\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[RECALL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_r2/lx04\"}\ne2e2.txt\n[trace:02079b86c2f4]\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 2\n结论     : OK\n[V15R2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:51:46Z",
+    "elapsed_ms": 30770,
+    "cmd_sha256": "053e35363faba7a0",
+    "cmd_len": 1365,
+    "cmd_head": "echo [V15R2_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 \"http"
+  }
+}
