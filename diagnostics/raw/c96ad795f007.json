@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:05:54Z",
+  "schema_version": "2",
+  "cmd_id": "c96ad795f007",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c96ad795f007",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[GW_PROBE_BEGIN]\n[1_HEALTH]\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier1-freellmapi\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier2-router\", \"enabled\": false, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-kilo\", \"enabled\": false, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-llm7\", \"enabled\": true, \"data_class\": \"anonymous\", \"cooldown_until\": null, \"last_error\": \"\"}, {\"name\": \"tier3-pollinations\", \"enabled\": tr\n[2_MODELS]\nHTTP=200\n[3_PY_MODELS]\nPython 3.14.8\ntotal 1469024\ndrwx------.   2 u0_a264 u0_a264       4096 Dec 10 11:21 .\ndrwx------. 142 u0_a264 u0_a264     139264 Dec 23 12:05 ..\n-rw-------.   1 u0_a264 u0_a264  396705472 Dec  5 09:56 Qwen3-0.6B-Q4_K_M.gguf\n-rw-------.   1 u0_a264 u0_a264 1107409472 Dec 10 11:21 Qwen3-1.7B-Q4_K_M.gguf\n-rw-------.   1 u0_a264 u0_a264       5930 Dec  5 09:56 dl.log\nPY_OK\n[4_HOME]\n/dev/block/bootdevice/by-name/userdata 226G  151G   75G  67% /data/user/0\nHOME=/data/data/com.termux/files/home\n10264\n[GW_PROBE_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:05:51Z",
+    "elapsed_ms": 145,
+    "cmd_sha256": "4c41288dbc608eb0",
+    "cmd_len": 494,
+    "cmd_head": "echo [GW_PROBE_BEGIN]; echo [1_HEALTH]; timeout 8 curl -s -m"
+  }
+}
