@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:31:24Z",
+  "schema_version": "2",
+  "cmd_id": "fd964043546c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fd964043546c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V14B_BEGIN]\n[N6_N14]\nconsecutive= 3 escalated= True A_backoff= True B_backoff= False line= 这已经是连续几次额度不足了，我先停手，等额度恢复再试。\n[N21_SEMANTIC]\nhit= memory score= 0.72\n[N21_TIER]\nwrite_min= 0.85 read_min= 0.6 max_items= 200\n[N22_BOARD]\n== 四率看板 (窗口 3600s, 4 事件) ==\n记忆命中率: null (0/0)\n执行成功率: null\n幻觉拦截率: null\n网关失败率: null\n重复投递: 0 / 恢复: 0\n[MSGID]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v14/lx04\"}\n[MSGID2]\nDUPLICATE msg_id 已处理过，未重复执行\n[trace:039d7bb13dc7]\n[O2_ANSWER]\n[small_model|only-answer] NO_ACTION x\n[trace:1f929776a63e]\n[REDACT]\nREFUSE route=blocked status=refuse reason=sensitive -> trusted-only\ntoken_in_audit=0\n[CHAIN]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v14/lx04/v14.txt\", \"text\": \"请写入\"}\nwritten 9 bytes -> /data/data/com.termux/files/home/.agt_v14/lx04/v14.txt (verified)\n[trace:9b795f98741a]\n[RECALL]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v14/lx04\"}\nv14.txt\n[STATS]\n成功步骤 2 条（存于 /data/data/com.termux/files/home/.agt_v14/skills.json）：\n- [4 次] 2026-12-23 13:31:10 | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v14/lx04\"}\n- [1 次] 2026-12-23 13:31:15 | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v14/lx04/v14.txt\", \"text\": \"请写入\"}\n[DOCTOR]\ngw_alive : True\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 3 (runtime=0 test=3, last=http_402 2026-12-23 13:31:10)\nmem_items: 2\n结论     : OK\n[V14B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:31:20Z",
+    "elapsed_ms": 10111,
+    "cmd_sha256": "e844775ce112f385",
+    "cmd_len": 2210,
+    "cmd_head": "echo [V14B_BEGIN]; cd $HOME/termux-agent; export AGENT_HOME="
+  }
+}
