@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "cd $HOME/termux-agent; export AGENT_HOME=$HOME/.agt_real AGENT_GW=http://127.0.0.1:18901 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_run.py\"; mkdir -p $AGENT_HOME/lx04; echo [REAL_CHAIN]; echo [1_CHAT]; timeout 90 python3 agt \"今天天气怎么样\" 2>&1 | tail -3; echo [2_WRITE]; timeout 90 python3 agt -y \"新建 lx04/real.txt 文件\" 2>&1 | tail -4; echo [3_READ]; timeout 90 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | tail -4; echo [4_RECALL]; timeout 90 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | tail -4; echo [STATS]; timeout 20 python3 agt --stats 2>&1 | head -6; echo [LLAMA]; command -v llama-cli; command -v llama-server; ls $HOME/models/*.gguf | head -4; echo [END]; echo END"
+}
