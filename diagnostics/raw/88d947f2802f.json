@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:54:08Z",
+  "schema_version": "2",
+  "cmd_id": "88d947f2802f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "88d947f2802f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[D37Y2_BEGIN]\n[D37_BEGIN]\n[DIRECT_LABEL]\n{\"command\": \"list_dir\", \"args\": {\"path\": \"lx04\"}}\n[DIRECT_JSON]\n{\"command\": \"write_text\", \"args\": {\"path\": \"lx04\", \"text\": \"This is a test.\"}}\n[AGT_LABEL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_d37/lx04\"}\n\n[trace:65fd5feef083]\n[AGT_GATE_ON]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_d37/lx04\"}\n\n[trace:cac4a0617ccd]\n[ENV]\nSMALL_LLAMA_URL=http://127.0.0.1:18200\nAGENT_HOME=/data/data/com.termux/files/home/.agt_d37\nAGENT_SMALL=python3 /data/data/com.termux/files/home/termux-agent/tests/small_llama.py\nAGENT_GW=http://127.0.0.1:18901\nAGENT_GATEWAY_TEXT=x\n[D37_END]\nEND\n[D37Y2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:54:02Z",
+    "elapsed_ms": 4616,
+    "cmd_sha256": "52787e0faa1c72d5",
+    "cmd_len": 904,
+    "cmd_head": "echo [D37Y2_BEGIN]; echo [D37_BEGIN]; export AGENT_HOME=$HOM"
+  }
+}
