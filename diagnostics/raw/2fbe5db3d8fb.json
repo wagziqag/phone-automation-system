@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:48:41Z",
+  "schema_version": "2",
+  "cmd_id": "2fbe5db3d8fb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2fbe5db3d8fb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PROB7_BEGIN]\n[PROB_BEGIN]\n[FIELDS] ['completion_probabilities', 'content', 'generation_settings', 'has_new_line', 'id_slot', 'index', 'model', 'prompt', 'stop', 'stop_type', 'stopping_word', 'timings', 'tokens', 'tokens_cached', 'tokens_evaluated', 'tokens_predicted', 'truncated']\n[PROBS] [{'id': 3219, 'token': '��', 'bytes': [187, 191], 'logprob': -2.4464008808135986, 'top_logprobs': [{'id': 3219, 'token': '��', 'bytes': [187, 191], 'logprob': -2.4464008808135986}]}]\n[LOGPROBS] None\n[FIELDS] ['completion_probabilities', 'content', 'generation_settings', 'has_new_line', 'id_slot', 'index', 'model', 'prompt', 'stop', 'stop_type', 'stopping_word', 'timings', 'tokens', 'tokens_cached', 'tokens_evaluated', 'tokens_predicted', 'truncated']\n[PROBS] [{'id': 3219, 'token': '��', 'bytes': [187, 191], 'logprob': -2.4464008808135986, 'top_logprobs': [{'id': 3219, 'token': '��', 'bytes': [187, 191], 'logprob': -2.4464008808135986}]}]\n[LOGPROBS] None\n[HEALTH]\n{\"status\":\"ok\"}\n[PROB_END]\nEND\n[PROB7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:48:35Z",
+    "elapsed_ms": 474,
+    "cmd_sha256": "fbab13bf98482b11",
+    "cmd_len": 965,
+    "cmd_head": "echo [PROB7_BEGIN]; echo [PROB_BEGIN]; export AGENT_HOME=$HO"
+  }
+}
