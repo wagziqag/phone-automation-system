@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:55:19Z",
+  "schema_version": "2",
+  "cmd_id": "45dec3abdc76",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "45dec3abdc76",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[HALF] '/data/data/com.termux/files/home/sayd.py:11:  2. \\u53ef\\u6253\\u65ad\\uff1a/sdcard/LX04/say.stop \\u5b58\\u5728\\u5373\\u4e2d\\u65ad\\u5f53\\u524d\\u53e5\\uff08\\u501f\\u9274 LiveKit/Pipecat \\u7684 cancel \\u94fe\\uff09\\n/data/data/com.termux/files/home/sayd.py:16:\\u64ad\\u653e\\u8def\\u5f84\\uff08\\u771f\\u673a\\u7ed3\\u8bba\\uff09\\uff1atinyplay \\u5728\\u672c\\u673a AudioTrack \\u4e0a\\u5361\\u6b7b/\\u65e0\\u58f0\\uff0c\\u5df2\\u5f03\\u7528\\uff1b\\n/\n[VADGATE] '290:VAD_ON = os.environ.get(\"KWS_VAD\", \"1\") != \"0\"\\n291:VAD_RATIO = float(os.environ.get(\"KWS_VAD_RATIO\", \"1.6\"))\\n292:VAD_FLOOR = float(os.environ.get(\"KWS_VAD_FLOOR\", \"90\"))\\n293:VAD_CEIL = float(os.environ.get(\"KWS_VAD_CEIL\", \"8000\"))\\n317:    t = b * VAD_RATIO\\n318:    if t < VAD_FLOOR:\\n319:        t = VAD_FLOOR'\n[FG] 'isForeground=true foregroundId=19998 foregroundNoti=Notification(channel=zt_ai_debug pri=0 contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 color=0x00000000 vis=PRIVATE)\\n  * ServiceRecord{dce7638 u0 com.lx04.capsule/.VoiceService}\\n    isForeground=true foregroundId=4202 foregroundNoti=Notification(ch\n[USER0] 'Starting service: Intent { cmp=com.lx04.capsule/.VoiceService }'\n[KILL] ''\n[PORT] 'sh: curl: not found'\n[HB] '{\"ts\":1798008913,\"rms\":20706,\"peak\":29283,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"20706,20706,20706,20706,20706,20706,20706,20706\",\"state\":\"active\",\"paused\":false}'\n[MIX] '17\\tINT\\t2\\tPGA Capture Volume                       5 5\\n73\\tENUM\\t1\\tLeft PGA Mux                             CH0\\n74\\tENUM\\t1\\tRight PGA Mux                            CH1\\n75\\tENUM\\t1\\tAIF TX Mux                    \n[ASR] '{\"ok\": true, \"text\": \"\\u6211\\u7684\\u77e5\\u9053\", \"segs\": 2, \"ms\": 453, \"reason\": \"ok\", \"rms\": 29283, \"peak\": 29283, \"gain\": 1.0, \"bytes\": 32000, \"cut\": {\"head\": 0.0, \"voiced\": 1.0, \"cut0\": 0.0, \"cut1\": 1.0}, \"sec\": 1.0}\n[KWLOG] '2026-12-23 10:49:10 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305'\nREF1_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:55:15Z",
+    "elapsed_ms": 3702,
+    "cmd_sha256": "25f7efd73294a7d2",
+    "cmd_len": 2413,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcwpkZWYgQShjKToKIHRyeTo"
+  }
+}
