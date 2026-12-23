@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:01:01Z",
+  "schema_version": "2",
+  "cmd_id": "7f614fa8fbad",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7f614fa8fbad",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]PATCH \"BAK wake_daemon.py.bak_R0D_1798005611\\nCALL 'code, body = fetch(url, timeout)'\\nPATCHED 'code, body = fetch(url, timeout)'\"\n[2]OLDPID ['17029', '17031', '17032', '9069']\n[3]NEWPID '17715\\n17717\\n17718'\n[4]BOOT '2026-12-23 13:52:41 [degraded +88s] say-down, hud-only\\n2026-12-23 13:52:44 [hud-face +91s] idle(stop)\\n2026-12-23 13:52:44 [idle +91s] end'\n[5]AFTER \"2026-12-23 14:00:43 [ack-ding +0s] chime\\n2026-12-23 14:00:51 [vad +7s] no-speech 5.1s\\n2026-12-23 14:00:53 [win +10s] segs=16 head=0.00 span=7.48s\\n2026-12-23 14:00:54 [asr-listen +11s] segs=16 ms=641 reason=silent rms=0 peak=0 gain=1.0 voiced=6.0 cut=0.0..0.0 sec=0.0\\n2026-12-23 14:00:54 [sync +11s] reason=silent ms=11041 txt=''\\n2026-12-23 14:00:54 [hud-face +11s] think(thr)\\n2026-12-23 14:00:54 [async +11s] handoff gen=4 reason=silent\\n2026-12-23 14:00:55 [asr-listen +11s] segs=16 ms=554 reason=silent rms=0 pe\n[6]SDEAD '5'\n[7]HB '{\"ts\":1798005656,\"rms\":4,\"peak\":24,\"quiet\":3489,\"thr\":200,\"floor\":60,\"ring\":\"4,5,5,5,6,4,5,5\",\"state\":\"gated\",\"paused\":false}'\nR0D_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:00:56Z",
+    "elapsed_ms": 45490,
+    "cmd_sha256": "d66071feb7c6ee18",
+    "cmd_len": 2730,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxiYXNlNjQsdGltZQpkZWYgQSh"
+  }
+}
