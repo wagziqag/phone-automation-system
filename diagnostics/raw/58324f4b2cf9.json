@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:37:18Z",
+  "schema_version": "2",
+  "cmd_id": "58324f4b2cf9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "58324f4b2cf9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[SD] 'total 20\\n-rwxr-xr-x 1 root root  501 2026-12-22 16:20 99-lx-sayd.sh.off\\n-rwxr-xr-x 1 root root 1048 2026-12-22 19:32 99-lxmicguard.sh.off\\n-rwxr-xr-x 1 root root  624 2026-12-23 13:44 99-lxvoice.sh\\n-rwxr-xr-x 1 root root 1408 2026-12-10 13:49 99-lxvoice.sh.bak.20261210\\n-rwxr-xr-x 1 root root 1990 2026-12-10 14:30 99-lxvoice.sh.bak.v7.1796884249'\n[RECOVER] '3:# \\u2460 FaceActivity \\u524d\\u53f0 \\u2461 VoiceService \\u5f55\\u97f3 \\u2462 lxwatch \\u7edf\\u4e00\\u5b88\\u62a4\\uff08agent/sayd/daemon/wake_asr\\uff09\\n19:  am start -n com.lx04.capsule/.FaceActivity >/dev/null 2>&1\\n25:if dumpsys activity services com.lx04.capsule 2>/dev/null | grep -q \"VoiceService\"; then\\n26:  log \"VoiceService already registered\"\\n28:  am \n[WATCH] '4:#                   \\u6539\\u4e3a\\u53cc\\u5224\\u636e\\uff1ahb \\u5fc3\\u8df3\\u505c\\u6446 >120s\\uff0c\\u6216 state=active \\u5374 120s \\u65e0\\u65b0\\u5206\\u6bb5\\u3002\\n11:HB=$DIR/hb.json\\n23:restart() {\\n24:  echo \"[watch] $(date) restart $PKG ($1)\" >> $LOG\\n25:  # R3: no force-stop (kills VoiceService)\\n26:  am startservice -n $PKG/.\n[MIX] '73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux                               Digit\n[SAYDPIDS] '2116\\n2119\\n2120\\n23366\\n24574'\n[KWSDPID] '1275\\n2714\\n2716\\n2717'\n[HB] '{\"ts\":1798007829,\"rms\":7,\"peak\":44,\"quiet\":7748,\"thr\":200,\"floor\":60,\"ring\":\"7,8,9,6,8,7,8,9\",\"state\":\"gated\",\"paused\":false}'\n[SVC] '* ServiceRecord{aa71bcc u0 com.lx04.capsule/.VoiceService}\\n    intent={cmp=com.lx04.capsule/.VoiceService}'\n[BOOT] 'total 16\\n-rwx------ 1 u0_a44 u0_a44 133 2026-12-01 15:54 00-rootboot.sh\\n-rwxr-xr-x 1 u0_a44 u0_a44 565 2026-12-20 13:26 70-lx-mqtt.sh\\n-rwxr-xr-x 1 root   root   565 2026-12-20 13:26 70-lx-mqtt.sh.bak_broker_20261220\\n-rwx------ 1 root   root   181 2026-12-23 14:35 90-lx-voice-unified.sh'\n[DOUT] '2026-12-23 14:20:43 [hud-face +11s] idle(stop)\\n2026-12-23 14:20:43 [idle +11s] end'\nG1_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:37:10Z",
+    "elapsed_ms": 19451,
+    "cmd_sha256": "d52031ac05b9baf5",
+    "cmd_len": 2139,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUwpkZWYgQShjKToKIHRyeToKICB"
+  }
+}
