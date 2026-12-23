@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "8580b9f735e2",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[G1Z2_BEGIN]\n[G1_BEGIN]\n[ZIP] 110987\n[VERIFY] 包内 VERSION=v20.0 cfg_hash=ffeff1dfd944a0654e1215d00624d496eebac60eb84532f9d7e3fc24282bd312\n[END]\n[UNIT]\n\n合计 167 项：PASS 167 / FAIL 0\n[STATIC]\n  File \"<string>\", line 1, in <module>\n    import sys,subprocess,json;sys.path.insert(0,\"lib\");import redline_check as R;print(\"[REDLINE] ok\");subprocess.run([\"python3\",\"scripts/accept.py\"],capture_output=True);subprocess.run([\"python3\",\"scripts/gray_check.py\"]);subprocess.run([\"python3\",\"scripts/drill3.py\"])\n                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'redline_check'\n[MANIFEST]\n{\"version\": \"v20.0\", \"declared\": 62, \"verified\": 62, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[G1_END]\nEND\n[G1Z2_END]\nEND\n",
+  "output_b64": "W0cxWjJfQkVHSU5dCltHMV9CRUdJTl0KW1pJUF0gMTEwOTg3CltWRVJJRlldIOWMheWGhSBWRVJTSU9OPXYyMC4wIGNmZ19oYXNoPWZmZWZmMWRmZDk0NGEwNjU0ZTEyMTVkMDA2MjRkNDk2ZWViYWM2MGViODQ1MzJmOWQ3ZTNmYzI0MjgyYmQzMTIKW0VORF0KW1VOSVRdCgrlkIjorqEgMTY3IOmhue+8mlBBU1MgMTY3IC8gRkFJTCAwCltTVEFUSUNdCiAgRmlsZSAiPHN0cmluZz4iLCBsaW5lIDEsIGluIDxtb2R1bGU+CiAgICBpbXBvcnQgc3lzLHN1YnByb2Nlc3MsanNvbjtzeXMucGF0aC5pbnNlcnQoMCwibGliIik7aW1wb3J0IHJlZGxpbmVfY2hlY2sgYXMgUjtwcmludCgiW1JFRExJTkVdIG9rIik7c3VicHJvY2Vzcy5ydW4oWyJweXRob24zIiwic2NyaXB0cy9hY2NlcHQucHkiXSxjYXB0dXJlX291dHB1dD1UcnVlKTtzdWJwcm9jZXNzLnJ1bihbInB5dGhvbjMiLCJzY3JpcHRzL2dyYXlfY2hlY2sucHkiXSk7c3VicHJvY2Vzcy5ydW4oWyJweXRob24zIiwic2NyaXB0cy9kcmlsbDMucHkiXSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBeXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eCk1vZHVsZU5vdEZvdW5kRXJyb3I6IE5vIG1vZHVsZSBuYW1lZCAncmVkbGluZV9jaGVjaycKW01BTklGRVNUXQp7InZlcnNpb24iOiAidjIwLjAiLCAiZGVjbGFyZWQiOiA2MiwgInZlcmlmaWVkIjogNjIsICJiYWQiOiBbXSwgImJhZF9uIjogMCwgInJlc3VsdCI6ICJPSyJ9CltHMV9FTkRdCkVORApbRzFaMl9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-23T09:00:50Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
