@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:46:03Z",
+  "schema_version": "2",
+  "cmd_id": "639a64c58112",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "639a64c58112",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]SAYD_PIDS ['4288', '9251', '9253', '9254']\n[2]SOCKRAW ''\n[3]KEEP 4288 TERMED ['9251', '9253', '9254']\n[4]AFTER '10360\\n10362\\n10363\\n4288'\n[SAY] '372:        return _say(text, tag)\\n378:def _say(text, tag=\"say\"):\\n447:        log(\"asr-stream\", \"timeout %.1fs\" % (time.time() - t0))\\n479:    return http(AGENT + \"?q=\" + urllib.parse.quote(q) + \"&fmt=text\", ASK_TIMEOUT)\\n553:    ok = say(reply, \"fb-say\")\\n567:            subprocess.run([\"tinymix\", k, v], capture_output=True, timeout=4)\\n572:            subprocess.run([\"tinymix\", k, \"0\"], capture_output=True, time\n[BUSY] '109:DEDUP = float(os.environ.get(\"LX_DEDUP\", \"6\"))\\n110:BUSY = [False]\\n142:    spoke = 0.0\\n151:            spoke += dt\\n154:            if quiet >= tail and spoke >= 0.8:\\n155:                log(\"vad\", \"speech-end +%.2fs spoke=%.2fs\" % (now - t0, spoke))\\n157:    log(\"vad\", \"speech-cap +%.2fs spoke=%.2fs\" % (time.time() - t0, spoke))\\n403:def _win():\\n645:        _sg, _hd = _win()\\n767:            BUSY[0] = True\\\n[ASR] '450:    def _run():\\n471:    log(\"asr-listen\", \"segs=%s ms=%s reason=%s rms=%s peak=%s gain=%s voiced=%s cut=%s..%s sec=%s\" % (\\n482:def _record(rec):\\n496:def _accept(txt):\\n505:def _soft_noise(txt):\\n518:def _followup(gen, reason):\\n577:def _self_check(gen):\\n608:def _wait_playback(cap=2.2):  # ACK_HOLD_FIX\\n741:def _take_latest(q=None):\\n745:    while True:\\n753:def _worker():\\n754:    while True:\\n777:def _singl\n[6]SAYSTAT '{\"api\": 0, \"hit\": 0, \"miss\": 0, \"synth_ms\": 0, \"play_ms\": 0, \"interrupt\": 0}'\n[7]DOUT '2026-12-23 13:32:37 [boot +0s] another instance alive, exit\\n2026-12-23 13:42:33 [boot +0s] daemon up pid=8094 asr=True say=True agent=True stream=0\\n2026-12-23 13:45:02 [boot +0s] daemon up pid=9069\n[8]PIDF '9069'\nR0A_END\nEND\n",
+    "stderr": "/data/data/com.termux/files/home/_r0a.py:26: SyntaxWarning: \"\\(\" is an invalid escape sequence. Such sequences will not work in the future. Did you mean \"\\\\(\"? A raw string is also an option.\n  for tag,pat in [(\"SAY\",\"say\\(|sayd|18912|urlopen|timeout\"),(\"BUSY\",\"BUSY|LX_DEDUP|busy|dedup|_win|spoke\"),(\"ASR\",\"asr-listen|def _|class |while True\")]:\n",
+    "timestamp": "2026-12-23T05:45:59Z",
+    "elapsed_ms": 29668,
+    "cmd_sha256": "b9141ff6ff33703d",
+    "cmd_len": 2646,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx1cmxsaWIucmVxdWVzdCBhcyB"
+  }
+}
