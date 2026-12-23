@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:00:54Z",
+  "schema_version": "2",
+  "cmd_id": "8580b9f735e2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8580b9f735e2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[G1Z2_BEGIN]\n[G1_BEGIN]\n[ZIP] 110987\n[VERIFY] 包内 VERSION=v20.0 cfg_hash=ffeff1dfd944a0654e1215d00624d496eebac60eb84532f9d7e3fc24282bd312\n[END]\n[UNIT]\n\n合计 167 项：PASS 167 / FAIL 0\n[STATIC]\n  File \"<string>\", line 1, in <module>\n    import sys,subprocess,json;sys.path.insert(0,\"lib\");import redline_check as R;print(\"[REDLINE] ok\");subprocess.run([\"python3\",\"scripts/accept.py\"],capture_output=True);subprocess.run([\"python3\",\"scripts/gray_check.py\"]);subprocess.run([\"python3\",\"scripts/drill3.py\"])\n                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'redline_check'\n[MANIFEST]\n{\"version\": \"v20.0\", \"declared\": 62, \"verified\": 62, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[G1_END]\nEND\n[G1Z2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T09:00:50Z",
+    "elapsed_ms": 5744,
+    "cmd_sha256": "894dc960f368c4ab",
+    "cmd_len": 1255,
+    "cmd_head": "echo [G1Z2_BEGIN]; echo [G1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
