@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo DEV; timeout 6 adb devices 2>/dev/null; echo BOOT; timeout 6 getprop sys.boot_completed 2>/dev/null; echo PKG; timeout 8 pm list packages 2>/dev/null|grep -iE \"capsule|termux\"|head -6; echo LX04; timeout 6 ls -l /sdcard/LX04/ 2>/dev/null|head -10; echo PCM; timeout 6 ls -t /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null|head -2; echo ID; timeout 6 id 2>/dev/null; echo SYS_END",
+  "cmd": "echo DEV; timeout 6 adb devices 2>/dev/null; echo BOOT; timeout 6 getprop sys.boot_completed 2>/dev/null; echo PKG; timeout 8 pm list packages 2>/dev/null|grep -iE \"capsule|termux\"|head -6; echo LX04; timeout 6 ls -l /sdcard/LX04/ 2>/dev/null|head -10; echo PCM; timeout 6 ls -t /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null|head -2; echo ID; timeout 6 id 2>/dev/null; echo SYS_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T07:26:43Z",
+  "request_id": "8aba75ab-ecdb-43f3-9d86-fb8a3f9632fe"
+}
