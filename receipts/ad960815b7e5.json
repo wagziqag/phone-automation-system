@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "ad960815b7e5",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "STAT 99-lx-sayd.sh -1\nSTAT 99-lxmicguard.sh -1\nSTAT 99-lxvoice.sh -1\nSTAT watch.sh -1\nR3_END\n",
+  "output_b64": "U1RBVCA5OS1seC1zYXlkLnNoIC0xClNUQVQgOTktbHhtaWNndWFyZC5zaCAtMQpTVEFUIDk5LWx4dm9pY2Uuc2ggLTEKU1RBVCB3YXRjaC5zaCAtMQpSM19FTkQK",
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 11, in <module>\nPermissionError: [Errno 13] Permission denied: '/data/adb/modules/lx04-voice/watch.sh'\n",
+  "received_at": "2026-12-23T06:34:11Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
