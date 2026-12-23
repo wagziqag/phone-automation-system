@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e83377631e0c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[F3R6_BEGIN]\n[F3_BEGIN]\n[LONGRUN]\nLONGRUN_STARTED minutes=0.25 prefix=/data/data/com.termux/files/home/.agt_f3/lr pid_log=/data/data/com.termux/files/home/.agt_f3/longrun.log\nLONGRUN_JOIN rows=5 parts=1 temp=(28.1, 32.4) mem=(0, 0) audit=(0, 0)\n[CHAIN]\n[AUDIT] False 0 0\n[WRITE_RECALL]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_f3/lx04/f.txt\", \"text\": \"请执行 write_text 写入 lx04/f.txt 文件\"}\nwritten 45 bytes -> /data/data/com.termux/files/home/.agt_f3/lx04/f.txt (verified)\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_f3/lx04/f.txt\", \"text\": \"请执行 write_text 写入 lx04/f.txt 文件\"}\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[F3_END]\nEND\n[F3R6_END]\nEND\n",
+  "output_b64": "W0YzUjZfQkVHSU5dCltGM19CRUdJTl0KW0xPTkdSVU5dCkxPTkdSVU5fU1RBUlRFRCBtaW51dGVzPTAuMjUgcHJlZml4PS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfZjMvbHIgcGlkX2xvZz0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X2YzL2xvbmdydW4ubG9nCkxPTkdSVU5fSk9JTiByb3dzPTUgcGFydHM9MSB0ZW1wPSgyOC4xLCAzMi40KSBtZW09KDAsIDApIGF1ZGl0PSgwLCAwKQpbQ0hBSU5dCltBVURJVF0gRmFsc2UgMCAwCltXUklURV9SRUNBTExdCltzbWFsbF9tb2RlbF0gd3JpdGVfdGV4dCB7InBhdGgiOiAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLmFndF9mMy9seDA0L2YudHh0IiwgInRleHQiOiAi6K+35omn6KGMIHdyaXRlX3RleHQg5YaZ5YWlIGx4MDQvZi50eHQg5paH5Lu2In0Kd3JpdHRlbiA0NSBieXRlcyAtPiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X2YzL2x4MDQvZi50eHQgKHZlcmlmaWVkKQpNRU1PUlkgaGl0IChzY29yZT0xLjApCndyaXRlX3RleHQgeyJwYXRoIjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfZjMvbHgwNC9mLnR4dCIsICJ0ZXh0IjogIuivt+aJp+ihjCB3cml0ZV90ZXh0IOWGmeWFpSBseDA0L2YudHh0IOaWh+S7tiJ9CltET0NUT1JdCmNoYXQgICAgIDogSFRUUCAyMDAgLyDmraPluLgKZ3dfZmFpbHMgOiAwIChydW50aW1lPTAgdGVzdD0wLCBsYXN0PU5vbmUgTm9uZSkKbWVtX2l0ZW1zOiAxCnByb3RvY29sIDoganNvbiAvIGR5bj0xIC8gcHJvYl9nYXRlPUZhbHNlCmdyYXkgICAgIDogcmVhZHk9RmFsc2UgKDAvNTAsIGFncmVlPU5vbmUpCue7k+iuuiAgICAgOiBPSwpbRjNfRU5EXQpFTkQKW0YzUjZfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-23T08:58:14Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
