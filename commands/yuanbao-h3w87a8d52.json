@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [H3W8_BEGIN]; echo [H3_BEGIN]; export AGENT_HOME=$HOME/.agt_h3 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_GATEWAY_TEXT=x AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [MX1]; timeout 70 python3 tests/mx1_ab.py 2>&1 | tail -n 6; echo [PANEL]; timeout 20 python3 -c 'import sys;sys.path.insert(0,\"tests\");import panel;d=panel.run_full();n=panel.run_negative();print(\"[FULL]\",d[\"total\"],d[\"accuracy\"],\"[NEG]\",n[\"total\"],n[\"accuracy\"])' </dev/null; echo [SCAN]; timeout 45 python3 scripts/scan_threshold.py 2>&1 | tail -n 1; echo [H3_END]; echo END; echo [H3W8_END]; echo END"
+}
