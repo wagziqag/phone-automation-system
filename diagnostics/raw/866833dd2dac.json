@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:41:41Z",
+  "schema_version": "2",
+  "cmd_id": "866833dd2dac",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "866833dd2dac",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V8_BEGIN]\nZIP 86095 ENTRIES 36\n[AUTOSTART]\n[STATUS] 只读体检（必回读）\n[STATUS] 2026-12-23 12:41:25\n  [UP]   dsh-direct-keep (dsh_direct_keep.sh)\n  [UP]   omni-gateway (18901:/health)\n  [UP]   omni-gw-keep (omni_gw_keep_v3.sh)\n  [UP]   mqtt-broker (mosquitto -c)\n  [UP]   deskbus (devbus.py)\n  [UP]   kws-19050 (19050:/health)\n  [UP]   mic-upstream-bridge (mic_upstream_bridge.py)\n  [UP]   lx04-asrd (18914:/health)\n  [UP]   worldgen (worldgen.py)\n  [UP]   llama-small (18200:/health)\n[NOTES]\n  CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\n  AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\n  MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\n  AUDIT   keywords.txt 已人审统一: 豆包豆包(主) / 小豆包(兜底); 小爱系近音词全部退役\n  FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\n[ROLLBACK] 如需撤销： cp -p /data/data/com.termux/files/home/start-gateways.sh.bak_llama_1798000885 /data/data/com.termux/files/home/start-gateways.sh\n[END]\n[UNIT]\n[PASS] M14 能力探测只读一次 /health\n\n合计 31 项：PASS 31 / FAIL 0\n[CLI]\n    print(\"落盘:\", sorted(os.listdir(HOME + \"/lx04\")))\n                          ~~~~~~~~~~^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/agt_cli/lx04'\n[FAIL402]\n{'route': 'gw_fail', 'status': 'refuse', 'reason': 'http_402: http 402', 'reason_code': 'http_402', 'fallback_line': '上游免费额度暂时用完了，我稍后再试，这次先不动手。', 'fail_total': 6}\n[FAIL_REAL]\nREFUSE route=gw_policy status=refuse reason=gateway unreachable / no allow rule (403)\n[REPLAY]\nnative.txt\nr.txt\n[RECALL]\nnative.txt\nr.txt\n[DOCTOR]\nsandbox  : /data/data/com.termux/files/home/.agt_v8 (所有读写仅限此处)\ngateway  : http://127.0.0.1:18901\nsmall    : 已配置: python3 /data/data/com.termux/files/home/termux-agent/tests/small_llama.py\ngw_alive : True\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 6 (last=http_402 2026-12-23 12:41:29)\nmem_items: 1\n结论     : OK\n[V8_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:41:34Z",
+    "elapsed_ms": 9700,
+    "cmd_sha256": "d1c81109e121b933",
+    "cmd_len": 1414,
+    "cmd_head": "echo [V8_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https:/"
+  }
+}
