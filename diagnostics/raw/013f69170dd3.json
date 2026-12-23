@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:20:25Z",
+  "schema_version": "2",
+  "cmd_id": "013f69170dd3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "013f69170dd3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]KW1 'd \\xf2u b \\u0101o d \\xf2u b \\u0101o @\\u8c46\\u5305\\u8c46\\u5305\\nx i\\u01ceo d \\xf2u b \\u0101o @\\u5c0f\\u8c46\\u5305'\n[2]KWDIR 'total 72\\n-rw-rw-rw- 1 u0_a44 u0_a44    68 2026-12-22 07:06 kw1.txt\\n-rw-r--r-- 1 u0_a44 u0_a44    36 2026-12-08 11:30 kw1.txt.bak1\\n-rw-r--r-- 1 root   root      36 2026-12-22 07:02 kw1.txt.bak_xiaoai\\n-rw-rw-rw- 1 u0_a44 u0_a44    74 2026-12-01 18\n[3]KWSRC '36:        (\"tokens\", C.c_char_p), (\"num_threads\", C.c_int32), (\"provider\", C.c_char_p),\\n38:        (\"bpe_vocab\", C.c_char_p), (\"tokens_buf\", C.c_char_p), (\"tokens_buf_size\", C.c_int32),\\n47:        (\"keywords_score\", C.c_float), (\"keywords_thresho\n[4]ONWAKE '#!/system/bin/sh\\n# LX04 \\u5524\\u9192\\u89e6\\u53d1 v15c  2026-12-22\\n# \\u4fee\\u590d\\uff1a\\u539f v15b \\u6587\\u4ef6\\u88ab\\u5199\\u6210\\u5355\\u884c\\uff08\\\\n \\u5b57\\u9762\\u91cf\\uff09\\uff0c\\u6574\\u811a\\u672c\\u88ab shell \\u5f53\\u6ce8\\u91ca\\uff0c\\u5524\\u9192\n[5]KWLOG '-rw-rw---- 1 root sdcard_rw 2409 2026-12-23 10:49 /sdcard/LX04/kwsd.log\\n2026-12-23 10:22:54 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 10:44:35 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:46:28 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:48:\n[6]HITS '59'\n[7]DAEMON '-rw-rw---- 1 root sdcard_rw 44451 2026-12-23 12:15 /sdcard/LX04/daemon.out\\n-rw-rw---- 1 root sdcard_rw  7140 2026-12-23 11:37 /sdcard/LX04/turn.jsonl\\nTerminated \\n2026-12-23 11:46:14 [boot +0s] daemon up pid=16697 asr=True say=True agent=True stre\n[8]WAKELOG '2026-12-23 11:38:00 [idle +14s] end\\n2026-12-23 11:46:14 [boot +0s] daemon up pid=16697 asr=True say=True agent=True stream=0\\n2026-12-23 12:15:43 [boot +0s] daemon up pid=2411 asr=True say=False agent=False stream=0\\n2026-12-23 12:15:43 [boot +0s] \n[9]KWS50 '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 17649, \"hits\": 2, \"last_rms\": 624.3, \"vad_rms\": 600}' '/data/data/com.termux/files/home/kws_server.py\\n'\n[10]XIAOI 'package:com.xiaomi.mesh.gateway\\npackage:com.xiaomi.mico.gallery\\npackage:com.xiaomi.micolauncher\\npackage:com.xiaomi.blank\\npackage:com.sogou.speech.offlineservice\\npackage:com.xiaomi.mico.mqtt.service.application\\npackage:com.xiaomi.smarthome'\n[11]XSVC '* ServiceRecord{2bf76a9 u0 com.lx04.capsule/.VoiceService}\\n    intent={cmp=com.lx04.capsule/.VoiceService}\\n    isForeground=true foregroundId=4202 foregroundNoti=Notification(channel=lx04_voice pri=0 contentView=null vibrate=null sound=null defaul\n[12]LISTEN '{\"ok\": true, \"text\": \"\\u6ca1\\u6709\", \"segs\": 2, \"ms\": 465, \"reason\": \"ok\", \"rms\": 38, \"peak\": 128, \"gain\": 12.0, \"bytes\": 27520, \"cut\": {\"head\": 0.0, \"voiced\": 0.86, \"cut0\": 0.14, \"cut1\": 1.' '{\"ts\":1797999618,\"rms\":27,\"peak\":136,\"quiet\":348,\"thr\":200,\"floor\":60,\"ring\":\"27,27,27,27,27,27,27,27\",\"state\":\"gated\",\"paused\":false}'\n[13]DEV '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}' '{\"rms\":0,\"ts\":0,\"age\":1797999619237}'\nP6_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:20:19Z",
+    "elapsed_ms": 4512,
+    "cmd_sha256": "cb8515acdb0a087d",
+    "cmd_len": 2802,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxvcyx1cmxsaWIucmVxdWVzdCB"
+  }
+}
