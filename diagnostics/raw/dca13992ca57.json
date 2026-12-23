@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:38:44Z",
+  "schema_version": "2",
+  "cmd_id": "dca13992ca57",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dca13992ca57",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V162F8_BEGIN]\n[V162_BEGIN]\n[ZIP] 67918 entries 31\n[DEPLOY] 已解压并写入 cfg_hash=e147646d6b68e30dacb4eb70f2101a383b33c1344bf751b07e694612750fea13 (force=0)\n[VERIFY] 包内 VERSION=v16.2 cfg_hash=e147646d6b68e30dacb4eb70f2101a383b33c1344bf751b07e694612750fea13\n[END]\n[UNIT_POLLUTED]\n\n合计 104 项：PASS 104 / FAIL 0\n[CLI_POLLUTED]\nOK   记忆二次命中(断网关) :: (0, '[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v162mem/lx04\"} |  | [trace:c122517edca8]') -> (0, 'MEMORY hit (score=1.0) | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v162mem/lx04\"} |  | [trace:e39997664cd1]')\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[PANEL]\n决策一致: 20/20 · 100.00%\n口径: 复用开发面板、非盲测；只测标签→命令→参数一致性，不是端到端成功率\n[MX1_AB]\n[MX1_AB] HOME=/data/data/com.termux/files/home/.agt_v162\n[ACTION_JSON]  {\"proto\": \"json\", \"n\": 10, \"avg_s\": 1.488, \"p50_s\": 1.521, \"max_s\": 1.964, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0}\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.512, \"p50_s\": 0.492, \"max_s\": 0.655, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 1.495, \"p50_s\": 1.44, \"max_s\": 1.949, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 0.458, \"p50_s\": 0.454, \"max_s\": 0.49, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[E2E]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v162/lx04/final.txt\", \"text\": \"final.txt\"}\nwritten 9 bytes -> /data/data/com.termux/files/home/.agt_v162/lx04/final.txt (verified)\n[trace:04405dd3e0c2]\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_v162/lx04/final.txt\", \"text\": \"final.txt\"}\nwritten 9 bytes -> /data/data/com.termux/files/home/.agt_v162/lx04/final.txt (verified)\n[RECONCILE]\n设备侧: events=120 ok=21 duplicate=0 trace=32\n云端侧: receipts_ids=518 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['007b3a4086bd', '01031141307b', '013f69170dd3']\n结论: 只读完成，未写任何文件/队列\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\n结论     : OK\n[V162_END]\nEND\n[V162F8_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:38:38Z",
+    "elapsed_ms": 57703,
+    "cmd_sha256": "4beebd60cb91ef34",
+    "cmd_len": 1594,
+    "cmd_head": "echo [V162F8_BEGIN]; echo [V162_BEGIN]; cd $HOME; timeout 30"
+  }
+}
