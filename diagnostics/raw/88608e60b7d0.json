@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:31:33Z",
+  "schema_version": "2",
+  "cmd_id": "88608e60b7d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "88608e60b7d0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "END\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/home/_r1d.py\", line 8, in <module>\n    b1=open('/data/workspace/_r1c_b1.txt').read().strip()\n       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/workspace/_r1c_b1.txt'\n",
+    "timestamp": "2026-12-23T06:31:29Z",
+    "elapsed_ms": 201,
+    "cmd_sha256": "cf17449ea3c29673",
+    "cmd_len": 918,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxiYXNlNjQKZGVmIEFYKGMpOgo"
+  }
+}
