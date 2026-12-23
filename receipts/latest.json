@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "4674f497c412",
+  "id": "86128126ccc6",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[VFIN77_BEGIN]\n[FIN_BEGIN]\nZIP 57616 ENTRIES 31\n[VERSION]\nv15.4\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=20e191a23204a32b3504d27c2b46e24ee2d5b9f2b5fb227163218dc7b2ea1ee7 (force=0)\n[VERIFY] 包内 VERSION=v15.4 cfg_hash=20e191a23204a32b3504d27c2b46e24ee2d5b9f2b5fb227163218dc7b2ea1ee7\n[END]\n[UNIT]\n\n合计 91 项：PASS 91 / FAIL 0\n[E2E]\n[CLI]\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[RECALL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_fin/lx04\"}\n\n[trace:9e05b474958b]\n[RECONCILE]\n设备侧: events=3 ok=1 duplicate=0 trace=1\n云端侧: receipts_ids=502 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['01031141307b', '013f69170dd3', '01d22723b4d2']\n结论: 只读完成，未写任何文件/队列\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\n结论     : OK\n[FIN_END]\nEND\n[VFIN77_END]\nEND\n",
-  "output_b64": "W1ZGSU43N19CRUdJTl0KW0ZJTl9CRUdJTl0KWklQIDU3NjE2IEVOVFJJRVMgMzEKW1ZFUlNJT05dCnYxNS40CltERVBMT1ldCltERVBMT1ldIOW3suino+WOi+W5tuWGmeWFpSBjZmdfaGFzaD0yMGUxOTFhMjMyMDRhMzJiMzUwNGQyN2MyYjQ2ZTI0ZWUyZDViOWYyYjVmYjIyNzE2MzIxOGRjN2IyZWExZWU3IChmb3JjZT0wKQpbVkVSSUZZXSDljIXlhoUgVkVSU0lPTj12MTUuNCBjZmdfaGFzaD0yMGUxOTFhMjMyMDRhMzJiMzUwNGQyN2MyYjQ2ZTI0ZWUyZDViOWYyYjVmYjIyNzE2MzIxOGRjN2IyZWExZWU3CltFTkRdCltVTklUXQoK5ZCI6K6hIDkxIOmhue+8mlBBU1MgOTEgLyBGQUlMIDAKW0UyRV0KW0NMSV0K6K6w5b+G5bqTOiAxIOadoSBbJ2xpc3RfZGlyJ10KCuWksei0peeUqOS+i+aVsDogMApbUkVDQUxMXQpbc21hbGxfbW9kZWxdIGxpc3RfZGlyIHsicGF0aCI6ICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X2Zpbi9seDA0In0KClt0cmFjZTo5ZTA1YjQ3NDk1OGJdCltSRUNPTkNJTEVdCuiuvuWkh+S+pzogZXZlbnRzPTMgb2s9MSBkdXBsaWNhdGU9MCB0cmFjZT0xCuS6keerr+S+pzogcmVjZWlwdHNfaWRzPTUwMiBhcGlfY2FsbHM9MSB0b2tlbl91c2VkPUZhbHNlCuWPo+W+hDog6K6+5aSH5L6nIG1zZ19pZCDkuI7pk77ot6/kvqcgY21kX2lkIOS4jea3t+eUqO+8m+S6keerryBpZCDlj5YgcmVjZWlwdHMvPGlkPi5qc29uIOaWh+S7tuWQjQpjbWRfaWQg5qC35L6LOiBbJzAxMDMxMTQxMzA3YicsICcwMTNmNjkxNzBkZDMnLCAnMDFkMjI3MjNiNGQyJ10K57uT6K66OiDlj6ror7vlrozmiJDvvIzmnKrlhpnku7vkvZXmlofku7Yv6Zif5YiXCltET0NUT1JdCmNoYXQgICAgIDogSFRUUCAyMDAgLyDmraPluLgKZ3dfZmFpbHMgOiAwIChydW50aW1lPTAgdGVzdD0wLCBsYXN0PU5vbmUgTm9uZSkKbWVtX2l0ZW1zOiAxCue7k+iuuiAgICAgOiBPSwpbRklOX0VORF0KRU5ECltWRklONzdfRU5EXQpFTkQK",
+  "output": "MIX\nGPID\n7231\n7237\n7238\nGLOG\nHB\nLIGHT_END\n",
+  "output_b64": "TUlYCkdQSUQKNzIzMQo3MjM3CjcyMzgKR0xPRwpIQgpMSUdIVF9FTkQK",
   "stderr": "",
-  "received_at": "2026-12-23T07:12:27Z",
+  "received_at": "2026-12-23T07:13:02Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
