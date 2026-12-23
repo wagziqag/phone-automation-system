@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T11:37:49Z",
+  "schema_version": "2",
+  "cmd_id": "919f228b5d9c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "919f228b5d9c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[K1D4_BEGIN]\n[K1_BEGIN]\n[ZIP] 116644\n[VERIFY] 包内 VERSION=v21.0 cfg_hash=88c92453f5e48dce4be7fe44c81a0af99daaa24ffa4eb145459708ff3ae1d408\n[END]\n[UNIT]\n\n合计 177 项：PASS 177 / FAIL 0\n[PROMOTE]\n{\"action\": \"promote\", \"home\": \"/data/data/com.termux/files/home/.agt_k1\", \"shadow_seeded\": 52, \"shadow_ready\": true, \"before\": \"json\", \"after\": \"label\", \"promote_result\": true, \"backup\": true, \"other_home_default\": \"json(implicit)\", \"scope\": \"session-level only\"}\n[ROLLBACK]\n{\"action\": \"rollback\", \"default\": \"json\", \"backup_kept\": true}\n[MANIFEST]\n{\"version\": \"v21.0\", \"declared\": 65, \"verified\": 65, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[K1_END]\nEND\n[K1D4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T11:37:46Z",
+    "elapsed_ms": 6257,
+    "cmd_sha256": "83a46594ad0815c4",
+    "cmd_len": 1104,
+    "cmd_head": "echo [K1D4_BEGIN]; echo [K1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
