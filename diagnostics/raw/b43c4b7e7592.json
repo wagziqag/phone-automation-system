@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:24:46Z",
+  "schema_version": "2",
+  "cmd_id": "b43c4b7e7592",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b43c4b7e7592",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[D1T5_BEGIN]\n[D1_BEGIN]\n[VERIFY] 包内 VERSION=v18.2 cfg_hash=b769d73430fc51675d335f5ba7844d4580a96783c9269fd8d4d0512cc596a4a2\n[END]\n[UNIT]\n\n合计 145 项：PASS 145 / FAIL 0\n[CHAIN_EMPTY]\n[CHAIN] False 0 0\n[WRITE]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_d1/lx04/y.txt\", \"text\": \"请执行 write_text 写入 lx04/y.txt 文件\"}\nwritten 45 bytes -> /data/data/com.termux/files/home/.agt_d1/lx04/y.txt (verified)\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_d1/lx04/y.txt\", \"text\": \"请执行 write_text 写入 lx04/y.txt 文件\"}\n[CHAIN_AFTER]\n[CHAIN] True 2 6 dfb2afb130970dc4\n[HEALTH]\n网关 http://127.0.0.1:18901 alive=True tools=False fails=0/0(None)\n记忆 1 条 | 协议 json dyn=1 prob_gate=False\n灰度 ready=False(0/50) promoted=False | 校准桶 0\n四率 req=2 mem=50.0 ok=50.0 guard=0.0 gwf=0.0 | 档位 {\"T1\": 1, \"T0\": 1}\n红线 {\"sensitive_policy\": \"unchanged\", \"boot_magisk_4py\": \"untouched\", \"bind\": \"127.0.0.1 only\", \"unknown_replay\": false}\n[DOCTOR]\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[D1_END]\nEND\n[D1T5_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:24:42Z",
+    "elapsed_ms": 13421,
+    "cmd_sha256": "70aa95243269e67a",
+    "cmd_len": 1537,
+    "cmd_head": "echo [D1T5_BEGIN]; echo [D1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
