@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:12:31Z",
+  "schema_version": "2",
+  "cmd_id": "4674f497c412",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4674f497c412",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VFIN77_BEGIN]\n[FIN_BEGIN]\nZIP 57616 ENTRIES 31\n[VERSION]\nv15.4\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=20e191a23204a32b3504d27c2b46e24ee2d5b9f2b5fb227163218dc7b2ea1ee7 (force=0)\n[VERIFY] 包内 VERSION=v15.4 cfg_hash=20e191a23204a32b3504d27c2b46e24ee2d5b9f2b5fb227163218dc7b2ea1ee7\n[END]\n[UNIT]\n\n合计 91 项：PASS 91 / FAIL 0\n[E2E]\n[CLI]\n记忆库: 1 条 ['list_dir']\n\n失败用例数: 0\n[RECALL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_fin/lx04\"}\n\n[trace:9e05b474958b]\n[RECONCILE]\n设备侧: events=3 ok=1 duplicate=0 trace=1\n云端侧: receipts_ids=502 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['01031141307b', '013f69170dd3', '01d22723b4d2']\n结论: 只读完成，未写任何文件/队列\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\n结论     : OK\n[FIN_END]\nEND\n[VFIN77_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:12:27Z",
+    "elapsed_ms": 44307,
+    "cmd_sha256": "e3f145e6682f99e9",
+    "cmd_len": 1416,
+    "cmd_head": "echo [VFIN77_BEGIN]; echo [FIN_BEGIN]; cd $HOME; timeout 30 "
+  }
+}
