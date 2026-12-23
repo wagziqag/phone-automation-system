@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:34:14Z",
+  "schema_version": "2",
+  "cmd_id": "ad960815b7e5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ad960815b7e5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "STAT 99-lx-sayd.sh -1\nSTAT 99-lxmicguard.sh -1\nSTAT 99-lxvoice.sh -1\nSTAT watch.sh -1\nR3_END\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 11, in <module>\nPermissionError: [Errno 13] Permission denied: '/data/adb/modules/lx04-voice/watch.sh'\n",
+    "timestamp": "2026-12-23T06:34:11Z",
+    "elapsed_ms": 138,
+    "cmd_sha256": "5a44802908f81b1f",
+    "cmd_len": 3616,
+    "cmd_head": "echo CmltcG9ydCBvcyxzaHV0aWwsdGltZSxzdWJwcm9jZXNzClNEPSIvZGF"
+  }
+}
