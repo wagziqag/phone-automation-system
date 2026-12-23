@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:08:43Z",
+  "schema_version": "2",
+  "cmd_id": "8f821c5406c9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f821c5406c9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[H4N2_BEGIN]\n[H4_BEGIN]\n[LONGRUN]\nLONGRUN_STARTED minutes=0.2 prefix=/data/data/com.termux/files/home/.agt_h4/lr pid_log=/data/data/com.termux/files/home/.agt_h4/longrun.log\nLONGRUN_JOIN rows=4 parts=1 temp=(27.0, 28.1) mem=(0, 0) audit=(0, 0) up_stable=True up={'18200': 200, '18901': 200}\n[NOTE] 采样行只入分片文件，不写 audit.jsonl（避免污染运行时统计）\n[CHAIN]\n[RECONCILE]\n云端侧: receipts_ids=546 api_calls=1 token_used=False\n口径: 设备侧 msg_id 与链路侧 cmd_id 不混用；云端 id 取 receipts/<id>.json 文件名\ncmd_id 样例: ['007b3a4086bd', '01031141307b', '013f69170dd3']\n结论: 只读完成，未写任何文件/队列\n[H4_END]\nEND\n[H4N2_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys;sys.path.insert(0,\"lib\");import audit_chain as A;r=A.check();print(\"[AUDIT]\",r[\"exists\"],r[\"lines\"],r[\"traces\"],r[\"bad_kinds\"],r[\"rotation_break\"])\n                                                                                                                               ~^^^^^^^^^^^^^\nKeyError: 'bad_kinds'\n",
+    "timestamp": "2026-12-23T09:08:36Z",
+    "elapsed_ms": 15080,
+    "cmd_sha256": "2163d742cad0cdbf",
+    "cmd_len": 811,
+    "cmd_head": "echo [H4N2_BEGIN]; echo [H4_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
