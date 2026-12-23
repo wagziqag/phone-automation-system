@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:32:53Z",
+  "schema_version": "2",
+  "cmd_id": "f3738399fa9d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f3738399fa9d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SIZE=\nSEDRC=2\nE2_END\n",
+    "stderr": "cp: cannot stat '/data/adb/modules/lx04-voice/watch.sh.bak_R3': Permission denied\n/data/data/com.termux/files/usr/bin/sh: 1: cannot open /data/adb/modules/lx04-voice/watch.sh: Permission denied\n/data/data/com.termux/files/usr/bin/sh: 1: cannot create /data/adb/modules/lx04-voice/watch.sh.tmp: Permission denied\nmv: cannot stat '/data/adb/modules/lx04-voice/watch.sh.tmp': Permission denied\ngrep: /data/adb/modules/lx04-voice/watch.sh: Permission denied\ngrep: /data/adb/modules/lx04-voice/watch.sh: Permission denied\n",
+    "timestamp": "2026-12-23T06:32:48Z",
+    "elapsed_ms": 65,
+    "cmd_sha256": "29c4e6b7c84d9d0b",
+    "cmd_len": 286,
+    "cmd_head": "P=/data/adb/modules/lx04-voice/watch.sh; cp $P.bak_R3 $P; ec"
+  }
+}
