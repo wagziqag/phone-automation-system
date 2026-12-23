@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:47:41Z",
+  "schema_version": "2",
+  "cmd_id": "0ef698183f42",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0ef698183f42",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[E1H3_BEGIN]\n[E1_BEGIN]\n[ZIP] 104575\n[VERIFY] 包内 VERSION=v19.0 cfg_hash=db4632b253fcaf97ec72909d0bcf7072403e5365d9986b6c9bd3638422977bf7\n[END]\n[UNIT]\n\n合计 154 项：PASS 154 / FAIL 0\n[MANIFEST]\n{\"version\": \"v19.0\", \"declared\": 58, \"verified\": 58, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[DRILL3]\n{\"mode\": \"isolated-file-drill\", \"restart\": false, \"services_touched\": false, \"steps\": [[\"deploy_A\", \"v18.2\", \"ccedbc649cae6358\"], [\"deploy_B\", \"v19.0-drill\", \"0a56034ca80f4161\"], [\"rollback_A\", \"v18.2\", \"ccedbc649cae6358\"]], \"rollback_restored\": true, \"live_version\": \"v19.0\"}\nDRILL3_OK (隔离文件级，未真重启)\n[ARCHIVE]\n{\"commands\": 585, \"receipts\": 538, \"artifacts\": 29, \"contents_limit_hint\": 1000, \"plan\": \"超 800 时按月份归档到 archive/<yyyy-mm>/，保留最近 200；执行需人审\", \"applied\": false, \"snapshot\": \"/data/data/com.termux/files/home/archive_plan_snapshot.json\", \"snapshot_written\": true}\n[GRAY]\n{\"version\": \"v19.0\", \"cfg_hash\": true, \"verify_readback\": true, \"skip_idempotent\": true, \"force_rollback\": true, \"manifest\": true, \"applied\": false, \"note\": \"清单核对，不动 APK签名/versionCode/备份\", \"ready\": true}\n[E1_END]\nEND\n[E1H3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:47:35Z",
+    "elapsed_ms": 9526,
+    "cmd_sha256": "70bc9173489ab284",
+    "cmd_len": 1178,
+    "cmd_head": "echo [E1H3_BEGIN]; echo [E1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
