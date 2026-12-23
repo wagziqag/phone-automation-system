@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:40:49Z",
+  "schema_version": "2",
+  "cmd_id": "c1aef0462c11",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c1aef0462c11",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[EXEC] BAK 99-lxmicguard.sh.off.bak_R2_1798008038\nJUDGE 1\nANCHOR 1\nWROTE 1392\nRESTORE_DONE\nGUARD_LAUNCHED\n\n[MIX] 73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\n\n[GUARD] -rwxr-xr-x 1 root root 1392 2026-12-23 14:40 /data/adb/service.d/99-lxmicguard.sh\n-rwxr-xr-x 1 root root 1048 2026-12-22 19:32 /data/adb/service.d/99-lxmicguard.sh.off\n-rwxr-xr-x 1 root root 1048 2026-12-23 14:40 /data/adb/service.d/99-lxmicguard.sh.off.bak_R2\n[LOG] [2026-12-23 12:57:54] micguard start\n[2026-12-23 13:32:26] micguard start\n[2026-12-23 14:40:39] micguard start\n\n[HB] {\"ts\":1798008043,\"rms\":13483,\"peak\":32768,\"quiet\":8157,\"thr\":3300,\"floor\":1500,\"ring\":\"13483,13145,13400,13306,13208,13464,13121,13458\",\"state\":\"active\",\"paused\":false}\nR2F_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:40:43Z",
+    "elapsed_ms": 5684,
+    "cmd_sha256": "f2ec4457e710141b",
+    "cmd_len": 2866,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx0aW1lCmRlZiBBKGMpOgogcj1"
+  }
+}
