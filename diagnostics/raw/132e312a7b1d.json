@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:20:55Z",
+  "schema_version": "2",
+  "cmd_id": "132e312a7b1d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "132e312a7b1d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V13_BEGIN]\nZIP 43498\n[UNIT]\n\n合计 61 项：PASS 61 / FAIL 0\n[O2_ANSWER]\n[small_model|only-answer] NO_ACTION x\n[trace:430bf0483477]\n[O1_GATE]\nagent_core.Deny: schema: write_text path must be a file (got 'lx04')\n[CHAIN]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v13/lx04/v13.txt\", \"text\": \"请写入\"}\nwritten 9 bytes -> /data/data/com.termux/files/home/.agt_v13/lx04/v13.txt (verified)\n[trace:eac95ce65efc]\n[RECALL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v13/lx04\"}\nv13.txt\n[trace:053b69019cc2]\n[GUARD_AUDIT]\n1\n[DOCTOR]\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 2\n结论     : OK\n[V13_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:20:48Z",
+    "elapsed_ms": 13851,
+    "cmd_sha256": "bad94015fe20c282",
+    "cmd_len": 1316,
+    "cmd_head": "echo [V13_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https:"
+  }
+}
