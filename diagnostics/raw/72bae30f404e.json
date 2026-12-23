@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:04:03Z",
+  "schema_version": "2",
+  "cmd_id": "72bae30f404e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "72bae30f404e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[MTTSDIR] 'total 120968\\ndrwx------. 2 u0_a264 u0_a264      4096 Dec 15 11:19 cache\\n-rw-------. 1 u0_a264 u0_a264     59154 Dec 23 16:01 date.fst\\n-rw-------. 1 u0_a264 u0_a264   2457843 Dec 15 11:19 lexicon.txt\\n-rw-------. 1 u0_a264 u0_a264 121266652 Dec 15 11:19 model.onnx\\n-rw-------. 1 u0_a264 u0_a264     64482 Dec 23 16:01 number.fst\\n-rw-------. 1 u0_a264 u0_a264       331 Dec 15 11:18 tokens.txt\\n1\n[MAPIS] \"['OfflineTts', 'OfflineTtsConfig', 'OfflineTtsKittenModelConfig', 'OfflineTtsKokoroModelConfig', 'OfflineTtsMatchaModelConfig', 'OfflineTtsModelConfig', 'OfflineTtsPocketModelConfig', 'OfflineTtsSupertonicModelConfig', 'OfflineTtsVitsModelConfig', 'OfflineTtsZipvoiceModelConfig']\"\n[MCFG] 'None'\n[TTSFILES] '/data/data/com.termux/files/home/asr_para/tokens.txt\\n/data/data/com.termux/files/home/kws-model/tokens.txt\\n/data/data/com.termux/files/home/asr/tts/tokens.txt\\n/data/data/com.termux/files/home/asr/tts/lexicon.txt\\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/tokens.txt\\n/data/data/com.termux/files/home/asr_parabig/tokens.txt\\n/data/data/com.termux/f\n[TTSDPROC] '/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd3.py\\n/data/data/com.termux/files/usr/bin/sh -c for p in /proc/[0-9]*/cmdline; do c=$(cat $p 2>/dev/null|tr \\'\\x00\\' \\' \\'); case \"$c\" in *ttsd*|*18915*) echo $c;; esac; done 2>/dev/null|head -6\\n/data/data/com.termux/files/usr/bin/sh -c for p in /proc/[0-9]*/cmdline; do c=$(cat $p 2>/dev/null|tr \\'\\x00\\' \\' \\'); cas\n[FIXTTSD] 'import os, re, signal, subprocess, sys, time\\nH = os.path.expanduser(\"~\")\\np = os.path.join(H, \"ttsd.py\")\\ns = open(p, encoding=\"utf-8\").read()\\nif \"TTS_LOCK\" not in s:\\n    s = s.replace(\"import asyncio, hashlib, os, subprocess, tempfile, urllib.parse\",\\n                  \"import asyncio, hashlib, os, subprocess, tempfile, urllib.parse, threading\\\\nTTS_LOCK = threading.Lock()\", 1)\\n    s = s.rep\n[ROUTES] 'tts=400 say=404 synth=404 stat=404 health=404 ping=404'\n[LXSAME] 'total 121084\\n-rw-r--r-- 1 u0_a44 u0_a44     59154 2026-12-01 23:02 date.fst\\ndrwxr-xr-x 3 u0_a44 u0_a44      4096 2026-12-22 07:27 dict\\n-rw-r--r-- 1 u0_a44 u0_a44       485 2026-12-01 23:12 dl.log\\n-rwxr-xr-x 1 u0_a44 u0_a44       800 2026-12-01 23:01 dl.sh\\n-rw-r--r-- 1 u0_a44 u0_a44   2457843 2026-12-01 23:02 lexicon.txt\\n-rw-r--r-- 1 u0_a44 u0_a44 121266652 2026-12-01 23:12 model.onnx\\n-rw-r\n[P0] '2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305'\nB2_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:03:55Z",
+    "elapsed_ms": 4164,
+    "cmd_sha256": "b09cbd1a55279f66",
+    "cmd_len": 2095,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxzb2NrZXQKZGVmIFIoYyxhZGI"
+  }
+}
