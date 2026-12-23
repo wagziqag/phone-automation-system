@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:28:03Z",
+  "schema_version": "2",
+  "cmd_id": "82ced63e31cc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "82ced63e31cc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V6_BEGIN]\nZIP 34164 ENTRIES 24\n[SERVER]\nSPAWNED=3594\nHEALTH=200\n[SMALL_DIRECT]\n{\"tool\": \"no_tool\"}\n[1_CHAT]\n[2_WRITE]\n[3_READ]\nREFUSE route=gw_http status=refuse reason=http 402\n[4_RECALL]\nREFUSE route=gw_http status=refuse reason=http 402\n[STATS]\n成功步骤 0 条（存于 /data/data/com.termux/files/home/.agt_v6/skills.json）：\n[V6_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:27:57Z",
+    "elapsed_ms": 43645,
+    "cmd_sha256": "78aa6f8e4230cd7e",
+    "cmd_len": 1677,
+    "cmd_head": "echo [V6_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https:/"
+  }
+}
