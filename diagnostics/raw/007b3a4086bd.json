@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:31:57Z",
+  "schema_version": "2",
+  "cmd_id": "007b3a4086bd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "007b3a4086bd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[EXEC] SRC 99-lxmicguard.sh.off\n<string>:22: SyntaxWarning: \"\\(\" is an invalid escape sequence. Such sequences will not work in the future. Did you mean \"\\\\(\"? A raw string is also an option.\nTraceback (most recent call last):\n  File \"<stdin>\", line 2, in <module>\n  File \"<string>\", line 10, in <module>\n  File \"/data/data/com.termux/files/usr/lib/python3.14/shutil.py\", line 489, in copy\n    copyfile(src, dst, follow_symlinks=follow_symlinks)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/shutil.py\", line 313, in copyfile\n    with open(sr\n[OBS9] LOPEN ROPEN AIFDig HB {\"ts\":1798011079,\"rms\":6,\"peak\":27,\"quiet\":601,\"thr\":200,\"floor\":60,\"ring\":\"6,5,5,5,6,4,5,5\",\"state\":\"gated\",\"paused\":false} G [2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[OBS18] LOPEN ROPEN AIFDig HB {\"ts\":1798011088,\"rms\":4,\"peak\":18,\"quiet\":620,\"thr\":200,\"floor\":60,\"ring\":\"4,6,5,6,4,5,6,6\",\"state\":\"gated\",\"paused\":false} G [2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[OBS27] LOPEN ROPEN AIFDig HB {\"ts\":1798011098,\"rms\":4,\"peak\":17,\"quiet\":639,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,4,7,5,5,5\",\"state\":\"gated\",\"paused\":false} G [2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[OBS36] LOPEN ROPEN AIFDig HB {\"ts\":1798011107,\"rms\":4,\"peak\":23,\"quiet\":658,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,4,4,4,4,5\",\"state\":\"gated\",\"paused\":false} G [2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[SD] \nREBF_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:31:50Z",
+    "elapsed_ms": 39134,
+    "cmd_sha256": "6a1cc3a286614eab",
+    "cmd_len": 3989,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx0aW1lCmRlZiBBKGMpOgogcj1"
+  }
+}
