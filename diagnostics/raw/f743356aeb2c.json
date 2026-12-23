@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:55:23Z",
+  "schema_version": "2",
+  "cmd_id": "f743356aeb2c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f743356aeb2c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[F1B7_BEGIN]\n[F1_BEGIN]\n[VERIFY] 包内 VERSION=v19.1 cfg_hash=4739ed92b10a4328ec0394b92cbffbbd143ac02668f3e301cbce1d7347d15482\n[END]\n[UNIT]\n\n合计 155 项：PASS 155 / FAIL 0\n[SHADOW_CALIB]\n[SHADOW] 52 1.0 True json\n[PROMOTE_DRY] dry-run\n[REC] False\n[VAL] (True, 'ok')\n[E2E_LABEL]\n{\"n\": 3, \"ok\": 3, \"rate\": 100.0, \"by_kind\": {\"small_model\": 3, \"memory\": 0, \"refuse\": 0, \"empty\": 0}, \"note\": \"单次空=上游抖动(Y28)，以多次成功率为判据\"}\n[F1_END]\nEND\n[F1B7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:55:17Z",
+    "elapsed_ms": 38582,
+    "cmd_sha256": "185f5d87ec459064",
+    "cmd_len": 1212,
+    "cmd_head": "echo [F1B7_BEGIN]; echo [F1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
