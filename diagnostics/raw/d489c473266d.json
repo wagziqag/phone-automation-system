@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:24:57Z",
+  "schema_version": "2",
+  "cmd_id": "d489c473266d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d489c473266d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[EXEC] Traceback (most recent call last):\n  File \"<stdin>\", line 2, in <module>\n  File \"<string>\", line 3, in <module>\n  File \"/data/data/com.termux/files/usr/lib/python3.14/shutil.py\", line 489, in copy\n    copyfile(src, dst, follow_symlinks=follow_symlinks)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/shutil.py\", line 313, in copyfile\n    with open(src, 'rb') as fsrc:\n         ~~~~^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file o\n[OBS9] LOPEN ROPEN AIFDig GLOG [2026-12-23 15:18:22] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA\n[OBS18] LOPEN ROPEN AIFDig GLOG [2026-12-23 15:18:22] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA\n[OBS27] LOPEN ROPEN AIFDig GLOG [2026-12-23 15:18:22] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA\n[OBS36] LOPEN ROPEN AIFDig GLOG [2026-12-23 15:18:22] R2 mux drift -> 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[2026-12-23 15:21:23] R2 mux drift -> 73\tENUM\t1\tLeft PGA\n[HB] {\"ts\":1798010540,\"rms\":20359,\"peak\":28814,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"20359,20359,20359,20358,20359,20358,20358,20357\",\"state\":\"active\",\"paused\":f\nLOCKF_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:24:48Z",
+    "elapsed_ms": 40441,
+    "cmd_sha256": "9afe04e1f4f25a2c",
+    "cmd_len": 3032,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx0aW1lCmRlZiBBKGMpOgogcj1"
+  }
+}
