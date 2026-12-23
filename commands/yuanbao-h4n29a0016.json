@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [H4N2_BEGIN]; echo [H4_BEGIN]; export AGENT_HOME=$HOME/.agt_h4 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=json; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [LONGRUN]; LONGRUN_INTERVAL_S=3 timeout 15 python3 scripts/longrun.py start 0.2 $AGENT_HOME/lr 2>&1 | tail -n 1; sleep 13; timeout 15 python3 scripts/longrun.py join $AGENT_HOME/lr 2>&1 | tail -n 2; echo [CHAIN]; timeout 10 python3 -c 'import sys;sys.path.insert(0,\"lib\");import audit_chain as A;r=A.check();print(\"[AUDIT]\",r[\"exists\"],r[\"lines\"],r[\"traces\"],r[\"bad_kinds\"],r[\"rotation_break\"])' </dev/null; echo [RECONCILE]; timeout 25 python3 scripts/reconcile.py 2>&1 | tail -n 4; echo [H4_END]; echo END; echo [H4N2_END]; echo END"
+}
