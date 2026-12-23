@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:50:44Z",
+  "schema_version": "2",
+  "cmd_id": "8f2cfdc6f197",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f2cfdc6f197",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]PATCHPROBE 'BAK wake_daemon.py.bak_R0B_1798005028 LEN 27170\\nSAY \\'def _say(text, tag=\"say\"):\\\\n    \"\"\"\\\\u64ad\\\\u62a5\\\\uff1a\\\\u6210\\\\u529f True\\\\uff1b\\\\u5931\\\\u8d25 HUD \\\\u515c\\\\u5e95 + \\\\u7194\\\\u65ad\\\\uff0c\\\\u7194\\\\u65ad\\\\u671f\\\\u5185\\\\u534a\\\\u5f00\\\\u8bd5\\\\u63a2\\\\uff08F6\\\\uff09\"\"\"\\\\n    _t = (text or \"\").strip()\\\\n    if 0 < len(_t) <= 2 and not any(c in _t for c in \"\\\\uff0c\\\\u3002\\\\uff01\\\\uff1f,.!?\\\\u2026\"):\\\\n        text = _t + \"\\\\u5440\"   # \\\\u8baf\\\\u98de\\\\u8bed\\\\u8bb0 <=2 \\\\u97f3\\\\u8282\\\\u4f1a\\\\u9759\\\\u9ed8\\\\u4e0d\\\\u51fa\\\\u58f0\\\\uff08\\\\u5b9e\\\\u6d4b\"\\\\u6211\\\\u5728\"\\\\u65e0\\\\u58f0\\\\uff09\\\\n    hud(\"say\", text)\\\\n    now = time.time()\\\\n    if now < SAY_DEAD[0]:\\\\n        if now - SAY_TRIED[0] < SAY_HALFOPEN:\\\\n            log(tag + \"-breaker\", \"skip, hud-only\")\\\\n            return False\\\\n        log(tag + \"-halfopen\", \"probe\")\\\\n    SAY_TRIED[0] = time.time()\\\\n    code, body = fetch(SAY +\\'\\nBUSY \\' (wait, gen))\\\\n                time.sleep(wait)\\\\n            if GEN[0] != gen:\\\\n                log(\"work-drop\", \"superseded during wait gen=%d->%d\" % (gen, GEN[0]))\\\\n                continue\\\\n            BUSY[0] = True\\\\n            try:\\\\n                handle(gen, arg)\\\\n            finally:\\\\n                BUSY[0] = False\\\\n        except Exception as e:  # noqa: BLE001\\\\n            log(\"work-err\", repr(e))\\\\n            time.s\\'\\nWORKER \\'def _worker():\\\\n    while True:\\\\n        try:\\\\n            gen, arg, nb = _take_latest()\\\\n            if GEN[0] != gen:\\\\n          \n[2]SAYDSH ''\n[3]SAYDPIDS '12956\\n12958\\n12959\\n4288'\n[4]DOUT '2026-12-23 13:49:20 [asr +0s] text=[\\u73b0\\u5728\\u51e0\\u70b9\\u4e86]\\n2026-12-23 13:49:20 [hud-face +0s] think(thr)\\n2026-12-23 13:49:20 [reply +0s] [\\u73b0\\u5728\\u662f 13\\u70b949\\u5206]\\n2026-12-23 13:49:20 [hud-face +0s] say(thr)'\n[5]SAYSTAT ''\nR0B_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:50:38Z",
+    "elapsed_ms": 10426,
+    "cmd_sha256": "40b924922f11802e",
+    "cmd_len": 1886,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxiYXNlNjQsb3MKZGVmIEEoYyk"
+  }
+}
