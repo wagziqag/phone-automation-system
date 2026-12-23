@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:08:28Z",
+  "schema_version": "2",
+  "cmd_id": "dc1acfd03913",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dc1acfd03913",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V11B_BEGIN]\n[GRAMMAR]\n      4 {\"command\": \"write_text\", \"args\": {\"path\": \"lx04\", \"text\": \"hello world\"}}\n[REDACT]\nREFUSE route=blocked status=refuse reason=sensitive -> trusted-only\n[trace:5d769e7a20f6]\ntoken_in_audit=\n0\n0\n[MARKERS]\nREFUSE route=blocked status=refuse reason=sensitive -> trusted-only\n[trace:e7104456c151]\n[MSGID]\n\n[trace:86546a1cda8b]\n[MSGID2]\nDUPLICATE msg_id 已处理过，未重复执行\n[trace:4e5d7f581709]\n[REJECT]\nagent_core.Deny: schema: unknown arg shell for list_dir\n[CHAIN]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v11/lx04/v11.txt\", \"text\": \"请写入\"}\nwritten 9 bytes -> /data/data/com.termux/files/home/.agt_v11/lx04/v11.txt (verified)\n[trace:3a09f88cea3d]\n[RECALL]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v11/lx04\"}\nv11.txt\n[FAILURES]\nfailures= 0 []\n[STATS]\n成功步骤 2 条（存于 /data/data/com.termux/files/home/.agt_v11/skills.json）：\n- [2 次] 2026-12-23 13:08:18 | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v11/lx04\"}\n- [1 次] 2026-12-23 13:08:22 | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v11/lx04/v11.txt\", \"text\": \"请写入\"}\n[AUDIT_TRACE]\n\"trace_id\": \"86546a1cda8b\"\n\"trace_id\": \"86546a1cda8b\"\n\"trace_id\": \"86546a1cda8b\"\n\"trace_id\": \"4e5d7f581709\"\n[DOCTOR]\nsmall    : 已配置: python3 /data/data/com.termux/files/home/termux-agent/tests/small_llama.py\ngw_alive : True\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 2\n结论     : OK\n[V11B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:08:26Z",
+    "elapsed_ms": 31897,
+    "cmd_sha256": "0a5685da14a0332d",
+    "cmd_len": 1845,
+    "cmd_head": "echo [V11B_BEGIN]; cd $HOME/termux-agent; export AGENT_HOME="
+  }
+}
