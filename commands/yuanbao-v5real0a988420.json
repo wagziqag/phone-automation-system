@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V5_BEGIN]; cd $HOME; timeout 40 curl -s -m 35 'https://api.github.com/repos/wagziqag/phone-automation-system/contents/artifacts/termux-agent-v5.zip.b64' -o _ta.json </dev/null; timeout 40 python3 -c 'import json,base64,zipfile,io;d=base64.b64decode(json.load(open(\"_ta.json\"))[\"content\"]);z=zipfile.ZipFile(io.BytesIO(d));z.extractall(\".\");print(\"ZIP\",len(d),\"ENTRIES\",len(z.namelist()))' </dev/null; export AGENT_HOME=$HOME/.agt_unit AGT_CLI_HOME=$HOME/.agt_cli AGT_CLI_MEM=$HOME/.agt_cli_mem; cd $HOME/termux-agent; echo [UNIT]; timeout 180 python3 tests/run_all.py 2>&1 | tail -4; echo [E2E]; timeout 180 python3 tests/cli_probe.py 2>&1 | tail -7; echo [DOCTOR]; timeout 20 python3 agt --doctor 2>&1 | tail -8; echo [V5_END]; echo END"
+}
