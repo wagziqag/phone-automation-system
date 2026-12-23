@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:33:07Z",
+  "schema_version": "2",
+  "cmd_id": "72548581ecae",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "72548581ecae",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V7_BEGIN]\nZIP 81136 ENTRIES 35\n[HEALTH]=200\n[SMALL_DIRECT]\n{\"command\": \"list_dir\", \"args\": {\"path\": \"lx04\"}}\n[GW_CHAT]\n[REPLAY_WRITE]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04/v7.txt\", \"text\": \"请写入文件\"}\nwritten 15 bytes -> /data/data/com.termux/files/home/.agt_v7/lx04/v7.txt (verified)\n[REPLAY_READ]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04\"}\nv7.txt\n[REPLAY_RECALL]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04\"}\nv7.txt\n[STATS]\n成功步骤 2 条（存于 /data/data/com.termux/files/home/.agt_v7/skills.json）：\n- [2 次] 2026-12-23 12:33:02 | list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04\"}\n- [1 次] 2026-12-23 12:33:00 | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v7/lx04/v7.txt\", \"text\": \"请写入文件\"}\n[V7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:33:03Z",
+    "elapsed_ms": 21407,
+    "cmd_sha256": "d8b32192dbd17297",
+    "cmd_len": 1360,
+    "cmd_head": "echo [V7_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 'https:/"
+  }
+}
