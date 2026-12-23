@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "ad960815b7e5",
+  "id": "86962185ebbe",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "STAT 99-lx-sayd.sh -1\nSTAT 99-lxmicguard.sh -1\nSTAT 99-lxvoice.sh -1\nSTAT watch.sh -1\nR3_END\n",
-  "output_b64": "U1RBVCA5OS1seC1zYXlkLnNoIC0xClNUQVQgOTktbHhtaWNndWFyZC5zaCAtMQpTVEFUIDk5LWx4dm9pY2Uuc2ggLTEKU1RBVCB3YXRjaC5zaCAtMQpSM19FTkQK",
-  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 11, in <module>\nPermissionError: [Errno 13] Permission denied: '/data/adb/modules/lx04-voice/watch.sh'\n",
-  "received_at": "2026-12-23T06:34:11Z",
+  "output": "STAT 99-lx-sayd.sh -1\nSTAT 99-lxmicguard.sh -1\nSTAT 99-lxvoice.sh 624\nSTAT watch.sh 2035\nBAK watch.sh.bak_R3_1798007732\nWATCH_PATCH_OK\nUNIFIED 181\nRUN ALIVE sayd\nSTARTED kwsd2\nALIVE wake_daemon\n\n\nR3F_END\nEND\n",
+  "output_b64": "U1RBVCA5OS1seC1zYXlkLnNoIC0xClNUQVQgOTktbHhtaWNndWFyZC5zaCAtMQpTVEFUIDk5LWx4dm9pY2Uuc2ggNjI0ClNUQVQgd2F0Y2guc2ggMjAzNQpCQUsgd2F0Y2guc2guYmFrX1IzXzE3OTgwMDc3MzIKV0FUQ0hfUEFUQ0hfT0sKVU5JRklFRCAxODEKUlVOIEFMSVZFIHNheWQKU1RBUlRFRCBrd3NkMgpBTElWRSB3YWtlX2RhZW1vbgoKClIzRl9FTkQKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-23T06:35:32Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
