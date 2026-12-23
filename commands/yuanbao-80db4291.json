@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "H=/data/data/com.termux/files/home; echo AUDIOFIX; timeout 6 cat $H/audio_fix.sh 2>/dev/null; echo REFS; timeout 10 sh -c \"grep -rniE \\\"audio_fix|tinymix.*PGA|AIF TX Mux.*Digital\\\" $H /data/adb/modules/lx04-voice /data/adb/service.d 2>/dev/null|head -12\"; echo WATCHSLEEP; timeout 6 grep -nE \"sleep|tinymix|restart\" /data/adb/modules/lx04-voice/watch.sh 2>/dev/null|head -10; echo LXRECSLEEP; timeout 6 grep -nE \"sleep|audio_fix|tinymix\" $H/lx_recover.sh 2>/dev/null|head -10; echo SRCE_END",
+  "cmd": "H=/data/data/com.termux/files/home; echo AUDIOFIX; timeout 6 cat $H/audio_fix.sh 2>/dev/null; echo REFS; timeout 10 sh -c \"grep -rniE \\\"audio_fix|tinymix.*PGA|AIF TX Mux.*Digital\\\" $H /data/adb/modules/lx04-voice /data/adb/service.d 2>/dev/null|head -12\"; echo WATCHSLEEP; timeout 6 grep -nE \"sleep|tinymix|restart\" /data/adb/modules/lx04-voice/watch.sh 2>/dev/null|head -10; echo LXRECSLEEP; timeout 6 grep -nE \"sleep|audio_fix|tinymix\" $H/lx_recover.sh 2>/dev/null|head -10; echo SRCE_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T07:17:21Z",
+  "request_id": "80db4291-8734-48e3-858b-aec053da6e53"
+}
