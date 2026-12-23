@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T05:25:11Z",
+  "schema_version": "2",
+  "cmd_id": "9062608aab41",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9062608aab41",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]SAYDSH '#!/system/bin/sh\\n# LX04 sayd \\u5b88\\u62a4\\uff08\\u5f00\\u673a\\u81ea\\u542f + \\u6389\\u7ebf\\u62c9\\u8d77\\uff09\\nP=/data/data/com.termux/files/usr\\nH=/data/data/com.termux/files/home\\nLOG=/sdcard/LX04/sayd_sup.log\\ni=0\\nwhile [ \"$(getprop sys.bo\n[2]MGUARDACT ''\n[3]LXVOICE '10:  nohup \"$PY\" \"$HOME/lxwatch.py\" </dev/null >> /sdcard/LX04/watch.out 2>&1 &\\n16:/system/bin/am start -n com.lx04.capsule/.FaceActivity >/dev/null 2>&1'\n[4]MODSVC '9:while [ \"$(getprop sys.boot_completed)\" != \"1\" ] && [ $i -lt 90 ]; do sleep 2; i=$((i+1)); done\\n10:sleep 6\\n13:pm grant $PKG android.permission.RECORD_AUDIO >>$LOG 2>&1\\n14:# RECORD_AUDIO \\u8d70 pm grant \\u5373\\u53ef\\uff1bappops \\u5728 8.1 \\u4e0a\\u662f cmd \\u4ee3\\u7406\\uff0c\\\n[5]WATCH '4:#                   \\u6539\\u4e3a\\u53cc\\u5224\\u636e\\uff1ahb \\u5fc3\\u8df3\\u505c\\u6446 >120s\\uff0c\\u6216 state=active \\u5374 120s \\u65e0\\u65b0\\u5206\\u6bb5\\u3002\\n7:PORT=18917\\n11:HB=$DIR/hb.json\\n16:  kill -0 $(cat $PIDF 2>/dev/null) 2>/dev/null && exit 0\\n23:restart() {\\n24:  ec\n[6]GWSH '8:#   \\u672c\\u6587\\u4ef6\\u8865\\u9f50\\u8be5\\u843d\\u70b9\\uff0c\\u65e0\\u9700\\u6539\\u52a8 .bashrc\\uff1b\\u540c\\u65f6\\u7531 ~/.termux/boot/90-lx04-unified-autostart.sh\\n13:#   - \\u5168\\u90e8 setsid nohup \\u540e\\u53f0\\uff0c\\u811a\\u672c\\u81ea\\u8eab\\u79d2\\u7ea7\\u8fd4\\u56de\\uff0c\\u4e0d\\u5361\\u4f4f bashrc\\n15:\n[7]BASHRC ''\n[8]BOOT '00-rootboot.sh\\n60-lx-voice.sh\\n70-lx-mqtt.sh\\n70-lx-mqtt.sh.bak_broker_20261220'\n[9]AUDIOFOCUS 'MediaFocusControl dump time: \\u4e0b\\u53481:25:02\\nAudio Focus stack entries (last is top of stack):\\nNo external focus policy\\nAudio event log: focus commands as seen by MediaFocusControl\\n12-23 12:57:06:013 requestAudioFocus() from uid/pid 10034/1077 clientI\n[10]LMK ''\n[11]ASOUND '0 [mtsndcard      ]: mt-snd-card - mt-snd-card\\n                      mt-snd-card\\n/proc/asound/pcm'\n[12]PORTS ''\n[13]CAPPKG 'package:com.termux.api\\npackage:com.termux.boot\\npackage:com.xiaomi.mico.gallery\\npackage:com.xiaomi.micolauncher\\npackage:com.iflytek.vflynote\\npackage:com.lx04.capsule\\npackage:com.termux.tasker\\np\n[14]MEM 'MemTotal:         996900 kB\\nMemFree:           49252 kB\\nMemAvailable:     328276 kB\\nBuffers:            9692 kB\\n0,0,0,0,0,0'\nP12_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T05:25:05Z",
+    "elapsed_ms": 3956,
+    "cmd_sha256": "a47687c7d35a3dbc",
+    "cmd_len": 3398,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx1cmxsaWIucmVxdWVzdCBhcyB"
+  }
+}
