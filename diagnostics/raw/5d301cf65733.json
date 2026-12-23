@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:07:50Z",
+  "schema_version": "2",
+  "cmd_id": "5d301cf65733",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5d301cf65733",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[KW] '2026-12-23 10:22:54 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 10:44:35 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:46:28 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:48:33 WAKE_HIT \\u5c0f\\u8c46\\u5305\\n2026-12-23 10:49:10 WAKE_HIT \\u8c46\\u5305\\u8c46\\u5305\\n2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\\n[DO] '2026-12-23 15:05:07 [hud-face +0s] think(thr)\\n2026-12-23 15:05:07 [reply +0s] [\\u73b0\\u5728\\u662f 15\\u70b905\\u5206]\\n2026-12-23 15:05:07 [hud-face +0s] say(thr)\\n2026-12-23 15:06:18 [boot +0s] daemon up pid=2333 asr=True say=False agent=False stream=0\\n2026-12-23 15:06:45 [wake +0s] arg=[T:\\u5728\\u51e0\\u70b9\\u4e86] gen=1\\n2026-12-23 15:06:45 [dispatch +27s] gen=1 nb_in=0.0s arg=[T:\\u5728\\u51e0\\u70b9\\u4e86]\\n2026-12-23 15:06:45 [hud-face +0s] listen(thr)\\n2026-12-23 15:06:45 [asr +0s] text=[\\u5728\\u51e0\\u70b9\\u4e86]\\n2026-12-23 15:06:45 [hud-face +0s] think(thr)\\n2026-12-23 15:06:45 [reply +0s] [\\u73b0\\u5728\\u66\n[TR] '{\"ts\": 1798005911, \"text\": \"\\u73b0\\u5728\\u662f\\u5341\\u56db\\u70b9\\u96f6\\u56db\\u5206\", \"clauses\": 1, \"first_ms\": null, \"total_ms\": 63591, \"interrupted\": true, \"engine\": \"auto\"}\\n{\"ts\": 1798006415, \"text\": \"\\u73b0\\u5728\\u662f\\u5341\\u56db\\u70b9\\u5341\\u4e94\\u5206\", \"clauses\": 1, \"first_ms\": 3144, \"total\n[SAYD] '12-23 15:06:17 sayd v2.3 up port=18912 engine=auto\\n12-23 15:06:18 warmup started\\n12-23 15:06:19 listening 0.0.0.0:18912\\n12-23 15:06:43 sherpa ready load=24.0s'\n[WL] '2026-12-23 15:06:45 [hud-face +0s] say(thr)\\n2026-12-23 15:06:48 [say +3s] \\u73b0\\u5728\\u662f 15\\u70b906\\u5206\\n2026-12-23 15:06:51 [hud-face +5s] idle(stop)\\n2026-12-23 15:06:51 [idle +5s] end'\n[SDEAD] '6'\n[PLAYERR] '1'\n[HB] '{\"ts\":1798009662,\"rms\":20360,\"peak\":28812,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"20360,20360,20360,20359,20359,20359,20359,20359\",\"state\":\"active\",\"paused\":false}'\n[MIX] '73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux                               Digit\n[18915] 0 [18901] 0\n[GW] ''\nDIFF_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:07:44Z",
+    "elapsed_ms": 2300,
+    "cmd_sha256": "be8d12db5c576b75",
+    "cmd_len": 1705,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxzb2NrZXQscmUsb3MKZGVmIEE"
+  }
+}
