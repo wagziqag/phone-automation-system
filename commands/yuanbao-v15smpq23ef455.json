@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V15SMP_BEGIN]; cd $HOME/termux-agent; echo [Y8_SAMPLE]; for i in 1 2 3 4 5 6; do ma=$(timeout 3 grep MemAvailable /proc/meminfo 2>/dev/null | awk '{print $2}'); la=$(timeout 3 cat /proc/loadavg 2>/dev/null | cut -d\" \" -f1-3); th=$(timeout 3 cat /sys/class/thermal/thermal_zone0/temp 2>/dev/null || echo null); up=$(timeout 6 bash $HOME/start-gateways.sh --status 2>/dev/null | grep -c 'UP'); sz=$(stat -c %s $HOME/.agt_r2/audit.jsonl 2>/dev/null || echo 0); echo \"t=$((i*10))s MemAvailable=${ma:-null} load=${la:-null} temp=${th} up=$up audit_bytes=$sz\"; sleep 10; done; echo [STATUS]; timeout 20 bash $HOME/start-gateways.sh --status 2>&1 | grep -c '\\[UP\\]'; echo [V15SMP_END]; echo END"
+}
