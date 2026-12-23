@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "88d947f2802f",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[D37Y2_BEGIN]\n[D37_BEGIN]\n[DIRECT_LABEL]\n{\"command\": \"list_dir\", \"args\": {\"path\": \"lx04\"}}\n[DIRECT_JSON]\n{\"command\": \"write_text\", \"args\": {\"path\": \"lx04\", \"text\": \"This is a test.\"}}\n[AGT_LABEL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_d37/lx04\"}\n\n[trace:65fd5feef083]\n[AGT_GATE_ON]\nMEMORY hit (score=1.0)\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_d37/lx04\"}\n\n[trace:cac4a0617ccd]\n[ENV]\nSMALL_LLAMA_URL=http://127.0.0.1:18200\nAGENT_HOME=/data/data/com.termux/files/home/.agt_d37\nAGENT_SMALL=python3 /data/data/com.termux/files/home/termux-agent/tests/small_llama.py\nAGENT_GW=http://127.0.0.1:18901\nAGENT_GATEWAY_TEXT=x\n[D37_END]\nEND\n[D37Y2_END]\nEND\n",
+  "output_b64": "W0QzN1kyX0JFR0lOXQpbRDM3X0JFR0lOXQpbRElSRUNUX0xBQkVMXQp7ImNvbW1hbmQiOiAibGlzdF9kaXIiLCAiYXJncyI6IHsicGF0aCI6ICJseDA0In19CltESVJFQ1RfSlNPTl0KeyJjb21tYW5kIjogIndyaXRlX3RleHQiLCAiYXJncyI6IHsicGF0aCI6ICJseDA0IiwgInRleHQiOiAiVGhpcyBpcyBhIHRlc3QuIn19CltBR1RfTEFCRUxdCltzbWFsbF9tb2RlbF0gbGlzdF9kaXIgeyJwYXRoIjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfZDM3L2x4MDQifQoKW3RyYWNlOjY1ZmQ1ZmVlZjA4M10KW0FHVF9HQVRFX09OXQpNRU1PUlkgaGl0IChzY29yZT0xLjApCmxpc3RfZGlyIHsicGF0aCI6ICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X2QzNy9seDA0In0KClt0cmFjZTpjYWM0YTA2MTdjY2RdCltFTlZdClNNQUxMX0xMQU1BX1VSTD1odHRwOi8vMTI3LjAuMC4xOjE4MjAwCkFHRU5UX0hPTUU9L2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLmFndF9kMzcKQUdFTlRfU01BTEw9cHl0aG9uMyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS90ZXJtdXgtYWdlbnQvdGVzdHMvc21hbGxfbGxhbWEucHkKQUdFTlRfR1c9aHR0cDovLzEyNy4wLjAuMToxODkwMQpBR0VOVF9HQVRFV0FZX1RFWFQ9eApbRDM3X0VORF0KRU5ECltEMzdZMl9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-23T07:54:02Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
