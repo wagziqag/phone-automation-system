@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [D161W7_BEGIN]; echo [D161_BEGIN]; export AGENT_HOME=$HOME/.agt_d161 AGT_CLI_HOME=$HOME/.agt_d161cli AGT_CLI_MEM=$HOME/.agt_d161mem; mkdir -p $AGENT_HOME/lx04; export SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901; cd $HOME/termux-agent; echo [WITH_REPLAY]; AGENT_GATEWAY_TEXT=x timeout 80 python3 tests/run_all.py 2>&1 | grep -n -e '\\[FAIL\\]' -e '合计'; echo [CLI_BAD]; AGENT_GATEWAY_TEXT=x timeout 50 python3 tests/cli_probe.py 2>&1 | grep -n -e BAD -e 失败用例数; echo [NO_REPLAY]; timeout 80 python3 tests/run_all.py 2>&1 | grep -n -e '\\[FAIL\\]' -e '合计'; echo [D161_END]; echo END; echo [D161W7_END]; echo END"
+}
