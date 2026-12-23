@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:01:49Z",
+  "schema_version": "2",
+  "cmd_id": "0c545061b3d1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c545061b3d1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[G1B5_BEGIN]\n[G1B_BEGIN]\n[REDLINE]\n{\"credential_literals\": [\"scripts/redline_check.py\"], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": false}\n[ACCEPT]\n{\n \"groups\": [\n  {\n[GRAY]\n{\"version\": \"v20.0\", \"cfg_hash\": true, \"verify_readback\": true, \"skip_idempotent\": true, \"force_rollback\": true, \"manifest\": true, \"applied\": false, \"note\": \"清单核对，不动 APK签名/versionCode/备份\", \"ready\": true}\n[DRILL3]\nDRILL3_OK (隔离文件级，未真重启)\n[G1B_END]\nEND\n[G1B5_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T09:01:43Z",
+    "elapsed_ms": 408,
+    "cmd_sha256": "87e7eea3257e74fc",
+    "cmd_len": 595,
+    "cmd_head": "echo [G1B5_BEGIN]; echo [G1B_BEGIN]; export AGENT_HOME=$HOME"
+  }
+}
