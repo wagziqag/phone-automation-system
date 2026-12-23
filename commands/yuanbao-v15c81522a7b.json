@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V15C_BEGIN]; cd $HOME/termux-agent; export AGENT_HOME=$HOME/.agt_v15 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901; echo [Y11_T0]; AGENT_MSG_ID=cdcdcdcdcdcd AGENT_GATEWAY_TEXT=\"请列出目录\" timeout 12 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -2; echo [Y11_T5]; AGENT_MSG_ID=cdcdcdcdcdcd AGENT_GATEWAY_TEXT=\"x\" timeout 12 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -2; echo [Y11_WAIT61]; sleep 61; echo [Y11_T61]; AGENT_MSG_ID=cdcdcdcdcdcd AGENT_GATEWAY_TEXT=\"x\" timeout 12 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -2; echo [V15C_END]; echo END"
+}
