@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:05:47Z",
+  "schema_version": "2",
+  "cmd_id": "8fe628cdd4f8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8fe628cdd4f8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[H2J4_BEGIN]\n[H2_BEGIN]\n[SHADOW_HEALTH]\n[SHADOW] 52 1.0 True json\n记忆 0 条 | 协议 json dyn=1 prob_gate=False\n[E2E_LABEL]\n[WRITE_RECALL]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_h2/lx04/h.txt\", \"text\": \"请执行 write_text 写入 lx04/h.txt 文件\"}\nwritten 45 bytes -> /data/data/com.termux/files/home/.agt_h2/lx04/h.txt (verified)\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_h2/lx04/h.txt\", \"text\": \"请执行 write_text 写入 lx04/h.txt 文件\"}\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=True (52/50, agree=1.0)\n结论     : OK\n[H2_END]\nEND\n[H2J4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T09:05:41Z",
+    "elapsed_ms": 46197,
+    "cmd_sha256": "a2a0b52ab7a84d75",
+    "cmd_len": 1045,
+    "cmd_head": "echo [H2J4_BEGIN]; echo [H2_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
