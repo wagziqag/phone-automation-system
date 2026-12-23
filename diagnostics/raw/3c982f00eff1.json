@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T06:39:27Z",
+  "schema_version": "2",
+  "cmd_id": "3c982f00eff1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3c982f00eff1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[GUARD] '#!/system/bin/sh\\n# 99-lxmicguard.sh \\u2014 \\u80f6\\u56ca\\u9ea6\\u514b\\u98ce\\u901a\\u8def\\u81ea\\u6108\\uff082026-12-22\\uff09\\n# \\u80cc\\u666f\\uff1a\\u771f\\u673a\\u5b9e\\u6d4b tinymix \"Left/Right PGA Mux\" \\u4f1a\\u88ab\\u6253\\u56de OPEN\\uff0c\\u80f6\\u56ca\\u6bb5\\u6587\\u4ef6\\u968f\\u5373\\u5168\\u96f6(rms:0)\\uff0c\\n#       \\u5524\\u9192\\u4e0e ASR \\u5168\\u90e8\\u9759\\u9ed8\\u3002\\u672c\\u5b88\\u62a4\\u6bcf 20s \\u8bfb\\u4e00\\u6b21 hb.json\\uff0c\\u8fde\\u7eed 3 \\u6b21 rms==0 \\u5373\\u590d\\u4f4d\\u91c7\\u96c6\\u901a\\u8def\\u3002\\nLOG=/sdcard/LX04/micguard.log\\nHB=/sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\\nmkdir -p /sdcard/LX04 2>/dev/null\\necho \"[$(date \\'+%F %T\\')] micguard start\" >> \"$LOG\"\\nz=0\\nwhile true; do\\n  r=$(sed -n \\'s/.*\"rms\":\\\\([0-9]*\\\\).*/\\\\1/p\\' \"$HB\" 2>/dev/null)\\n  if [ -z \"$r\" ]; then r=1; fi\\n  if [ \"$r\" -eq 0 ]; then z=$((z+1)); else z=0; fi\\n  if [ \"$z\" -ge 3 ]; then\\n    echo \"[$(date \\'+%F %T\\')] mic dead(rms0 x3) -> restore PGA mux\" >> \"$LOG\"\\n    tinymix \"Left PGA Mux\" CH0 2>>\"$LOG\"\\n    tinymix \"Right PGA Mux\" CH1 2>>\"$LOG\"\\n    tinymix \"AIF TX Mux\" \"Analog MIC\" 2>>\"$LOG\"\\n    tinymix \"AIN Mux\" \"INT ADC\" 2>>\"$LOG\"\\n    z=0\\n    sleep 5\\n    echo \"[$(date \\'+%F %T\\')] after restore: $(cat \"$HB\" 2>/dev/null)\" >> \"$LOG\"\\n  fi\\n  sleep 20\\ndone'\n[LXREC] '#!/system/bin/sh\\n# lx_recover.sh v3 \\u2014 \\u552f\\u4e00\\u5f00\\u673a\\u5165\\u53e3\\uff08\\u5e42\\u7b49\\uff09\\n# \\u2460 FaceActivity \\u524d\\u53f0 \\u2461 VoiceService \\u5f55\\u97f3 \\u2462 lxwatch \\u7edf\\u4e00\\u5b88\\u62a4\\uff08agent/sayd/daemon/wake_asr\\uff09\\n# \\u4e0d\\u518d\\u542f\\u52a8 kwsd2 / lx04_guard / lx_watch.sh\\uff0c\\u907f\\u514d\\u591a\\u5957\\u770b\\u95e8\\u72d7\\u4e92\\u76f8\\u6b8b\\u6740\\nT=/data/data/com.termux/files/home\\nP=/data/data/com.termux/files/usr\\nLOG=/sdcard/LX04/watch.log\\nexport HOME=$T\\nexport PREFIX=$P\\nexport PATH=$P/bin:/system/bin:/system/xbin\\nlog() { echo \"$(date \\'+%F %T\\') [recover] $*\" >> $LOG; }\\n\\ni=0\\nwhile [ \"$(getprop sys.boot_completed)\" != \"1\" ] && [ \"$i\" -lt 120 ]; do sleep 2; i=$((i+1)); done\\nsleep 6\\n\\nif ! pidof com.lx04.capsule >/dev/null 2>&1; then\\n  log \"capsule absent -> start FaceActivity\"\\n  am start -n com.lx04.capsule/.FaceActivity >/dev/null 2>&1\\n  sleep 6\\nelse\\n  log \"capsule pid=$(pidof com.lx04.capsule)\"\\nfi\\n\\nif dumpsys activity services com.lx04.capsule 2>/dev/null | grep -q \"VoiceService\"; then\\n  log \"VoiceService already registered\"\n[UNIFIED] '#!/system/bin/sh\\n# R3 unified user-space entry (idempotent, exits immediately)\\nexec /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/lx_voice_unified.py'\nH1_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T06:39:20Z",
+    "elapsed_ms": 501,
+    "cmd_sha256": "63b15f5ad09eb1b8",
+    "cmd_len": 867,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUwpkZWYgQShjKToKIHRyeToKICB"
+  }
+}
