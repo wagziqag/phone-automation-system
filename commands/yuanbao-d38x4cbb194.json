@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [D38X4_BEGIN]; echo [D38_BEGIN]; export AGENT_GW=http://127.0.0.1:18901 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GATEWAY_TEXT=x AGENT_PROTOCOL=json SMALL_LLAMA_URL=http://127.0.0.1:18200; G=$HOME/.agt_d38g; H2=$HOME/.agt_d38h; mkdir -p $G/lx04 $H2/lx04; AGENT_HOME=$G timeout 15 python3 $HOME/termux-agent/agt -y \"列出 lx04 目录内容\" 2>&1 | head -n 2; echo [GLOBAL_MEM]; cat $G/skills.json 2>/dev/null | head -c 400; echo; echo [SECOND]; cd $HOME/termux-agent; AGENT_HOME=$H2 AGENT_GLOBAL_MEM=$G/skills.json timeout 20 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -n 20; echo [D38_END]; echo END; echo [D38X4_END]; echo END"
+}
