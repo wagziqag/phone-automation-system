@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [C4_PRECHECK_BEGIN]; echo [1_GW_LOCAL]; timeout 8 curl -s -m 6 -o /dev/null -w \"HTTP=%{http_code}\" http://127.0.0.1:18901/health </dev/null; echo; echo [2_4PY_PROC]; timeout 8 sh -c 'ps -ef 2>/dev/null | grep -E \"4.py|4_patched\" | grep -v grep | head -5' </dev/null; echo [3_VER_POLL]; timeout 8 sh -c 'grep -nE \"POLL_INTERVAL|VERSION|v48\" $HOME/4.py 2>/dev/null | head -8' </dev/null; echo [4_AGENT_DIR]; timeout 8 sh -c 'ls -la $HOME/termux-agent 2>/dev/null | head -18; echo SMALL=$AGENT_SMALL' </dev/null; echo [5_HB]; timeout 8 sh -c 'cat $HOME/.agent/audit.jsonl 2>/dev/null | tail -3' </dev/null; echo [C4_PRECHECK_END]; echo END"
+}
