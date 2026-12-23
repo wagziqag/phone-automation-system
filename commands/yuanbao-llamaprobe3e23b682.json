@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [LLAMA_PROBE_BEGIN]; echo [VER]; timeout 15 llama-cli --version 2>&1 | head -3; echo [INFER]; timeout 110 llama-cli -m $HOME/models/Qwen3-0.6B-Q4_K_M.gguf -p \"只输出一行JSON，不要解释：{\"tool\":\"no_tool\"}\" -n 24 --temp 0 2>/dev/null | tail -5; echo [LLAMA_PROBE_END]; echo END"
+}
