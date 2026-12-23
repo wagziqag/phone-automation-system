@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T03:32:33Z",
+  "schema_version": "2",
+  "cmd_id": "250e24d1d71c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "250e24d1d71c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]GW alive_tiers=\"['tier0-dsh', 'tier3-llm7', 'tier3-pollinations', 'tier3-ovh']\" cooldown_s='NA' sensitive_policy='trusted-only+503'\n[2]ASR ok='True' svc='lx04-asrd' model='paraformer-zh-small'\n[3]KWS mode='kws' chunks='14774' hits='2' last_rms='275.8' vad_rms='600'\n[4]WORLD rev='1797996548' gen='2421' note='\\u5348 \\u63a2\\u7d22 n=448'\n[5]DSH st=0 'E_HTTPError'\n[6]PT 18920=000 19050=OPEN 18899=000 4000=000 8787=000 18902=OPEN\n[7]MIX '17\\tINT\\t2\\tPGA Capture Volume                       5 5\\n18\\tENUM\\t1\\tHeadset_PGAL_GAIN                        -2dB\\n19\\tENUM\\t1\\tHeadset_PGAR_GAIN                        -2dB\\n20\\tENUM\\t1\\tLineout_PGA_GAIN                         +10dB\\n21\\tENUM\\t1\\tAudio_PGA1_Setting                       +24dB\\n22\\tENUM\\t1\\tAudio_PGA2'\n[8]SVC '* ServiceRecord{686a496 u0 com.lx04.capsule/.VoiceService}\\n    intent={cmp=com.lx04.capsule/.VoiceService}'\n[9]ACT '* TaskRecord{21dadb #6187 A=com.lx04.capsule U=0 StackId=1 sz=2}\\n      affinity=com.lx04.capsule\\n      intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lx04.capsule/.SettingsActivity}\\n      realActivity=com.lx04.capsule/.SettingsActivity\\n      Acti'\n[10]PCM 'hb.json\\nseg_417483.pcm\\nseg_417484.pcm\\nseq\\nseg_417481.pcm\\nseg_417482.pcm'\n[11]HB '{\"ts\":1797996745,\"rms\":404,\"peak\":2316,\"quiet\":159442,\"thr\":200,\"floor\":77,\"ring\":\"404,12,13,13,13,12,12,13\",\"state\":\"active\",\"paused\":false}'\n[12]LXPT 18911=OPEN 18912=OPEN 18916=OPEN 18917=OPEN 18990=OPEN 18099=000 8083=000\n[13]MQTT '3'\n[14]BOOT '10-lx04-deskbus.sh|15-mi9-agent-ai.sh|20-llm-warm.sh|30-marvis-keeper.sh|80-marvis-up.sh|90-lx04-unified-autostart.sh|explore-autostart.sh|marvis_boot.sh|mount-sesame.sh|retired'\n[15]RC '[ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"'\nEND\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T03:32:27Z",
+    "elapsed_ms": 3513,
+    "cmd_sha256": "ba5fe811b775e3a4",
+    "cmd_len": 3298,
+    "cmd_head": "echo aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIFUsIHN1YnByb2Nlc3MgYXM"
+  }
+}
