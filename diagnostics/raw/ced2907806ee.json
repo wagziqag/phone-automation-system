@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T11:42:16Z",
+  "schema_version": "2",
+  "cmd_id": "ced2907806ee",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ced2907806ee",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PGQ3_BEGIN]\n[PG_BEGIN]\n[RUN]\n[POST]\n{\"command\": \"list_dir\", \"args\": {\"path\": \"lx04\"}}\n[HAS_POST] True\n[PG_END]\nEND\n[PGQ3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T11:42:09Z",
+    "elapsed_ms": 47703,
+    "cmd_sha256": "f24b57e83c971d70",
+    "cmd_len": 548,
+    "cmd_head": "echo [PGQ3_BEGIN]; echo [PG_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
