@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:07:33Z",
+  "schema_version": "2",
+  "cmd_id": "56a8abe8d383",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "56a8abe8d383",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[H3W8_BEGIN]\n[H3_BEGIN]\n[MX1]\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.82, \"p50_s\": 0.52, \"max_s\": 3.584, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 1.435, \"p50_s\": 1.344, \"max_s\": 1.624, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 0.475, \"p50_s\": 0.478, \"max_s\": 0.497, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[SHADOW] {\"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[PROMOTE_DRY] {\"promote\": false, \"reason\": \"影子证据不足\", \"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[PANEL]\n[FULL] 90 100.0 [NEG] 10 100.0\n[SCAN]\n{\"n\": 20, \"min\": 0.007949981585113576, \"p10\": 0.013420841230883484, \"p50\": 0.040118944691893775, \"p90\": 0.09126521963815268, \"max\": 0.09553912832916404, \"current_threshold\": 0.55, \"prob_gate\": \"soft (AGENT_LABEL_PROB_GATE=1 才启用)\", \"calibration\": {\"0.00-0.40\": {\"n\": 20, \"ok\": 17, \"rate\": 0.85}}, \"suggest\": \"用 p10 作保守闸门，校准后再调（D3）；本次不改默认\"}\n[H3_END]\nEND\n[H3W8_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T09:07:27Z",
+    "elapsed_ms": 45908,
+    "cmd_sha256": "8ca604bc93e2cd83",
+    "cmd_len": 702,
+    "cmd_head": "echo [H3W8_BEGIN]; echo [H3_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
