@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 70 adb -s 192.168.43.103:5555 shell 'tinymix \"Left PGA Mux\" CH0; tinymix \"Right PGA Mux\" CH1; tinymix \"AIF TX Mux\" \"Analog MIC\"; tinymix \"AIN Mux\" \"INT ADC\"; echo MIX1; tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; sleep 3; echo HB1; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; sleep 6; echo HB2; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; echo MIX2; tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo SD; ls /data/adb/service.d/; echo KWSD; ps -A -o PID,ARGS 2>/dev/null|grep kwsd2|head -3; echo FIX_END'",
+  "cmd": "timeout 70 adb -s 192.168.43.103:5555 shell 'tinymix \"Left PGA Mux\" CH0; tinymix \"Right PGA Mux\" CH1; tinymix \"AIF TX Mux\" \"Analog MIC\"; tinymix \"AIN Mux\" \"INT ADC\"; echo MIX1; tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; sleep 3; echo HB1; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; sleep 6; echo HB2; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; echo MIX2; tinymix 2>/dev/null|grep -iE \"PGA Mux|AIF TX Mux\"; echo SD; ls /data/adb/service.d/; echo KWSD; ps -A -o PID,ARGS 2>/dev/null|grep kwsd2|head -3; echo FIX_END'",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-23T07:32:34Z",
+  "request_id": "27d93e08-4ad7-402b-b0b7-69f9a6fe1767"
+}
