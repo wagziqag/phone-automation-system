@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [VTOOL9X_BEGIN]; echo [TOOL_OK]; cd $HOME/termux-agent; timeout 20 python3 agt --doctor 2>&1 | tail -3 echo [VTOOL9X_END]; echo END"
+}
