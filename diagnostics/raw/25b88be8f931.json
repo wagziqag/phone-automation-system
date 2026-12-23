@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:21:46Z",
+  "schema_version": "2",
+  "cmd_id": "25b88be8f931",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "25b88be8f931",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[C2M6_BEGIN]\n[C2_BEGIN]\n[MX1]\n[MX1_AB] HOME=/data/data/com.termux/files/home/.agt_c2\n[ACTION_JSON]  {\"proto\": \"json\", \"n\": 10, \"avg_s\": 1.244, \"p50_s\": 1.235, \"max_s\": 1.281, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[ACTION_LABEL] {\"proto\": \"label\", \"n\": 10, \"avg_s\": 0.472, \"p50_s\": 0.465, \"max_s\": 0.507, \"via_small\": 10, \"picked_cmd\": 10, \"guards\": 0, \"refuses\": 0, \"answers\": 0}\n[CHAT_JSON]  {\"proto\": \"json\", \"n\": 5, \"avg_s\": 1.533, \"p50_s\": 1.527, \"max_s\": 1.569, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[CHAT_LABEL] {\"proto\": \"label\", \"n\": 5, \"avg_s\": 0.479, \"p50_s\": 0.486, \"max_s\": 0.494, \"via_small\": 5, \"picked_cmd\": 0, \"guards\": 0, \"refuses\": 0, \"answers\": 5}\n[SHADOW] {\"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[PROMOTE_DRY] {\"promote\": false, \"reason\": \"影子证据不足\", \"runs\": 10, \"agree\": 10, \"rate\": 1.0, \"ready\": false, \"min_runs\": 50, \"min_agree\": 0.95}\n[MX1_NOTE] label 的 n_predict=1；耗时含 agt 进程启动，非纯模型前向\n[E2E]\n{\"n\": 3, \"ok\": 3, \"rate\": 100.0, \"by_kind\": {\"small_model\": 3, \"memory\": 0, \"refuse\": 0, \"empty\": 0}, \"note\": \"单次空=上游抖动(Y28)，以多次成功率为判据\"}\n[SYN]\n[SYN] 0 False\n[VOTE]\n[VOTE] True False\n[DRAIN]\n[DRAIN] 1 1\n[C2_END]\nEND\n[C2M6_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:21:40Z",
+    "elapsed_ms": 61290,
+    "cmd_sha256": "d2af2fd4fa044bfb",
+    "cmd_len": 1092,
+    "cmd_head": "echo [C2M6_BEGIN]; echo [C2_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
