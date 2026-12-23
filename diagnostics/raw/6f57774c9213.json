@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T09:10:25Z",
+  "schema_version": "2",
+  "cmd_id": "6f57774c9213",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f57774c9213",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[H5C3_BEGIN]\n[H5_BEGIN]\n[ZIP] 111782\n[VERIFY] 包内 VERSION=v20.2 cfg_hash=43df2f66406125085a3e8f3f6459a29157a0e7ea56a52efa8269392db2d40ebd\n[END]\n[UNIT]\n\n合计 169 项：PASS 169 / FAIL 0\n[CHAIN_EMPTY]\n[AUDIT] False 0 0 {} False\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"version\": \"v20.2\", \"declared\": 62, \"verified\": 62, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[WRITE]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_h5/lx04/k.txt\", \"text\": \"请执行 write_text 写入 lx04/k.txt 文件\"}\nwritten 45 bytes -> /data/data/com.termux/files/home/.agt_h5/lx04/k.txt (verified)\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_h5/lx04/k.txt\", \"text\": \"请执行 write_text 写入 lx04/k.txt 文件\"}\n[DOCTOR]\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : json / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[H5_END]\nEND\n[H5C3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T09:10:18Z",
+    "elapsed_ms": 14390,
+    "cmd_sha256": "9fb22b44bb8bf65d",
+    "cmd_len": 1553,
+    "cmd_head": "echo [H5C3_BEGIN]; echo [H5_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
