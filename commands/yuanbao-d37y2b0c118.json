@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [D37Y2_BEGIN]; echo [D37_BEGIN]; export AGENT_HOME=$HOME/.agt_d37 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_GW=http://127.0.0.1:18901 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GATEWAY_TEXT=x; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [DIRECT_LABEL]; echo '{\"question\":\"列出 lx04 目录内容\",\"gateway_text\":\"x\"}' | AGENT_PROTOCOL=label timeout 25 python3 tests/small_llama.py </dev/null; echo [DIRECT_JSON]; echo '{\"question\":\"列出 lx04 目录内容\",\"gateway_text\":\"x\"}' | AGENT_PROTOCOL=json timeout 25 python3 tests/small_llama.py </dev/null; echo [AGT_LABEL]; AGENT_PROTOCOL=label timeout 25 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -n 4; echo [AGT_GATE_ON]; AGENT_LABEL_PROB_GATE=1 AGENT_PROTOCOL=label timeout 25 python3 agt -y \"列出 lx04 目录内容\" 2>&1 | head -n 4; echo [ENV]; env | grep -E 'AGENT_|SMALL_' | head -n 20; echo [D37_END]; echo END; echo [D37Y2_END]; echo END"
+}
