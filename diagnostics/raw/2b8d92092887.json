@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T07:30:44Z",
+  "schema_version": "2",
+  "cmd_id": "2b8d92092887",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2b8d92092887",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[D16Q5_BEGIN]\n[D16_BEGIN]\n[UNIT_FAIL]\n100:[FAIL] Z26 R13 对账标题跟随 VERSION、R14 选型文档存在 -> AssertionError: \n104:合计 101 项：PASS 100 / FAIL 1\n[CLI_FULL]\nOK   doctor 自检 rc=0 expect=None :: == termux-agent doctor == | host     : localhost / aarch64 | sandbox  : /data/data/com.termux/files/home/.agt_d16cli (所有读写仅限此处) | gateway  : http://127.0.0.1:21109 | small    : 已配置: python3 /data/data/com.termux/files/ho\nOK   纯闲聊→只回答 rc=0 expect=0 :: [small_model|only-answer] NO_ACTION 我建议你这样做。 | 今天天气怎么样 | [trace:fec2c797b184]\nOK   读类→执行 rc=0 expect=0 :: [small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_d16cli/lx04\"} |  | [trace:efcbf1ee2f7e]\nOK   写类→需确认 rc=3 expect=3 :: NEED_CONFIRM route=small_model | write_text {\"path\": \"/data/data/com.termux/files/home/.agt_d16cli/lx04/cli1.txt\", \"text\": \"hi\"} | [trace:ab8a70a46e2e]\nOK   写类 -y→执行 rc=0 expect=0 :: [small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_d16cli/lx04/cli2.txt\", \"text\": \"hi\"} | written 2 bytes -> /data/data/com.termux/files/home/.agt_d16cli/lx04/cli2.txt (verified) | [trace:289ffb2656\nOK   敏感→拒绝 rc=4 expect=4 :: REFUSE route=blocked status=refuse reason=sensitive -> trusted-only | [trace:ab1ccc267b52]\nOK   原生工具→直通 rc=0 expect=0 :: [native_tools] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_d16cli/lx04/native.txt\", \"text\": \"native\"} | written 6 bytes -> /data/data/com.termux/files/home/.agt_d16cli/lx04/native.txt (verified) | [trace:b\nOK   网关502→拒绝 rc=4 expect=4 :: REFUSE route=gw_fail status=refuse reason=http_5xx: http 502 | 垫场话: 上游服务这会儿不太稳，我先不执行。 | [trace:fa70e286a77a]\nOK   网关不通→拒绝 rc=4 expect=4 :: REFUSE route=gw_policy status=refuse reason=gateway unreachable / no allow rule (403) | [trace:0e0ea4c12dac]\n落盘: ['cli2.txt', 'native.txt']\nBAD  记忆二次命中(断网关) :: (0, '[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_d16mem/lx04\"} |  | [trace:ef581d476b88]') -> (4, 'REFUSE route=gw_policy status=refuse reason=gateway unreachable / no allow rule (403) | [trace:87c2a29b9b25]')\n记忆库: 0 条 []\n\n失败用例数: 1\n[D16_END]\nEND\n[D16Q5_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T07:30:39Z",
+    "elapsed_ms": 5644,
+    "cmd_sha256": "fc1eab2768444f3f",
+    "cmd_len": 542,
+    "cmd_head": "echo [D16Q5_BEGIN]; echo [D16_BEGIN]; export AGENT_HOME=$HOM"
+  }
+}
