@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T04:04:46Z",
+  "schema_version": "2",
+  "cmd_id": "665c7fc42a3d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "665c7fc42a3d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[C4_PRECHECK_BEGIN]\n[1_GW_LOCAL]\nHTTP=200\n[2_4PY_PROC]\nu0_a264  13944 13488  0  2022 ?        00:01:24 python3 /data/data/com.termux/files/home/omni_fallback_gateway.py\nu0_a264  19155 31438  2  2022 pts/0    00:04:16 python 4.py\nu0_a264  25909     1  0  2022 ?        00:00:04 python3 lx04/asrd.py\nu0_a264  31498     1  1  2022 ?        00:23:04 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor 3 --limit 3\n[3_VER_POLL]\n72:POLL_INTERVAL = 5.0\n73:VERSION = \"v50.2\"\n92:RUNNER_POLL_INTERVAL = float(os.environ.get(\"RUNNER_POLL_INTERVAL\", \"15\"))\n106:# v48: token 支持文件回退，避免 keeper/systemd 未继承 env 时鉴权空转成完全放行\n539:    SCHEMA_VERSION = \"1.0\"\n583:            if data.get(\"_schema_version\") != self.SCHEMA_VERSION:\n587:            return {\"_schema_version\": self.SCHEMA_VERSION, \"results\": [], \"_last_event_id\": 0}\n703:            snap = {\"_schema_version\": self.SCHEMA_VERSION, \"stats\": dict(self._stats),\n[4_AGENT_DIR]\nSMALL=\n[5_HB]\n[C4_PRECHECK_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T04:04:42Z",
+    "elapsed_ms": 199,
+    "cmd_sha256": "ba23ef525da1f995",
+    "cmd_len": 641,
+    "cmd_head": "echo [C4_PRECHECK_BEGIN]; echo [1_GW_LOCAL]; timeout 8 curl "
+  }
+}
