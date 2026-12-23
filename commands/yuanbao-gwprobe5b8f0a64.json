@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [GW_PROBE_BEGIN]; echo [1_HEALTH]; timeout 8 curl -s -m 6 http://127.0.0.1:18901/health </dev/null | head -c 700; echo; echo [2_MODELS]; timeout 8 curl -s -m 6 -o /dev/null -w \"HTTP=%{http_code}\" http://127.0.0.1:18901/v1/models </dev/null; echo; echo [3_PY_MODELS]; timeout 8 sh -c 'python3 -V 2>&1; ls -la $HOME/models 2>/dev/null | head -12; echo PY_OK' </dev/null; echo [4_HOME]; timeout 8 sh -c 'df -h $HOME | tail -1; echo HOME=$HOME; id -u' </dev/null; echo [GW_PROBE_END]; echo END"
+}
