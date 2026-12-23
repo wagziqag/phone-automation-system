@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "d7a433cc2d80",
-  "status": "ok",
+  "id": "2671feaa3d43",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "[REAL_CHAIN]\n[1_CHAT]\n[small_model|only-answer] 我无法直接获取你当前位置的实时天气。请告诉我你所在的城市（或具体地区），我可以帮你查询今天的天气情况。\n[2_WRITE]\nREFUSE route=gw_down status=refuse reason=TimeoutError\n[3_READ]\nREFUSE route=gw_http status=refuse reason=http 402\n[4_RECALL]\nREFUSE route=gw_http status=refuse reason=http 402\n[STATS]\n成功步骤 0 条（存于 /data/data/com.termux/files/home/.agt_real/skills.json）：\n[LLAMA]\n/data/data/com.termux/files/usr/bin/llama-cli\n/data/data/com.termux/files/usr/bin/llama-server\n/data/data/com.termux/files/home/models/Qwen3-0.6B-Q4_K_M.gguf\n/data/data/com.termux/files/home/models/Qwen3-1.7B-Q4_K_M.gguf\n[END]\nEND\n",
-  "output_b64": "W1JFQUxfQ0hBSU5dClsxX0NIQVRdCltzbWFsbF9tb2RlbHxvbmx5LWFuc3dlcl0g5oiR5peg5rOV55u05o6l6I635Y+W5L2g5b2T5YmN5L2N572u55qE5a6e5pe25aSp5rCU44CC6K+35ZGK6K+J5oiR5L2g5omA5Zyo55qE5Z+O5biC77yI5oiW5YW35L2T5Zyw5Yy677yJ77yM5oiR5Y+v5Lul5biu5L2g5p+l6K+i5LuK5aSp55qE5aSp5rCU5oOF5Ya144CCClsyX1dSSVRFXQpSRUZVU0Ugcm91dGU9Z3dfZG93biBzdGF0dXM9cmVmdXNlIHJlYXNvbj1UaW1lb3V0RXJyb3IKWzNfUkVBRF0KUkVGVVNFIHJvdXRlPWd3X2h0dHAgc3RhdHVzPXJlZnVzZSByZWFzb249aHR0cCA0MDIKWzRfUkVDQUxMXQpSRUZVU0Ugcm91dGU9Z3dfaHR0cCBzdGF0dXM9cmVmdXNlIHJlYXNvbj1odHRwIDQwMgpbU1RBVFNdCuaIkOWKn+atpemqpCAwIOadoe+8iOWtmOS6jiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3JlYWwvc2tpbGxzLmpzb27vvInvvJoKW0xMQU1BXQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9sbGFtYS1jbGkKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9iaW4vbGxhbWEtc2VydmVyCi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL21vZGVscy9Rd2VuMy0wLjZCLVE0X0tfTS5nZ3VmCi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL21vZGVscy9Rd2VuMy0xLjdCLVE0X0tfTS5nZ3VmCltFTkRdCkVORAo=",
-  "stderr": "",
-  "received_at": "2026-12-23T04:15:40Z",
+  "exit_code": "-1",
+  "output": "",
+  "output_b64": "",
+  "stderr": "TIMEOUT(90s)",
+  "received_at": "2026-12-23T04:18:47Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
