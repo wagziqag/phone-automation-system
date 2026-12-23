@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-23T08:11:46Z",
+  "schema_version": "2",
+  "cmd_id": "432f60fc5e80",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "432f60fc5e80",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[MIX] '26\\tINT\\t2\\tDmic Ch Phase                            0 0\\n27\\tBOOL\\t1\\tDmic Rate Mode                           Off\\n73\\tENUM\\t1\\tLeft PGA Mux                             CH0\\n74\\tENUM\\t1\\tRight PGA Mux                            CH1\\n75\\tENUM\\t1\\tAIF TX Mux                               Analog MIC\\n78\\tBOOL\\t1\\tDMIC Data Gen Switch                     Off\\n79\\tBOOL\\t1\\tAMIC Data Gen Switch                     Off'\n[HB] '{\"ts\":1798013490,\"rms\":5752,\"peak\":21480,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"5752,5757,5751,5751,5751,5748,5752,5750\",\"state\":\"active\",\"paused\":false}'\n[PROC] '3395 python3 /data/data/com.termux/files/home/lxwatch.py\\n 3403 python3 /data/data/com.termux/files/home/lx04/agent_server.py\\n 3413 python3 /data/data/com.termux/files/home/sayd.py\\n 4374 python3 /data/data/com.termux/files/home/wake_asr.py\\n14123 python3 /data/data/com.termux/files/home/wake_daemon.py'\n[WAW] '16:11:08 empty segs=13 r=8132 nf=8\\n16:11:14 empty segs=13 r=8134 nf=8\\n16:11:20 empty segs=13 r=8137 nf=8\\n16:11:26 empty segs=13 r=8131 nf=8'\n[WAKE] '2026-12-23 16:11:20 [say +0s] \\u6211\\u6ca1\\u542c\\u6e05\\uff0c\\u518d\\u8bf4\\u4e00\\u904d\\u561b\\n2026-12-23 16:11:23 [hud-face +2s] idle(stop)\\n2026-12-23 16:11:23 [idle +2s] end'\n[KWSD] '2026-12-23 10:49:13 WAKE_HIT \\u5c0f\\u8c46\\u5305'\n[WASR] '5:REQ = \"/sdcard/LX04/wake.req\"\\n7:ACK = \"http://127.0.0.1:18911/play?path=/sdcard/LX04/ack.wav\"\\n11:NF0 = 10.0\\n12:THR_MIN = 30.0\\n13:QUIET_K = 1.35\\n14:FOLLOW = 10.0\\n15:ECHO_ACK = (\"\\u6211\\u6765\\u4e86\",\"\\u6765\\u4e86\",\"\\u6211\\u5728\",\"\\u6211\\u5728\\u5462\",\"\\u5728\\u7684\",\"\\u8c46\\u5305\\u8c46\\u5305\",\"\\u6211\\u6ca1\\u542c\\u6e05\",\"\\u518d\\u8bf4\\u4e00\\u904d\")  # ACK_ECHO_FILTER          # \\u5e94\\u7b54\\u97f3\\u4e4b\\u540e\\u7684\\u8ffd\\u95ee\\u7a97\\u53e3\\n86:        thr = max(THR_MIN, nf * 2.2)\\n98:            quiet_run = quiet_run + 1 if r < max(14.0, nf * QUIET_K) else 0\\n121:                    log(\"junk [%s] segs=%d\" % (txt[:10], segs))\\n145:                    if txt in ECHO_ACK or len(txt) < 3:'\n[SAYMS] '/sdcard/LX04/wawake.log:15:09:45 WAKE [\\u8c46\\u5305\\u8c46\\u5305] ack+follow\\n/sdcard/LX04/wawake.log:15:09:53 FOLLOW [\\u4eca\\u5929\\u5929\\u6c14\\u5982\\u4f55] -> [T:\\u4eca\\u5929\\u5929\\u6c14\\u5982\\u4f55]\\n/sdcard/LX04/wawake.log:15:11:40 WAKE [\\u8c46\\u5305\\u8c46\\u5305] ack+follow\\n/sdcard/LX04/wawake.log:15:11:48 FOLLOW [\\u73b0\\u5728\\u5929\\u6c14\\u5982\\u4f55] -> [T:\\u73b0\\u5728\\u5929\\u6c14\\u5982\\u4f55]\\n/sdcard/LX04/wawake.log:15:28:07 WAKE [\\u8c46\\u5305\\u8c46\\u5305] ack+follow\\n/sdcard/LX04/wawake.log:15:28:12 FOLLOW [\\u6765\\u4e86] -> [T:\\u6765\\u4e86]\\n/sdcard/LX04/wawake.log:15:32:49 WAKE [\\u8c4\n[MPORTS] '18918 200 11 5\\n18915 200 42318 3778\\n18914 200 199 3\\n18901 200 1072 3\\n18902 401 106 22'\n[LPORTS] '18911= 18912= 18916= 18917= 18918= 18990= 18099='\n[TTSDIR] 'total 120968\\ndrwx------. 2 u0_a264 u0_a264      4096 Dec 15 11:19 cache\\n-rw-------. 1 u0_a264 u0_a264     59154 Dec 23 16:01 date.fst\\n-rw-------. 1 u0_a264 u0_a264   2457843 Dec 15 11:19 lexicon.txt\\n-rw-------. 1 u0_a264 u0_a264 121266652 Dec 15 11:19 model.onnx\\n-rw-------. 1 u0_a264 u0_a264     64482 Dec 23 16:01 number.fst\\n-rw-------. 1 u0_a264 u0_a264       331 Dec 15 11:18 tokens.txt'\n[M19050] '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 31728, \"hits\": 3, \"last_rms\": 30460.8, \"vad_rms\": 600}'\nV5A_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-23T08:11:38Z",
+    "elapsed_ms": 6106,
+    "cmd_sha256": "d0fb2db7f0df7cc9",
+    "cmd_len": 2918,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyx0aW1lCmRlZiBSKGMsYWRiPUZ"
+  }
+}
