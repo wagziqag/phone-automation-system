@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "132e312a7b1d",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V13_BEGIN]\nZIP 43498\n[UNIT]\n\n合计 61 项：PASS 61 / FAIL 0\n[O2_ANSWER]\n[small_model|only-answer] NO_ACTION x\n[trace:430bf0483477]\n[O1_GATE]\nagent_core.Deny: schema: write_text path must be a file (got 'lx04')\n[CHAIN]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_v13/lx04/v13.txt\", \"text\": \"请写入\"}\nwritten 9 bytes -> /data/data/com.termux/files/home/.agt_v13/lx04/v13.txt (verified)\n[trace:eac95ce65efc]\n[RECALL]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_v13/lx04\"}\nv13.txt\n[trace:053b69019cc2]\n[GUARD_AUDIT]\n1\n[DOCTOR]\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 2\n结论     : OK\n[V13_END]\nEND\n",
+  "output_b64": "W1YxM19CRUdJTl0KWklQIDQzNDk4CltVTklUXQoK5ZCI6K6hIDYxIOmhue+8mlBBU1MgNjEgLyBGQUlMIDAKW08yX0FOU1dFUl0KW3NtYWxsX21vZGVsfG9ubHktYW5zd2VyXSBOT19BQ1RJT04geApbdHJhY2U6NDMwYmYwNDgzNDc3XQpbTzFfR0FURV0KYWdlbnRfY29yZS5EZW55OiBzY2hlbWE6IHdyaXRlX3RleHQgcGF0aCBtdXN0IGJlIGEgZmlsZSAoZ290ICdseDA0JykKW0NIQUlOXQpbc21hbGxfbW9kZWxdIHdyaXRlX3RleHQgeyJwYXRoIjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfdjEzL2x4MDQvdjEzLnR4dCIsICJ0ZXh0IjogIuivt+WGmeWFpSJ9CndyaXR0ZW4gOSBieXRlcyAtPiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3YxMy9seDA0L3YxMy50eHQgKHZlcmlmaWVkKQpbdHJhY2U6ZWFjOTVjZTY1ZWZjXQpbUkVDQUxMXQpbc21hbGxfbW9kZWxdIGxpc3RfZGlyIHsicGF0aCI6ICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X3YxMy9seDA0In0KdjEzLnR4dApbdHJhY2U6MDUzYjY5MDE5Y2MyXQpbR1VBUkRfQVVESVRdCjEKW0RPQ1RPUl0KZ3dfdG9vbHMgOiBGYWxzZSAocGxhaW46Y2hhdCkg4oaSIOaWh+acrOKGkuWwj+aooeWei+KGkuaJp+ihjApjaGF0ICAgICA6IEhUVFAgMjAwIC8g5q2j5bi4Cmd3X2ZhaWxzIDogMCAocnVudGltZT0wIHRlc3Q9MCwgbGFzdD1Ob25lIE5vbmUpCm1lbV9pdGVtczogMgrnu5PorrogICAgIDogT0sKW1YxM19FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-23T05:20:48Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
