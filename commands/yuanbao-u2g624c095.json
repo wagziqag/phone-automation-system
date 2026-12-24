@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [U2G6_BEGIN]; echo [U2_BEGIN]; export AGENT_HOME=$HOME/.agt_u2 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [ARCHIVE]; timeout 25 python3 scripts/archive_drill.py 2>&1 | tail -n 2; echo [SERVICE]; timeout 25 python3 scripts/service_drill.py 2>&1 | tail -n 2; echo [SHADOW4B]; timeout 20 python3 scripts/shadow4b_gate.py 2>&1 | tail -n 1; echo [DEFAULT]; timeout 20 python3 scripts/default_protocol.py label 2>&1 | tail -n 1; timeout 15 python3 scripts/default_protocol.py status 2>&1 | tail -n 1; echo [U2_END]; echo END; echo [U2G6_END]; echo END"
+}
