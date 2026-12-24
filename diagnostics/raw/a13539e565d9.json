@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:32:56Z",
+  "schema_version": "2",
+  "cmd_id": "a13539e565d9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a13539e565d9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[U1A5_BEGIN]\n[U1_BEGIN]\n[ZIP] 130141\n[VERIFY] 包内 VERSION=v22.0 cfg_hash=13f020cf1b7e0be997c76004ab982f44a77b68edb1b2fd2e08d1d995758d9046\n[END]\n[UNIT]\n\n合计 195 项：PASS 195 / FAIL 0\n[INTENT]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_u1/lx04/u.txt\", \"text\": \"u.txt\"}\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_u1/lx04/u.txt (verified)\n[trace:a4a1f0047ccb]\n[VETO_AUDIT]\n[VETOS] ['veto:list_dir->write_text']\n[U1_END]\nEND\n[U1A5_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:32:49Z",
+    "elapsed_ms": 26520,
+    "cmd_sha256": "9dfeb00afcc11dde",
+    "cmd_len": 1335,
+    "cmd_head": "echo [U1A5_BEGIN]; echo [U1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
