@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:10:45Z",
+  "schema_version": "2",
+  "cmd_id": "096fa8eff7b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "096fa8eff7b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[P3]DIRS\nlx04_verify.js\nparse_intent.js\nselftest_matrix.txt\nworld_bridge.js\nworld_core.js\n---SD---\nbg\ncapsule.log\ndesk.log\ndesktop_v3.html\ndesktop_v3.html.bak1222b\ndesktop_v3.html.bak_1222\ndesktop_v3.html.bak_STEP2\ndesktop_v3.html.bak_preHARU_1125\ndesktop_v3.html.bak_preHARU_1126\ndesktop_v3.html.bak_preHARU_1131\ndesktop_v3.html.bak_preL2DFIX_1105\ndesktop_v3.html.bak_preL2DTEST\ndesktop_v3.html.bak_preNATIVEONLY_1200\ndesktop_v3.html.bak_preNATIVE_1153\ndesktop_v3.html.bak_prePANEL\nevo.json\nharu.html\nharu_core.js\nhud.dbg\nhud.state\nintent.txt\ninteract.json\nl2d.mouth\nl2d.on\nl2dtest.html\n[P3]HARUDIR\n---LXSRC---\n[P3]PORTS\n18916 /health 200 b'{\"ok\":true,\"busy\":false,\"dir\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files\"}'\n18917 /params 200 b'{\"ok\":true,\"file\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/capsule_params.json\",\"v\":{}}'\n18912 /stat 200 b'{\"api\": 0, \"hit\": 0, \"miss\": 0, \"synth_ms\": 0, \"play_ms\": 0, \"interrupt\": 0}'\n18911 /play 200 b'nofile'\n[P3]DATA\n    8.2M\t/sdcard/LX04/tts/cache\n[P3]DEV\n{\"ok\":true,\"seq\":80,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798089040850}\nV12P3_END\n",
+    "stderr": "/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n",
+    "timestamp": "2026-12-24T05:10:42Z",
+    "elapsed_ms": 1133,
+    "cmd_sha256": "6b3386de9a61f2a4",
+    "cmd_len": 1166,
+    "cmd_head": "A='adb -s 192.168.43.103:5555 shell'; echo [P3]DIRS; timeout"
+  }
+}
