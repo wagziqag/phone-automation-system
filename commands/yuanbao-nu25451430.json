@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [NU25_BEGIN]; echo [N_BEGIN]; sleep 30; export AGENT_HOME=$HOME/.agt_v25k AGENT_ZIP=$HOME/_v259.zip AGENT_GW=http://127.0.0.1:18901; cd $HOME/termux-agent; echo [NO_RESIDENT]; timeout 15 python3 -c 'import os,glob;h=[p for p in glob.glob(\"/proc/*/cmdline\") if b\"longrun.py\" in (open(p,\"rb\").read() or b\"\") and b\"_loop\" in (open(p,\"rb\").read() or b\"\")];print(\"[NO_RESIDENT]\",(\"alive=\"+str(len(h)) if h else \"auto_exited=True 非常驻\"))' </dev/null; echo [REDLINE]; timeout 15 python3 scripts/redline_check.py 2>&1 | tail -n 1; echo [MANIFEST]; timeout 25 python3 scripts/manifest_verify.py 2>&1 | tail -n 1; echo [FACTS]; timeout 15 python3 scripts/facts_lint.py 2>&1 | tail -n 1; echo [DOCTOR]; timeout 15 python3 agt --doctor 2>&1 | tail -n 2; echo [N_END]; echo END; echo [NU25_END]; echo END"
+}
