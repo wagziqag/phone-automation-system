@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_OWNER1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo O1_WRITERS; timeout 12 grep -rln 'research_state.json\\|auto_research_evidence.jsonl' $D --include=*.py 2>/dev/null | grep -v '\\.bak\\|tmpc\\|/temp/' | head -12; echo O2_DRYRUN; timeout 8 sed -n '1091,1135p' $D/explore_server.py; echo O3_ROUTE; timeout 8 sed -n '3050,3062p' $D/explore_server.py; echo O4_P112; timeout 10 grep -n 'research_state\\|auto_research\\|AutoResearch\\|iteration' $D/_p112_run.py | head -12; echo END",
+  "cmd": "echo SES_OWNER1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo O1_WRITERS; timeout 12 grep -rln 'research_state.json\\|auto_research_evidence.jsonl' $D --include=*.py 2>/dev/null | grep -v '\\.bak\\|tmpc\\|/temp/' | head -12; echo O2_DRYRUN; timeout 8 sed -n '1091,1135p' $D/explore_server.py; echo O3_ROUTE; timeout 8 sed -n '3050,3062p' $D/explore_server.py; echo O4_P112; timeout 10 grep -n 'research_state\\|auto_research\\|AutoResearch\\|iteration' $D/_p112_run.py | head -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:42:19Z",
+  "request_id": "757160c6-add6-4a4f-bc31-aa8330be93b0"
+}
