@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:03:04Z",
+  "schema_version": "2",
+  "cmd_id": "17c86231c19d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "17c86231c19d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QK25_BEGIN]\n[QK_BEGIN]\n[MANIFEST]\n{\"version\": \"v27.4\", \"declared\": 118, \"verified\": 118, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[FACTS]\n{\"facts_version\": \"v27.4\", \"issues\": [], \"ok\": true, \"applied\": false}\n[SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 21, \"resume_from\": null, \"resume_title\": null, \"done_count\": 22, \"updated_at\": \"2026-12-24T03:53:15Z\"}\n[VERIFY]\n{\"steps\": 22, \"done\": 22, \"validated\": 18, \"missing\": [{\"step\": \"W6\", \"artifact\": \"v26.9_继续全部推进与分析报告.md\"}], \"artifact_kinds\": \"file / receipt_ref / remote_artifact (Y103)\", \"note\": \"只读重验；缺失仅告警，不自动回退 step_index（AIP-112 validate 语义）\", \"applied\": false, \"resume_from\": null}\n[QK_END]\nEND\n[QK25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:03:00Z",
+    "elapsed_ms": 509,
+    "cmd_sha256": "8b15083b32ff58e7",
+    "cmd_len": 570,
+    "cmd_head": "echo [QK25_BEGIN]; echo [QK_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
