@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:58:15Z",
+  "schema_version": "2",
+  "cmd_id": "8bc3966ee925",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8bc3966ee925",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QH25_BEGIN]\n[QH_BEGIN]\n[GW] /health 200 {'alive_tiers': ['tier0-dsh', 'tier3-llm7', 'tier3-pollinations', 'tier3-ovh'], 'sensitive_policy': 'trusted-only+503'} models 0\n[GW] /v1/models 200 {} models 26\n[QH_END]\nEND\n[QH25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:58:08Z",
+    "elapsed_ms": 202,
+    "cmd_sha256": "5399cff787a7095d",
+    "cmd_len": 713,
+    "cmd_head": "echo [QH25_BEGIN]; echo [QH_BEGIN]; timeout 20 python3 -c '\n"
+  }
+}
