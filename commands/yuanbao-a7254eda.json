@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DEX3_BEGIN; timeout 30 python3 -c 'import glob,zipfile,os,hashlib; B=\"/data/data/com.termux/files/home/Sesame-AG\"; old=B+\"/backup/new_universal.apk\"; new=[x for x in glob.glob(B+\"/app/build/outputs/apk/**/*.apk\",recursive=True) if \"universal\" in x][0]; f=lambda p:(lambda z: (len([n for n in z.namelist() if n.endswith(\".dex\")]), b\"\".join(z.read(n) for n in sorted(n for n in z.namelist() if n.endswith(\".dex\")))))(zipfile.ZipFile(p)); a,ba=f(old); b,bb=f(new); print(\"OLD\",a,hashlib.md5(ba).hexdigest()[:12],len(ba)); print(\"NEW\",b,hashlib.md5(bb).hexdigest()[:12],len(bb)); print(\"DIFF\",sum(1 for x,y in zip(ba,bb) if x!=y),abs(len(ba)-len(bb))); print(\"CLS\",b\"ExplorationBudget\" in bb,b\"AutoResearchManager\" in bb)' 2>&1 | tail -5; echo END",
+  "cmd": "echo SES_DEX3_BEGIN; timeout 30 python3 -c 'import glob,zipfile,os,hashlib; B=\"/data/data/com.termux/files/home/Sesame-AG\"; old=B+\"/backup/new_universal.apk\"; new=[x for x in glob.glob(B+\"/app/build/outputs/apk/**/*.apk\",recursive=True) if \"universal\" in x][0]; f=lambda p:(lambda z: (len([n for n in z.namelist() if n.endswith(\".dex\")]), b\"\".join(z.read(n) for n in sorted(n for n in z.namelist() if n.endswith(\".dex\")))))(zipfile.ZipFile(p)); a,ba=f(old); b,bb=f(new); print(\"OLD\",a,hashlib.md5(ba).hexdigest()[:12],len(ba)); print(\"NEW\",b,hashlib.md5(bb).hexdigest()[:12],len(bb)); print(\"DIFF\",sum(1 for x,y in zip(ba,bb) if x!=y),abs(len(ba)-len(bb))); print(\"CLS\",b\"ExplorationBudget\" in bb,b\"AutoResearchManager\" in bb)' 2>&1 | tail -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:34:46Z",
+  "request_id": "a7254eda-a9e2-47b3-9c61-ac754d2b44da"
+}
