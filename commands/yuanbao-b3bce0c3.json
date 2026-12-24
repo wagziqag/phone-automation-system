@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [HOOK]; date -u +%FT%TZ\ncd $HOME || exit 1\ncp hotpush.sh hotpush.sh.bak_a6_$(date +%s) && echo [BACKUP_OK]\ntimeout 20 python3 -c \"p='$HOME/hotpush.sh';s=open(p).read();h='\\n# A6 自视黑块自检（推送后一次性，不新增常驻进程）\\ntimeout 60 python3 \\$HOME/b1a6_guard.py --check-only 2>&1 | tail -6\\n';s=s if 'b1a6_guard.py' in s else s+h;open(p,'w').write(s);print('[PATCH]',len(s))\"\ntimeout 5 grep -n 'b1a6_guard\\|A6 ' hotpush.sh | tail -4\ntimeout 10 bash -n hotpush.sh && echo [SYNTAX_OK]\necho [A6_RECHECK]\ntimeout 60 python3 b1a6_guard.py --check-only 2>&1 | tail -8\necho [HOT_VER]\ntimeout 5 grep -n 'L2D_LAYER' hotpub/avatar.html | head -3 | cut -c1-120\necho [END]",
+  "cmd": "echo [HOOK]; date -u +%FT%TZ\ncd $HOME || exit 1\ncp hotpush.sh hotpush.sh.bak_a6_$(date +%s) && echo [BACKUP_OK]\ntimeout 20 python3 -c \"p='$HOME/hotpush.sh';s=open(p).read();h='\\n# A6 自视黑块自检（推送后一次性，不新增常驻进程）\\ntimeout 60 python3 \\$HOME/b1a6_guard.py --check-only 2>&1 | tail -6\\n';s=s if 'b1a6_guard.py' in s else s+h;open(p,'w').write(s);print('[PATCH]',len(s))\"\ntimeout 5 grep -n 'b1a6_guard\\|A6 ' hotpush.sh | tail -4\ntimeout 10 bash -n hotpush.sh && echo [SYNTAX_OK]\necho [A6_RECHECK]\ntimeout 60 python3 b1a6_guard.py --check-only 2>&1 | tail -8\necho [HOT_VER]\ntimeout 5 grep -n 'L2D_LAYER' hotpub/avatar.html | head -3 | cut -c1-120\necho [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:14:15Z",
+  "request_id": "b3bce0c3-4cd5-4a81-aa9a-da2beb19f941"
+}
