@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_SEM1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo M1_RECORD; timeout 10 sed -n '75,105p' $P/ResearchState.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1800])'; echo M2_ACCEPTS; timeout 10 sed -n '110,140p' $P/ExplorationBudget.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1200])'; echo END",
+  "cmd": "echo SES_SEM1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo M1_RECORD; timeout 10 sed -n '75,105p' $P/ResearchState.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1800])'; echo M2_ACCEPTS; timeout 10 sed -n '110,140p' $P/ExplorationBudget.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1200])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:27:57Z",
+  "request_id": "12ada4fc-fb6d-489f-b272-ea4cf0da4314"
+}
