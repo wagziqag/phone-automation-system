@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_A_EXEC_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; cd $D; echo A_FORCE; timeout 45 python3 -c 'import json,gate3; r=gate3.canary_tick(force=True,budget=3); print(\"FORCE_OK\",\"ran\",r.get(\"ran\"),\"pass\",r.get(\"canary_pass\"),\"skipped\",r.get(\"skipped_n\"),\"done\",r.get(\"queue_done_n\"),\"next_in\",r.get(\"next_in_s\")); print(\"RESULTS\",json.dumps(r.get(\"results\",[]),ensure_ascii=True)[:420])' 2>&1 | head -8; echo A_SCHED_MT; timeout 8 stat -c '%y %s' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/canary_schedule.json; echo A_LAUNCH; (setsid bash $D/gate_tick.sh > $D/gate_tick.out 2>&1 < /dev/null &); sleep 2; echo LAUNCHED; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep gate_tick | grep -v grep | head -3; echo A_TAIL; timeout 8 tail -c 250 $D/gate_tick.out 2>/dev/null; echo; echo END",
+  "cmd": "echo SES_A_EXEC_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; cd $D; echo A_FORCE; timeout 45 python3 -c 'import json,gate3; r=gate3.canary_tick(force=True,budget=3); print(\"FORCE_OK\",\"ran\",r.get(\"ran\"),\"pass\",r.get(\"canary_pass\"),\"skipped\",r.get(\"skipped_n\"),\"done\",r.get(\"queue_done_n\"),\"next_in\",r.get(\"next_in_s\")); print(\"RESULTS\",json.dumps(r.get(\"results\",[]),ensure_ascii=True)[:420])' 2>&1 | head -8; echo A_SCHED_MT; timeout 8 stat -c '%y %s' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/canary_schedule.json; echo A_LAUNCH; (setsid bash $D/gate_tick.sh > $D/gate_tick.out 2>&1 < /dev/null &); sleep 2; echo LAUNCHED; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep gate_tick | grep -v grep | head -3; echo A_TAIL; timeout 8 tail -c 250 $D/gate_tick.out 2>/dev/null; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:52:26Z",
+  "request_id": "f948516d-0f1c-4b36-b744-c3350de24276"
+}
