@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:20:58Z",
+  "schema_version": "2",
+  "cmd_id": "fde814f7dbc1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fde814f7dbc1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VU25_BEGIN]\n[V_BEGIN]\n[S8_DONE]\n{\"done\": \"S8\", \"step_index\": 7, \"next\": null, \"all_done\": true}\n[FINAL_SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 7, \"resume_from\": null, \"resume_title\": null, \"done_count\": 8, \"updated_at\": \"2026-12-24T03:20:54Z\"}\n[STATE_MQTT]\n[STATE] True 4 trusted-only+503 7\n[V_END]\nEND\n[VU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:20:54Z",
+    "elapsed_ms": 374,
+    "cmd_sha256": "4e08a32df889c6c6",
+    "cmd_len": 749,
+    "cmd_head": "echo [VU25_BEGIN]; echo [V_BEGIN]; export STATE_FILE=$HOME/s"
+  }
+}
