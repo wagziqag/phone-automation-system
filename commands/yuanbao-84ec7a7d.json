@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BRIDGE1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo R1_8080; timeout 10 python3 -c 'import socket; s=socket.socket(); s.settimeout(2); print(\"CONNECT_8080\",s.connect_ex((\"127.0.0.1\",8080)))'; echo R2_REQRESP; timeout 12 python3 -c 'import os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [print(\"F\",f,os.path.getsize(S+\"/\"+f) if os.path.exists(S+\"/\"+f) else -1,int(time.time()-os.path.getmtime(S+\"/\"+f)) if os.path.exists(S+\"/\"+f) else -1) for f in [\"requests.json\",\"responses.json\"]]'; echo R3_BRIDGE; timeout 10 grep -n 'research_state\\|auto_research_evidence\\|iteration\\|inconclusive' $D/_bridge.py | head -20; echo R4_MAINT; timeout 10 grep -n 'research_state\\|auto_research_evidence\\|iteration' $D/explore_maintenance.py | head -12; echo R5_PROCS; timeout 10 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'zygote|AlipayGphone|lspd|lsposed' | grep -v grep | head -8; echo END",
+  "cmd": "echo SES_BRIDGE1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo R1_8080; timeout 10 python3 -c 'import socket; s=socket.socket(); s.settimeout(2); print(\"CONNECT_8080\",s.connect_ex((\"127.0.0.1\",8080)))'; echo R2_REQRESP; timeout 12 python3 -c 'import os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [print(\"F\",f,os.path.getsize(S+\"/\"+f) if os.path.exists(S+\"/\"+f) else -1,int(time.time()-os.path.getmtime(S+\"/\"+f)) if os.path.exists(S+\"/\"+f) else -1) for f in [\"requests.json\",\"responses.json\"]]'; echo R3_BRIDGE; timeout 10 grep -n 'research_state\\|auto_research_evidence\\|iteration\\|inconclusive' $D/_bridge.py | head -20; echo R4_MAINT; timeout 10 grep -n 'research_state\\|auto_research_evidence\\|iteration' $D/explore_maintenance.py | head -12; echo R5_PROCS; timeout 10 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'zygote|AlipayGphone|lspd|lsposed' | grep -v grep | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:43:21Z",
+  "request_id": "84ec7a7d-1fc5-4603-9daa-cb5188b0330e"
+}
