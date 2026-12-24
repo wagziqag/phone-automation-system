@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUILD1_BEGIN; cd $HOME/Sesame-AG && timeout 78 ./gradlew assembleDebug --offline > $HOME/sesame_build_falsestate.log 2>&1; echo BUILD_RC=$?; echo LOG_TAIL; timeout 8 tail -c 1000 $HOME/sesame_build_falsestate.log; echo; echo APK_MTIME; timeout 8 ls -l app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6; echo END",
+  "cmd": "echo SES_BUILD1_BEGIN; cd $HOME/Sesame-AG && timeout 78 ./gradlew assembleDebug --offline > $HOME/sesame_build_falsestate.log 2>&1; echo BUILD_RC=$?; echo LOG_TAIL; timeout 8 tail -c 1000 $HOME/sesame_build_falsestate.log; echo; echo APK_MTIME; timeout 8 ls -l app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:21:40Z",
+  "request_id": "32a3f9f6-174e-49bc-b519-69338725f7c3"
+}
