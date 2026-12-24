@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [CU25_BEGIN]; echo [C_BEGIN]; export AGENT_HOME=$HOME/.agt_v25c SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [U8_REALPKG]; timeout 20 python3 scripts/lxp_license_gate.py $HOME/_v251.zip 2>&1 | tail -n 1; echo [FORGET_APPLY]; AGENT_FORGET_APPLY=1 AGENT_GOVERNOR_LEVEL=A2 timeout 20 python3 scripts/forget.py \"lx04\" 2>&1 | tail -n 1; echo [MARKS]; timeout 10 python3 -c 'import os,json;p=os.path.join(os.environ[\"AGENT_HOME\"],\"forget_marks.jsonl\");d=[json.loads(x) for x in open(p)] if os.path.exists(p) else [];print(\"[MARKS]\",len(d),\"no_relearn=\",all(x.get(\"no_relearn\") for x in d))' </dev/null; echo [REAL_GW_LABEL]; timeout 45 python3 agt -y \"在 lx04 下新建 c.txt 文件\" 2>&1 | tail -n 3; echo [C_END]; echo END; echo [CU25_END]; echo END"
+}
