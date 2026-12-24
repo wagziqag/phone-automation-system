@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G3VER_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Y1_TICK; timeout 60 python3 -c 'import time,gate3; t=time.time(); r=gate3.canary_tick(force=True,budget=1); print(\"ELAPSED\",round(time.time()-t,1),\"ran\",r.get(\"ran\"),\"pass\",r.get(\"canary_pass\")); [print(\"R\",x.get(\"id\"),x.get(\"level\")) for x in r.get(\"results\",[])]' 2>&1 | tail -5; echo Y2_SCHED; timeout 10 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"cs_hit\",c.get(\"hit_n\"),\"cs_pass\",c.get(\"passed_n\"),\"cs_age\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\"))); print(\"cs_levels\",[x.get(\"level\") for x in c.get(\"last_results\",[])]); print(\"iter\",d.get(\"iteration\"),\"rs_age\",int(time.time()-os.path.getmtime(S+\"/research_state.json\")))'; echo END",
+  "cmd": "echo SES_G3VER_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Y1_TICK; timeout 60 python3 -c 'import time,gate3; t=time.time(); r=gate3.canary_tick(force=True,budget=1); print(\"ELAPSED\",round(time.time()-t,1),\"ran\",r.get(\"ran\"),\"pass\",r.get(\"canary_pass\")); [print(\"R\",x.get(\"id\"),x.get(\"level\")) for x in r.get(\"results\",[])]' 2>&1 | tail -5; echo Y2_SCHED; timeout 10 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"cs_hit\",c.get(\"hit_n\"),\"cs_pass\",c.get(\"passed_n\"),\"cs_age\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\"))); print(\"cs_levels\",[x.get(\"level\") for x in c.get(\"last_results\",[])]); print(\"iter\",d.get(\"iteration\"),\"rs_age\",int(time.time()-os.path.getmtime(S+\"/research_state.json\")))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:21:56Z",
+  "request_id": "31658a5a-6239-4f73-8749-1ffefaf3cf7b"
+}
