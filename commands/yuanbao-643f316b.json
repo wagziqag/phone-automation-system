@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_INST1_BEGIN; echo I1_SU; timeout 8 su -c 'id; pm path fansirsqi.xposed.sesame' 2>&1 | head -4 </dev/null; echo I2_APPDIR; timeout 8 su -c 'ls -ld /data/app/*/fansirsqi.xposed.sesame* 2>/dev/null' 2>&1 | head -6 </dev/null; echo I3_LSPD; timeout 8 su -c 'ls /data/adb/lspd/ 2>/dev/null | head -12' 2>&1 | head -14 </dev/null; echo I4_SIG; timeout 12 python3 -c 'import zipfile; p=\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\"; z=zipfile.ZipFile(p); print(\"MANIFEST\",b\"versionCode\" in z.read(\"AndroidManifest.xml\")); print(\"META\",[n for n in z.namelist() if n.startswith(\"META-INF/\") and n.endswith((\".RSA\",\".SF\"))][:4])' 2>/dev/null; echo END",
+  "cmd": "echo SES_INST1_BEGIN; echo I1_SU; timeout 8 su -c 'id; pm path fansirsqi.xposed.sesame' 2>&1 | head -4 </dev/null; echo I2_APPDIR; timeout 8 su -c 'ls -ld /data/app/*/fansirsqi.xposed.sesame* 2>/dev/null' 2>&1 | head -6 </dev/null; echo I3_LSPD; timeout 8 su -c 'ls /data/adb/lspd/ 2>/dev/null | head -12' 2>&1 | head -14 </dev/null; echo I4_SIG; timeout 12 python3 -c 'import zipfile; p=\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\"; z=zipfile.ZipFile(p); print(\"MANIFEST\",b\"versionCode\" in z.read(\"AndroidManifest.xml\")); print(\"META\",[n for n in z.namelist() if n.startswith(\"META-INF/\") and n.endswith((\".RSA\",\".SF\"))][:4])' 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:29:40Z",
+  "request_id": "643f316b-15a9-4525-ae23-a0bac7a481f5"
+}
