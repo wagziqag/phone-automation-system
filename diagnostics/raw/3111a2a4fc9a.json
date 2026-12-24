@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:31:21Z",
+  "schema_version": "2",
+  "cmd_id": "3111a2a4fc9a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3111a2a4fc9a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[YB_CAP_BUILD1_BEGIN]\nBACKUP_TS=1798093872\n[SHA_BEFORE]\n59be056abff0d409\n[BUILD]\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:2: error: package org.vosk does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:3: error: package org.vosk does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:4: error: package org.vosk.android does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:5: error: package org.vosk.android does not exist\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VoskBridge.java:8: error: cannot find symbol\nCOMPILE FAILED rc=1 - abort\n[OUT]\n[VERIFY]\nException in thread \"main\" java.io.FileNotFoundException: capsule/build/capsule.apk (No such file or directory)\n\tat java.base/java.io.RandomAccessFile.open0(Native Method)\n\tat java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)\n\tat java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)\n\tat java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)\n\tat com.android.apksig.ApkVerifier.verify(ApkVerifier.java:160)\n\tat com.android.apksigner.ApkSignerTool.verify(ApkSignerTool.java:678)\n\tat com.android.apksigner.ApkSignerTool.main(ApkSignerTool.java:97)\n[BADGE]\n[END]\nYB_CAP_BUILD1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:31:17Z",
+    "elapsed_ms": 5497,
+    "cmd_sha256": "0d30328149110317",
+    "cmd_len": 573,
+    "cmd_head": "echo [YB_CAP_BUILD1_BEGIN]; cd $HOME; TS=$(date +%s); cp -p "
+  }
+}
