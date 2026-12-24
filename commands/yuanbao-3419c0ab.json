@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_PRE2_BEGIN]; cd $HOME; echo [B8]; timeout 20 python3 -c \"d=open('capsule/build8.sh',errors='replace').read();print(''.join(c if ord(c)<128 else '?' for c in d[:2600]))\" </dev/null; echo [SRCDIR]; timeout 20 ls capsule/ 2>/dev/null | head -40; echo [BADGING]; timeout 40 aapt2 dump badging capsule.apk 2>/dev/null | grep -E 'package:|versionCode|sdkVersion|targetSdk' | head -10; echo [CERTS]; timeout 40 apksigner verify --print-certs capsule.apk 2>/dev/null | head -14; echo [LX04PKG]; timeout 40 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -E 'versionCode|versionName|lastUpdateTime'\" </dev/null; echo [END]; echo YB_CAP_PRE2_END",
+  "cmd": "echo [YB_CAP_PRE2_BEGIN]; cd $HOME; echo [B8]; timeout 20 python3 -c \"d=open('capsule/build8.sh',errors='replace').read();print(''.join(c if ord(c)<128 else '?' for c in d[:2600]))\" </dev/null; echo [SRCDIR]; timeout 20 ls capsule/ 2>/dev/null | head -40; echo [BADGING]; timeout 40 aapt2 dump badging capsule.apk 2>/dev/null | grep -E 'package:|versionCode|sdkVersion|targetSdk' | head -10; echo [CERTS]; timeout 40 apksigner verify --print-certs capsule.apk 2>/dev/null | head -14; echo [LX04PKG]; timeout 40 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -E 'versionCode|versionName|lastUpdateTime'\" </dev/null; echo [END]; echo YB_CAP_PRE2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:22:35Z",
+  "request_id": "3419c0ab-de78-4073-b0f8-85c85aec2f00"
+}
