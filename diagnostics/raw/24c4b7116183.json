@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:44:01Z",
+  "schema_version": "2",
+  "cmd_id": "24c4b7116183",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "24c4b7116183",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BRIDGE1_BEGIN\nR1_8080\nCONNECT_8080 0\nR2_REQRESP\nF requests.json 167 1263\nF responses.json 122 1951919\nR3_BRIDGE\n7:RS_F = os.path.join(SHARE, \"state\", \"research_state.json\")\nR4_MAINT\n35:                   'latest_snapshot.json', 'telemetry.json', 'autoresearch_state.json',\nR5_PROCS\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:43:52Z",
+    "elapsed_ms": 250,
+    "cmd_sha256": "26397c331ed9346b",
+    "cmd_len": 1049,
+    "cmd_head": "echo SES_BRIDGE1_BEGIN; D=/data/data/com.termux/files/home/S"
+  }
+}
