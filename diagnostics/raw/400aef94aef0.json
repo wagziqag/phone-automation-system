@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:40:13Z",
+  "schema_version": "2",
+  "cmd_id": "400aef94aef0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "400aef94aef0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[GU25_BEGIN]\n[G_BEGIN]\n[ZIP] 178883\n[VERIFY] 包内 VERSION=v25.6 cfg_hash=de4b4aff0c39c52ab03ede12712512e4d09d3d42fc6533d18d0ac52723884fd1\n[END]\n[UNIT]\n\n合计 246 项：PASS 246 / FAIL 0\n[FINAL_SUITE]\n[R1_shadow7d] OK total=0\n[R2_intent_pre] OK route=intent_pre\n[R3_present_send] OK 只入本地 outbox，未接跨端\n[R4_4b_gate] OK 预算足，仍需模型文件\n[R5_archive] OK 隔离 staging 真执行；仓库删移需人审\n[R6_cred_drill] OK 假值演练\n[R7_longrun] OK 只读终态\n[R8_coldstart_dryrun] OK 不重启生产\n[R9_service_drill] OK 隔离端口启停+回滚\n[R10_rollback] OK 带备份可回退\n[R11_trace] OK 合并报告落 AGENT_HOME\n{\"matrix_rows\": 5, \"sources\": [\"网关 cooldown/熔断\", \"匿名额度见底\", \"MemAvailable 走低\", \"热区温度超阈\", \"长断 >5min\"], \"hysteresis\": true, \"never_black_actor\": true, \"ok\": true, \"applied\": false}\n[R12_degrade] OK 传播矩阵只读校验\n[FINAL_SUITE] PASS=12 FAIL=0 []\n[FINAL_SUITE_END]\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[G_END]\nEND\n[GU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:40:07Z",
+    "elapsed_ms": 12159,
+    "cmd_sha256": "4686b5a0d9e2b037",
+    "cmd_len": 1048,
+    "cmd_head": "echo [GU25_BEGIN]; echo [G_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
