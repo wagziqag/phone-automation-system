@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 25 adb -s 192.168.43.103:5555 shell \"echo YB_V23_T1_BEGIN; tinymix | grep -E 'AIF TX Mux|PGA Mux|Data Gen Switch'; echo HB; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; echo; echo SEQ; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq 2>/dev/null; echo; echo FILES; ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/ | tail -6; echo PY; ps -A -o PID,ARGS | grep python3 | grep -v grep; echo YB_V23_T1_END\" </dev/null; exit 0",
+  "cmd": "timeout 25 adb -s 192.168.43.103:5555 shell \"echo YB_V23_T1_BEGIN; tinymix | grep -E 'AIF TX Mux|PGA Mux|Data Gen Switch'; echo HB; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; echo; echo SEQ; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq 2>/dev/null; echo; echo FILES; ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/ | tail -6; echo PY; ps -A -o PID,ARGS | grep python3 | grep -v grep; echo YB_V23_T1_END\" </dev/null; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:55:04Z",
+  "request_id": "974437a4-fb9b-4a12-945a-562a1184ca48"
+}
