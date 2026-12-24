@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PROGRESS_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; echo S1_STATE; timeout 5 head -c 350 serve-debug/var/research_state.json 2>/dev/null; echo; echo S2_SCORER; timeout 5 grep -n 'seenOfRaw\\|awaitSeenDelta\\|rpc_observe' app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java 2>/dev/null | head -6; echo S3_GATE; timeout 5 grep -rln 'AntiRiskGate' app/src/main/java 2>/dev/null | head -6; echo S4_APK; timeout 5 ls -l app/build/outputs/apk/debug/ 2>/dev/null | head -5; echo S5_METRICS; timeout 5 ls -l serve-debug/var/metrics.jsonl serve-debug/var/auto_research_evidence.jsonl 2>/dev/null | head -4; echo S6_HALT; timeout 5 ls -l MARVIS_HALT.json 2>/dev/null; echo END",
+  "cmd": "echo SES_PROGRESS_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; echo S1_STATE; timeout 5 head -c 350 serve-debug/var/research_state.json 2>/dev/null; echo; echo S2_SCORER; timeout 5 grep -n 'seenOfRaw\\|awaitSeenDelta\\|rpc_observe' app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java 2>/dev/null | head -6; echo S3_GATE; timeout 5 grep -rln 'AntiRiskGate' app/src/main/java 2>/dev/null | head -6; echo S4_APK; timeout 5 ls -l app/build/outputs/apk/debug/ 2>/dev/null | head -5; echo S5_METRICS; timeout 5 ls -l serve-debug/var/metrics.jsonl serve-debug/var/auto_research_evidence.jsonl 2>/dev/null | head -4; echo S6_HALT; timeout 5 ls -l MARVIS_HALT.json 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T04:56:36Z",
+  "request_id": "d4c97e51-fa5f-409e-abe0-9564c2168feb"
+}
