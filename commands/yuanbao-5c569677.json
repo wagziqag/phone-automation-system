@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FIN1_BEGIN; echo F1_ALIPAY; timeout 8 pidof com.eg.android.AlipayGphone 2>/dev/null; timeout 8 cmd package resolve-activity --brief com.eg.android.AlipayGphone 2>/dev/null | tail -2; echo F2_9527; timeout 10 python3 -c 'import socket; s=socket.socket(); s.settimeout(2); print(\"CONNECT_9527\",s.connect_ex((\"127.0.0.1\",9527)))'; echo F3_RS_LOAD; timeout 8 grep -n 'loadFromDisk\\|load(\\|readFile\\|fromJson\\|STATE_FILE\\|sInstance\\|get()' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java | head -20; echo F4_SHIZUKU; timeout 8 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/shizuku_status.json 2>/dev/null | head -c 300; echo; echo END",
+  "cmd": "echo SES_FIN1_BEGIN; echo F1_ALIPAY; timeout 8 pidof com.eg.android.AlipayGphone 2>/dev/null; timeout 8 cmd package resolve-activity --brief com.eg.android.AlipayGphone 2>/dev/null | tail -2; echo F2_9527; timeout 10 python3 -c 'import socket; s=socket.socket(); s.settimeout(2); print(\"CONNECT_9527\",s.connect_ex((\"127.0.0.1\",9527)))'; echo F3_RS_LOAD; timeout 8 grep -n 'loadFromDisk\\|load(\\|readFile\\|fromJson\\|STATE_FILE\\|sInstance\\|get()' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java | head -20; echo F4_SHIZUKU; timeout 8 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/shizuku_status.json 2>/dev/null | head -c 300; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:58:07Z",
+  "request_id": "5c569677-88ff-4b05-826f-b8112dc9ec00"
+}
