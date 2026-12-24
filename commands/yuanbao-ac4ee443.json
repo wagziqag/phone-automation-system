@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_TRIG1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo T1_LC; timeout 8 sed -n '45,70p' $A/LearningCoordinator.java; echo T2_PAUSEGUARD; timeout 8 grep -n 'evaluate\\|budget\\|queueBusy\\|manualPaused\\|contractDirty' $A/LearningPauseGuard.java 2>/dev/null | head -25; echo T3_TRIGCALL; timeout 12 grep -rn 'ResearchScheduler' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/ 2>/dev/null | grep -v '\\.bak' | head -20; echo END",
+  "cmd": "echo SES_TRIG1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo T1_LC; timeout 8 sed -n '45,70p' $A/LearningCoordinator.java; echo T2_PAUSEGUARD; timeout 8 grep -n 'evaluate\\|budget\\|queueBusy\\|manualPaused\\|contractDirty' $A/LearningPauseGuard.java 2>/dev/null | head -25; echo T3_TRIGCALL; timeout 12 grep -rn 'ResearchScheduler' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/ 2>/dev/null | grep -v '\\.bak' | head -20; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:55:49Z",
+  "request_id": "ac4ee443-50de-4ec6-a1ac-1220b4a87b98"
+}
