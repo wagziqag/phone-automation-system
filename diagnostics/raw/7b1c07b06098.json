@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:57:31Z",
+  "schema_version": "2",
+  "cmd_id": "7b1c07b06098",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7b1c07b06098",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[MU25_BEGIN]\n[M_BEGIN]\n[STATUS]\n{\"parts\": 1, \"rows_so_far\": 16, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}\n[JOIN]\nLONGRUN_JOIN rows=16 parts=1 temp=(20.8, 24.3) mem=(2, 2) audit=(2104, 2104) up_stable=True up={'18200': 200, '18901': 200}\n[NOTE] 采样行只入分片文件，不写 audit.jsonl（避免污染运行时统计）\n[ANALYZE]\n{\"rows\": 16, \"parts\": 1, \"temp_range\": [20.8, 24.3], \"corr_temp_index\": -0.023, \"corr_audit_index\": null, \"mem_drift\": [2, 2], \"audit_drift\": [2104, 2104], \"verdict\": \"无单向泄漏\", \"applied\": false}\n[FINAL]\n{\"prefix\": \"/data/data/com.termux/files/home/.agt_v25k/xdim_run\", \"analysis\": {\"rows\": 16, \"parts\": 1, \"temp_range\": [20.8, 24.3], \"corr_temp_index\": -0.023, \"corr_audit_index\": null, \"mem_drift\": [2, 2], \"audit_drift\": [2104, 2104], \"verdict\": \"无单向泄漏\", \"applied\": false}, \"applied\": false, \"note\": \"只读终态；不启动新采样、不写 audit\"}\n[M_END]\nEND\n[MU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:57:28Z",
+    "elapsed_ms": 25467,
+    "cmd_sha256": "153402b71ab7c6ac",
+    "cmd_len": 565,
+    "cmd_head": "echo [MU25_BEGIN]; echo [M_BEGIN]; export AGENT_HOME=$HOME/."
+  }
+}
