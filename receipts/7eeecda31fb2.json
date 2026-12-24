@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "7eeecda31fb2",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_PROGRESS_BEGIN\nS1_STATE\n\nS2_SCORER\n190:        int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);\n222:        int raw = seenOfRaw(candidate);\n232:                if (k == null || !k.startsWith(\"rpc_observe:\")) continue;\n241:    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\n251:    private static int seenOfRaw(String candidate) {\n259:                n = nodes.get(\"rpc_observe:\" + candidate);\nS3_GATE\nS4_APK\ntotal 181420\n-rw-------. 1 u0_a264 u0_a264 36198216 Dec 21 13:34 Sesame-TK-arm64-v8a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36002570 Dec 21 13:34 Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec 21 13:34 Sesame-TK-universal-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36078882 Dec 21 13:34 Sesame-TK-x86-0.9.9-debug.apk\nS5_METRICS\n-rw-------. 1 u0_a264 u0_a264 3020 Nov 30 09:10 serve-debug/var/metrics.jsonl\nS6_HALT\nEND\n",
+  "output_b64": "U0VTX1BST0dSRVNTX0JFR0lOClMxX1NUQVRFCgpTMl9TQ09SRVIKMTkwOiAgICAgICAgaW50IGFmdGVyU2VlbiA9IGF3YWl0U2VlbkRlbHRhKGNhbmRpZGF0ZSwgYmVmb3JlU2VlbiwgMTIwMDAwKTsKMjIyOiAgICAgICAgaW50IHJhdyA9IHNlZW5PZlJhdyhjYW5kaWRhdGUpOwoyMzI6ICAgICAgICAgICAgICAgIGlmIChrID09IG51bGwgfHwgIWsuc3RhcnRzV2l0aCgicnBjX29ic2VydmU6IikpIGNvbnRpbnVlOwoyNDE6ICAgIHByaXZhdGUgc3RhdGljIGludCBhd2FpdFNlZW5EZWx0YShTdHJpbmcgY2FuZGlkYXRlLCBpbnQgcHJldiwgbG9uZyBtYXhXYWl0TXMpIHsKMjUxOiAgICBwcml2YXRlIHN0YXRpYyBpbnQgc2Vlbk9mUmF3KFN0cmluZyBjYW5kaWRhdGUpIHsKMjU5OiAgICAgICAgICAgICAgICBuID0gbm9kZXMuZ2V0KCJycGNfb2JzZXJ2ZToiICsgY2FuZGlkYXRlKTsKUzNfR0FURQpTNF9BUEsKdG90YWwgMTgxNDIwCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDM2MTk4MjE2IERlYyAyMSAxMzozNCBTZXNhbWUtVEstYXJtNjQtdjhhLTAuOS45LWRlYnVnLmFwawotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAzNjAwMjU3MCBEZWMgMjEgMTM6MzQgU2VzYW1lLVRLLWFybWVhYmktdjdhLTAuOS45LWRlYnVnLmFwawotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCA0MTI4MTQ1OCBEZWMgMjEgMTM6MzQgU2VzYW1lLVRLLXVuaXZlcnNhbC0wLjkuOS1kZWJ1Zy5hcGsKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMzYwNzg4ODIgRGVjIDIxIDEzOjM0IFNlc2FtZS1USy14ODYtMC45LjktZGVidWcuYXBrClM1X01FVFJJQ1MKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMzAyMCBOb3YgMzAgMDk6MTAgc2VydmUtZGVidWcvdmFyL21ldHJpY3MuanNvbmwKUzZfSEFMVApFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T04:57:04Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
