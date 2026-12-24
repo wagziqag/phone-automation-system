@@ -1,5 +1,5 @@
 {
- "step_index": 4,
+ "step_index": 13,
  "steps": [
   {
    "id": "S1",
@@ -39,17 +39,21 @@
   },
   {
    "id": "S5",
-   "status": "pending",
+   "status": "done",
    "input": "真机只读探测填充 mqtt/gateway",
-   "output": null,
-   "artifacts": []
+   "output": "真机 probe：mqtt/gateway 字段填充",
+   "artifacts": [
+    ""
+   ]
   },
   {
    "id": "S6",
-   "status": "pending",
+   "status": "done",
    "input": "真机断点续跑验证（从 last 未完成步）",
-   "output": null,
-   "artifacts": []
+   "output": "真机从 S5 之后续跑：q_suite 8 项 + 三门禁",
+   "artifacts": [
+    ""
+   ]
   },
   {
    "id": "S7",
@@ -62,8 +66,62 @@
   },
   {
    "id": "S8",
-   "status": "pending",
+   "status": "done",
    "input": "证据交付 + 剩余风险",
+   "output": "证据交付：回执 6965edf5c03b/27b833fbc104/391286926acc/fde814f7dbc1；256/256；Q_SUITE 8/8；剩余风险 Q1-Q8 人审项",
+   "artifacts": [
+    ""
+   ]
+  },
+  {
+   "id": "W1",
+   "status": "done",
+   "input": "状态机制扩展(extend/verify/resume_all)",
+   "output": "state.py extend/verify/resume_all 落地，262 单测中 5 项钉住",
+   "artifacts": [
+    "scripts/state.py"
+   ]
+  },
+  {
+   "id": "W2",
+   "status": "done",
+   "input": "AWS Full Jitter 观测",
+   "output": "aws_full_jitter 纯函数+AGENT_BACKOFF_JITTER 默认关 observe",
+   "artifacts": [
+    "lib/agent_flow.py"
+   ]
+  },
+  {
+   "id": "W3",
+   "status": "done",
+   "input": "slow-call 观测诊断",
+   "output": "slow_call_diag.py observe-only 含 slow_rate",
+   "artifacts": [
+    "scripts/slow_call_diag.py"
+   ]
+  },
+  {
+   "id": "W4",
+   "status": "done",
+   "input": "整体deadline与单尝试分离",
+   "output": "cmd_budget overall_deadline_s/per_attempt_max_s/deadline_ok",
+   "artifacts": [
+    "scripts/cmd_budget.py"
+   ]
+  },
+  {
+   "id": "W5",
+   "status": "done",
+   "input": "Q1 消费端本地模拟",
+   "output": "present_consumer_sim.py 本地闭环 sent=0 lx04_touched=False",
+   "artifacts": [
+    "scripts/present_consumer_sim.py"
+   ]
+  },
+  {
+   "id": "W6",
+   "status": "pending",
+   "input": "真机验收与排查分析",
    "output": null,
    "artifacts": []
   }
@@ -96,5 +154,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-24T03:15:56Z"
+ "updated_at": "2026-12-24T03:29:32Z"
 }
