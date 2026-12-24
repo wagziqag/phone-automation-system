@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_PRE5_BEGIN]; cd $HOME; echo [BV]; timeout 15 python3 -c \"d=open('capsule/build_vosk.sh',errors='replace').read();print(''.join(c if ord(c)<128 else '?' for c in d[:1400]))\" </dev/null; echo [MANIFEST]; timeout 15 grep -nE 'Vosk|receiver' capsule/AndroidManifest.xml | head -12; echo [JAR]; timeout 15 python3 -c \"import zipfile;z=zipfile.ZipFile('_vosk75/vosk.jar');n=z.namelist();print('n',len(n));print([x for x in n if 'Model.class' in x or 'SpeechService' in x][:6])\" </dev/null; echo [END]; echo YB_CAP_PRE5_END",
+  "cmd": "echo [YB_CAP_PRE5_BEGIN]; cd $HOME; echo [BV]; timeout 15 python3 -c \"d=open('capsule/build_vosk.sh',errors='replace').read();print(''.join(c if ord(c)<128 else '?' for c in d[:1400]))\" </dev/null; echo [MANIFEST]; timeout 15 grep -nE 'Vosk|receiver' capsule/AndroidManifest.xml | head -12; echo [JAR]; timeout 15 python3 -c \"import zipfile;z=zipfile.ZipFile('_vosk75/vosk.jar');n=z.namelist();print('n',len(n));print([x for x in n if 'Model.class' in x or 'SpeechService' in x][:6])\" </dev/null; echo [END]; echo YB_CAP_PRE5_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:36:02Z",
+  "request_id": "a393ffe7-f4a0-45b3-86e6-a628e3ad69a9"
+}
