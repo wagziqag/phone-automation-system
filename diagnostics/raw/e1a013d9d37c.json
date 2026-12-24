@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:36:52Z",
+  "schema_version": "2",
+  "cmd_id": "e1a013d9d37c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1a013d9d37c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[XU25_BEGIN]\n[X_BEGIN]\n[ZIP] 205434\n[VERIFY] 包内 VERSION=v26.8 cfg_hash=4003ef54282922c408ce0894e369a74f5d9f8d8041820dbad35cdfad438888e1\n[END]\n[STATE]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 13, \"resume_from\": \"W6\", \"resume_title\": \"真机验收与排查分析\", \"done_count\": 13, \"updated_at\": \"2026-12-24T03:29:32Z\"}\n[VERIFY]\n{\"steps\": 14, \"done\": 13, \"validated\": 10, \"missing\": [], \"note\": \"只读重验；缺失仅告警，不自动回退 step_index（AIP-112 validate 语义）\", \"applied\": false, \"resume_from\": \"W6\"}\n[OSS_GAP]\n[W1_verify] OK validated=10 missing=0\n[W1_resume_all] OK incomplete=1\n[W1_resume] OK W6\n[W2_jitter] OK cap=20.0\n[W3_slow_call] OK n=4 slow=0 rate=0.0\n[W4_deadline] OK per_attempt=20\n[W5_consumer] OK valid=1 sent=0\n[W6_no_regression] OK 主链模块可加载\n[OSS_GAP] PASS=8 FAIL=0 []\n[OSS_GAP_END]\n[UNIT]\n合计 265 项：PASS 265 / FAIL 0\n[X_END]\nEND\n[XU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:36:48Z",
+    "elapsed_ms": 9885,
+    "cmd_sha256": "7c33003c736f4c90",
+    "cmd_len": 1176,
+    "cmd_head": "echo [XU25_BEGIN]; echo [X_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
