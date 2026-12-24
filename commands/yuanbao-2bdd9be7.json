@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [LOCATE]; date -u +%FT%TZ; for f in eyeself.py guard.py worldmap.py selfview.py turn.jsonl actions.log; do printf '%s: ' $f; timeout 8 find $HOME -maxdepth 3 -name \"$f\" 2>/dev/null | head -3 | tr \"\\n\" \" \"; echo; done; echo [VISION_DIRS]; timeout 6 find $HOME -maxdepth 3 -type d -name lx 2>/dev/null | head -5; echo [LX04]; timeout 12 adb -s 192.168.43.103:5555 shell \"ls /sdcard/lx04/ /data/local/tmp/ 2>/dev/null | grep -iE eyeself\\|guard\\|worldmap\\|turn\\|vision\\|actions | head -12\" </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [ACTIONS_BODY]; timeout 4 cat $HOME/actions.log 2>/dev/null | head -c 200; echo; echo [END]",
+  "cmd": "echo [LOCATE]; date -u +%FT%TZ; for f in eyeself.py guard.py worldmap.py selfview.py turn.jsonl actions.log; do printf '%s: ' $f; timeout 8 find $HOME -maxdepth 3 -name \"$f\" 2>/dev/null | head -3 | tr \"\\n\" \" \"; echo; done; echo [VISION_DIRS]; timeout 6 find $HOME -maxdepth 3 -type d -name lx 2>/dev/null | head -5; echo [LX04]; timeout 12 adb -s 192.168.43.103:5555 shell \"ls /sdcard/lx04/ /data/local/tmp/ 2>/dev/null | grep -iE eyeself\\|guard\\|worldmap\\|turn\\|vision\\|actions | head -12\" </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [ACTIONS_BODY]; timeout 4 cat $HOME/actions.log 2>/dev/null | head -c 200; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:28:16Z",
+  "request_id": "2bdd9be7-3b63-4925-bd50-4ce4fe8f702c"
+}
