@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_CODE1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo C1_MGR_110_160; timeout 8 sed -n '110,160p' $A/AutoResearchManager.java; echo C2_SCORER_105_140; timeout 8 sed -n '105,140p' $A/ExperimentScorer.java; echo C3_SCORER_180_270; timeout 8 sed -n '180,270p' $A/ExperimentScorer.java; echo C4_BAK; timeout 8 stat -c '%y %s %n' $S/research_state.pre_halt.bak 2>/dev/null; timeout 8 head -c 220 $S/research_state.pre_halt.bak 2>/dev/null; echo; echo END",
+  "cmd": "echo SES_CODE1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo C1_MGR_110_160; timeout 8 sed -n '110,160p' $A/AutoResearchManager.java; echo C2_SCORER_105_140; timeout 8 sed -n '105,140p' $A/ExperimentScorer.java; echo C3_SCORER_180_270; timeout 8 sed -n '180,270p' $A/ExperimentScorer.java; echo C4_BAK; timeout 8 stat -c '%y %s %n' $S/research_state.pre_halt.bak 2>/dev/null; timeout 8 head -c 220 $S/research_state.pre_halt.bak 2>/dev/null; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:25:04Z",
+  "request_id": "ebb99ace-6e43-4ee1-9c7d-e708c9a000ba"
+}
