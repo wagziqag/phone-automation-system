@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "49f26683571e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[QU25_BEGIN]\n[Q_BEGIN]\n[FAIL] M13 审计事件可解析 -> JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n[FAIL] Z162 U15 多轮状态机：指代消解/澄清上限/打断恢复 -> AssertionError: ({'state': {'turn': 2, 'slots': {'who': 'haru'}, 'clarify_count': 0, 'deadline': 1798081521.1500669, 'lease_inherit': True, 'last_intent': 'STAGE_GREET'}, 'effective_intent': 'STAGE_GREET', 'abandon': False, 'applied': True}, {'state': {'turn': 3, 'slots': {'who': 'haru', 'mood': 'shy'}, 'clarify_count': 0, 'deadline': 1798081521.1598852, 'lease_in\n合计 252 项：PASS 250 / FAIL 2\n[Q_END]\nEND\n[QU25_END]\nEND\n",
+  "output_b64": "W1FVMjVfQkVHSU5dCltRX0JFR0lOXQpbRkFJTF0gTTEzIOWuoeiuoeS6i+S7tuWPr+ino+aekCAtPiBKU09ORGVjb2RlRXJyb3I6IEV4cGVjdGluZyBwcm9wZXJ0eSBuYW1lIGVuY2xvc2VkIGluIGRvdWJsZSBxdW90ZXM6IGxpbmUgMSBjb2x1bW4gMiAoY2hhciAxKQpbRkFJTF0gWjE2MiBVMTUg5aSa6L2u54q25oCB5py677ya5oyH5Luj5raI6KejL+a+hOa4heS4iumZkC/miZPmlq3mgaLlpI0gLT4gQXNzZXJ0aW9uRXJyb3I6ICh7J3N0YXRlJzogeyd0dXJuJzogMiwgJ3Nsb3RzJzogeyd3aG8nOiAnaGFydSd9LCAnY2xhcmlmeV9jb3VudCc6IDAsICdkZWFkbGluZSc6IDE3OTgwODE1MjEuMTUwMDY2OSwgJ2xlYXNlX2luaGVyaXQnOiBUcnVlLCAnbGFzdF9pbnRlbnQnOiAnU1RBR0VfR1JFRVQnfSwgJ2VmZmVjdGl2ZV9pbnRlbnQnOiAnU1RBR0VfR1JFRVQnLCAnYWJhbmRvbic6IEZhbHNlLCAnYXBwbGllZCc6IFRydWV9LCB7J3N0YXRlJzogeyd0dXJuJzogMywgJ3Nsb3RzJzogeyd3aG8nOiAnaGFydScsICdtb29kJzogJ3NoeSd9LCAnY2xhcmlmeV9jb3VudCc6IDAsICdkZWFkbGluZSc6IDE3OTgwODE1MjEuMTU5ODg1MiwgJ2xlYXNlX2luCuWQiOiuoSAyNTIg6aG577yaUEFTUyAyNTAgLyBGQUlMIDIKW1FfRU5EXQpFTkQKW1FVMjVfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T03:03:21Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
