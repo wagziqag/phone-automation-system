@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_PRE4_BEGIN]; cd $HOME/capsule; echo [VOSKBRIDGE]; timeout 15 python3 -c \"d=open('src/com/lx04/capsule/VoskBridge.java',errors='replace').read();print(''.join(c if ord(c)<128 else '?' for c in d[:1800]))\" </dev/null; echo [LIBS]; timeout 15 ls -la libs/ 2>/dev/null; timeout 20 find $HOME -maxdepth 4 \\( -iname '*vosk*' -o -iname '*.aar' \\) 2>/dev/null | head -25; echo [REFS]; timeout 15 grep -rn VoskBridge src/ 2>/dev/null | head -15; echo [SRC]; timeout 15 find src -name '*.java' | head -30; echo [END]; echo YB_CAP_PRE4_END",
+  "cmd": "echo [YB_CAP_PRE4_BEGIN]; cd $HOME/capsule; echo [VOSKBRIDGE]; timeout 15 python3 -c \"d=open('src/com/lx04/capsule/VoskBridge.java',errors='replace').read();print(''.join(c if ord(c)<128 else '?' for c in d[:1800]))\" </dev/null; echo [LIBS]; timeout 15 ls -la libs/ 2>/dev/null; timeout 20 find $HOME -maxdepth 4 \\( -iname '*vosk*' -o -iname '*.aar' \\) 2>/dev/null | head -25; echo [REFS]; timeout 15 grep -rn VoskBridge src/ 2>/dev/null | head -15; echo [SRC]; timeout 15 find src -name '*.java' | head -30; echo [END]; echo YB_CAP_PRE4_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:31:49Z",
+  "request_id": "b8ff20f6-4be0-489a-baae-e6998d106154"
+}
