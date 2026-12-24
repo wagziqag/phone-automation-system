@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:45:48Z",
+  "schema_version": "2",
+  "cmd_id": "2f02951657a2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2f02951657a2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_8080ID_BEGIN\nI1_PORTS\nPORT 8080 0\nPORT 19997 111\nPORT 9527 0\nPORT 18901 0\nI2_8080ROOT\nNot Found\nI3_19997\n\nI4_FQN\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nRESOLVE ('com.alipay.greenmatrix.rpc.h5.ancienttree.districtDetail', '')\nWL_N 617 LOWER_HIT True\nI5_PROC8080\nTOTAL 37\nP 7821 node packages/standalone/cli.mjs\nP 7844 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain\nP 14929 /data/data/com.termux/files/usr/bin/sh -c echo SES_8080ID_BEGIN; echo I1_PORTS; timeout 12 python3 -c 'import \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:45:43Z",
+    "elapsed_ms": 539,
+    "cmd_sha256": "0e8714466fc581c8",
+    "cmd_len": 1258,
+    "cmd_head": "echo SES_8080ID_BEGIN; echo I1_PORTS; timeout 12 python3 -c "
+  }
+}
