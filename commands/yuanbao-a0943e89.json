@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A='adb -s 192.168.43.103:5555 shell'; echo [R1]ROUTE; timeout 12 $A \"tinymix | grep -E 'AIF TX Mux|PGA Mux|Data Gen Switch'\" </dev/null; echo [R1]HB; timeout 12 $A \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" </dev/null; echo; echo [R2]PROC; timeout 12 $A \"ps -A -o PID,ARGS | grep python3 | grep -v grep\" </dev/null; echo [R2]DEV; timeout 8 curl -s -m 3 http://192.168.43.103:18917/dev </dev/null; echo; echo [R3]PORTS; for p in 18918 18915 18914 18901; do printf '%s ' $p; timeout 6 curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:$p/health </dev/null; echo; done; echo [R4]MEM; timeout 12 $A \"grep -E '^(MemAvailable|HighFree):' /proc/meminfo\" </dev/null; echo V9TEST2_END; exit 0",
+  "cmd": "A='adb -s 192.168.43.103:5555 shell'; echo [R1]ROUTE; timeout 12 $A \"tinymix | grep -E 'AIF TX Mux|PGA Mux|Data Gen Switch'\" </dev/null; echo [R1]HB; timeout 12 $A \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" </dev/null; echo; echo [R2]PROC; timeout 12 $A \"ps -A -o PID,ARGS | grep python3 | grep -v grep\" </dev/null; echo [R2]DEV; timeout 8 curl -s -m 3 http://192.168.43.103:18917/dev </dev/null; echo; echo [R3]PORTS; for p in 18918 18915 18914 18901; do printf '%s ' $p; timeout 6 curl -s -m 2 -o /dev/null -w '%{http_code}' http://127.0.0.1:$p/health </dev/null; echo; done; echo [R4]MEM; timeout 12 $A \"grep -E '^(MemAvailable|HighFree):' /proc/meminfo\" </dev/null; echo V9TEST2_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T04:50:20Z",
+  "request_id": "a0943e89-df00-42c7-b8f0-efd3fddad880"
+}
