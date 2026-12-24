@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:57:23Z",
+  "schema_version": "2",
+  "cmd_id": "7eeecda31fb2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7eeecda31fb2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_PROGRESS_BEGIN\nS1_STATE\n\nS2_SCORER\n190:        int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);\n222:        int raw = seenOfRaw(candidate);\n232:                if (k == null || !k.startsWith(\"rpc_observe:\")) continue;\n241:    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\n251:    private static int seenOfRaw(String candidate) {\n259:                n = nodes.get(\"rpc_observe:\" + candidate);\nS3_GATE\nS4_APK\ntotal 181420\n-rw-------. 1 u0_a264 u0_a264 36198216 Dec 21 13:34 Sesame-TK-arm64-v8a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36002570 Dec 21 13:34 Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec 21 13:34 Sesame-TK-universal-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36078882 Dec 21 13:34 Sesame-TK-x86-0.9.9-debug.apk\nS5_METRICS\n-rw-------. 1 u0_a264 u0_a264 3020 Nov 30 09:10 serve-debug/var/metrics.jsonl\nS6_HALT\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:57:04Z",
+    "elapsed_ms": 340,
+    "cmd_sha256": "5572bdc6e3f2b4df",
+    "cmd_len": 709,
+    "cmd_head": "echo SES_PROGRESS_BEGIN; cd /data/data/com.termux/files/home"
+  }
+}
