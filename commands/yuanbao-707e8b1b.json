@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V23_T6_BEGIN; timeout 12 adb -s 192.168.43.103:5555 shell 'grep -E \"MemAvailable|HighFree|HighTotal\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/block/zram0/mm_stat'; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /sdcard/Android/data/com.lx04.capsule/files/ | head -20'; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A -o ARGS | grep python3 | grep -v grep | wc -l'; echo YB_V23_T6_END; exit 0",
+  "cmd": "echo YB_V23_T6_BEGIN; timeout 12 adb -s 192.168.43.103:5555 shell 'grep -E \"MemAvailable|HighFree|HighTotal\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/block/zram0/mm_stat'; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /sdcard/Android/data/com.lx04.capsule/files/ | head -20'; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A -o ARGS | grep python3 | grep -v grep | wc -l'; echo YB_V23_T6_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:03:31Z",
+  "request_id": "707e8b1b-b5cc-42ed-a2e5-ff19b9b5b0f3"
+}
