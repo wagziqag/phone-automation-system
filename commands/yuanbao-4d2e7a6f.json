@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V24B_ALL_BEGIN; echo MEM; timeout 12 adb -s 192.168.43.103:5555 shell 'grep -E \"MemTotal|MemFree|MemAvailable|HighFree|HighTotal\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/module/lowmemorykiller/parameters/minfree 2>/dev/null; cat /sys/block/zram0/mm_stat 2>/dev/null'; echo TTS; curl -s -o /dev/null -w 'p18915tts=%{http_code} bytes=%{size_download} ms=%{time_total}\\n' --max-time 12 'http://127.0.0.1:18915/tts?text=zi'; echo PROC; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,PPID,ARGS | grep python3 | grep -v grep'; echo SEQ; timeout 12 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json'; echo; echo DEV; curl -s --max-time 4 http://192.168.43.103:18917/dev; echo; echo YB_V24B_ALL_END; exit 0",
+  "cmd": "echo YB_V24B_ALL_BEGIN; echo MEM; timeout 12 adb -s 192.168.43.103:5555 shell 'grep -E \"MemTotal|MemFree|MemAvailable|HighFree|HighTotal\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/module/lowmemorykiller/parameters/minfree 2>/dev/null; cat /sys/block/zram0/mm_stat 2>/dev/null'; echo TTS; curl -s -o /dev/null -w 'p18915tts=%{http_code} bytes=%{size_download} ms=%{time_total}\\n' --max-time 12 'http://127.0.0.1:18915/tts?text=zi'; echo PROC; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,PPID,ARGS | grep python3 | grep -v grep'; echo SEQ; timeout 12 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json'; echo; echo DEV; curl -s --max-time 4 http://192.168.43.103:18917/dev; echo; echo YB_V24B_ALL_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:19:52Z",
+  "request_id": "4d2e7a6f-926f-47cc-a7d1-eae92ca4fcbf"
+}
