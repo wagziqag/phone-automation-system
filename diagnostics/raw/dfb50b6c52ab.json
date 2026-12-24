@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:19:21Z",
+  "schema_version": "2",
+  "cmd_id": "dfb50b6c52ab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dfb50b6c52ab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_IGNITE1_BEGIN\nV0_PROC\nALIPAY_PROC 0\nV1_RS\nrunning True iter 1748 incon 19893 age_s 5\nV2_EV\nEV_N 200 last_verdict inconclusive age_s 6\nV3_TICK\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:19:13Z",
+    "elapsed_ms": 85351,
+    "cmd_sha256": "c1e622d84acefdd0",
+    "cmd_len": 1450,
+    "cmd_head": "echo SES_IGNITE1_BEGIN; echo V0_PROC; timeout 12 python3 -c "
+  }
+}
