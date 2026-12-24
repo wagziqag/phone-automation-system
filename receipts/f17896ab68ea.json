@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f17896ab68ea",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_BFIX1_BEGIN\nBFIX_OK bak=ExplorationBudget.java.bak_budgetclass_20261224162923 size 4130 md5 ad26bd2a20d0\nX1_VERIFY\n70:            // BFIX: not_measured is dirty-data, not a real failure; dirty ratio gate handles it\n72:            this.consecutiveFail = 0;\n74:            this.consecutiveFail++;\n126:        consecutiveFail = 0;\nEND\n",
+  "output_b64": "U0VTX0JGSVgxX0JFR0lOCkJGSVhfT0sgYmFrPUV4cGxvcmF0aW9uQnVkZ2V0LmphdmEuYmFrX2J1ZGdldGNsYXNzXzIwMjYxMjI0MTYyOTIzIHNpemUgNDEzMCBtZDUgYWQyNmJkMmEyMGQwClgxX1ZFUklGWQo3MDogICAgICAgICAgICAvLyBCRklYOiBub3RfbWVhc3VyZWQgaXMgZGlydHktZGF0YSwgbm90IGEgcmVhbCBmYWlsdXJlOyBkaXJ0eSByYXRpbyBnYXRlIGhhbmRsZXMgaXQKNzI6ICAgICAgICAgICAgdGhpcy5jb25zZWN1dGl2ZUZhaWwgPSAwOwo3NDogICAgICAgICAgICB0aGlzLmNvbnNlY3V0aXZlRmFpbCsrOwoxMjY6ICAgICAgICBjb25zZWN1dGl2ZUZhaWwgPSAwOwpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T08:29:23Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
