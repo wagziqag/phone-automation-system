@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [HOT]; date -u +%FT%TZ\necho [HOTPUSH]\ntimeout 6 cat $HOME/hotpush.sh 2>/dev/null | head -40 | cut -c1-200\necho [HOTWATCH_PID]\ntimeout 6 ps -ef 2>/dev/null | grep -iE 'hotwatch|hotpub' | grep -v grep | head -6\necho [DRAW_BODY]\ntimeout 6 sed -n '714,735p' $HOME/hotpub/avatar.html 2>/dev/null | cut -c1-180\necho [CALLER]\ntimeout 6 sed -n '958,970p' $HOME/hotpub/avatar.html 2>/dev/null | cut -c1-180\necho [LX04_HOTDIR]\ntimeout 15 adb -s 192.168.43.103:5555 shell \"find /sdcard -maxdepth 4 -name 'avatar.html' 2>/dev/null | head -10; ls -l /sdcard/lx04/hot/ 2>/dev/null | head -10\" </dev/null 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'\necho [END]",
+  "cmd": "echo [HOT]; date -u +%FT%TZ\necho [HOTPUSH]\ntimeout 6 cat $HOME/hotpush.sh 2>/dev/null | head -40 | cut -c1-200\necho [HOTWATCH_PID]\ntimeout 6 ps -ef 2>/dev/null | grep -iE 'hotwatch|hotpub' | grep -v grep | head -6\necho [DRAW_BODY]\ntimeout 6 sed -n '714,735p' $HOME/hotpub/avatar.html 2>/dev/null | cut -c1-180\necho [CALLER]\ntimeout 6 sed -n '958,970p' $HOME/hotpub/avatar.html 2>/dev/null | cut -c1-180\necho [LX04_HOTDIR]\ntimeout 15 adb -s 192.168.43.103:5555 shell \"find /sdcard -maxdepth 4 -name 'avatar.html' 2>/dev/null | head -10; ls -l /sdcard/lx04/hot/ 2>/dev/null | head -10\" </dev/null 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'\necho [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:56:16Z",
+  "request_id": "1887dc30-9034-409b-b4c4-bfb179699bea"
+}
