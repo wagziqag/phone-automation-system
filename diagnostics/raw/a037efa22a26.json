@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:44:05Z",
+  "schema_version": "2",
+  "cmd_id": "a037efa22a26",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a037efa22a26",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[JU25_BEGIN]\n[J_BEGIN]\n[ZIP] 179154\n[VERIFY] 包内 VERSION=v25.7 cfg_hash=0a5cfcfd021f95e981b42440c31eb2ca7c0e8a06a3c5e504d5809fc15473214d\n[END]\n[UNIT]\n\n合计 247 项：PASS 247 / FAIL 0\n[FACTS]\n{\"facts_version\": \"v25.7\", \"issues\": [], \"ok\": true, \"applied\": false}\n[MANIFEST]\n{\"version\": \"v25.7\", \"declared\": 107, \"verified\": 107, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[J_END]\nEND\n[JU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:44:01Z",
+    "elapsed_ms": 8094,
+    "cmd_sha256": "b39c5ca163de8cbf",
+    "cmd_len": 1127,
+    "cmd_head": "echo [JU25_BEGIN]; echo [J_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
