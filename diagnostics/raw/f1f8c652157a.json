@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:42:03Z",
+  "schema_version": "2",
+  "cmd_id": "f1f8c652157a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f1f8c652157a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DEEP1_BEGIN\nD1_PROC\nMATCH 2\nP 8175 python3 -u explore_server.py\nP 28469 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\nD2_NODEKEY\nFIRST_KEYS ['featureId', 'label', 'kind', 'status', 'modelCode', 'fieldCode', 'seen', 'sensitive', 'updatedAt']\nFIRST {\"featureId\": \"rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"label\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"kind\": \"rpc_observe\", \"status\": \"CANDIDATE\", \"modelCode\": \"\", \"fieldCode\": \"\nD3_AWAIT\n    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\n        long deadline = android.os.SystemClock.elapsedRealtime() + maxWaitMs;\n        while (android.os.SystemClock.elapsedRealtime() < deadline) {\n            sleepQuiet(200);\n            int cur = seenOf(candidate);\n            if (cur >= 0 && cur != prev) return cur;\n        }\n        return seenOf(candidate);\n    }\n\n    private static int seenOfRaw(String candidate) {\n        try {\n            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n            if (nodes == null || nodes.isEmpty()) {\n                return -1;\n            }\n            ExploreNode n = nodes.get(candidate);\n            if (n == null) {\n                n = nodes.get(\"rpc_observe:\" + candidate);\n            }\n            if (n == null) {\n                for (java.util.Map.Entry<String, ExploreNode> e : nodes.entrySet()) {\nD4_DRYIMPL\n1007:def _marvis_rpc_whitelist_ext(share):\n1009:    wl = dryrun_whitelist(share)\n1019:    extra = load_json(os.path.join(share, \"config\", \"rpc_whitelist_extra.json\"), []) or []\n1035:            \"extra_count\": len(extra), \"whitelist\": wl}\n1038:def _marvis_rpc_whitelist_add(share, body):\n1039:    \"\"\"追加方法到手动白名单 config/rpc_whitelist_extra.json（去重）。\"\"\"\n1043:    path = os.path.join(share, \"config\", \"rpc_whitelist_extra.json\")\n1091:def execute_dryrun(share, body):\n1094:    wl = dryrun_whitelist(share)\n1096:        _append_dryrun_history(share, {\"ts\": int(time.time() * 1000), \"method\": method, \"ok\": False, \"error\": \"not in whitelist\"})\n1097:        _a3_note(share, method, phase=\"whitelist\")\n1098:        return {\"ok\": False, \"error\": \"method not in whitelist\", \"whitelist\": wl}\n1330:def dryrun_whitelist(share):\n1355:    extra = load_json(os.path.join(share, \"config\", \"rpc_whitelist_extra.json\"), []) or []\n2768:        elif path == \"/api/rpc/whitelist\":\n2769:            self._send(200, _marvis_rpc_whitelist_ext(self._share()))\n2783:        elif path == \"/api/dryrun/whitelist\":\n2784:            self._send(200, {\"methods\": dryrun_whitelist(self._share())})\n3055:        elif path == \"/api/dryrun/execute\":\n3058:        elif path == \"/api/rpc/whitelist\":\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:41:51Z",
+    "elapsed_ms": 314,
+    "cmd_sha256": "452290956d87572c",
+    "cmd_len": 1267,
+    "cmd_head": "echo SES_DEEP1_BEGIN; echo D1_PROC; timeout 15 python3 -c 'i"
+  }
+}
