@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:59:47Z",
+  "schema_version": "2",
+  "cmd_id": "6cce7f921953",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6cce7f921953",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DRY2_BEGIN\nP1_POSTIMPL\n\n# ---------- L3 Behavior Canary ----------\ndef _post(path, body, timeout=25):\n    req = urllib.request.Request(BASE + path, data=json.dumps(body).encode(),\n                                 headers={\"Content-Type\": \"application/json\"}, method=\"POST\")\n    return json.load(urllib.request.urlopen(req, timeout=timeout))\n\n\ndef canary(item, confirmed=False):\n    sc = item.get(\"scope\") or {}\n    risk = str(sc.get(\"risk_level\") or item.get(\"risk\") or \"\").upper()\nP2_PROBE\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import urllib.request,json; B=\"http://127.0.0.1:9527\"; [print(\"GET\",p,(lambda r:(r.status,r.read(120)))(urllib.request.urlopen(B+p,timeout=3))) for p in [\"/health\",\"/api/dryrun/execute\"]]\n                                                                                                            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open(url, data, timeout)\nP3_AM\n/data/data/com.termux/files/usr/bin/am\nP4_CURL\n404\nEND\n",
+    "stderr": "which: no monkey in (/data/data/com.termux/files/usr/bin:/data/data/com.termux/files/usr/bin)\n",
+    "timestamp": "2026-12-24T06:59:42Z",
+    "elapsed_ms": 376,
+    "cmd_sha256": "7ecd628e124d6e3d",
+    "cmd_len": 526,
+    "cmd_head": "echo SES_DRY2_BEGIN; echo P1_POSTIMPL; timeout 8 sed -n '190"
+  }
+}
