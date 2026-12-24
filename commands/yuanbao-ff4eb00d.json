@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [ZT2]; date -u +%FT%TZ; echo [MI9]; timeout 8 pm list packages | grep -iE 'termux|float|window' | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [LX]; timeout 12 adb -s 192.168.43.103:5555 shell \"pm list packages | grep -iE 'termux|float|window'\" </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [ZT_CMD]; timeout 8 command -v zt; timeout 8 zt version 2>/dev/null | head -c 100 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [FLOAT_CFG]; timeout 8 ls -l $HOME/.termux/termux.float.properties 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [TF0]; timeout 8 find $HOME -maxdepth 2 -iname '*TF0*' -o -iname '*float*' 2>/dev/null | head -20 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cmd": "echo [ZT2]; date -u +%FT%TZ; echo [MI9]; timeout 8 pm list packages | grep -iE 'termux|float|window' | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [LX]; timeout 12 adb -s 192.168.43.103:5555 shell \"pm list packages | grep -iE 'termux|float|window'\" </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [ZT_CMD]; timeout 8 command -v zt; timeout 8 zt version 2>/dev/null | head -c 100 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [FLOAT_CFG]; timeout 8 ls -l $HOME/.termux/termux.float.properties 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [TF0]; timeout 8 find $HOME -maxdepth 2 -iname '*TF0*' -o -iname '*float*' 2>/dev/null | head -20 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T15:01:00Z",
+  "request_id": "ff4eb00d-e78d-459e-bcfc-0e09af234730"
+}
