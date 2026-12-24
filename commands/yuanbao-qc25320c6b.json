@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QC25_BEGIN]; echo [QC_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v271.zip AGENT_GW=http://127.0.0.1:18901; cd $HOME/termux-agent; echo [Q7_BACKUP]; cp $HOME/termux-agent/scripts/VERSION $HOME/VERSION.q7.bak </dev/null; cat $HOME/VERSION.q7.bak; echo [Q7_FORCE]; timeout 40 bash scripts/deploy.sh artifacts/termux-agent-v27_1.zip.b64 --force 2>&1 | tail -n 2; echo [Q7_READBACK]; cat scripts/VERSION; echo [Q7_RESTORE]; cp $HOME/VERSION.q7.bak $HOME/termux-agent/scripts/VERSION </dev/null; echo [Q7_ROLLBACK_READBACK]; cat scripts/VERSION; echo [GATES]; timeout 15 python3 scripts/redline_check.py 2>&1 | tail -n 1; timeout 25 python3 scripts/manifest_verify.py 2>&1 | tail -n 1; timeout 15 python3 scripts/facts_lint.py 2>&1 | tail -n 1; echo [QC_END]; echo END; echo [QC25_END]; echo END"
+}
