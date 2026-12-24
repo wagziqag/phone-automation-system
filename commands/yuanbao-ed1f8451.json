@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_BUILD1_BEGIN]; cd $HOME; TS=$(date +%s); cp -p capsule.apk capsule_v23_prebuild_$TS.apk; echo BACKUP_TS=$TS; echo [SHA_BEFORE]; timeout 10 sha256sum capsule.apk | cut -c1-16; echo [BUILD]; timeout 75 bash capsule/build8.sh $HOME/capsule 2>&1 | tail -35; echo [OUT]; timeout 10 ls -l capsule/build/capsule.apk 2>/dev/null; echo [VERIFY]; timeout 20 apksigner verify --print-certs capsule/build/capsule.apk 2>&1 | head -8; echo [BADGE]; timeout 20 aapt2 dump badging capsule/build/capsule.apk 2>/dev/null | grep -m1 'package:'; echo [END]; echo YB_CAP_BUILD1_END",
+  "cmd": "echo [YB_CAP_BUILD1_BEGIN]; cd $HOME; TS=$(date +%s); cp -p capsule.apk capsule_v23_prebuild_$TS.apk; echo BACKUP_TS=$TS; echo [SHA_BEFORE]; timeout 10 sha256sum capsule.apk | cut -c1-16; echo [BUILD]; timeout 75 bash capsule/build8.sh $HOME/capsule 2>&1 | tail -35; echo [OUT]; timeout 10 ls -l capsule/build/capsule.apk 2>/dev/null; echo [VERIFY]; timeout 20 apksigner verify --print-certs capsule/build/capsule.apk 2>&1 | head -8; echo [BADGE]; timeout 20 aapt2 dump badging capsule/build/capsule.apk 2>/dev/null | grep -m1 'package:'; echo [END]; echo YB_CAP_BUILD1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 88,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:30:13Z",
+  "request_id": "ed1f8451-3380-418c-aa47-50ccbeaefe01"
+}
