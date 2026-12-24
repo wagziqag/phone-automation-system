@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QB25_BEGIN]; echo [QB_BEGIN]; cd $HOME; timeout 30 curl -s -m 25 \"https://api.github.com/repos/wagziqag/phone-automation-system/contents/artifacts/termux-agent-v27_1.zip.b64?ref=main\" -o _v271.json </dev/null; timeout 30 python3 -c 'import json,base64;d=base64.b64decode(json.load(open(\"_v271.json\"))[\"content\"]);open(\"_v271.zip\",\"wb\").write(d);print(\"[ZIP]\",len(d))' </dev/null; timeout 30 bash $HOME/termux-agent/scripts/deploy.sh artifacts/termux-agent-v27_1.zip.b64 2>&1 | tail -n 2; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q LONGRUN_INTERVAL_S=10; cd $HOME/termux-agent; echo [Q_APPLY]; timeout 75 python3 scripts/q_release_apply.py 2>&1 | tail -n 10; echo [LONGRUN_STATUS]; timeout 15 python3 scripts/longrun.py status $AGENT_HOME/q_release_longrun 2>&1 | tail -n 1; echo [QB_END]; echo END; echo [QB25_END]; echo END"
+}
