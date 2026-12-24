@@ -1,0 +1,100 @@
+{
+ "step_index": 4,
+ "steps": [
+  {
+   "id": "S1",
+   "status": "done",
+   "input": "读状态并初始化（NO_STATE→init）",
+   "output": "NO_STATE→init，8 步清单建立",
+   "artifacts": [
+    "state.json"
+   ]
+  },
+  {
+   "id": "S2",
+   "status": "done",
+   "input": "GitHub 优先对标失败/重试/边界",
+   "output": "OSS_COMPARE.md：Tenacity/Resilience4j/Prefect-Airflow/Saga/node-ts 对标",
+   "artifacts": [
+    "docs/OSS_COMPARE.md"
+   ]
+  },
+  {
+   "id": "S3",
+   "status": "done",
+   "input": "断点续跑机制落地 state.py",
+   "output": "scripts/state.py init/show/done/probe/resume 全通",
+   "artifacts": [
+    "scripts/state.py"
+   ]
+  },
+  {
+   "id": "S4",
+   "status": "done",
+   "input": "幽灵代码审计：旧兜底路径退役条件",
+   "output": "幽灵代码审计：10 条旧兜底路径退役条件写入 ROLLBACK.md；幽灵端口/tier-local 代码零引用",
+   "artifacts": [
+    "docs/ROLLBACK.md"
+   ]
+  },
+  {
+   "id": "S5",
+   "status": "pending",
+   "input": "真机只读探测填充 mqtt/gateway",
+   "output": null,
+   "artifacts": []
+  },
+  {
+   "id": "S6",
+   "status": "pending",
+   "input": "真机断点续跑验证（从 last 未完成步）",
+   "output": null,
+   "artifacts": []
+  },
+  {
+   "id": "S7",
+   "status": "done",
+   "input": "skill.md 沉淀（女娲式）",
+   "output": "skill.md 沉淀完成（4 项必含 + 女娲/达尔文式 + 当前进度 S8）",
+   "artifacts": [
+    "skill.md"
+   ]
+  },
+  {
+   "id": "S8",
+   "status": "pending",
+   "input": "证据交付 + 剩余风险",
+   "output": null,
+   "artifacts": []
+  }
+ ],
+ "mqtt": {
+  "broker_online": false,
+  "channels": [],
+  "clients": [
+   {
+    "client_id": "mi9-4py",
+    "ip": "192.168.43.166",
+    "online": false,
+    "keepalive": 60,
+    "last_heartbeat": 1798082066,
+    "lwt_state": "unknown"
+   }
+  ],
+  "auto_reconnect_verified": null
+ },
+ "gateway": {
+  "entry": "0.0.0.0:18901",
+  "tiers": [
+   {
+    "name": "unreachable",
+    "enabled": false,
+    "data_class": "unknown",
+    "cooldown_until": null,
+    "last_error": "URLError"
+   }
+  ],
+  "sensitive_policy": "trusted-only+503"
+ },
+ "updated_at": "2026-12-24T03:15:56Z"
+}
