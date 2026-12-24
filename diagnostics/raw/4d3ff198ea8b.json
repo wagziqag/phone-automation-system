@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:14:37Z",
+  "schema_version": "2",
+  "cmd_id": "4d3ff198ea8b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4d3ff198ea8b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_PKG1_BEGIN\nP1_LIST\npackage:com.eg.android.AlipayGphone\nP2_PATH\npackage:/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk\nP3_DUMP\ntimeout: failed to run command ‘dumpsys’: No such file or directory\n\nP4_9527PORT\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os,glob; ino=None; f=open(\"/proc/net/tcp\"); [None for _ in f]; f.seek(0); [None]; L=f.readlines()[1:]; hits=[x.split()[9] for x in L if x.split()[1].endswith(\":2537\") and x.split()[3]==\"0A\"]; print(\"9527_INODES\",hits); owners=[]; [owners.append((d.split(\"/\")[2],b\"\"+open(d,\"rb\").read().replace(b\"\\x00\",b\" \"))) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d)]; print(\"SCANNED\",len(owners))\n                                ~~~~^^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied: '/proc/net/tcp'\nP5_DRYRUN_SVC\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/temp/patch_ui.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p114_routes.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_archive/tmp_20261123/_eptest.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v56_hookcheck.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v59_dry.py\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:14:33Z",
+    "elapsed_ms": 414,
+    "cmd_sha256": "89b27c19448f4fab",
+    "cmd_len": 979,
+    "cmd_head": "echo SES_PKG1_BEGIN; echo P1_LIST; timeout 10 cmd package li"
+  }
+}
