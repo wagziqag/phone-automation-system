@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_LAUNCH1_BEGIN; echo L1_RESOLVE; timeout 8 cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.eg.android.AlipayGphone 2>&1 | head -5; echo L2_POSTERR; timeout 12 python3 -c 'import urllib.request,json,traceback; req=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=json.dumps({\"method\":\"x\",\"args\":[]}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"); print(urllib.request.urlopen(req,timeout=5).read(160))' 2>&1 | tail -5; echo L3_PATHS; timeout 10 python3 -c 'import urllib.request; B=\"http://127.0.0.1:9527\"; [print(\"P\",p,urllib.request.urlopen(B+p,timeout=2).status) for p in [\"/\",\"/api/rpc/dryrun\",\"/api/rpc/dryrun/execute\"]]' 2>&1 | tail -4; echo L4_ALIPROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -i alipay | grep -v grep | head -5; echo END",
+  "cmd": "echo SES_LAUNCH1_BEGIN; echo L1_RESOLVE; timeout 8 cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.eg.android.AlipayGphone 2>&1 | head -5; echo L2_POSTERR; timeout 12 python3 -c 'import urllib.request,json,traceback; req=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=json.dumps({\"method\":\"x\",\"args\":[]}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"); print(urllib.request.urlopen(req,timeout=5).read(160))' 2>&1 | tail -5; echo L3_PATHS; timeout 10 python3 -c 'import urllib.request; B=\"http://127.0.0.1:9527\"; [print(\"P\",p,urllib.request.urlopen(B+p,timeout=2).status) for p in [\"/\",\"/api/rpc/dryrun\",\"/api/rpc/dryrun/execute\"]]' 2>&1 | tail -4; echo L4_ALIPROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -i alipay | grep -v grep | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:01:05Z",
+  "request_id": "5b3edcbb-dae5-4a54-a9c3-fb9f9cfe2ad9"
+}
