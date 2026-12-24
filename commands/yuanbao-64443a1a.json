@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PROBE2_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; echo F1_FILES; timeout 8 find . -name 'research_state.json' -o -name '*evidence*.jsonl' -o -name 'exploration_tree.json' 2>/dev/null | head -10; echo F2_VAR; timeout 5 ls -lt serve-debug/var/ 2>/dev/null | head -8; echo F3_NEW; timeout 8 find . -name '*.jsonl' -newermt '2026-12-20' 2>/dev/null | head -8; echo F4_MTIME; timeout 5 stat -c '%y %n' app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java 2>/dev/null; echo F5_HALT; timeout 5 find . -name 'MARVIS_HALT.json' -o -name '*.bak_p0_2' 2>/dev/null | head -5; echo END",
+  "cmd": "echo SES_PROBE2_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; echo F1_FILES; timeout 8 find . -name 'research_state.json' -o -name '*evidence*.jsonl' -o -name 'exploration_tree.json' 2>/dev/null | head -10; echo F2_VAR; timeout 5 ls -lt serve-debug/var/ 2>/dev/null | head -8; echo F3_NEW; timeout 8 find . -name '*.jsonl' -newermt '2026-12-20' 2>/dev/null | head -8; echo F4_MTIME; timeout 5 stat -c '%y %n' app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java 2>/dev/null; echo F5_HALT; timeout 5 find . -name 'MARVIS_HALT.json' -o -name '*.bak_p0_2' 2>/dev/null | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T04:57:47Z",
+  "request_id": "64443a1a-7c15-48e9-97e2-72bd74607cbd"
+}
