@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_AB_CK1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo A5_STEPS; timeout 8 grep -n 'gate3_canary\\|gate3_gray_guard\\|gate_tick' $D/_p112_run.py | head -10; echo A6_SH; timeout 8 ls -l $D/gate_tick.sh $HOME/gate_tick.sh 2>/dev/null; timeout 8 cat $D/gate_tick.sh 2>/dev/null | head -c 300; echo; echo A7_CRON; timeout 8 crontab -l 2>/dev/null | head -8; echo B5_BADGE; timeout 20 aapt2 dump badging /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk 2>/dev/null | head -3; echo B6_SIG; timeout 20 apksigner verify --print-certs /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk 2>&1 | head -5; echo END",
+  "cmd": "echo SES_AB_CK1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo A5_STEPS; timeout 8 grep -n 'gate3_canary\\|gate3_gray_guard\\|gate_tick' $D/_p112_run.py | head -10; echo A6_SH; timeout 8 ls -l $D/gate_tick.sh $HOME/gate_tick.sh 2>/dev/null; timeout 8 cat $D/gate_tick.sh 2>/dev/null | head -c 300; echo; echo A7_CRON; timeout 8 crontab -l 2>/dev/null | head -8; echo B5_BADGE; timeout 20 aapt2 dump badging /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk 2>/dev/null | head -3; echo B6_SIG; timeout 20 apksigner verify --print-certs /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk 2>&1 | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:51:42Z",
+  "request_id": "4d1e98ac-4d6b-461d-bbe8-0fcd0502b518"
+}
