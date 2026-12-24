@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FIN3_BEGIN; timeout 25 python3 -c 'import glob,zipfile,os,hashlib; B=\"/data/data/com.termux/files/home/Sesame-AG\"; L=glob.glob(B+\"/app/build/outputs/apk/**/*.apk\",recursive=True); p=[x for x in L if \"universal\" in x][0]; z=zipfile.ZipFile(p); ds=sorted(n for n in z.namelist() if n.endswith(\".dex\")); bb=b\"\".join(z.read(n) for n in ds); print(\"APK\",os.path.basename(p),os.path.getsize(p)); print(\"DEX_N\",len(ds),\"MD5\",hashlib.md5(bb).hexdigest()[:12]); print(\"CLS_BUDGET\",b\"ExplorationBudget\" in bb,\"CLS_MGR\",b\"AutoResearchManager\" in bb,\"CLS_SCORER\",b\"ExperimentScorer\" in bb)'; echo F2_LOG; timeout 8 grep -c 'compileDebugJavaWithJavac' /sdcard/LX04/sesame_build2.log; echo F3_BAK; timeout 8 ls /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/*.bak_* 2>/dev/null | head -6; echo END",
+  "cmd": "echo SES_FIN3_BEGIN; timeout 25 python3 -c 'import glob,zipfile,os,hashlib; B=\"/data/data/com.termux/files/home/Sesame-AG\"; L=glob.glob(B+\"/app/build/outputs/apk/**/*.apk\",recursive=True); p=[x for x in L if \"universal\" in x][0]; z=zipfile.ZipFile(p); ds=sorted(n for n in z.namelist() if n.endswith(\".dex\")); bb=b\"\".join(z.read(n) for n in ds); print(\"APK\",os.path.basename(p),os.path.getsize(p)); print(\"DEX_N\",len(ds),\"MD5\",hashlib.md5(bb).hexdigest()[:12]); print(\"CLS_BUDGET\",b\"ExplorationBudget\" in bb,\"CLS_MGR\",b\"AutoResearchManager\" in bb,\"CLS_SCORER\",b\"ExperimentScorer\" in bb)'; echo F2_LOG; timeout 8 grep -c 'compileDebugJavaWithJavac' /sdcard/LX04/sesame_build2.log; echo F3_BAK; timeout 8 ls /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/*.bak_* 2>/dev/null | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:36:51Z",
+  "request_id": "2710f846-1b3c-4ce8-8e3d-7d1ddf2b7a5c"
+}
