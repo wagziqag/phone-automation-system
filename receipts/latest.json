@@ -1,11 +1,12 @@
 {
   "schema_version": "2",
-  "id": "3cd9ec07b31b",
-  "exit_code": "",
-  "output": "",
-  "output_b64": "",
-  "status": "timeout",
-  "reason": "receipt_missing_or_trimmed",
-  "received_at": "2026-12-23T15:15:23Z",
-  "source": "mi9:4.py → gitee → github:receipts"
+  "id": "4e0883172349",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[T1R8_BEGIN]\n[T1_BEGIN]\n[VERIFY] 包内 VERSION=v21.4 cfg_hash=274cc96fc4becb0b4c2d7eaeff3af2173eb6723f20f9af156f6a3c448a2932f6\n[END]\n[UNIT]\n\n合计 181 项：PASS 181 / FAIL 0\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[HEALTH]\n== 健康聚合 v21.4 ==\n网关 http://127.0.0.1:18901 alive=True tools=False fails=0/0(None)\n记忆 0 条 | 协议 label dyn=1 prob_gate=False\n灰度 ready=False(0/50) promoted=False | 校准桶 0\n四率 req=0 mem=None ok=None guard=None gwf=None | 档位 {}\n红线 {\"sensitive_policy\": \"unchanged\", \"boot_magisk_4py\": \"untouched\", \"bind\": \"127.0.0.1 only\", \"unknown_replay\": false}\n[DOCTOR]\n[T1_END]\nEND\n[T1R8_END]\nEND\n",
+  "output_b64": "W1QxUjhfQkVHSU5dCltUMV9CRUdJTl0KW1ZFUklGWV0g5YyF5YaFIFZFUlNJT049djIxLjQgY2ZnX2hhc2g9Mjc0Y2M5NmZjNGJlY2IwYjRjMmQ3ZWFlZmYzYWYyMTczZWI2NzIzZjIwZjlhZjE1NmY2YTNjNDQ4YTI5MzJmNgpbRU5EXQpbVU5JVF0KCuWQiOiuoSAxODEg6aG577yaUEFTUyAxODEgLyBGQUlMIDAKW1JFRExJTkVdCnsiY3JlZGVudGlhbF9saXRlcmFscyI6IFtdLCAicHJvYl9nYXRlX2RlZmF1bHRfb2ZmIjogdHJ1ZSwgInByb3RvY29sX2RlZmF1bHQiOiAianNvbiIsICJsYWJlbF9taW5fcHJvYiI6IDAuNTUsICJiaW5kX2hpbnQiOiAiMTI3LjAuMC4xIG9ubHkgKGRvY3MvUE9SVFMubWQpIiwgInVudG91Y2hlZCI6IFsiNC5weSIsICJHaXRlZSDpmJ/liJciLCAi572R5YWz562W55WlIiwgInN0YXJ0LWdhdGV3YXlzLnNoIiwgInNlbnNpdGl2ZV9wb2xpY3kiXSwgIm9rIjogdHJ1ZX0KW0hFQUxUSF0KPT0g5YGl5bq36IGa5ZCIIHYyMS40ID09Cue9keWFsyBodHRwOi8vMTI3LjAuMC4xOjE4OTAxIGFsaXZlPVRydWUgdG9vbHM9RmFsc2UgZmFpbHM9MC8wKE5vbmUpCuiusOW/hiAwIOadoSB8IOWNj+iuriBsYWJlbCBkeW49MSBwcm9iX2dhdGU9RmFsc2UK54Gw5bqmIHJlYWR5PUZhbHNlKDAvNTApIHByb21vdGVkPUZhbHNlIHwg5qCh5YeG5qG2IDAK5Zub546HIHJlcT0wIG1lbT1Ob25lIG9rPU5vbmUgZ3VhcmQ9Tm9uZSBnd2Y9Tm9uZSB8IOaho+S9jSB7fQrnuqLnur8geyJzZW5zaXRpdmVfcG9saWN5IjogInVuY2hhbmdlZCIsICJib290X21hZ2lza180cHkiOiAidW50b3VjaGVkIiwgImJpbmQiOiAiMTI3LjAuMC4xIG9ubHkiLCAidW5rbm93bl9yZXBsYXkiOiBmYWxzZX0KW0RPQ1RPUl0KW1QxX0VORF0KRU5ECltUMVI4X0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-24T01:13:37Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
