@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUDGET1_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo B1_RSKEYS; timeout 12 python3 -c 'import json,os,time; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"; d=json.load(open(p)); print(\"KEYS\",list(d.keys())); print(\"NOW_S\",int(time.time()),\"mtime_age\",int(time.time()-os.path.getmtime(p))); [print(\"K\",k,str(d[k])[:160]) for k in d if any(t in k.lower() for t in [\"fail\",\"budget\",\"day\",\"start\",\"verdict\",\"candidate\",\"running\",\"pause\",\"cooldown\"])]'; echo B2_BUDGETJAVA; timeout 12 grep -rn 'consecutiveFail\\|dayStartMs\\|rollover\\|MAX_\\|reason()\\|permit' $P --include=*.java | head -30; echo B3_COORD; timeout 10 grep -n 'permit\\|triggerOnce\\|pause\\|budget\\|consecutive' $P/LearningCoordinator.java 2>/dev/null | head -20; echo B4_FILES; timeout 8 ls $P | head -30; echo END",
+  "cmd": "echo SES_BUDGET1_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo B1_RSKEYS; timeout 12 python3 -c 'import json,os,time; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"; d=json.load(open(p)); print(\"KEYS\",list(d.keys())); print(\"NOW_S\",int(time.time()),\"mtime_age\",int(time.time()-os.path.getmtime(p))); [print(\"K\",k,str(d[k])[:160]) for k in d if any(t in k.lower() for t in [\"fail\",\"budget\",\"day\",\"start\",\"verdict\",\"candidate\",\"running\",\"pause\",\"cooldown\"])]'; echo B2_BUDGETJAVA; timeout 12 grep -rn 'consecutiveFail\\|dayStartMs\\|rollover\\|MAX_\\|reason()\\|permit' $P --include=*.java | head -30; echo B3_COORD; timeout 10 grep -n 'permit\\|triggerOnce\\|pause\\|budget\\|consecutive' $P/LearningCoordinator.java 2>/dev/null | head -20; echo B4_FILES; timeout 8 ls $P | head -30; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:13:50Z",
+  "request_id": "25fe81c1-298f-4e3c-8286-ad31dcc3ecf1"
+}
