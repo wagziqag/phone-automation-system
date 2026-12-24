@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:40:40Z",
+  "schema_version": "2",
+  "cmd_id": "1b40fdcec7fc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b40fdcec7fc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_INST3_BEGIN\nB1_DUMP\nB2_READ\nEXISTS True\nSIZE 41281458\nNEW_SIGFILES []\nNEW_MD5 5f358905d66550ab\nNEW_DEX_HAS_ISALIVE 6\nB3_INSTALLED_DEX\nOLD_DEX_BYTES 78223352\nOLD_DEX_ISALIVE 6\nOLD_MD5 fd91ace54ba0e0fd\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:40:35Z",
+    "elapsed_ms": 1417,
+    "cmd_sha256": "cad9c03e495b1429",
+    "cmd_len": 1410,
+    "cmd_head": "echo SES_INST3_BEGIN; echo B1_DUMP; timeout 10 cmd package d"
+  }
+}
