@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:03:57Z",
+  "schema_version": "2",
+  "cmd_id": "c6dfaa4cabea",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c6dfaa4cabea",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[K1]SCHEMAS\nCAPABILITY_CATALOG.json 200\nBUDGET_ARBITER.json 200\nSCHEMA_REGISTRY.json 200\nCHECKPOINT.json 200\nEVENTS.jsonl 200\n[K2]PARSE\nCKPT ckpt_20261224_1255_v9 step 9 offset 8\nCATALOG CAPABILITY_CATALOG 14 landed_repo_only (NOT wired into device runtime)\nARBITER BUDGET_ARBITER 6 params_cal None\nSCHEMAS SCHEMA_REGISTRY 7\n[K3]DEV\n{\"ok\":true,\"seq\":56,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798088616619}\nV11S0_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:03:52Z",
+    "elapsed_ms": 6121,
+    "cmd_sha256": "6e6a040b194b5010",
+    "cmd_len": 1131,
+    "cmd_head": "echo [K1]SCHEMAS; for f in CAPABILITY_CATALOG.json BUDGET_AR"
+  }
+}
