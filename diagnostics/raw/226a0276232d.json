@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:39:52Z",
+  "schema_version": "2",
+  "cmd_id": "226a0276232d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "226a0276232d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_INST2_BEGIN\nA1_ID\nuid=10264(u0_a264) gid=10264(u0_a264) groups=10264(u0_a264),1079(ext_obb_rw),3003(inet),9997(everybody),20264(u0_a264_cache),50264(all_a264),99909997 context=u:r:untrusted_app_25:s0:c512,c768\nA2_ABIS\narm64-v8a\n11\nA3_PM\npackage:/data/app/~~_fiI6Kyw_pGvlVPn_yfoQw==/fansirsqi.xposed.sesame-FciPH5Ycs1pIvKSrIx75Lg==/base.apk\nA4_MAGISK\ntimeout: failed to run command ‘magisk’: No such file or directory\nA5_LSPD\nls: cannot access '/data/adb/lspd/config/': Permission denied\nA6_APPDIR\nls: cannot access '/data/app/*/fansirsqi.xposed.sesame*': No such file or directory\nA7_SIG\nNEW_META ['META-INF/com/android/build/gradle/app-metadata.properties', 'META-INF/FastDoubleParser-LICENSE', 'META-INF/FastDoubleParser-NOTICE', 'META-INF/androidx.activity_activity-compose.version', 'META-INF/androidx.activity_activity-ktx.version', 'META-INF/androidx.activity_activity.version', 'META-INF/androidx.annotation_annotation-experimental.version', 'META-INF/androidx.appcompat_appcompat-resources.version', 'META-INF/androidx.appcompat_appcompat.version', 'META-INF/androidx.arch.core_core-runtime.version']\nAPK_MD5 5f358905d66550ab\nEND\n",
+    "stderr": "which: no magisk in (/data/data/com.termux/files/usr/bin:/data/data/com.termux/files/usr/bin)\n",
+    "timestamp": "2026-12-24T06:39:44Z",
+    "elapsed_ms": 792,
+    "cmd_sha256": "a5358084a3ee7adb",
+    "cmd_len": 939,
+    "cmd_head": "echo SES_INST2_BEGIN; echo A1_ID; timeout 6 id; echo A2_ABIS"
+  }
+}
