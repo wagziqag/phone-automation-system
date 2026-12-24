@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:52:15Z",
+  "schema_version": "2",
+  "cmd_id": "efc5cfa57433",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "efc5cfa57433",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QD25_BEGIN]\n[QD_BEGIN]\n[Q_SUITE]\n[Q_LEDGER] /data/data/com.termux/files/home/.agt_v27q/q_release_ledger.json blocked=['Q1']\n[Q_SUITE] PASS=8 FAIL=0 []\n[Q_SUITE_END]\n[OSS_GAP]\n[W6_no_regression] OK 主链模块可加载\n[OSS_GAP] PASS=8 FAIL=0 []\n[OSS_GAP_END]\n[E2E]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_v27q/lx04/q.txt (verified)\n[trace:cd4a04c8a514]\n[QD_END]\nEND\n[QD25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:52:09Z",
+    "elapsed_ms": 8429,
+    "cmd_sha256": "1f8928bf323c9d86",
+    "cmd_len": 639,
+    "cmd_head": "echo [QD25_BEGIN]; echo [QD_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
