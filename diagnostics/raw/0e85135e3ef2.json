@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:22:33Z",
+  "schema_version": "2",
+  "cmd_id": "0e85135e3ef2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0e85135e3ef2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PIDS] 264\n[RSS_TOP]\n[RSS_SUM_KB] 0\n[SWAP_TOP]\n[PROCRANK] '/system/xbin/procrank\\n  PID       Vss      Rss      Pss      Uss     Swap    PSwap    USwap    ZSwap  cmdline\\n22608  1857736K  171360K  115750K  103504K   75784K   71555K   71296K   37582K  com.lx04.capsule\\n 1070  1478568K   81824K   32240K   26896K   73540K   69469K   69228K   36487K  com.xiaomi.micolauncher\\n  493  1255980K   78268K   30112K   25164K    7676K    3536K    3288K    1857K  system_server\\n  376    76980K   17216K   13822K   13620K    1296K    1296K    1296K     680K  /system/bin/MiVpmService\\n 8981  1163076K   61860K   13402K    7028K    4872K     302K       0K     158K  com\n[ZRAM] '209551360\\nCOMP\\n203883958\\nPAGES\\n888518\\n2172466'\n[MEMINFO_APP] 'Applications Memory Usage (in Kilobytes):\\nUptime: 60174851 Realtime: 60174851\\n\\n** MEMINFO in pid 22608 [com.lx04.capsule] **\\n                   Pss  Private  Private  SwapPss     Heap     Heap     Heap\\n                 Total    Dirty    Clean    Dirty     Size    Alloc     Free\\n                ------   ------   ------   ------   ------   ------   ------\\n  Native Heap    23118    22884      216    20761    47104    36635    10468\\n  Dalvik Heap    25730    25716        4     1243   131072     2567   128505\\n Dalvik Other      951      940        4        9                           \\n        Stack       32       32        0       28                           \\n       Ashmem     7968        4      312        0                           \\n    Other dev       16        0       12        0                           \\n     .so mmap     3349      124     1732       83                   \n[ADJ] '22608 0\\n6203 200\\n5019 -1000\\n6046 6942 22918 100\\n7425 200'\n[PSHEAD] 'PID ARGS                       \\n    1 init\\n    2 [kthreadd]\\n    3 [ksoftirqd/0]\\n    5 [kworker/0:0H]\\n    7 [rcu_preempt]\\n    8 [rcu_sched]\\n    9 [rcu_bh]\\n   10 [migration/0]\\n   11 [perf]\\n   12 [GCPU]\\n   13 [update_tz_count]\\n   14 [writeback]\\n   15 [crypto]\\n   16 [bioset]\\n   17 [kblockd]\\n   18 [cmdq_auto_relea]\\n   19 [cmdq_task]\\n   20 [cmdq_resource]\\n   21 [cmdq_auto_relea]\\n   22 [cmdq_auto_relea]\\n   23 [cmdq_auto_relea]\\n   24 [cmdq_auto_relea]\\n   25 [cmdq_auto_relea]\\n   26 [cmdq_auto_relea]\\n   27 [cmdq_auto_relea]\\n   28 [cmdq_auto_relea]\\n   29 [cmdq_auto_relea]\\n   \nMEM2_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:22:28Z",
+    "elapsed_ms": 7594,
+    "cmd_sha256": "e5f6fd5ac6149455",
+    "cmd_len": 2705,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxyZQpkZWYgQShjLHQ9NDUpOgo"
+  }
+}
