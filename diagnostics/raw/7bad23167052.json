@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:59:04Z",
+  "schema_version": "2",
+  "cmd_id": "7bad23167052",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7bad23167052",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[NU25_BEGIN]\n[N_BEGIN]\n[NO_RESIDENT]\n[NO_RESIDENT] alive=5\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"version\": \"v25.9\", \"declared\": 109, \"verified\": 109, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[FACTS]\n{\"facts_version\": \"v25.9\", \"issues\": [], \"ok\": true, \"applied\": false}\n[DOCTOR]\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[N_END]\nEND\n[NU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:58:57Z",
+    "elapsed_ms": 33712,
+    "cmd_sha256": "bd064321003ac3f8",
+    "cmd_len": 795,
+    "cmd_head": "echo [NU25_BEGIN]; echo [N_BEGIN]; sleep 30; export AGENT_HO"
+  }
+}
