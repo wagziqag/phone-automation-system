@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:33:56Z",
+  "schema_version": "2",
+  "cmd_id": "b00f1a899f32",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b00f1a899f32",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[U2G6_BEGIN]\n[U2_BEGIN]\n[ARCHIVE]\n{\"mode\": \"isolated-real-move\", \"repo_touched\": false, \"created\": 260, \"keep_recent\": 200, \"moved\": 60, \"after_move\": {\"active\": 200, \"archived\": 60}, \"restored\": true, \"restored_count\": 260}\nARCHIVE_DRILL_OK (隔离目录内真删移+回滚，仓库未动)\n[SERVICE]\n{\"port\": 38401, \"before_kill\": 200, \"after_kill\": \"down\", \"restarted\": 200, \"rollback\": \"vA\", \"autostart_touched\": false, \"services_touched\": false}\nSERVICE_DRILL_OK (隔离端口真启停+回滚，自启表未动)\n[SHADOW4B]\n{\"free_gb\": 73.59, \"need_gb\": 4.29, \"gguf_found\": [\"Qwen3-0.6B-Q4_K_M.gguf\", \"Qwen3-1.7B-Q4_K_M.gguf\"], \"port_plan\": \"18201 (独立影子端口，不占 18200)\", \"go\": false, \"verdict\": \"预算足，仍需模型文件\", \"downloaded\": false, \"service_started\": false}\n[DEFAULT]\n{\"set\": \"label\", \"result\": true, \"shadow_ready\": true, \"backup\": true, \"scope\": \"session-level AGENT_HOME\"}\n{\"default\": \"label\", \"promoted\": true, \"home\": \"/data/data/com.termux/files/home/.agt_u2\", \"rollback_ready\": true}\n[U2_END]\nEND\n[U2G6_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:33:52Z",
+    "elapsed_ms": 1882,
+    "cmd_sha256": "c90e0997127f4ad3",
+    "cmd_len": 717,
+    "cmd_head": "echo [U2G6_BEGIN]; echo [U2_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
