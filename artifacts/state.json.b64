@@ -1,5 +1,5 @@
 {
- "step_index": 14,
+ "step_index": 21,
  "steps": [
   {
    "id": "S1",
@@ -129,59 +129,75 @@
   },
   {
    "id": "X1",
-   "status": "pending",
+   "status": "done",
    "input": "Q1 MQTT本机回环实证",
-   "output": null,
-   "artifacts": []
+   "output": "Q1 MQTT 本机 1883 回环 pub/sub 实证；sent=0 未发 LX04",
+   "artifacts": [
+    "e4caf5e2edb4/7f6a508a4047"
+   ]
   },
   {
    "id": "X2",
-   "status": "pending",
+   "status": "done",
    "input": "Q2 30分钟时间窗真挂",
-   "output": null,
-   "artifacts": []
+   "output": "Q2 30min 后台采样真挂；rows=15 parts=1",
+   "artifacts": [
+    "7f6a508a4047"
+   ]
   },
   {
    "id": "X3",
-   "status": "pending",
+   "status": "done",
    "input": "Q3 跨仓库小批量真移",
-   "output": null,
-   "artifacts": []
+   "output": "Q3 跨仓库真移 3 个最早 commands→artifacts/archive_q3；654→651 回读",
+   "artifacts": [
+    "q3_archive_manifest.json.b64"
+   ]
   },
   {
    "id": "X4",
-   "status": "pending",
+   "status": "done",
    "input": "Q4 4B门禁与计划写盘",
-   "output": null,
-   "artifacts": []
+   "output": "Q4 4B 门禁 no-go + 计划快照写盘",
+   "artifacts": [
+    "7f6a508a4047"
+   ]
   },
   {
    "id": "X5",
-   "status": "pending",
+   "status": "done",
    "input": "Q5 影子样本真实写回",
-   "output": null,
-   "artifacts": []
+   "output": "Q5 intent_shadow 真跑 + 快照写盘",
+   "artifacts": [
+    "7f6a508a4047"
+   ]
   },
   {
    "id": "X6",
-   "status": "pending",
+   "status": "done",
    "input": "Q6 凭据假值演练",
-   "output": null,
-   "artifacts": []
+   "output": "Q6 凭据假值演练 fake_only=true",
+   "artifacts": [
+    "7f6a508a4047"
+   ]
   },
   {
    "id": "X7",
-   "status": "pending",
+   "status": "done",
    "input": "Q7 部署回滚真演练",
-   "output": null,
-   "artifacts": []
+   "output": "Q7 deploy --force 真重装 + .bak 恢复回滚演练 + 三门禁",
+   "artifacts": [
+    "9f44ef682a1e"
+   ]
   },
   {
    "id": "X8",
-   "status": "pending",
+   "status": "done",
    "input": "Q8 trace合并写盘与证据交付",
-   "output": null,
-   "artifacts": []
+   "output": "Q8 三端 namespace 合并写盘 13 行 + 全套验收盖章",
+   "artifacts": [
+    "efc5cfa57433"
+   ]
   }
  ],
  "mqtt": {
@@ -212,5 +228,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-24T03:47:01Z"
+ "updated_at": "2026-12-24T03:54:44Z"
 }
