@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PG1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo G1_GUARD; timeout 8 sed -n '1,70p' $A/LearningPauseGuard.java; echo G2_LC_TOP; timeout 8 sed -n '1,45p' $A/LearningCoordinator.java; echo G3_BUDGET; timeout 8 grep -n 'reason\\|MAX\\|exceed\\|cost\\|rollout' $A/ExplorationBudget.java 2>/dev/null | head -30; echo END",
+  "cmd": "echo SES_PG1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo G1_GUARD; timeout 8 sed -n '1,70p' $A/LearningPauseGuard.java; echo G2_LC_TOP; timeout 8 sed -n '1,45p' $A/LearningCoordinator.java; echo G3_BUDGET; timeout 8 grep -n 'reason\\|MAX\\|exceed\\|cost\\|rollout' $A/ExplorationBudget.java 2>/dev/null | head -30; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:04:10Z",
+  "request_id": "f44ea523-556b-40bd-b797-9be213fd76ff"
+}
