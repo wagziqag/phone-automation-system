@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_HALT1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo H1_MGR; timeout 8 grep -nE 'halt|HALT|MAX_ROLLOUT|MAX_COST|budget|setRunning|running|stopFlag' $A/AutoResearchManager.java 2>/dev/null | head -30; echo H2_SCORER_TOP; timeout 8 grep -nE 'OBSERVE_WINDOW|sleepQuiet|awaitSeenDelta|MAX|budget' $A/ExperimentScorer.java 2>/dev/null | head -15; echo H3_INSTALLED; timeout 12 pm path fansirsqi.xposed.sesame 2>/dev/null | head -3; timeout 12 dumpsys package fansirsqi.xposed.sesame 2>/dev/null | grep -iE 'lastUpdateTime|versionName|firstInstallTime' | head -4; echo H4_HALT_FILE; timeout 8 find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK -name 'MARVIS_HALT.json' -o -name '*halt*' 2>/dev/null | head -6; echo END",
+  "cmd": "echo SES_HALT1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo H1_MGR; timeout 8 grep -nE 'halt|HALT|MAX_ROLLOUT|MAX_COST|budget|setRunning|running|stopFlag' $A/AutoResearchManager.java 2>/dev/null | head -30; echo H2_SCORER_TOP; timeout 8 grep -nE 'OBSERVE_WINDOW|sleepQuiet|awaitSeenDelta|MAX|budget' $A/ExperimentScorer.java 2>/dev/null | head -15; echo H3_INSTALLED; timeout 12 pm path fansirsqi.xposed.sesame 2>/dev/null | head -3; timeout 12 dumpsys package fansirsqi.xposed.sesame 2>/dev/null | grep -iE 'lastUpdateTime|versionName|firstInstallTime' | head -4; echo H4_HALT_FILE; timeout 8 find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK -name 'MARVIS_HALT.json' -o -name '*halt*' 2>/dev/null | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:24:11Z",
+  "request_id": "acbbadef-82f9-4b07-b68f-a0bb6a202a0b"
+}
