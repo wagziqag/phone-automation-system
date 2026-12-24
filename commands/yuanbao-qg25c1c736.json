@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QG25_BEGIN]; echo [QG_BEGIN]; export AGENT_HOME=$HOME/.agt_v27q SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; cd $HOME/termux-agent; echo [E2E_RETRY]; timeout 55 python3 agt -y \"在 lx04 下新建 retry.txt 文件\" 2>&1 | tail -n 3; echo [QG_END]; echo END; echo [QG25_END]; echo END"
+}
