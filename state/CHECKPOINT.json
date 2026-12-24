@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_144x_v18",
-  "updated_at": "2026-12-24 14:4x CST (capsule recompile real-device verification fold)",
+  "checkpoint_id": "ckpt_20261224_145x_v19",
+  "updated_at": "2026-12-24 14:5x CST (v19 engineering-delivery exhaustive fold; no device writes)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "A1 采音停更处置仍最高优先；其后若要点头装机：先递增 versionCode（改 manifest）→ 重编 build_vosk.sh → 影子跑 → 装完回读 → 一键回滚；载体化去业务 Java 按 designs/capsule_carrier_v1.md S1 只读探测后再谈",
+    "next_action": "A1 采音停更处置最高优先（按 v19 B3.1 九只读探针 → B3.2 梯度）；其后 v19 B8 清单第1-4条零编译改进（统一 build.sh/回执索引/WRITERS/命名对账），再谈需点头的 versionCode 递增与载体化 S1",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -150,10 +150,10 @@
     "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk",
     "detail_index": "state/ENTRY.md (channels+index) / state/PROMPT_v9_FULL.md (full facts). Plaintext tokens NOT in repo (secret scanning 409); supplied in session prompt.",
     "dispatch_priority": "A (Marvis/Gitee/4.py) first; B (yuanbao send) fallback + probe-first; see state/ENTRY.md §2.3",
-    "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED)"
+    "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED) + designs/改进方案穷举_v19_工程交付面.md"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 20,
+  "ledger_offset": 21,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
