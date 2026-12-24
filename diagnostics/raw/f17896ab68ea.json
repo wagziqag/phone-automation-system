@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:29:26Z",
+  "schema_version": "2",
+  "cmd_id": "f17896ab68ea",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f17896ab68ea",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BFIX1_BEGIN\nBFIX_OK bak=ExplorationBudget.java.bak_budgetclass_20261224162923 size 4130 md5 ad26bd2a20d0\nX1_VERIFY\n70:            // BFIX: not_measured is dirty-data, not a real failure; dirty ratio gate handles it\n72:            this.consecutiveFail = 0;\n74:            this.consecutiveFail++;\n126:        consecutiveFail = 0;\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:29:23Z",
+    "elapsed_ms": 117,
+    "cmd_sha256": "23481825c53fca52",
+    "cmd_len": 1168,
+    "cmd_head": "echo SES_BFIX1_BEGIN; timeout 30 python3 -c 'import io,os,ti"
+  }
+}
