@@ -1,11 +1,12 @@
 {
   "schema_version": "2",
-  "id": "e27b789c7eed",
-  "exit_code": "",
-  "output": "",
-  "output_b64": "",
-  "status": "timeout",
-  "reason": "receipt_missing_or_trimmed",
-  "received_at": "2026-12-24T08:25:58Z",
-  "source": "mi9:4.py → gitee → github:receipts"
+  "id": "6b286f93eeb9",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "QS1\n31:    private static final long CHECK_INTERVAL_MS = 900_000L; // P-B3 事件驱动为主，轮询降为15分钟兜底\n150:                    Thread.sleep(CHECK_INTERVAL_MS);\nEND\n",
+  "output_b64": "UVMxCjMxOiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIENIRUNLX0lOVEVSVkFMX01TID0gOTAwXzAwMEw7IC8vIFAtQjMg5LqL5Lu26amx5Yqo5Li65Li777yM6L2u6K+i6ZmN5Li6MTXliIbpkp/lhZzlupUKMTUwOiAgICAgICAgICAgICAgICAgICAgVGhyZWFkLnNsZWVwKENIRUNLX0lOVEVSVkFMX01TKTsKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-24T08:26:30Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
