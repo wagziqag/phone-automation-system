@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:52:33Z",
+  "schema_version": "2",
+  "cmd_id": "3db1eeea59c1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3db1eeea59c1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_HIST1_BEGIN\nH1_ALLGREP\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServer.kt\nH2_DRYHIST\nEXISTS False\nN 0\nBRIDGE_N 0 OK_N 0\nH3_REQ\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; print(json.dumps(json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/requests.json\")),ensure_ascii=True)[:250]); print(\"RESP\",json.dumps(json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/responses.json\")),ensure_ascii=True)[:250])\n                                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nH4_INDEX\nHTTP/1.1 404 Not Found \nContent-Type: text/plain\nDate: Thu, 24 Dec 2026 07:52:28 GMT\nConnection: keep-alive\nContent-Length: 9\n\nNot Found\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:52:28Z",
+    "elapsed_ms": 4065,
+    "cmd_sha256": "33393500c6ca5b6b",
+    "cmd_len": 1389,
+    "cmd_head": "echo SES_HIST1_BEGIN; H=/data/data/com.termux/files/home/Ses"
+  }
+}
