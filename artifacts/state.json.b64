@@ -1,5 +1,5 @@
 {
- "step_index": 21,
+ "step_index": 24,
  "steps": [
   {
    "id": "S1",
@@ -198,6 +198,33 @@
    "artifacts": [
     "efc5cfa57433"
    ]
+  },
+  {
+   "id": "Q1A",
+   "status": "done",
+   "input": "探测LX04上屏消费方契约并落地sender/gate",
+   "output": "真机探测 /health /desk /face /world /dump；/face?text= 与 POST 均 200 且回显 text；落地 present_sender.py/present_gate.py/PRESENT_PROTOCOL.md",
+   "artifacts": [
+    "bd16fc746bcb"
+   ]
+  },
+  {
+   "id": "Q1B",
+   "status": "done",
+   "input": "真机放行gate on与真发/face",
+   "output": "gate on + AGENT_PRESENT_SEND=1 → push→screen_batch→sender 真发 lx04:/face → 响应回读 verified=true；Q1_APPLY 8/8",
+   "artifacts": [
+    "bd16fc746bcb"
+   ]
+  },
+  {
+   "id": "Q1C",
+   "status": "done",
+   "input": "回滚演练与证据交付",
+   "output": "off 演练立即停发→on 恢复 effective=true；q_suite Q1 status=applied blocked=[]；MANIFEST 121/121；REDLINE ok",
+   "artifacts": [
+    "f268b7db0713"
+   ]
   }
  ],
  "mqtt": {
@@ -228,5 +255,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-24T03:54:44Z"
+ "updated_at": "2026-12-24T04:37:27Z"
 }
