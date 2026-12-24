@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_UNLOCK3_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG; echo Z1_RESET; timeout 10 grep -rn 'resetDay\\|new ExplorationBudget' $H/app/src/main/java --include=*.java | head -10; echo Z2_EVOFILE; timeout 10 grep -rn 'triggerOnce' $H/app/src/main/java --include=*.java | head -10; echo Z3_SNAP; timeout 10 python3 -c 'import os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; print(\"SNAP_FILES\",[f for f in os.listdir(S) if any(k in f.lower() for k in [\"pause\",\"budget\",\"learn\",\"coord\",\"snapshot\"])][:15])'; echo Z4_BRIDGEPY; timeout 10 sed -n '40,95p' $H/serve-debug/_bridge.py | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2200])'; echo END",
+  "cmd": "echo SES_UNLOCK3_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG; echo Z1_RESET; timeout 10 grep -rn 'resetDay\\|new ExplorationBudget' $H/app/src/main/java --include=*.java | head -10; echo Z2_EVOFILE; timeout 10 grep -rn 'triggerOnce' $H/app/src/main/java --include=*.java | head -10; echo Z3_SNAP; timeout 10 python3 -c 'import os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; print(\"SNAP_FILES\",[f for f in os.listdir(S) if any(k in f.lower() for k in [\"pause\",\"budget\",\"learn\",\"coord\",\"snapshot\"])][:15])'; echo Z4_BRIDGEPY; timeout 10 sed -n '40,95p' $H/serve-debug/_bridge.py | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2200])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:18:32Z",
+  "request_id": "62da391e-376f-40d0-8053-574dc44eec7b"
+}
