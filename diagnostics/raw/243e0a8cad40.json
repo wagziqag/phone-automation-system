@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:17:20Z",
+  "schema_version": "2",
+  "cmd_id": "243e0a8cad40",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "243e0a8cad40",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_UNLOCK1_BEGIN\nU1_TRIGGER\npackage fansirsqi.xposed.sesame.autoresearch;\\n\\nimport org.json.JSONObject;\\n\\nimport fansirsqi.xposed.sesame.data.state.ExploreConfig;\\nimport fansirsqi.xposed.sesame.data.state.ExploreLog;\\n\\n/**\\n * ResearchScheduler\\uff1a\\u5b9a\\u65f6/\\u4e8b\\u4ef6\\u89e6\\u53d1\\u7684\\u81ea\\u52a8\\u7814\\u7a76\\u8c03\\u5ea6\\u5668\\u3002\\n *\\n * v2 \\u4fee\\u590d\\uff08A1\\uff09\\uff1atriggerOnce \\u5fc5\\u987b\\u6821\\u9a8c ExploreConfig.autoResearchEnabled\\uff0c\\n * \\u539f\\u5b9e\\u73b0\\u76f4\\u63a5 start()\\uff0c\\u5bfc\\u81f4\"\\u5173\\u6389\\u81ea\\u7814\\u7a76\\u5f00\\u5173\\u4ecd\\u4f1a\\u8dd1\"\\u7684\\u5f00\\u5173\\u65c1\\u8def\\u3002\\n */\\npublic class ResearchScheduler {\\n\\n    private static ResearchScheduler instance;\\n    private long lastTriggerAt = 0L;\\n    private static final long MIN_INTERVAL_MS = 5000L;\\n    private volatile String lastSkipReason = \"\";\\n\\n    private ResearchScheduler() {\\n    }\\n\\n    public static synchronized ResearchScheduler get() {\\n        if (instance == null) {\\n            instance = new ResearchScheduler();\\n        }\\n        return instance;\\n    }\\n\\n    /** \\u5c1d\\u8bd5\\u89e6\\u53d1\\u4e00\\u8f6e\\u7814\\u7a76\\uff08\\u53d7\\u5f00\\u5173\\u4e0e\\u6700\\u5c0f\\u95f4\\u9694\\u53cc\\u91cd\\u9650\\u5236\\uff09\\u3002 */\\n    public synchronized boolean triggerOnce() {\\n        if (!ExploreConfig.autoResearchEnabled) {\\n            lastSkipReason = \"switch_off\";\\n            return false;\\n        }\\n        if (!ExploreConfig.isEnabled()) {\\n            lastSkipReason = \"explore_disabled\";\\n            return false;\\n        }\\n        long now = System.currentTimeMillis();\\n        if (now - lastTriggerAt < MIN_INTERVAL_MS) {\\n            lastSkipReason = \"debounce\";\\n            return false;\\n        }\\n        LearningCoordinator lc = LearningCoordinator.get();\\n        String pause = lc.pauseReason();\\n        if (!LearningCoordinator.OK.equals(pause)) {\\n            lastSkipReason = \"learn_pause:\" + pause;\\n            return false;\\n        }\\n        lastTriggerAt = now;\\n        AutoResearchManager manager = AutoResearchManager.get();\\n        if (!manager.isRunning()) {\\n            manager.start();\\n        }\\n        lastSkipReason = \"\";\\n        return true;\\n    }\\n\\n    /**\nU2_ROUTES\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServer.kt:10:class ModuleHttpServer(\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServer.kt:20:        register(\"/debugHandler\", DebugHandler(secretToken), \"调试接口\")\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServer.kt:24:    private fun register(path: String, handler: HttpHandler, description: String = \"\") {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServerManager.kt:39:            val newServer = ModuleHttpServer(port, secretToken)\nU3_HANDLERS\nBaseHandler.kt\nDebugHandler.kt\nHttpHandler.kt\nRpcRequest.kt\nU4_GAINNOW\nEV_N 200 age 951\nLAST3 [('inconclusive', 0.0, '无正增益，不采纳合理'), ('inconclusive', 0.0, '无正增益，不采纳合理'), ('inconclusive', 0.0, '无正增益，不采纳合理')]\nNONZERO_GAIN 0\nRS 1756 deferred (budget)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:17:12Z",
+    "elapsed_ms": 271,
+    "cmd_sha256": "3924663542fb5496",
+    "cmd_len": 1251,
+    "cmd_head": "echo SES_UNLOCK1_BEGIN; P=/data/data/com.termux/files/home/S"
+  }
+}
