@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:25:25Z",
+  "schema_version": "2",
+  "cmd_id": "65dc63711614",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "65dc63711614",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[CU25_BEGIN]\n[C_BEGIN]\n[U8_REALPKG]\n{\"scanned\": 107, \"hits\": [{\"file\": \"termux-agent/meta/facts.json\", \"why\": \"许可证 GPL\"}], \"reject\": true, \"verdict\": \"license_reject → 绝不写入生效区\", \"applied\": false}\n[FORGET_APPLY]\nFileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/.agt_v25c/skills.json'\n[MARKS]\n[MARKS] 0 no_relearn= True\n[REAL_GW_LABEL]\n[small_model|only-answer] NO_ACTION run_command(command=\"mkdir -p lx04 && touch lx04/c.txt\")\n[trace:1d5f8b4d2ca5]\n[C_END]\nEND\n[CU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:25:18Z",
+    "elapsed_ms": 14441,
+    "cmd_sha256": "06758394a302bcd3",
+    "cmd_len": 904,
+    "cmd_head": "echo [CU25_BEGIN]; echo [C_BEGIN]; export AGENT_HOME=$HOME/."
+  }
+}
