@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:15:23Z",
+  "schema_version": "2",
+  "cmd_id": "d38eadd39388",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d38eadd39388",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[HOOK]\n2026-12-24T07:15:13Z\n[BACKUP_OK]\n[PATCH] 916\n25:# A6 自视黑块自检（推送后一次性，不新增常驻进程）\n26:timeout 60 python3 $HOME/b1a6_guard.py --check-only 2>&1 | tail -6\n[SYNTAX_OK]\n[A6_RECHECK]\n[B1A6] --check-only 2026-12-24T07:15:13Z\n[CAP_BEFORE] {'size': [800, 480], 'center_px': 134400, 'dark_px': 0, 'ratio': 0.0, 'raw_bytes': 215268}\n[A6] verdict=clean gate=0.18\n[VERDICT] clean no_mutation\n[HOT_VER]\n69:window.L2D_LAYER = false;\n964:    if (L2D_LAYER) return; // 人物由 Live2D 层负责\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:15:16Z",
+    "elapsed_ms": 3224,
+    "cmd_sha256": "f3aee9c9ca9073ac",
+    "cmd_len": 645,
+    "cmd_head": "echo [HOOK]; date -u +%FT%TZ\ncd $HOME || exit 1\ncp hotpush.s"
+  }
+}
