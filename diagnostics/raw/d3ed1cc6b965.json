@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:21:49Z",
+  "schema_version": "2",
+  "cmd_id": "d3ed1cc6b965",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d3ed1cc6b965",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[AU25_BEGIN]\n[A_BEGIN]\n[ZIP] 171861\n[VERIFY] 包内 VERSION=v25.0 cfg_hash=51858a89235a004208d7eb9288bc672cfa57b70f00bd48119a22e6a7cfaf01cb\n[END]\n[UNIT]\n\n合计 243 项：PASS 243 / FAIL 0\n[U1_FACTS]\n{\"facts_version\": \"v25.0\", \"issues\": [], \"ok\": true, \"applied\": false}\n[U2_NEVER]\n{\"checked_items\": 19, \"hits\": [{\"id\": \"N-02\", \"item\": \"缓存网关文本降级\", \"class\": \"never\"}], \"verdict\": \"回归：命中不做清单\", \"applied\": false}\n[U4_TIMELINE]\n{\"rules\": 6, \"issues\": [\"voice_lease 8s < 真网关 12s 超时窗口\"], \"known_tension\": [\"voice_lease 8s < 真网关 12s 超时窗口\"], \"ok\": true, \"note\": \"known_tension 为已记录的设计张力，不作阻断\", \"applied\": false}\n[U6_COVERAGE]\n{\"landing_items\": 22, \"unit_cases\": 243, \"no_test\": [], \"orphan_cases\": [], \"namespace_collision\": true, \"historical_refs\": 13, \"note\": \"Y76: M/N 前缀跨迭代复用，见 GLOSSARY/ID_NAMESPACE；需分代前缀\", \"ok\": true, \"applied\": false}\n[A_END]\nEND\n[AU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:21:45Z",
+    "elapsed_ms": 6851,
+    "cmd_sha256": "89e0a368d51beac9",
+    "cmd_len": 1228,
+    "cmd_head": "echo [AU25_BEGIN]; echo [A_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
