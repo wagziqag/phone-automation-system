@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:49:28Z",
+  "schema_version": "2",
+  "cmd_id": "d6027fbacfea",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6027fbacfea",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[B1]\n2026-12-24T06:49:12Z\n[HOTPUB_REFS]\n/data/data/com.termux/files/home/hotwatch.sh\n/data/data/com.termux/files/home/hotpush.sh\n/data/data/com.termux/files/home/hotpub.py\n[DRAW_CTX]\n714:  function drawAvatar(ctx, P, x, gy, sc, theme) {\n964:    drawAvatar(ctx, P, this.x, this.y, this.scale, this.theme);\n1113:    Ease: Ease, THEME: THEME, makePose: makePose, drawAvatar: drawAvatar,\n[HOTPUB_HEAD]\n<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><script>\n(function(){\n  if(!/[?&]dbg=1/.test(location.search))return;\n  var box=document.createElement('pre');\n  box.style.cssText='position:absolute;left:0;top:0;right:0;bottom:0;margin:0;padding:4px;background:rgba(0,0,0,.92);color:#0f0;font:11px/1.25 monospace;white-space:pre-wrap;word-break:break-all;z-index:99999;overflow:auto';\n  document.add\n[LX04_HTML]\n/sdcard/lx04/cf_bak_1213/l2dtest.html\n/sdcard/lx04/cf_bak_1213/haru.html\n/sdcard/lx04/cf_bak_1213/probe.html\n/sdcard/lx04/cf_bak_1213/desktop_v3.html\n/sdcard/lx04/cf_bak_1213/res/avatar.html\n[CAPSULE_LOAD]\n[FENNEC_URL]\n/data/data/com.termux/files/home/build12.sh:9:cp src/com/lx04/capsule/ModelStore.java src/com/lx04/capsule/L2DStage.java src/com/lx04/capsule/MenuEditActivity.java src/com/lx04/capsule/SettingsActivit\n/data/data/com.termux/files/home/build12.sh:12:grep -c \"size:function\" assets/avatar.html\n/data/data/com.termux/files/home/deploy2.sh:29:# ---- B. 清掉残余幽灵端口引用（8083 / 18900 / 18902） ----\n/data/data/com.termux/files/home/deploy2.sh:39:    a='wv.loadUrl(\"http://127.0.0.1:8083/panel\");'\n/data/data/com.termux/files/home/deploy2.sh:42:    s=s.replace('原实现只加载 http://127.0.0.1:8083/panel，该端口停摆时面板整块不可用；',\n/data/data/com.termux/files/home/deploy2.sh:43:                '原实现只加载已核销的幽灵端口 8083/panel，该端口停摆时面板整块不可用；')\n/data/data/com.termux/files/home/deploy2.sh:56:echo \"[B] GHOST_LEFT:\"; grep -rnE '18912|18913|:8083|18900|18902|1883|18765|:8022' \"$H/capsule/src\" \"$H/capsule/AndroidManifest.xml\" \"$H/capsule/skills\" \n/data/data/com.termux/files/home/deploy2.sh:90:echo \"[E] GHOST(config/or-doc no listener) 18912 18913 18900 18902 1883 8083 18765 8000 8080\"\n/data/data/com.termux/files/home/deploy_portclean.sh:42:# 幽灵（配置/文档里有、无任何监听）：8083 / 18912 / 18913 / 18900 / 1883 / 18765 / 8000 / 8080\n/data/data/com.termux/files/home/deploy_portclean.sh:45:   ('http://192.168.43.103:8083/', 'http://127.0.0.1:18917/health'),\n/data/data/com.termux/files/home/deploy_portclean.sh:83:                  '1. 先探活：LX04 18916/18911/18917（`/health` 只有 CtlServer 18917 提供）、MI9 18914/19050/18901。旧 18912/18913/18900/1883/8083 均为幽灵端口，已核销\n/data/data/com.termux/files/home/deploy_portclean.sh:91:grep -rnE '18912|18913|18900|:8083|1883|18765' \"$H/capsule/src\" \"$H/capsule/AndroidManifest.xml\" \"$H/capsule/skills\" 2>/dev/null | head -20\n/data/data/com.termux/files/home/hotpush.sh:2:# MI9 侧：把 ~/hotpub 的内容推到 LX04 热目录并触发热重载\n/data/data/com.termux/files/home/hotpush.sh:6:SRC=$HOME/hotpub\n/data/data/com.termux/files/home/hotwatch.sh:2:# MI9 侧：watch ~/hotpub，一有改动就推送到 LX04 并热重载（轮询 3s，零依赖）\n[SERVICES]\n    mResumedActivity: ActivityRecord{88d9e4b u0 com.xiaomi.micolauncher/.module.lockscreen.LockScreenActivity t6509}\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:49:23Z",
+    "elapsed_ms": 11261,
+    "cmd_sha256": "86ca462c23e2ba33",
+    "cmd_len": 1111,
+    "cmd_head": "echo [B1]; date -u +%FT%TZ\necho [HOTPUB_REFS]\ntimeout 12 gre"
+  }
+}
