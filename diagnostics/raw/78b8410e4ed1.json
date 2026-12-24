@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:59:52Z",
+  "schema_version": "2",
+  "cmd_id": "78b8410e4ed1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "78b8410e4ed1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[OU25_BEGIN]\n[O_BEGIN]\n[PROCS] [{'pid': 'self', 'cmd': 'python3 -c \\nimport os,glob\\nhits=[]\\nfor p in glob.glob(\"/proc/*/cmdline\"):\\n    try: c=open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf-8\",\"ignore\")\\n    except Exception: contin'}, {'pid': 'thread-self', 'cmd': 'python3 -c \\nimport os,glob\\nhits=[]\\nfor p in glob.glob(\"/proc/*/cmdline\"):\\n    try: c=open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf-8\",\"ignore\")\\n    except Exception: contin'}, {'pid': '7653', 'cmd': \"/data/data/com.termux/files/usr/bin/sh -c echo [OU25_BEGIN]; echo [O_BEGIN]; export AGENT_HOME=$HOME/.agt_v25k; cd $HOME/termux-agent; timeout 20 python3 -c '\\nimport os,glob\\nhits=[\"}, {'pid': '7654', 'cmd': 'timeout 20 python3 -c \\nimport os,glob\\nhits=[]\\nfor p in glob.glob(\"/proc/*/cmdline\"):\\n    try: c=open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf-8\",\"ignore\")\\n    except Except'}, {'pid': '7655', 'cmd': 'python3 -c \\nimport os,glob\\nhits=[]\\nfor p in glob.glob(\"/proc/*/cmdline\"):\\n    try: c=open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf-8\",\"ignore\")\\n    except Exception: contin'}]\n[COUNT] 5\n[LOG]\nSPLIT 1 parts, 2489 chars -> /data/data/com.termux/files/home/.agt_v25k/xdim_run.*\nSPLIT 1 parts, 2645 chars -> /data/data/com.termux/files/home/.agt_v25k/xdim_run.*\nSPLIT 1 parts, 2801 chars -> /data/data/com.termux/files/home/.agt_v25k/xdim_run.*\n[O_END]\nEND\n[OU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:59:48Z",
+    "elapsed_ms": 106,
+    "cmd_sha256": "ea82e747967c8247",
+    "cmd_len": 572,
+    "cmd_head": "echo [OU25_BEGIN]; echo [O_BEGIN]; export AGENT_HOME=$HOME/."
+  }
+}
