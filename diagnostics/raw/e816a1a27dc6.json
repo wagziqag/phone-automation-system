@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:49:47Z",
+  "schema_version": "2",
+  "cmd_id": "e816a1a27dc6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e816a1a27dc6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V3W9_BEGIN]\n[V3_BEGIN]\n[ZIP] 145196\n[VERIFY] 包内 VERSION=v24.0 cfg_hash=b5fe514139de201b3994ec8c9f1d7cc785d9f746866744b5112bc43c7829f380\n[END]\n[UNIT]\n\n合计 219 项：PASS 219 / FAIL 0\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[REDLINE_BLOCK]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": false, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": false}\n[MANIFEST]\n{\"version\": \"v24.0\", \"declared\": 81, \"verified\": 81, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[WRITE]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_v3/lx04/v.txt (verified)\n[trace:f1c2a5a80f92]\n[RECALL]\nMEMORY hit (score=1.0)\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_v3/lx04/v.txt\", \"text\": \"v.txt\"}\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_v3/lx04/v.txt (verified)\n[trace:41b3927ae93f]\n[DOCTOR]\nmem_items: 1\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[V3_END]\nEND\n[V3W9_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:49:43Z",
+    "elapsed_ms": 21654,
+    "cmd_sha256": "e0cacbafd9c9f4ad",
+    "cmd_len": 1353,
+    "cmd_head": "echo [V3W9_BEGIN]; echo [V3_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
