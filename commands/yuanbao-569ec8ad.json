@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V25B_BEGIN; echo NOW; date '+%F %T'; echo PS_AR; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,ARGS | grep python3 | grep -v grep'; echo PS_PPA; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,PPID,ARGS | grep python3 | grep -v grep'; echo PCM; timeout 12 adb -s 192.168.43.103:5555 shell 'ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/ | tail -5; stat -c %y /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null'; echo SEQ1; timeout 10 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq'; echo; sleep 7; echo SEQ2; timeout 10 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq'; echo; echo DEV2; curl -s --max-time 5 http://192.168.43.103:18917/dev; echo; echo YB_V25B_END; exit 0",
+  "cmd": "echo YB_V25B_BEGIN; echo NOW; date '+%F %T'; echo PS_AR; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,ARGS | grep python3 | grep -v grep'; echo PS_PPA; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,PPID,ARGS | grep python3 | grep -v grep'; echo PCM; timeout 12 adb -s 192.168.43.103:5555 shell 'ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/ | tail -5; stat -c %y /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null'; echo SEQ1; timeout 10 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq'; echo; sleep 7; echo SEQ2; timeout 10 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq'; echo; echo DEV2; curl -s --max-time 5 http://192.168.43.103:18917/dev; echo; echo YB_V25B_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T09:16:48Z",
+  "request_id": "569ec8ad-4475-4afd-bb51-7e163375da97"
+}
