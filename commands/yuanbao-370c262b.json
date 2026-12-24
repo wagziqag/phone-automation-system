@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_GATESET1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo G1_SETTERS; timeout 10 grep -rn 'setQueueBusy\\|setContractDirty\\|setManualPaused\\|triggerOnce\\|stopAndRestore' $P --include=*.java | grep -v '\\.bak' | head -25; echo G2_WEBUI; timeout 10 grep -rn '19997\\|WebUI\\|HttpServer\\|NanoHTTPD\\|/start\\|/stop' $P --include=*.java | grep -v '\\.bak' | head -20; echo G3_ROLLOVER; timeout 8 sed -n '140,170p' $P/autoresearch/LearningCoordinator.java; echo END",
+  "cmd": "echo SES_GATESET1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo G1_SETTERS; timeout 10 grep -rn 'setQueueBusy\\|setContractDirty\\|setManualPaused\\|triggerOnce\\|stopAndRestore' $P --include=*.java | grep -v '\\.bak' | head -25; echo G2_WEBUI; timeout 10 grep -rn '19997\\|WebUI\\|HttpServer\\|NanoHTTPD\\|/start\\|/stop' $P --include=*.java | grep -v '\\.bak' | head -20; echo G3_ROLLOVER; timeout 8 sed -n '140,170p' $P/autoresearch/LearningCoordinator.java; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:41:07Z",
+  "request_id": "370c262b-f53f-47e2-b394-053d7f366059"
+}
