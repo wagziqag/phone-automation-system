@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_SHARE1_BEGIN; export LC_ALL=C; echo D1_FIND; timeout 15 find /storage/emulated/0/Android/media -maxdepth 6 -type f \\( -name 'research_state.json' -o -name 'auto_research_evidence.jsonl' -o -name 'exploration_tree.json' -o -name 'evidence_ledger.json' -o -name 'state.json' \\) 2>/dev/null | head -20; echo D2_EXPLORE; timeout 10 ls -lt /storage/emulated/0/Android/media/*/sesame-TK/explore/ 2>/dev/null | head -20; echo D3_RECENT; timeout 15 find /storage/emulated/0/Android/media -type f -newermt '2026-12-21' 2>/dev/null | head -20; echo END",
+  "cmd": "echo SES_SHARE1_BEGIN; export LC_ALL=C; echo D1_FIND; timeout 15 find /storage/emulated/0/Android/media -maxdepth 6 -type f \\( -name 'research_state.json' -o -name 'auto_research_evidence.jsonl' -o -name 'exploration_tree.json' -o -name 'evidence_ledger.json' -o -name 'state.json' \\) 2>/dev/null | head -20; echo D2_EXPLORE; timeout 10 ls -lt /storage/emulated/0/Android/media/*/sesame-TK/explore/ 2>/dev/null | head -20; echo D3_RECENT; timeout 15 find /storage/emulated/0/Android/media -type f -newermt '2026-12-21' 2>/dev/null | head -20; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:10:07Z",
+  "request_id": "8241d08e-39d0-4ceb-b250-2939c976096d"
+}
