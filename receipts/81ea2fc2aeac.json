@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "81ea2fc2aeac",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_CONT1_BEGIN\nC1_PID\nC2_STATE\nRS running False iter 1744 incon 19889 age_s 737\nCS pass 0 hit 12 age_s 510\nGATE_age 555\nHALT False\nC3_TICK\n    import glob; t=[]; [t.append(d) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and b\"gate_tick\" in open(d,\"rb\").read()]; print(\"TICK_INSTANCES\",len(t))\n                                                                                  ^^\nNameError: name 'os' is not defined. Did you forget to import 'os'?\nC4_9527\n200\nEND\n",
+  "output_b64": "U0VTX0NPTlQxX0JFR0lOCkMxX1BJRApDMl9TVEFURQpSUyBydW5uaW5nIEZhbHNlIGl0ZXIgMTc0NCBpbmNvbiAxOTg4OSBhZ2VfcyA3MzcKQ1MgcGFzcyAwIGhpdCAxMiBhZ2VfcyA1MTAKR0FURV9hZ2UgNTU1CkhBTFQgRmFsc2UKQzNfVElDSwogICAgaW1wb3J0IGdsb2I7IHQ9W107IFt0LmFwcGVuZChkKSBmb3IgZCBpbiBnbG9iLmdsb2IoIi9wcm9jL1swLTldKi9jbWRsaW5lIikgaWYgb3MucGF0aC5leGlzdHMoZCkgYW5kIGIiZ2F0ZV90aWNrIiBpbiBvcGVuKGQsInJiIikucmVhZCgpXTsgcHJpbnQoIlRJQ0tfSU5TVEFOQ0VTIixsZW4odCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBeXgpOYW1lRXJyb3I6IG5hbWUgJ29zJyBpcyBub3QgZGVmaW5lZC4gRGlkIHlvdSBmb3JnZXQgdG8gaW1wb3J0ICdvcyc/CkM0Xzk1MjcKMjAwCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-24T07:12:45Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
