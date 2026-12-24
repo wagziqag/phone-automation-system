@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_171x_v25",
-  "updated_at": "2026-12-24 17:1x CST (v25 A1-recurrence overturn fold; read-only only)",
+  "checkpoint_id": "ckpt_20261224_17xx_v26",
+  "updated_at": "2026-12-24 17:xx CST (v26 ZeroTermux:Float design fold; paper only)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "A1 采音停更 RECURRED (frozen 16:14:56, seq==603181 at 17:17). 新最高优先：① 点头后发 v19 B3.1 九只读探针诊断 VoiceService 写线程/服务状态 ② 定性自建 5 链缺失（当前仅 4 个 python3）③ catcher target 归位 + 并发停手 ④ 再按 v22 C8 第1-4条",
+    "next_action": "v26 ZeroTermux:Float capsule shim design landed repo-only. Still top: A1 采音停更复发 (needs approval for v19 B3.1 diagnosis); then S1 read-only probe of com.termux.window/signature/properties; no deployment/compile/install before点头",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -150,10 +150,17 @@
     "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk",
     "detail_index": "state/ENTRY.md (channels+index) / state/PROMPT_v9_FULL.md (full facts). Plaintext tokens NOT in repo (secret scanning 409); supplied in session prompt.",
     "dispatch_priority": "A (Marvis/Gitee/4.py) first; B (yuanbao send) fallback + probe-first; see state/ENTRY.md §2.3",
-    "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED) + designs/改进方案穷举_v19_工程交付面.md + designs/haru_独立显示_不靠html_穷举.md + designs/boot叠加层_点击穿透_穷举.md + designs/继续穷举_v22_叠加层输入全谱与交互面.md"
+    "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED) + designs/改进方案穷举_v19_工程交付面.md + designs/haru_独立显示_不靠html_穷举.md + designs/boot叠加层_点击穿透_穷举.md + designs/继续穷举_v22_叠加层输入全谱与交互面.md",
+    "design_index_v26_files": [
+      "ZeroTermux_Float_capsule复刻方案_v26.md",
+      "ztfloat_capsule_shim.py",
+      "ztfloat_boot.sh",
+      "termux.float.properties.sample"
+    ],
+    "design_index_note": "existing design_index was non-list (str); v26 files recorded separately without overwrite"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 28,
+  "ledger_offset": 29,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -168,6 +175,7 @@
     "memory": "MemAvailable 317372K HighFree 9312K swappiness=100 LMK minfree all0 zram 57.2% (workload, not param fix)",
     "tts18915": "/tts?text=zi 200 42318B 12ms cache-hit; /health=404 path trap",
     "process": "v25 same-instant 3 ps formats all = 4 (haru_ctl.py / lxwatch2.py / zombie / sayd.py); P0 5-chain incomplete",
-    "gate": "lx04-overlay-gate v1.0 = suppress systemui ty=2006 SYSTEM_ALERT_WINDOW (Fennec install), NOT haru hit-test"
+    "gate": "lx04-overlay-gate v1.0 = suppress systemui ty=2006 SYSTEM_ALERT_WINDOW (Fennec install), NOT haru hit-test",
+    "design_v26": "ZeroTermux:Float capsule shim design + 4 files landed; local py_compile/probe OK; no真机执行"
   }
 }
