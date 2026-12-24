@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:41:19Z",
+  "schema_version": "2",
+  "cmd_id": "a24e73638557",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a24e73638557",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DEEP]\n2026-12-24T06:41:08Z\n[LX04_TURN]\n-rw-rw---- 1 root sdcard_rw 8110 2026-12-23 14:19 /sdcard/lx04/turn.jsonl\n54 /sdcard/lx04/turn.jsonl\n{\"ts\": 1798005911, \"text\": \"\", \"clauses\": 1, \"first_ms\": null, \"total_ms\": 63591, \"interrupted\": true, \"engine\": \"auto\"}\n{\"ts\": 1798006415, \"text\": \"\", \"clauses\": 1, \"first_ms\": 3144, \"total_ms\": 3144, \"interrupted\": false, \"engine\": \"auto\"}\n{\"ts\": 1798006760, \"text\": \"\", \"clauses\": 1, \"first_ms\": 212206, \"total_ms\": 212206, \"interrupted\": false, \"engine\": \"auto\"}\n\n[LX04_VISION]\n[MI9_CAPSULE]\nindex.html: /data/data/com.termux/files/home/freellmapi/docs/index.html /data/data/com.termux/files/home/freellmapi/client/dist/index.html /data/data/com.termux/files/home/freellmapi/client/index.html \npage.js: \navatar.html: /data/data/com.termux/files/home/capsule/assets/avatar.html /data/data/com.termux/files/home/hotpub/avatar.html /data/data/com.termux/files/home/_msgtap2/lx04/avatar.html \ndesktop.html: \ndesktop_v3.html: /data/data/com.termux/files/home/desktop_v3.html \n[DRAW_CALLS]\n== /data/data/com.termux/files/home/freellmapi/docs/index.html\n0\n== /data/data/com.termux/files/home/freellmapi/client/dist/index.html\n0\n== /data/data/com.termux/files/home/freellmapi/client/index.html\n0\n== /data/data/com.termux/files/home/capsule/assets/avatar.html\n0\n6:html,body{margin:0;padding:0;background:#000;overflow:hidden;width:100%;height:100%}\n560:        log('MODEL_FALLBACK','from='+url,'to='+(prev||'-'),String(e&&e.message||e));\n644:    fallback:function(png,reason){ destroyModel(); if(png){ fbImg.src=png; fbImg.style.display='block'; } log('FALLBACK',String(png),String(reason||'')); re\n894:  log('API_READY','load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats');\n994:        try{ avatar.fallback('', 'load_fail'); }catch(x){}\n== /data/data/com.termux/files/home/hotpub/avatar.html\n3\n19:html,body{margin:0;padding:0;background:#000;overflow:hidden;width:100%;height:100%}\n145:    ctx.fillStyle = fill;\n166:    ctx.fillStyle = fill; ctx.fill();\n171:    ctx.fillStyle = fill; ctx.fill();\n194:    ctx.globalAlpha = 0.42; ctx.fillStyle = T.hairSh;\n279:    ctx.globalAlpha = 0.35; ctx.fillStyle = T.skin;\n300:    ctx.globalAlpha = 0.42; ctx.fillStyle = '#fff';\n302:    ctx.globalAlpha = 0.13; ctx.fillStyle = '#c9795a';\n== /data/data/com.termux/files/home/_msgtap2/lx04/avatar.html\n0\n6:html,body{margin:0;padding:0;background:#000;overflow:hidden;width:100%;height:100%}\n432:        log('MODEL_FALLBACK','from='+url,'to='+(prev||'-'),String(e&&e.message||e));\n495:    fallback:function(png,reason){ destroyModel(); if(png){ fbImg.src=png; fbImg.style.display='block'; } log('FALLBACK',String(png),String(reason||'')); re\n662:  log('API_READY','load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats');\n762:        try{ avatar.fallback('', 'load_fail'); }catch(x){}\n[V2_HINT]\n2026-12-24 10:13:45 DENY /tap x=2&y=2\n\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:41:13Z",
+    "elapsed_ms": 5245,
+    "cmd_sha256": "bf21001f44c53813",
+    "cmd_len": 1361,
+    "cmd_head": "echo [DEEP]; date -u +%FT%TZ\necho [LX04_TURN]\ntimeout 15 adb"
+  }
+}
