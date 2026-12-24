@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T09:17:36Z",
+  "schema_version": "2",
+  "cmd_id": "b48d041e1d9a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b48d041e1d9a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_V25B_BEGIN\nNOW\n2026-12-24 17:17:23\nPS_AR\n 1641 python3 haru_ctl.py\n 4701 python3 /data/data/com.termux/files/home/lxwatch2.py\n 7075 [python3]\n17846 python3 /data/data/com.termux/files/home/sayd.py\nPS_PPA\n 1641  1639 python3 haru_ctl.py\n 4701     1 python3 /data/data/com.termux/files/home/lxwatch2.py\n 7075  4701 [python3]\n17846  2564 python3 /data/data/com.termux/files/home/sayd.py\nPCM\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 16:14 seg_603178.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 16:14 seg_603179.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 16:14 seg_603180.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 16:14 seg_603181.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-24 16:14 seq\n2026-12-24 16:14:56.680000037\nSEQ1\n603181\n\nSEQ2\n603181\n\nDEV2\n{\"ok\":true,\"seq\":20,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798103825437}\nYB_V25B_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T09:17:31Z",
+    "elapsed_ms": 7955,
+    "cmd_sha256": "ce3bd6ba1723ac31",
+    "cmd_len": 811,
+    "cmd_head": "echo YB_V25B_BEGIN; echo NOW; date '+%F %T'; echo PS_AR; tim"
+  }
+}
