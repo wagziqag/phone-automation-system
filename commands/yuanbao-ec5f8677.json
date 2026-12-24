@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_B_DIAG_BEGIN; echo H1_HEAD; timeout 25 cmd package install -r -d /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup/new_universal.apk 2>&1 | head -10; echo H2_HELP; timeout 8 cmd package help 2>/dev/null | sed -n '/install \\[/,/Install an/p' | head -12; echo H3_FILE; timeout 8 ls -l /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup/ | head -5; echo H4_SESSION; timeout 8 cmd package install-create -r 2>&1 | head -4; echo END",
+  "cmd": "echo SES_B_DIAG_BEGIN; echo H1_HEAD; timeout 25 cmd package install -r -d /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup/new_universal.apk 2>&1 | head -10; echo H2_HELP; timeout 8 cmd package help 2>/dev/null | sed -n '/install \\[/,/Install an/p' | head -12; echo H3_FILE; timeout 8 ls -l /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup/ | head -5; echo H4_SESSION; timeout 8 cmd package install-create -r 2>&1 | head -4; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:55:53Z",
+  "request_id": "ec5f8677-a9fd-4759-9a36-9662143e3be8"
+}
