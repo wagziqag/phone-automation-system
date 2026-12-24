@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [B1A]; timeout 10 grep -nE 'drawAvatar|drawHaru|#000|black|fallback|drawImage|clearRect|new Image|l2d|canvas' $HOME/capsule/assets/avatar.html | head -28 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [END]",
+  "cmd": "echo [B1A]; timeout 10 grep -nE 'drawAvatar|drawHaru|#000|black|fallback|drawImage|clearRect|new Image|l2d|canvas' $HOME/capsule/assets/avatar.html | head -28 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:23:09Z",
+  "request_id": "18b6ae58-ec73-4f84-89b3-f52deca46c5c"
+}
