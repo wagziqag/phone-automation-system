@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:14:37Z",
+  "schema_version": "2",
+  "cmd_id": "dad60f31df30",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dad60f31df30",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]LLAMA_COMPLETION 200 '{\"index\":0,\"content\":\" [list_dir] is the correct label for this task.\",\"tokens\":[],\"id_slot\":1,\"stop\":true,\"model\":\"/data/data/com.termux/files/home/models/Qwen3-0.6B-Q4_K_M.gguf\",\"tokens_predicted\":12,\"tokens_evaluated\":26,\"generation_settings\":{\"seed\":4294967295,\"temperature\":0.10000000149011612,\n[2]LLAMA_MS 3294\n[3]GW_SHORT 200 '{\"id\":\"chatcmpl-4af44f6e28d1d7a2\",\"object\":\"chat.completion\",\"created\":1798078458,\"model\":\"big-pickle\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Hi! \\U0001f44b How can I help you today?\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":755,\"completion_tokens\":94,\"total_tokens\n[4]MARKERS '[\"37fa582c3180ed5dd45dc79b9ca85349\", \"8207152\", \"3722817\", \"192.168.43.\"]'\n[5]FBCFG '\"cooldown_s\": 30\\n\"tier_timeout_s\": 30'\n[6]DEV_MI9 '{\"ok\":true,\"seq\":22,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798078456263}'\n[7]SKILLFILES '/data/data/com.termux/files/home/skills/marvis-relay-webui/SKILL.md\\n/data/data/com.termux/files/home/.skill/hardware-security/SKILL.md\\n/data/data/com.termux/files/home/.skill/ghidra-reverse/SKILL.md\\n/data/data/com.termux/files/home/.skill/go-rust-reverse/SKILL.md\\n/data/data/com.termux/files/home/.skill/radio-sdr/SKILL.md\\n/data/data/com.termux/files/home/.skill/malware-analysis/SKILL.md\\n/data/data/com.termux/fi\n[8]AGENT_SKILL '/data/data/com.termux/files/home/.agt_c1/.unit/skills.json\\n/data/data/com.termux/files/home/.agt_c2/skills.json\\n/data/data/com.termux/files/home/.agt_c3/skills.json\\n/data/data/com.termux/files/home/.agt_c3g/skills.json\\n/data/data/com.termux/files/home/.agt_c3h/skills.json\\n/data/data/com.termux/files/home/.agt_cli/skills.json\\n/data/data/com.termux/files/home/.agt_cli_mem/skills.json\\n/data/data/com.termux/files\n[9]CAP_PSS2 'PID       Vss      Rss      Pss      Uss     Swap    PSwap    USwap    ZSwap  cmdline\\n 8045  1409592K  202316K  136934K  119792K   16004K   12179K   11936K    6922K  com.lx04.capsule\\n  493  1257932K   94548K   44204K   37912K    8084K    4049K    3792K    2301K  system_server\\n 1070  1471476K   82248K   32068K   26300K   75504K   71490K   71236K   40634K  com.xiaomi.micolauncher'\n[10]MEM2 'MemFree:           83672 kB\\nMemAvailable:     275304 kB\\nCached:           203948 kB\\nHighFree:          35288 kB'\n[11]SENS '000'\nV7C_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:14:33Z",
+    "elapsed_ms": 18313,
+    "cmd_sha256": "1cdac2a60db4ebea",
+    "cmd_len": 3154,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUyxodHRwLmNsaWVudCxqc29uLHR"
+  }
+}
