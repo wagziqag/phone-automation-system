@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:47:57Z",
+  "schema_version": "2",
+  "cmd_id": "1e3533b6d20d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1e3533b6d20d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_AB_PRE_BEGIN\nA1_TICK\n177:def _seed_sticky(pk):\n947:def _canary(prop):\n1813:    while True:\n1824:        time.sleep(interval)\n1827:def start_tick(interval=900):\nA2_GATE3\n400:SCHED = os.path.join(STATE, \"canary_schedule.json\")\n476:CANARY_WL = os.path.join(STATE, \"canary_whitelist.txt\")\n525:    产物: state/dryrun_whitelist.json(methods 数组) + state/canary_whitelist.txt(逐行)\"\"\"\nA3_MAIN\n421:    if not k.startswith(\":\") and k in m:\n1250:                    if k.startswith((\"com.alipay.\", \"cn.alipay.\")):\n1285:                if mm.startswith((\"com.alipay.\", \"cn.alipay.\")):\n1322:    if m.startswith((\"com.alipay.\", \"cn.alipay.\")):\n1459:                        \"canary_phase\": _cv.get(\"phase\") or (\"stale\" if str(_cv.get(\"reason\") or \"\").startswith(\"ledger stale\") else (\"not_applicable\" if not _cv else \"unclassified\")),  # CANARY_PHASE_FALLBACK  # A3_PHASE_FALLBACK\n1802:    return {\"ok\": True, \"version\": \"evolve-chain-v2.6\", \"tick\": _tick_started,\n1827:def start_tick(interval=900):\n1828:    global _tick_started\n1829:    if _tick_started:\n1831:    _tick_started = True\n1832:    threading.Thread(target=_loop, args=(interval,), daemon=True, name=\"evolve-tick\").start()\n1850:    start_tick()\n1868:            threading.Thread(target=run_chain, kwargs={\"auto_create\": True}, daemon=True).start()\n1891:    start_tick()\n1920:        _t.step(5, \"start\")\nB1_VC\nB2_SIGBLOCK\nAPK_SIGNING_BLOCK 1\nV2_MARKER 2\nB3_BAKDIR\ndrwxrwx---. 2 u0_a246 everybody 4096 Nov 16 03:21 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/snap_20261116_032123\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:47:52Z",
+    "elapsed_ms": 1555,
+    "cmd_sha256": "216e2b34084b114f",
+    "cmd_len": 1081,
+    "cmd_head": "echo SES_AB_PRE_BEGIN; D=/data/data/com.termux/files/home/Se"
+  }
+}
