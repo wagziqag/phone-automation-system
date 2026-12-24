@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:16:40Z",
+  "schema_version": "2",
+  "cmd_id": "6965edf5c03b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6965edf5c03b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[SU25_BEGIN]\n[S_BEGIN]\n[ZIP] 197237 [STATE] 2180\n[VERIFY] 包内 VERSION=v26.4 cfg_hash=ee1344350d1ac2837c21d72d9e17236a6dff87fd48a0f06575afc0767666ee15\n[END]\n[CROSS_SESSION_SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 4, \"resume_from\": \"S5\", \"resume_title\": \"真机只读探测填充 mqtt/gateway\", \"done_count\": 5, \"updated_at\": \"2026-12-24T03:15:56Z\"}\n[S5_PROBE]\n{\"broker_online\": true, \"gateway_entry\": \"0.0.0.0:18901\", \"tiers\": 4, \"sensitive_policy\": \"trusted-only+503\", \"applied\": false, \"readonly\": true}\n[S5_DONE]\n{\"done\": \"S5\", \"step_index\": 5, \"next\": \"S6\", \"all_done\": false}\n[S6_RESUME]\n{\"mode\": \"resume\", \"from\": \"S6\", \"skipped_done\": 5, \"total\": 8, \"note\": \"绝不从头重来；每步 done 后由调用方立即写回\"}\n[S_END]\nEND\n[SU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:16:38Z",
+    "elapsed_ms": 3991,
+    "cmd_sha256": "7d67255a240c90a4",
+    "cmd_len": 1336,
+    "cmd_head": "echo [SU25_BEGIN]; echo [S_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
