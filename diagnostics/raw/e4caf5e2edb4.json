@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:48:02Z",
+  "schema_version": "2",
+  "cmd_id": "e4caf5e2edb4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e4caf5e2edb4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QA25_BEGIN]\n[QA_BEGIN]\n[ZIP] 209373 [STATE] 4825\n[VERIFY] 包内 VERSION=v27.0 cfg_hash=e1acb509707afb0324a7762afde0e7a9a03261766700138f93d41f8c065810e3\n[END]\n[STATE_SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 14, \"resume_from\": \"X1\", \"resume_title\": \"Q1 MQTT本机回环实证\", \"done_count\": 14, \"updated_at\": \"2026-12-24T03:47:01Z\"}\n[Q_APPLY]\n[Q1] OK {\"mqtt_pub\": true, \"mqtt_sub_received\": true, \"consumer_valid\": 1, \"sent\": 0, \"lx04_touched\": false, \"note\": \"本机 1883 回环实证；LX04 上屏仍需消费方\"}\n[Q2] FAIL {\"minutes\": 30, \"started\": false, \"status\": {\"parts\": 0, \"rows_so_far\": 0, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}, \"note\": \"后台 30min 窗已挂；终态由后续错峰命令 join\"}\n[Q4] OK {\"go\": false, \"gguf_found\": [\"Qwen3-0.6B-Q4_K_M.gguf\", \"Qwen3-1.7B-Q4_K_M.gguf\"], \"plan_snapshot\": \"shadow4b_plan_snapshot.json\", \"note\": \"缺 4B GGUF，不能自造/下载；门禁 no-go 属文件前置非风险偏好\"}\n[Q5] OK {\"total\": 0, \"window_7d\": 0, \"snapshot\": true}\n[Q6] OK {\"fake_only\": true, \"rotated\": true, \"note\": \"真轮换需你重发同权限令牌；绝不写包/命令文件\"}\n[Q8] OK {\"namespace\": [\"agent\", \"haru\", \"link\"], \"merged_rows\": 13, \"lx04_format_touched\": false}\n[Q_APPLY] PASS=5 FAIL=1 ['Q2']\n[Q_APPLY_END]\n[QA_END]\nEND\n[QA25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:47:54Z",
+    "elapsed_ms": 5818,
+    "cmd_sha256": "b4f129ed922c057a",
+    "cmd_len": 1147,
+    "cmd_head": "echo [QA25_BEGIN]; echo [QA_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
