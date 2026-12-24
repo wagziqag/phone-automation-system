@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:24:13Z",
+  "schema_version": "2",
+  "cmd_id": "2d6584d304dd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2d6584d304dd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[BU25_BEGIN]\n[B_BEGIN]\n[ZIP] 174595\n[VERIFY] 包内 VERSION=v25.1 cfg_hash=bf84954a83ad7468d0abadc73521f08dd09a0c903792ae00e82f2bd2da577b47\n[END]\n[UNIT]\n\n合计 243 项：PASS 243 / FAIL 0\n[U_SUITE]\n[U6] OK issues=[]\n[U7] OK issues=[]\n{\"checked_items\": 19, \"hits\": [], \"verdict\": \"clean\", \"applied\": false}\n[U2] OK never-check\n[U5] OK id-namespace\n{\"scanned\": 3, \"hits\": [], \"reject\": false, \"verdict\": \"pass\", \"applied\": false}\n[U8] OK license-reject=3\n[U9] OK 只读对账；不合并写盘、不动 Haru 埋点格式\n[U10] OK True\n[U12] OK 只埋点告警，不擅自补发（撞 unknown 不重放红线）\n[U17] OK 5\n[U18] OK 不新增层，只固化触发序\n[U13] OK explain\n[U11] OK egress-redact\n[U19] OK egress-guard\n{\"pattern\": \"\", \"matched\": 0, \"apply\": false, \"governor\": \"A0\", \"allowed\": true, \"backup\": null, \"marks\": null, \"remaining\": 0, \"meta_queue_untouched\": true, \"verdict\": \"dry-run\", \"applied\": false}\n[U14] OK dry-run\n[U15] OK anaphora\n[U16] OK single-source\n[U3] OK glossary\n[U20] OK antipatterns\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"version\": \"v25.1\", \"declared\": 106, \"verified\": 106, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[DOCTOR]\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[B_END]\nEND\n[BU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:24:10Z",
+    "elapsed_ms": 13395,
+    "cmd_sha256": "0e76c19546069100",
+    "cmd_len": 1192,
+    "cmd_head": "echo [BU25_BEGIN]; echo [B_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
