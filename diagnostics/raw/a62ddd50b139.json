@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:56:26Z",
+  "schema_version": "2",
+  "cmd_id": "a62ddd50b139",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a62ddd50b139",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_B_DIAG_BEGIN\nH1_HEAD\n\nException occurred while executing 'install':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\n\tat com.android.server.pm.UserManagerService.getUsers(UserManagerService.java:762)\n\tat com.android.commands.pm.PmInjector.getDefaultUserId(PmInjector.java:127)\n\tat com.android.server.pm.PackageManagerShellCommand$InstallParams.<init>(PackageManagerShellCommand.java:2753)\n\tat com.android.server.pm.PackageManagerShellCommand$InstallParams.<init>(PackageManagerShellCommand.java:2747)\n\tat com.android.server.pm.PackageManagerShellCommand.makeInstallParams(PackageManagerShellCommand.java:2761)\n\tat com.android.server.pm.PackageManagerShellCommand.runInstall(PackageManagerShellCommand.java:1261)\nH2_HELP\n  install [-rtfdgw] [-i PACKAGE] [--user USER_ID|all|current]\n       [-p INHERIT_PACKAGE] [--install-location 0/1/2]\n       [--install-reason 0/1/2/3/4] [--originating-uri URI]\n       [--referrer URI] [--abi ABI_NAME] [--force-sdk]\n       [--preload] [--instant] [--full] [--dont-kill]\n       [--enable-rollback]\n       [--force-uuid internal|UUID] [--pkg PACKAGE] [-S BYTES]\n       [--apex] [--wait TIMEOUT]\n       [PATH [SPLIT...]|-]\n    Install an application.  Must provide the apk data to install, either as\n  uninstall [-k] [--user USER_ID] [--versionCode VERSION_CODE]\n       PACKAGE [SPLIT...]\nH3_FILE\ntotal 80640\n-rw-rw----. 1 u0_a246 everybody 41281458 Dec 24 14:55 base.apk.pre_falsestate_20261224\n-rw-rw----. 1 u0_a246 everybody 41281460 Dec 24 14:55 new_universal.apk\nH4_SESSION\n\nException occurred while executing 'install-create':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:56:20Z",
+    "elapsed_ms": 272,
+    "cmd_sha256": "c83dd0e99d529fc2",
+    "cmd_len": 493,
+    "cmd_head": "echo SES_B_DIAG_BEGIN; echo H1_HEAD; timeout 25 cmd package "
+  }
+}
