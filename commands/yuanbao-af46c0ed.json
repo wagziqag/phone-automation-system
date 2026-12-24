@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_VFY1_BEGIN]; cd $HOME; echo [OLD_CERT]; timeout 20 apksigner verify --print-certs capsule.apk 2>&1 | grep -m1 'SHA-256'; echo [NEW_CERT]; timeout 20 apksigner verify --print-certs capsule/build/capsule.apk 2>&1 | grep -m1 'SHA-256'; echo [DEX]; timeout 15 python3 -c \"import zipfile;d=zipfile.ZipFile('capsule/build/capsule.apk').read('classes.dex');print('VoskBridge',b'VoskBridge' in d,'RecServer',b'RecServer' in d,'DesktopActivity',b'DesktopActivity' in d,'FaceActivity',b'FaceActivity' in d)\" </dev/null; echo [LX04]; timeout 25 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -m2 versionCode\" </dev/null; echo [END]; echo YB_CAP_VFY1_END",
+  "cmd": "echo [YB_CAP_VFY1_BEGIN]; cd $HOME; echo [OLD_CERT]; timeout 20 apksigner verify --print-certs capsule.apk 2>&1 | grep -m1 'SHA-256'; echo [NEW_CERT]; timeout 20 apksigner verify --print-certs capsule/build/capsule.apk 2>&1 | grep -m1 'SHA-256'; echo [DEX]; timeout 15 python3 -c \"import zipfile;d=zipfile.ZipFile('capsule/build/capsule.apk').read('classes.dex');print('VoskBridge',b'VoskBridge' in d,'RecServer',b'RecServer' in d,'DesktopActivity',b'DesktopActivity' in d,'FaceActivity',b'FaceActivity' in d)\" </dev/null; echo [LX04]; timeout 25 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -m2 versionCode\" </dev/null; echo [END]; echo YB_CAP_VFY1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:38:06Z",
+  "request_id": "af46c0ed-d888-4bbd-82d9-eb6e3dbd6d8c"
+}
