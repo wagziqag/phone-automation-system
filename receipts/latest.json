@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "5e78a9e50448",
+  "id": "eb68c4ca288a",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_POST1_BEGIN\nX1_CALLERS\n192:def _post(path, body, timeout=25):\n215:            r = _post(p, body)\nX2_LINE233\n                return {\"stage\": \"canary\", \"level\": \"SKIP_NOT_WHITELISTED\", \"pass\": False,\n                        \"endpoint\": p, \"note\": \"方法不在 dryrun 白名单, 需先加白\", \"error\": e}\n            errs.append(\"%s:%s\" % (p, e))\n        except Exception as e:\n            errs.append(\"%s:%s\" % (p, str(e)[:50]))\n    return {\"stage\": \"canary\", \"level\": \"NO_DRYRUN_CHANNEL\", \"pass\": False,\n            \"note\": \"未找到可用 dryrun 通道\", \"detail\": errs[:3]}\n\n\ndef run_gate(item, confirmed=False):\n    l1 = lint(item)\n    if not l1[\"pass\"]:\n        return {\"verdict\": \"REJECT_LINT\", \"stages\": [l1]}\nX3_POSTTIMING\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\nX4_STATE\niter 1750 rs_age 9\ncs_pass 0 hit 12 cs_age 973\nev_n 200 verdicts ['inconclusive', 'inconclusive', 'inconclusive']\ngate_age 32\nEND\n",
-  "output_b64": "U0VTX1BPU1QxX0JFR0lOClgxX0NBTExFUlMKMTkyOmRlZiBfcG9zdChwYXRoLCBib2R5LCB0aW1lb3V0PTI1KToKMjE1OiAgICAgICAgICAgIHIgPSBfcG9zdChwLCBib2R5KQpYMl9MSU5FMjMzCiAgICAgICAgICAgICAgICByZXR1cm4geyJzdGFnZSI6ICJjYW5hcnkiLCAibGV2ZWwiOiAiU0tJUF9OT1RfV0hJVEVMSVNURUQiLCAicGFzcyI6IEZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICAiZW5kcG9pbnQiOiBwLCAibm90ZSI6ICLmlrnms5XkuI3lnKggZHJ5cnVuIOeZveWQjeWNlSwg6ZyA5YWI5Yqg55m9IiwgImVycm9yIjogZX0KICAgICAgICAgICAgZXJycy5hcHBlbmQoIiVzOiVzIiAlIChwLCBlKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIGVycnMuYXBwZW5kKCIlczolcyIgJSAocCwgc3RyKGUpWzo1MF0pKQogICAgcmV0dXJuIHsic3RhZ2UiOiAiY2FuYXJ5IiwgImxldmVsIjogIk5PX0RSWVJVTl9DSEFOTkVMIiwgInBhc3MiOiBGYWxzZSwKICAgICAgICAgICAgIm5vdGUiOiAi5pyq5om+5Yiw5Y+v55SoIGRyeXJ1biDpgJrpgZMiLCAiZGV0YWlsIjogZXJyc1s6M119CgoKZGVmIHJ1bl9nYXRlKGl0ZW0sIGNvbmZpcm1lZD1GYWxzZSk6CiAgICBsMSA9IGxpbnQoaXRlbSkKICAgIGlmIG5vdCBsMVsicGFzcyJdOgogICAgICAgIHJldHVybiB7InZlcmRpY3QiOiAiUkVKRUNUX0xJTlQiLCAic3RhZ2VzIjogW2wxXX0KWDNfUE9TVFRJTUlORwogICAgcmV0dXJuIHNlbGYuX3NvY2sucmVjdl9pbnRvKGIpCiAgICAgICAgICAgfn5+fn5+fn5+fn5+fn5+fn5+fn5eXl4KVGltZW91dEVycm9yOiB0aW1lZCBvdXQKWDRfU1RBVEUKaXRlciAxNzUwIHJzX2FnZSA5CmNzX3Bhc3MgMCBoaXQgMTIgY3NfYWdlIDk3Mwpldl9uIDIwMCB2ZXJkaWN0cyBbJ2luY29uY2x1c2l2ZScsICdpbmNvbmNsdXNpdmUnLCAnaW5jb25jbHVzaXZlJ10KZ2F0ZV9hZ2UgMzIKRU5ECg==",
+  "output": "SES_G3PATCH_BEGIN\nPATCH_OK bak=gate3.py.bak_hostclass_20261224152135 size 23870 md5 524d557e8ad0\nG3_SYNTAX\nSYNTAX_OK\nEND\n",
+  "output_b64": "U0VTX0czUEFUQ0hfQkVHSU4KUEFUQ0hfT0sgYmFrPWdhdGUzLnB5LmJha19ob3N0Y2xhc3NfMjAyNjEyMjQxNTIxMzUgc2l6ZSAyMzg3MCBtZDUgNTI0ZDU1N2U4YWQwCkczX1NZTlRBWApTWU5UQVhfT0sKRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-24T07:20:29Z",
+  "received_at": "2026-12-24T07:21:35Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
