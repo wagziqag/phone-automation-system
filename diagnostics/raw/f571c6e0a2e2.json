@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:45:41Z",
+  "schema_version": "2",
+  "cmd_id": "f571c6e0a2e2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f571c6e0a2e2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_CAN3_BEGIN\nE1_JAVA\nE2_PY\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py.tmpc\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/bak_p43_1127_100254\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py.bak_v57_pre\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/bak_p44_1127_101459\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_badkey.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/bak_p45_1127_101638\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py.bak_v62\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/sesame_12_oneshot.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_check2.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/bak_p47_1127_101909\nE3_PROC\nE4_SEG\n            cand = \"ant\" + dom.capitalize()\\n            mod = cand if cand in mcn else dom\\n        if not mod:\\n            mod = \"?\"\\n        b = agg.setdefault(mod, {\"module\": mod, \"module_cn\": mc\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:45:39Z",
+    "elapsed_ms": 586,
+    "cmd_sha256": "f969da7ccdd3d598",
+    "cmd_len": 763,
+    "cmd_head": "echo SES_CAN3_BEGIN; echo E1_JAVA; timeout 10 grep -rln 'can"
+  }
+}
