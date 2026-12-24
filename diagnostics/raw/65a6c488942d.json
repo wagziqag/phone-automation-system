@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:35:39Z",
+  "schema_version": "2",
+  "cmd_id": "65a6c488942d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "65a6c488942d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DEX3_BEGIN\n                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~~~~~~~~~~~^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/zipfile/__init__.py\", line 1487, in __init__\n    self.fp = io.open(file, filemode)\n              ~~~~~~~^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/Sesame-AG/backup/new_universal.apk'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:35:33Z",
+    "elapsed_ms": 201,
+    "cmd_sha256": "61ef0c0cb7a12d3c",
+    "cmd_len": 752,
+    "cmd_head": "echo SES_DEX3_BEGIN; timeout 30 python3 -c 'import glob,zipf"
+  }
+}
