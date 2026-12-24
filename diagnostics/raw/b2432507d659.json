@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:44:40Z",
+  "schema_version": "2",
+  "cmd_id": "b2432507d659",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2432507d659",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_LED2_BEGIN\nL1_MT\nMT evidence_ledger.jsonl 12-11 15:38:26 839962\nMT canary_schedule.json 11-28 10:36:19 974\nMT canary_whitelist.txt 11-28 10:36:13 4811\nMT ledger_backfill_report.json 11-15 22:48:40 201\nMT auto_research_evidence.jsonl 12-24 09:40:56 56961\nL2_TAIL\nN 1154\nE {\"eid\": \"ev_1796150079100_2096\", \"ts\": 1796150079100, \"level\": \"conclusion\", \"subject\": {\"kind\": \"rpc_method\", \"method\": \"zcjSignInExecute\", \"fqn\": \"\"}, \"checks\": [{\"name\": \"C0_whitelist_hit\", \"expect\nE {\"eid\": \"ev_1796974706741_3315\", \"ts\": 1796974706741, \"level\": \"evidence\", \"subject\": {\"kind\": \"rpc_method\", \"method\": \"collectRebornEnergy\", \"fqn\": \"alipay.antforest.forest.h5.collectRebornEnergy\"}, \nL3_SCHED\nF canary_schedule.json {\"last_tick\": 1795833373628, \"next_at\": 1795833673628, \"interval_s\": 300, \"done\": [], \"done_n\": 0, \"passed_n\": 0, \"hit_n\": 6, \"last_results\": [{\"id\": \"AP-cand-ancientTree-districtDetail\", \"fqn\": \"alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\", \"level\": \"SKIP_HOST_OFFLINE\",\nF canary_whitelist.txt alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\\nalipay.greenmatrix.rpc.h5.ancienttree.homePage\\nalipay.greenmatrix.rpc.h5.ancienttree.projectDetail\\nalipay.greenmatrix.rpc.h5.ancienttree.protect\\nalipay.antsports.walk.treasureBox.openTreasureBox\\nalipay.antmember.forest.h5.\nL4_HELP\n      -i: see the installer for the packages\n      -u: also include uninstalled packages\n  install [-rtfdgw] [-i PACKAGE] [--user USER_ID|all|current]\n       [-p INHERIT_PACKAGE] [--install-location 0/1/2]\n       [--install-reason 0/1/2/3/4] [--originating-uri URI]\n    Install an application.  Must provide the apk data to install, either as\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:44:25Z",
+    "elapsed_ms": 324,
+    "cmd_sha256": "038f598257726dc4",
+    "cmd_len": 1219,
+    "cmd_head": "echo SES_LED2_BEGIN; S=/storage/emulated/0/Android/media/com"
+  }
+}
