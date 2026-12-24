@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:13:41Z",
+  "schema_version": "2",
+  "cmd_id": "4e0883172349",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4e0883172349",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[T1R8_BEGIN]\n[T1_BEGIN]\n[VERIFY] 包内 VERSION=v21.4 cfg_hash=274cc96fc4becb0b4c2d7eaeff3af2173eb6723f20f9af156f6a3c448a2932f6\n[END]\n[UNIT]\n\n合计 181 项：PASS 181 / FAIL 0\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[HEALTH]\n== 健康聚合 v21.4 ==\n网关 http://127.0.0.1:18901 alive=True tools=False fails=0/0(None)\n记忆 0 条 | 协议 label dyn=1 prob_gate=False\n灰度 ready=False(0/50) promoted=False | 校准桶 0\n四率 req=0 mem=None ok=None guard=None gwf=None | 档位 {}\n红线 {\"sensitive_policy\": \"unchanged\", \"boot_magisk_4py\": \"untouched\", \"bind\": \"127.0.0.1 only\", \"unknown_replay\": false}\n[DOCTOR]\n[T1_END]\nEND\n[T1R8_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:13:37Z",
+    "elapsed_ms": 20668,
+    "cmd_sha256": "b5391fe08360c713",
+    "cmd_len": 970,
+    "cmd_head": "echo [T1R8_BEGIN]; echo [T1_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
