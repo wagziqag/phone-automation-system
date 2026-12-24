@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_140x_v17",
-  "updated_at": "2026-12-24 14:0x CST (hotload-size/boot exhaustive fold; no device writes)",
+  "checkpoint_id": "ckpt_20261224_144x_v18",
+  "updated_at": "2026-12-24 14:4x CST (capsule recompile real-device verification fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "A1 采音停更处置仍最高优先（等点头）；其后 S1 只读探测尺寸硬编码点/HitArea 用法/双目录 diff/cfg_hash/dex 类清单，再谈 S3 MI9 影子跑 v2 manifest",
+    "next_action": "A1 采音停更处置仍最高优先；其后若要点头装机：先递增 versionCode（改 manifest）→ 重编 build_vosk.sh → 影子跑 → 装完回读 → 一键回滚；载体化去业务 Java 按 designs/capsule_carrier_v1.md S1 只读探测后再谈",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -153,13 +153,16 @@
     "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED)"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 19,
+  "ledger_offset": 20,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
-    "last_receipt": "a85e5ece1343",
-    "received_at": "2026-12-24T05:13:26Z",
-    "critical_finding": "P0 input source FROZEN: hb.json/seg/seq all stalled at 12:07:44 (~65min at 13:13:25); Mux route still correct; /dev alive but seq is per-process counter",
-    "note": "P0 physical precondition satisfied BUT collector not producing data; do NOT claim voice chain live from /dev alone"
+    "last_receipt": "574d4bb78fb8",
+    "channel": "B (A unavailable: gitee 403; channel_fallback recorded)",
+    "compile": "OK via capsule/build_vosk.sh",
+    "artifact": "$HOME/capsule/build/capsule.apk 7574400B",
+    "signature": "CN=lx04 old==new 184d34ec...596",
+    "versionCode": "40 == installed 40 -> install BLOCKED by A1 gray",
+    "report": "capsule_重编译真机验证报告_v18.md"
   }
 }
