@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_UNLOCK2_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG; echo V1_BRIDGEJAVA; timeout 12 grep -rn 'triggerOnce\\|INTERVAL\\|interval\\|postDelayed\\|schedule' $H/app/src/main/java/fansirsqi/xposed/sesame --include=*.java --include=*.kt 2>/dev/null | grep -i 'evolution\\|trigger\\|interval' | head -20; echo V2_BRIDGEPY; timeout 12 grep -n 'trigger\\|\"run\"\\|ASYNC_SUB\\|def .*sched\\|19997\\|ResearchState\\|RS_F' $H/serve-debug/_bridge.py | head -30; echo V3_RESET; timeout 10 grep -rn 'resetDay\\|reset()\\|new ExplorationBudget\\|budget =' $H/app/src/main/java/fansirsqi/xposed/sesame/autoresearch --include=*.java | head -15; echo V4_SNAPSHOT; timeout 10 python3 -c 'import os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [print(\"F\",f,os.path.getsize(S+\"/\"+f)) for f in os.listdir(S) if any(k in f.lower() for k in [\"pause\",\"budget\",\"learn\",\"coord\"])][:15]'; echo END",
+  "cmd": "echo SES_UNLOCK2_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG; echo V1_BRIDGEJAVA; timeout 12 grep -rn 'triggerOnce\\|INTERVAL\\|interval\\|postDelayed\\|schedule' $H/app/src/main/java/fansirsqi/xposed/sesame --include=*.java --include=*.kt 2>/dev/null | grep -i 'evolution\\|trigger\\|interval' | head -20; echo V2_BRIDGEPY; timeout 12 grep -n 'trigger\\|\"run\"\\|ASYNC_SUB\\|def .*sched\\|19997\\|ResearchState\\|RS_F' $H/serve-debug/_bridge.py | head -30; echo V3_RESET; timeout 10 grep -rn 'resetDay\\|reset()\\|new ExplorationBudget\\|budget =' $H/app/src/main/java/fansirsqi/xposed/sesame/autoresearch --include=*.java | head -15; echo V4_SNAPSHOT; timeout 10 python3 -c 'import os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [print(\"F\",f,os.path.getsize(S+\"/\"+f)) for f in os.listdir(S) if any(k in f.lower() for k in [\"pause\",\"budget\",\"learn\",\"coord\"])][:15]'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:17:44Z",
+  "request_id": "b65dc939-e82b-4f1d-8569-8c5dc56a693d"
+}
