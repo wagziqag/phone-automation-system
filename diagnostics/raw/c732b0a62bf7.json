@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:19:47Z",
+  "schema_version": "2",
+  "cmd_id": "c732b0a62bf7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c732b0a62bf7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_PRE1_BEGIN\nB1_LOOP\n\n    private void loop() {\n        while (!stopFlag && state.isRunning()) {\n            if (haltRequested()) break;\n            if (state.isPaused()) {\n                sleepQuiet(2000L);\n                continue;\n            }\n            runOneIteration();\n            // 每轮间隔：避免频繁翻牌触发冷却\n            sleepQuiet(Math.max(2000L, currentBackoffMs));\n        }\n    }\n\n    private void runOneIteration() {\n        long now = System.currentTimeMillis();\n        try {\n            // 学习闭环 ④：低频回填已采纳候选的实测效果\n            if (state.getIteration() % 5 == 0) {\nB2_BUILD\n-rwx------. 1 u0_a264 u0_a264 8618 Oct  4 08:11 /data/data/com.termux/files/home/Sesame-AG/gradlew\nB3_APK\n/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\n/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-x86-0.9.9-debug.apk\n/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-x86_64-0.9.9-debug.apk\n/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\nB4_BAK\n-rw-------. 1 u0_a264 u0_a264  5884 Dec  5 11:15 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java.bak_1115\n-rw-------. 1 u0_a264 u0_a264 10316 Dec 21 13:05 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java.bak_p0_2\n-rw-------. 1 u0_a264 u0_a264  6310 Dec  5 11:13 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java.bak_1113\n-rw-------. 1 u0_a264 u0_a264 13794 Dec 21 13:05 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java.bak_p0_2\n-rw-------. 1 u0_a264 u0_a264  1443 Dec  5 11:02 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchScheduler.java.bak_1102\n-rw-------. 1 u0_a264 u0_a264  1278 Dec  5 11:01 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java.bak_1101\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:19:43Z",
+    "elapsed_ms": 137,
+    "cmd_sha256": "401e2fa0722cc20d",
+    "cmd_len": 473,
+    "cmd_head": "echo SES_PRE1_BEGIN; P=/data/data/com.termux/files/home/Sesa"
+  }
+}
