@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:25:05Z",
+  "schema_version": "2",
+  "cmd_id": "f845eb08dcba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f845eb08dcba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[P025_BEGIN]\n[P0_BEGIN]\n[LX04] /health 200 {\"ok\":true,\"vol\":12,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[LX04] /desk 200 <!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"> <title>haru · 原生</title> <style> html,body{margin:0;height:100%;overflow:hidden;backgroun\n[LX04] /face 200 ok state=idle text=\n[LX04] /world 200 {\"rev\": 1798086128, \"gen\": 2704, \"note\": \"午 探索 n=582\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"我刚想到点事，说给你听？\", \"evo\": {\"gen\": 2704, \"hist\": [\"GEN2701 eat+\", \"GEN2702 room+\", \"GEN2703 want+\", \"GEN2704 want+\"]}}\n[LX04] /dump 200 {\"ok\":true,\"pkg\":\"com.lx04.capsule\",\"nodes\":[{\"t\":\"\",\"cls\":\"WebView\",\"click\":true,\"editable\":false,\"b\":[0,0,800,480]}],\"n\":1}\n[MQTT]\nTimed out\n\n[P0_END]\nEND\n[P025_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:25:00Z",
+    "elapsed_ms": 3459,
+    "cmd_sha256": "6b42fe7d62c13a80",
+    "cmd_len": 605,
+    "cmd_head": "echo [P025_BEGIN]; echo [P0_BEGIN]; timeout 25 python3 -c '\n"
+  }
+}
