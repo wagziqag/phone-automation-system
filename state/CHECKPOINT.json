@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_18xx_v27",
-  "updated_at": "2026-12-24 18:xx CST (v27 Float-refactor design fold; paper only)",
+  "checkpoint_id": "ckpt_20261224_18xx_v28",
+  "updated_at": "2026-12-24 18:xx CST (v28 Termux:GUI render host design fold; paper only)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v27 ZeroTermux:Float refactor exhaustive design landed repo-only. Still top: A1 采音停更复发 (approval for v19 B3.1 nine read-only probes); then S1 probe of com.termux.window version/signature/dex classes/properties/haru_core.js; NO patch/compile/install before点头",
+    "next_action": "v28 R10 Termux:GUI render-host design landed repo-only as new main. Still top: A1 采音停更复发 (approval for v19 B3.1 nine read-only probes); then S1 probe of com.termux.gui installed/signature/sharedUserId/JS pre-authorization/overlay switch/haru_core.js/dual-dir diff; NO plugin install / JS enable / compile before点头",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -164,10 +164,16 @@
       "HaruOverlayParams.java",
       "build_float_haru.sh"
     ],
-    "design_index_v27_note": "design_index remains non-list str; v27 files recorded separately without overwrite"
+    "design_index_v27_note": "design_index remains non-list str; v27 files recorded separately without overwrite",
+    "design_index_v28_files": [
+      "TermuxGUI_渲染宿主_方案_v28.md",
+      "ztgui_haru_host.py",
+      "ztgui_host_boot.sh"
+    ],
+    "design_index_v28_note": "design_index remains non-list str; v28 files recorded separately without overwrite. R10 (Termux:GUI host) is new main over v27 R2 (Float source refactor)"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 30,
+  "ledger_offset": 31,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -184,6 +190,7 @@
     "process": "v25 same-instant 3 ps formats all = 4 (haru_ctl.py / lxwatch2.py / zombie / sayd.py); P0 5-chain incomplete",
     "gate": "lx04-overlay-gate v1.0 = suppress systemui ty=2006 SYSTEM_ALERT_WINDOW (Fennec install), NOT haru hit-test",
     "design_v26": "ZeroTermux:Float capsule shim design + 4 files landed; local py_compile/probe OK; no真机执行",
-    "design_v27": "Float refactor R2 dual-view design + 4 files landed; local syntax OK; no真机执行"
+    "design_v27": "Float refactor R2 dual-view design + 4 files landed; local syntax OK; no真机执行",
+    "design_v28": "R10 Termux:GUI create_web_view/ImageView host design + 3 files landed; local syntax+fallback OK; no真机执行"
   }
 }
