@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [B1V3]; date -u +%FT%TZ; echo [ADB]; timeout 10 adb connect 192.168.43.103:5555 </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; timeout 6 adb devices | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [AVATAR_HTML]; timeout 10 grep -nE 'drawAvatar|drawHaru|#000|black|fallback|drawImage|clearRect|new Image|ctx\\.' $HOME/capsule/assets/avatar.html | head -45 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [L2DSTAGE]; timeout 10 grep -nE 'loadUrl|addView|L2D|stage|avatar|WebView|alpha|setZ' $HOME/capsule/src/com/lx04/capsule/L2DStage.java | head -45 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [BUILD8]; ls -l $HOME/build8.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [PKGVER]; timeout 10 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -E versionCode\\|versionName\" </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cmd": "echo [B1V3]; date -u +%FT%TZ; echo [ADB]; timeout 10 adb connect 192.168.43.103:5555 </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; timeout 6 adb devices | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [AVATAR_HTML]; timeout 10 grep -nE 'drawAvatar|drawHaru|#000|black|fallback|drawImage|clearRect|new Image|ctx\\.' $HOME/capsule/assets/avatar.html | head -45 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [L2DSTAGE]; timeout 10 grep -nE 'loadUrl|addView|L2D|stage|avatar|WebView|alpha|setZ' $HOME/capsule/src/com/lx04/capsule/L2DStage.java | head -45 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [BUILD8]; ls -l $HOME/build8.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [PKGVER]; timeout 10 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -E versionCode\\|versionName\" </dev/null 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:13:12Z",
+  "request_id": "b562ee5b-db1c-4a09-9572-8d0d39fe8ef0"
+}
