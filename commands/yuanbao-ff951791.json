@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FREQ1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo F1_ONRESULT; timeout 10 grep -rn 'onResult(' $P --include=*.java | head -10; echo F2_LOOP; timeout 10 grep -n 'sleep\\|LOOP_\\|INTERVAL\\|while (\\|iteration++\\|lastRunAt' $P/AutoResearchManager.java | head -20; echo F3_LOOPBODY; timeout 10 sed -n '115,165p' $P/AutoResearchManager.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2400])'; echo END",
+  "cmd": "echo SES_FREQ1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo F1_ONRESULT; timeout 10 grep -rn 'onResult(' $P --include=*.java | head -10; echo F2_LOOP; timeout 10 grep -n 'sleep\\|LOOP_\\|INTERVAL\\|while (\\|iteration++\\|lastRunAt' $P/AutoResearchManager.java | head -20; echo F3_LOOPBODY; timeout 10 sed -n '115,165p' $P/AutoResearchManager.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2400])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:27:01Z",
+  "request_id": "ff951791-9443-49ad-9181-c6c107ef3c2b"
+}
