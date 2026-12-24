@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [LU25_BEGIN]; echo [L_BEGIN]; export AGENT_HOME=$HOME/.agt_v25k LONGRUN_INTERVAL_S=5; cd $HOME/termux-agent; timeout 20 python3 scripts/longrun.py start 1.5 $AGENT_HOME/xdim_run 2>&1 | tail -n 1; timeout 15 python3 scripts/longrun.py status $AGENT_HOME/xdim_run 2>&1 | tail -n 1; echo [L_END]; echo END; echo [LU25_END]; echo END"
+}
