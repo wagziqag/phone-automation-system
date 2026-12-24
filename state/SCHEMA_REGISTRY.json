@@ -1,0 +1,31 @@
+{
+  "schema_ver": 1,
+  "artifact": "SCHEMA_REGISTRY",
+  "updated_at": "2026-12-24 13:0x CST",
+  "state": "landed_repo_only (NOT wired into device runtime)",
+  "note": "集中登记各契约 schema + 版本四元组 + 兼容迁移规则。新版本读不了旧快照应显式迁移/旧worker/转人工，绝不把解析失败当从头执行。",
+  "version_quad": {
+    "run_schema_ver": 2,
+    "workflow_version": "relay_catcher(260s)+await_result(180s) dual fallback MUST stay",
+    "tool_contract_ver": "three-field queue cmd_id(12hex)/command/_ts; result_queue schema_version=2",
+    "prompt_version": "完整提示词_v9_穷举改进与真机验证.md"
+  },
+  "schemas": [
+    {"id":"CHECKPOINT","path":"state/CHECKPOINT.json","format":"json","key_fields":["schema_ver","checkpoint_id","updated_at","resume.step_index","progress.bar","real_state","ledger","contract","ledger_offset"],"writer":"single-writer fold from EVENTS.jsonl @ ledger_offset","reader":"P2 at every session start","compat":"schema_ver mismatch -> compat branch + report, no crash"},
+    {"id":"EVENTS","path":"state/EVENTS.jsonl","format":"jsonl append-only","key_fields":["seq","ts","actor","kind","cmd_id","msg_id","step_index","event","evidence","result"],"writer":"any actor appends (msg_id 60s dedup)","reader":"single writer only","compat":"unknown line -> skip + report, never abort fold"},
+    {"id":"COMMAND_QUEUE","path":"Gitee cmd_queue.json","format":"json","key_fields":["cmd_id","command","_ts"],"writer":"runner relay","reader":"MI9 4.py (POLL_INTERVAL=5.0, single worker)","compat":"extra fields cwd/env/timeout/output_format/schema_version/sig => silent stall; DO NOT add"},
+    {"id":"RESULT_QUEUE","path":"Gitee result_queue.json","format":"json","key_fields":["cmd_id","rc","stdout","stderr","method","via","attempt_id","schema_version=2"],"writer":"MI9","reader":"relay_catcher.py 2s poll","compat":"MEMORY_MAX_RESULTS_CLOUD=10 => old receipts trimmed"},
+    {"id":"DEV_ENVELOPE","path":"18917/dev (target)","format":"json","key_fields":["ok","seq","kind","state","ts","msg_id","ttl_ms","schema_ver"],"writer":"MI9 / device events","reader":"LX04 render only (derive, never recompute)","compat":"目标形态; seq 是每进程计数器, 重启重置, 只判同生命周期内递增"},
+    {"id":"CAPABILITY_CATALOG","path":"state/CAPABILITY_CATALOG.json","format":"json","key_fields":["id","trigger","input","output","latency_budget","failure_state","permission_tier","undoable","observability_point","status"],"writer":"人审后单写者","reader":"预算仲裁器 / 新会话","compat":"status 五类标注"},
+    {"id":"BUDGET_ARBITER","path":"state/BUDGET_ARBITER.json","format":"json","key_fields":["dimensions","inputs","policy","parameters_to_calibrate"],"writer":"人审","reader":"统一总闸 (未接线)","compat":"null 参数视为未定标, 不得当 0"}
+  ],
+  "migration_rules": [
+    "解析失败 != 从头执行; 先冻结 run, 读事件与 digest, 再查 lease/版本, 最后对账外部效果",
+    "损坏快照不许删了重跑 (毁事故证据)",
+    "压缩事件日志前保留 snapshot 对应 offset/digest, 并从旧基线重放验证等价",
+    "sha 乐观锁: 400/409 刷新重取重试 1.5/3/4.5/6s; expected_sha 写前从 GET 取, 不写死",
+    "双状态机: MI9 芝麻域 state.json (v27.6/step_index=24) 与本域 CHECKPOINT (9->10/13) 各自独立编号, 禁止互相当续跑点"
+  ],
+  "fact_tiers": ["[盖章] 本链真机回执", "[已翻案] 旧稿被实测推翻", "[他源待核] 未在本项目验证", "[设计态] 未落地", "[目标形态] 未接线"],
+  "live_counter_rule": "gen/seq/hits/rms/PSS/时延/字节数/pid/step_index 标观测时刻 + 自动过期, 不写死常量"
+}
