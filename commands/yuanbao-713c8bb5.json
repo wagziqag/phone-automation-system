@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "timeout 30 adb -s 192.168.43.103:5555 shell \"echo YB_V23_T4_BEGIN; echo WAWAKE; tail -4 /sdcard/LX04/wawake.log 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo WAKE; tail -4 /sdcard/LX04/wake.log 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo WATCH; tail -4 /sdcard/LX04/watch.log 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo TURN; tail -3 /sdcard/LX04/turn.jsonl 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_V23_T4_END\" </dev/null; exit 0",
+  "cmd": "timeout 30 adb -s 192.168.43.103:5555 shell \"echo YB_V23_T4_BEGIN; echo WAWAKE; tail -4 /sdcard/LX04/wawake.log 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo WAKE; tail -4 /sdcard/LX04/wake.log 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo WATCH; tail -4 /sdcard/LX04/watch.log 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo TURN; tail -3 /sdcard/LX04/turn.jsonl 2>/dev/null | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_V23_T4_END\" </dev/null; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:57:41Z",
+  "request_id": "713c8bb5-7a0c-4b3f-8282-d1183c02a2ff"
+}
