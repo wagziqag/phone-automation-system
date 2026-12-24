@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:17:23Z",
+  "schema_version": "2",
+  "cmd_id": "54496c284a7c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "54496c284a7c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_RUN1_BEGIN\nU1_MGR\n    private volatile ConfigSnapshot startupSnapshot = null;\n\n    private AutoResearchManager() {\n        this.state = ResearchState.get();\n    }\n\n    public static synchronized AutoResearchManager get() {\n        if (instance == null) {\n            instance = new AutoResearchManager();\n        }\n        return instance;\n    }\n\n    /** 启动研究循环（幂等）。 */\n    public synchronized boolean isRunning() {\n        return state.isRunning();\n    }\n\n    public synchronized void start() {\n        if (state.isRunning()) {\n            return;\n        }\n        stopFlag = false;\n        state.setRunning(true);\n        state.setPaused(false);\n        state.saveToDisk();\n        // 启动时固化快照：实验全程以此为准回滚（修复停止时才 capture 导致 restore 无效的 bug）\n        startupSnapshot = ConfigSnapshot.capture();\n        worker = new Thread(new Runnable() {\n            @Override\n            public void run() {\n                loop();\n            }\n        }, \"AutoResearchWorker\");\n        worker.setDaemon(true);\n        worker.start();\n        ExploreLog.i(\"AutoResearch 已启动\");\n    }\n\n    /** 暂停（保留进度，可恢复）。 */\n    public synchronized void pause() {\n        if (!state.isRunning()) {\n            return;\n        }\n        state.setPaused(true);\n        state.saveToDisk();\n        ExploreLog.i(\"AutoResearch 已暂停\");\n    }\n\n    /** 继续（从暂停恢复）。 */\n    public synchronized void resume() {\n        if (!state.isRunning() || !state.isPaused()) {\n            return;\n        }\n        state.setPaused(false);\n        state.saveToDisk();\n        ExploreLog.i(\"AutoResearch 已继续\");\n    }\n\n    /** 停止（退出循环，不自动回滚；回滚由 stopAndRestore 处理）。 */\n    public synchronized void stop() {\n        stopFlag = true;\n        if (worker != null) {\n            worker.interrupt();\n        }\n        state.setRunning(false);\n        state.setPaused(false);\n        state.saveToDisk();\n        ExploreLog.i(\"AutoResearch 已停止\");\n    }\nU2_STATE\n30:    private volatile boolean running = false;\n51:    public boolean isRunning() {\n52:        return running;\n59:    public void setRunning(boolean v) {\n60:        running = v;\n131:    public JSONObject toJson() {\n135:            o.put(\"running\", running);\n167:            w.write(toJson().toString());\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:17:16Z",
+    "elapsed_ms": 69,
+    "cmd_sha256": "a206176b6c162340",
+    "cmd_len": 307,
+    "cmd_head": "echo SES_RUN1_BEGIN; A=/data/data/com.termux/files/home/Sesa"
+  }
+}
