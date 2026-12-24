@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "759a6d20481f",
-  "status": "ok",
+  "id": "e381c2385608",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "SES_FINAL1_BEGIN\nZ1_TICKPROC\nZ2_STATE\nRS running False iter 1744 age_s 285\nCS hit_n 12 passed 0 age_s 58\nHALT False\nGATE_age 103\nZ3_ALIPAY\nEND\n",
-  "output_b64": "U0VTX0ZJTkFMMV9CRUdJTgpaMV9USUNLUFJPQwpaMl9TVEFURQpSUyBydW5uaW5nIEZhbHNlIGl0ZXIgMTc0NCBhZ2VfcyAyODUKQ1MgaGl0X24gMTIgcGFzc2VkIDAgYWdlX3MgNTgKSEFMVCBGYWxzZQpHQVRFX2FnZSAxMDMKWjNfQUxJUEFZCkVORAo=",
-  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os,glob; r=[]; [r.append((int(os.path.basename(d)),open(d+\"/cmdline\",\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:160])) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d)]; t=[(p,c) for p,c in r if \"gate_tick\" in c]; print(\"TICK_INSTANCES\",len(t)); [print(\"T\",p,c.encode(\"unicode_escape\").decode(\"ascii\")[:130]) for p,c in t]\n                                     ~~~^^^^^^^^^^^^^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'cmdline'\n",
-  "received_at": "2026-12-24T07:05:13Z",
+  "exit_code": "-99",
+  "output": "",
+  "output_b64": "",
+  "stderr": "'utf-8' codec can't decode byte 0x8a in position 510: invalid start byte",
+  "received_at": "2026-12-24T07:06:07Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
