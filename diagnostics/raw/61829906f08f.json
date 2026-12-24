@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:38:28Z",
+  "schema_version": "2",
+  "cmd_id": "61829906f08f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "61829906f08f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[U4K2_BEGIN]\n[U4_BEGIN]\n[VERIFY] 包内 VERSION=v22.1 cfg_hash=f2a80742f689d6a0ee097dddb6191cfb0e26561c6655a3ffc042b2522740e085\n[END]\n[UNIT]\n\n合计 196 项：PASS 196 / FAIL 0\n[SCREEN]\n[SCR] {'items': [{'send': False, 'target': 'lx04', 'kind': 'fallback', 'text': '垫场话', 'trace_id': 'tr-u4', 'wire': 'AGENT_PRESENT_SEND 未启用；MQTT/DeskBus 未接线', 'zero_overlay': '消费方须走壁纸层/自身 Activity，不新增 OVERLAY 窗口'}], 'n': 1, 'bad_lines': 0, 'sent': 0, 'send_enabled': False}\n[INTENT]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_u4/lx04/q.txt (verified)\n[trace:7537760decf8]\n[RECALL]\nwrite_text {\"path\": \"/data/data/com.termux/files/home/.agt_u4/lx04/q.txt\", \"text\": \"q.txt\"}\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_u4/lx04/q.txt (verified)\n[trace:a59fb2e99c13]\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"error\":\"AGENT_ZIP 未指向已落盘 zip\"}\n[DOCTOR]\nmem_items: 1\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[U4_END]\nEND\n[U4K2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:38:20Z",
+    "elapsed_ms": 24287,
+    "cmd_sha256": "9cd4be4d54884e6f",
+    "cmd_len": 1236,
+    "cmd_head": "echo [U4K2_BEGIN]; echo [U4_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
