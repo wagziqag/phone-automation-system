@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:35:49Z",
+  "schema_version": "2",
+  "cmd_id": "f268b7db0713",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f268b7db0713",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[Q1B_BEGIN]\n[Q1B_BEGIN]\n[Q_SUITE]\n[Q1] OK status=applied ready=True blocked_by=None\n[Q1_EVID] {\"outbox_rows\": 0, \"consumer\": \"lx04:18917/face\", \"gate\": true, \"verified_sent\": 1, \"zero_overlay\": true, \"lx04_process_added\": false, \"consumer_sim\": {\"valid\": 1, \"sent\": 0}}\n[Q_LEDGER] /data/data/com.termux/files/home/.agt_v27q/q_release_ledger.json blocked=[]\n[Q_SUITE] PASS=8 FAIL=0 []\n[ROLLBACK_DRILL]\n{\"enabled\": false, \"updated_at\": \"2026-12-24T04:35:41Z\", \"reason\": \"user_rollback\", \"scope\": \"LX04 18917 /face 上屏消费方；零遮挡、不新增常驻\", \"rollback\": \"python3 scripts/present_gate.py off\"}\n{\"enabled\": false, \"gate\": false, \"env\": \"1\", \"sent\": 0, \"reason\": \"放行未完成（gate/env 双判）\", \"applied\": false}\n{\"enabled\": true, \"updated_at\": \"2026-12-24T04:35:41Z\", \"reason\": \"user_release_Q1\", \"scope\": \"LX04 18917 /face 上屏消费方；零遮挡、不新增常驻\", \"rollback\": \"python3 scripts/present_gate.py off\"}\n[FINAL_GATE]\n{\"enabled\": true, \"updated_at\": \"2026-12-24T04:35:41Z\", \"reason\": \"user_release_Q1\", \"scope\": \"LX04 18917 /face 上屏消费方；零遮挡、不新增常驻\", \"rollback\": \"python3 scripts/present_gate.py off\", \"env\": \"1\", \"effective\": true}\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v27.5\", \"declared\": 121, \"verified\": 121, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[Q1B_END]\nEND\n[Q1B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:35:42Z",
+    "elapsed_ms": 7135,
+    "cmd_sha256": "779c704c0f946312",
+    "cmd_len": 800,
+    "cmd_head": "echo [Q1B_BEGIN]; echo [Q1B_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
