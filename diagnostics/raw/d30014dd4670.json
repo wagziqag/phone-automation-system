@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:55:52Z",
+  "schema_version": "2",
+  "cmd_id": "d30014dd4670",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d30014dd4670",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_V23_T1_BEGIN\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n78\tBOOL\t1\tDMIC Data Gen Switch                     Off\n79\tBOOL\t1\tAMIC Data Gen Switch                     Off\nHB\n{\"ts\":1798098843,\"rms\":3,\"peak\":17,\"quiet\":1407,\"thr\":200,\"floor\":60,\"ring\":\"3,4,4,4,4,14,26,18\",\"state\":\"gated\",\"paused\":false}\nSEQ\n601966\n\nFILES\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 15:54 seg_601962.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 15:54 seg_601963.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 15:54 seg_601964.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 15:54 seg_601965.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 15:54 seg_601966.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-24 15:54 seq\nPY\n 2835 python3 /data/data/com.termux/files/home/sayd.py\n 2866 python3 /data/data/com.termux/files/home/wake_daemon.py\n 2911 python3 /data/data/com.termux/files/home/lxwatch.py\n 2917 python3 /data/data/com.termux/files/home/lx04_guard.py\n 2929 python3 /data/data/com.termux/files/home/lx04/agent_server.py\n 2932 python3 /data/data/com.termux/files/home/kwsd2.py --pcm-dir /sdcard/Android/data/com.lx04.capsule/files/pcm --kw /data/data/com.termux/files/home/asr/kw/kw1.txt --on-wake /data/data/com.termux/files/home/on_wake.sh --log /sdcard/LX04/kwsd.log --seg 2 --score 3.0 --threshold 0.1 --threads 2 --inject-port 18990\n 2947 python3 /data/data/com.termux/files/home/lxwatch2.py\n 3002 python3 /data/data/com.termux/files/home/lxwatch.py\n 3008 python3 /data/data/com.termux/files/home/wake_asr.py\n 3423 python3 /data/data/com.termux/files/home/lxwatch.py\n 4604 python3 /data/local/tmp/hotload.py\n12549 python3 /data/data/com.termux/files/home/wake_asr.py\nYB_V23_T1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:55:45Z",
+    "elapsed_ms": 705,
+    "cmd_sha256": "64c66fbf9f8052a4",
+    "cmd_len": 458,
+    "cmd_head": "timeout 25 adb -s 192.168.43.103:5555 shell \"echo YB_V23_T1_"
+  }
+}
