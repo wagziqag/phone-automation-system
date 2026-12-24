@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:23:15Z",
+  "schema_version": "2",
+  "cmd_id": "17c662fd5788",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "17c662fd5788",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_WRAP1_BEGIN\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=S+\"/auto_research_evidence.jsonl\"; L=[json.loads(x) for x in open(p,encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"EV_N\",len(L),\"age_s\",int(time.time()-os.path.getmtime(p))); [print(\"E\",json.dumps(x,ensure_ascii=True)[:240]) for x in L[-2:]]; d=json.load(open(S+\"/research_state.json\")); print(\"RS_iter\",d.get(\"iteration\"),\"verdict\",d.get(\"lastVerdict\"),\"cand\",str(d.get(\"lastCandidate\"))[:40]); b=json.load(open(S+\"/a3_chain_history.jsonl\").readlines()[-1]) if os.path.exists(S+\"/a3_chain_history.jsonl\") else {}; its=b.get(\"items\",[]); print(\"GATE_items\",len(its))\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/json/__init__.py\", line 298, in load\n    return loads(fp.read(),\n                 ^^^^^^^\nAttributeError: 'str' object has no attribute 'read'\nEV_N 200 age_s 173\nE {\"t\": 1798096758534, \"candidate\": \"feature:AntFarm:answerQuestion\", \"verdict\": \"inconclusive\", \"review\": \"supported\", \"gain\": 0.0, \"base\": 0, \"treat\": 0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"rollout_id\"\nW2_GATE\ngate_count 451 age_s 195\nsummary {\"promotable\": 18, \"hold\": 432, \"blocked\": 0, \"reject\": 1, \"covered\": 46, \"effective\": 70}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:23:12Z",
+    "elapsed_ms": 312,
+    "cmd_sha256": "eec9f497dfb176c7",
+    "cmd_len": 1125,
+    "cmd_head": "echo SES_WRAP1_BEGIN; timeout 20 python3 -c 'import json,os,"
+  }
+}
