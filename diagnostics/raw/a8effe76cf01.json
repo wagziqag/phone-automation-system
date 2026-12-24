@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:02:05Z",
+  "schema_version": "2",
+  "cmd_id": "a8effe76cf01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a8effe76cf01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PU25_BEGIN]\n[P_BEGIN]\n[ZIP] 184133\n[VERIFY] 包内 VERSION=v25.9 cfg_hash=3d5e7fa3e80ceb603824e6c4e7371ca6c781b5e6507aba45b84236a815b8f835\n[END]\n[Y91_PROBE]\n{\"longrun_loops\": 0, \"hits\": [], \"auto_exited\": true, \"note\": \"临时采样进程，1.5min 结束应自动退出；不进自启表\", \"applied\": false}\n[UNIT]\n\n合计 252 项：PASS 251 / FAIL 1\n[CROSS_DIM]\n[X10_readonly_final] OK 只读终态，不启动新采样\n[CROSS_DIM] PASS=10 FAIL=0 []\n[CROSS_DIM_END]\n[FACTS]\n{\"facts_version\": \"v25.9\", \"issues\": [], \"ok\": true, \"applied\": false}\n[MANIFEST]\n{\"version\": \"v25.9\", \"declared\": 110, \"verified\": 110, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[P_END]\nEND\n[PU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:01:59Z",
+    "elapsed_ms": 8419,
+    "cmd_sha256": "1057fc160272b072",
+    "cmd_len": 1259,
+    "cmd_head": "echo [PU25_BEGIN]; echo [P_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
