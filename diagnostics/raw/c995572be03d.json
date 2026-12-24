@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:24:27Z",
+  "schema_version": "2",
+  "cmd_id": "c995572be03d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c995572be03d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[B1A]\n6:html,body{margin:0;padding:0;background:#000;overflow:hidden;width:100%;height:100%}\n35:<canvas id=\"c\"></canvas>\n51:<script src=\"./l2d.min.js\"></script>\n55:  var canvas=document.getElementById('c');\n96:  app=new PIXI.Application({view:canvas,width:window.innerWidth,height:window.innerHeight,\n485:      canvas.style.touchAction='none';\n487:        var r=canvas.getBoundingClientRect();\n492:      canvas.addEventListener('pointerdown',function(e){\n498:      canvas.addEventListener('pointermove',function(e){\n508:      canvas.addEventListener('pointerup',function(e){\n521:            var _r=canvas.getBoundingClientRect();\n530:      canvas.addEventListener('pointercancel',function(e){ _down=false; _pinch0=0; try{ delete _pins[e.pointerId]; delete _pos[e.pointerId]; }catch(x){} },{passive:true});\n531:      canvas.addEventListener('pointerleave',function(){ if(!_down){ gx=0; gy=0; } },{passive:true});\n644:    fallback:function(png,reason){ destroyModel(); if(png){ fbImg.src=png; fbImg.style.display='block'; } log('FALLBACK',String(png),String(reason||'')); return 'fallback'; },\n894:  log('API_READY','load|setTier|size|zoom|touch|sens|fps|poke|mouth|speakStart|speakEnd|emotion|motion|blink|fallback|stats');\n994:        try{ avatar.fallback('', 'load_fail'); }catch(x){}\n[END]\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:24:20Z",
+    "elapsed_ms": 48,
+    "cmd_sha256": "2740be7021e25de1",
+    "cmd_len": 199,
+    "cmd_head": "echo [B1A]; timeout 10 grep -nE 'drawAvatar|drawHaru|#000|bl"
+  }
+}
