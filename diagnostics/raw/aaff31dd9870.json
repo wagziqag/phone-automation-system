@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:33:45Z",
+  "schema_version": "2",
+  "cmd_id": "aaff31dd9870",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aaff31dd9870",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BUILD2CHK_BEGIN\nC1_TAIL\nme/util/maps/IdMaps.kt:89:28 Unnecessary safe call on a non-null receiver of type 'File'.\\n\\n> Task :app:compileDebugJavaWithJavac\\n> Task :app:processDebugJavaRes UP-TO-DATE\\n> Task :app:mergeDebugJavaResource UP-TO-DATE\\n> Task :app:transformDebugClassesWithAsm\\n> Task :app:dexBuilderDebug\\n> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE\\n> Task :app:mergeProjectDexDebug\\n> Task :app:packageDebug\\n> Task :app:assembleDebug\\n> Task :app:createDebugApkListingFileRedirect UP-TO-DATE\\n\\nBUILD SUCCESSFUL in 2m 6s\\n40 actionable tasks: 6 executed, 1 from cache, 33 up-to-date\\nConfiguration cache\nC2_APK\nAPK_N 5\nA Sesame-TK-universal-0.9.9-debug.apk 41281458 86\nA Sesame-TK-x86-0.9.9-debug.apk 36078882 86\nA Sesame-TK-armeabi-v7a-0.9.9-debug.apk 36002570 86\nA Sesame-TK-x86_64-0.9.9-debug.apk 36177175 86\nA Sesame-TK-arm64-v8a-0.9.9-debug.apk 36198216 86\nC3_DEXSTR\n  File \"<string>\", line 1, in <module>\n    import glob,zipfile; L=glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/**/*.apk\",recursive=True); p=[x for x in L if \"universal\" in x or \"arm64\" in x]; print(\"CHECK\",[os.path.basename(x) for x in p[:2]]); z=zipfile.ZipFile(p[0]); ds=[n for n in z.namelist() if n.endswith(\".dex\")]; print(\"DEX_N\",len(ds)); blob=b\"\".join(z.read(n) for n in ds); print(\"BFIX_MARK\",b\"BFIX\" in blob,\"BUDGETCLS\",b\"ExplorationBudget\" in blob)\n                                                                                                                                                                                                       ^^\nNameError: name 'os' is not defined. Did you forget to import 'os'?\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:33:41Z",
+    "elapsed_ms": 287,
+    "cmd_sha256": "fa2f6902837eb3ac",
+    "cmd_len": 1036,
+    "cmd_head": "echo SES_BUILD2CHK_BEGIN; echo C1_TAIL; timeout 8 tail -c 60"
+  }
+}
