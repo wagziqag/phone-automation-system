@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:28:28Z",
+  "schema_version": "2",
+  "cmd_id": "17956bbf278c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "17956bbf278c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DU25_BEGIN]\n[D_BEGIN]\n[ZIP] 175912\n[VERIFY] 包内 VERSION=v25.2 cfg_hash=ea4d6e05917b9852feb3d49e0c68d1f7599fbe45fef8d6782e4fa25afdf081bf\n[END]\n[UNIT]\n\n合计 246 项：PASS 246 / FAIL 0\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[Y78]\n{\"scanned\": 107, \"hits\": [{\"file\": \"termux-agent/docs/ROLLBACK.md\", \"why\": \"许可证 GPL\"}], \"reject\": true, \"verdict\": \"license_reject → 绝不写入生效区\", \"applied\": false}\n[Y79]\n{\"pattern\": \"lx04\", \"matched\": 1, \"apply\": true, \"governor\": \"A2\", \"allowed\": true, \"backup\": \"/data/data/com.termux/files/home/.agt_v25d/mem_before_forget.json\", \"marks\": \"/data/data/com.termux/files/home/.agt_v25d/forget_marks.jsonl\", \"remaining\": 0, \"meta_queue_untouched\": true, \"verdict\": \"已摘除+反例标记（防再学回）\", \"applied\": true}\n[Y80]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_v25d/lx04/d.txt (verified)\n[trace:0c47a6ce1867]\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[D_END]\nEND\n[DU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:28:23Z",
+    "elapsed_ms": 11584,
+    "cmd_sha256": "a8071ddba84002b4",
+    "cmd_len": 1335,
+    "cmd_head": "echo [DU25_BEGIN]; echo [D_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
