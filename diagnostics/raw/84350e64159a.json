@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:16:00Z",
+  "schema_version": "2",
+  "cmd_id": "84350e64159a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "84350e64159a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_PKG2_BEGIN\nQ1_DUMP\nDUMP OF SERVICE package:\\nPermission Denial: can't dump PackageManager from from pid=9799, uid=10264 due to missing android.permission.DUMP permission\\n\\nDUMP OF SERVICE activity:\\nPermission Denial: can't dump ActivityManager from from pid=9799, uid=10264 due to missing android.permission.DUMP permission\\n\\nDUMP OF SERVICE meminfo:\\nPermission Denial: can't dump meminfo from from pid=9799, uid=10264 due to missing android.permission.DUMP permission\\n\\nDUMP OF SERVICE procstats:\\nPermission Deni\nQ2_RESOLVE\npriority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false\ncom.eg.android.AlipayGphone/.AlipayLogin\nQ3_DISABLED\nQ4_SYSDUMP\n\nQ5_9527OWNER\nOWNERS 1\nO 8175 python3 -u explore_server.py\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:15:57Z",
+    "elapsed_ms": 307,
+    "cmd_sha256": "bb730090a9e0c449",
+    "cmd_len": 1150,
+    "cmd_head": "echo SES_PKG2_BEGIN; echo Q1_DUMP; timeout 12 cmd package du"
+  }
+}
