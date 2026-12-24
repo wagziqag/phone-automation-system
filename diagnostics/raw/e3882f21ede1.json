@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:42:13Z",
+  "schema_version": "2",
+  "cmd_id": "e3882f21ede1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e3882f21ede1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[IU25_BEGIN]\n[I_BEGIN]\n[MANIFEST]\n{\"version\": \"v25.6\", \"declared\": 107, \"verified\": 107, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[FACTS]\n{\"facts_version\": \"v25.0\", \"issues\": [], \"ok\": true, \"applied\": false}\n[COVERAGE]\n{\"landing_items\": 22, \"unit_cases\": 246, \"no_test\": [], \"orphan_cases\": [], \"namespace_collision\": true, \"historical_refs\": 13, \"note\": \"Y76: M/N 前缀跨迭代复用，见 GLOSSARY/ID_NAMESPACE；需分代前缀\", \"ok\": true, \"applied\": false}\n[I_END]\nEND\n[IU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:42:04Z",
+    "elapsed_ms": 252,
+    "cmd_sha256": "a8b48ae057c3138f",
+    "cmd_len": 402,
+    "cmd_head": "echo [IU25_BEGIN]; echo [I_BEGIN]; export AGENT_HOME=$HOME/."
+  }
+}
