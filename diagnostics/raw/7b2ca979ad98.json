@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:13:43Z",
+  "schema_version": "2",
+  "cmd_id": "7b2ca979ad98",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7b2ca979ad98",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_CONT2_BEGIN\nK1_TICK\nTICK_INSTANCES 4\nT 5075 /data/data/com.termux/files/usr/bin/sh -c echo SES_CONT2_BEGIN; echo K1_TICK; timeout 12 python3 -c \nT 5076 timeout 12 python3 -c import glob,os; t=[d for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exi\nT 5079 python3 -c import glob,os; t=[d for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and \nT 28469 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\nK2_ACT\n\nK3_AMUSER\nStarting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.eg.android.AlipayGphone }\nError: Activity not started, unable to resolve Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.eg.android.AlipayGphone }\nK4_CMDACT\nStarting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.eg.android.AlipayGphone }\n\nException occurred while executing 'start-activity':\njava.lang.SecurityException: Permission Denial: package=com.android.shell does not belong to uid=10264\n\tat com.android.server.wm.ActivityTaskManagerService.assertPackageMatchesCallingUid(ActivityTaskManagerService.java:2818)\nK5_PID\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:13:36Z",
+    "elapsed_ms": 4642,
+    "cmd_sha256": "345dfe61f9d789a4",
+    "cmd_len": 960,
+    "cmd_head": "echo SES_CONT2_BEGIN; echo K1_TICK; timeout 12 python3 -c 'i"
+  }
+}
