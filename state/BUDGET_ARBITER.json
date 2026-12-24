@@ -1,0 +1,33 @@
+{
+  "schema_ver": 1,
+  "artifact": "BUDGET_ARBITER",
+  "updated_at": "2026-12-24 13:0x CST",
+  "state": "landed_repo_only (NOT wired into device runtime)",
+  "note": "统一令牌桶总闸。参数一律 null / 待 B1 真人三距离基线定标，绝不凭感觉填。观测基线只标时刻不写死常量。",
+  "dimensions": ["render_fps", "screencap_hz", "tts_concurrency", "task_concurrency", "wake_sensitivity", "proactive_chance"],
+  "inputs": ["MemAvailable", "HighFree", "temperature", "battery", "zram_writes_rate", "paused"],
+  "current_observed": {
+    "at": "2026-12-24T05:01:09Z (receipt ebc2c6b78a2b) + 01:2x 内存三批",
+    "MemAvailable_kB": 305296,
+    "HighFree_kB": 10308,
+    "zram_compression_ratio": "97.9% (01:2x, num_writes 2495259)",
+    "swappiness": 100,
+    "lmk_minfree": "0,0,0,0,0,0",
+    "capsule_PSS_kB": "130643K peak; 151812K->136934K (-14.5MB/166s) reclaimable fluctuation",
+    "note": "以上为瞬时观测，不是配置值"
+  },
+  "policy": {
+    "token_bucket": "single shared bucket; dimensions compete, no per-chain private budget",
+    "degrade_order": ["先降帧", "再降画质", "再降截屏频率", "最后降 TTS/任务并发"],
+    "hysteresis": "required on both down-shift and recovery to avoid oscillation",
+    "arbiter_conflict": "speaking 与 listening 互斥 (播放期 paused=true 硬半双工); pri<50 联动事件在 speaking/thinking 降级为气泡不抢话轮",
+    "p0_guard": "P0 语音链优先取令牌; 任何优化不得挤占",
+    "governor_exit": "免打扰/夜间/温度/MemAvailable 降档 => E4 系统强退, reason=governor, 不播告别语"
+  },
+  "parameters_to_calibrate": {
+    "BASE_ms": null, "DECAY_per_turn": null, "MIN_ms": null, "MAX_ms": null,
+    "TOTAL_MAX_MS": null, "FP_BUDGET_per_hour": null,
+    "condition": "B1 真人三距离基线 (30/60/120cm x 5句) 出来前不动增益/阈值/模型/LX_VAD_TAIL"
+  },
+  "rollback": "纯文本配置，删除或还原上一版 sha 即可；未接线故无运行时影响"
+}
