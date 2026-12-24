@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:50:08Z",
+  "schema_version": "2",
+  "cmd_id": "a64e9e6cffc6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a64e9e6cffc6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_A3_BEGIN\nT1_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p113_patch_routes.py:21:            return 200, dict({\"ok\": True}, **G.canary_tick(force=bool(b.get(\"force\")), budget=bd))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_p112.py:131:            return 200, dict({\"ok\": True}, **G.canary_tick(force=bool(b.get(\"force\")), budget=bd))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:405:def canary_tick(force=False, budget=TICK_BUDGET, interval=TICK_INTERVAL_S):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p113_patch_tick.py:15:    steps.append(_step(\"gate3_canary\", lambda: __import__(\"gate3\").canary_tick()))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_p112_run.py:59:    steps.append(_step(\"gate3_canary\", lambda: __import__(\"gate3\").canary_tick()))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_d7.py:5:r = gate3.canary_tick(force=True, budget=3)\nT2_CANARY_FN\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:24:DRYRUN_PATHS = (\"/api/dryrun/execute\", \"/api/rpc/dryrun/execute\", \"/api/rpc/dryrun\")\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:198:def canary(item, confirmed=False):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:213:    for p in DRYRUN_PATHS:\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:223:                return {\"stage\": \"canary\", \"level\": \"SKIP_HOST_OFFLINE\", \"pass\": False,\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:252:                         \"SKIP_NOT_WHITELISTED\", \"SKIP_HOST_OFFLINE\", \"NO_DRYRUN_CHANNEL\"):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:405:def canary_tick(force=False, budget=TICK_BUDGET, interval=TICK_INTERVAL_S):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:468:            \"canary_endpoint\": DRYRUN_PATHS[0],\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:1812:def _loop(interval=900):\nT3_PROC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:49:59Z",
+    "elapsed_ms": 87,
+    "cmd_sha256": "6c2044da48dc3e8b",
+    "cmd_len": 476,
+    "cmd_head": "echo SES_A3_BEGIN; D=/data/data/com.termux/files/home/Sesame"
+  }
+}
