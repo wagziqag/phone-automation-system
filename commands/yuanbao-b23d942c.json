@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PERS_BEGIN; timeout 6 grep -n 'def _post' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 12 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); h=json.load(open(S+\"/dryrun_history.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"CS hit\",c.get(\"hit_n\"),\"pass\",c.get(\"passed_n\"),\"lvl\",[x.get(\"level\") for x in c.get(\"last_results\",[])]); print(\"DH last3\",[(x.get(\"ok\"),x.get(\"src\")) for x in h[-3:]]); print(\"RS iter\",d.get(\"iteration\"),\"age\",int(time.time()-os.path.getmtime(S+\"/research_state.json\")))'; echo END",
+  "cmd": "echo SES_PERS_BEGIN; timeout 6 grep -n 'def _post' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 12 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); h=json.load(open(S+\"/dryrun_history.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"CS hit\",c.get(\"hit_n\"),\"pass\",c.get(\"passed_n\"),\"lvl\",[x.get(\"level\") for x in c.get(\"last_results\",[])]); print(\"DH last3\",[(x.get(\"ok\"),x.get(\"src\")) for x in h[-3:]]); print(\"RS iter\",d.get(\"iteration\"),\"age\",int(time.time()-os.path.getmtime(S+\"/research_state.json\")))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:07:19Z",
+  "request_id": "b23d942c-7a52-4da0-9807-9579a86f9383"
+}
