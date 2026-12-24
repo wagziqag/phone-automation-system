@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUILD4_BEGIN; sleep 55; echo LOG_TAIL; timeout 8 tail -c 600 $HOME/sesame_build_falsestate.log; echo; echo FLAGS; timeout 8 grep -cE 'BUILD SUCCESSFUL|BUILD FAILED|error:' $HOME/sesame_build_falsestate.log; echo PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'GradleDaemon|gradlew' | grep -v grep | head -5; echo APK; timeout 8 stat -c '%y %s %n' $HOME/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk; echo END",
+  "cmd": "echo SES_BUILD4_BEGIN; sleep 55; echo LOG_TAIL; timeout 8 tail -c 600 $HOME/sesame_build_falsestate.log; echo; echo FLAGS; timeout 8 grep -cE 'BUILD SUCCESSFUL|BUILD FAILED|error:' $HOME/sesame_build_falsestate.log; echo PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'GradleDaemon|gradlew' | grep -v grep | head -5; echo APK; timeout 8 stat -c '%y %s %n' $HOME/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:26:47Z",
+  "request_id": "a0f07baf-ade0-4b9c-993a-57df1955026b"
+}
