@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_STAT2_BEGIN; timeout 20 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; L=[json.loads(x) for x in open(S+\"/a3_chain_history.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()]; its=L[-1].get(\"items\",[]); print(\"FINAL\",dict(collections.Counter(str(i.get(\"final\")) for i in its))); print(\"PHASE\",dict(collections.Counter(str(i.get(\"canary_phase\")) for i in its))); print(\"GRAY\",sum(1 for i in its if i.get(\"gray_eligible\"))); hr=collections.Counter(str(i.get(\"hold_reason\",\"\")).split(\":\")[0][:40] for i in its if i.get(\"hold_reason\")); print(\"HOLD_TOP\",json.dumps(dict(hr.most_common(6)),ensure_ascii=True)); print(\"AGE_MAX_H\",round(max(int(i.get(\"ledger_age_s\",0) or 0) for i in its)/3600,1))'; echo END",
+  "cmd": "echo SES_STAT2_BEGIN; timeout 20 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; L=[json.loads(x) for x in open(S+\"/a3_chain_history.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()]; its=L[-1].get(\"items\",[]); print(\"FINAL\",dict(collections.Counter(str(i.get(\"final\")) for i in its))); print(\"PHASE\",dict(collections.Counter(str(i.get(\"canary_phase\")) for i in its))); print(\"GRAY\",sum(1 for i in its if i.get(\"gray_eligible\"))); hr=collections.Counter(str(i.get(\"hold_reason\",\"\")).split(\":\")[0][:40] for i in its if i.get(\"hold_reason\")); print(\"HOLD_TOP\",json.dumps(dict(hr.most_common(6)),ensure_ascii=True)); print(\"AGE_MAX_H\",round(max(int(i.get(\"ledger_age_s\",0) or 0) for i in its)/3600,1))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:54:48Z",
+  "request_id": "2027a295-f1d0-4eca-959e-29849a15411f"
+}
