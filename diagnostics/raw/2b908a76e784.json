@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:07:52Z",
+  "schema_version": "2",
+  "cmd_id": "2b908a76e784",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2b908a76e784",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_PERS_BEGIN\n192:def _post(path, body, timeout=6):\nCS hit 17 pass 3 lvl ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nDH last3 [(True, 'bridge_8080'), (True, 'bridge_8080'), (True, 'bridge_8080')]\nRS iter 1756 age 2\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:07:49Z",
+    "elapsed_ms": 115,
+    "cmd_sha256": "8fa3c29b4db0f65d",
+    "cmd_len": 677,
+    "cmd_head": "echo SES_PERS_BEGIN; timeout 6 grep -n 'def _post' /data/dat"
+  }
+}
