@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:50:53Z",
+  "schema_version": "2",
+  "cmd_id": "f224f05f1389",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f224f05f1389",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[R1]ROUTE\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n78\tBOOL\t1\tDMIC Data Gen Switch                     Off\n79\tBOOL\t1\tAMIC Data Gen Switch                     Off\n[R1]HB\n{\"ts\":1798085264,\"rms\":3,\"peak\":14,\"quiet\":985,\"thr\":200,\"floor\":60,\"ring\":\"3,3,4,4,4,4,3,3\",\"state\":\"gated\",\"paused\":false}\n[R2]PROC\n 3157 python3 /data/data/com.termux/files/home/lx04/agent_server.py\n 3205 python3 /data/data/com.termux/files/home/wake_asr.py\n 9655 python3 /data/data/com.termux/files/home/lxwatch.py\n15303 python3 haru_ctl.py\n28373 python3 /data/data/com.termux/files/home/sayd.py\n32472 python3 /data/data/com.termux/files/home/wake_daemon.py\n32701 [python3]\n[R2]DEV\n{\"ok\":true,\"seq\":5,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798087831107}\n[R3]PORTS\n18918 200\n18915 404\n18914 200\n18901 200\n[R4]MEM\nMemAvailable:     305296 kB\nHighFree:          10308 kB\nV9TEST2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:50:45Z",
+    "elapsed_ms": 786,
+    "cmd_sha256": "d34e8f7db6919ace",
+    "cmd_len": 713,
+    "cmd_head": "A='adb -s 192.168.43.103:5555 shell'; echo [R1]ROUTE; timeou"
+  }
+}
