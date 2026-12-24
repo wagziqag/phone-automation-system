@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:01:39Z",
+  "schema_version": "2",
+  "cmd_id": "d73bb1ca9bb5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d73bb1ca9bb5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_LAUNCH1_BEGIN\nL1_RESOLVE\n\nException occurred while executing 'resolve-activity':\njava.lang.SecurityException: Permission Denial: null asks to run as user -2 but is calling from uid u0a264; this requires android.permission.INTERACT_ACROSS_USERS_FULL or android.permission.INTERACT_ACROSS_USERS\n\tat com.android.server.am.UserController.handleIncomingUser(UserController.java:1983)\n\tat com.android.server.am.ActivityManagerService.handleIncomingUser(ActivityManagerService.java:15650)\nL2_POSTERR\nb'{\"ok\": false, \"error\": \"method not in whitelist\", \"whitelist\": [\"acceptgift\", \"achievebesharep2p\", \"actioncode\", \"advertisement\", \"alipay.antdodo.rpc.h5.collect'\nL3_PATHS\n  File \"/data/data/com.termux/files/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 404: Not Found\nP / 200\nL4_ALIPROC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:01:35Z",
+    "elapsed_ms": 663,
+    "cmd_sha256": "3c03f07768fc62cb",
+    "cmd_len": 861,
+    "cmd_head": "echo SES_LAUNCH1_BEGIN; echo L1_RESOLVE; timeout 8 cmd packa"
+  }
+}
