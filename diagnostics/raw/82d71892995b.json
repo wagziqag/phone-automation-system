@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:54:39Z",
+  "schema_version": "2",
+  "cmd_id": "82d71892995b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "82d71892995b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_A_DRY1_BEGIN\nD1_POST\n23:BASE = \"http://127.0.0.1:9527\"\n158:        return {\"stage\": \"shadow\", \"level\": \"NO_BASELINE\", \"pass\": False,\n192:def _post(path, body, timeout=25):\n193:    req = urllib.request.Request(BASE + path, data=json.dumps(body).encode(),\n223:                return {\"stage\": \"canary\", \"level\": \"SKIP_HOST_OFFLINE\", \"pass\": False,\n247:    elif l2[\"level\"] == \"NO_BASELINE\":\n248:        v = \"HOLD_NEED_BASELINE\"\n252:                         \"SKIP_NOT_WHITELISTED\", \"SKIP_HOST_OFFLINE\", \"NO_DRYRUN_CHANNEL\"):\nD2_PORT\n000\n  echo \"$(date '+%Y-%m-%d %H:%M:%S') gate tick code=$code\" >> \"$LOG\"\n  # MARVIS_P109_RECALLBENCH 召回自评：走独立脚本，避免内联引号问题\n  python3 \"$SD/_rb_run.py\" >> \"$LOG\" 2>&1\n  # MARVIS_P111_SENTINEL 版本哨兵\n  python3 \"$SD/_us_run.py\" >> \"$LOG\" 2>&1\n  # MARVIS_P112 感知自愈/漂移/评分/胶囊\n  python3 \"$SD/_p112_run.py\" >> \"$LOG\" 2>&1\n  sleep \"$INTERVAL\"\ndone\n\nD3_PROC\nD4_LOG\ns {\"ok\": true, \"skipped\": \"throttled\", \"next_in_s\": 261, \"last_tick\": 1798095180709, \"passed\": 0, \"hits\": 9}\n[OK] gate3_gray_guard 12ms {\"ok\": true, \"active\": false, \"basedir\": \"state/gray_baseline\"}\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:54:34Z",
+    "elapsed_ms": 248,
+    "cmd_sha256": "1b5ce7409032554e",
+    "cmd_len": 685,
+    "cmd_head": "echo SES_A_DRY1_BEGIN; D=/data/data/com.termux/files/home/Se"
+  }
+}
