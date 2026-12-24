@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A='adb -s 192.168.43.103:5555 shell'; echo [P1]HBMT; timeout 12 $A \"stat -c '%y %s' /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; ls -lt /sdcard/Android/data/com.lx04.capsule/files/pcm/ | head -5; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq 2>/dev/null\" </dev/null; echo [P1]LOGS; timeout 12 $A \"for f in wawake.log wake.log watch.log; do printf '%s ' $f; ls -l /sdcard/LX04/$f 2>/dev/null | awk '{print \\$5}'; tail -2 /sdcard/LX04/$f 2>/dev/null | tr -cd '\\11\\12\\40-\\176'; done\" </dev/null; echo [P1]HARUCTL; timeout 12 $A \"head -40 /data/data/com.termux/files/home/haru_ctl.py 2>/dev/null | tr -cd '\\11\\12\\40-\\176'\" </dev/null; echo [P1]PPID; timeout 10 $A \"cat /proc/15301/cmdline 2>/dev/null | tr '\\0' ' '; echo; grep -E '^(Name|PPid)' /proc/15301/status 2>/dev/null\" </dev/null; echo V12P1_END; exit 0",
+  "cmd": "A='adb -s 192.168.43.103:5555 shell'; echo [P1]HBMT; timeout 12 $A \"stat -c '%y %s' /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json; ls -lt /sdcard/Android/data/com.lx04.capsule/files/pcm/ | head -5; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq 2>/dev/null\" </dev/null; echo [P1]LOGS; timeout 12 $A \"for f in wawake.log wake.log watch.log; do printf '%s ' $f; ls -l /sdcard/LX04/$f 2>/dev/null | awk '{print \\$5}'; tail -2 /sdcard/LX04/$f 2>/dev/null | tr -cd '\\11\\12\\40-\\176'; done\" </dev/null; echo [P1]HARUCTL; timeout 12 $A \"head -40 /data/data/com.termux/files/home/haru_ctl.py 2>/dev/null | tr -cd '\\11\\12\\40-\\176'\" </dev/null; echo [P1]PPID; timeout 10 $A \"cat /proc/15301/cmdline 2>/dev/null | tr '\\0' ' '; echo; grep -E '^(Name|PPid)' /proc/15301/status 2>/dev/null\" </dev/null; echo V12P1_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:09:32Z",
+  "request_id": "46567045-5901-411c-b027-239b632b08bb"
+}
