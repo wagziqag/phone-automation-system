@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "9f44ef682a1e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[QC25_BEGIN]\n[QC_BEGIN]\n[Q7_BACKUP]\nv27.1\n[Q7_FORCE]\n[VERIFY] 包内 VERSION=v27.1 cfg_hash=6cfb0cf557869c987c69ca20b0c39ad029082aed9de989bccbb70ec3818be912\n[END]\n[Q7_READBACK]\nv27.1\n[Q7_RESTORE]\n[Q7_ROLLBACK_READBACK]\nv27.1\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v27.1\", \"declared\": 118, \"verified\": 118, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v27.1\", \"issues\": [], \"ok\": true, \"applied\": false}\n[QC_END]\nEND\n[QC25_END]\nEND\n",
+  "output_b64": "W1FDMjVfQkVHSU5dCltRQ19CRUdJTl0KW1E3X0JBQ0tVUF0KdjI3LjEKW1E3X0ZPUkNFXQpbVkVSSUZZXSDljIXlhoUgVkVSU0lPTj12MjcuMSBjZmdfaGFzaD02Y2ZiMGNmNTU3ODY5Yzk4N2M2OWNhMjBiMGMzOWFkMDI5MDgyYWVkOWRlOTg5YmNjYmI3MGVjMzgxOGJlOTEyCltFTkRdCltRN19SRUFEQkFDS10KdjI3LjEKW1E3X1JFU1RPUkVdCltRN19ST0xMQkFDS19SRUFEQkFDS10KdjI3LjEKW0dBVEVTXQp7ImNyZWRlbnRpYWxfbGl0ZXJhbHMiOiBbXSwgInByb2JfZ2F0ZV9kZWZhdWx0X29mZiI6IHRydWUsICJwcm9iX2dhdGVfYnVpbGRfbG9jayI6IHRydWUsICJwcm9iX2dhdGVfcG9saWN5IjogIm5ldmVyX2VuYWJsZSAoWTY0IOWPjOWQpuWGsykiLCAic2hhZG93NGJfZm9yY2VfZ3VhcmQiOiB0cnVlLCAic2hhZG93NGJfcG9saWN5IjogIm5vLWdvIHVudGlsIDRCIGdndWYgKyDkurrlrqEiLCAicHJvdG9jb2xfZGVmYXVsdCI6ICJqc29uIiwgImxhYmVsX21pbl9wcm9iIjogMC41NSwgImJpbmRfaGludCI6ICIxMjcuMC4wLjEgb25seSAoZG9jcy9QT1JUUy5tZCkiLCAidW50b3VjaGVkIjogWyI0LnB5IiwgIkdpdGVlIOmYn+WIlyIsICLnvZHlhbPnrZbnlaUiLCAic3RhcnQtZ2F0ZXdheXMuc2giLCAic2Vuc2l0aXZlX3BvbGljeSJdLCAib2siOiB0cnVlfQp7InZlcnNpb24iOiAidjI3LjEiLCAiZGVjbGFyZWQiOiAxMTgsICJ2ZXJpZmllZCI6IDExOCwgImJhZCI6IFtdLCAiYmFkX24iOiAwLCAicmVzdWx0IjogIk9LIn0KeyJmYWN0c192ZXJzaW9uIjogInYyNy4xIiwgImlzc3VlcyI6IFtdLCAib2siOiB0cnVlLCAiYXBwbGllZCI6IGZhbHNlfQpbUUNfRU5EXQpFTkQKW1FDMjVfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T03:51:06Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
