@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [TF0_BEGIN]; echo [TF0_BEGIN]; echo [MI9_PKGS]; timeout 20 pm list packages 2>/dev/null | grep -iE 'termux|float|widget|tasker|boot|api' ; echo [LX04_HTTP]; timeout 30 python3 -c '\nimport urllib.request\nB=\"http://192.168.43.103:18917\"\nfor p in (\"/dev\",\"/health\",\"/dump\",\"/avpos\",\"/evo\"):\n    try:\n        with urllib.request.urlopen(B+p,timeout=4) as r: t=r.read().decode(\"utf-8\",\"ignore\").strip()\n        print(\"[LX]\",p,r.status,t[:240].replace(chr(10),\" \"))\n    except Exception as e: print(\"[LX]\",p,type(e).__name__,str(e)[:80])\n' </dev/null; echo [MI9_BIN]; timeout 15 sh -c 'ls $PREFIX/bin 2>/dev/null | grep -iE \"termux|am$|wm$|input$\" ' </dev/null; echo [TF0_END]; echo END; echo [TF0_END]; echo END"
+}
