@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:55:31Z",
+  "schema_version": "2",
+  "cmd_id": "1f52aa37225e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1f52aa37225e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[KU25_BEGIN]\n[K_BEGIN]\n[ZIP] 182922\n[VERIFY] 包内 VERSION=v25.9 cfg_hash=47e6b7cd028ec611328a747fab2498bfb22af1d666263f226aeaaefb98a35f50\n[END]\n[UNIT]\n\n合计 251 项：PASS 251 / FAIL 0\n[CROSS_DIM]\n[X1_mqtt_broker] OK 1883 mosquitto 存活（只读 TCP）\n[LX04_PROBE] 200 [LX04_REACHABLE]\n[X2_lx04_probe] OK LX04 CtlServer /health -> 200（分级）\n[X3_wire_contract] OK 只构造消息体，send=False\n[X4_zero_overlay] OK 消费方零遮挡提示在契约内\n[X5_layered_guard] OK 命令形文案由出口闸拦截（validate 只管字段）\n[X6_ledger] OK 就绪度台账落 AGENT_HOME\n[X7_time_window] OK parts=0 rows=0\n[X8_split_join] OK 错峰两条命令机制就绪\n[X9_no_resident] OK 临时进程、采样结束自动退出\n[X10_readonly_final] OK 只读终态，不启动新采样\n[CROSS_DIM] PASS=10 FAIL=0 []\n[CROSS_DIM_END]\n[FINAL_SUITE]\n[R12_degrade] OK 传播矩阵只读校验\n[FINAL_SUITE] PASS=12 FAIL=0 []\n[FINAL_SUITE_END]\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[K_END]\nEND\n[KU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:55:25Z",
+    "elapsed_ms": 11005,
+    "cmd_sha256": "b8845497b70cdb09",
+    "cmd_len": 1130,
+    "cmd_head": "echo [KU25_BEGIN]; echo [K_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
