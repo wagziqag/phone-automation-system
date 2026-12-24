@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V24_D_BEGIN; echo SD; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /sdcard/Android/data/com.lx04.capsule/files/ | head -24'; echo WWW; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /data/data/com.lx04.capsule/files/www/ | head -14'; echo GATE; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /data/adb/modules/ 2>/dev/null | head -12'; echo BOOT; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /data/data/com.termux/files/home/.termux/boot/ 2>/dev/null | head -12'; echo YB_V24_D_END; exit 0",
+  "cmd": "echo YB_V24_D_BEGIN; echo SD; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /sdcard/Android/data/com.lx04.capsule/files/ | head -24'; echo WWW; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /data/data/com.lx04.capsule/files/www/ | head -14'; echo GATE; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /data/adb/modules/ 2>/dev/null | head -12'; echo BOOT; timeout 12 adb -s 192.168.43.103:5555 shell 'ls /data/data/com.termux/files/home/.termux/boot/ 2>/dev/null | head -12'; echo YB_V24_D_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:16:09Z",
+  "request_id": "188ba2d7-e8ce-4c97-a60f-76f0d10149bf"
+}
