@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "A='adb -s 192.168.43.103:5555 shell'; echo [T1]ROUTE; timeout 15 $A \"tinymix | grep -E 'AIF TX Mux|PGA Mux|Data Gen Switch'\" </dev/null; echo [T1]HB; timeout 15 $A \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" </dev/null; echo; echo [T2]PROC; timeout 15 $A \"ps -A -o PID,ARGS | grep python3 | grep -v grep\" </dev/null; echo [T2]DEV; timeout 10 curl -s -m 4 http://192.168.43.103:18917/dev </dev/null; echo; echo [T3]TTS; for p in 18918 18915 18914 18901; do printf '%s ' $p; timeout 8 curl -s -m 3 -o /dev/null -w '%{http_code}' http://127.0.0.1:$p/health </dev/null; echo; done; echo [T4]LOG; timeout 15 $A \"tail -3 /sdcard/LX04/wawake.log; tail -3 /sdcard/LX04/wake.log\" </dev/null; echo [T5]MEM; timeout 15 $A \"grep -E '^(MemFree|MemAvailable|HighFree):' /proc/meminfo; procrank | grep -E 'capsule|micolauncher' | head -3\" </dev/null; echo [T6]CKPT; timeout 10 curl -s -m 4 -o /dev/null -w 'ckpt_http=%{http_code}' https://api.github.com/repos/wagziqag/phone-automation-system/contents/state/CHECKPOINT.json </dev/null; echo; echo V9TEST_END; exit 0",
+  "cmd": "A='adb -s 192.168.43.103:5555 shell'; echo [T1]ROUTE; timeout 15 $A \"tinymix | grep -E 'AIF TX Mux|PGA Mux|Data Gen Switch'\" </dev/null; echo [T1]HB; timeout 15 $A \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" </dev/null; echo; echo [T2]PROC; timeout 15 $A \"ps -A -o PID,ARGS | grep python3 | grep -v grep\" </dev/null; echo [T2]DEV; timeout 10 curl -s -m 4 http://192.168.43.103:18917/dev </dev/null; echo; echo [T3]TTS; for p in 18918 18915 18914 18901; do printf '%s ' $p; timeout 8 curl -s -m 3 -o /dev/null -w '%{http_code}' http://127.0.0.1:$p/health </dev/null; echo; done; echo [T4]LOG; timeout 15 $A \"tail -3 /sdcard/LX04/wawake.log; tail -3 /sdcard/LX04/wake.log\" </dev/null; echo [T5]MEM; timeout 15 $A \"grep -E '^(MemFree|MemAvailable|HighFree):' /proc/meminfo; procrank | grep -E 'capsule|micolauncher' | head -3\" </dev/null; echo [T6]CKPT; timeout 10 curl -s -m 4 -o /dev/null -w 'ckpt_http=%{http_code}' https://api.github.com/repos/wagziqag/phone-automation-system/contents/state/CHECKPOINT.json </dev/null; echo; echo V9TEST_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T04:47:07Z",
+  "request_id": "d8821449-03ab-4079-8991-a9a30b09d032"
+}
