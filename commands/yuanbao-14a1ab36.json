@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_TICKCNT_BEGIN; timeout 12 python3 -c 'import os,glob; t=[]; [t.append((int(os.path.basename(os.path.dirname(d))),open(d,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:120])) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and b\"gate_tick\" in open(d,\"rb\").read()]; print(\"TICK_INSTANCES\",len(t)); [print(\"T\",p,c.encode(\"unicode_escape\").decode(\"ascii\")[:120]) for p,c in t]'; echo L1_LOG; timeout 8 tail -c 300 /sdcard/es_gate.log 2>/dev/null; echo; echo END",
+  "cmd": "echo SES_TICKCNT_BEGIN; timeout 12 python3 -c 'import os,glob; t=[]; [t.append((int(os.path.basename(os.path.dirname(d))),open(d,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:120])) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and b\"gate_tick\" in open(d,\"rb\").read()]; print(\"TICK_INSTANCES\",len(t)); [print(\"T\",p,c.encode(\"unicode_escape\").decode(\"ascii\")[:120]) for p,c in t]'; echo L1_LOG; timeout 8 tail -c 300 /sdcard/es_gate.log 2>/dev/null; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:05:36Z",
+  "request_id": "14a1ab36-6e77-4012-a1f9-73afbccf2b15"
+}
