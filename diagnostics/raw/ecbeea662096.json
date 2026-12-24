@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:53:22Z",
+  "schema_version": "2",
+  "cmd_id": "ecbeea662096",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ecbeea662096",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QE25_BEGIN]\n[QE_BEGIN]\n[STATE_DONE]\n[DONE] X1 next= X2 all_done= False\n[DONE] X2 next= X3 all_done= False\n[DONE] X3 next= X4 all_done= False\n[DONE] X4 next= X5 all_done= False\n[DONE] X5 next= X6 all_done= False\n[DONE] X6 next= X7 all_done= False\n[DONE] X7 next= X8 all_done= False\n[DONE] X8 next= None all_done= True\n[FINAL_SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 21, \"resume_from\": null, \"resume_title\": null, \"done_count\": 22, \"updated_at\": \"2026-12-24T03:53:15Z\"}\n[VERIFY]\n{\"steps\": 22, \"done\": 22, \"validated\": 10, \"missing\": [{\"step\": \"W6\", \"artifact\": \"v26.9_继续全部推进与分析报告.md\"}, {\"step\": \"X1\", \"artifact\": \"e4caf5e2edb4/7f6a508a4047\"}, {\"step\": \"X2\", \"artifact\": \"7f6a508a4047\"}, {\"step\": \"X3\", \"artifact\": \"q3_archive_manifest.json.b64\"}, {\"step\": \"X4\", \"artifact\": \"7f6a508a4047\"}, {\"step\": \"X5\", \"artifact\": \"7f6a508a4047\"}, {\"step\": \"X6\", \"artifact\": \"7f6a508a4047\"}, {\"step\": \"X7\", \"artifact\": \"9f44ef682a1e\"}, {\"step\": \"X8\", \"artifact\": \"efc5cfa57433\"}], \"note\": \"只读重验；缺失仅告警，不自动回退 step_index（AIP-112 validate 语义）\", \"applied\": false, \"resume_from\": null}\n[QE_END]\nEND\n[QE25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:53:16Z",
+    "elapsed_ms": 2026,
+    "cmd_sha256": "fbde180608eeafba",
+    "cmd_len": 1252,
+    "cmd_head": "echo [QE25_BEGIN]; echo [QE_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
