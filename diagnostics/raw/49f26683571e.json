@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:03:27Z",
+  "schema_version": "2",
+  "cmd_id": "49f26683571e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "49f26683571e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QU25_BEGIN]\n[Q_BEGIN]\n[FAIL] M13 审计事件可解析 -> JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n[FAIL] Z162 U15 多轮状态机：指代消解/澄清上限/打断恢复 -> AssertionError: ({'state': {'turn': 2, 'slots': {'who': 'haru'}, 'clarify_count': 0, 'deadline': 1798081521.1500669, 'lease_inherit': True, 'last_intent': 'STAGE_GREET'}, 'effective_intent': 'STAGE_GREET', 'abandon': False, 'applied': True}, {'state': {'turn': 3, 'slots': {'who': 'haru', 'mood': 'shy'}, 'clarify_count': 0, 'deadline': 1798081521.1598852, 'lease_in\n合计 252 项：PASS 250 / FAIL 2\n[Q_END]\nEND\n[QU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:03:21Z",
+    "elapsed_ms": 4945,
+    "cmd_sha256": "1e207d86ffb50590",
+    "cmd_len": 411,
+    "cmd_head": "echo [QU25_BEGIN]; echo [Q_BEGIN]; export AGENT_HOME=$HOME/."
+  }
+}
