@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:30:26Z",
+  "schema_version": "2",
+  "cmd_id": "a208c3d56d62",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a208c3d56d62",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[EU25_BEGIN]\n[E_BEGIN]\n[ZIP] 176164\n[VERIFY] 包内 VERSION=v25.3 cfg_hash=e7db11222f2b7905bc65e91bfb302a258f3875145ddc034ae8173970ebd876a2\n[END]\n[UNIT]\n\n合计 246 项：PASS 246 / FAIL 0\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[Y82]\n{\"scanned\": 107, \"hits\": [], \"reject\": false, \"verdict\": \"pass\", \"applied\": false}\n[Y82_MALICIOUS]\n{\"scanned\": 3, \"hits\": [], \"reject\": false, \"verdict\": \"pass\", \"applied\": false}\n[EVIL] [{'file': 'LICENSE', 'why': '许可证 GPL'}]\n[WRITE]\n[small_model|only-answer] NO_ACTION x\n[trace:464dd333bd7b]\n[RECALL]\n[small_model|only-answer] NO_ACTION x\n[trace:b79f8086a8a9]\n[DOCTOR]\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[E_END]\nEND\n[EU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:30:22Z",
+    "elapsed_ms": 15374,
+    "cmd_sha256": "a24ac6b3bece6a2d",
+    "cmd_len": 1475,
+    "cmd_head": "echo [EU25_BEGIN]; echo [E_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
