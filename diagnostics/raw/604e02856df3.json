@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:28:30Z",
+  "schema_version": "2",
+  "cmd_id": "604e02856df3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "604e02856df3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_SEM1_BEGIN\nM1_RECORD\n        lastCandidate = candidate == null ? \"\" : candidate;\\n        lastRunAt = System.currentTimeMillis();\\n        saveToDisk();\\n    }\\n\\n    /**\\n     * \\u8bb0\\u5f55\\u4e00\\u8f6e\\u7ed3\\u679c\\u3002\\n     *\\n     * @param verdict accepted / rolled_back / inconclusive / deferred\\n     */\\n    public void recordResult(String candidate, double score, String verdict) {\\n        ensureLoaded();\\n        lastCandidate = candidate == null ? \"\" : candidate;\\n        lastScore = score;\\n        lastVerdict = verdict == null ? \"\" : verdict;\\n        lastRunAt = System.currentTimeMillis();\\n        try {\\n            boolean ok = \"accepted\".equals(verdict);\\n            boolean measured = !(\"inconclusive\".equals(verdict) || \"deferred\".equals(verdict));\\n            LearningCoordinator.get().onResult(ok, measured, 0L);\\n        } catch (Throwable ignored) {\\n            // \\u534f\\u8c03\\u5668\\u5f02\\u5e38\\u4e0d\\u5f97\\u5f71\\u54cd\\u65e2\\u6709\\u7ed3\\u679c\\u8bb0\\u5f55\\n        }\\n        if (\"accepted\".equals(verdict)) {\\n            acceptedCount++;\\n        } else if (\"inconclusive\".equals(verdict) || \"deferred\".equals(verdict)) {\\n            inconclusiveCount++;\\n        } else {\\n            rolledBackCount++;\\n        }\\n        try {\\n\nM2_ACCEPTS\n    }\\n\\n    public int notMeasured() {\\n        return notMeasured;\\n    }\\n\\n    public double notMeasuredRatio() {\\n        return samples <= 0 ? 0d : (double) notMeasured / (double) samples;\\n    }\\n\\n    /** \\u8de8\\u65e5\\u91cd\\u7f6e\\u8ba1\\u6570\\u3002 */\\n    public void resetDay() {\\n        rollouts = 0;\\n        costMs = 0L;\\n        consecutiveFail = 0;\\n        notMeasured = 0;\\n        samples = 0;\\n    }\\n\\n    public String describe() {\\n        return \"rollouts=\" + rollouts + \"/\" + maxRollouts\\n                + \" cost=\" + costMs + \"/\" + maxCostMs\\n                + \" fail=\" + consecutiveFail + \"/\" + maxConsecutiveFail\\n                + \" dirty=\" + String.format(java.util.Locale.US, \"%.2f\", notMeasuredRatio());\\n    }\\n}\\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:28:24Z",
+    "elapsed_ms": 98,
+    "cmd_sha256": "48e228840dd8e3fd",
+    "cmd_len": 528,
+    "cmd_head": "echo SES_SEM1_BEGIN; P=/data/data/com.termux/files/home/Sesa"
+  }
+}
