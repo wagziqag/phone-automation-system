@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PROBE3_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; echo P1_STATE; timeout 8 find . -name 'research_state.json' -o -name 'auto_research_evidence.jsonl' -o -name 'exploration_tree.json' 2>/dev/null | head -10; echo P2_VAR; timeout 5 ls -lt serve-debug/var/ 2>/dev/null | head -10; echo P3_JSONL; timeout 8 find . -name '*.jsonl' -newermt '2026-12-20' 2>/dev/null | head -10; echo P4_MTIME; timeout 5 stat -c '%y %n' app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java 2>/dev/null; echo P5_HALT; timeout 5 find . -name 'MARVIS_HALT.json' -o -name '*.bak_p0_2' 2>/dev/null | head -6; echo P6_ACCEPT; timeout 8 grep -n 'accepted\\|iteration\\|inconclusive' serve-debug/var/research_state.json 2>/dev/null | head -6; echo P7_APK; timeout 5 ls -lt app/build/outputs/apk/debug/ 2>/dev/null | head -6; echo END",
+  "cmd": "echo SES_PROBE3_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; echo P1_STATE; timeout 8 find . -name 'research_state.json' -o -name 'auto_research_evidence.jsonl' -o -name 'exploration_tree.json' 2>/dev/null | head -10; echo P2_VAR; timeout 5 ls -lt serve-debug/var/ 2>/dev/null | head -10; echo P3_JSONL; timeout 8 find . -name '*.jsonl' -newermt '2026-12-20' 2>/dev/null | head -10; echo P4_MTIME; timeout 5 stat -c '%y %n' app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java 2>/dev/null; echo P5_HALT; timeout 5 find . -name 'MARVIS_HALT.json' -o -name '*.bak_p0_2' 2>/dev/null | head -6; echo P6_ACCEPT; timeout 8 grep -n 'accepted\\|iteration\\|inconclusive' serve-debug/var/research_state.json 2>/dev/null | head -6; echo P7_APK; timeout 5 ls -lt app/build/outputs/apk/debug/ 2>/dev/null | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:07:24Z",
+  "request_id": "b59b521a-0846-4441-a5d0-75264db0b9d2"
+}
