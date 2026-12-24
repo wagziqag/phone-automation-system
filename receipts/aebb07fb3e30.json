@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "aebb07fb3e30",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[P1]HBMT\n2026-12-24 12:07:44.680000636 124\ntotal 392\n-rw-rw---- 1 u0_a56 sdcard_rw   124 2026-12-24 12:07 hb.json\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 12:07 seg_587460.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 12:07 seg_587461.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-24 12:07 seq\n587461\n[P1]LOGS\n   [P1]HARUCTL\n     1211                           M                    -                                       -                                                           12                   - 2        -- - 2                       -          -[P1]PPID\n/system/bin/sh -c cd /data/data/com.termux/files/home && setsid /data/data/com.termux/files/usr/bin/python3 haru_ctl.py > /sdcard/LX04/ctl.log 2>&1 < /dev/null & sleep 3; pgrep -f haru_ctl | head -5; tail -3 /sdcard/LX04/ctl.log \nName:\tsh\nPPid:\t1\nV12P1_END\n",
+  "output_b64": "W1AxXUhCTVQKMjAyNi0xMi0yNCAxMjowNzo0NC42ODAwMDA2MzYgMTI0CnRvdGFsIDM5MgotcnctcnctLS0tIDEgdTBfYTU2IHNkY2FyZF9ydyAgIDEyNCAyMDI2LTEyLTI0IDEyOjA3IGhiLmpzb24KLXJ3LXJ3LS0tLSAxIHUwX2E1NiBzZGNhcmRfcncgMzIwMDAgMjAyNi0xMi0yNCAxMjowNyBzZWdfNTg3NDYwLnBjbQotcnctcnctLS0tIDEgdTBfYTU2IHNkY2FyZF9ydyAzMjAwMCAyMDI2LTEyLTI0IDEyOjA3IHNlZ181ODc0NjEucGNtCi1ydy1ydy0tLS0gMSB1MF9hNTYgc2RjYXJkX3J3ICAgICA3IDIwMjYtMTItMjQgMTI6MDcgc2VxCjU4NzQ2MQpbUDFdTE9HUwogICBbUDFdSEFSVUNUTAogICAgIDEyMTEgICAgICAgICAgICAgICAgICAgICAgICAgICBNICAgICAgICAgICAgICAgICAgICAtICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMTIgICAgICAgICAgICAgICAgICAgLSAyICAgICAgICAtLSAtIDIgICAgICAgICAgICAgICAgICAgICAgIC0gICAgICAgICAgLVtQMV1QUElECi9zeXN0ZW0vYmluL3NoIC1jIGNkIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lICYmIHNldHNpZCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9weXRob24zIGhhcnVfY3RsLnB5ID4gL3NkY2FyZC9MWDA0L2N0bC5sb2cgMj4mMSA8IC9kZXYvbnVsbCAmIHNsZWVwIDM7IHBncmVwIC1mIGhhcnVfY3RsIHwgaGVhZCAtNTsgdGFpbCAtMyAvc2RjYXJkL0xYMDQvY3RsLmxvZyAKTmFtZToJc2gKUFBpZDoJMQpWMTJQMV9FTkQK",
+  "stderr": "/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n",
+  "received_at": "2026-12-24T05:09:57Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
