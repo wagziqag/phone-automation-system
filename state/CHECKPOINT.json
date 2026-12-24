@@ -1,8 +1,8 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_130x_v11",
-  "updated_at": "2026-12-24 13:0x CST (single-writer fold, synced to GitHub main)",
-  "updated_by": "yuanbao (single-writer fold from EVENTS.jsonl, 3 stamps)",
+  "checkpoint_id": "ckpt_20261224_131x_v12",
+  "updated_at": "2026-12-24 13:1x CST (single-writer fold after investigation)",
+  "updated_by": "yuanbao (fold from EVENTS.jsonl, 3 events)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
   "version_quad": {
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "出 S1 呈现层 diff（改动+备份+回滚）等点头；先裁决 haru_ctl.py 归属；不擅自改设备运行链",
+    "next_action": "A1【最高优先】采音停更处置：先协调并发会话停手 → 只读 logcat/VoiceService 复核 → am startservice .VoiceService（改动+备份+回滚，等点头）；之后 A2 S1 diff",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -85,7 +85,7 @@
       {
         "i": 10,
         "name": "呈现层：LXVoice/AUTO_MUTE/learn.on/l2d.on",
-        "state": "todo",
+        "state": "active (investigation done; S1 diff ready, needs approval)",
         "evidence": "需人审"
       },
       {
@@ -142,7 +142,7 @@
   "contract": {
     "read_this": "state/CHECKPOINT.json (GitHub repo wagziqag/phone-automation-system, branch main)",
     "read_how": "Contents API GET -> content field base64 decode; NEVER raw.githubusercontent.com",
-    "write_all_results_to": "state/EVENTS.jsonl (append-only). Local fold + GitHub PUT both done at offset=11.",
+    "write_all_results_to": "state/EVENTS.jsonl (append-only). Local fold + GitHub PUT at offset=14.",
     "fold_rule": "CHECKPOINT.json is regenerated ONLY by the single writer by replaying EVENTS.jsonl from ledger_offset; direct hand-edit of CHECKPOINT is forbidden",
     "concurrency": "Contents API PUT with expected sha (optimistic lock); 400/409 refresh+retry (1.5/3/4.5/6s); msg_id 60s dedup; schema_ver mismatch -> compat branch + report, no crash",
     "mirror": "runner mirrors CHECKPOINT to Gitee root state.json / STATE.md / heartbeat.json; latest.json is NOT authoritative (concurrently overwritten)",
@@ -150,21 +150,13 @@
     "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 11,
+  "ledger_offset": 14,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
-    "receipt": "c6dfaa4cabea",
-    "received_at": "2026-12-24T05:03:52Z",
-    "status": "ok",
-    "exit": 0,
-    "s0_files": "5/5 http 200 from MI9; CATALOG 14 / ARBITER 6 dims params_cal null / SCHEMAS 7",
-    "dev": "ok=true seq=56 kind=cam state=motion (45->56 monotonic within process life)",
-    "prior_receipts": [
-      "f224f05f1389",
-      "ebc2c6b78a2b"
-    ],
-    "channel": "all batches used NEW commands; no replay of already-executed commands",
-    "note": "stage 9 done = repo-landed + device-readable, NOT runtime-wired"
+    "last_receipt": "a85e5ece1343",
+    "received_at": "2026-12-24T05:13:26Z",
+    "critical_finding": "P0 input source FROZEN: hb.json/seg/seq all stalled at 12:07:44 (~65min at 13:13:25); Mux route still correct; /dev alive but seq is per-process counter",
+    "note": "P0 physical precondition satisfied BUT collector not producing data; do NOT claim voice chain live from /dev alone"
   }
 }
