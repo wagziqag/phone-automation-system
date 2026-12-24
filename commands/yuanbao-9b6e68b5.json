@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_AB_PRE_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo A1_TICK; timeout 10 grep -n 'canary_schedule\\|interval_s\\|last_tick\\|next_at\\|def.*canary\\|def.*tick\\|threading.Timer\\|while True\\|sleep(' $D/evolve_chain.py 2>/dev/null | head -30; echo A2_GATE3; timeout 8 grep -n 'canary_schedule\\|evidence_ledger\\|canary_whitelist' $D/gate3.py 2>/dev/null | head -15; echo A3_MAIN; timeout 8 grep -n '__main__\\|def main\\|scheduler\\|start' $D/evolve_chain.py 2>/dev/null | tail -15; echo B1_VC; timeout 8 dumpsys package fansirsqi.xposed.sesame 2>/dev/null | grep -m 3 -E 'versionCode|versionName'; echo B2_SIGBLOCK; timeout 20 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; b=open(p,\"rb\").read(); print(\"APK_SIGNING_BLOCK\",b.count(b\"APK Sig Block 42\")); print(\"V2_MARKER\",b.count(b\"\\x71\\x03\\x00\\x00\"))'; echo B3_BAKDIR; timeout 8 ls -ld $HOME/sesame_backup* /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/snap_* 2>/dev/null | head -5; echo END",
+  "cmd": "echo SES_AB_PRE_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo A1_TICK; timeout 10 grep -n 'canary_schedule\\|interval_s\\|last_tick\\|next_at\\|def.*canary\\|def.*tick\\|threading.Timer\\|while True\\|sleep(' $D/evolve_chain.py 2>/dev/null | head -30; echo A2_GATE3; timeout 8 grep -n 'canary_schedule\\|evidence_ledger\\|canary_whitelist' $D/gate3.py 2>/dev/null | head -15; echo A3_MAIN; timeout 8 grep -n '__main__\\|def main\\|scheduler\\|start' $D/evolve_chain.py 2>/dev/null | tail -15; echo B1_VC; timeout 8 dumpsys package fansirsqi.xposed.sesame 2>/dev/null | grep -m 3 -E 'versionCode|versionName'; echo B2_SIGBLOCK; timeout 20 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; b=open(p,\"rb\").read(); print(\"APK_SIGNING_BLOCK\",b.count(b\"APK Sig Block 42\")); print(\"V2_MARKER\",b.count(b\"\\x71\\x03\\x00\\x00\"))'; echo B3_BAKDIR; timeout 8 ls -ld $HOME/sesame_backup* /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/snap_* 2>/dev/null | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:47:22Z",
+  "request_id": "9b6e68b5-4fd6-4cf6-8564-88f3013b2ee2"
+}
