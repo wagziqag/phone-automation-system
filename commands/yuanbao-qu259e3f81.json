@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QU25_BEGIN]; echo [Q_BEGIN]; export AGENT_HOME=$HOME/.agt_v25k AGENT_ZIP=$HOME/_v260.zip SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label AGENT_GATEWAY_TEXT=x; cd $HOME/termux-agent; timeout 100 python3 tests/run_all.py 2>&1 | grep -E '^\\[FAIL\\]|合计'; echo [Q_END]; echo END; echo [QU25_END]; echo END"
+}
