@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_151x_v21",
-  "updated_at": "2026-12-24 15:1x CST (boot overlay touch-passthrough analysis fold; no device writes)",
+  "checkpoint_id": "ckpt_20261224_152x_v22",
+  "updated_at": "2026-12-24 15:2x CST (v22 input-spectrum exhaustive fold; no device writes)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "A1 采音停更处置最高优先（v19 B3.1 九探针）；其后 v19 B8 清单第1-4条零编译改进；若推进点击穿透，先按本稿 S1 只读探现有 overlay LayoutParams.flags / lx04_overlay_gate cfg_hash / CapsuleView.java，再 S3 影子跑 NOT_TOUCHABLE 小窗",
+    "next_action": "A1 采音停更处置最高优先（v19 B3.1 九探针）；其后 v22 C8 总清单第1-4条（零编译改进 + overlay flags/CapsuleView 只读探测 + 登记 + NOT_TOUCHABLE 小窗影子跑），再谈需点头的输入治理表落地与 versionCode 递增灰度装机",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -150,10 +150,10 @@
     "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk",
     "detail_index": "state/ENTRY.md (channels+index) / state/PROMPT_v9_FULL.md (full facts). Plaintext tokens NOT in repo (secret scanning 409); supplied in session prompt.",
     "dispatch_priority": "A (Marvis/Gitee/4.py) first; B (yuanbao send) fallback + probe-first; see state/ENTRY.md §2.3",
-    "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED) + designs/改进方案穷举_v19_工程交付面.md + designs/haru_独立显示_不靠html_穷举.md + designs/boot叠加层_点击穿透_穷举.md"
+    "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED) + designs/改进方案穷举_v19_工程交付面.md + designs/haru_独立显示_不靠html_穷举.md + designs/boot叠加层_点击穿透_穷举.md + designs/继续穷举_v22_叠加层输入全谱与交互面.md"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 23,
+  "ledger_offset": 24,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
