@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "5fc0a5305298",
+  "id": "8bc3966ee925",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[QG25_BEGIN]\n[QG_BEGIN]\n[E2E_RETRY]\nREFUSE route=gw_fail status=refuse reason=timeout: TimeoutError\n垫场话: 脑子那边卡了一下，超时了，先不动手。\n[trace:26f078e5da59]\n[QG_END]\nEND\n[QG25_END]\nEND\n",
-  "output_b64": "W1FHMjVfQkVHSU5dCltRR19CRUdJTl0KW0UyRV9SRVRSWV0KUkVGVVNFIHJvdXRlPWd3X2ZhaWwgc3RhdHVzPXJlZnVzZSByZWFzb249dGltZW91dDogVGltZW91dEVycm9yCuWeq+WcuuivnTog6ISR5a2Q6YKj6L655Y2h5LqG5LiA5LiL77yM6LaF5pe25LqG77yM5YWI5LiN5Yqo5omL44CCClt0cmFjZToyNmYwNzhlNWRhNTldCltRR19FTkRdCkVORApbUUcyNV9FTkRdCkVORAo=",
+  "output": "[QH25_BEGIN]\n[QH_BEGIN]\n[GW] /health 200 {'alive_tiers': ['tier0-dsh', 'tier3-llm7', 'tier3-pollinations', 'tier3-ovh'], 'sensitive_policy': 'trusted-only+503'} models 0\n[GW] /v1/models 200 {} models 26\n[QH_END]\nEND\n[QH25_END]\nEND\n",
+  "output_b64": "W1FIMjVfQkVHSU5dCltRSF9CRUdJTl0KW0dXXSAvaGVhbHRoIDIwMCB7J2FsaXZlX3RpZXJzJzogWyd0aWVyMC1kc2gnLCAndGllcjMtbGxtNycsICd0aWVyMy1wb2xsaW5hdGlvbnMnLCAndGllcjMtb3ZoJ10sICdzZW5zaXRpdmVfcG9saWN5JzogJ3RydXN0ZWQtb25seSs1MDMnfSBtb2RlbHMgMApbR1ddIC92MS9tb2RlbHMgMjAwIHt9IG1vZGVscyAyNgpbUUhfRU5EXQpFTkQKW1FIMjVfRU5EXQpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-24T03:57:22Z",
+  "received_at": "2026-12-24T03:58:08Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
