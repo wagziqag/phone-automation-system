@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:47:17Z",
+  "schema_version": "2",
+  "cmd_id": "48b30962cfdc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "48b30962cfdc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V2S3_BEGIN]\n[V2_BEGIN]\n[EXPAND]\n{\"veto_events\": 0, \"candidates\": [], \"verdict\": \"候选仅供人审，不自动改关键词表\", \"applied\": false}\n[PLAN4B]\n{\"free_gb\": 73.68, \"need_gb\": 4.29, \"models\": [\"Qwen3-0.6B-Q4_K_M.gguf\", \"Qwen3-1.7B-Q4_K_M.gguf\"], \"has_4b\": false, \"go\": false, \"plan\": {\"model\": \"Qwen3-4B-Q4_K_M.gguf (需人审下载)\", \"port\": 18201, \"bind\": \"127.0.0.1 only\", \"start\": \"llama-server -m <gguf> --port 18201 --host 127.0.0.1\", \"ab\": \"AGENT_SMALL 切换影子端点，同 90 题面板对比 label/json\", \"stop\": \"kill 影子 pid，不进 start-gateways.sh\", \"rollback\": \"AGENT_SMALL 指回 18200；outbox/影子日志留 $HOME\"}, \"downloaded\": false, \"service_started\": false, \"verdict\": \"no-go（缺 4B 模型文件）\"}\n[ARCHIVE_APPLY]\n{\"confirm_token=***, \"candidates\": 40, \"applied\": true, \"moved\": 40, \"active\": 200, \"archived\": 40, \"repo_touched\": false, \"api_calls\": 0, \"verdict\": \"隔离 staging 真执行；仓库删移需人审\"}\n[ROTATION]\n{\"fake_only\": true, \"rotated\": true, \"rollback\": true, \"backup_kept\": true, \"credential_literals\": [], \"api_calls\": 0, \"verdict\": \"假值演练通过；真轮换需人审换发同权限令牌\"}\n[RECEIPT_DRILL]\n{\"created\": 120, \"keep\": 30, \"archived\": 90, \"after\": [30, 90], \"restored\": 120, \"repo_touched\": false, \"api_calls\": 0}\n[V2_END]\nEND\n[V2S3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:47:14Z",
+    "elapsed_ms": 455,
+    "cmd_sha256": "f455d5c212817179",
+    "cmd_len": 792,
+    "cmd_head": "echo [V2S3_BEGIN]; echo [V2_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
