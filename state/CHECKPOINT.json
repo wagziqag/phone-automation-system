@@ -1,8 +1,8 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_131x_v12",
-  "updated_at": "2026-12-24 13:1x CST (single-writer fold after investigation)",
-  "updated_by": "yuanbao (fold from EVENTS.jsonl, 3 events)",
+  "checkpoint_id": "ckpt_20261224_132x_v13",
+  "updated_at": "2026-12-24 13:2x CST (entry index fold; no device writes)",
+  "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
   "version_quad": {
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "A1【最高优先】采音停更处置：先协调并发会话停手 → 只读 logcat/VoiceService 复核 → am startservice .VoiceService（改动+备份+回滚，等点头）；之后 A2 S1 diff",
+    "next_action": "按 state/ENTRY.md 读详情索引 → 再决定是否真机排查；A1 采音停更处置仍为最高优先（等点头）",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -147,10 +147,11 @@
     "concurrency": "Contents API PUT with expected sha (optimistic lock); 400/409 refresh+retry (1.5/3/4.5/6s); msg_id 60s dedup; schema_ver mismatch -> compat branch + report, no crash",
     "mirror": "runner mirrors CHECKPOINT to Gitee root state.json / STATE.md / heartbeat.json; latest.json is NOT authoritative (concurrently overwritten)",
     "evidence": "receipts/<id>.json + diagnostics/catcher.json + diagnostics/gitee-snapshot.json (may be stale, needs snapshot_ts field) stay as-is; compiled conclusions verified by persistent artifact mtime",
-    "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk"
+    "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk",
+    "detail_index": "state/ENTRY.md (channels+index) / state/PROMPT_v9_FULL.md (full facts). Plaintext tokens NOT in repo (secret scanning 409); supplied in session prompt."
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 14,
+  "ledger_offset": 15,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
