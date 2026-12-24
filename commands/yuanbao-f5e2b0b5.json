@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_EVO1_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo E1_TREE_HEAD; timeout 8 head -c 500 $S/exploration_tree.json; echo; echo E2_EVO; timeout 8 head -c 700 $S/evolve_status.json 2>/dev/null; echo; echo E3_GATE; timeout 8 head -c 600 $S/gate_chain_report.json 2>/dev/null; echo; echo E4_LS; timeout 8 ls -lt $S/ | head -18; echo E5_LOG; timeout 8 tail -c 500 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/debug.log 2>/dev/null; echo; echo END",
+  "cmd": "echo SES_EVO1_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo E1_TREE_HEAD; timeout 8 head -c 500 $S/exploration_tree.json; echo; echo E2_EVO; timeout 8 head -c 700 $S/evolve_status.json 2>/dev/null; echo; echo E3_GATE; timeout 8 head -c 600 $S/gate_chain_report.json 2>/dev/null; echo; echo E4_LS; timeout 8 ls -lt $S/ | head -18; echo E5_LOG; timeout 8 tail -c 500 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/debug.log 2>/dev/null; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:28:53Z",
+  "request_id": "f5e2b0b5-6cc8-4134-8da5-a99244d0cf14"
+}
