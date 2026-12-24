@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K2_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; for f in evolve_watchdog_status.json rpc_health.json zt_live.json generated_proposals.json evolve_deadcode.json; do printf '== %s ' $f; timeout 5 head -c 220 $S/$f 2>/dev/null | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:220])'; done; echo END",
+  "cmd": "echo SES_K2_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; for f in evolve_watchdog_status.json rpc_health.json zt_live.json generated_proposals.json evolve_deadcode.json; do printf '== %s ' $f; timeout 5 head -c 220 $S/$f 2>/dev/null | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:220])'; done; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:14:58Z",
+  "request_id": "8c446df6-c44c-4393-8adf-8d972aa09f40"
+}
