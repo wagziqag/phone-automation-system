@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V23_T5_BEGIN; echo MEM; timeout 15 adb -s 192.168.43.103:5555 shell 'grep -E \"MemTotal|MemFree|MemAvailable|HighFree|HighTotal\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/block/zram0/mm_stat 2>/dev/null'; echo TTS18915; curl -s -o /dev/null -w 'code=%{http_code} bytes=%{size_download} ms=%{time_total}\\n' --max-time 10 'http://127.0.0.1:18915/tts?text=zi'; echo STAT18912; curl -s --max-time 5 http://192.168.43.103:18912/stat; echo; echo PYCOUNT; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A -o ARGS | grep python3 | grep -v grep | wc -l'; echo DEVX; curl -s --max-time 4 http://192.168.43.103:18917/dev; echo; echo YB_V23_T5_END; exit 0",
+  "cmd": "echo YB_V23_T5_BEGIN; echo MEM; timeout 15 adb -s 192.168.43.103:5555 shell 'grep -E \"MemTotal|MemFree|MemAvailable|HighFree|HighTotal\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/block/zram0/mm_stat 2>/dev/null'; echo TTS18915; curl -s -o /dev/null -w 'code=%{http_code} bytes=%{size_download} ms=%{time_total}\\n' --max-time 10 'http://127.0.0.1:18915/tts?text=zi'; echo STAT18912; curl -s --max-time 5 http://192.168.43.103:18912/stat; echo; echo PYCOUNT; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A -o ARGS | grep python3 | grep -v grep | wc -l'; echo DEVX; curl -s --max-time 4 http://192.168.43.103:18917/dev; echo; echo YB_V23_T5_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:00:03Z",
+  "request_id": "268c71c0-0b3d-4de2-9dc4-a2ba4570b558"
+}
