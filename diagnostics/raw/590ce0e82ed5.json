@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:51:16Z",
+  "schema_version": "2",
+  "cmd_id": "590ce0e82ed5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "590ce0e82ed5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_8080WHO_BEGIN\nW1_HEADERS\nHTTP/1.1 404 Not Found \nContent-Type: text/plain\nDate: Thu, 24 Dec 2026 07:51:12 GMT\nConnection: keep-alive\nContent-Length: 9\n\nNot Found\nW2_PATHS\n    result = func(*args)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 404: Not Found\nW3_JAVA\nW4_SERVERPY\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p71_ctx7.py:28:    print(\"listening:\", sorted(p for p in ports if p in (9527, 19998, 19999, 8080, 8765)))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/webui.py:216:    print(f\"正在启动服务: http://127.0.0.1:8080/index.html\")\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/webui.py:217:    uvicorn.run(\"webui:app\", host=\"127.0.0.1\", port=8080, reload=True)\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1106:        # P126: 优先直连端侧调试桥 8080/debugHandler 真实执行 RPC\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1110:            _breq = _ureq.Request('http://127.0.0.1:8080/debugHandler', data=_bpay, headers={'Content-Type': 'application/json', 'authorization': 'Bearer ET3vB^#td87sQqKaY*eMUJXP'})\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1114:                _append_dryrun_history(share, {'ts': int(time.time() * 1000), 'method': method, 'ok': True, 'src': 'bridge_8080'})\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1115:                return {'ok': True, 'mode': 'bridge_8080', 'method': _fqn, 'raw': _btxt, 'response': {'ok': True, 'raw': _btxt}, 'note': '端侧调试桥8080真实执行'}\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1118:                _append_dryrun_history(share, {'ts': int(time.time() * 1000), 'method': method, 'ok': False, 'src': 'bridge_8080', 'err': str(_be)[:80]})\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:51:13Z",
+    "elapsed_ms": 548,
+    "cmd_sha256": "ce8d0cc7b3553713",
+    "cmd_len": 726,
+    "cmd_head": "echo SES_8080WHO_BEGIN; echo W1_HEADERS; timeout 10 curl -s "
+  }
+}
