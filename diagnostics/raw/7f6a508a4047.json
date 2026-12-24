@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:50:16Z",
+  "schema_version": "2",
+  "cmd_id": "7f6a508a4047",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7f6a508a4047",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QB25_BEGIN]\n[QB_BEGIN]\n[ZIP] 209736\n[VERIFY] 包内 VERSION=v27.1 cfg_hash=6cfb0cf557869c987c69ca20b0c39ad029082aed9de989bccbb70ec3818be912\n[END]\n[Q_APPLY]\n[Q1] OK {\"mqtt_pub\": true, \"mqtt_sub_received\": true, \"consumer_valid\": 1, \"sent\": 0, \"lx04_touched\": false, \"note\": \"本机 1883 回环实证；LX04 上屏仍需消费方\"}\n[Q2] OK {\"minutes\": 30, \"started\": true, \"sampling_alive\": true, \"status\": {\"parts\": 1, \"rows_so_far\": 15, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}, \"note\": \"后台 30min 窗已挂；终态由后续错峰命令 join\"}\n[Q4] OK {\"go\": false, \"gguf_found\": [\"Qwen3-0.6B-Q4_K_M.gguf\", \"Qwen3-1.7B-Q4_K_M.gguf\"], \"plan_snapshot\": \"shadow4b_plan_snapshot.json\", \"note\": \"缺 4B GGUF，不能自造/下载；门禁 no-go 属文件前置非风险偏好\"}\n[Q5] OK {\"total\": 0, \"window_7d\": 0, \"snapshot\": true}\n[Q6] OK {\"fake_only\": true, \"rotated\": true, \"note\": \"真轮换需你重发同权限令牌；绝不写包/命令文件\"}\n[Q8] OK {\"namespace\": [\"agent\", \"haru\", \"link\"], \"merged_rows\": 13, \"lx04_format_touched\": false}\n[Q_APPLY] PASS=6 FAIL=0 []\n[Q_APPLY_END]\n[LONGRUN_STATUS]\n{\"parts\": 1, \"rows_so_far\": 15, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}\n[QB_END]\nEND\n[QB25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:50:11Z",
+    "elapsed_ms": 8104,
+    "cmd_sha256": "4e4ba786ca39ed81",
+    "cmd_len": 887,
+    "cmd_head": "echo [QB25_BEGIN]; echo [QB_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
