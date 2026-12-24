@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:38:40Z",
+  "schema_version": "2",
+  "cmd_id": "574d4bb78fb8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "574d4bb78fb8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[YB_CAP_VFY1_BEGIN]\n[OLD_CERT]\nV3.0 Signer: certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\n[NEW_CERT]\nV3.0 Signer: certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\n[DEX]\nVoskBridge True RecServer True DesktopActivity True FaceActivity True\n[LX04]\n    versionCode=40 minSdk=26 targetSdk=27\n[END]\nYB_CAP_VFY1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:38:36Z",
+    "elapsed_ms": 1415,
+    "cmd_sha256": "39245fe29ed32e2b",
+    "cmd_len": 682,
+    "cmd_head": "echo [YB_CAP_VFY1_BEGIN]; cd $HOME; echo [OLD_CERT]; timeout"
+  }
+}
