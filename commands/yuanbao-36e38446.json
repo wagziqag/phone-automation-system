@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUDGET2_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo C1_PERMIT; timeout 10 sed -n '25,90p' $P/LearningCoordinator.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo C2_ROLLOVER; timeout 10 sed -n '140,165p' $P/LearningCoordinator.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1200])'; echo C3_GUARD; timeout 10 cat $P/LearningPauseGuard.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo END",
+  "cmd": "echo SES_BUDGET2_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo C1_PERMIT; timeout 10 sed -n '25,90p' $P/LearningCoordinator.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo C2_ROLLOVER; timeout 10 sed -n '140,165p' $P/LearningCoordinator.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1200])'; echo C3_GUARD; timeout 10 cat $P/LearningPauseGuard.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:14:40Z",
+  "request_id": "36e38446-a4bf-46c1-9321-4c43f96795ed"
+}
