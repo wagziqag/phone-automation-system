@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f666057ea054",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[FU25_BEGIN]\n[F_BEGIN]\n[ZIP] 176261\n[VERIFY] 包内 VERSION=v25.4 cfg_hash=f53e3bbfb78ba6642ab704f1b87f77f715bc8c1de0de5df635e81739f49d4566\n[END]\n[UNIT]\n\n合计 246 项：PASS 246 / FAIL 0\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[GATE]\n{\"scanned\": 107, \"hits\": [], \"reject\": false, \"verdict\": \"pass\", \"applied\": false}\n[EVIL]\n[EVIL] [{'file': 'LICENSE', 'why': '许可证 GPL'}]\n[REAL_E2E]\nREFUSE route=gw_fail status=refuse reason=timeout: TimeoutError\n垫场话: 脑子那边卡了一下，超时了，先不动手。\n[trace:db24ae869b30]\n[MANIFEST]\n{\"version\": \"v25.4\", \"declared\": 106, \"verified\": 106, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[DOCTOR]\n[F_END]\nEND\n[FU25_END]\nEND\n",
+  "output_b64": "W0ZVMjVfQkVHSU5dCltGX0JFR0lOXQpbWklQXSAxNzYyNjEKW1ZFUklGWV0g5YyF5YaFIFZFUlNJT049djI1LjQgY2ZnX2hhc2g9ZjUzZTNiYmZiNzhiYTY2NDJhYjcwNGYxYjg3Zjc3ZjcxNWJjOGMxZGUwZGU1ZGY2MzVlODE3MzlmNDlkNDU2NgpbRU5EXQpbVU5JVF0KCuWQiOiuoSAyNDYg6aG577yaUEFTUyAyNDYgLyBGQUlMIDAKW1VfU1VJVEVdCltNQUlOXSBPSyB3cml0ZStyZWNhbGwKW1VfU1VJVEVdIFBBU1M9MjEgRkFJTD0wIFtdCltVX1NVSVRFX0VORF0KW0dBVEVdCnsic2Nhbm5lZCI6IDEwNywgImhpdHMiOiBbXSwgInJlamVjdCI6IGZhbHNlLCAidmVyZGljdCI6ICJwYXNzIiwgImFwcGxpZWQiOiBmYWxzZX0KW0VWSUxdCltFVklMXSBbeydmaWxlJzogJ0xJQ0VOU0UnLCAnd2h5JzogJ+iuuOWPr+ivgSBHUEwnfV0KW1JFQUxfRTJFXQpSRUZVU0Ugcm91dGU9Z3dfZmFpbCBzdGF0dXM9cmVmdXNlIHJlYXNvbj10aW1lb3V0OiBUaW1lb3V0RXJyb3IK5Z6r5Zy66K+dOiDohJHlrZDpgqPovrnljaHkuobkuIDkuIvvvIzotoXml7bkuobvvIzlhYjkuI3liqjmiYvjgIIKW3RyYWNlOmRiMjRhZTg2OWIzMF0KW01BTklGRVNUXQp7InZlcnNpb24iOiAidjI1LjQiLCAiZGVjbGFyZWQiOiAxMDYsICJ2ZXJpZmllZCI6IDEwNiwgImJhZCI6IFtdLCAiYmFkX24iOiAwLCAicmVzdWx0IjogIk9LIn0KW0RPQ1RPUl0KW0ZfRU5EXQpFTkQKW0ZVMjVfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T02:33:03Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
