@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V24_M_BEGIN; echo MEM; timeout 12 adb -s 192.168.43.103:5555 shell 'grep -E \"MemTotal|MemFree|MemAvailable|HighFree|HighTotal|AnonPages\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/module/lowmemorykiller/parameters/minfree 2>/dev/null; cat /sys/block/zram0/mm_stat 2>/dev/null'; echo TTS; curl -s -o /dev/null -w 'p18915tts=%{http_code} bytes=%{size_download} ms=%{time_total}\\n' --max-time 12 'http://127.0.0.1:18915/tts?text=zi'; echo STAT; curl -s --max-time 5 http://192.168.43.103:18912/stat; echo; echo YB_V24_M_END; exit 0",
+  "cmd": "echo YB_V24_M_BEGIN; echo MEM; timeout 12 adb -s 192.168.43.103:5555 shell 'grep -E \"MemTotal|MemFree|MemAvailable|HighFree|HighTotal|AnonPages\" /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/module/lowmemorykiller/parameters/minfree 2>/dev/null; cat /sys/block/zram0/mm_stat 2>/dev/null'; echo TTS; curl -s -o /dev/null -w 'p18915tts=%{http_code} bytes=%{size_download} ms=%{time_total}\\n' --max-time 12 'http://127.0.0.1:18915/tts?text=zi'; echo STAT; curl -s --max-time 5 http://192.168.43.103:18912/stat; echo; echo YB_V24_M_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:15:55Z",
+  "request_id": "4ceecc3c-58ef-4e01-82db-165942ebfd61"
+}
