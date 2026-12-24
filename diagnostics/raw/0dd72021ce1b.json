@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:00:44Z",
+  "schema_version": "2",
+  "cmd_id": "0dd72021ce1b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0dd72021ce1b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_HOST1_BEGIN\nH1_STATE\nBEFORE running True iter 1744\nWROTE running False\nH2_START\nStarting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.eg.android.AlipayGphone }\nError: Activity not started, unable to resolve Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.eg.android.AlipayGphone }\nH3_PID\nH4_DRYPOST\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import urllib.request,json; req=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=json.dumps({\"method\":\"alipay.antmember.forest.h5.collectEnergy\",\"args\":[]}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"); print(\"POST_OK\",urllib.request.urlopen(req,timeout=5).read(160))\n                                                                                                                                                                                                                                                                            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:00:39Z",
+    "elapsed_ms": 12148,
+    "cmd_sha256": "120b1ffc9d182aff",
+    "cmd_len": 1216,
+    "cmd_head": "echo SES_HOST1_BEGIN; S=/storage/emulated/0/Android/media/co"
+  }
+}
