@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_CAN3_BEGIN; echo E1_JAVA; timeout 10 grep -rln 'canary_schedule\\|canary_whitelist\\|evidence_ledger' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java 2>/dev/null | head -10; echo E2_PY; timeout 10 grep -rln 'canary_schedule\\|canary_whitelist\\|evidence_ledger' /data/data/com.termux/files/home/Sesame-AG/serve-debug 2>/dev/null | head -12; echo E3_PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'canary|evolve|gate|watch' | grep -v grep | head -8; echo E4_SEG; timeout 8 head -c 200 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/_seg_ledger.txt 2>/dev/null | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:200])'; echo END",
+  "cmd": "echo SES_CAN3_BEGIN; echo E1_JAVA; timeout 10 grep -rln 'canary_schedule\\|canary_whitelist\\|evidence_ledger' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java 2>/dev/null | head -10; echo E2_PY; timeout 10 grep -rln 'canary_schedule\\|canary_whitelist\\|evidence_ledger' /data/data/com.termux/files/home/Sesame-AG/serve-debug 2>/dev/null | head -12; echo E3_PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'canary|evolve|gate|watch' | grep -v grep | head -8; echo E4_SEG; timeout 8 head -c 200 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/_seg_ledger.txt 2>/dev/null | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:200])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:44:58Z",
+  "request_id": "5240826c-0f38-48c4-b3e5-96ffe36b745f"
+}
