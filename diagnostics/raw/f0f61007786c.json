@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:07:55Z",
+  "schema_version": "2",
+  "cmd_id": "f0f61007786c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f0f61007786c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_WR1_BEGIN\nW1_BODY\n\n    public String getLastSkipReason() {\n        return lastSkipReason;\n    }\n\n    /** 开关状态快照，WebUI/调试页可直接取。 */\n    public JSONObject status() {\n        JSONObject o = AutoResearchStatus.snapshot();\n        try {\n            o.put(\"lastSkipReason\", lastSkipReason);\n            o.put(\"lastTriggerAt\", lastTriggerAt);\n            org.json.JSONObject learning = new org.json.JSONObject();\n            for (java.util.Map.Entry<String, String> e : LearningCoordinator.get().snapshot().entrySet()) {\n                learning.put(e.getKey(), e.getValue());\n            }\n            o.put(\"learning\", learning);\n        } catch (Throwable ignored) {\n        }\n        return o;\n    }\n}\nW2_STATUSCALL\n            }\n            return sb.toString();\n        } catch (Throwable t) {\n            return \"读取失败：\" + t.getMessage();\n        }\n    }\n\n    public static String summary() {\n        JSONObject o = snapshot();\n        JSONObject learn = o.optJSONObject(\"learning\");\n        JSONObject less = learn == null ? null : learn.optJSONObject(\"lessons\");\n        int lessons = less == null ? 0 : less.optInt(\"total\");\n        int blocked = learn == null ? 0 : learn.optInt(\"blockedCandidates\");\n        return \"autoResearch switch=\" + o.optBoolean(\"switchEnabled\")\n                + \" running=\" + o.optBoolean(\"running\")\n                + \" iter=\" + o.optInt(\"iteration\")\n                + \" last=\" + o.optString(\"lastCandidate\")\n                + \" score=\" + o.optDouble(\"lastScore\", -1d)\n                + \" verdict=\" + o.optString(\"lastVerdict\")\n                + \" lessons=\" + lessons\n                + \" blocked=\" + blocked;\n    }\n}\nW3_FILE\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:07:52Z",
+    "elapsed_ms": 18092,
+    "cmd_sha256": "40127f24253aea7d",
+    "cmd_len": 840,
+    "cmd_head": "echo SES_WR1_BEGIN; A=/data/data/com.termux/files/home/Sesam"
+  }
+}
