@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:21:06Z",
+  "schema_version": "2",
+  "cmd_id": "68ee67b5410e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "68ee67b5410e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[T5Y2_BEGIN]\n[T5_BEGIN]\n[VERIFY] 包内 VERSION=v21.6 cfg_hash=39c02654a20efb6123c99f08928f03644a2af470ee06a56cd643e8b0fbfc5263\n[END]\n[UNIT]\n\n合计 184 项：PASS 184 / FAIL 0\n[ROUTE_DRIFT]\n{\"q\": \"在 lx04 下新建 d.txt 文件\", \"n\": 8, \"dist\": {\"list_dir\": 8}, \"top\": \"list_dir\", \"top_n\": 8, \"drift_rate\": 0.0, \"note\": \"Y65: 漂移率>0 即证明动作不能只交给 0.6B；确定性意图映射兜底属行为变更，需人审\", \"applied\": false}\n[VERDICT]\n[GATE] Y64: 绝对阈值(0.55)与候选内相对差(margin 0.28/ratio 1.32、5 问仅 1 可用)双重否决；概率类闸门整体不启用，动作确定性交给白名单+确定性意图映射，不交给 0.6B 概率\n[DRIFT] Y65: 真网关自由文本下 0.6B 动作选择会漂(同写诉求一次 write_text 一次 list_dir)；动作路由须有确定性兜底，模型只做抽取/路由\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[T5_END]\nEND\n[T5Y2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:20:59Z",
+    "elapsed_ms": 8047,
+    "cmd_sha256": "b7363984787d2d14",
+    "cmd_len": 1085,
+    "cmd_head": "echo [T5Y2_BEGIN]; echo [T5_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
