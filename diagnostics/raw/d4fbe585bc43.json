@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:34:59Z",
+  "schema_version": "2",
+  "cmd_id": "d4fbe585bc43",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d4fbe585bc43",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_STAT1_BEGIN\nTREE_COUNT 350 VERSION 1 UPDATED 1798077623889\nNODES_LEN 350 ITEM0_KEYS ['featureId', 'fieldCode', 'kind', 'label', 'modelCode', 'seen', 'sensitive', 'status', 'updatedAt']\nITEM0 {\"featureId\": \"rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"label\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"kind\": \"rpc_observe\", \"status\": \"CANDIDATE\", \"modelCode\": \"\", \"fieldCode\": \"\", \"seen\": 30, \"sensitive\": true, \"updat\nKINDS {'rpc_observe': 155, 'rpc_probe': 62, 'feature': 133}\nRPC_N 0 RPC_SEEN_SUM 0\nRPC_TOP []\nGATE_COUNT 451 ITEMS 451\nLEVELS {'Lint': 451, 'SchemaShadow': 451, 'BehaviorCanary': 451}\nVERDICTS {'Lint:pass': 450, 'SchemaShadow:pass': 450, 'BehaviorCanary:pending': 381, 'BehaviorCanary:pass': 24, 'BehaviorCanary:covered': 46, 'SchemaShadow:skip': 1, 'Lint:fail': 1}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:34:53Z",
+    "elapsed_ms": 137,
+    "cmd_sha256": "e818bdcc4b943bc6",
+    "cmd_len": 1340,
+    "cmd_head": "echo SES_STAT1_BEGIN; timeout 25 python3 -c 'import json,col"
+  }
+}
