@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_A4_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo F1_CANARY; timeout 8 sed -n '198,232p' $D/gate3.py; echo F2_TICKCHAIN; timeout 8 sed -n '1,30p' $D/p113_patch_tick.py; echo F3_AAPT; timeout 8 which aapt2 aapt apksigner 2>/dev/null; echo F4_KEYS; timeout 8 ls -l $HOME/Sesame-AG/app/build/outputs/apk/debug/*.apk | head -6; echo END",
+  "cmd": "echo SES_A4_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo F1_CANARY; timeout 8 sed -n '198,232p' $D/gate3.py; echo F2_TICKCHAIN; timeout 8 sed -n '1,30p' $D/p113_patch_tick.py; echo F3_AAPT; timeout 8 which aapt2 aapt apksigner 2>/dev/null; echo F4_KEYS; timeout 8 ls -l $HOME/Sesame-AG/app/build/outputs/apk/debug/*.apk | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:50:32Z",
+  "request_id": "308a9e85-f3e8-4ba9-ac0b-5e41ab3c9fb3"
+}
