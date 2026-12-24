@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FINAL2_BEGIN; timeout 14 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); print(\"GATE summary\",json.dumps(g.get(\"summary\",{}),ensure_ascii=True)[:180],\"age\",int(time.time()-os.path.getmtime(S+\"/gate_chain_report.json\"))); d=json.load(open(S+\"/research_state.json\")); print(\"RS iter\",d.get(\"iteration\"),\"accepted\",d.get(\"accepted\"),\"incon\",d.get(\"inconclusive\"),\"lastVerdict\",d.get(\"lastVerdict\")); L=[json.loads(x) for x in open(S+\"/auto_research_evidence.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"EV n\",len(L),\"last3\",[(x.get(\"verdict\"),x.get(\"gain\")) for x in L[-3:]],\"age\",int(time.time()-os.path.getmtime(S+\"/auto_research_evidence.jsonl\"))); c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS pass\",c.get(\"passed_n\"),\"hit\",c.get(\"hit_n\"),\"done\",c.get(\"done_n\"))'; echo END",
+  "cmd": "echo SES_FINAL2_BEGIN; timeout 14 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); print(\"GATE summary\",json.dumps(g.get(\"summary\",{}),ensure_ascii=True)[:180],\"age\",int(time.time()-os.path.getmtime(S+\"/gate_chain_report.json\"))); d=json.load(open(S+\"/research_state.json\")); print(\"RS iter\",d.get(\"iteration\"),\"accepted\",d.get(\"accepted\"),\"incon\",d.get(\"inconclusive\"),\"lastVerdict\",d.get(\"lastVerdict\")); L=[json.loads(x) for x in open(S+\"/auto_research_evidence.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"EV n\",len(L),\"last3\",[(x.get(\"verdict\"),x.get(\"gain\")) for x in L[-3:]],\"age\",int(time.time()-os.path.getmtime(S+\"/auto_research_evidence.jsonl\"))); c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS pass\",c.get(\"passed_n\"),\"hit\",c.get(\"hit_n\"),\"done\",c.get(\"done_n\"))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:08:18Z",
+  "request_id": "bab493d1-4ea9-4f10-9862-c807615276b3"
+}
