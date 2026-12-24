@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_B_EXEC_BEGIN; OLD=/data/app/~~_fiI6Kyw_pGvlVPn_yfoQw==/fansirsqi.xposed.sesame-FciPH5Ycs1pIvKSrIx75Lg==/base.apk; NEW=$HOME/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk; BAK=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup; mkdir -p $BAK; echo B1_OLDBADGE; timeout 20 aapt2 dump badging $OLD 2>/dev/null | head -1; echo B2_OLDSIG; timeout 20 apksigner verify --print-certs $OLD 2>&1 | grep -m1 'SHA-256'; echo B3_BACKUP; timeout 30 cp $OLD $BAK/base.apk.pre_falsestate_20261224 && echo BACKUP_OK; timeout 30 cp $NEW $BAK/new_universal.apk && echo STAGE_OK; echo B4_INSTALL; timeout 65 cmd package install -r -d $BAK/new_universal.apk 2>&1 | tail -6; echo B5_PATH; timeout 10 cmd package path fansirsqi.xposed.sesame 2>&1 | head -2; echo END",
+  "cmd": "echo SES_B_EXEC_BEGIN; OLD=/data/app/~~_fiI6Kyw_pGvlVPn_yfoQw==/fansirsqi.xposed.sesame-FciPH5Ycs1pIvKSrIx75Lg==/base.apk; NEW=$HOME/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk; BAK=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup; mkdir -p $BAK; echo B1_OLDBADGE; timeout 20 aapt2 dump badging $OLD 2>/dev/null | head -1; echo B2_OLDSIG; timeout 20 apksigner verify --print-certs $OLD 2>&1 | grep -m1 'SHA-256'; echo B3_BACKUP; timeout 30 cp $OLD $BAK/base.apk.pre_falsestate_20261224 && echo BACKUP_OK; timeout 30 cp $NEW $BAK/new_universal.apk && echo STAGE_OK; echo B4_INSTALL; timeout 65 cmd package install -r -d $BAK/new_universal.apk 2>&1 | tail -6; echo B5_PATH; timeout 10 cmd package path fansirsqi.xposed.sesame 2>&1 | head -2; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:55:04Z",
+  "request_id": "57e23ea9-8c51-4563-9a3c-c9291e9fbd7f"
+}
