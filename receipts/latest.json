@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "afccde206d6f",
+  "id": "7b1c07b06098",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[LU25_BEGIN]\n[L_BEGIN]\nLONGRUN_STARTED minutes=1.5 prefix=/data/data/com.termux/files/home/.agt_v25k/xdim_run pid_log=/data/data/com.termux/files/home/.agt_v25k/longrun.log\n{\"parts\": 0, \"rows_so_far\": 0, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}\n[L_END]\nEND\n[LU25_END]\nEND\n",
-  "output_b64": "W0xVMjVfQkVHSU5dCltMX0JFR0lOXQpMT05HUlVOX1NUQVJURUQgbWludXRlcz0xLjUgcHJlZml4PS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfdjI1ay94ZGltX3J1biBwaWRfbG9nPS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfdjI1ay9sb25ncnVuLmxvZwp7InBhcnRzIjogMCwgInJvd3Nfc29fZmFyIjogMCwgIm5vdGUiOiAi5ZCO5Y+w6YeH5qC35LuN5Y+v57un57ut77ybam9pbiDlj6/lnKjku7vmhI/lkI7nu63lkb3ku6TmiafooYwifQpbTF9FTkRdCkVORApbTFUyNV9FTkRdCkVORAo=",
+  "output": "[MU25_BEGIN]\n[M_BEGIN]\n[STATUS]\n{\"parts\": 1, \"rows_so_far\": 16, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}\n[JOIN]\nLONGRUN_JOIN rows=16 parts=1 temp=(20.8, 24.3) mem=(2, 2) audit=(2104, 2104) up_stable=True up={'18200': 200, '18901': 200}\n[NOTE] 采样行只入分片文件，不写 audit.jsonl（避免污染运行时统计）\n[ANALYZE]\n{\"rows\": 16, \"parts\": 1, \"temp_range\": [20.8, 24.3], \"corr_temp_index\": -0.023, \"corr_audit_index\": null, \"mem_drift\": [2, 2], \"audit_drift\": [2104, 2104], \"verdict\": \"无单向泄漏\", \"applied\": false}\n[FINAL]\n{\"prefix\": \"/data/data/com.termux/files/home/.agt_v25k/xdim_run\", \"analysis\": {\"rows\": 16, \"parts\": 1, \"temp_range\": [20.8, 24.3], \"corr_temp_index\": -0.023, \"corr_audit_index\": null, \"mem_drift\": [2, 2], \"audit_drift\": [2104, 2104], \"verdict\": \"无单向泄漏\", \"applied\": false}, \"applied\": false, \"note\": \"只读终态；不启动新采样、不写 audit\"}\n[M_END]\nEND\n[MU25_END]\nEND\n",
+  "output_b64": "W01VMjVfQkVHSU5dCltNX0JFR0lOXQpbU1RBVFVTXQp7InBhcnRzIjogMSwgInJvd3Nfc29fZmFyIjogMTYsICJub3RlIjogIuWQjuWPsOmHh+agt+S7jeWPr+e7p+e7re+8m2pvaW4g5Y+v5Zyo5Lu75oSP5ZCO57ut5ZG95Luk5omn6KGMIn0KW0pPSU5dCkxPTkdSVU5fSk9JTiByb3dzPTE2IHBhcnRzPTEgdGVtcD0oMjAuOCwgMjQuMykgbWVtPSgyLCAyKSBhdWRpdD0oMjEwNCwgMjEwNCkgdXBfc3RhYmxlPVRydWUgdXA9eycxODIwMCc6IDIwMCwgJzE4OTAxJzogMjAwfQpbTk9URV0g6YeH5qC36KGM5Y+q5YWl5YiG54mH5paH5Lu277yM5LiN5YaZIGF1ZGl0Lmpzb25s77yI6YG/5YWN5rGh5p+T6L+Q6KGM5pe257uf6K6h77yJCltBTkFMWVpFXQp7InJvd3MiOiAxNiwgInBhcnRzIjogMSwgInRlbXBfcmFuZ2UiOiBbMjAuOCwgMjQuM10sICJjb3JyX3RlbXBfaW5kZXgiOiAtMC4wMjMsICJjb3JyX2F1ZGl0X2luZGV4IjogbnVsbCwgIm1lbV9kcmlmdCI6IFsyLCAyXSwgImF1ZGl0X2RyaWZ0IjogWzIxMDQsIDIxMDRdLCAidmVyZGljdCI6ICLml6DljZXlkJHms4TmvI8iLCAiYXBwbGllZCI6IGZhbHNlfQpbRklOQUxdCnsicHJlZml4IjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfdjI1ay94ZGltX3J1biIsICJhbmFseXNpcyI6IHsicm93cyI6IDE2LCAicGFydHMiOiAxLCAidGVtcF9yYW5nZSI6IFsyMC44LCAyNC4zXSwgImNvcnJfdGVtcF9pbmRleCI6IC0wLjAyMywgImNvcnJfYXVkaXRfaW5kZXgiOiBudWxsLCAibWVtX2RyaWZ0IjogWzIsIDJdLCAiYXVkaXRfZHJpZnQiOiBbMjEwNCwgMjEwNF0sICJ2ZXJkaWN0IjogIuaXoOWNleWQkeazhOa8jyIsICJhcHBsaWVkIjogZmFsc2V9LCAiYXBwbGllZCI6IGZhbHNlLCAibm90ZSI6ICLlj6ror7vnu4jmgIHvvJvkuI3lkK/liqjmlrDph4fmoLfjgIHkuI3lhpkgYXVkaXQifQpbTV9FTkRdCkVORApbTVUyNV9FTkRdCkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-24T02:56:12Z",
+  "received_at": "2026-12-24T02:57:28Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
