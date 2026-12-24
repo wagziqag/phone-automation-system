@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:12:52Z",
+  "schema_version": "2",
+  "cmd_id": "81ea2fc2aeac",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "81ea2fc2aeac",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_CONT1_BEGIN\nC1_PID\nC2_STATE\nRS running False iter 1744 incon 19889 age_s 737\nCS pass 0 hit 12 age_s 510\nGATE_age 555\nHALT False\nC3_TICK\n    import glob; t=[]; [t.append(d) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and b\"gate_tick\" in open(d,\"rb\").read()]; print(\"TICK_INSTANCES\",len(t))\n                                                                                  ^^\nNameError: name 'os' is not defined. Did you forget to import 'os'?\nC4_9527\n200\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:12:45Z",
+    "elapsed_ms": 304,
+    "cmd_sha256": "e499d0f6b558822d",
+    "cmd_len": 1086,
+    "cmd_head": "echo SES_CONT1_BEGIN; echo C1_PID; timeout 8 pidof com.eg.an"
+  }
+}
