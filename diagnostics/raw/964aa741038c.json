@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:02:38Z",
+  "schema_version": "2",
+  "cmd_id": "964aa741038c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "964aa741038c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_WL1_BEGIN\nWL_N 617\nWL_HEAD ['acceptgift', 'achievebesharep2p', 'actioncode', 'advertisement', 'alipay.antdodo.rpc.h5.collect', 'alipay.antdodo.rpc.h5.consumeprop']\nHAS_DISTRICTDETAIL True\nHAS_COLLECTENERGY True\nKEYS ['ok', 'error', 'whitelist']\nW2_PARAM\nITEMS 580\nS AP-cand-ancientTree-districtDetail param_type NoneType None\nS AP-cand-ancientTree-homePage param_type NoneType None\nS AP-cand-ancientTree-projectDetail param_type NoneType None\nS AP-cand-ancientTree-protect param_type NoneType None\nW3_SKIPLOG\n233:    return {\"stage\": \"canary\", \"level\": \"NO_DRYRUN_CHANNEL\", \"pass\": False,\n252:                         \"SKIP_NOT_WHITELISTED\", \"SKIP_HOST_OFFLINE\", \"NO_DRYRUN_CHANNEL\"):\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:02:29Z",
+    "elapsed_ms": 399,
+    "cmd_sha256": "914ca5a9f6f43f08",
+    "cmd_len": 1204,
+    "cmd_head": "echo SES_WL1_BEGIN; timeout 15 python3 -c 'import urllib.req"
+  }
+}
