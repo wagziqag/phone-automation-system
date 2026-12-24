@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:41:24Z",
+  "schema_version": "2",
+  "cmd_id": "0f33ef682f8f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0f33ef682f8f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[HU25_BEGIN]\n[H_BEGIN]\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"error\":\"AGENT_ZIP 未指向已落盘 zip\"}\n[GATE]\n{\"scanned\": 108, \"hits\": [], \"reject\": false, \"verdict\": \"pass\", \"applied\": false}\n[EGRESS]\n[EGRESS] True ['lan_ip']\n[REAL_E2E]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_v25h/lx04/h.txt (verified)\n[trace:4752749b331b]\n[DOCTOR]\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[H_END]\nEND\n[HU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:41:21Z",
+    "elapsed_ms": 30558,
+    "cmd_sha256": "f0e6709f905afd98",
+    "cmd_len": 973,
+    "cmd_head": "echo [HU25_BEGIN]; echo [H_BEGIN]; export AGENT_HOME=$HOME/."
+  }
+}
