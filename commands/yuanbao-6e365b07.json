@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_B_TRY2_BEGIN; P=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup/new_universal.apk; echo T1_CMD_USER0; timeout 30 cmd package install -r --user 0 $P 2>&1 | head -5; echo T2_PM; timeout 25 pm install -r --user 0 $P 2>&1 | head -5; echo T3_WHICHPM; timeout 6 which pm cmd; echo T4_IDMAP; timeout 8 cmd package list packages --user 0 2>&1 | head -3; echo END",
+  "cmd": "echo SES_B_TRY2_BEGIN; P=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/backup/new_universal.apk; echo T1_CMD_USER0; timeout 30 cmd package install -r --user 0 $P 2>&1 | head -5; echo T2_PM; timeout 25 pm install -r --user 0 $P 2>&1 | head -5; echo T3_WHICHPM; timeout 6 which pm cmd; echo T4_IDMAP; timeout 8 cmd package list packages --user 0 2>&1 | head -3; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:56:42Z",
+  "request_id": "6e365b07-5510-4b8c-9151-f98f5101de0b"
+}
