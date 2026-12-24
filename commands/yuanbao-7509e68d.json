@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V24_S_BEGIN; echo SEQ; timeout 12 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json'; echo; echo DEV; curl -s --max-time 4 http://192.168.43.103:18917/dev; echo; echo LOGS; timeout 12 adb -s 192.168.43.103:5555 shell 'tail -3 /sdcard/LX04/wawake.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; tail -3 /sdcard/LX04/watch.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"'; echo; echo YB_V24_S_END; exit 0",
+  "cmd": "echo YB_V24_S_BEGIN; echo SEQ; timeout 12 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json'; echo; echo DEV; curl -s --max-time 4 http://192.168.43.103:18917/dev; echo; echo LOGS; timeout 12 adb -s 192.168.43.103:5555 shell 'tail -3 /sdcard/LX04/wawake.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo; tail -3 /sdcard/LX04/watch.log 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"'; echo; echo YB_V24_S_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:16:37Z",
+  "request_id": "7509e68d-6ec3-4040-b6ab-848b2353f106"
+}
