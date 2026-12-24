@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V25_ALL_BEGIN; echo PS; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A | grep python3 | grep -v grep'; echo CNT; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A | grep -c python3'; echo DEV; curl -s --max-time 5 http://192.168.43.103:18917/dev; echo; echo HLTH; curl -s --max-time 5 http://192.168.43.103:18917/health; echo; echo GATE; timeout 12 adb -s 192.168.43.103:5555 shell 'ls -l /data/adb/modules/lx04-overlay-gate/ 2>/dev/null | head -12; cat /data/adb/modules/lx04-overlay-gate/module.prop 2>/dev/null | head -8'; echo HARUJS; timeout 12 adb -s 192.168.43.103:5555 shell 'head -18 /sdcard/Android/data/com.lx04.capsule/files/haru_core.js 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"'; echo; echo SEQ; timeout 12 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json'; echo; echo YB_V25_ALL_END; exit 0",
+  "cmd": "echo YB_V25_ALL_BEGIN; echo PS; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A | grep python3 | grep -v grep'; echo CNT; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A | grep -c python3'; echo DEV; curl -s --max-time 5 http://192.168.43.103:18917/dev; echo; echo HLTH; curl -s --max-time 5 http://192.168.43.103:18917/health; echo; echo GATE; timeout 12 adb -s 192.168.43.103:5555 shell 'ls -l /data/adb/modules/lx04-overlay-gate/ 2>/dev/null | head -12; cat /data/adb/modules/lx04-overlay-gate/module.prop 2>/dev/null | head -8'; echo HARUJS; timeout 12 adb -s 192.168.43.103:5555 shell 'head -18 /sdcard/Android/data/com.lx04.capsule/files/haru_core.js 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"'; echo; echo SEQ; timeout 12 adb -s 192.168.43.103:5555 shell 'cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json'; echo; echo YB_V25_ALL_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T09:13:53Z",
+  "request_id": "34af95f0-c719-4a0e-a420-dbf3e1e07b59"
+}
