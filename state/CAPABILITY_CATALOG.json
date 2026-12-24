@@ -1,0 +1,24 @@
+{
+  "schema_ver": 1,
+  "artifact": "CAPABILITY_CATALOG",
+  "updated_at": "2026-12-24 13:0x CST",
+  "state": "landed_repo_only (NOT wired into device runtime)",
+  "note": "8-field capability self-model. status 区分 [盖章]=真机已跑 / [设计态]=未落地 / [目标形态]=未接线。延迟预算只写已实测值，未实测填 null 并标待 B1 定标。",
+  "fields": ["trigger", "input", "output", "latency_budget", "failure_state", "permission_tier", "undoable", "observability_point"],
+  "catalog": [
+    {"id":"wake_asr","trigger":"能量 VAD 连续2段 + 白名单命中","input":"seg_*.pcm (12段/6s), hb.json","output":"T:<text> -> /sdcard/LX04/wake.req","latency_budget":null,"failure_state":"follow-echo / empty segs / silent","permission_tier":"P0-local","undoable":false,"observability_point":"wawake.log WAKE|FOLLOW|follow-echo","status":"[盖章]"},
+    {"id":"asr_decode","trigger":"GET 18914 /listen?seg=N&head=秒&vad=1","input":"解交织选道 + VAD + 峰值归一<=12x","output":"{ok,text,segs,ms,reason,...}","latency_budget":"883ms (干净人声5.6s, 2026-12-23)","failure_state":"reason=silent|norec|tooshort (rms<30 or peak<60)","permission_tier":"P0-local","undoable":true,"observability_point":"daemon.out [asr] text= / asrd log","status":"[盖章]"},
+    {"id":"tts_local_18918","trigger":"LOCAL_FIRST 首选","input":"text","output":"16k mono wav -> /play","latency_budget":"1.5~2.0s 新句 / ~5ms 缓存 (2026-12-23 16:0x)","failure_state":"fallback -> 18915","permission_tier":"P0-local","undoable":true,"observability_point":"say-ms tts=... play=...","status":"[盖章]"},
+    {"id":"tts_cloud_18915","trigger":"18918 失败或音质升级","input":"text","output":"16k mono wav","latency_budget":"3.8~6s 新句 / 12ms 缓存 (zi, 2026-12-24 05:01Z)","failure_state":"8s x2 -> 讯飞兜底","permission_tier":"P0-local","undoable":true,"observability_point":"ttsd3.py log / say-ms","status":"[盖章]"},
+    {"id":"tts_iflytek_fallback","trigger":"云端超时","input":"text","output":"本机讯飞出声","latency_budget":"4.1s/句","failure_state":"<=2音节静默 -> _say 补呀","permission_tier":"P0-local","undoable":true,"observability_point":"sayd /stat","status":"[盖章]"},
+    {"id":"prewarm_time","trigger":"每20s","input":"未来两分钟时间句","output":"预合成缓存","latency_budget":"tts=0, play=63~97ms 命中","failure_state":"miss -> 正常合成","permission_tier":"P0-local","undoable":true,"observability_point":"say-ms / cache dir","status":"[盖章]"},
+    {"id":"pipe_serial","trigger":"长回复 >18字","input":"按标点切句","output":"首句先播, 边播边预取 (全局1合成请求)","latency_budget":"first=294ms (split=2)","failure_state":"预取队列丢弃","permission_tier":"P0-local","undoable":true,"observability_point":"say-ms split=N first=...","status":"[盖章]"},
+    {"id":"dev_event","trigger":"设备/世界/触摸事件","input":"MI9 -> 18917/dev","output":"{ok,seq,kind,state,ts}","latency_budget":null,"failure_state":"seq 每进程计数器, 重启重置","permission_tier":"P0-local","undoable":true,"observability_point":"MI9 跨机 curl 18917/dev","status":"[盖章]"},
+    {"id":"self_check","trigger":"说 自检/体检/系统状态","input":"hb + tinymix + asrd /health","output":"我一切正常呀 或 只念异常项","latency_budget":null,"failure_state":"paused 时跳过麦克风判定","permission_tier":"P0-local","undoable":true,"observability_point":"[selfcheck] bad=[...]","status":"[盖章]"},
+    {"id":"conversation_lease","trigger":"有效 ASR 文本 AND 非ECHO_ACK AND 非BYE","input":"turn_id/trace_id + 两轮上下文","output":"lease 续期 / 四级退出 reason","latency_budget":null,"failure_state":"E1 explicit|E2 lease_expired|E3 barge_in|E4 governor","permission_tier":"需人审","undoable":true,"observability_point":"/dev kind=bye + turn.jsonl","status":"[设计态]"},
+    {"id":"dev_envelope","trigger":"任意事件","input":"msg_id/ttl_ms/schema_ver","output":"单一事件源 + 60s 去重","latency_budget":null,"failure_state":"schema_ver 不匹配 -> 兼容分支","permission_tier":"需人审","undoable":true,"observability_point":"state/EVENTS.jsonl","status":"[目标形态]"},
+    {"id":"budget_arbiter","trigger":"帧率/截屏/TTS并发/任务并发 请求","input":"MemAvailable + 温度 + 电量","output":"统一令牌桶分配","latency_budget":null,"failure_state":"降档带滞回","permission_tier":"需人审","undoable":true,"observability_point":"state/BUDGET_ARBITER.json","status":"[设计态]"},
+    {"id":"linkage_table","trigger":"12类 kind 事件","input":"{kind,pri,cool,out,act}","output":"ReactionPlan / 气泡 / 设备反哺","latency_budget":null,"failure_state":"pri<50 在 speaking/thinking 降级气泡","permission_tier":"需人审","undoable":true,"observability_point":"world.json / /dev","status":"[设计态]"},
+    {"id":"screen_to_llm","trigger":"屏幕内容进 18901","input":"screencap 缩略/差分","output":"sceneBias / ReactionPlan","latency_budget":null,"failure_state":"门禁失败即停, 不猜数值回退","permission_tier":"前置安全门禁","undoable":true,"observability_point":"18901 /health + markers","status":"[目标形态]"}
+  ]
+}
