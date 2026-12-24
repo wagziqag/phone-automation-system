@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "23b5f6773bcb",
+  "id": "e013ed134f3d",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_B_TRY2_BEGIN\nT1_CMD_USER0\n\nException occurred while executing 'install':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\n\tat com.android.server.pm.UserManagerService.getUsers(UserManagerService.java:762)\nT2_PM\ncmd: Failure calling service package: Failed transaction (2147483646)\nT3_WHICHPM\n/data/data/com.termux/files/usr/bin/pm\n/data/data/com.termux/files/usr/bin/cmd\nT4_IDMAP\npackage:com.miui.screenrecorder\npackage:com.ibike.publicbicycle.activity\npackage:mixiaba.com.Browser\nEND\n",
-  "output_b64": "U0VTX0JfVFJZMl9CRUdJTgpUMV9DTURfVVNFUjAKCkV4Y2VwdGlvbiBvY2N1cnJlZCB3aGlsZSBleGVjdXRpbmcgJ2luc3RhbGwnOgpqYXZhLmxhbmcuU2VjdXJpdHlFeGNlcHRpb246IFlvdSBlaXRoZXIgbmVlZCBNQU5BR0VfVVNFUlMgb3IgQ1JFQVRFX1VTRVJTIHBlcm1pc3Npb24gdG86IHF1ZXJ5IHVzZXJzCglhdCBjb20uYW5kcm9pZC5zZXJ2ZXIucG0uVXNlck1hbmFnZXJTZXJ2aWNlLmNoZWNrTWFuYWdlT3JDcmVhdGVVc2Vyc1Blcm1pc3Npb24oVXNlck1hbmFnZXJTZXJ2aWNlLmphdmE6MjM5NSkKCWF0IGNvbS5hbmRyb2lkLnNlcnZlci5wbS5Vc2VyTWFuYWdlclNlcnZpY2UuZ2V0VXNlcnMoVXNlck1hbmFnZXJTZXJ2aWNlLmphdmE6NzYyKQpUMl9QTQpjbWQ6IEZhaWx1cmUgY2FsbGluZyBzZXJ2aWNlIHBhY2thZ2U6IEZhaWxlZCB0cmFuc2FjdGlvbiAoMjE0NzQ4MzY0NikKVDNfV0hJQ0hQTQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9wbQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9jbWQKVDRfSURNQVAKcGFja2FnZTpjb20ubWl1aS5zY3JlZW5yZWNvcmRlcgpwYWNrYWdlOmNvbS5pYmlrZS5wdWJsaWNiaWN5Y2xlLmFjdGl2aXR5CnBhY2thZ2U6bWl4aWFiYS5jb20uQnJvd3NlcgpFTkQK",
+  "output": "SES_FIN1_BEGIN\nF1_ALIPAY\nF2_9527\nCONNECT_9527 0\nF3_RS_LOAD\n28:    private static final String STATE_FILE = \"research_state.json\";\n47:    public static ResearchState get() {\n94:            LearningCoordinator.get().onResult(ok, measured, 0L);\n194:        loadFromDisk();\n197:    private void loadFromDisk() {\n233:            ExploreLog.w(\"ResearchState loadFromDisk 失败: \" + t.getMessage());\n253:            return new File(dir, STATE_FILE);\nF4_SHIZUKU\n{\"ready\":true,\"authorized\":false,\"ts\":1792342955282}\nEND\n",
+  "output_b64": "U0VTX0ZJTjFfQkVHSU4KRjFfQUxJUEFZCkYyXzk1MjcKQ09OTkVDVF85NTI3IDAKRjNfUlNfTE9BRAoyODogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFNUQVRFX0ZJTEUgPSAicmVzZWFyY2hfc3RhdGUuanNvbiI7CjQ3OiAgICBwdWJsaWMgc3RhdGljIFJlc2VhcmNoU3RhdGUgZ2V0KCkgewo5NDogICAgICAgICAgICBMZWFybmluZ0Nvb3JkaW5hdG9yLmdldCgpLm9uUmVzdWx0KG9rLCBtZWFzdXJlZCwgMEwpOwoxOTQ6ICAgICAgICBsb2FkRnJvbURpc2soKTsKMTk3OiAgICBwcml2YXRlIHZvaWQgbG9hZEZyb21EaXNrKCkgewoyMzM6ICAgICAgICAgICAgRXhwbG9yZUxvZy53KCJSZXNlYXJjaFN0YXRlIGxvYWRGcm9tRGlzayDlpLHotKU6ICIgKyB0LmdldE1lc3NhZ2UoKSk7CjI1MzogICAgICAgICAgICByZXR1cm4gbmV3IEZpbGUoZGlyLCBTVEFURV9GSUxFKTsKRjRfU0hJWlVLVQp7InJlYWR5Ijp0cnVlLCJhdXRob3JpemVkIjpmYWxzZSwidHMiOjE3OTIzNDI5NTUyODJ9CkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-24T06:57:36Z",
+  "received_at": "2026-12-24T06:58:40Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
