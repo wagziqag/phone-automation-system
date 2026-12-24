@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:35:55Z",
+  "schema_version": "2",
+  "cmd_id": "099d38469983",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "099d38469983",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[U3J8_BEGIN]\n[U3_BEGIN]\n[GW_WRITE]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_u3/lx04/w.txt\", \"text\": \"w.txt\"}\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_u3/lx04/w.txt (verified)\n[trace:faed957f911a]\n[GW_LIST]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_u3/lx04\"}\nw.txt\n[trace:a59cc558f4c7]\n[VETOS]\n[V] []\n[OK] 2\n[SCREEN]\n[SCR] []\n[DOCTOR]\nmem_items: 2\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[U3_END]\nEND\n[U3J8_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:35:50Z",
+    "elapsed_ms": 62915,
+    "cmd_sha256": "b9b73fe6ac31c733",
+    "cmd_len": 1137,
+    "cmd_head": "echo [U3J8_BEGIN]; echo [U3_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
