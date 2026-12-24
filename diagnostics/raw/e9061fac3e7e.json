@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:15:13Z",
+  "schema_version": "2",
+  "cmd_id": "e9061fac3e7e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e9061fac3e7e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[T2B6_BEGIN]\n[T2_BEGIN]\n[DOCTOR_DBG]\n== termux-agent doctor ==\nhost     : localhost / aarch64\nsandbox  : /data/data/com.termux/files/home/.agt_t1 (所有读写仅限此处)\ngateway  : http://127.0.0.1:18901\nsmall    : 已配置: python3 /data/data/com.termux/files/home/termux-agent/tests/small_llama.py\ngw_alive : True\ngw_tools : False (plain:chat) → 文本→小模型→执行\nchat     : HTTP 200 / 正常\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 0\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[RC]=0\n[GW_WRITE]\n[GW_RECALL]\n[T2_END]\nEND\n[T2B6_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:15:08Z",
+    "elapsed_ms": 43999,
+    "cmd_sha256": "b064537575434229",
+    "cmd_len": 534,
+    "cmd_head": "echo [T2B6_BEGIN]; echo [T2_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
