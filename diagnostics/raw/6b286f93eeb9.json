@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T08:26:40Z",
+  "schema_version": "2",
+  "cmd_id": "6b286f93eeb9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6b286f93eeb9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "QS1\n31:    private static final long CHECK_INTERVAL_MS = 900_000L; // P-B3 事件驱动为主，轮询降为15分钟兜底\n150:                    Thread.sleep(CHECK_INTERVAL_MS);\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T08:26:30Z",
+    "elapsed_ms": 54,
+    "cmd_sha256": "15bd392af9b5500a",
+    "cmd_len": 227,
+    "cmd_head": "echo QS1; timeout 6 grep -n -i 'sleep\\|CHECK_INTERVAL\\|INTER"
+  }
+}
