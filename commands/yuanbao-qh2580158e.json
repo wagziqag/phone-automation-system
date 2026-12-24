@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QH25_BEGIN]; echo [QH_BEGIN]; timeout 20 python3 -c '\nimport urllib.request,json\nfor p in (\"/health\",\"/v1/models\"):\n    try:\n        with urllib.request.urlopen(\"http://127.0.0.1:18901\"+p,timeout=6) as r:\n            t=r.read().decode(\"utf-8\",\"ignore\")\n        try:\n            d=json.loads(t)\n            keys=(\"alive_tiers\",\"cooldown_until\",\"last_error\",\"sensitive_policy\",\"tier_timeout_s\",\"cooldown_s\")\n            print(\"[GW]\",p,r.status,{k:d.get(k) for k in keys if k in d},\"models\",len(d.get(\"data\",[])))\n        except Exception: print(\"[GW]\",p,r.status,t[:160])\n    except Exception as e: print(\"[GW]\",p,type(e).__name__,str(e)[:100])\n' </dev/null; echo [QH_END]; echo END; echo [QH25_END]; echo END"
+}
