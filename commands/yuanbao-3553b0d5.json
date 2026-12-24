@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DRY2_BEGIN; echo P1_POSTIMPL; timeout 8 sed -n '190,200p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; echo P2_PROBE; timeout 15 python3 -c 'import urllib.request,json; B=\"http://127.0.0.1:9527\"; [print(\"GET\",p,(lambda r:(r.status,r.read(120)))(urllib.request.urlopen(B+p,timeout=3))) for p in [\"/health\",\"/api/dryrun/execute\"]]' 2>&1 | head -6; echo P3_AM; timeout 6 which monkey am; echo P4_CURL; timeout 8 curl -s -m 3 -o /dev/null -w '%{http_code}' http://127.0.0.1:9527/health; echo; echo END",
+  "cmd": "echo SES_DRY2_BEGIN; echo P1_POSTIMPL; timeout 8 sed -n '190,200p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; echo P2_PROBE; timeout 15 python3 -c 'import urllib.request,json; B=\"http://127.0.0.1:9527\"; [print(\"GET\",p,(lambda r:(r.status,r.read(120)))(urllib.request.urlopen(B+p,timeout=3))) for p in [\"/health\",\"/api/dryrun/execute\"]]' 2>&1 | head -6; echo P3_AM; timeout 6 which monkey am; echo P4_CURL; timeout 8 curl -s -m 3 -o /dev/null -w '%{http_code}' http://127.0.0.1:9527/health; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:59:10Z",
+  "request_id": "3553b0d5-f446-4e12-87f4-39d1055a3ef4"
+}
