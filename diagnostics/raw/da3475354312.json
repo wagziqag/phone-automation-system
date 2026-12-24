@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:42:45Z",
+  "schema_version": "2",
+  "cmd_id": "da3475354312",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "da3475354312",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_MISC1_BEGIN\nM1_COUNTS\nsetQueueBusy 1\nsetContractDirty 1\nsetManualPaused 1\ntriggerOnce 3\nM2_ROLLOVER\n        rollback = 0;\n        dirty = 0;\n        costSum = 0L;\n        costSamples = 0;\n        dayStartMs = System.currentTimeMillis();\n    }\n\n    private void rolloverIfNeeded() {\n        long now = System.currentTimeMillis();\n        if (now - dayStartMs >= DAY_MS) {\n            budget.resetDay();\n            rollouts = 0;\n            verified = 0;\n            rollback = 0;\n            dirty = 0;\n            costSum = 0L;\n            costSamples = 0;\n            dayStartMs = now;\n        }\n    }\n}\nM3_ROUTE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/jshook/JsHookAdapter.java:2\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:42:41Z",
+    "elapsed_ms": 142,
+    "cmd_sha256": "ecd9bdb5958e42a2",
+    "cmd_len": 510,
+    "cmd_head": "echo SES_MISC1_BEGIN; P=/data/data/com.termux/files/home/Ses"
+  }
+}
