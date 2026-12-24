@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:52:06Z",
+  "schema_version": "2",
+  "cmd_id": "2f41346c9b2d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2f41346c9b2d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_AB_CK1_BEGIN\nA5_STEPS\n2:\"\"\"_p112_run: gate_tick 周期入口(P112 感知自愈/漂移/评分/胶囊)\n59:    steps.append(_step(\"gate3_canary\", lambda: __import__(\"gate3\").canary_tick()))\n61:    steps.append(_step(\"gate3_gray_guard\", _gray_guard))\nA6_SH\n-rwx------. 1 u0_a264 u0_a264 823 Nov 28 09:23 /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\n#!/data/data/com.termux/files/usr/bin/bash\n# MARVIS: 门禁周期触发（gate_lint / gate_shadow / gate_canary），仅读 telemetry 并重写 gate_report.json\nLOG=/sdcard/es_gate.log\nINTERVAL=${GATE_INTERVAL:-1800}\nSD=/data/data/com.termux/files/home/Sesame-AG/serve-debug\nwhile true; do\n  code=$(c\nA7_CRON\nB5_BADGE\npackage: name='fansirsqi.xposed.sesame' versionCode='49' versionName='0.9.9-debug' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'\nminSdkVersion:'26'\ntargetSdkVersion:'36'\nB6_SIG\nV2 Signer: certificate DN: C=US, O=Android, CN=Android Debug\nV2 Signer: certificate SHA-256 digest: b0352e8a229b63475da0d1fe0ac38be5b39c89ed08913516c57498df2446eb04\nV2 Signer: certificate SHA-1 digest: 4e4fbed35198d5def0b23d054a74d7ff55a5be05\nV2 Signer: certificate MD5 digest: 1862c11c925b075d6128a8d8cc81516e\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:52:02Z",
+    "elapsed_ms": 1113,
+    "cmd_sha256": "be3224b1b05fb1c1",
+    "cmd_len": 744,
+    "cmd_head": "echo SES_AB_CK1_BEGIN; D=/data/data/com.termux/files/home/Se"
+  }
+}
