@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:20:32Z",
+  "schema_version": "2",
+  "cmd_id": "5e78a9e50448",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5e78a9e50448",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_POST1_BEGIN\nX1_CALLERS\n192:def _post(path, body, timeout=25):\n215:            r = _post(p, body)\nX2_LINE233\n                return {\"stage\": \"canary\", \"level\": \"SKIP_NOT_WHITELISTED\", \"pass\": False,\n                        \"endpoint\": p, \"note\": \"方法不在 dryrun 白名单, 需先加白\", \"error\": e}\n            errs.append(\"%s:%s\" % (p, e))\n        except Exception as e:\n            errs.append(\"%s:%s\" % (p, str(e)[:50]))\n    return {\"stage\": \"canary\", \"level\": \"NO_DRYRUN_CHANNEL\", \"pass\": False,\n            \"note\": \"未找到可用 dryrun 通道\", \"detail\": errs[:3]}\n\n\ndef run_gate(item, confirmed=False):\n    l1 = lint(item)\n    if not l1[\"pass\"]:\n        return {\"verdict\": \"REJECT_LINT\", \"stages\": [l1]}\nX3_POSTTIMING\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\nX4_STATE\niter 1750 rs_age 9\ncs_pass 0 hit 12 cs_age 973\nev_n 200 verdicts ['inconclusive', 'inconclusive', 'inconclusive']\ngate_age 32\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:20:29Z",
+    "elapsed_ms": 4405,
+    "cmd_sha256": "89bf8ad29e64a457",
+    "cmd_len": 1470,
+    "cmd_head": "echo SES_POST1_BEGIN; D=/data/data/com.termux/files/home/Ses"
+  }
+}
