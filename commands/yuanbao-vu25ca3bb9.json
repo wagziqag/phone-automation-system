@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [VU25_BEGIN]; echo [V_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_HOME=$HOME/.agt_v26s AGENT_ZIP=$HOME/_v265.zip AGENT_GW=http://127.0.0.1:18901; cd $HOME/termux-agent; echo [S8_DONE]; timeout 15 python3 scripts/state.py done S8 \"证据交付：6 份回执(6965edf5c03b/27b833fbc104/391286926acc 等)+256/256 单测+Q_SUITE 8/8+剩余风险 Q1-Q8 人审项\" \"v26.5_推进排查分析报告.md\" 2>&1 | tail -n 1; echo [FINAL_SHOW]; timeout 15 python3 scripts/state.py show 2>&1 | tail -n 1; echo [STATE_MQTT]; timeout 10 python3 -c 'import json;s=json.load(open(\"/data/data/com.termux/files/home/state.json\"));print(\"[STATE]\",s[\"mqtt\"][\"broker_online\"],len(s[\"gateway\"][\"tiers\"]),s[\"gateway\"][\"sensitive_policy\"],s[\"step_index\"])' </dev/null; echo [V_END]; echo END; echo [VU25_END]; echo END"
+}
