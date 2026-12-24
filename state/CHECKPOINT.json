@@ -1,8 +1,8 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_1255_v9",
-  "updated_at": "2026-12-24 12:5x CST (paper fold of v9 verify; no device writes)",
-  "updated_by": "yuanbao (single-writer fold from EVENTS.jsonl)",
+  "checkpoint_id": "ckpt_20261224_130x_v11",
+  "updated_at": "2026-12-24 13:0x CST (single-writer fold, synced to GitHub main)",
+  "updated_by": "yuanbao (single-writer fold from EVENTS.jsonl, 3 stamps)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
   "version_quad": {
@@ -12,15 +12,15 @@
     "prompt_version": "MARVIS_v5_真机校准整合稿 / LX04_MI9_v8"
   },
   "resume": {
-    "step_index": 9,
-    "resume_from": "S0 地基（能力目录/预算仲裁器/schema registry 零编译）",
-    "next_action": "按 §15 一键自检复核 → 再出 S0 三件套 diff（改动+备份+回滚），等点头；先裁决 haru_ctl.py 归属",
+    "step_index": 10,
+    "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
+    "next_action": "出 S1 呈现层 diff（改动+备份+回滚）等点头；先裁决 haru_ctl.py 归属；不擅自改设备运行链",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
   },
   "progress": {
-    "bar": "[█████████░░░] 9/13",
+    "bar": "[██████████░░] 10/13",
     "stages": [
       {
         "i": 0,
@@ -79,8 +79,8 @@
       {
         "i": 9,
         "name": "S0 地基三件套（能力目录/预算仲裁器/schema registry）",
-        "state": "active",
-        "evidence": "未落地，零编译可做"
+        "state": "done",
+        "evidence": "CAPABILITY_CATALOG/BUDGET_ARBITER/SCHEMA_REGISTRY landed in state/ + MI9 real-device read-back 200/parsed (receipts/c6dfaa4cabea); landed_repo_only NOT wired"
       },
       {
         "i": 10,
@@ -142,7 +142,7 @@
   "contract": {
     "read_this": "state/CHECKPOINT.json (GitHub repo wagziqag/phone-automation-system, branch main)",
     "read_how": "Contents API GET -> content field base64 decode; NEVER raw.githubusercontent.com",
-    "write_all_results_to": "state/EVENTS.jsonl (append-only). Local fold done at seq=8; pushing CHECKPOINT.json/EVENTS.jsonl to GitHub main needs approval.",
+    "write_all_results_to": "state/EVENTS.jsonl (append-only). Local fold + GitHub PUT both done at offset=11.",
     "fold_rule": "CHECKPOINT.json is regenerated ONLY by the single writer by replaying EVENTS.jsonl from ledger_offset; direct hand-edit of CHECKPOINT is forbidden",
     "concurrency": "Contents API PUT with expected sha (optimistic lock); 400/409 refresh+retry (1.5/3/4.5/6s); msg_id 60s dedup; schema_ver mismatch -> compat branch + report, no crash",
     "mirror": "runner mirrors CHECKPOINT to Gitee root state.json / STATE.md / heartbeat.json; latest.json is NOT authoritative (concurrently overwritten)",
@@ -150,20 +150,21 @@
     "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 8,
+  "ledger_offset": 11,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
-    "receipt": "f224f05f1389",
-    "received_at": "2026-12-24T04:50:45Z",
+    "receipt": "c6dfaa4cabea",
+    "received_at": "2026-12-24T05:03:52Z",
     "status": "ok",
     "exit": 0,
-    "route": "OPEN/OPEN/Digital MIC, DMIC/AMIC Data Gen Switch Off (matches should_be)",
-    "hb": "rms=3 peak=14 quiet=985 thr=200 floor=60 ring=3,3,4,4,4,4,3,3 state=gated paused=false",
-    "dev": "ok=true seq=5 kind=cam state=motion (seq RESET from 22 => live counter, only monotonic within a process life)",
-    "ports": "18918/18914/18901 /health=200; 18915 /health=404 (wrong probe path, NOT a dead service; /tts?text= is the route)",
-    "mem": "MemAvailable 305296K, HighFree 10308K (both better than 2026-12-24 01:2x baseline)",
-    "processes": "5 daemons present but pids changed; EXTRA 15303 python3 haru_ctl.py (concurrent-session injected 6th daemon, same class as scenewatch) + 32701 [python3]",
-    "channel": "first batch V9TEST_END produced run 51512002522 failure (Gitee PUT unstable window); second batch with NEW command succeeded, old command NOT replayed"
+    "s0_files": "5/5 http 200 from MI9; CATALOG 14 / ARBITER 6 dims params_cal null / SCHEMAS 7",
+    "dev": "ok=true seq=56 kind=cam state=motion (45->56 monotonic within process life)",
+    "prior_receipts": [
+      "f224f05f1389",
+      "ebc2c6b78a2b"
+    ],
+    "channel": "all batches used NEW commands; no replay of already-executed commands",
+    "note": "stage 9 done = repo-landed + device-readable, NOT runtime-wired"
   }
 }
