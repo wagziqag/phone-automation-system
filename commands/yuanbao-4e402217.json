@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_ST1_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo S1_STATUS; timeout 8 cat $S/config/2088312434666766/status.json 2>/dev/null | head -c 600; echo; echo S2_RECENT; timeout 20 find $S -type f -newermt '2026-12-24 13:00' 2>/dev/null | head -30; echo S3_LEARN; timeout 15 find $S -type f \\( -name '*learn*' -o -name '*status*' -o -name '*summary*' \\) 2>/dev/null | head -20; echo END",
+  "cmd": "echo SES_ST1_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo S1_STATUS; timeout 8 cat $S/config/2088312434666766/status.json 2>/dev/null | head -c 600; echo; echo S2_RECENT; timeout 20 find $S -type f -newermt '2026-12-24 13:00' 2>/dev/null | head -30; echo S3_LEARN; timeout 15 find $S -type f \\( -name '*learn*' -o -name '*status*' -o -name '*summary*' \\) 2>/dev/null | head -20; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:08:04Z",
+  "request_id": "4e402217-d147-4e4f-94e7-67f276333b62"
+}
