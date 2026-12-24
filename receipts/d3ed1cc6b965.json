@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "d3ed1cc6b965",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[AU25_BEGIN]\n[A_BEGIN]\n[ZIP] 171861\n[VERIFY] 包内 VERSION=v25.0 cfg_hash=51858a89235a004208d7eb9288bc672cfa57b70f00bd48119a22e6a7cfaf01cb\n[END]\n[UNIT]\n\n合计 243 项：PASS 243 / FAIL 0\n[U1_FACTS]\n{\"facts_version\": \"v25.0\", \"issues\": [], \"ok\": true, \"applied\": false}\n[U2_NEVER]\n{\"checked_items\": 19, \"hits\": [{\"id\": \"N-02\", \"item\": \"缓存网关文本降级\", \"class\": \"never\"}], \"verdict\": \"回归：命中不做清单\", \"applied\": false}\n[U4_TIMELINE]\n{\"rules\": 6, \"issues\": [\"voice_lease 8s < 真网关 12s 超时窗口\"], \"known_tension\": [\"voice_lease 8s < 真网关 12s 超时窗口\"], \"ok\": true, \"note\": \"known_tension 为已记录的设计张力，不作阻断\", \"applied\": false}\n[U6_COVERAGE]\n{\"landing_items\": 22, \"unit_cases\": 243, \"no_test\": [], \"orphan_cases\": [], \"namespace_collision\": true, \"historical_refs\": 13, \"note\": \"Y76: M/N 前缀跨迭代复用，见 GLOSSARY/ID_NAMESPACE；需分代前缀\", \"ok\": true, \"applied\": false}\n[A_END]\nEND\n[AU25_END]\nEND\n",
+  "output_b64": "W0FVMjVfQkVHSU5dCltBX0JFR0lOXQpbWklQXSAxNzE4NjEKW1ZFUklGWV0g5YyF5YaFIFZFUlNJT049djI1LjAgY2ZnX2hhc2g9NTE4NThhODkyMzVhMDA0MjA4ZDdlYjkyODhiYzY3MmNmYTU3YjcwZjAwYmQ0ODExOWEyMmU2YTdjZmFmMDFjYgpbRU5EXQpbVU5JVF0KCuWQiOiuoSAyNDMg6aG577yaUEFTUyAyNDMgLyBGQUlMIDAKW1UxX0ZBQ1RTXQp7ImZhY3RzX3ZlcnNpb24iOiAidjI1LjAiLCAiaXNzdWVzIjogW10sICJvayI6IHRydWUsICJhcHBsaWVkIjogZmFsc2V9CltVMl9ORVZFUl0KeyJjaGVja2VkX2l0ZW1zIjogMTksICJoaXRzIjogW3siaWQiOiAiTi0wMiIsICJpdGVtIjogIue8k+WtmOe9keWFs+aWh+acrOmZjee6pyIsICJjbGFzcyI6ICJuZXZlciJ9XSwgInZlcmRpY3QiOiAi5Zue5b2S77ya5ZG95Lit5LiN5YGa5riF5Y2VIiwgImFwcGxpZWQiOiBmYWxzZX0KW1U0X1RJTUVMSU5FXQp7InJ1bGVzIjogNiwgImlzc3VlcyI6IFsidm9pY2VfbGVhc2UgOHMgPCDnnJ/nvZHlhbMgMTJzIOi2heaXtueql+WPoyJdLCAia25vd25fdGVuc2lvbiI6IFsidm9pY2VfbGVhc2UgOHMgPCDnnJ/nvZHlhbMgMTJzIOi2heaXtueql+WPoyJdLCAib2siOiB0cnVlLCAibm90ZSI6ICJrbm93bl90ZW5zaW9uIOS4uuW3suiusOW9leeahOiuvuiuoeW8oOWKm++8jOS4jeS9nOmYu+aWrSIsICJhcHBsaWVkIjogZmFsc2V9CltVNl9DT1ZFUkFHRV0KeyJsYW5kaW5nX2l0ZW1zIjogMjIsICJ1bml0X2Nhc2VzIjogMjQzLCAibm9fdGVzdCI6IFtdLCAib3JwaGFuX2Nhc2VzIjogW10sICJuYW1lc3BhY2VfY29sbGlzaW9uIjogdHJ1ZSwgImhpc3RvcmljYWxfcmVmcyI6IDEzLCAibm90ZSI6ICJZNzY6IE0vTiDliY3nvIDot6jov63ku6PlpI3nlKjvvIzop4EgR0xPU1NBUlkvSURfTkFNRVNQQUNF77yb6ZyA5YiG5Luj5YmN57yAIiwgIm9rIjogdHJ1ZSwgImFwcGxpZWQiOiBmYWxzZX0KW0FfRU5EXQpFTkQKW0FVMjVfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T02:21:45Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
