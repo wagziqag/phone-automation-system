@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [MU25_BEGIN]; echo [M_BEGIN]; export AGENT_HOME=$HOME/.agt_v25k LONGRUN_INTERVAL_S=5; cd $HOME/termux-agent; sleep 25; echo [STATUS]; timeout 15 python3 scripts/longrun.py status $AGENT_HOME/xdim_run 2>&1 | tail -n 1; echo [JOIN]; timeout 20 python3 scripts/longrun.py join $AGENT_HOME/xdim_run 2>&1 | tail -n 2; echo [ANALYZE]; timeout 20 python3 scripts/longrun_analyze.py $AGENT_HOME/xdim_run 2>&1 | tail -n 1; echo [FINAL]; timeout 20 python3 scripts/longrun_final.py $AGENT_HOME/xdim_run 2>&1 | tail -n 1; echo [M_END]; echo END; echo [MU25_END]; echo END"
+}
