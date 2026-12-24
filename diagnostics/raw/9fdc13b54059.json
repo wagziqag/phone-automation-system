@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:28:18Z",
+  "schema_version": "2",
+  "cmd_id": "9fdc13b54059",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9fdc13b54059",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BUILD4_BEGIN\nLOG_TAIL\ni/xposed/sesame/util/maps/IdMaps.kt:89:28 Unnecessary safe call on a non-null receiver of type 'File'.\n\n> Task :app:compileDebugJavaWithJavac\n> Task :app:processDebugJavaRes UP-TO-DATE\n> Task :app:mergeDebugJavaResource UP-TO-DATE\n> Task :app:transformDebugClassesWithAsm\n> Task :app:dexBuilderDebug\n> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE\n> Task :app:mergeProjectDexDebug\n> Task :app:packageDebug\n> Task :app:assembleDebug\n> Task :app:createDebugApkListingFileRedirect UP-TO-DATE\n\nBUILD SUCCESSFUL in 2m 45s\n40 actionable tasks: 6 executed, 34 up-to-date\nConfiguration cache entry reused.\n\nFLAGS\n1\nPROC\nAPK\n2026-12-24 14:27:38.784993224 +0800 36198218 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:28:07Z",
+    "elapsed_ms": 55114,
+    "cmd_sha256": "32ce9be49d5ba2fb",
+    "cmd_len": 455,
+    "cmd_head": "echo SES_BUILD4_BEGIN; sleep 55; echo LOG_TAIL; timeout 8 ta"
+  }
+}
