@@ -1,0 +1,169 @@
+{
+  "schema_ver": 2,
+  "checkpoint_id": "ckpt_20261224_1255_v9",
+  "updated_at": "2026-12-24 12:5x CST (paper fold of v9 verify; no device writes)",
+  "updated_by": "yuanbao (single-writer fold from EVENTS.jsonl)",
+  "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
+  "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
+  "version_quad": {
+    "run_schema_ver": 2,
+    "workflow_version": "relay_catcher(260s)+await_result(180s) dual fallback MUST stay",
+    "tool_contract_ver": "three-field queue: cmd_id(12hex)/command/_ts; result_queue schema_version=2",
+    "prompt_version": "MARVIS_v5_真机校准整合稿 / LX04_MI9_v8"
+  },
+  "resume": {
+    "step_index": 9,
+    "resume_from": "S0 地基（能力目录/预算仲裁器/schema registry 零编译）",
+    "next_action": "按 §15 一键自检复核 → 再出 S0 三件套 diff（改动+备份+回滚），等点头；先裁决 haru_ctl.py 归属",
+    "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
+    "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
+    "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
+  },
+  "progress": {
+    "bar": "[█████████░░░] 9/13",
+    "stages": [
+      {
+        "i": 0,
+        "name": "观测可信通道",
+        "state": "done",
+        "evidence": "send/latest/wait/dlq + contents API base64 + receipts full scan"
+      },
+      {
+        "i": 1,
+        "name": "应然/实然分栏 + 事实台账带时刻",
+        "state": "done",
+        "evidence": "v5/v6/v8 台账，5 类标注"
+      },
+      {
+        "i": 2,
+        "name": "P0 物理前提（数字麦路由）",
+        "state": "done",
+        "evidence": "V7A/V7B/V7C Mux 自愈到 OPEN/OPEN/Digital MIC"
+      },
+      {
+        "i": 3,
+        "name": "真人唤醒链",
+        "state": "done",
+        "evidence": "wawake.log 15:09:45 WAKE -> 15:09:53 FOLLOW"
+      },
+      {
+        "i": 4,
+        "name": "答复链 + 三级 TTS + 七件套",
+        "state": "done",
+        "evidence": "say-ms tts=1540 / tts=0 预合成命中"
+      },
+      {
+        "i": 5,
+        "name": "/dev 单一事件源复活",
+        "state": "done",
+        "evidence": "MI9 跨机 seq=22 kind=cam state=motion"
+      },
+      {
+        "i": 6,
+        "name": "自启唯一守护 + 5 进程",
+        "state": "done",
+        "evidence": "lxwatch 12s / lx_recover.sh v3 / 双轨开机"
+      },
+      {
+        "i": 7,
+        "name": "内存五病分型 + capsule 重设计",
+        "state": "done",
+        "evidence": "2026-12-24 三批 procrank/meminfo/zram"
+      },
+      {
+        "i": 8,
+        "name": "haru 四维度原型 + 连续对话穷举",
+        "state": "done(paper)",
+        "evidence": "haru_model_v2.html / v8 §7 / 上轮穷举"
+      },
+      {
+        "i": 9,
+        "name": "S0 地基三件套（能力目录/预算仲裁器/schema registry）",
+        "state": "active",
+        "evidence": "未落地，零编译可做"
+      },
+      {
+        "i": 10,
+        "name": "呈现层：LXVoice/AUTO_MUTE/learn.on/l2d.on",
+        "state": "todo",
+        "evidence": "需人审"
+      },
+      {
+        "i": 11,
+        "name": "安全门禁前置 + 屏幕内容进 18901",
+        "state": "todo",
+        "evidence": "必须在进 LLM 之前"
+      },
+      {
+        "i": 12,
+        "name": "系统级 LMK/swappiness/zram 三件套 + 断链自跑收尾",
+        "state": "todo",
+        "evidence": "恢复 LMK 前须先固化 oom_adj 白名单"
+      }
+    ]
+  },
+  "real_state": {
+    "observed_at": "V7A/V7B/V7C 批次 + 2026-12-24 01:2x 内存三批（68873c27be34 / 0e85135e3ef2 / ddeffa7152f2）；本回合未发新探针",
+    "audio_route": {
+      "should_be": "Left/Right PGA Mux = OPEN/OPEN; AIF TX Mux = Digital MIC; DMIC & AMIC Data Gen Switch = Off; AIN Mux = INT ADC",
+      "actual": "SAME AS should_be (self-healed; no reset needed)",
+      "forbidden": "CH0/CH1 + Analog MIC => full-scale self-noise rms~20359 peak~28814, kills Xiaoai too",
+      "hb": "rms=6 ring=6,4,5,5,4,5,5,5 thr=200 floor=60 paused=false (quiet baseline rms 4~6)"
+    },
+    "wake": "wake_asr.py v3 ASR-wake (kwsd2 retired); whitelist + ECHO_ACK 8 items; ack.wav 26008B ~0.81s; FOLLOW=10.0; THR_MIN=30; QUIET_K=1.35; cooling 1.0s",
+    "asr": "MI9:18914 paraformer-zh-small int8; seg<=16; rms<30 or peak<60 => silent; <=12x peak norm",
+    "tts": "18918 sherpa VITS 1.5~2.0s (main) > 18915 edge 3.8~6s > LX04 iFlytek 4.1s (offline must-sound); PREWARM_TIME/PIPE_SERIAL/TTS_ONE/LOCAL_FIRST/8s x2/say-ms/cache-layers all landed",
+    "dev_event": "18917/dev alive via MI9 cross-device curl; seq is a live counter (only require monotonic increase); LX04 local curl may return empty, NEVER judge dead from that",
+    "processes": "exactly 5 python3: lxwatch.py / lx04/agent_server.py / sayd.py / wake_daemon.py / wake_asr.py; scenewatch(10450) injected by concurrent session, NOT in the 5",
+    "selfstart": "lxwatch 12s unique guard (+[freeze] tick3 cleared); lx_recover.sh v3; Magisk 99-lxvoice.sh + Termux:Boot 60-lx-voice.sh dual idempotent",
+    "memory": "MemTotal 996900K / MemAvailable 245648K / Cached 218560K; anon ~259MB; zram compr 97.9% writes 2495259; swappiness=100; LMK minfree all 0; HighFree 4380K; capsule PSS 130643K peak, 151812K->136934K (-14.5MB/166s) is reclaimable fluctuation NOT leak",
+    "gateway": "18901 omni_fallback_gateway; 4 alive_tiers; cooldown_s/tier_timeout_s=30/30; sensitive_policy=trusted-only+503; ~/.omni_markers.json 4 items",
+    "ports_pointer": "see MARVIS_v5 §5 / LX04_v8 port table; do not overwrite stamped ports with planned ones",
+    "redlines": "sensitive trusted-only 503; no raw.githubusercontent.com; no force-stop launcher; MQTT broker MI9-only; LX04 no new daemons; APK via build8.sh A1 gray"
+  },
+  "ledger": {
+    "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
+    "overturned": [
+      "LX04 has its own MQTT client_id to be filled -> NO independent id, merged into agent",
+      "/dev seq=0 dead -> alive",
+      "KWS kwsd2 wake -> wake_asr ASR-wake, real-person stamped",
+      "reply-chain 8s / real-person chain unstamped -> 3s class, real-person stamped",
+      "CH0/CH1/Analog MIC as reset recipe -> that is the WRONG route",
+      "20s periodic Mux overwrite -> guard file deleted by concurrent session",
+      "capsule PSS leak -> reclaimable fluctuation",
+      "freeze requires full reboot -> lxwatch [freeze] built-in",
+      "runc.py local relay -> does not exist in this chain",
+      "/dev seq=22 was a per-process counter: now seq=5 after restart; never treat seq absolute value as fact"
+    ],
+    "not_done": "LiveWallpaper; .lxp entity; voice_lease/ttl_ms/msg_id envelope; LRU 8MB+150MB; capsule_state.sqlite; lip-sync (l2d.on=0); B1 three-distance baseline; dual persona; CapsuleStage.setIntent; 18200->18901; /dev->ReactionPlan; haru four-dimension onboard; conversation lease+BYE; 18901 source restriction (pick 1 of 3)",
+    "pending_verify": "v4 §8~§18 truncated; Gitee 7 branches; v38/v48.1; VAD_CEIL; kwsd2 trailing args; tokens.txt path; AGENT_* in .agt_* grep miss; sensitive 503 needs http.client single probe (curl 000 != 503)",
+    "pending_verify_note": "haru_ctl.py ownership / 18915 correct probe / sensitive 503 http.client single probe"
+  },
+  "contract": {
+    "read_this": "state/CHECKPOINT.json (GitHub repo wagziqag/phone-automation-system, branch main)",
+    "read_how": "Contents API GET -> content field base64 decode; NEVER raw.githubusercontent.com",
+    "write_all_results_to": "state/EVENTS.jsonl (append-only). Local fold done at seq=8; pushing CHECKPOINT.json/EVENTS.jsonl to GitHub main needs approval.",
+    "fold_rule": "CHECKPOINT.json is regenerated ONLY by the single writer by replaying EVENTS.jsonl from ledger_offset; direct hand-edit of CHECKPOINT is forbidden",
+    "concurrency": "Contents API PUT with expected sha (optimistic lock); 400/409 refresh+retry (1.5/3/4.5/6s); msg_id 60s dedup; schema_ver mismatch -> compat branch + report, no crash",
+    "mirror": "runner mirrors CHECKPOINT to Gitee root state.json / STATE.md / heartbeat.json; latest.json is NOT authoritative (concurrently overwritten)",
+    "evidence": "receipts/<id>.json + diagnostics/catcher.json + diagnostics/gitee-snapshot.json (may be stale, needs snapshot_ts field) stay as-is; compiled conclusions verified by persistent artifact mtime",
+    "discipline": "every task ends with: read CHECKPOINT -> continue at step_index -> append EVENTS -> single-writer fold -> update progress bar + updated_at + ledger_offset -> report evidence + residual risk"
+  },
+  "ledger_path": "state/EVENTS.jsonl",
+  "ledger_offset": 8,
+  "expected_sha": "<fill from Contents API GET on write; never hardcode>",
+  "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
+  "verify": {
+    "receipt": "f224f05f1389",
+    "received_at": "2026-12-24T04:50:45Z",
+    "status": "ok",
+    "exit": 0,
+    "route": "OPEN/OPEN/Digital MIC, DMIC/AMIC Data Gen Switch Off (matches should_be)",
+    "hb": "rms=3 peak=14 quiet=985 thr=200 floor=60 ring=3,3,4,4,4,4,3,3 state=gated paused=false",
+    "dev": "ok=true seq=5 kind=cam state=motion (seq RESET from 22 => live counter, only monotonic within a process life)",
+    "ports": "18918/18914/18901 /health=200; 18915 /health=404 (wrong probe path, NOT a dead service; /tts?text= is the route)",
+    "mem": "MemAvailable 305296K, HighFree 10308K (both better than 2026-12-24 01:2x baseline)",
+    "processes": "5 daemons present but pids changed; EXTRA 15303 python3 haru_ctl.py (concurrent-session injected 6th daemon, same class as scenewatch) + 32701 [python3]",
+    "channel": "first batch V9TEST_END produced run 51512002522 failure (Gitee PUT unstable window); second batch with NEW command succeeded, old command NOT replayed"
+  }
+}
