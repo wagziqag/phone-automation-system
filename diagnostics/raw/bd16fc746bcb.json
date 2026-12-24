@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:34:49Z",
+  "schema_version": "2",
+  "cmd_id": "bd16fc746bcb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bd16fc746bcb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[Q1A_BEGIN]\n[Q1A_BEGIN]\n[ZIP] 217936\n[VERIFY] 包内 VERSION=v27.5 cfg_hash=bbc14fbefb455e8a564a882d2d5a2eece0e28b535b9b658b0a785621b947cb04\n[END]\n[GATE_ON]\n{\"enabled\": true, \"updated_at\": \"2026-12-24T04:34:42Z\", \"reason\": \"user_release_Q1\", \"scope\": \"LX04 18917 /face 上屏消费方；零遮挡、不新增常驻\", \"rollback\": \"python3 scripts/present_gate.py off\"}\n[PUSH_BATCH]\n[PUSH] True\n[BATCH] n= 1 send_enabled= True\n[SEND_REAL]\n{\"enabled\": true, \"gate\": true, \"env\": \"1\", \"url\": \"http://192.168.43.103:18917/face\", \"outbox_rows\": 1, \"sent\": 1, \"failed\": 0, \"remaining\": 0, \"results\": [{\"sent\": true, \"reason\": \"ok\", \"http\": 200, \"verified\": true, \"text\": \"网关有点慢，先不动手\", \"trace_id\": \"q1_release_001\"}], \"dry_run\": false, \"zero_overlay\": true, \"lx04_process_added\": false, \"applied\": true}\n[Q1_SUITE]\n[Q1_gate] OK {\"enabled\": true, \"rollback\": \"python3 scripts/present_gate.py off\"}\n[Q1_env] OK {\"env\": \"1\", \"effective\": true}\n[Q1_consumer] OK {\"consumer\": \"lx04:18917/face\", \"http\": 200, \"resp\": \"ok state=idle text=\", \"zero_overlay\": true, \"lx04_process_added\": false}\n[Q1_egress_guard] OK {\"reason\": \"egress_guard:egress_reject\"}\n[Q1_egress_redact] OK {\"hits\": [\"match_code\", \"lan_ip\"], \"text\": \"内网 [lan_ip:192.16] 匹配码 [match_code:820715]\"}\n[Q1_sent] OK {\"verified_rows\": 1, \"last_text\": \"网关有点慢，先不动手\", \"last_trace\": \"q1_release_001\"}\n[Q1_confirmed_consume] OK {\"outbox_remaining\": 0, \"note\": \"只有回读一致才移除；失败保留待重试\"}\n[Q1_rollback] OK {\"path\": \"present_gate.py off\"}\n[Q1_APPLY] PASS=8 FAIL=0 []\n[Q1_APPLY_END]\n[Q1A_END]\nEND\n[Q1A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:34:43Z",
+    "elapsed_ms": 3943,
+    "cmd_sha256": "3959e85e21e0af8a",
+    "cmd_len": 1184,
+    "cmd_head": "echo [Q1A_BEGIN]; echo [Q1A_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
