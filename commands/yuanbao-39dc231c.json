@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FIN2_BEGIN; timeout 20 python3 -c 'import json,os,time,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; fs=glob.glob(S+\"/*autoresearch*\")+glob.glob(S+\"/*status*\")+glob.glob(S+\"/*budget*\")+glob.glob(S+\"/*pause*\"); [print(\"F\",os.path.basename(f),time.strftime(\"%m-%d %H:%M:%S\",time.localtime(os.path.getmtime(f))),os.path.getsize(f)) for f in fs[:12]]; print(\"F_N\",len(fs)); [print(\"BODY\",os.path.basename(f),open(f,encoding=\"utf8\",errors=\"ignore\").read()[:260].encode(\"unicode_escape\").decode(\"ascii\")[:260]) for f in fs[:3]]'; echo END",
+  "cmd": "echo SES_FIN2_BEGIN; timeout 20 python3 -c 'import json,os,time,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; fs=glob.glob(S+\"/*autoresearch*\")+glob.glob(S+\"/*status*\")+glob.glob(S+\"/*budget*\")+glob.glob(S+\"/*pause*\"); [print(\"F\",os.path.basename(f),time.strftime(\"%m-%d %H:%M:%S\",time.localtime(os.path.getmtime(f))),os.path.getsize(f)) for f in fs[:12]]; print(\"F_N\",len(fs)); [print(\"BODY\",os.path.basename(f),open(f,encoding=\"utf8\",errors=\"ignore\").read()[:260].encode(\"unicode_escape\").decode(\"ascii\")[:260]) for f in fs[:3]]'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:56:46Z",
+  "request_id": "39dc231c-d4c5-4af4-95bd-41b0510ae868"
+}
