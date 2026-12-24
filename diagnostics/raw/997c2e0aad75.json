@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:37:59Z",
+  "schema_version": "2",
+  "cmd_id": "997c2e0aad75",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "997c2e0aad75",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[ZU25_BEGIN]\n[Z_BEGIN]\n[Q_SUITE]\n[Q_LEDGER] /data/data/com.termux/files/home/.agt_v26w/q_release_ledger.json blocked=['Q1']\n[Q_SUITE] PASS=8 FAIL=0 []\n[Q_SUITE_END]\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[CROSS_DIM]\n[X10_readonly_final] OK 只读终态，不启动新采样\n[CROSS_DIM] PASS=10 FAIL=0 []\n[CROSS_DIM_END]\n[FINAL_SUITE]\n[R12_degrade] OK 传播矩阵只读校验\n[FINAL_SUITE] PASS=12 FAIL=0 []\n[FINAL_SUITE_END]\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v26.8\", \"declared\": 117, \"verified\": 117, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v26.8\", \"issues\": [], \"ok\": true, \"applied\": false}\n[E2E]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_v26w/lx04/z.txt (verified)\n[trace:d9f4313e623e]\n[Z_END]\nEND\n[ZU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:37:54Z",
+    "elapsed_ms": 20152,
+    "cmd_sha256": "9eab07d36760473b",
+    "cmd_len": 992,
+    "cmd_head": "echo [ZU25_BEGIN]; echo [Z_BEGIN]; export STATE_FILE=$HOME/s"
+  }
+}
