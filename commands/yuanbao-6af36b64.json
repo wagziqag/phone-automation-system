@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [DEEP_LOCATE]; date -u +%FT%TZ; echo [CAPSULE_PKG]; timeout 10 adb -s 192.168.43.103:5555 shell \"pm path com.lx04.capsule\" </dev/null; echo [LX04_TURN]; timeout 20 adb -s 192.168.43.103:5555 shell \"find /sdcard /data/local/tmp -maxdepth 6 -name turn.jsonl 2>/dev/null\" </dev/null; echo [LX04_PAGES]; timeout 20 adb -s 192.168.43.103:5555 shell \"find /sdcard /data/local/tmp -maxdepth 6 -type f 2>/dev/null | grep -iE '\\.html$|page\\.js$|avatar|kiosk|index' | head -40\" </dev/null; echo [LX04_EYE]; timeout 20 adb -s 192.168.43.103:5555 shell \"find /sdcard -maxdepth 7 -type f 2>/dev/null | grep -iE 'eyeself|worldmap|guard\\.py|vision/lx|selfview|\\.lxp$' | head -40\" </dev/null; echo [MI9_DEEP]; timeout 20 find $HOME -maxdepth 6 -type f 2>/dev/null | grep -iE 'eyeself|worldmap|guard\\.py|turn\\.jsonl|vision/lx|index\\.html|page\\.js|selfview' | head -40; echo [DUMP]; timeout 4 curl -s http://192.168.43.103:18917/dump | head -c 400; echo; echo [END]",
+  "cmd": "echo [DEEP_LOCATE]; date -u +%FT%TZ; echo [CAPSULE_PKG]; timeout 10 adb -s 192.168.43.103:5555 shell \"pm path com.lx04.capsule\" </dev/null; echo [LX04_TURN]; timeout 20 adb -s 192.168.43.103:5555 shell \"find /sdcard /data/local/tmp -maxdepth 6 -name turn.jsonl 2>/dev/null\" </dev/null; echo [LX04_PAGES]; timeout 20 adb -s 192.168.43.103:5555 shell \"find /sdcard /data/local/tmp -maxdepth 6 -type f 2>/dev/null | grep -iE '\\.html$|page\\.js$|avatar|kiosk|index' | head -40\" </dev/null; echo [LX04_EYE]; timeout 20 adb -s 192.168.43.103:5555 shell \"find /sdcard -maxdepth 7 -type f 2>/dev/null | grep -iE 'eyeself|worldmap|guard\\.py|vision/lx|selfview|\\.lxp$' | head -40\" </dev/null; echo [MI9_DEEP]; timeout 20 find $HOME -maxdepth 6 -type f 2>/dev/null | grep -iE 'eyeself|worldmap|guard\\.py|turn\\.jsonl|vision/lx|index\\.html|page\\.js|selfview' | head -40; echo [DUMP]; timeout 4 curl -s http://192.168.43.103:18917/dump | head -c 400; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:42:00Z",
+  "request_id": "6af36b64-67b5-4c08-aa3f-22df8bb44c10"
+}
