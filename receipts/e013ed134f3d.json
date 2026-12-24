@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e013ed134f3d",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_FIN1_BEGIN\nF1_ALIPAY\nF2_9527\nCONNECT_9527 0\nF3_RS_LOAD\n28:    private static final String STATE_FILE = \"research_state.json\";\n47:    public static ResearchState get() {\n94:            LearningCoordinator.get().onResult(ok, measured, 0L);\n194:        loadFromDisk();\n197:    private void loadFromDisk() {\n233:            ExploreLog.w(\"ResearchState loadFromDisk 失败: \" + t.getMessage());\n253:            return new File(dir, STATE_FILE);\nF4_SHIZUKU\n{\"ready\":true,\"authorized\":false,\"ts\":1792342955282}\nEND\n",
+  "output_b64": "U0VTX0ZJTjFfQkVHSU4KRjFfQUxJUEFZCkYyXzk1MjcKQ09OTkVDVF85NTI3IDAKRjNfUlNfTE9BRAoyODogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFNUQVRFX0ZJTEUgPSAicmVzZWFyY2hfc3RhdGUuanNvbiI7CjQ3OiAgICBwdWJsaWMgc3RhdGljIFJlc2VhcmNoU3RhdGUgZ2V0KCkgewo5NDogICAgICAgICAgICBMZWFybmluZ0Nvb3JkaW5hdG9yLmdldCgpLm9uUmVzdWx0KG9rLCBtZWFzdXJlZCwgMEwpOwoxOTQ6ICAgICAgICBsb2FkRnJvbURpc2soKTsKMTk3OiAgICBwcml2YXRlIHZvaWQgbG9hZEZyb21EaXNrKCkgewoyMzM6ICAgICAgICAgICAgRXhwbG9yZUxvZy53KCJSZXNlYXJjaFN0YXRlIGxvYWRGcm9tRGlzayDlpLHotKU6ICIgKyB0LmdldE1lc3NhZ2UoKSk7CjI1MzogICAgICAgICAgICByZXR1cm4gbmV3IEZpbGUoZGlyLCBTVEFURV9GSUxFKTsKRjRfU0hJWlVLVQp7InJlYWR5Ijp0cnVlLCJhdXRob3JpemVkIjpmYWxzZSwidHMiOjE3OTIzNDI5NTUyODJ9CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-24T06:58:40Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
