@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:58:05Z",
+  "schema_version": "2",
+  "cmd_id": "f50e806bd343",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f50e806bd343",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_V23_T2_BEGIN\nMEMSYS\nPORTS\np18901=200 p18914=200 p18915=404 p18918=200 p18200=200 \nDEV\n{\"ok\":true,\"seq\":1,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798099076829}\nYB_V23_T2_END\n",
+    "stderr": "sh: 1: MemFree: not foundsh: 1: \nMemAvailable: not found\nsh: 1: HighFree: not found\nsh: 1: HighTotal /proc/meminfo; cat /proc/sys/vm/swappiness; cat /sys/module/lowmemorykiller/parameters/minfree 2>/dev/null; cat /sys/block/zram0/mm_stat 2>/dev/null: not found\n",
+    "timestamp": "2026-12-24T07:57:59Z",
+    "elapsed_ms": 438,
+    "cmd_sha256": "5c55dc0b1751d0d5",
+    "cmd_len": 557,
+    "cmd_head": "timeout 35 sh -c 'echo YB_V23_T2_BEGIN; echo MEMSYS; adb -s "
+  }
+}
