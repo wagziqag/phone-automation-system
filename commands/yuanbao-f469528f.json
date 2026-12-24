@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_EVO1_BEGIN; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java; echo V1_LINES; timeout 10 sed -n '95,155p' $F | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo V2_CALLERS; timeout 10 grep -rn 'VersionEvolutionBridge' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java --include=*.kt | head -10; echo END",
+  "cmd": "echo SES_EVO1_BEGIN; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java; echo V1_LINES; timeout 10 sed -n '95,155p' $F | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo V2_CALLERS; timeout 10 grep -rn 'VersionEvolutionBridge' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java --include=*.kt | head -10; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:19:27Z",
+  "request_id": "f469528f-87c6-4196-840e-b7f19985cc3a"
+}
