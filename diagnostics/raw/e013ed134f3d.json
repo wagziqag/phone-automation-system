@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:58:46Z",
+  "schema_version": "2",
+  "cmd_id": "e013ed134f3d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e013ed134f3d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_FIN1_BEGIN\nF1_ALIPAY\nF2_9527\nCONNECT_9527 0\nF3_RS_LOAD\n28:    private static final String STATE_FILE = \"research_state.json\";\n47:    public static ResearchState get() {\n94:            LearningCoordinator.get().onResult(ok, measured, 0L);\n194:        loadFromDisk();\n197:    private void loadFromDisk() {\n233:            ExploreLog.w(\"ResearchState loadFromDisk 失败: \" + t.getMessage());\n253:            return new File(dir, STATE_FILE);\nF4_SHIZUKU\n{\"ready\":true,\"authorized\":false,\"ts\":1792342955282}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:58:40Z",
+    "elapsed_ms": 177,
+    "cmd_sha256": "9054555be0b56196",
+    "cmd_len": 751,
+    "cmd_head": "echo SES_FIN1_BEGIN; echo F1_ALIPAY; timeout 8 pidof com.eg."
+  }
+}
