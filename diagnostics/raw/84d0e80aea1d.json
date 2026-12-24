@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:24:43Z",
+  "schema_version": "2",
+  "cmd_id": "84d0e80aea1d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "84d0e80aea1d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_HALT1_BEGIN\nH1_MGR\n16:    private static boolean haltRequested() {\n18:            java.io.File f = new java.io.File(\"/sdcard/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/MARVIS_HALT.json\");\n34:    private volatile boolean stopFlag = false;\n58:        stopFlag = false;\n59:        state.setRunning(true);\n97:        stopFlag = true;\n101:        state.setRunning(false);\n119:        while (!stopFlag && state.isRunning()) {\n120:            if (haltRequested()) break;\n148:                state.recordResult(\"(budget)\", 0.0d, \"deferred\");\nH2_SCORER_TOP\n31:    private static final long OBSERVE_WINDOW_MS = 3000L;\n115:            sleepQuiet(OBSERVE_WINDOW_MS);\n132:            sleepQuiet(OBSERVE_WINDOW_MS);\n190:        int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);\n241:    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\n244:            sleepQuiet(200);\n349:    private static void sleepQuiet(long ms) {\nH3_INSTALLED\ncmd: Failure calling service package: Failed transaction (2147483646)\nH4_HALT_FILE\n/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.pre_halt.bak\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:24:38Z",
+    "elapsed_ms": 1651,
+    "cmd_sha256": "6a90ebdab8c8edb5",
+    "cmd_len": 813,
+    "cmd_head": "echo SES_HALT1_BEGIN; A=/data/data/com.termux/files/home/Ses"
+  }
+}
