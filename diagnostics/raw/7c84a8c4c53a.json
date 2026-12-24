@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:34:11Z",
+  "schema_version": "2",
+  "cmd_id": "7c84a8c4c53a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7c84a8c4c53a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[WU25_BEGIN]\n[W_BEGIN]\n[ZIP] 204619 [STATE] 3640\n[VERIFY] 包内 VERSION=v26.6 cfg_hash=4438910db667423bf1e2c0417c04042cb73ed4a7b927752f96a103990848b268\n[END]\n[STATE_SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 13, \"resume_from\": \"W6\", \"resume_title\": \"真机验收与排查分析\", \"done_count\": 13, \"updated_at\": \"2026-12-24T03:29:32Z\"}\n[OSS_GAP]\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1221, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 2152, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1268, in _check_timeout\n    raise TimeoutExpired(\n    ...<2 lines>...\n            stderr=b''.join(stderr_seq) if stderr_seq else None)\nsubprocess.TimeoutExpired: Command '['/data/data/com.termux/files/usr/bin/python3', '/data/data/com.termux/files/home/termux-agent/scripts/state.py', 'verify']' timed out after 40 seconds\n[UNIT]\n合计 262 项：PASS 262 / FAIL 0\n[W_END]\nEND\n[WU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:34:04Z",
+    "elapsed_ms": 49951,
+    "cmd_sha256": "7784876371052982",
+    "cmd_len": 1365,
+    "cmd_head": "echo [WU25_BEGIN]; echo [W_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
