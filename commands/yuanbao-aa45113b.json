@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PKG1_BEGIN; echo P1_LIST; timeout 10 cmd package list packages --user 0 2>/dev/null | grep -i -E 'alipay|zhifu|antforest' | head -8; echo P2_PATH; timeout 10 cmd package path com.eg.android.AlipayGphone 2>&1 | head -3; echo P3_DUMP; timeout 10 dumpsys package com.eg.android.AlipayGphone 2>&1 | head -c 300; echo; echo P4_9527PORT; timeout 12 python3 -c 'import os,glob; ino=None; f=open(\"/proc/net/tcp\"); [None for _ in f]; f.seek(0); [None]; L=f.readlines()[1:]; hits=[x.split()[9] for x in L if x.split()[1].endswith(\":2537\") and x.split()[3]==\"0A\"]; print(\"9527_INODES\",hits); owners=[]; [owners.append((d.split(\"/\")[2],b\"\"+open(d,\"rb\").read().replace(b\"\\x00\",b\" \"))) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d)]; print(\"SCANNED\",len(owners))' 2>&1 | head -6; echo P5_DRYRUN_SVC; timeout 8 grep -rln 'api/dryrun/execute' /data/data/com.termux/files/home/Sesame-AG/serve-debug --include=*.py 2>/dev/null | grep -v '\\.bak\\|tmpc' | head -8; echo END",
+  "cmd": "echo SES_PKG1_BEGIN; echo P1_LIST; timeout 10 cmd package list packages --user 0 2>/dev/null | grep -i -E 'alipay|zhifu|antforest' | head -8; echo P2_PATH; timeout 10 cmd package path com.eg.android.AlipayGphone 2>&1 | head -3; echo P3_DUMP; timeout 10 dumpsys package com.eg.android.AlipayGphone 2>&1 | head -c 300; echo; echo P4_9527PORT; timeout 12 python3 -c 'import os,glob; ino=None; f=open(\"/proc/net/tcp\"); [None for _ in f]; f.seek(0); [None]; L=f.readlines()[1:]; hits=[x.split()[9] for x in L if x.split()[1].endswith(\":2537\") and x.split()[3]==\"0A\"]; print(\"9527_INODES\",hits); owners=[]; [owners.append((d.split(\"/\")[2],b\"\"+open(d,\"rb\").read().replace(b\"\\x00\",b\" \"))) for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d)]; print(\"SCANNED\",len(owners))' 2>&1 | head -6; echo P5_DRYRUN_SVC; timeout 8 grep -rln 'api/dryrun/execute' /data/data/com.termux/files/home/Sesame-AG/serve-debug --include=*.py 2>/dev/null | grep -v '\\.bak\\|tmpc' | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:14:08Z",
+  "request_id": "aa45113b-82a0-4bb5-a967-75e48de6fafd"
+}
