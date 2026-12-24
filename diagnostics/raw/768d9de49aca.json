@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:39:55Z",
+  "schema_version": "2",
+  "cmd_id": "768d9de49aca",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "768d9de49aca",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[FU25_BEGIN]\n[FIN_BEGIN]\n[ZIP] 205835\n[VERIFY] 包内 VERSION=v26.9 cfg_hash=9b836bb86712e185d2933fb6d5e2c904f429933b9e7c25583fb0e380891816fe\n[END]\n[W6_DONE]\n{\"done\": \"W6\", \"step_index\": 13, \"next\": null, \"all_done\": true}\n[FINAL_SHOW]\n{\"path\": \"/data/data/com.termux/files/home/state.json\", \"step_index\": 13, \"resume_from\": null, \"resume_title\": null, \"done_count\": 14, \"updated_at\": \"2026-12-24T03:39:51Z\"}\n[VERIFY]\n{\"steps\": 14, \"done\": 14, \"validated\": 10, \"missing\": [{\"step\": \"W6\", \"artifact\": \"v26.9_继续全部推进与分析报告.md\"}], \"note\": \"只读重验；缺失仅告警，不自动回退 step_index（AIP-112 validate 语义）\", \"applied\": false, \"resume_from\": null}\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v26.9\", \"declared\": 117, \"verified\": 117, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v26.9\", \"issues\": [], \"ok\": true, \"applied\": false}\n[FIN_END]\nEND\n[FU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:39:51Z",
+    "elapsed_ms": 3669,
+    "cmd_sha256": "7e5db536d37e9573",
+    "cmd_len": 1300,
+    "cmd_head": "echo [FU25_BEGIN]; echo [FIN_BEGIN]; cd $HOME; timeout 30 cu"
+  }
+}
