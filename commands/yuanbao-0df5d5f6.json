@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_INST2_BEGIN; echo A1_ID; timeout 6 id; echo A2_ABIS; timeout 6 getprop ro.product.cpu.abi; timeout 6 getprop ro.build.version.release; echo A3_PM; timeout 8 cmd package path fansirsqi.xposed.sesame 2>&1 | head -3; timeout 8 pm list packages 2>/dev/null | grep -i sesame | head -3; echo A4_MAGISK; timeout 6 which magisk; timeout 6 magisk -v 2>&1 | head -2; echo A5_LSPD; timeout 8 ls /data/adb/lspd/config/ 2>&1 | head -8; echo A6_APPDIR; timeout 8 ls -ld /data/app/*/fansirsqi.xposed.sesame* 2>&1 | head -4; echo A7_SIG; timeout 15 python3 -c 'import zipfile,hashlib; p=\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\"; z=zipfile.ZipFile(p); m=[n for n in z.namelist() if n.startswith(\"META-INF/\")]; print(\"NEW_META\",[x.encode(\"unicode_escape\").decode(\"ascii\") for x in m][:10]); print(\"APK_MD5\",hashlib.md5(open(p,\"rb\").read()).hexdigest()[:16])' 2>/dev/null; echo END",
+  "cmd": "echo SES_INST2_BEGIN; echo A1_ID; timeout 6 id; echo A2_ABIS; timeout 6 getprop ro.product.cpu.abi; timeout 6 getprop ro.build.version.release; echo A3_PM; timeout 8 cmd package path fansirsqi.xposed.sesame 2>&1 | head -3; timeout 8 pm list packages 2>/dev/null | grep -i sesame | head -3; echo A4_MAGISK; timeout 6 which magisk; timeout 6 magisk -v 2>&1 | head -2; echo A5_LSPD; timeout 8 ls /data/adb/lspd/config/ 2>&1 | head -8; echo A6_APPDIR; timeout 8 ls -ld /data/app/*/fansirsqi.xposed.sesame* 2>&1 | head -4; echo A7_SIG; timeout 15 python3 -c 'import zipfile,hashlib; p=\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\"; z=zipfile.ZipFile(p); m=[n for n in z.namelist() if n.startswith(\"META-INF/\")]; print(\"NEW_META\",[x.encode(\"unicode_escape\").decode(\"ascii\") for x in m][:10]); print(\"APK_MD5\",hashlib.md5(open(p,\"rb\").read()).hexdigest()[:16])' 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:39:15Z",
+  "request_id": "0df5d5f6-f2d7-4a54-8abb-5e0b365c0f48"
+}
