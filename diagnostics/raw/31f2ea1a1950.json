@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T09:14:22Z",
+  "schema_version": "2",
+  "cmd_id": "31f2ea1a1950",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "31f2ea1a1950",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_V25_ALL_BEGIN\nPS\nroot          1641  1639   21432  12372 poll_schedule_timeout b1d8a440 S python3\nu0_a44        4701     1   12064   8868 hrtimer_nanosleep b4e26068 S python3\nu0_a44        6388  4701       0      0 do_exit             0 Z [python3]\nroot         17846  2564  214912   3276 poll_schedule_timeout b1b66440 S python3\nCNT\n4\nDEV\n{\"ok\":true,\"seq\":7,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798103648297}\nHLTH\n{\"ok\":true,\"vol\":11,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\nGATE\ntotal 24\ndrwxr-xr-x 3 root root 4096 2026-12-21 10:53 META-INF\n-rw-r--r-- 1 root root 1430 2026-12-21 10:51 README.md\n-rwxr-xr-x 1 root root 1407 2026-12-21 11:33 gate.sh\n-rw-r--r-- 1 root root  210 2026-12-21 10:51 module.prop\n-rwxr-xr-x 1 root root  305 2026-12-21 10:51 service.sh\n-rwxr-xr-x 1 root root  233 2026-12-21 10:51 uninstall.sh\nid=lx04-overlay-gate\nname=LX04 Overlay Gate\nversion=v1.0\nversionCode=1\nauthor=lx04-capsule\ndescription=压制 systemui 的 ty=2006 全屏 SYSTEM_ALERT_WINDOW 层，解除 Fennec 扩展安装/授权点击拦截\nHARUJS\n;HIPY=86SHY=126NECKY=130HEADCY=166;E=:;OS:0505MMPI;C:1M13;OC:<05?4:1M2232;B:=170158;11M13M12;Q:1MMPI22M42092;:1M29MMPI36;;\nSEQ\n603181\n\n{\"ts\":1798100096,\"rms\":5,\"peak\":25,\"quiet\":1203,\"thr\":200,\"floor\":60,\"ring\":\"5,5,9,5,4,4,5,5\",\"state\":\"gated\",\"paused\":false}\nYB_V25_ALL_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T09:14:16Z",
+    "elapsed_ms": 874,
+    "cmd_sha256": "7a6450f38dff4325",
+    "cmd_len": 925,
+    "cmd_head": "echo YB_V25_ALL_BEGIN; echo PS; timeout 14 adb -s 192.168.43"
+  }
+}
