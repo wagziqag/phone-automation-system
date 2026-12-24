@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PAUSE2_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [print(\"MT_\"+f,time.strftime(\"%H:%M:%S\",time.localtime(os.path.getmtime(S+\"/\"+f)))) for f in [\"gate_chain_report.json\",\"evolve_status.json\",\"exploration_tree.json\",\"a3_chain_history.jsonl\",\"research_state.json\"]]; g=json.load(open(S+\"/gate_chain_report.json\")); print(\"checked_at\",g.get(\"checked_at\"),\"count\",g.get(\"count\")); p=S+\"/a3_chain_history.jsonl\"; L=open(p,encoding=\"utf8\",errors=\"ignore\").read().strip().splitlines(); print(\"A3_N\",len(L)); [print(\"A3\",x.encode(\"unicode_escape\").decode(\"ascii\")[:200]) for x in L[-3:]]'; echo END",
+  "cmd": "echo SES_PAUSE2_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [print(\"MT_\"+f,time.strftime(\"%H:%M:%S\",time.localtime(os.path.getmtime(S+\"/\"+f)))) for f in [\"gate_chain_report.json\",\"evolve_status.json\",\"exploration_tree.json\",\"a3_chain_history.jsonl\",\"research_state.json\"]]; g=json.load(open(S+\"/gate_chain_report.json\")); print(\"checked_at\",g.get(\"checked_at\"),\"count\",g.get(\"count\")); p=S+\"/a3_chain_history.jsonl\"; L=open(p,encoding=\"utf8\",errors=\"ignore\").read().strip().splitlines(); print(\"A3_N\",len(L)); [print(\"A3\",x.encode(\"unicode_escape\").decode(\"ascii\")[:200]) for x in L[-3:]]'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:48:21Z",
+  "request_id": "88075c49-43e5-4001-b9db-3bfc53cb4919"
+}
