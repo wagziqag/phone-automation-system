@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_WR1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchScheduler.java; echo W1_BODY; timeout 8 sed -n '70,105p' $A; echo W2_STATUSCALL; timeout 8 sed -n '115,140p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchStatus.java; echo W3_FILE; timeout 18 python3 -c 'import os,time,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; r=[]; [r.append((p,os.path.getmtime(p))) for p in glob.glob(S+\"/**/*\",recursive=True) if os.path.isfile(p) and (\"status\" in os.path.basename(p).lower() or \"summary\" in os.path.basename(p).lower())]; r.sort(key=lambda x:-x[1]); [print(\"F\",os.path.basename(p),time.strftime(\"%m-%d %H:%M:%S\",time.localtime(t)),int(t)) for p,t in r[:14]]'; echo END",
+  "cmd": "echo SES_WR1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchScheduler.java; echo W1_BODY; timeout 8 sed -n '70,105p' $A; echo W2_STATUSCALL; timeout 8 sed -n '115,140p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchStatus.java; echo W3_FILE; timeout 18 python3 -c 'import os,time,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; r=[]; [r.append((p,os.path.getmtime(p))) for p in glob.glob(S+\"/**/*\",recursive=True) if os.path.isfile(p) and (\"status\" in os.path.basename(p).lower() or \"summary\" in os.path.basename(p).lower())]; r.sort(key=lambda x:-x[1]); [print(\"F\",os.path.basename(p),time.strftime(\"%m-%d %H:%M:%S\",time.localtime(t)),int(t)) for p,t in r[:14]]'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:07:07Z",
+  "request_id": "1f9cd48f-7316-413f-8165-1727ee783856"
+}
