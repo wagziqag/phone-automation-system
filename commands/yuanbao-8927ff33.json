@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_LIVE1_BEGIN; echo L1_TREE; timeout 20 python3 -c 'import json; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\"; d=json.load(open(p,encoding=\"utf8\",errors=\"ignore\")); print(\"top\",list(d.keys())[:8] if isinstance(d,dict) else type(d).__name__); n=d.get(\"nodes\",d) if isinstance(d,dict) else d; ks=list(n.keys()) if isinstance(n,dict) else []; r=[k for k in ks if str(k).startswith(\"rpc_observe\")]; f=[k for k in ks if str(k).startswith(\"feature\")]; print(\"nodes\",len(ks),\"rpc\",len(r),\"feature\",len(f)); print(\"rpc_seen\",str([(k.split(chr(58))[-1], (n[k].get(\"seen\") if isinstance(n[k],dict) else None)) for k in r[:10]])[:600]); print(\"feat_seen\",str([(k, (n[k].get(\"seen\") if isinstance(n[k],dict) else None)) for k in f[:5]])[:300])'; echo L2_APK; timeout 8 ls -lt /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6; echo L3_PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'alipay|sesame' | head -8; echo END",
+  "cmd": "echo SES_LIVE1_BEGIN; echo L1_TREE; timeout 20 python3 -c 'import json; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\"; d=json.load(open(p,encoding=\"utf8\",errors=\"ignore\")); print(\"top\",list(d.keys())[:8] if isinstance(d,dict) else type(d).__name__); n=d.get(\"nodes\",d) if isinstance(d,dict) else d; ks=list(n.keys()) if isinstance(n,dict) else []; r=[k for k in ks if str(k).startswith(\"rpc_observe\")]; f=[k for k in ks if str(k).startswith(\"feature\")]; print(\"nodes\",len(ks),\"rpc\",len(r),\"feature\",len(f)); print(\"rpc_seen\",str([(k.split(chr(58))[-1], (n[k].get(\"seen\") if isinstance(n[k],dict) else None)) for k in r[:10]])[:600]); print(\"feat_seen\",str([(k, (n[k].get(\"seen\") if isinstance(n[k],dict) else None)) for k in f[:5]])[:300])'; echo L2_APK; timeout 8 ls -lt /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6; echo L3_PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'alipay|sesame' | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:13:22Z",
+  "request_id": "8927ff33-547c-4a72-abca-ebc9e9d8fa6c"
+}
