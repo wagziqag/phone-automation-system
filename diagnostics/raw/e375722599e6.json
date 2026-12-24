@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:31:53Z",
+  "schema_version": "2",
+  "cmd_id": "e375722599e6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e375722599e6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_CLOSE1_BEGIN\nSTATE running True iteration 1744 inconclusive 19889 age_s 16224\nHALT_EXISTS False\nEVIDENCE age_s 17451\nGATE age_s 70\nAPK 12-24 14:27:38\nC2_BAK\n-rw-------. 1 u0_a264 u0_a264   10666 Dec 24 14:21 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java.bak_falsestate_20261224142118\n-rw-rw----. 1 u0_a246 everybody    98 Dec 24 14:29 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/MARVIS_HALT.json.bak_reset_20261224\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:31:47Z",
+    "elapsed_ms": 141,
+    "cmd_sha256": "5b14c58671b4e269",
+    "cmd_len": 1112,
+    "cmd_head": "echo SES_CLOSE1_BEGIN; timeout 20 python3 -c 'import json,os"
+  }
+}
