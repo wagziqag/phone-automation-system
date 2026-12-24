@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:17:38Z",
+  "schema_version": "2",
+  "cmd_id": "27b833fbc104",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "27b833fbc104",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TU25_BEGIN]\n[T_BEGIN]\n[Q_SUITE]\n[Q7_EVID] {\"coldstart\": \"dry-run\", \"restart\": false, \"isolated_port\": 41243, \"restarted\": 200}\n[Q8] FAIL ready=False blocked_by=LX04 侧 Haru 埋点格式对齐\n[Q8_EVID] {\"namespace\": {\"agent\": [\"trace_id\", \"msg_id\", \"source\", \"event\", \"why\"], \"haru\": [\"evo.samples\", \"learn.byKind\", \"interact.hitTap\", \"sceneBias\"], \"link\": [\"cmd_id\", \"req_id\", \"schema_version\", \"request_id\"]}, \"rows\": 0, \"reconcile_file\": \"trace_reconcile.json\n[Q_LEDGER] /data/data/com.termux/files/home/.agt_v26s/q_release_ledger.json\n[Q_SUITE] PASS=5 FAIL=3 ['Q1', 'Q3', 'Q8']\n[Q_SUITE_END]\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[MANIFEST]\n{\"version\": \"v26.4\", \"declared\": 114, \"verified\": 114, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[FACTS]\n{\"facts_version\": \"v26.4\", \"issues\": [], \"ok\": true, \"applied\": false}\n[S6_DONE]\n{\"done\": \"S6\", \"step_index\": 7, \"next\": \"S8\", \"all_done\": false}\n[T_END]\nEND\n[TU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:17:31Z",
+    "elapsed_ms": 6620,
+    "cmd_sha256": "e6413482d978e90a",
+    "cmd_len": 806,
+    "cmd_head": "echo [TU25_BEGIN]; echo [T_BEGIN]; export STATE_FILE=$HOME/s"
+  }
+}
