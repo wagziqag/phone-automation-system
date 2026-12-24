@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:23:21Z",
+  "schema_version": "2",
+  "cmd_id": "35f449cca8d7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "35f449cca8d7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[T6F3_BEGIN]\n[T6_BEGIN]\n[ZIP] 122838\n[VERIFY] 包内 VERSION=v21.7 cfg_hash=d14e9737218e978c9a4630bd96566da51b2e8e6e53bb52b4e5cc1f161edef6bf\n[END]\n[UNIT]\n\n合计 185 项：PASS 185 / FAIL 0\n[ROUTE]\n{\"q\": \"在 lx04 下新建 d.txt 文件\", \"n\": 8, \"dist\": {\"list_dir\": 8}, \"top\": \"list_dir\", \"top_n\": 8, \"expect\": \"write_text\", \"drift_rate\": 0.0, \"wrong_rate\": 1.0, \"verdict\": \"稳定但错误（全部选了 list_dir）\", \"note\": \"Y66: drift=0 但 wrong_rate=1 说明模型稳定地错；确定性意图映射兜底属行为变更，需人审\", \"applied\": false}\n[MANIFEST]\n{\"version\": \"v21.7\", \"declared\": 67, \"verified\": 67, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[WRITE_RECALL]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_t6/lx04/n.txt (verified)\n[trace:804b0ab4703e]\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_t6/lx04/n.txt (verified)\n[trace:84e4db087e06]\n[DOCTOR]\nmem_items: 1\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[T6_END]\nEND\n[T6F3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:23:13Z",
+    "elapsed_ms": 13550,
+    "cmd_sha256": "24756e3b1085d623",
+    "cmd_len": 1361,
+    "cmd_head": "echo [T6F3_BEGIN]; echo [T6_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
