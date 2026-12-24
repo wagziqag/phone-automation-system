@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_SNAP1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo S1_CALL; timeout 10 grep -rn 'snapshot()\\|pauseReason\\|schedulerActive' $A --include=*.java 2>/dev/null | grep -v '\\.bak' | head -25; echo S2_STATUS; timeout 8 sed -n '1,80p' $A/autoresearch/AutoResearchStatus.java; echo S3_FILES; timeout 20 grep -rl 'pauseReason' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/ 2>/dev/null | head -12; echo END",
+  "cmd": "echo SES_SNAP1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo S1_CALL; timeout 10 grep -rn 'snapshot()\\|pauseReason\\|schedulerActive' $A --include=*.java 2>/dev/null | grep -v '\\.bak' | head -25; echo S2_STATUS; timeout 8 sed -n '1,80p' $A/autoresearch/AutoResearchStatus.java; echo S3_FILES; timeout 20 grep -rl 'pauseReason' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/ 2>/dev/null | head -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:05:45Z",
+  "request_id": "60af5a44-925a-4764-9826-eafd1b68dee7"
+}
