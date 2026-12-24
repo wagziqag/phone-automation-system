@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:44:53Z",
+  "schema_version": "2",
+  "cmd_id": "b9347c43db88",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b9347c43db88",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BRIDGE2_BEGIN\nB1_BRIDGE\n# -*- coding: utf-8 -*-\\n\"\"\"MARVIS v102 bridge: capsule + scheduler alias + async long tasks + rpc autoconfig + research\"\"\"\\nimport io, json, os, subprocess, threading, time, urllib.error, urllib.parse, urllib.request\\n\\nBASE = \"http://127.0.0.1:19997\"\\nSHARE = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\\nRS_F = os.path.join(SHARE, \"state\", \"research_state.json\")\\nMAP = {\"run\": \"trigger\", \"toggle\": \"enable\", \"queue\": \"list\", \"supplement\": \"seed\"}\\nSCHED_TAKE = (\"run\", \"trigger\", \"toggle\", \"queue\", \"supplement\", \"rpc/autoconfig\", \"rpc\")\\nASYNC_SUB = (\"run\", \"trigger\", \"rpc/autoconfig\", \"supplement\", \"toggle\")\\n\\ndef _send(h, code, raw):\\n    try:\\n        if not isinstance(code, int) or code < 100 or code > 599:  # V50BRIDGEFIX\\n            code = 502\\n        h.send_response(code)\\n        h.send_header(\"Content-Type\", \"application/json; charset=utf-8\")\\n        h.send_header(\"Content-Length\", str(len(raw)))\\n        h.end_headers()\\n        h.wfile.write(raw)\\n    except Exception:\\n        pass\\n\\ndef _json(h, code, obj):\\n    _send(h, code, json.dumps(obj, ensure_ascii=False).encode())\\n\\ndef _rstate():\\n    st = {}\\n    try:\\n        if os.path.exists(RS_F):\\n            with open(RS_F, encoding=\"utf-8\") as f:\\n                st = json.load(f)\\n    except Exception:\\n        st = {}\\n    if isinstance(st.get(\"research\"), dict):\\n      \nB2_8080\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\nB3_LEARN\n13:  {\"t\": <epoch_ms>, \"candidate\": \"...\", \"verdict\": \"...\", \"review\": \"...\",\n32:EVIDENCE_FILE = \"auto_research_evidence.jsonl\"\n37:NOT_MEASURED_VERDICTS = {\"not_measured\", \"notmeasured\", \"inconclusive\", \"unknown\", \"-\", \"\"}\n89:def norm_verdict(row):\n90:    v = str(_first(row, (\"verdict\", \"status\", \"result\"), \"\") or \"\").strip().lower()\n95:    \"\"\"→ (verdict, is_rollback, is_verified, is_not_measured)\"\"\"\n96:    verdict = norm_verdict(row)\n97:    if verdict in ROLLBACK_VERDICTS:\n98:        return verdict, True, False, False\n99:    if verdict in VERIFIED_VERDICTS:\n100:        return verdict, False, True, False\n101:    if verdict in NOT_MEASURED_VERDICTS:\n102:        return verdict or \"-\", False, False, True\n103:    # 未知 verdict 一律按未测处理（不进学习）\n104:    return verdict or \"-\", False, False, True\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:44:48Z",
+    "elapsed_ms": 6362,
+    "cmd_sha256": "f17bfa62c454b8c3",
+    "cmd_len": 966,
+    "cmd_head": "echo SES_BRIDGE2_BEGIN; D=/data/data/com.termux/files/home/S"
+  }
+}
