@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DEX2_BEGIN; timeout 30 python3 -c 'import glob,zipfile,os,hashlib; B=\"/data/data/com.termux/files/home/Sesame-AG\"; new=B+\"/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; old=B+\"/backup/new_universal.apk\"; new=new if os.path.exists(new) else [x for x in glob.glob(B+\"/app/build/outputs/apk/**/*.apk\",recursive=True) if \"universal\" in x][0]; def dexblob(p): z=zipfile.ZipFile(p); ds=sorted(n for n in z.namelist() if n.endswith(\".dex\")); return len(ds),b\"\".join(z.read(n) for n in ds); a,ba=dexblob(old); b,bb=dexblob(new); print(\"OLD_DEX\",a,hashlib.md5(ba).hexdigest()[:12],\"NEW_DEX\",b,hashlib.md5(bb).hexdigest()[:12]); print(\"DIFF_BYTES\",sum(1 for x,y in zip(ba,bb) if x!=y)+\"+\"+str(abs(len(ba)-len(bb)))); print(\"CLS_IN_NEW\",b\"ExplorationBudget\" in bb,\"AUTORESEARCHMGR\",b\"AutoResearchManager\" in bb)' 2>&1 | tail -5; echo END",
+  "cmd": "echo SES_DEX2_BEGIN; timeout 30 python3 -c 'import glob,zipfile,os,hashlib; B=\"/data/data/com.termux/files/home/Sesame-AG\"; new=B+\"/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; old=B+\"/backup/new_universal.apk\"; new=new if os.path.exists(new) else [x for x in glob.glob(B+\"/app/build/outputs/apk/**/*.apk\",recursive=True) if \"universal\" in x][0]; def dexblob(p): z=zipfile.ZipFile(p); ds=sorted(n for n in z.namelist() if n.endswith(\".dex\")); return len(ds),b\"\".join(z.read(n) for n in ds); a,ba=dexblob(old); b,bb=dexblob(new); print(\"OLD_DEX\",a,hashlib.md5(ba).hexdigest()[:12],\"NEW_DEX\",b,hashlib.md5(bb).hexdigest()[:12]); print(\"DIFF_BYTES\",sum(1 for x,y in zip(ba,bb) if x!=y)+\"+\"+str(abs(len(ba)-len(bb)))); print(\"CLS_IN_NEW\",b\"ExplorationBudget\" in bb,\"AUTORESEARCHMGR\",b\"AutoResearchManager\" in bb)' 2>&1 | tail -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:34:06Z",
+  "request_id": "2e3c909c-102c-4684-9955-043047c2c5fc"
+}
