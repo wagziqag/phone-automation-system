@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:16:30Z",
+  "schema_version": "2",
+  "cmd_id": "060247c2f908",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "060247c2f908",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K2_BEGIN\n== evolve_watchdog_status.json {\\n  \"last_run\": 1793354149281,\\n  \"interval_s\": 1200,\\n  \"running\": false,\\n  \"cycle_ok\": true,\\n  \"pilot_approved\": [\\n    \"com.alipay.antbooks.biz.mgw.domain.request.model.SyncingPlayRecordPB#fillTagValue\",\\n    \"com.\n== rpc_health.json {\\n \"ok\": true,\\n \"version\": \"v57\",\\n \"checked_at\": 1798092774,\\n \"feed_age_s\": 16520,\\n \"window\": 50,\\n \"ok_count\": 16,\\n \"empty_response_count\": 0,\\n \"timeout_count\": 4,\\n \"other_error_count\": 30,\\n \"feed_tail\": [\\n  \"\n== zt_live.json {\"ok\": true, \"ts\": 1798092827, \"device\": {\"model\": \"MI 9 Transparent Edition\", \"android\": \"11\", \"zt_version\": \"0.118.3.64\", \"root\": true, \"lan\": \"192.168.43.166\"}, \"workstation\": {\"isZtWorkstationEnabled\": true, \"isZtWor\n== generated_proposals.json {\\n \"proposals\": [\\n  {\\n   \"action_id\": \"alipay_version_drift\",\\n   \"domain\": \"activity\",\\n   \"backend\": \"new_rpc\",\\n   \"source_event_type\": \"version_change\",\\n   \"params\": {\\n    \"slots\": [],\\n    \"needs_human\": true,\\\n== evolve_deadcode.json {\\n \"enabled\": true,\\n \"error\": \"\",\\n \"at\": 1798089827004,\\n \"added\": 0,\\n \"candidates\": 3,\\n \"need\": []\\n}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:16:26Z",
+    "elapsed_ms": 286,
+    "cmd_sha256": "ebad9e6d4bdd45c2",
+    "cmd_len": 427,
+    "cmd_head": "echo SES_K2_BEGIN; S=/storage/emulated/0/Android/media/com.e"
+  }
+}
