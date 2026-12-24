@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_BUILD2_BEGIN]; cd $HOME; echo [BUILD_VOSK]; timeout 75 bash capsule/build_vosk.sh $HOME/capsule 2>&1 | tail -30; echo [OUT]; timeout 10 ls -l capsule/build/capsule.apk 2>/dev/null; echo [VERIFY]; timeout 20 apksigner verify --print-certs capsule/build/capsule.apk 2>&1 | head -8; echo [BADGE]; timeout 20 aapt2 dump badging capsule/build/capsule.apk 2>/dev/null | grep -m1 'package:'; echo [SHA_NEW]; timeout 10 sha256sum capsule/build/capsule.apk 2>/dev/null | cut -c1-16; echo [END]; echo YB_CAP_BUILD2_END",
+  "cmd": "echo [YB_CAP_BUILD2_BEGIN]; cd $HOME; echo [BUILD_VOSK]; timeout 75 bash capsule/build_vosk.sh $HOME/capsule 2>&1 | tail -30; echo [OUT]; timeout 10 ls -l capsule/build/capsule.apk 2>/dev/null; echo [VERIFY]; timeout 20 apksigner verify --print-certs capsule/build/capsule.apk 2>&1 | head -8; echo [BADGE]; timeout 20 aapt2 dump badging capsule/build/capsule.apk 2>/dev/null | grep -m1 'package:'; echo [SHA_NEW]; timeout 10 sha256sum capsule/build/capsule.apk 2>/dev/null | cut -c1-16; echo [END]; echo YB_CAP_BUILD2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 88,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:36:52Z",
+  "request_id": "08a9b919-32fc-49fa-93ea-d9f7c99423c4"
+}
