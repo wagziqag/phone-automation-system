@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:49:53Z",
+  "schema_version": "2",
+  "cmd_id": "1e18be79205c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1e18be79205c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_GATE1_BEGIN\nSUMMARY {\"promotable\": 18, \"hold\": 432, \"blocked\": 0, \"reject\": 1, \"covered\": 46, \"effective\": 70}\nITEMS 451\nPM_N 0\nPM_SAMPLE []\nITEM0 {\"action_id\": \"AP-cand-ancientTree-homePage\", \"final\": \"hold\", \"gray_eligible\": false, \"checks\": {\"C1\": false, \"C4\": true, \"C7\": true}, \"c7_observed\": true, \"diff_vs_baseline\": false, \"c6_observed\": false, \"verdict\": \"pending\", \"hold_reason\": \"canary_stale:ledger stale 627.1h > ttl 168h (verdict=fail, match=short+module)\", \"canary_phase\": \"stale\", \"gray_basis\": \"\", \"ledger_age_s\": 2257425, \"ts\": 1798090882}\nKEYS ['action_id', 'c6_observed', 'c7_observed', 'canary_phase', 'checks', 'diff_vs_baseline', 'final', 'gray_basis', 'gray_eligible', 'hold_reason', 'ledger_age_s', 'ts', 'verdict']\nG2_LC\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LearningCoordinator.java:53:    public synchronized String pauseReason() {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LearningCoordinator.java:59:        return OK.equals(pauseReason());\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LearningCoordinator.java:124:        m.put(\"pauseReason\", LearningPauseGuard.evaluate(budget, queueBusy, manualPaused, contractDirty));\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchScheduler.java:47:        String pause = lc.pauseReason();\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:49:49Z",
+    "elapsed_ms": 195,
+    "cmd_sha256": "dc7de629dca6a0d4",
+    "cmd_len": 889,
+    "cmd_head": "echo SES_GATE1_BEGIN; timeout 25 python3 -c 'import json; S="
+  }
+}
