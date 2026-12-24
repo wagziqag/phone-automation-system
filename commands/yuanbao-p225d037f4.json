@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [P225_BEGIN]; echo [P2_BEGIN]; timeout 25 python3 -c '\nimport urllib.request,urllib.parse\nB=\"http://192.168.43.103:18917/face\"\ndef call(p=None,method=\"GET\"):\n    try:\n        if method==\"POST\":\n            req=urllib.request.Request(B,data=urllib.parse.urlencode({\"text\":p or \"\"}).encode())\n        else:\n            req=urllib.request.Request(B+(\"?text=\"+urllib.parse.quote(p) if p else \"\"))\n        with urllib.request.urlopen(req,timeout=4) as r: return r.status,r.read().decode(\"utf-8\",\"ignore\").strip()\n    except Exception as e: return -1,type(e).__name__+\":\"+str(e)[:80]\nprint(\"[SET_GET]\",call(\"p2_probe_a\")); print(\"[READ_PLAIN]\",call())\nprint(\"[SET_POST]\",call(\"p2_probe_b\",\"POST\")); print(\"[READ_PLAIN2]\",call())\nprint(\"[CLEAR]\",call(\"\")); print(\"[READ_PLAIN3]\",call())\n' </dev/null; echo [P2_END]; echo END; echo [P225_END]; echo END"
+}
