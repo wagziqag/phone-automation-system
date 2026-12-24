@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:10:02Z",
+  "schema_version": "2",
+  "cmd_id": "aebb07fb3e30",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aebb07fb3e30",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[P1]HBMT\n2026-12-24 12:07:44.680000636 124\ntotal 392\n-rw-rw---- 1 u0_a56 sdcard_rw   124 2026-12-24 12:07 hb.json\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 12:07 seg_587460.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-24 12:07 seg_587461.pcm\n-rw-rw---- 1 u0_a56 sdcard_rw     7 2026-12-24 12:07 seq\n587461\n[P1]LOGS\n   [P1]HARUCTL\n     1211                           M                    -                                       -                                                           12                   - 2        -- - 2                       -          -[P1]PPID\n/system/bin/sh -c cd /data/data/com.termux/files/home && setsid /data/data/com.termux/files/usr/bin/python3 haru_ctl.py > /sdcard/LX04/ctl.log 2>&1 < /dev/null & sleep 3; pgrep -f haru_ctl | head -5; tail -3 /sdcard/LX04/ctl.log \nName:\tsh\nPPid:\t1\nV12P1_END\n",
+    "stderr": "/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n/system/bin/sh: awk: not found\n",
+    "timestamp": "2026-12-24T05:09:57Z",
+    "elapsed_ms": 928,
+    "cmd_sha256": "da794e0f22d72d2c",
+    "cmd_len": 829,
+    "cmd_head": "A='adb -s 192.168.43.103:5555 shell'; echo [P1]HBMT; timeout"
+  }
+}
