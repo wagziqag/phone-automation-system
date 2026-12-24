@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:37:43Z",
+  "schema_version": "2",
+  "cmd_id": "690531266d94",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "690531266d94",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[YB_CAP_BUILD2_BEGIN]\n[BUILD_VOSK]\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\nclasses: 214\n[4] d8 (tools 35)\n[4b] verify classes\n  OK   RecServer\n  OK   RecProbe\n  OK   DesktopActivity\n  OK   FaceActivity\n  OK   CapsuleAccessibilityService\n[5] package\npacked 7559330\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 7574400 Dec 24 14:37 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[OUT]\n-rw-------. 1 u0_a264 u0_a264 7574400 Dec 24 14:37 capsule/build/capsule.apk\n[VERIFY]\nV3.0 Signer: certificate DN: CN=lx04\nV3.0 Signer: certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\nV3.0 Signer: certificate SHA-1 digest: c1b9c80c16ad9bc46efef98cd3a5e687c97edaec\nV3.0 Signer: certificate MD5 digest: 8989ef9a295f799e78676a0d786f9f03\n[BADGE]\npackage: name='com.lx04.capsule' versionCode='40' versionName='40-carrier-hotload' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'\n[SHA_NEW]\na4ed8885c4a34d78\n[END]\nYB_CAP_BUILD2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:37:36Z",
+    "elapsed_ms": 16524,
+    "cmd_sha256": "608768133816c08a",
+    "cmd_len": 521,
+    "cmd_head": "echo [YB_CAP_BUILD2_BEGIN]; cd $HOME; echo [BUILD_VOSK]; tim"
+  }
+}
