@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_KEYS1_BEGIN; timeout 25 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; fs=[\"evolve_status.json\",\"evolve_watchdog_status.json\",\"rpc_health.json\",\"zt_live.json\",\"capsule_live.json\",\"generated_proposals.json\",\"evolve_deadcode.json\",\"rpc_obs_summary.json\"]; [print(\"==\",f,open(S+\"/\"+f,encoding=\"utf8\",errors=\"ignore\").read()[:280].encode(\"unicode_escape\").decode(\"ascii\")[:280]) for f in fs if os.path.exists(S+\"/\"+f)]'; echo K2_BRIDGE; timeout 8 sed -n '95,155p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java; echo END",
+  "cmd": "echo SES_KEYS1_BEGIN; timeout 25 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; fs=[\"evolve_status.json\",\"evolve_watchdog_status.json\",\"rpc_health.json\",\"zt_live.json\",\"capsule_live.json\",\"generated_proposals.json\",\"evolve_deadcode.json\",\"rpc_obs_summary.json\"]; [print(\"==\",f,open(S+\"/\"+f,encoding=\"utf8\",errors=\"ignore\").read()[:280].encode(\"unicode_escape\").decode(\"ascii\")[:280]) for f in fs if os.path.exists(S+\"/\"+f)]'; echo K2_BRIDGE; timeout 8 sed -n '95,155p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:10:27Z",
+  "request_id": "390f2052-fe7e-46da-9922-008fcd8f2581"
+}
