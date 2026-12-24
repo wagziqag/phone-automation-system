@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:26:29Z",
+  "schema_version": "2",
+  "cmd_id": "6a5b4fb42454",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6a5b4fb42454",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BUILD3_BEGIN\nLOG_TAIL\nriteDebugAppMetadata UP-TO-DATE\n> Task :app:compressDebugAssets UP-TO-DATE\n> Task :app:writeDebugSigningConfigVersions UP-TO-DATE\n> Task :app:desugarDebugFileDependencies UP-TO-DATE\n> Task :app:parseDebugLocalResources UP-TO-DATE\n> Task :app:processDebugMainManifest UP-TO-DATE\n> Task :app:processDebugManifest UP-TO-DATE\n> Task :app:mergeDebugNativeLibs UP-TO-DATE\n> Task :app:processDebugManifestForPackage UP-TO-DATE\n> Task :app:stripDebugDebugSymbols UP-TO-DATE\n> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE\n> Task :app:mergeExtDexDebug UP-TO-DATE\n> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\n> Task :app:compileDebugKotlin\n\nFLAGS\n0\nAPK\n-rw-------. 1 u0_a264 u0_a264 36198216 12-21_13:34:09 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36002570 12-21_13:34:09 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 41281458 12-21_13:34:09 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36078882 12-21_13:34:09 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-x86-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36177175 12-21_13:34:09 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-x86_64-0.9.9-debug.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:26:26Z",
+    "elapsed_ms": 45111,
+    "cmd_sha256": "c0cca742c049db54",
+    "cmd_len": 349,
+    "cmd_head": "echo SES_BUILD3_BEGIN; sleep 45; echo LOG_TAIL; timeout 8 ta"
+  }
+}
