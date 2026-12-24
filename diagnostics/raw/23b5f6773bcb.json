@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:57:41Z",
+  "schema_version": "2",
+  "cmd_id": "23b5f6773bcb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "23b5f6773bcb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_B_TRY2_BEGIN\nT1_CMD_USER0\n\nException occurred while executing 'install':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\n\tat com.android.server.pm.UserManagerService.getUsers(UserManagerService.java:762)\nT2_PM\ncmd: Failure calling service package: Failed transaction (2147483646)\nT3_WHICHPM\n/data/data/com.termux/files/usr/bin/pm\n/data/data/com.termux/files/usr/bin/cmd\nT4_IDMAP\npackage:com.miui.screenrecorder\npackage:com.ibike.publicbicycle.activity\npackage:mixiaba.com.Browser\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:57:36Z",
+    "elapsed_ms": 131,
+    "cmd_sha256": "5d621b828f05bcf5",
+    "cmd_len": 394,
+    "cmd_head": "echo SES_B_TRY2_BEGIN; P=/storage/emulated/0/Android/media/c"
+  }
+}
