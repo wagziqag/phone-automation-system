@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_8080WHO_BEGIN; echo W1_HEADERS; timeout 10 curl -s -m 3 -i http://127.0.0.1:8080/ | head -c 400; echo; echo W2_PATHS; timeout 15 python3 -c 'import urllib.request; B=\"http://127.0.0.1:8080\"; [print(\"P\",p,(lambda r:(r.status,dict(r.headers),r.read(60)))(urllib.request.urlopen(B+p,timeout=1))) for p in [\"/health\",\"/debug\",\"/status\"]]' 2>&1 | tail -4; echo W3_JAVA; timeout 12 grep -rn '8080\\|debugHandler\\|debugBridge\\|DEBUG_PORT\\|debugPort' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java 2>/dev/null | head -20; echo W4_SERVERPY; timeout 10 grep -rn '8080' /data/data/com.termux/files/home/Sesame-AG/serve-debug --include=*.py 2>/dev/null | grep -v '\\.bak\\|/temp/' | head -15; echo END",
+  "cmd": "echo SES_8080WHO_BEGIN; echo W1_HEADERS; timeout 10 curl -s -m 3 -i http://127.0.0.1:8080/ | head -c 400; echo; echo W2_PATHS; timeout 15 python3 -c 'import urllib.request; B=\"http://127.0.0.1:8080\"; [print(\"P\",p,(lambda r:(r.status,dict(r.headers),r.read(60)))(urllib.request.urlopen(B+p,timeout=1))) for p in [\"/health\",\"/debug\",\"/status\"]]' 2>&1 | tail -4; echo W3_JAVA; timeout 12 grep -rn '8080\\|debugHandler\\|debugBridge\\|DEBUG_PORT\\|debugPort' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java 2>/dev/null | head -20; echo W4_SERVERPY; timeout 10 grep -rn '8080' /data/data/com.termux/files/home/Sesame-AG/serve-debug --include=*.py 2>/dev/null | grep -v '\\.bak\\|/temp/' | head -15; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:50:46Z",
+  "request_id": "6a386a30-63f7-46b2-8546-0f5a22b3b6a0"
+}
