@@ -1,11 +1,12 @@
 {
   "schema_version": "2",
-  "id": "ee52be41535a",
-  "exit_code": "",
-  "output": "",
-  "output_b64": "",
-  "status": "timeout",
-  "reason": "receipt_missing_or_trimmed",
-  "received_at": "2026-12-24T06:15:38Z",
-  "source": "mi9:4.py → gitee → github:receipts"
+  "id": "060247c2f908",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_K2_BEGIN\n== evolve_watchdog_status.json {\\n  \"last_run\": 1793354149281,\\n  \"interval_s\": 1200,\\n  \"running\": false,\\n  \"cycle_ok\": true,\\n  \"pilot_approved\": [\\n    \"com.alipay.antbooks.biz.mgw.domain.request.model.SyncingPlayRecordPB#fillTagValue\",\\n    \"com.\n== rpc_health.json {\\n \"ok\": true,\\n \"version\": \"v57\",\\n \"checked_at\": 1798092774,\\n \"feed_age_s\": 16520,\\n \"window\": 50,\\n \"ok_count\": 16,\\n \"empty_response_count\": 0,\\n \"timeout_count\": 4,\\n \"other_error_count\": 30,\\n \"feed_tail\": [\\n  \"\n== zt_live.json {\"ok\": true, \"ts\": 1798092827, \"device\": {\"model\": \"MI 9 Transparent Edition\", \"android\": \"11\", \"zt_version\": \"0.118.3.64\", \"root\": true, \"lan\": \"192.168.43.166\"}, \"workstation\": {\"isZtWorkstationEnabled\": true, \"isZtWor\n== generated_proposals.json {\\n \"proposals\": [\\n  {\\n   \"action_id\": \"alipay_version_drift\",\\n   \"domain\": \"activity\",\\n   \"backend\": \"new_rpc\",\\n   \"source_event_type\": \"version_change\",\\n   \"params\": {\\n    \"slots\": [],\\n    \"needs_human\": true,\\\n== evolve_deadcode.json {\\n \"enabled\": true,\\n \"error\": \"\",\\n \"at\": 1798089827004,\\n \"added\": 0,\\n \"candidates\": 3,\\n \"need\": []\\n}\nEND\n",
+  "output_b64": "U0VTX0syX0JFR0lOCj09IGV2b2x2ZV93YXRjaGRvZ19zdGF0dXMuanNvbiB7XG4gICJsYXN0X3J1biI6IDE3OTMzNTQxNDkyODEsXG4gICJpbnRlcnZhbF9zIjogMTIwMCxcbiAgInJ1bm5pbmciOiBmYWxzZSxcbiAgImN5Y2xlX29rIjogdHJ1ZSxcbiAgInBpbG90X2FwcHJvdmVkIjogW1xuICAgICJjb20uYWxpcGF5LmFudGJvb2tzLmJpei5tZ3cuZG9tYWluLnJlcXVlc3QubW9kZWwuU3luY2luZ1BsYXlSZWNvcmRQQiNmaWxsVGFnVmFsdWUiLFxuICAgICJjb20uCj09IHJwY19oZWFsdGguanNvbiB7XG4gIm9rIjogdHJ1ZSxcbiAidmVyc2lvbiI6ICJ2NTciLFxuICJjaGVja2VkX2F0IjogMTc5ODA5Mjc3NCxcbiAiZmVlZF9hZ2VfcyI6IDE2NTIwLFxuICJ3aW5kb3ciOiA1MCxcbiAib2tfY291bnQiOiAxNixcbiAiZW1wdHlfcmVzcG9uc2VfY291bnQiOiAwLFxuICJ0aW1lb3V0X2NvdW50IjogNCxcbiAib3RoZXJfZXJyb3JfY291bnQiOiAzMCxcbiAiZmVlZF90YWlsIjogW1xuICAiCj09IHp0X2xpdmUuanNvbiB7Im9rIjogdHJ1ZSwgInRzIjogMTc5ODA5MjgyNywgImRldmljZSI6IHsibW9kZWwiOiAiTUkgOSBUcmFuc3BhcmVudCBFZGl0aW9uIiwgImFuZHJvaWQiOiAiMTEiLCAienRfdmVyc2lvbiI6ICIwLjExOC4zLjY0IiwgInJvb3QiOiB0cnVlLCAibGFuIjogIjE5Mi4xNjguNDMuMTY2In0sICJ3b3Jrc3RhdGlvbiI6IHsiaXNadFdvcmtzdGF0aW9uRW5hYmxlZCI6IHRydWUsICJpc1p0V29yCj09IGdlbmVyYXRlZF9wcm9wb3NhbHMuanNvbiB7XG4gInByb3Bvc2FscyI6IFtcbiAge1xuICAgImFjdGlvbl9pZCI6ICJhbGlwYXlfdmVyc2lvbl9kcmlmdCIsXG4gICAiZG9tYWluIjogImFjdGl2aXR5IixcbiAgICJiYWNrZW5kIjogIm5ld19ycGMiLFxuICAgInNvdXJjZV9ldmVudF90eXBlIjogInZlcnNpb25fY2hhbmdlIixcbiAgICJwYXJhbXMiOiB7XG4gICAgInNsb3RzIjogW10sXG4gICAgIm5lZWRzX2h1bWFuIjogdHJ1ZSxcCj09IGV2b2x2ZV9kZWFkY29kZS5qc29uIHtcbiAiZW5hYmxlZCI6IHRydWUsXG4gImVycm9yIjogIiIsXG4gImF0IjogMTc5ODA4OTgyNzAwNCxcbiAiYWRkZWQiOiAwLFxuICJjYW5kaWRhdGVzIjogMyxcbiAibmVlZCI6IFtdXG59CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-24T06:16:26Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
