@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_HALT2_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo K1_IMPL; timeout 8 sed -n '1,35p' $A/AutoResearchManager.java; echo K2_CALLER; timeout 8 sed -n '160,205p' $A/AutoResearchManager.java; echo K3_WRITE; timeout 15 python3 -c 'import json,time,os; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/MARVIS_HALT.json\"; d={\"ts\":int(time.time()*1000),\"reason\":\"budget_exhausted_empty_spin\",\"by\":\"yuanbao_p0_0\",\"halt\":True}; open(p,\"w\").write(json.dumps(d)); print(\"WROTE\",p,os.path.getsize(p))'; echo K4_READ; timeout 8 cat $S/MARVIS_HALT.json; echo; echo K5_STATE; timeout 8 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"running\",d.get(\"running\"),\"iteration\",d.get(\"iteration\"),\"lastVerdict\",d.get(\"lastVerdict\"))'; echo END",
+  "cmd": "echo SES_HALT2_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo K1_IMPL; timeout 8 sed -n '1,35p' $A/AutoResearchManager.java; echo K2_CALLER; timeout 8 sed -n '160,205p' $A/AutoResearchManager.java; echo K3_WRITE; timeout 15 python3 -c 'import json,time,os; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/MARVIS_HALT.json\"; d={\"ts\":int(time.time()*1000),\"reason\":\"budget_exhausted_empty_spin\",\"by\":\"yuanbao_p0_0\",\"halt\":True}; open(p,\"w\").write(json.dumps(d)); print(\"WROTE\",p,os.path.getsize(p))'; echo K4_READ; timeout 8 cat $S/MARVIS_HALT.json; echo; echo K5_STATE; timeout 8 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"running\",d.get(\"running\"),\"iteration\",d.get(\"iteration\"),\"lastVerdict\",d.get(\"lastVerdict\"))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:26:00Z",
+  "request_id": "c200c171-4273-491e-9eeb-60f7519aefcf"
+}
