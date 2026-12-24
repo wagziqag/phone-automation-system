@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BRIDGE2_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo B1_BRIDGE; timeout 10 head -c 1400 $D/_bridge.py | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1400])'; echo B2_8080; timeout 15 python3 -c 'import urllib.request,json,time; b=json.dumps({\"methodName\":\"alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:8080/debugHandler\",data=b,headers={\"Content-Type\":\"application/json\",\"authorization\":\"Bearer ET3vB^#td87sQqKaY*eMUJXP\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=6); print(\"T\",round(time.time()-t,1),\"BODY\",x.read(160).decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:160])' 2>&1 | tail -3; echo B3_LEARN; timeout 10 grep -n 'auto_research_evidence\\|research_state\\|inconclusive\\|verdict' $D/_learn_effectiveness.py | head -15; echo END",
+  "cmd": "echo SES_BRIDGE2_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo B1_BRIDGE; timeout 10 head -c 1400 $D/_bridge.py | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1400])'; echo B2_8080; timeout 15 python3 -c 'import urllib.request,json,time; b=json.dumps({\"methodName\":\"alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:8080/debugHandler\",data=b,headers={\"Content-Type\":\"application/json\",\"authorization\":\"Bearer ET3vB^#td87sQqKaY*eMUJXP\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=6); print(\"T\",round(time.time()-t,1),\"BODY\",x.read(160).decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:160])' 2>&1 | tail -3; echo B3_LEARN; timeout 10 grep -n 'auto_research_evidence\\|research_state\\|inconclusive\\|verdict' $D/_learn_effectiveness.py | head -15; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:44:16Z",
+  "request_id": "c9268f34-9c99-44bd-82fb-82a39c0db852"
+}
