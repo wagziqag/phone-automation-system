@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_CONT2_BEGIN; echo K1_TICK; timeout 12 python3 -c 'import glob,os; t=[d for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and b\"gate_tick\" in open(d,\"rb\").read()]; print(\"TICK_INSTANCES\",len(t)); [print(\"T\",d.split(\"/\")[2],open(d,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:100].encode(\"unicode_escape\").decode(\"ascii\")) for d in t]'; echo K2_ACT; timeout 10 dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m 6 -iE 'launcher|AlipayGphoneActivity|Activity #|main' | head -c 500; echo; echo K3_AMUSER; timeout 12 am start --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.eg.android.AlipayGphone 2>&1 | head -5; echo K4_CMDACT; timeout 12 cmd activity start-activity --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.eg.android.AlipayGphone 2>&1 | head -5; echo K5_PID; sleep 4; timeout 8 pidof com.eg.android.AlipayGphone 2>/dev/null; echo END",
+  "cmd": "echo SES_CONT2_BEGIN; echo K1_TICK; timeout 12 python3 -c 'import glob,os; t=[d for d in glob.glob(\"/proc/[0-9]*/cmdline\") if os.path.exists(d) and b\"gate_tick\" in open(d,\"rb\").read()]; print(\"TICK_INSTANCES\",len(t)); [print(\"T\",d.split(\"/\")[2],open(d,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:100].encode(\"unicode_escape\").decode(\"ascii\")) for d in t]'; echo K2_ACT; timeout 10 dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m 6 -iE 'launcher|AlipayGphoneActivity|Activity #|main' | head -c 500; echo; echo K3_AMUSER; timeout 12 am start --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.eg.android.AlipayGphone 2>&1 | head -5; echo K4_CMDACT; timeout 12 cmd activity start-activity --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.eg.android.AlipayGphone 2>&1 | head -5; echo K5_PID; sleep 4; timeout 8 pidof com.eg.android.AlipayGphone 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:13:12Z",
+  "request_id": "d39518e9-c0cb-42ab-9583-8c82e27930f3"
+}
