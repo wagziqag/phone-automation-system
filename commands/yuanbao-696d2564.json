@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_PRE3_BEGIN]; cd $HOME/capsule; timeout 20 python3 -c \"d=open('build8.sh',errors='replace').read();print('B8HEAD:'+''.join(c if ord(c)<128 else '?' for c in d[:2400]));print('B8TAIL:'+''.join(c if ord(c)<128 else '?' for c in d[-1000:]))\" </dev/null; echo [PKGVER]; timeout 30 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -m3 versionCode\" </dev/null; echo [END]; echo YB_CAP_PRE3_END",
+  "cmd": "echo [YB_CAP_PRE3_BEGIN]; cd $HOME/capsule; timeout 20 python3 -c \"d=open('build8.sh',errors='replace').read();print('B8HEAD:'+''.join(c if ord(c)<128 else '?' for c in d[:2400]));print('B8TAIL:'+''.join(c if ord(c)<128 else '?' for c in d[-1000:]))\" </dev/null; echo [PKGVER]; timeout 30 adb -s 192.168.43.103:5555 shell \"dumpsys package com.lx04.capsule | grep -m3 versionCode\" </dev/null; echo [END]; echo YB_CAP_PRE3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:29:19Z",
+  "request_id": "696d2564-21be-47ff-aa6c-4f4e473d9235"
+}
