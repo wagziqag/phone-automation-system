@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUILD2CHK_BEGIN; echo C1_TAIL; timeout 8 tail -c 600 /sdcard/LX04/sesame_build2.log | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:600])'; echo C2_APK; timeout 10 python3 -c 'import os,glob,time; L=glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/**/*.apk\",recursive=True); print(\"APK_N\",len(L)); [print(\"A\",os.path.basename(p),os.path.getsize(p),int(time.time()-os.path.getmtime(p))) for p in L]' 2>&1 | head -8; echo C3_DEXSTR; timeout 20 python3 -c 'import glob,zipfile; L=glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/**/*.apk\",recursive=True); p=[x for x in L if \"universal\" in x or \"arm64\" in x]; print(\"CHECK\",[os.path.basename(x) for x in p[:2]]); z=zipfile.ZipFile(p[0]); ds=[n for n in z.namelist() if n.endswith(\".dex\")]; print(\"DEX_N\",len(ds)); blob=b\"\".join(z.read(n) for n in ds); print(\"BFIX_MARK\",b\"BFIX\" in blob,\"BUDGETCLS\",b\"ExplorationBudget\" in blob)' 2>&1 | tail -4; echo END",
+  "cmd": "echo SES_BUILD2CHK_BEGIN; echo C1_TAIL; timeout 8 tail -c 600 /sdcard/LX04/sesame_build2.log | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:600])'; echo C2_APK; timeout 10 python3 -c 'import os,glob,time; L=glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/**/*.apk\",recursive=True); print(\"APK_N\",len(L)); [print(\"A\",os.path.basename(p),os.path.getsize(p),int(time.time()-os.path.getmtime(p))) for p in L]' 2>&1 | head -8; echo C3_DEXSTR; timeout 20 python3 -c 'import glob,zipfile; L=glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/**/*.apk\",recursive=True); p=[x for x in L if \"universal\" in x or \"arm64\" in x]; print(\"CHECK\",[os.path.basename(x) for x in p[:2]]); z=zipfile.ZipFile(p[0]); ds=[n for n in z.namelist() if n.endswith(\".dex\")]; print(\"DEX_N\",len(ds)); blob=b\"\".join(z.read(n) for n in ds); print(\"BFIX_MARK\",b\"BFIX\" in blob,\"BUDGETCLS\",b\"ExplorationBudget\" in blob)' 2>&1 | tail -4; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:33:13Z",
+  "request_id": "d8738fe7-e88e-4479-83d5-e1e0b10b99c3"
+}
