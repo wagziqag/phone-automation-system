@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [IU25_BEGIN]; echo [I_BEGIN]; export AGENT_HOME=$HOME/.agt_v25i AGENT_ZIP=$HOME/_v256.zip; cd $HOME/termux-agent; echo [MANIFEST]; timeout 25 python3 scripts/manifest_verify.py 2>&1 | tail -n 1; echo [FACTS]; timeout 15 python3 scripts/facts_lint.py 2>&1 | tail -n 1; echo [COVERAGE]; timeout 15 python3 scripts/coverage_audit.py 2>&1 | tail -n 1; echo [I_END]; echo END; echo [IU25_END]; echo END"
+}
