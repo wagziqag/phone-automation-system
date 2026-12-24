@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:34:07Z",
+  "schema_version": "2",
+  "cmd_id": "eacc15edd2ea",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eacc15edd2ea",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_EVO2_BEGIN\nTREE_TOP dict ['count', 'generatedAt', 'nodes', 'updatedAt', 'version']\nNODE_TYPE list\nNODES 0\nKEYS_SAMPLE []\nRPC 0 SEEN_SAMPLE []\nEVO_evolve_status.json {\\n \"ts\": 1798089808,\\n \"at\": \"2026-12-24 13:23:28\",\\n \"probe\": {\\n  \"ok\": true,\\n  \"installed\": \"12.12.30.8000\",\\n  \"anchor\": \"12.12.30.8000\",\\n  \"version_source\": \"apk_badging\",\\n  \"local_apk_lib\": [],\\n  \"env\": {\\n   \"sdk\": \"30\",\\n   \"android\": \"11\",\\n   \"model\": \"MI 9 Transparent Edition\nEVO_gate_chain_report.json {\\n \"ok\": true,\\n \"ts\": 1798089900,\\n \"checked_at\": \"2026-12-24 13:25:00\",\\n \"count\": 451,\\n \"items\": [\\n  {\\n   \"id\": \"AP-cand-ancientTree-homePage\",\\n   \"type\": \"adapter\",\\n   \"chain\": [\\n    {\\n     \"level\": \"Lint\",\\n     \"verdict\": \"pass\",\\n     \"errors\": [],\\n     \"warnings\": []\\n    },\\n  \nE_LS\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:34:04Z",
+    "elapsed_ms": 8143,
+    "cmd_sha256": "4353dfd01f89e210",
+    "cmd_len": 1105,
+    "cmd_head": "echo SES_EVO2_BEGIN; timeout 20 python3 -c 'import json,os; "
+  }
+}
