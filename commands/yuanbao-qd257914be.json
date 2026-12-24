@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QD25_BEGIN]; echo [QD_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v271.zip SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label AGENT_GATEWAY_TEXT=x; cd $HOME/termux-agent; echo [Q_SUITE]; timeout 60 python3 scripts/q_suite.py 2>&1 | tail -n 3; echo [OSS_GAP]; timeout 60 python3 scripts/oss_gap_suite.py 2>&1 | tail -n 3; echo [E2E]; timeout 55 python3 agt -y \"在 lx04 下新建 q.txt 文件\" 2>&1 | tail -n 2; echo [QD_END]; echo END; echo [QD25_END]; echo END"
+}
