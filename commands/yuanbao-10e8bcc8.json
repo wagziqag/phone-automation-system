@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_MISC1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo M1_COUNTS; for k in setQueueBusy setContractDirty setManualPaused triggerOnce; do printf '%s ' $k; timeout 5 grep -rl \"$k\" $P --include=*.java | grep -v '\\.bak' | wc -l; done; echo M2_ROLLOVER; timeout 8 sed -n '140,165p' $P/autoresearch/LearningCoordinator.java; echo M3_ROUTE; timeout 8 grep -rc '19997\\|NanoHTTPD\\|HttpServer' $P --include=*.java 2>/dev/null | grep -v ':0' | head -5; echo END",
+  "cmd": "echo SES_MISC1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo M1_COUNTS; for k in setQueueBusy setContractDirty setManualPaused triggerOnce; do printf '%s ' $k; timeout 5 grep -rl \"$k\" $P --include=*.java | grep -v '\\.bak' | wc -l; done; echo M2_ROLLOVER; timeout 8 sed -n '140,165p' $P/autoresearch/LearningCoordinator.java; echo M3_ROUTE; timeout 8 grep -rc '19997\\|NanoHTTPD\\|HttpServer' $P --include=*.java 2>/dev/null | grep -v ':0' | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:42:18Z",
+  "request_id": "10e8bcc8-f0e7-4a31-bab4-d2b7abc471d9"
+}
