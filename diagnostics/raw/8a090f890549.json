@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:21:21Z",
+  "schema_version": "2",
+  "cmd_id": "8a090f890549",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8a090f890549",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_PATCH1_BEGIN\nPATCH_OK bak=AutoResearchManager.java.bak_falsestate_20261224142118 size 9916 md5 39beff46641f\nP1_VERIFY\n51:        return worker != null && worker.isAlive() && state.isRunning();\n55:        if (state.isRunning() && worker != null && worker.isAlive()) {\n101:        state.setRunning(false);\n130:        } finally {\n132:                state.setRunning(false);\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:21:18Z",
+    "elapsed_ms": 113,
+    "cmd_sha256": "198f6c48475fb2e9",
+    "cmd_len": 1873,
+    "cmd_head": "echo SES_PATCH1_BEGIN; timeout 40 python3 -c 'import io,os,t"
+  }
+}
