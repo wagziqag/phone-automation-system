@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_PRE1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG; A=$P/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo B1_LOOP; timeout 8 sed -n '117,135p' $A/AutoResearchManager.java; echo B2_BUILD; timeout 8 ls -l $P/gradlew $P/build8.sh $P/build.gradle $P/settings.gradle 2>/dev/null | head -8; echo B3_APK; timeout 10 find $P -name '*.apk' -newermt '2026-12-20' 2>/dev/null | head -8; echo B4_BAK; timeout 8 ls -l $A/*.bak* 2>/dev/null | head -6; echo END",
+  "cmd": "echo SES_PRE1_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG; A=$P/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo B1_LOOP; timeout 8 sed -n '117,135p' $A/AutoResearchManager.java; echo B2_BUILD; timeout 8 ls -l $P/gradlew $P/build8.sh $P/build.gradle $P/settings.gradle 2>/dev/null | head -8; echo B3_APK; timeout 10 find $P -name '*.apk' -newermt '2026-12-20' 2>/dev/null | head -8; echo B4_BAK; timeout 8 ls -l $A/*.bak* 2>/dev/null | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:19:14Z",
+  "request_id": "320b8d27-124d-4685-b2a4-f2d79eb99dbe"
+}
