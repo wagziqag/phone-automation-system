@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V24C_BEGIN; echo PSA; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A | grep python3 | grep -v grep'; echo CNT; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A | grep -c python3'; echo DEVH; curl -s -o /dev/null -w 'dev=%{http_code} ms=%{time_total}\\n' --max-time 5 http://192.168.43.103:18917/dev; curl -s --max-time 5 http://192.168.43.103:18917/health; echo; echo GATE; timeout 12 adb -s 192.168.43.103:5555 shell 'ls -l /data/adb/modules/lx04-overlay-gate/ 2>/dev/null | head -12'; echo YB_V24C_END; exit 0",
+  "cmd": "echo YB_V24C_BEGIN; echo PSA; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A | grep python3 | grep -v grep'; echo CNT; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A | grep -c python3'; echo DEVH; curl -s -o /dev/null -w 'dev=%{http_code} ms=%{time_total}\\n' --max-time 5 http://192.168.43.103:18917/dev; curl -s --max-time 5 http://192.168.43.103:18917/health; echo; echo GATE; timeout 12 adb -s 192.168.43.103:5555 shell 'ls -l /data/adb/modules/lx04-overlay-gate/ 2>/dev/null | head -12'; echo YB_V24C_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:22:31Z",
+  "request_id": "e146437a-e094-428b-aa2b-502a16e4afcf"
+}
