@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "4728a80a2e4e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V4D8_BEGIN]\n[V4_BEGIN]\n[Y73]\n{\"manifest\": \"/data/data/com.termux/files/home/.agt_archive_apply/archive_manifest.json\", \"manifest_ok\": true, \"confirm_flag\": true, \"moved\": 40, \"active\": 200, \"archived\": 40, \"repo_touched\": false, \"api_calls\": 0, \"verdict\": \"隔离 staging 真执行；仓库删移需人审\"}\n[N3]\n[FIRST] 1 [SECOND] 1 outbox 去重命中（trace_id 60s 窗口），未重复入队\n[N5]\n{\"prefix\": \"/data/data/com.termux/files/home/.agt_k2/lr\", \"analysis\": {\"rows\": 173, \"parts\": 8, \"temp_range\": [18.9, 32.0], \"corr_temp_index\": -0.657, \"corr_audit_index\": null, \"mem_drift\": [0, 0], \"audit_drift\": [0, 0], \"verdict\": \"无单向泄漏\", \"applied\": false}, \"applied\": false, \"note\": \"只读终态；不启动新采样、不写 audit\"}\n[N9]\n[CONFLICTS] []\n[N10]\n[LEDGER] True\n[V4_END]\nEND\n[V4D8_END]\nEND\n",
+  "output_b64": "W1Y0RDhfQkVHSU5dCltWNF9CRUdJTl0KW1k3M10KeyJtYW5pZmVzdCI6ICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS8uYWd0X2FyY2hpdmVfYXBwbHkvYXJjaGl2ZV9tYW5pZmVzdC5qc29uIiwgIm1hbmlmZXN0X29rIjogdHJ1ZSwgImNvbmZpcm1fZmxhZyI6IHRydWUsICJtb3ZlZCI6IDQwLCAiYWN0aXZlIjogMjAwLCAiYXJjaGl2ZWQiOiA0MCwgInJlcG9fdG91Y2hlZCI6IGZhbHNlLCAiYXBpX2NhbGxzIjogMCwgInZlcmRpY3QiOiAi6ZqU56a7IHN0YWdpbmcg55yf5omn6KGM77yb5LuT5bqT5Yig56e76ZyA5Lq65a6hIn0KW04zXQpbRklSU1RdIDEgW1NFQ09ORF0gMSBvdXRib3gg5Y676YeN5ZG95Lit77yIdHJhY2VfaWQgNjBzIOeql+WPo++8ie+8jOacqumHjeWkjeWFpemYnwpbTjVdCnsicHJlZml4IjogIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5hZ3RfazIvbHIiLCAiYW5hbHlzaXMiOiB7InJvd3MiOiAxNzMsICJwYXJ0cyI6IDgsICJ0ZW1wX3JhbmdlIjogWzE4LjksIDMyLjBdLCAiY29ycl90ZW1wX2luZGV4IjogLTAuNjU3LCAiY29ycl9hdWRpdF9pbmRleCI6IG51bGwsICJtZW1fZHJpZnQiOiBbMCwgMF0sICJhdWRpdF9kcmlmdCI6IFswLCAwXSwgInZlcmRpY3QiOiAi5peg5Y2V5ZCR5rOE5ryPIiwgImFwcGxpZWQiOiBmYWxzZX0sICJhcHBsaWVkIjogZmFsc2UsICJub3RlIjogIuWPquivu+e7iOaAge+8m+S4jeWQr+WKqOaWsOmHh+agt+OAgeS4jeWGmSBhdWRpdCJ9CltOOV0KW0NPTkZMSUNUU10gW10KW04xMF0KW0xFREdFUl0gVHJ1ZQpbVjRfRU5EXQpFTkQKW1Y0RDhfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-24T01:50:41Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
