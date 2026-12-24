@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_SLEEP1_BEGIN; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java; echo S1_RUN; timeout 10 sed -n '140,180p' $F | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2000])'; echo S2_INSTALL; timeout 10 sed -n '38,60p' $F | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1100])'; echo END",
+  "cmd": "echo SES_SLEEP1_BEGIN; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java; echo S1_RUN; timeout 10 sed -n '140,180p' $F | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2000])'; echo S2_INSTALL; timeout 10 sed -n '38,60p' $F | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1100])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:20:14Z",
+  "request_id": "f9bcb52b-b087-4abb-9050-6745e8946034"
+}
