@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:29:16Z",
+  "schema_version": "2",
+  "cmd_id": "33681cce37a5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "33681cce37a5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DEX1_BEGIN\nDEX_N 19 BYTES 78223548\nMGR_CLASS 2\nISALIVE_REF 6\nEXPERIMENT_SCORER 11\nD2_HALT_RESET\nHALT_REMOVED True\nD3_PM\ncmd: Failure calling service package: Failed transaction (2147483646)\nD4_STATE\nrunning True iteration 1744 age_s 16065\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:29:08Z",
+    "elapsed_ms": 1164,
+    "cmd_sha256": "6c23c9b3e77febe3",
+    "cmd_len": 1163,
+    "cmd_head": "echo SES_DEX1_BEGIN; timeout 30 python3 -c 'import zipfile; "
+  }
+}
