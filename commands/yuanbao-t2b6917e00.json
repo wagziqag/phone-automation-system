@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [T2B6_BEGIN]; echo [T2_BEGIN]; export AGENT_HOME=$HOME/.agt_t1 SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; cd $HOME/termux-agent; echo [DOCTOR_DBG]; timeout 20 python3 agt --doctor 2>&1; echo [RC]=$?; echo [GW_WRITE]; timeout 25 python3 agt -y \"在 lx04 下新建 t.txt 文件\" 2>&1 | tail -n 3; echo [GW_RECALL]; timeout 15 python3 agt -y \"在 lx04 下新建 t.txt 文件\" 2>&1 | tail -n 3; echo [T2_END]; echo END; echo [T2B6_END]; echo END"
+}
