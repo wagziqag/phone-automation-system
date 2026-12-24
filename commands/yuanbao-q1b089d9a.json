@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [Q1B_BEGIN]; echo [Q1B_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v275.zip AGENT_PRESENT_SEND=1 AGENT_PRESENT_URL=http://192.168.43.103:18917/face; cd $HOME/termux-agent; echo [Q_SUITE]; timeout 55 python3 scripts/q_suite.py 2>&1 | grep -E '^\\[Q1\\]|^\\[Q1_EVID\\]|^\\[Q_LEDGER\\]|^\\[Q_SUITE\\]'; echo [ROLLBACK_DRILL]; timeout 15 python3 scripts/present_gate.py off; timeout 15 python3 scripts/present_sender.py; timeout 15 python3 scripts/present_gate.py on; echo [FINAL_GATE]; timeout 15 python3 scripts/present_gate.py show; echo [GATES]; timeout 15 python3 scripts/redline_check.py 2>&1 | tail -n 1; timeout 25 python3 scripts/manifest_verify.py 2>&1 | tail -n 1; echo [Q1B_END]; echo END; echo [Q1B_END]; echo END"
+}
