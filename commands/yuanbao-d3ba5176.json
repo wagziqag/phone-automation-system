@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_AB_PRE2_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo G1_SCHED; timeout 8 sed -n '395,470p' $D/gate3.py; echo G2_LOOP; timeout 8 sed -n '1805,1835p' $D/evolve_chain.py; echo G3_PROC; timeout 10 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'explore_server|evolve_chain|gate3|python3' | grep -v grep | head -12; echo G4_TICKCALL; timeout 8 grep -n 'canary_tick\\|tick_canary\\|SCHED\\|interval_s\\|next_at' $D/gate3.py | head -25; echo END",
+  "cmd": "echo SES_AB_PRE2_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo G1_SCHED; timeout 8 sed -n '395,470p' $D/gate3.py; echo G2_LOOP; timeout 8 sed -n '1805,1835p' $D/evolve_chain.py; echo G3_PROC; timeout 10 ps -A -o PID,ARGS 2>/dev/null | grep -iE 'explore_server|evolve_chain|gate3|python3' | grep -v grep | head -12; echo G4_TICKCALL; timeout 8 grep -n 'canary_tick\\|tick_canary\\|SCHED\\|interval_s\\|next_at' $D/gate3.py | head -25; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:48:11Z",
+  "request_id": "d3ba5176-d700-4814-bc71-fc3cc10b101f"
+}
