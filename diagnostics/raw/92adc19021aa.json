@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:16:18Z",
+  "schema_version": "2",
+  "cmd_id": "92adc19021aa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "92adc19021aa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[T3C5_BEGIN]\n[T3_BEGIN]\n[GW_LABEL_RAW]\n[small_model] write_text {\"path\": \"/data/data/com.termux/files/home/.agt_t3/lx04/t.txt\", \"text\": \"t.txt\"}\nwritten 5 bytes -> /data/data/com.termux/files/home/.agt_t3/lx04/t.txt (verified)\n[trace:31a7158381a8]\n[RC]=0\n[RELDIAG]\n{\"content\": \" C\", \"keys\": [\"completion_probabilities\", \"content\", \"generation_settings\", \"has_new_line\", \"id_slot\", \"index\", \"model\", \"prompt\", \"stop\", \"stop_type\", \"stopping_word\", \"timings\", \"tokens\", \"tokens_cached\", \"tokens_evaluated\", \"tokens_predicted\", \"truncated\"], \"read_prob\": 0.06918947358647431, \"completion_probabilities\": \"[{'id': 356, 'token': ' C', 'bytes': [32, 67], 'logprob': -2.6709065437316895, 'top_logprobs': [{'id': 16, 'token': '1', 'bytes': [49], 'logprob': -2.234570026397705}, {'id': 356, 'token': ' C', 'bytes': [32, 67], 'logprob': -2.6709065437316895}, {'id': 17607, 'token': ' ?\\\\n', 'bytes': [32, 63, 10],\"}\n[T3_END]\nEND\n[T3C5_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:16:12Z",
+    "elapsed_ms": 14049,
+    "cmd_sha256": "63372d757a9b2d8c",
+    "cmd_len": 1008,
+    "cmd_head": "echo [T3C5_BEGIN]; echo [T3_BEGIN]; export AGENT_HOME=$HOME/"
+  }
+}
