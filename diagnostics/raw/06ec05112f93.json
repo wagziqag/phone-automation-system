@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:46:44Z",
+  "schema_version": "2",
+  "cmd_id": "06ec05112f93",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "06ec05112f93",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_CLEAN1_BEGIN\nCLEAN_OK gate3.py.bak_drypaths_20261224154633 682ff42f0e80\nC1_SYN\nSYN_OK\nC2_TICK\nELAPSED 6.1 LVL ['SKIP_HOST_OFFLINE']\nC3_ALL\niter 1750 running True rs_age 38\ncs_hit 14 cs_pass 0 cs_age 0\ngate_age 610 summary {'promotable': 18, 'hold': 432, 'blocked': 0, 'reject': 1, 'covered': 46, 'effective': 70}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:46:39Z",
+    "elapsed_ms": 6641,
+    "cmd_sha256": "b09b6877b29fec08",
+    "cmd_len": 1727,
+    "cmd_head": "echo SES_CLEAN1_BEGIN; timeout 30 python3 -c 'import io,os,t"
+  }
+}
