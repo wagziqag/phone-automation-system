@@ -1,0 +1,117 @@
+{
+  "artifact": "CAPSULE_MANIFEST",
+  "schema_ver": 1,
+  "state": "DESIGN_ONLY_NOT_LANDED",
+  "published_at": "<观测时刻 CST>",
+  "version": 1,
+  "cfg_hash": "<从 GET 取，不写死>",
+  "ttl_ms": null,
+  "publisher": "MI9 (only authority; assets/backup permanent on MI9)",
+  "consumer": "LX04 com.lx04.capsule carrier (read-only, LRU cache only)",
+  "channel": {
+    "primary": "A: manifest poll over existing worldPoll(2000ms)/H1-H2-H3",
+    "notify": "B: /dev kind=hotload ; C: MQTT 1883 reuse existing agent (no new client)",
+    "rollback_only": "D: adb push / 8022 emergency",
+    "forbidden": [
+      "Gitee 3-field queue",
+      "18901 gateway as file channel",
+      "workflow_dispatch"
+    ]
+  },
+  "entries": [
+    {
+      "kind": "world",
+      "path": "world.json",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 2,
+      "ver": null,
+      "hot": "H1 worldPoll 2000ms; consume only, never write back"
+    },
+    {
+      "kind": "world",
+      "path": "evo.json",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 2,
+      "ver": null,
+      "hot": "H1; gen/n/sceneBias/greet are live counters with timestamp"
+    },
+    {
+      "kind": "haru_model",
+      "path": "haru.html",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 1,
+      "ver": null,
+      "hot": "H3 <script src=?v=N> + reload"
+    },
+    {
+      "kind": "haru_model",
+      "path": "haru_core.js",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 1,
+      "ver": null,
+      "hot": "H3 versioned"
+    },
+    {
+      "kind": "haru_model",
+      "path": "model3.json",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 1,
+      "ver": null,
+      "note": "HitAreas Id/Name only, no index; expressions align F01..F08 case on MI9 side"
+    },
+    {
+      "kind": "desk",
+      "path": "res/out.json",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 1,
+      "ver": null,
+      "hot": "H2 window.__OB; UTF-8 ensure_ascii=False"
+    },
+    {
+      "kind": "desk",
+      "path": "bg/",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 1,
+      "ver": null,
+      "note": "<=3 layers, Chrome61 ES5"
+    },
+    {
+      "kind": "scale",
+      "path": "haru_scale.json",
+      "sha256": "<placeholder>",
+      "size": null,
+      "schema_ver": 1,
+      "ver": null,
+      "note": "performance scalar, NOT resource version; /dev kind=scale"
+    }
+  ],
+  "runtime_contract": {
+    "steps": [
+      "pull manifest",
+      "compare sha256",
+      "download diff only",
+      "verify",
+      "atomic cut to .bak_HOT_<ts>",
+      "readback sha",
+      "render",
+      "/dev kind=hotload report"
+    ],
+    "no_recompute": "page derives only; CHECKPOINT remains sole resume point",
+    "no_double_dispatch": "cmd_id/req_id/msg_id distinct; msg_id 60s dedup; ttl_ms drop; schema_ver compat branch",
+    "veto": "HighFree/MemAvailable one-vote veto via BUDGET_ARBITER dim8 hotload_bandwidth",
+    "orthogonal": "does not trigger TTS / TTS_ONE / follow window; conversation三段 independent"
+  },
+  "fallback": "keep old verified resources + DEGRADE downshift with hysteresis + /dev report",
+  "rollback": "restore .bak_HOT_* -> manifest ver back -> /dev schema_ver compat -> build8.sh A1 gray rollback if APK changed",
+  "calibrate": {
+    "all_thresholds": null,
+    "condition": "B1 真人三距离基线 (30/60/120cm x 5句) 出来前不动增益/阈值/模型/LX_VAD_TAIL"
+  }
+}
