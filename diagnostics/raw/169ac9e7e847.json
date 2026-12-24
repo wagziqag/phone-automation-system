@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:17:00Z",
+  "schema_version": "2",
+  "cmd_id": "169ac9e7e847",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "169ac9e7e847",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_LAUNCH2_BEGIN\nL1_START\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\nL2_PID\nL3_POST\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\nL4_RS\nrunning True iter 1745 age_s 9\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:16:54Z",
+    "elapsed_ms": 16688,
+    "cmd_sha256": "935a31f2ebf7549e",
+    "cmd_len": 948,
+    "cmd_head": "echo SES_LAUNCH2_BEGIN; echo L1_START; timeout 15 am start -"
+  }
+}
