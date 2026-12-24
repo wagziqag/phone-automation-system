@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:04:20Z",
+  "schema_version": "2",
+  "cmd_id": "7f5227f9a0d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7f5227f9a0d0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_RETRY1_BEGIN\nR1_POSTWL\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import urllib.request,json; req=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=json.dumps({\"method\":\"alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"args\":[]}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"); r=json.load(urllib.request.urlopen(req,timeout=6)); print(\"POSTWL\",str(r)[:240].encode(\"unicode_escape\").decode(\"ascii\"))\n                                                                                                                                                                                                                                                                                    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^\nR2_TICK\nTICK ran 3 pass 0 done 0\nR AP-cand-ancientTree-districtDetail NO_DRYRUN_CHANNEL\nR AP-cand-ancientTree-homePage NO_DRYRUN_CHANNEL\nR AP-cand-ancientTree-projectDetail NO_DRYRUN_CHANNEL\nR3_SCHED\nlast_tick 1798095818053 hit_n 12 passed_n 0 age_s 0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:04:15Z",
+    "elapsed_ms": 43755,
+    "cmd_sha256": "2aefe91db2670a59",
+    "cmd_len": 1131,
+    "cmd_head": "echo SES_RETRY1_BEGIN; cd /data/data/com.termux/files/home/S"
+  }
+}
