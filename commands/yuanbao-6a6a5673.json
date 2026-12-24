@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_LAUNCH2_BEGIN; echo L1_START; timeout 15 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -6; echo L2_PID; sleep 8; timeout 8 pidof com.eg.android.AlipayGphone 2>/dev/null; echo L3_POST; timeout 20 python3 -c 'import urllib.request,json; req=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=json.dumps({\"method\":\"alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"args\":[]}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"); r=json.load(urllib.request.urlopen(req,timeout=8)); print(\"POST_OK\",str(r)[:240].encode(\"unicode_escape\").decode(\"ascii\"))' 2>&1 | tail -4; echo L4_RS; timeout 10 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"; d=json.load(open(S)); print(\"running\",d.get(\"running\"),\"iter\",d.get(\"iteration\"),\"age_s\",int(time.time()-os.path.getmtime(S)))'; echo END",
+  "cmd": "echo SES_LAUNCH2_BEGIN; echo L1_START; timeout 15 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -6; echo L2_PID; sleep 8; timeout 8 pidof com.eg.android.AlipayGphone 2>/dev/null; echo L3_POST; timeout 20 python3 -c 'import urllib.request,json; req=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=json.dumps({\"method\":\"alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"args\":[]}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"); r=json.load(urllib.request.urlopen(req,timeout=8)); print(\"POST_OK\",str(r)[:240].encode(\"unicode_escape\").decode(\"ascii\"))' 2>&1 | tail -4; echo L4_RS; timeout 10 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"; d=json.load(open(S)); print(\"running\",d.get(\"running\"),\"iter\",d.get(\"iteration\"),\"age_s\",int(time.time()-os.path.getmtime(S)))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:16:16Z",
+  "request_id": "6a6a5673-ccf5-410e-80ba-fac80184fe7a"
+}
