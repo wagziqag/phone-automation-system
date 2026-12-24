@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_SHARE2_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo T1_LS; timeout 8 ls -lt $S/ | head -12; echo T2_STATE; timeout 8 cat $S/research_state.json; echo; echo T3_STAT; timeout 20 python3 -c 'import json,collections; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/auto_research_evidence.jsonl\"; L=[json.loads(x) for x in open(p,encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"n\",len(L)); print(\"verdict\",dict(collections.Counter(str(x.get(\"verdict\")) for x in L))); print(\"ascii_reasons\",[k for k in set(str(x.get(\"reason\")) for x in L) if k.isascii()][:8]); print(\"keys\",sorted(L[-1].keys()) if L else []); print(\"last\",str(L[-1])[:350] if L else \"none\")'; echo T4_MTIME; timeout 8 stat -c '%y %n' $S/research_state.json $S/auto_research_evidence.jsonl $S/exploration_tree.json; echo END",
+  "cmd": "echo SES_SHARE2_BEGIN; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo T1_LS; timeout 8 ls -lt $S/ | head -12; echo T2_STATE; timeout 8 cat $S/research_state.json; echo; echo T3_STAT; timeout 20 python3 -c 'import json,collections; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/auto_research_evidence.jsonl\"; L=[json.loads(x) for x in open(p,encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"n\",len(L)); print(\"verdict\",dict(collections.Counter(str(x.get(\"verdict\")) for x in L))); print(\"ascii_reasons\",[k for k in set(str(x.get(\"reason\")) for x in L) if k.isascii()][:8]); print(\"keys\",sorted(L[-1].keys()) if L else []); print(\"last\",str(L[-1])[:350] if L else \"none\")'; echo T4_MTIME; timeout 8 stat -c '%y %n' $S/research_state.json $S/auto_research_evidence.jsonl $S/exploration_tree.json; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:11:59Z",
+  "request_id": "1b399edb-d5e1-4089-8e53-2a4011fcc06e"
+}
