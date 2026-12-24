@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "24c4b7116183",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_BRIDGE1_BEGIN\nR1_8080\nCONNECT_8080 0\nR2_REQRESP\nF requests.json 167 1263\nF responses.json 122 1951919\nR3_BRIDGE\n7:RS_F = os.path.join(SHARE, \"state\", \"research_state.json\")\nR4_MAINT\n35:                   'latest_snapshot.json', 'telemetry.json', 'autoresearch_state.json',\nR5_PROCS\nEND\n",
+  "output_b64": "U0VTX0JSSURHRTFfQkVHSU4KUjFfODA4MApDT05ORUNUXzgwODAgMApSMl9SRVFSRVNQCkYgcmVxdWVzdHMuanNvbiAxNjcgMTI2MwpGIHJlc3BvbnNlcy5qc29uIDEyMiAxOTUxOTE5ClIzX0JSSURHRQo3OlJTX0YgPSBvcy5wYXRoLmpvaW4oU0hBUkUsICJzdGF0ZSIsICJyZXNlYXJjaF9zdGF0ZS5qc29uIikKUjRfTUFJTlQKMzU6ICAgICAgICAgICAgICAgICAgICdsYXRlc3Rfc25hcHNob3QuanNvbicsICd0ZWxlbWV0cnkuanNvbicsICdhdXRvcmVzZWFyY2hfc3RhdGUuanNvbicsClI1X1BST0NTCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-24T07:43:52Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
