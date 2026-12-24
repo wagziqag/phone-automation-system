@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T03:06:16Z",
+  "schema_version": "2",
+  "cmd_id": "72624b0bcf84",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "72624b0bcf84",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[RU25_BEGIN]\n[R_BEGIN]\n[ZIP] 184720\n[VERIFY] 包内 VERSION=v26.2 cfg_hash=e57644732d324969c8e703a0fc005da4ffe7f86f78caac93e8e8690bba653cd7\n[END]\n[UNIT]\n合计 254 项：PASS 254 / FAIL 0\n[UNIT2]\n合计 254 项：PASS 254 / FAIL 0\n[PROBE]\n{\"longrun_loops\": 0, \"hits\": [], \"auto_exited\": true, \"note\": \"临时采样进程，1.5min 结束应自动退出；不进自启表\", \"applied\": false}\n[CROSS_DIM]\n[X10_readonly_final] OK 只读终态，不启动新采样\n[CROSS_DIM] PASS=10 FAIL=0 []\n[CROSS_DIM_END]\n[FINAL_SUITE]\n[R12_degrade] OK 传播矩阵只读校验\n[FINAL_SUITE] PASS=12 FAIL=0 []\n[FINAL_SUITE_END]\n[U_SUITE]\n[MAIN] OK write+recall\n[U_SUITE] PASS=21 FAIL=0 []\n[U_SUITE_END]\n[FACTS]\n{\"facts_version\": \"v26.2\", \"issues\": [], \"ok\": true, \"applied\": false}\n[MANIFEST]\n{\"version\": \"v26.2\", \"declared\": 110, \"verified\": 110, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[REDLINE]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[R_END]\nEND\n[RU25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T03:06:09Z",
+    "elapsed_ms": 17449,
+    "cmd_sha256": "8e7c6ad64ba2b378",
+    "cmd_len": 1503,
+    "cmd_head": "echo [RU25_BEGIN]; echo [R_BEGIN]; cd $HOME; timeout 30 curl"
+  }
+}
