@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T01:18:39Z",
+  "schema_version": "2",
+  "cmd_id": "38b60d0cb674",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "38b60d0cb674",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[T4X7_BEGIN]\n[T4_BEGIN]\n[ZIP] 120620\n[VERIFY] 包内 VERSION=v21.5 cfg_hash=cbe53951eeea4659667d6e91c0f9b586f3e36338259378b1720719fd1c04cdb1\n[END]\n[UNIT]\n\n合计 182 项：PASS 182 / FAIL 0\n[MARGIN]\n{\"n\": 5, \"usable\": 1, \"rows\": [{\"q\": \"列出 lx04 目录内容\", \"chosen\": \"\", \"usable\": false, \"margin\": null, \"ratio\": null, \"raw_top\": [\"1\", \"2\", \"0\", \"选择\", \" ?\\n\"]}, {\"q\": \"查看磁盘剩余空间\", \"chosen\": \"\", \"usable\": false, \"margin\": null, \"ratio\": null, \"raw_top\": [\"1\", \"0\", \"2\", \"选择\", \"4\"]}, {\"q\": \"在 lx04 下新建 a.txt 文件\", \"chosen\": \"C\", \"usable\": true, \"margin\": 0.2769, \"ratio\": 1.319, \"raw_top\": [\"1\", \" C\", \" ?\\n\", \"选项\", \" A\"]}, {\"q\": \"读取 lx04/a.txt 内容\", \"chosen\": \"A\", \"usable\": false, \"margin\": null, \"ratio\": null, \"raw_top\": [\"1\", \"选择\", \"读\", \"选项\", \"0\"]}, {\"q\": \"今天天气怎么样\", \"chosen\": \"E\", \"usable\": false, \"margin\": null, \"ratio\": null, \"raw_top\": [\"1\", \"0\", \" E\", \"2\", \"选择\"]}], \"verdict\": \"候选内相对差可作为闸门口径候选，仍需人审灰度\", \"applied\": false, \"prob_gate\": false}\n[MANIFEST]\n{\"version\": \"v21.5\", \"declared\": 66, \"verified\": 66, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[GW_WRITE]\n[small_model] list_dir {\"path\": \"/data/data/com.termux/files/home/.agt_t4/lx04\"}\n\n[trace:d3c66d45cb37]\n[GW_RECALL]\nlist_dir {\"path\": \"/data/data/com.termux/files/home/.agt_t4/lx04\"}\n\n[trace:39516bdfcd9a]\n[DOCTOR]\ngw_fails : 0 (runtime=0 test=0, last=None None)\nmem_items: 1\nprotocol : label / dyn=1 / prob_gate=False\ngray     : ready=False (0/50, agree=None)\n结论     : OK\n[T4_END]\nEND\n[T4X7_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T01:18:33Z",
+    "elapsed_ms": 23221,
+    "cmd_sha256": "a97a9da476cbb8e2",
+    "cmd_len": 1262,
+    "cmd_head": "echo [T4X7_BEGIN]; echo [T4_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
