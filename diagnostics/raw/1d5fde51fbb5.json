@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:55:38Z",
+  "schema_version": "2",
+  "cmd_id": "1d5fde51fbb5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d5fde51fbb5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_B_EXEC_BEGIN\nB1_OLDBADGE\npackage: name='fansirsqi.xposed.sesame' versionCode='49' versionName='0.9.9-debug' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'\nB2_OLDSIG\nV2 Signer: certificate SHA-256 digest: b0352e8a229b63475da0d1fe0ac38be5b39c89ed08913516c57498df2446eb04\nB3_BACKUP\nBACKUP_OK\nSTAGE_OK\nB4_INSTALL\n\tat android.os.Binder.shellCommand(Binder.java:932)\n\tat android.os.Binder.onTransact(Binder.java:816)\n\tat android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4687)\n\tat com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:4417)\n\tat android.os.Binder.execTransactInternal(Binder.java:1162)\n\tat android.os.Binder.execTransact(Binder.java:1126)\nB5_PATH\npackage:/data/app/~~_fiI6Kyw_pGvlVPn_yfoQw==/fansirsqi.xposed.sesame-FciPH5Ycs1pIvKSrIx75Lg==/base.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:55:31Z",
+    "elapsed_ms": 1151,
+    "cmd_sha256": "a2054ca4cbeec5fc",
+    "cmd_len": 808,
+    "cmd_head": "echo SES_B_EXEC_BEGIN; OLD=/data/app/~~_fiI6Kyw_pGvlVPn_yfoQ"
+  }
+}
