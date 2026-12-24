@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T07:41:05Z",
+  "schema_version": "2",
+  "cmd_id": "ce20c21dfb34",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ce20c21dfb34",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_GAIN1_BEGIN\nG1_TREE\nNODES 350 RPC_OBS 155 tree_age 1454\nSEEN_SUM 2991\nTOP [('None', 319), ('None', 106), ('None', 99), ('None', 97), ('None', 92)]\nG2_PAIR\n42:        public final int seenDelta;\n50:                    int seenDelta, int featureDelta, int cooldownDelta, double score, String reason) {\n51:            this(candidate, measurable, riskHit, enabledBefore, seenDelta, featureDelta, cooldownDelta,\n56:                    int seenDelta, int featureDelta, int cooldownDelta, double score, String reason, String verdict) {\n61:            this.seenDelta = seenDelta;\n75:                o.put(\"seenDelta\", seenDelta);\n96:    public static TrialResult runTrialPair(String candidate) {\n122:            ExploreConfig.putExtensionEnabled(candidate, true);\n182:                ExploreConfig.putExtensionEnabled(candidate, true);\n190:        int afterSeen = awaitSeenDelta(candidate, beforeSeen, 120000);\n194:        int seenDelta = (beforeSeen >= 0 && afterSeen >= 0) ? (afterSeen - beforeSeen) : 0;\n199:        boolean measurable = seenDelta > 0 || featureDelta > 0;\n206:        } else if (seenDelta > 0) {\n207:            score = Math.min(1.0d, 0.7d + 0.1d * seenDelta);\n208:            reason = \"seen+\" + seenDelta;\n217:                seenDelta, featureDelta, cooldownDelta, score, reason);\n241:    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\nG3_EVTAIL\nE {\"t\": 1798096697601, \"candidate\": \"feature:AntMember:memberPointExchangeBenefit\", \"verdict\": \"inconclusive\", \"review\": \"supported\", \"gain\": 0.0, \"base\": 0, \"treat\": 0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"rollout_id\": \"rmy18cjcx\", \"attempt_id\": \"a4\", \"event_seq\"\nE {\"t\": 1798096758534, \"candidate\": \"feature:AntFarm:answerQuestion\", \"verdict\": \"inconclusive\", \"review\": \"supported\", \"gain\": 0.0, \"base\": 0, \"treat\": 0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"rollout_id\": \"rmy18dudi\", \"attempt_id\": \"a5\", \"event_seq\": 5, \"rollout_\nE {\"t\": 1798096819171, \"candidate\": \"feature:AntSports:receiveCoinAsset\", \"verdict\": \"inconclusive\", \"review\": \"supported\", \"gain\": 0.0, \"base\": 0, \"treat\": 0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"rollout_id\": \"rmy18f55v\", \"attempt_id\": \"a6\", \"event_seq\": 6, \"roll\nG4_CANPHASE\nlevels ['SKIP_HOST_OFFLINE'] pass 0 hit 13\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T07:40:59Z",
+    "elapsed_ms": 297,
+    "cmd_sha256": "dc240474d02412bd",
+    "cmd_len": 1577,
+    "cmd_head": "echo SES_GAIN1_BEGIN; S=/storage/emulated/0/Android/media/co"
+  }
+}
