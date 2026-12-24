@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_V24_P_BEGIN; echo PROC; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,PPID,ARGS | grep python3 | grep -v grep'; echo N; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A -o ARGS | grep python3 | grep -v grep | wc -l'; echo YB_V24_P_END; exit 0",
+  "cmd": "echo YB_V24_P_BEGIN; echo PROC; timeout 14 adb -s 192.168.43.103:5555 shell 'ps -A -o PID,PPID,ARGS | grep python3 | grep -v grep'; echo N; timeout 12 adb -s 192.168.43.103:5555 shell 'ps -A -o ARGS | grep python3 | grep -v grep | wc -l'; echo YB_V24_P_END; exit 0",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T08:16:23Z",
+  "request_id": "2263e4cc-b9d1-4190-9513-db0c546ffb87"
+}
