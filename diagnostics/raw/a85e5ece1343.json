@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:13:29Z",
+  "schema_version": "2",
+  "cmd_id": "a85e5ece1343",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a85e5ece1343",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[Q1]NOW\n2026-12-24 13:13:25\n[Q1]SEG\n587461\n\n2026-12-24 12:07:44.680000636\n{\"ts\":1798085264,\"rms\":3,\"peak\":14,\"quiet\":985,\"thr\":200,\"floor\":60,\"ring\":\"3,3,4,4,4,4,3,3\",\"state\":\"gated\",\"paused\":false}\n[Q2]CTL\n    ~~~~~~~~~~~~~~~~   1  1          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   1            ~~~~~~~~~~~~~~~~      \n95 /data/data/com.termux/files/home/haru_ctl.py\n              12  1  2 1                   -                                       12111 [Q3]LOGS\n1   12   111  12  111  12 11 111111   \n22-12-2 12  11 1 22-12-2 1   1 22-12-2 111  11 1 22-12-2 112  1 1 22-12-2 112  [Q4]SYS2\n0,0,0,0,0,0\n100\nMemAvailable:     313164 kB\nHighFree:           7512 kB\n342437888 200581797 204812288        0 261111808     1974    96006\n[Q5]DEV\n{\"ok\":true,\"seq\":5,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798089201337}\nV12P4_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:13:26Z",
+    "elapsed_ms": 954,
+    "cmd_sha256": "c9c5ffb2db8f40d3",
+    "cmd_len": 1145,
+    "cmd_head": "A='adb -s 192.168.43.103:5555 shell'; echo [Q1]NOW; date '+%"
+  }
+}
