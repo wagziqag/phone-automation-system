@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T05:01:14Z",
+  "schema_version": "2",
+  "cmd_id": "ebc2c6b78a2b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ebc2c6b78a2b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[S1]HARUCTL\n/data/data/com.termux/files/usr/bin/python3 haru_ctl.py \nName:\tpython3\nPPid:\t15301\nlrwxrwxrwx 1 root root 0 2026-12-24 13:01 /proc/15303/cwd -> /data/data/com.termux/files/home\n[S1]FIND\n/data/data/com.termux/files/home/haru_ctl.py\n[S2]TTS18915\n18915 200 42318 12\n[S3]DEV\n{\"ok\":true,\"seq\":45,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798088437024}\n[S4]HB\n{\"ts\":1798085264,\"rms\":3,\"peak\":14,\"quiet\":985,\"thr\":200,\"floor\":60,\"ring\":\"3,3,4,4,4,4,3,3\",\"state\":\"gated\",\"paused\":false}\n[S5]PROC\n 3157 python3 /data/data/com.termux/files/home/lx04/agent_server.py\n 3205 python3 /data/data/com.termux/files/home/wake_asr.py\n 9655 python3 /data/data/com.termux/files/home/lxwatch.py\n15303 python3 haru_ctl.py\n28373 python3 /data/data/com.termux/files/home/sayd.py\n32472 python3 /data/data/com.termux/files/home/wake_daemon.py\n32701 [python3]\n[S6]CKPTREMOTE\nckpt_http=200\nV10PUSH_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T05:01:09Z",
+    "elapsed_ms": 1895,
+    "cmd_sha256": "879fbd6e76e5b3b8",
+    "cmd_len": 1181,
+    "cmd_head": "A='adb -s 192.168.43.103:5555 shell'; echo [S1]HARUCTL; time"
+  }
+}
