@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T02:11:44Z",
+  "schema_version": "2",
+  "cmd_id": "a7c192090819",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a7c192090819",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[1]MIX '73\\tENUM\\t1\\tLeft PGA Mux                             OPEN\\n74\\tENUM\\t1\\tRight PGA Mux                            OPEN\\n75\\tENUM\\t1\\tAIF TX Mux                               Digital MIC\\n78\\tBOOL\\t1\\tDMIC Data Gen Switch                     Off\\n79\\tBOOL\\t1\\tAMIC Data Gen Switch                     Off'\n[2]HB '{\"ts\":1798078292,\"rms\":6,\"peak\":35,\"quiet\":263,\"thr\":200,\"floor\":60,\"ring\":\"6,4,5,5,4,5,5,5\",\"state\":\"gated\",\"paused\":false}'\n[3]WAWAKE '10:03:31 skip [\\u6253\\u5f00\\u4e86\\u8bbe\\u7f6e] segs=8\\n10:05:55 skip [\\u55ef] segs=7\\n10:06:01 skip [\\u55ef] segs=6\\n10:09:27 skip [\\u5728\\u8fd9\\u53f0\\u97f3\\u7bb1\\u4e0a\\u6e10\\u5728\\u505c\\u5728\\u6211\\u7684\\u8138] segs=13\\n10:09:54 skip [\\u55ef] segs=13'\n[4]WAKELOG '2026-12-24 10:09:18 [hud-face +0s] say(thr)\\n2026-12-24 10:09:20 [say-ms +2s] tts=2370 play=118\\n2026-12-24 10:09:20 [say +2s] \\u6211\\u5c31\\u5728\\u8fd9\\u53f0\\u97f3\\u7bb1\\u4e0a\\uff0c\\u73b0\\u5728\\u505c\\u5728\\u6211\\u7684\\u8138\\n2026-12-24 10:09:23 [hud-face +5s] idle(stop)\\n2026-12-24 10:09:23 [idle +5s] end'\n[5]PYPROC '2881 python3 /data/data/com.termux/files/home/sayd.py\\n 3157 python3 /data/data/com.termux/files/home/lx04/agent_server.py\\n 3205 python3 /data/data/com.termux/files/home/wake_asr.py\\n 8001 python3 /data/data/com.termux/files/home/wake_daemon.py\\n12524 python3 /data/data/com.termux/files/home/lxwatch.py'\n[6]SCENEWATCH '2655 busybox sh /data/adb/modules/lx04-capsule-guard/service.sh\\n 2658 sh /data/adb/modules/lx04_revive/service.sh --loop\\n 2660 sh /data/adb/modules/lx04_launcher/service.sh --loop\\n 2972 sh /data/data/com.termux/files/home/lxwatch_sup.sh\\n12524 python3 /data/data/com.termux/files/home/lxwatch.py'\n[7]DEV ''\n[8]CAP_PSS 'PID       Vss      Rss      Pss      Uss     Swap    PSwap    USwap    ZSwap  cmdline\\n 8045  1417636K  217576K  151812K  134300K    4940K    1107K     864K     639K  com.lx04.capsule\\n  493  1257192K   90396K   39869K   33492K    8052K    4017K    3760K    2320K  system_server\\n 1070  1509168K   80696K   30241K   24356K  135472K  131470K  131216K   75938K  com.xiaomi.micolauncher'\n[9]MEM 'MemTotal:         996900 kB\\nMemFree:           29012 kB\\nMemAvailable:     253708 kB\\nCached:           237304 kB\\nActive(anon):     116396 kB\\nInactive(anon):   156020 kB\\nHighFree:           4148 kB'\n[10]ZRAM '220471296\\n215813743\\n2495259\\nSW\\n100\\nLMK\\n0,0,0,0,0,0'\n[11]TTSCACHE '35864\\t/sdcard/LX04/tts'\n[12]GUARD_SVC '2655 busybox sh /data/adb/modules/lx04-capsule-guard/service.sh\\n 2658 sh /data/adb/modules/lx04_revive/service.sh --loop\\n 2660 sh /data/adb/modules/lx04_launcher/service.sh --loop'\nV7B_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T02:11:40Z",
+    "elapsed_ms": 8319,
+    "cmd_sha256": "1b59a6af94e80801",
+    "cmd_len": 2538,
+    "cmd_head": "echo aW1wb3J0IHN1YnByb2Nlc3MgYXMgUwpkZWYgQShjLHQ9MjUpOgogdHJ"
+  }
+}
