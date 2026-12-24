@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T04:02:20Z",
+  "schema_version": "2",
+  "cmd_id": "22edd9319645",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "22edd9319645",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[QJ25_BEGIN]\n[QJ_BEGIN]\n[ZIP] 211020\n[VERIFY] 包内 VERSION=v27.4 cfg_hash=73e3929c557410b1f2018cf03adca7f9f64caa9a94e0b8dda6d58af7f08a75d9\n[END]\n[Q_APPLY]\n[Q1] OK {\"mqtt_pub\": true, \"mqtt_sub_received\": true, \"consumer_valid\": 3, \"sent\": 0, \"lx04_touched\": false, \"note\": \"本机 1883 回环实证；LX04 上屏仍需消费方\"}\n[Q2] OK {\"minutes\": 30, \"started\": true, \"reused_existing\": true, \"existing_loops\": 2, \"sampling_alive\": true, \"status\": {\"parts\": 8, \"rows_so_far\": 166, \"note\": \"后台采样仍可继续；join 可在任意后续命令执行\"}, \"note\": \"后台 30min 窗已挂；终态由后续错峰命令 join\"}\n[Q8] OK {\"namespace\": [\"agent\", \"haru\", \"link\"], \"merged_rows\": 13, \"lx04_format_touched\": false}\n[Q_APPLY] PASS=6 FAIL=0 []\n[Q_APPLY_END]\n[PROBE]\n{\"longrun_loops\": 2, \"hits\": [{\"pid\": 10543, \"argv\": [\"/data/data/com.termux/files/usr/bin/python3\", \"/data/data/com.termux/files/home/termux-agent/scripts/longrun.py\", \"_loop\", \"30.0\", \"/data/data/com.termux/files/home/.agt_v27q/q_release_longrun\"]}, {\"pid\": 13312, \"argv\": [\"/data/data/com.termux/files/usr/bin/python3\", \"/data/data/com.termux/files/home/termux-agent/scripts/longrun.py\", \"_loop\", \"30.0\", \"/data/data/com.termux/files/home/.agt_v27q/q_release_longrun\"]}], \"auto_exited\": false, \"note\": \"临时采样进程，1.5min 结束应自动退出；不进自启表\", \"applied\": false}\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"error\":\"AGENT_ZIP 未指向已落盘 zip\"}\n[QJ_END]\nEND\n[QJ25_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T04:02:15Z",
+    "elapsed_ms": 8863,
+    "cmd_sha256": "17b89b266e6a769b",
+    "cmd_len": 1015,
+    "cmd_head": "echo [QJ25_BEGIN]; echo [QJ_BEGIN]; cd $HOME; timeout 30 cur"
+  }
+}
