@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_A_DRY1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo D1_POST; timeout 8 grep -n 'def _post\\|BASE\\|HOST\\|PORT\\|127.0.0.1\\|localhost\\|1891\\|1899' $D/gate3.py | head -25; echo D2_PORT; timeout 10 python3 -c 'import http.client; [print(\"P\",p) or (lambda c:(c.request(\"GET\",\"/health\"),print(\"R\",c.getresponse().status)))(http.client.HTTPConnection(\"127.0.0.1\",p,timeout=2)) for p in []]' 2>/dev/null; timeout 8 cat $D/gate_tick.sh | tail -c 400; echo; echo D3_PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -E 'gate_tick|_p112|explore_server' | grep -v grep | head -6; echo D4_LOG; timeout 8 tail -c 200 /sdcard/es_gate.log 2>/dev/null; echo; echo END",
+  "cmd": "echo SES_A_DRY1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo D1_POST; timeout 8 grep -n 'def _post\\|BASE\\|HOST\\|PORT\\|127.0.0.1\\|localhost\\|1891\\|1899' $D/gate3.py | head -25; echo D2_PORT; timeout 10 python3 -c 'import http.client; [print(\"P\",p) or (lambda c:(c.request(\"GET\",\"/health\"),print(\"R\",c.getresponse().status)))(http.client.HTTPConnection(\"127.0.0.1\",p,timeout=2)) for p in []]' 2>/dev/null; timeout 8 cat $D/gate_tick.sh | tail -c 400; echo; echo D3_PROC; timeout 8 ps -A -o PID,ARGS 2>/dev/null | grep -E 'gate_tick|_p112|explore_server' | grep -v grep | head -6; echo D4_LOG; timeout 8 tail -c 200 /sdcard/es_gate.log 2>/dev/null; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:54:01Z",
+  "request_id": "a26c51b8-fb31-4725-a33c-16600eba8f87"
+}
