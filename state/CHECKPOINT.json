@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_160x_v23",
-  "updated_at": "2026-12-24 16:0x CST (v23 real-device verification fold; read-only only)",
+  "checkpoint_id": "ckpt_20261224_162x_v24",
+  "updated_at": "2026-12-24 16:2x CST (v24 continued real-device verification fold; read-only only)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "A1 采音停更已由 d30014dd4670 解除；新最高优先：① catcher target 归位（否则发车成功也看不到回执）② 12 个 python3 归属裁决（lx04_guard/kwsd2/3xlxwatch/hotload.py）③ 协调并发停手后发新标记极简探针取内存/目录/overlay cfg_hash ④ 再按 v22 C8 第1-4条零编译项",
+    "next_action": "新最高优先：① catcher target 归位 + 协调并发停手 ② 一条合并探针取 ps -A 全量 /dev / lx04-overlay-gate 配置 / haru_core.js 头部（解进程表剧变与 /dev 空） ③ 再按 v22 C8 第1-4条零编译项；L4 LMK/swappiness/zram 三件套仍待点头",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -153,17 +153,19 @@
     "design_index": "designs/capsule_carrier_v1.md + designs/capsule_manifest_v1.json + designs/热加载模型大小与boot跟随_穷举方案.md + designs/capsule_manifest_v2_size.json (ALL DESIGN_ONLY_NOT_LANDED) + designs/改进方案穷举_v19_工程交付面.md + designs/haru_独立显示_不靠html_穷举.md + designs/boot叠加层_点击穿透_穷举.md + designs/继续穷举_v22_叠加层输入全谱与交互面.md"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 26,
+  "ledger_offset": 27,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
-    "last_receipt": "d30014dd4670 / f50e806bd343 / 5fd59005faff (2026-12-24 15:54-15:58 CST)",
+    "last_receipt": "b31152fb1393 / 6184f46c2b30 (2026-12-24 16:16-16:20 CST)",
     "channel": "A unavailable (gitee 403, catcher other-id, snapshot stale) -> B fallback, probe 37b55004e140 ok",
     "compile": "OK via capsule/build_vosk.sh",
     "artifact": "$HOME/capsule/build/capsule.apk 7574400B",
     "signature": "CN=lx04 old==new 184d34ec...596",
     "versionCode": "40 == installed 40 -> install BLOCKED by A1 gray",
     "report": "capsule_重编译真机验证报告_v18.md",
-    "a1_stop": "RESOLVED (seq 601966, seg writing 15:54, hb current, Mux correct)"
+    "a1_stop": "RESOLVED reinforced (seq 601966->603181, hb current, ring has variance)",
+    "memory": "MemAvailable 317372K HighFree 9312K swappiness=100 LMK minfree all0 zram 57.2% (workload, not param fix)",
+    "tts18915": "/tts?text=zi 200 42318B 12ms cache-hit; /health=404 path trap"
   }
 }
