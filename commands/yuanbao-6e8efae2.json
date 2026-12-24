@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_KTSRV_BEGIN; K=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServer.kt; echo K1_PORTS; timeout 10 grep -n '8080\\|PORT\\|port\\|debugHandler\\|Bearer\\|auth' $K | head -30; echo K2_HANDLER; timeout 12 sed -n \"$(grep -n 'debugHandler' $K | head -1 | cut -d: -f1),+55p\" $K | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2200])'; echo K3_DRYHIST; timeout 12 python3 -c 'import os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; h=[p for p in glob.glob(S+\"/**/*\",recursive=True) if \"dryrun\" in os.path.basename(p).lower() and os.path.isfile(p)]; print(\"HIST_FILES\",[(os.path.relpath(p,S),os.path.getsize(p)) for p in h[:10]])'; echo K4_REQRAW; timeout 8 head -c 200 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/requests.json; echo; echo END",
+  "cmd": "echo SES_KTSRV_BEGIN; K=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/ModuleHttpServer.kt; echo K1_PORTS; timeout 10 grep -n '8080\\|PORT\\|port\\|debugHandler\\|Bearer\\|auth' $K | head -30; echo K2_HANDLER; timeout 12 sed -n \"$(grep -n 'debugHandler' $K | head -1 | cut -d: -f1),+55p\" $K | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2200])'; echo K3_DRYHIST; timeout 12 python3 -c 'import os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; h=[p for p in glob.glob(S+\"/**/*\",recursive=True) if \"dryrun\" in os.path.basename(p).lower() and os.path.isfile(p)]; print(\"HIST_FILES\",[(os.path.relpath(p,S),os.path.getsize(p)) for p in h[:10]])'; echo K4_REQRAW; timeout 8 head -c 200 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/requests.json; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T07:52:50Z",
+  "request_id": "6e8efae2-a2b2-45cf-9a9e-b5b75b40b6e1"
+}
