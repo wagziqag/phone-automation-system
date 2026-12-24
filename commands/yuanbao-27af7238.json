@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [EYE_AUDIT]; date -u +%FT%TZ; echo [FILES]; ls -l $HOME/eyeself.py $HOME/guard.py $HOME/worldmap.py $HOME/selfview.py $HOME/turn.jsonl $HOME/actions.log $HOME/m9sight.py 2>/dev/null | awk \"{print \\$5,\\$9}\"; echo [COUNTS]; wc -l $HOME/turn.jsonl $HOME/actions.log 2>/dev/null; echo [VISION]; ls -d $HOME/vision/lx/* 2>/dev/null | wc -l; echo [MI9PORTS]; for p in 18920 19050 18901 18914; do printf \"%s=\" $p; timeout 2 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/health; echo; done; echo [CTL]; for u in health dev face world evo msg params desk; do printf \"%s=\" $u; timeout 3 curl -s -o /dev/null -w \"%{http_code}\" http://192.168.43.103:18917/$u; echo; done; echo [DEV_BODY]; timeout 3 curl -s http://192.168.43.103:18917/dev | head -c 180; echo; echo [KWS]; timeout 3 curl -s http://127.0.0.1:19050/health | head -c 240; echo; echo [END]",
+  "cmd": "echo [EYE_AUDIT]; date -u +%FT%TZ; echo [FILES]; ls -l $HOME/eyeself.py $HOME/guard.py $HOME/worldmap.py $HOME/selfview.py $HOME/turn.jsonl $HOME/actions.log $HOME/m9sight.py 2>/dev/null | awk \"{print \\$5,\\$9}\"; echo [COUNTS]; wc -l $HOME/turn.jsonl $HOME/actions.log 2>/dev/null; echo [VISION]; ls -d $HOME/vision/lx/* 2>/dev/null | wc -l; echo [MI9PORTS]; for p in 18920 19050 18901 18914; do printf \"%s=\" $p; timeout 2 curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:$p/health; echo; done; echo [CTL]; for u in health dev face world evo msg params desk; do printf \"%s=\" $u; timeout 3 curl -s -o /dev/null -w \"%{http_code}\" http://192.168.43.103:18917/$u; echo; done; echo [DEV_BODY]; timeout 3 curl -s http://192.168.43.103:18917/dev | head -c 180; echo; echo [KWS]; timeout 3 curl -s http://127.0.0.1:19050/health | head -c 240; echo; echo [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 85,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:20:18Z",
+  "request_id": "27af7238-6c8a-4d9e-b8ae-074050da55eb"
+}
