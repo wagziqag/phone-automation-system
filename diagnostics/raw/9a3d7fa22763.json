@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:36:38Z",
+  "schema_version": "2",
+  "cmd_id": "9a3d7fa22763",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9a3d7fa22763",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[YB_CAP_PRE5_BEGIN]\n[BV]\n#!/data/data/com.termux/files/usr/bin/bash\n# build6.sh - LX04 capsule APK ??????d8 ?? build-tools 35.0.0 ?? 8.2.2 NPE?\nset -e\nSDK=$HOME/android-sdk\nVOSKJAR=/data/data/com.termux/files/home/_vosk75/vosk.jar\nJNAJAR=/data/data/com.termux/files/home/_vosk_build/jna/classes.jar\nVOSKSO=/data/data/com.termux/files/home/_vosk75/libvosk.so\nBT=$SDK/build-tools/34.0.0\nBT35=$SDK/build-tools/35.0.0\nZA=$PREFIX/bin/zipalign\n[ -x \"$ZA\" ] || ZA=$BT35/zipalign\n[ -x \"$ZA\" ] || ZA=$PREFIX/bin/zipalign\nJAR=$SDK/platforms/android-34/android.jar\nD8=$BT35/lib/d8.jar\nPROJ=${1:-$HOME/capsule}\nOUT=$PROJ/build\nKS=$HOME/capsule/debug.keystore\n[ -f \"$KS\" ] || KS=$HOME/.android/debug.keystore\nrm -rf $OUT\nmkdir -p $OUT/flat $OUT/classes $OUT/dex $OUT/gen\n\necho \"[1] aapt2 compile\"\naapt2 compile --dir $PROJ/res -o $OUT/flat/res.zip\n\necho \"[2] aapt2 link\"\naapt2 link -o $OUT/base.apk -A $PROJ/assets -I $JAR --manifest $PROJ/AndroidManifest.xml \\\n  --min-sdk-version 26 --target-sdk-version 27 --java $OUT/gen $OUT/flat/res.zip\n\necho \"[3] javac\"\nfind $PROJ/src $OUT/gen -name '*.java' > $OUT/sources.txt\nset +e\njavac -nowarn -encoding UTF-8 -source 8 -target 8 -classpath \"$JAR:$VOSKJAR:$JNAJAR\" -bootclasspath \"$JAR\" -d $OUT/classes @$OUT/sources.txt > $OUT/javac.log 2>&1\nRC=$?\nset -e\ngrep -E 'error:' $OUT/javac.log | head -5 || true\nif [ $RC -ne 0 ]; then echo \"COMPILE FAILED rc=$RC - abort\"; exit 2; fi\necho \"classes:\n[MANIFEST]\n80:      <receiver android:name=\".VoskWakeReceiver\" android:exported=\"true\">\n82:  </receiver>\n83:      <receiver android:name=\".BootReceiver\" android:exported=\"true\">\n90:      </receiver>\n[JAR]\nn 17\n['org/vosk/Model.class', 'org/vosk/SpeakerModel.class', 'org/vosk/android/SpeechService$RecognizerThread.class', 'org/vosk/android/SpeechService.class']\n[END]\nYB_CAP_PRE5_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:36:35Z",
+    "elapsed_ms": 217,
+    "cmd_sha256": "15dd055047ae6c8f",
+    "cmd_len": 529,
+    "cmd_head": "echo [YB_CAP_PRE5_BEGIN]; cd $HOME; echo [BV]; timeout 15 py"
+  }
+}
