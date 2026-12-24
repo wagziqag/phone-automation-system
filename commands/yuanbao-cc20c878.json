@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [YB_CAP_PRE1_BEGIN]; cd $HOME; echo [BUILD8]; timeout 20 ls -la build8.sh 2>/dev/null; timeout 20 find . -maxdepth 3 -name build8.sh 2>/dev/null; echo [APK]; timeout 20 ls -la /sdcard/LX04/*.apk 2>/dev/null; timeout 20 ls -la $HOME/*.apk 2>/dev/null; echo [CAPDIR]; timeout 20 ls /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null; echo [END]; echo YB_CAP_PRE1_END",
+  "cmd": "echo [YB_CAP_PRE1_BEGIN]; cd $HOME; echo [BUILD8]; timeout 20 ls -la build8.sh 2>/dev/null; timeout 20 find . -maxdepth 3 -name build8.sh 2>/dev/null; echo [APK]; timeout 20 ls -la /sdcard/LX04/*.apk 2>/dev/null; timeout 20 ls -la $HOME/*.apk 2>/dev/null; echo [CAPDIR]; timeout 20 ls /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null; echo [END]; echo YB_CAP_PRE1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T06:20:58Z",
+  "request_id": "cc20c878-d5e6-4b2a-9c0b-205eb280aa4e"
+}
