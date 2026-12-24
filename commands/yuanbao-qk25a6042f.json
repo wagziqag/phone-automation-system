@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [QK25_BEGIN]; echo [QK_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v274.zip AGENT_GW=http://127.0.0.1:18901; cd $HOME/termux-agent; echo [MANIFEST]; timeout 25 python3 scripts/manifest_verify.py 2>&1 | tail -n 1; echo [FACTS]; timeout 15 python3 scripts/facts_lint.py 2>&1 | tail -n 1; echo [SHOW]; timeout 15 python3 scripts/state.py show 2>&1 | tail -n 1; echo [VERIFY]; timeout 20 python3 scripts/state.py verify 2>&1 | tail -n 1; echo [QK_END]; echo END; echo [QK25_END]; echo END"
+}
