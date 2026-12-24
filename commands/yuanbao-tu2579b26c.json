@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [TU25_BEGIN]; echo [T_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_HOME=$HOME/.agt_v26s AGENT_ZIP=$HOME/_v264.zip SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label AGENT_GATEWAY_TEXT=x; cd $HOME/termux-agent; echo [Q_SUITE]; timeout 60 python3 scripts/q_suite.py 2>&1 | tail -n 6; echo [REDLINE]; timeout 15 python3 scripts/redline_check.py 2>&1 | tail -n 1; echo [MANIFEST]; timeout 25 python3 scripts/manifest_verify.py 2>&1 | tail -n 1; echo [FACTS]; timeout 15 python3 scripts/facts_lint.py 2>&1 | tail -n 1; echo [S6_DONE]; timeout 15 python3 scripts/state.py done S6 \"真机从 S5 之后续跑：q_suite 8 项 + 三门禁\" \"scripts/q_suite.py\" 2>&1 | tail -n 1; echo [T_END]; echo END; echo [TU25_END]; echo END"
+}
