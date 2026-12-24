@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V2S3_BEGIN]; echo [V2_BEGIN]; export AGENT_HOME=$HOME/.agt_v2 AGENT_ZIP=$HOME/_v231.zip SMALL_LLAMA_URL=http://127.0.0.1:18200 AGENT_SMALL=\"python3 $HOME/termux-agent/tests/small_llama.py\" AGENT_GW=http://127.0.0.1:18901 AGENT_PROTOCOL=label; mkdir -p $AGENT_HOME/lx04; cd $HOME/termux-agent; echo [EXPAND]; timeout 20 python3 scripts/intent_expand.py 2>&1 | tail -n 1; echo [PLAN4B]; timeout 20 python3 scripts/shadow4b_plan.py 2>&1 | tail -n 1; echo [ARCHIVE_APPLY]; AGENT_ARCHIVE_APPLY=1 timeout 20 python3 scripts/archive_apply.py 2>&1 | tail -n 1; echo [ROTATION]; timeout 20 python3 scripts/credential_rotation_drill.py 2>&1 | tail -n 1; echo [RECEIPT_DRILL]; timeout 20 python3 scripts/receipt_archive_drill.py 2>&1 | tail -n 1; echo [V2_END]; echo END; echo [V2S3_END]; echo END"
+}
