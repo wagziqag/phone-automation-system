@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-24T06:23:54Z",
+  "schema_version": "2",
+  "cmd_id": "d6601d1dc2e5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6601d1dc2e5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BUILD1_BEGIN\nBUILD_RC=124\nLOG_TAIL\neDebugAssets UP-TO-DATE\n> Task :app:compressDebugAssets UP-TO-DATE\n> Task :app:mergeDebugResources UP-TO-DATE\n> Task :app:validateSigningDebug UP-TO-DATE\n> Task :app:writeDebugAppMetadata UP-TO-DATE\n> Task :app:parseDebugLocalResources UP-TO-DATE\n> Task :app:writeDebugSigningConfigVersions UP-TO-DATE\n> Task :app:mapDebugSourceSetPaths UP-TO-DATE\n> Task :app:mergeDebugJniLibFolders UP-TO-DATE\n> Task :app:checkDebugDuplicateClasses UP-TO-DATE\n> Task :app:checkDebugAarMetadata UP-TO-DATE\n> Task :app:mergeLibDexDebug UP-TO-DATE\n> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE\n> Task :app:processDebugMainManifest UP-TO-DATE\n> Task :app:mergeExtDexDebug UP-TO-DATE\n> Task :app:processDebugManifest UP-TO-DATE\n> Task :app:mergeDebugNativeLibs UP-TO-DATE\n> Task :app:processDebugManifestForPackage UP-TO-DATE\n> Task :app:stripDebugDebugSymbols UP-TO-DATE\n> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\n> Task :app:compileDebugKotlin\n\nAPK_MTIME\n-rw-------. 1 u0_a264 u0_a264 36198216 Dec 21 13:34 app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36002570 Dec 21 13:34 app/build/outputs/apk/debug/Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec 21 13:34 app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36078882 Dec 21 13:34 app/build/outputs/apk/debug/Sesame-TK-x86-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36177175 Dec 21 13:34 app/build/outputs/apk/debug/Sesame-TK-x86_64-0.9.9-debug.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-24T06:23:49Z",
+    "elapsed_ms": 78841,
+    "cmd_sha256": "7c149dd771c3c5d8",
+    "cmd_len": 326,
+    "cmd_head": "echo SES_BUILD1_BEGIN; cd $HOME/Sesame-AG && timeout 78 ./gr"
+  }
+}
