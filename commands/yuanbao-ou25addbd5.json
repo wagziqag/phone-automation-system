@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [OU25_BEGIN]; echo [O_BEGIN]; export AGENT_HOME=$HOME/.agt_v25k; cd $HOME/termux-agent; timeout 20 python3 -c '\nimport os,glob\nhits=[]\nfor p in glob.glob(\"/proc/*/cmdline\"):\n    try: c=open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf-8\",\"ignore\")\n    except Exception: continue\n    if \"longrun.py\" in c and \"_loop\" in c:\n        hits.append({\"pid\":p.split(\"/\")[2],\"cmd\":c[:180]})\nprint(\"[PROCS]\",hits)\nprint(\"[COUNT]\",len(hits))\n' </dev/null; echo [LOG]; timeout 10 tail -n 3 $AGENT_HOME/longrun.log 2>/dev/null; echo [O_END]; echo END; echo [OU25_END]; echo END"
+}
