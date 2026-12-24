@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "d38eadd39388",
+  "id": "84350e64159a",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[HOOK]\n2026-12-24T07:15:13Z\n[BACKUP_OK]\n[PATCH] 916\n25:# A6 自视黑块自检（推送后一次性，不新增常驻进程）\n26:timeout 60 python3 $HOME/b1a6_guard.py --check-only 2>&1 | tail -6\n[SYNTAX_OK]\n[A6_RECHECK]\n[B1A6] --check-only 2026-12-24T07:15:13Z\n[CAP_BEFORE] {'size': [800, 480], 'center_px': 134400, 'dark_px': 0, 'ratio': 0.0, 'raw_bytes': 215268}\n[A6] verdict=clean gate=0.18\n[VERDICT] clean no_mutation\n[HOT_VER]\n69:window.L2D_LAYER = false;\n964:    if (L2D_LAYER) return; // 人物由 Live2D 层负责\n[END]\n",
-  "output_b64": "W0hPT0tdCjIwMjYtMTItMjRUMDc6MTU6MTNaCltCQUNLVVBfT0tdCltQQVRDSF0gOTE2CjI1OiMgQTYg6Ieq6KeG6buR5Z2X6Ieq5qOA77yI5o6o6YCB5ZCO5LiA5qyh5oCn77yM5LiN5paw5aKe5bi46am76L+b56iL77yJCjI2OnRpbWVvdXQgNjAgcHl0aG9uMyAkSE9NRS9iMWE2X2d1YXJkLnB5IC0tY2hlY2stb25seSAyPiYxIHwgdGFpbCAtNgpbU1lOVEFYX09LXQpbQTZfUkVDSEVDS10KW0IxQTZdIC0tY2hlY2stb25seSAyMDI2LTEyLTI0VDA3OjE1OjEzWgpbQ0FQX0JFRk9SRV0geydzaXplJzogWzgwMCwgNDgwXSwgJ2NlbnRlcl9weCc6IDEzNDQwMCwgJ2RhcmtfcHgnOiAwLCAncmF0aW8nOiAwLjAsICdyYXdfYnl0ZXMnOiAyMTUyNjh9CltBNl0gdmVyZGljdD1jbGVhbiBnYXRlPTAuMTgKW1ZFUkRJQ1RdIGNsZWFuIG5vX211dGF0aW9uCltIT1RfVkVSXQo2OTp3aW5kb3cuTDJEX0xBWUVSID0gZmFsc2U7Cjk2NDogICAgaWYgKEwyRF9MQVlFUikgcmV0dXJuOyAvLyDkurrniannlLEgTGl2ZTJEIOWxgui0n+i0owpbRU5EXQo=",
+  "output": "SES_PKG2_BEGIN\nQ1_DUMP\nDUMP OF SERVICE package:\\nPermission Denial: can't dump PackageManager from from pid=9799, uid=10264 due to missing android.permission.DUMP permission\\n\\nDUMP OF SERVICE activity:\\nPermission Denial: can't dump ActivityManager from from pid=9799, uid=10264 due to missing android.permission.DUMP permission\\n\\nDUMP OF SERVICE meminfo:\\nPermission Denial: can't dump meminfo from from pid=9799, uid=10264 due to missing android.permission.DUMP permission\\n\\nDUMP OF SERVICE procstats:\\nPermission Deni\nQ2_RESOLVE\npriority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false\ncom.eg.android.AlipayGphone/.AlipayLogin\nQ3_DISABLED\nQ4_SYSDUMP\n\nQ5_9527OWNER\nOWNERS 1\nO 8175 python3 -u explore_server.py\nEND\n",
+  "output_b64": "U0VTX1BLRzJfQkVHSU4KUTFfRFVNUApEVU1QIE9GIFNFUlZJQ0UgcGFja2FnZTpcblBlcm1pc3Npb24gRGVuaWFsOiBjYW4ndCBkdW1wIFBhY2thZ2VNYW5hZ2VyIGZyb20gZnJvbSBwaWQ9OTc5OSwgdWlkPTEwMjY0IGR1ZSB0byBtaXNzaW5nIGFuZHJvaWQucGVybWlzc2lvbi5EVU1QIHBlcm1pc3Npb25cblxuRFVNUCBPRiBTRVJWSUNFIGFjdGl2aXR5OlxuUGVybWlzc2lvbiBEZW5pYWw6IGNhbid0IGR1bXAgQWN0aXZpdHlNYW5hZ2VyIGZyb20gZnJvbSBwaWQ9OTc5OSwgdWlkPTEwMjY0IGR1ZSB0byBtaXNzaW5nIGFuZHJvaWQucGVybWlzc2lvbi5EVU1QIHBlcm1pc3Npb25cblxuRFVNUCBPRiBTRVJWSUNFIG1lbWluZm86XG5QZXJtaXNzaW9uIERlbmlhbDogY2FuJ3QgZHVtcCBtZW1pbmZvIGZyb20gZnJvbSBwaWQ9OTc5OSwgdWlkPTEwMjY0IGR1ZSB0byBtaXNzaW5nIGFuZHJvaWQucGVybWlzc2lvbi5EVU1QIHBlcm1pc3Npb25cblxuRFVNUCBPRiBTRVJWSUNFIHByb2NzdGF0czpcblBlcm1pc3Npb24gRGVuaQpRMl9SRVNPTFZFCnByaW9yaXR5PTAgcHJlZmVycmVkT3JkZXI9MCBtYXRjaD0weDEwODAwMCBzcGVjaWZpY0luZGV4PS0xIGlzRGVmYXVsdD1mYWxzZQpjb20uZWcuYW5kcm9pZC5BbGlwYXlHcGhvbmUvLkFsaXBheUxvZ2luClEzX0RJU0FCTEVEClE0X1NZU0RVTVAKClE1Xzk1MjdPV05FUgpPV05FUlMgMQpPIDgxNzUgcHl0aG9uMyAtdSBleHBsb3JlX3NlcnZlci5weQpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-24T07:15:16Z",
+  "received_at": "2026-12-24T07:15:57Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
