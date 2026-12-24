@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_VERIFY1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo V1_HALT; timeout 8 cat $S/MARVIS_HALT.json; echo; echo V2_STATE; timeout 10 python3 -c 'import json,os,time; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"; d=json.load(open(p)); print(\"running\",d.get(\"running\"),\"iteration\",d.get(\"iteration\"),\"inconclusive\",d.get(\"inconclusive\"),\"lastCandidate\",d.get(\"lastCandidate\")); print(\"mtime_age_s\",int(time.time()-os.path.getmtime(p)))'; echo V3_PAIR; timeout 8 sed -n '170,265p' $A/ExperimentScorer.java; echo END",
+  "cmd": "echo SES_VERIFY1_BEGIN; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo V1_HALT; timeout 8 cat $S/MARVIS_HALT.json; echo; echo V2_STATE; timeout 10 python3 -c 'import json,os,time; p=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"; d=json.load(open(p)); print(\"running\",d.get(\"running\"),\"iteration\",d.get(\"iteration\"),\"inconclusive\",d.get(\"inconclusive\"),\"lastCandidate\",d.get(\"lastCandidate\")); print(\"mtime_age_s\",int(time.time()-os.path.getmtime(p)))'; echo V3_PAIR; timeout 8 sed -n '170,265p' $A/ExperimentScorer.java; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-24T05:26:51Z",
+  "request_id": "6c27c3ea-1966-44cc-810f-229e5903d2f3"
+}
