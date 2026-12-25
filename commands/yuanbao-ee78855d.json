@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_UID2_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Y1_SAVE; timeout 10 sed -n '150,205p' $H/autoresearch/ResearchState.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo Y2_EXTHEAD; timeout 10 sed -n '1,40p' $H/extension/ExtensionModule.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1600])'; echo Y3_INITCALL; timeout 10 grep -n 'initializeExtension\\|install(ctx)' $H/extension/ExtensionModule.java | head -10; echo END",
+  "cmd": "echo SES_UID2_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Y1_SAVE; timeout 10 sed -n '150,205p' $H/autoresearch/ResearchState.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2600])'; echo Y2_EXTHEAD; timeout 10 sed -n '1,40p' $H/extension/ExtensionModule.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1600])'; echo Y3_INITCALL; timeout 10 grep -n 'initializeExtension\\|install(ctx)' $H/extension/ExtensionModule.java | head -10; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:42:05Z",
+  "request_id": "ee78855d-e1d2-477f-a1fe-53e084c2a8dd"
+}
