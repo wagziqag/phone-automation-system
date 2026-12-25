@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:37:35Z",
+  "schema_version": "2",
+  "cmd_id": "4d394c904d37",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4d394c904d37",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R13\nDISAMBIG ['alipay.kbmemberprod.action.signIn', 'alipay.merchant.kmdk.signIn'] -> ['alipay.merchant.kmdk.signIn']\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/Sesame-AG/backup/rpc_fix_apply.py\", line 12, in <module>\n    \"querymembersignincalendar\":{\"params\":[{\"autoSignIn\":true,\"invitorUserId\":\"\",\"sceneCode\":\"QUERY\"}],\"dynamic\":[],\"src\":\"AntMemberRpcCall.java:31\"},\n                                                         ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\nZ_REFIND\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/Sesame-AG/backup/rpc_refind.py\", line 4, in <module>\n    C=(json.load(open(S+\"/config/rpc_param_contracts.json\")) or {}).get(\"contracts\") or {}\n                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_param_contracts.json'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:37:29Z",
+    "elapsed_ms": 600,
+    "cmd_sha256": "0007baff4d62ab7f",
+    "cmd_len": 3495,
+    "cmd_head": "echo SES_R13; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
