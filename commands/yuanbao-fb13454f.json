@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R1; timeout 45 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; L=lambda p:(json.load(open(p)) if os.path.exists(p) else {}); sm=L(S+\"/state/saved_methods.json\"); av=L(S+\"/state/alipay_version.json\"); fm=L(S+\"/config/rpc_fqn_map.json\"); ex=L(S+\"/config/rpc_whitelist_extra.json\"); ap=L(S+\"/state/approved_rpc.json\"); print(\"SIZES sm\",len(sm),\"rt\",len(av.get(\"methods\") or []),\"fqnmap\",len(fm.get(\"map\") or {}),\"extra\",len(ex),\"approved\",len(ap.get(\"methods\") or {})); K=[\"sign\",\"coin\",\"receive\",\"collect\",\"award\",\"task\",\"point\",\"checkin\",\"integral\",\"energy\",\"score\"]; a=set(str(x) for x in sm); b=set(str(x).split(\".\")[-1] for x in (av.get(\"methods\") or [])); c=set(str(x) for x in (fm.get(\"map\") or {})); hit=sorted(x for x in (a|b|c) if any(k in x.lower() for k in K)); print(\"HIT_N\",len(hit)); print(\"HIT\",\"|\".join(hit[:120]))' 2>&1 | head -c 3200; echo END",
+  "cmd": "echo SES_R1; timeout 45 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; L=lambda p:(json.load(open(p)) if os.path.exists(p) else {}); sm=L(S+\"/state/saved_methods.json\"); av=L(S+\"/state/alipay_version.json\"); fm=L(S+\"/config/rpc_fqn_map.json\"); ex=L(S+\"/config/rpc_whitelist_extra.json\"); ap=L(S+\"/state/approved_rpc.json\"); print(\"SIZES sm\",len(sm),\"rt\",len(av.get(\"methods\") or []),\"fqnmap\",len(fm.get(\"map\") or {}),\"extra\",len(ex),\"approved\",len(ap.get(\"methods\") or {})); K=[\"sign\",\"coin\",\"receive\",\"collect\",\"award\",\"task\",\"point\",\"checkin\",\"integral\",\"energy\",\"score\"]; a=set(str(x) for x in sm); b=set(str(x).split(\".\")[-1] for x in (av.get(\"methods\") or [])); c=set(str(x) for x in (fm.get(\"map\") or {})); hit=sorted(x for x in (a|b|c) if any(k in x.lower() for k in K)); print(\"HIT_N\",len(hit)); print(\"HIT\",\"|\".join(hit[:120]))' 2>&1 | head -c 3200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:21:34Z",
+  "request_id": "fb13454f-92c9-4445-821d-ee9b42f75f5f"
+}
