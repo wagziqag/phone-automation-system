@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261224_18xx_v28",
-  "updated_at": "2026-12-24 18:xx CST (v28 Termux:GUI render host design fold; paper only)",
+  "checkpoint_id": "ckpt_20261225_112x_v29",
+  "updated_at": "2026-12-25 11:2x CST (v29 real-device ZeroTermux probe fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v28 R10 Termux:GUI render-host design landed repo-only as new main. Still top: A1 采音停更复发 (approval for v19 B3.1 nine read-only probes); then S1 probe of com.termux.gui installed/signature/sharedUserId/JS pre-authorization/overlay switch/haru_core.js/dual-dir diff; NO plugin install / JS enable / compile before点头",
+    "next_action": "v29 real probe landed. Top: A1 采音停更 (approval for v19 B3.1 nine read-only probes); then deploy v26 pure-Python shim (only no-plugin-install path); plugin supply chain (com.termux.gui signature pairing + termuxgui binding + JS pre-authorization) needs human approval before any install",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -119,7 +119,11 @@
     "memory": "MemTotal 996900K / MemAvailable 245648K / Cached 218560K; anon ~259MB; zram compr 97.9% writes 2495259; swappiness=100; LMK minfree all 0; HighFree 4380K; capsule PSS 130643K peak, 151812K->136934K (-14.5MB/166s) is reclaimable fluctuation NOT leak",
     "gateway": "18901 omni_fallback_gateway; 4 alive_tiers; cooldown_s/tier_timeout_s=30/30; sensitive_policy=trusted-only+503; ~/.omni_markers.json 4 items",
     "ports_pointer": "see MARVIS_v5 §5 / LX04_v8 port table; do not overwrite stamped ports with planned ones",
-    "redlines": "sensitive trusted-only 503; no raw.githubusercontent.com; no force-stop launcher; MQTT broker MI9-only; LX04 no new daemons; APK via build8.sh A1 gray"
+    "redlines": "sensitive trusted-only 503; no raw.githubusercontent.com; no force-stop launcher; MQTT broker MI9-only; LX04 no new daemons; APK via build8.sh A1 gray",
+    "lx04_zerotermux_pkg": "com.termux v0.118.3.64 / vc118 / sdk23-28 / DEBUGGABLE / sig 33019de[8aac902] (2026-12-25 11:10:51 CST)",
+    "termux_plugins_installed": "com.termux.api, com.termux.boot, com.termux.tasker (NO gui / NO window)",
+    "termuxgui_binding": "absent (ModuleNotFoundError), python3.14.10",
+    "sys_alert_window_appops_com_termux": "allow"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -170,10 +174,16 @@
       "ztgui_haru_host.py",
       "ztgui_host_boot.sh"
     ],
-    "design_index_v28_note": "design_index remains non-list str; v28 files recorded separately without overwrite. R10 (Termux:GUI host) is new main over v27 R2 (Float source refactor)"
+    "design_index_v28_note": "design_index remains non-list str; v28 files recorded separately without overwrite. R10 (Termux:GUI host) is new main over v27 R2 (Float source refactor)",
+    "probe_index_v29": [
+      "LX04_ZeroTermux_真机探测分析_v29.md",
+      "receipts/1ffc108b4eb0.json",
+      "receipts/8d13bf48eec7.json"
+    ],
+    "probe_v29_note": "design_index remains non-list str; v29 probe deliverable recorded separately without overwrite"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 31,
+  "ledger_offset": 32,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -191,6 +201,7 @@
     "gate": "lx04-overlay-gate v1.0 = suppress systemui ty=2006 SYSTEM_ALERT_WINDOW (Fennec install), NOT haru hit-test",
     "design_v26": "ZeroTermux:Float capsule shim design + 4 files landed; local py_compile/probe OK; no真机执行",
     "design_v27": "Float refactor R2 dual-view design + 4 files landed; local syntax OK; no真机执行",
-    "design_v28": "R10 Termux:GUI create_web_view/ImageView host design + 3 files landed; local syntax+fallback OK; no真机执行"
+    "design_v28": "R10 Termux:GUI create_web_view/ImageView host design + 3 files landed; local syntax+fallback OK; no真机执行",
+    "probe_v29": "LX04 ZeroTermux read-only probe stamped; 2 major overturns; no device change"
   }
 }
