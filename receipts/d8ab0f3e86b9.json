@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "d8ab0f3e86b9",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_G3\nPATCH_OK /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py.bak_risklive_1798178094 GATE_REFS 2 NEW_LEVELS 6\nZ_VERIFY\nC3_RESULT {\"stage\": \"canary\", \"level\": \"SKIP_RISK_POLICY_C3\", \"pass\": false, \"note\": \"C3 hard deny by short name (no live RPC)\", \"short\": \"exchangebenefit\"} REAL_RPC_CALLS 0\nC1_RESULT {\"stage\": \"canary\", \"level\": \"NO_DRYRUN_CHANNEL\", \"pass\": false, \"note\": \"\\u672a\\u627e\\u5230\\u53ef\\u7528 dryrun \\u901a\\u9053\", \"detail\": [\"/api/dryrun/execute:should-not-reach\"]} REAL_RPC_CALLS 1\nEND\n",
+  "output_b64": "U0VTX0czClBBVENIX09LIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRy9zZXJ2ZS1kZWJ1Zy9nYXRlMy5weS5iYWtfcmlza2xpdmVfMTc5ODE3ODA5NCBHQVRFX1JFRlMgMiBORVdfTEVWRUxTIDYKWl9WRVJJRlkKQzNfUkVTVUxUIHsic3RhZ2UiOiAiY2FuYXJ5IiwgImxldmVsIjogIlNLSVBfUklTS19QT0xJQ1lfQzMiLCAicGFzcyI6IGZhbHNlLCAibm90ZSI6ICJDMyBoYXJkIGRlbnkgYnkgc2hvcnQgbmFtZSAobm8gbGl2ZSBSUEMpIiwgInNob3J0IjogImV4Y2hhbmdlYmVuZWZpdCJ9IFJFQUxfUlBDX0NBTExTIDAKQzFfUkVTVUxUIHsic3RhZ2UiOiAiY2FuYXJ5IiwgImxldmVsIjogIk5PX0RSWVJVTl9DSEFOTkVMIiwgInBhc3MiOiBmYWxzZSwgIm5vdGUiOiAiXHU2NzJhXHU2MjdlXHU1MjMwXHU1M2VmXHU3NTI4IGRyeXJ1biBcdTkwMWFcdTkwNTMiLCAiZGV0YWlsIjogWyIvYXBpL2RyeXJ1bi9leGVjdXRlOnNob3VsZC1ub3QtcmVhY2giXX0gUkVBTF9SUENfQ0FMTFMgMQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-25T05:54:55Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
