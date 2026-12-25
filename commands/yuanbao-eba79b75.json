@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35D_BEGIN; echo SG; timeout 15 grep -nEi \"ttsd|18915|^start|^run|function|keep|nohup|setsid|SERV|list\" /data/data/com.termux/files/home/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo SGHEAD; timeout 12 sed -n \"1,22p\" /data/data/com.termux/files/home/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LR; timeout 15 adb -s 192.168.43.103:5555 shell \"cat /data/data/com.termux/files/home/lx_recover.sh\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35D_END; echo YB_P35D_SEND_END",
+  "cmd": "echo YB_P35D_BEGIN; echo SG; timeout 15 grep -nEi \"ttsd|18915|^start|^run|function|keep|nohup|setsid|SERV|list\" /data/data/com.termux/files/home/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo SGHEAD; timeout 12 sed -n \"1,22p\" /data/data/com.termux/files/home/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LR; timeout 15 adb -s 192.168.43.103:5555 shell \"cat /data/data/com.termux/files/home/lx_recover.sh\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35D_END; echo YB_P35D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:16:01Z",
+  "request_id": "eba79b75-5883-42dc-a3f0-fdfd5abd17f7"
+}
