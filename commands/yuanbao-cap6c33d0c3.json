@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [CAP6C_BEGIN]; echo [CAP6C_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v284.zip AGENT_PRESENT_SEND=1 AGENT_PRESENT_URL=http://192.168.43.103:18917/face; cd $HOME/termux-agent; echo [DOCTOR_OK]; timeout 30 python3 -c 'import sys;sys.path.insert(0,\"lib\");import health;print(health.fmt(health.collect()))' 2>&1 | tail -n 8; echo [P0_RERUN]; timeout 60 python3 scripts/capsule_p0_suite.py 2>&1 | grep -E '^\\[CX4|^\\[CX9|^\\[CX0|^\\[CAP_P0\\]'; echo [DEV_STATE]; timeout 20 python3 -c '\nimport urllib.request,json\nb=urllib.request.urlopen(\"http://192.168.43.103:18917/dev\",timeout=5).read().decode()\nd=json.loads(b);print(\"[DEV]\",json.dumps({\"seq\":d.get(\"seq\"),\"kind\":d.get(\"kind\"),\"state\":d.get(\"state\")},ensure_ascii=False))\n' </dev/null; echo [CAP6C_END]; echo END; echo [CAP6C_END]; echo END"
+}
