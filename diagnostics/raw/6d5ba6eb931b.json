@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:13:52Z",
+  "schema_version": "2",
+  "cmd_id": "6d5ba6eb931b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6d5ba6eb931b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V8\nPEX True AGE 6448\nKEYS ['items', 'schema', 'updated', 'revision'] N 581\nITEM0 {\"id\": \"AP-cand-ancientTree-districtDetail\", \"type\": \"adapter\", \"title\": \"\\u9002\\u914d ancientTree.districtDetail\\uff08district\\u8be6\\u60c5\\uff09\", \"scope\": {\"module\": \"ancientTree\", \"method\": \"districtDetail\", \"module_cn\": \"\\u53e4\\u6811\", \"param_names\": [\"districtCode\"], \"risk_level\": \"LOW\", \"dryrunable\": true, \"adapt_status\": \"unparameterized\", \"dryrun_plan\": {\"mutating\": false, \"source\": \"a1_bridge_v1\", \"built_at\": 1794752730532, \"mode\": \"adapter\", \"route\": \"ready\", \"reason\": \"rpc_call_bridge_available\", \"rpc_me\nK_IN [('confirmInvite', 0), ('cptDeviceStep', 0), ('editUserTag', 0), ('syncHealthStatus', 0), ('queryCallAppSchema', 1)]\nHAS_PARAM 0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:13:47Z",
+    "elapsed_ms": 228,
+    "cmd_sha256": "d4682c675e2e3e4e",
+    "cmd_len": 794,
+    "cmd_head": "echo SES_V8; timeout 30 python3 -c 'import json,os,time; S=\""
+  }
+}
