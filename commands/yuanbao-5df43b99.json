@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H12; echo Z_PKG; timeout 12 cmd package list packages --user 0 com.eg.android.AlipayGphone 2>&1 | head -c 240; echo; echo Z_DISABLED; timeout 12 cmd package list packages --disabled --user 0 com.eg.android.AlipayGphone 2>&1 | head -c 240; echo; echo Z_COMP; timeout 12 cmd package resolve-activity --brief --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.eg.android.AlipayGphone 2>&1 | head -c 300; echo; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo Z_WDLOG; timeout 10 tail -8 /sdcard/es_wd.log | head -c 600; echo; echo Z_SHIZUKU; timeout 10 sh -c 'curl -s -m 4 http://127.0.0.1:18901/health' 2>&1 | head -c 160; echo; echo Z_PID; timeout 12 python3 -c 'import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:90]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"AlipayGphone\" in open(p,\"rb\").read()]; print(\"ALIPAY_PROCS\",len(r),r[:4])' 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_H12; echo Z_PKG; timeout 12 cmd package list packages --user 0 com.eg.android.AlipayGphone 2>&1 | head -c 240; echo; echo Z_DISABLED; timeout 12 cmd package list packages --disabled --user 0 com.eg.android.AlipayGphone 2>&1 | head -c 240; echo; echo Z_COMP; timeout 12 cmd package resolve-activity --brief --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.eg.android.AlipayGphone 2>&1 | head -c 300; echo; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo Z_WDLOG; timeout 10 tail -8 /sdcard/es_wd.log | head -c 600; echo; echo Z_SHIZUKU; timeout 10 sh -c 'curl -s -m 4 http://127.0.0.1:18901/health' 2>&1 | head -c 160; echo; echo Z_PID; timeout 12 python3 -c 'import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:90]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"AlipayGphone\" in open(p,\"rb\").read()]; print(\"ALIPAY_PROCS\",len(r),r[:4])' 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:50:43Z",
+  "request_id": "5df43b99-b412-4612-909a-c50e3c04ee9c"
+}
