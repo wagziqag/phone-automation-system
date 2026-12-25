@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:23:37Z",
+  "schema_version": "2",
+  "cmd_id": "b2ef67a81f77",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2ef67a81f77",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VIS2_BEGIN]\n[VIS2_BEGIN]\n[ZIP] 235588\n[VERIFY] 包内 VERSION=v28.0 cfg_hash=367924295c2c5ac67dcdb318e821bf3e2bc47ab895b737451f99eb8538994af3\n[END]\n[VISUAL_DOMAIN]\n[V1_桌面感知] OK {\"pkg\": \"com.xiaomi.micolauncher\", \"nodes\": 3, \"texts\": [\"正在试听，\\n开通VIP听完整版\", \"人生路漫漫\", \"白小白\"], \"clickable\": 1}\n[V2_研究在MI9] OK {\"no_screenshot\": true, \"no_model_call\": true, \"l3_l4_blocked\": true}\n[V3_世界热更新钩子] OK {\"poll\": true, \"gen\": 2704, \"bubble_api\": true}\n[V4_点击穿透契约] OK {\"bad\": [], \"no_index\": true, \"zero_overlay\": true, \"desk_click_eaten\": false}\n[V5_热更新基线pass] OK {\"version\": 1, \"payload\": [\"config/hit.json\", \"world.json\"]}\n[V6_篡改包拒绝] OK {\"reason\": \"sha_mismatch\", \"sha_mismatch\": [\"world.json\"]}\n[V7_版本不递增拒绝] OK {\"manifest_version\": 0, \"current_version\": 0}\n[V8_禁入清单拒绝] OK {\"hits\": [{\"file\": \"LICENSE\", \"why\": \"许可证 GPL\"}]}\n[V9_原子切换与回读] OK {\"current\": 1, \"stage\": \"v1\", \"rollback_to\": null}\n[VISUAL_DOMAIN] PASS=9 FAIL=0 []\n[VISUAL_DOMAIN_END]\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v28.0\", \"declared\": 127, \"verified\": 127, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v28.0\", \"issues\": [], \"ok\": true, \"applied\": false}\n[VIS2_END]\nEND\n[VIS2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:23:30Z",
+    "elapsed_ms": 3928,
+    "cmd_sha256": "e6d07aa4687138dd",
+    "cmd_len": 1092,
+    "cmd_head": "echo [VIS2_BEGIN]; echo [VIS2_BEGIN]; cd $HOME; timeout 30 c"
+  }
+}
