@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:23:37Z",
+  "schema_version": "2",
+  "cmd_id": "602a519456ba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "602a519456ba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_C2\nAGES [1065, 733, 19]\nCS 123 9 11\nGATE {\"promotable\": 25, \"hold\": 425, \"blocked\": 0, \"reject\": 1, \"covered\": 44, \"effective\": 73}\nRS 1840 0 deferred None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:23:29Z",
+    "elapsed_ms": 187,
+    "cmd_sha256": "d81141f3c353c804",
+    "cmd_len": 662,
+    "cmd_head": "echo SES_C2; timeout 25 python3 -c 'import json,os,time; S=\""
+  }
+}
