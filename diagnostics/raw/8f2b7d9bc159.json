@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:46:31Z",
+  "schema_version": "2",
+  "cmd_id": "8f2b7d9bc159",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f2b7d9bc159",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Z6\nR2824\n                _bd = None\n            self._send(200, {\"ok\": True, \"bridge\": _bd or \"unknown\", \"ts\": int(time.time() * 1000)})\n        elif path == \"/api/evolve/trials\":\n            self._send(200, evolve_trials(self._share()))\n        elif path == \"/api/export\":\n            view = build_view(self._share())\n            summary = build_summary(self._share())\nZ_LIVE\nKEYS ['ok', 'total', 'dryrunable_total', 'approved_injected', 'trials', 'pending_count']\nTOTAL 254 INJECTED 54 DRY 408 PENDING None N 200\nWL 621 EXTRA None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:46:22Z",
+    "elapsed_ms": 476,
+    "cmd_sha256": "8c83baf624b7acc1",
+    "cmd_len": 696,
+    "cmd_head": "echo SES_Z6; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
