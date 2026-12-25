@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_GT1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo G1_FILES; timeout 10 ls -l $B/gate_tick.sh $B/_p112_run.py $B/evolve_chain.py $B/gate3.py 2>&1 | head -c 450; echo; echo G2_TICKSH; timeout 8 cat $B/gate_tick.sh 2>&1 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:900])'; echo G3_FORCEFUNC; timeout 10 grep -n 'def canary_tick\\|force\\|__main__\\|canary' $B/gate3.py | head -20; echo G4_LOG; timeout 8 tail -c 300 /sdcard/es_gate.log 2>/dev/null | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:300])'; echo END",
+  "cmd": "echo SES_GT1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo G1_FILES; timeout 10 ls -l $B/gate_tick.sh $B/_p112_run.py $B/evolve_chain.py $B/gate3.py 2>&1 | head -c 450; echo; echo G2_TICKSH; timeout 8 cat $B/gate_tick.sh 2>&1 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:900])'; echo G3_FORCEFUNC; timeout 10 grep -n 'def canary_tick\\|force\\|__main__\\|canary' $B/gate3.py | head -20; echo G4_LOG; timeout 8 tail -c 300 /sdcard/es_gate.log 2>/dev/null | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:300])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:02:29Z",
+  "request_id": "c11b6a53-1f12-4ea1-9bd8-f20ad6751650"
+}
