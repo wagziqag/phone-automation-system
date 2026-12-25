@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:32:28Z",
+  "schema_version": "2",
+  "cmd_id": "53ed97e12cf9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "53ed97e12cf9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P38D_BEGIN\n[VARIANT_1 zh-CN full]\nRC=0 DUR=12s\n[VARIANT_2 no -l full]\nRC=0 DUR=12s\n[VARIANT_3 zh pure-chinese]\nRC=0 DUR=16s\n[VARIANT_4 zh with -s MUSIC full]\nRC=0 DUR=36s\n[HB]\n{\"ts\":1798180339,\"rms\":5,\"peak\":22,\"quiet\":314,\"thr\":200,\"floor\":60,\"ring\":\"5,4,7,6,5,6,5,5\",\"state\":\"gated\",\"paused\":false}YB_P38D_END\nYB_P38D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:32:20Z",
+    "elapsed_ms": 78635,
+    "cmd_sha256": "d6965bfea53f8318",
+    "cmd_len": 1751,
+    "cmd_head": "echo YB_P38D_BEGIN; timeout 200 adb -s 192.168.43.103:5555 s"
+  }
+}
