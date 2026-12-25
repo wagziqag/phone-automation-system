@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:58:54Z",
+  "schema_version": "2",
+  "cmd_id": "cef37bfce0f1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cef37bfce0f1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W7S\nK_IN_JAVAFQN [('confirminvite', False), ('cptdevicestep', False), ('editusertag', False), ('synchealthstatus', False)] K_IN_SHORTKEYS [('confirminvite', False), ('cptdevicestep', False), ('editusertag', False), ('synchealthstatus', False)]\nRT_N 119 K_IN_RT []\nVKEYS ['old_version', 'new_version', 'diff', 'entries', 'entries_source', 'entries_updated_at', 'method_snapshot_digest', 'method_face_by_module']\nENTRY0 {\"module\": \"antMember\", \"method\": \"com.alipay.antmember.biz.rpc.invite.h5.CallAppSchemaQueryFacade#queryCallAppSchema\", \"name\": \"queryCallAppSchema\", \"added\": [\"queryCallAppSchema\"], \"changed\": [], \"source\": \"drift\", \"kind\": \"method_unregistered\", \"anchor_version\": \"12.12.30.8000\", \"runtime_version\"\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:58:50Z",
+    "elapsed_ms": 141,
+    "cmd_sha256": "482c35100a0e2b53",
+    "cmd_len": 864,
+    "cmd_head": "echo SES_W7S; timeout 25 python3 -c 'import json,os; S=\"/sto"
+  }
+}
