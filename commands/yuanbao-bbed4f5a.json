@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_C4; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); print(\"CANARY_PHASE\",json.dumps(g.get(\"canary_phase\"),ensure_ascii=True)[:600]); print(\"LEDGER\",json.dumps(g.get(\"ledger_status\"),ensure_ascii=True)[:400]); print(\"COLD\",json.dumps(g.get(\"cold_stats\"),ensure_ascii=True)[:400]); print(\"CHECKED\",g.get(\"checked_at\"))' 2>&1 | head -c 1600; echo END",
+  "cmd": "echo SES_C4; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); print(\"CANARY_PHASE\",json.dumps(g.get(\"canary_phase\"),ensure_ascii=True)[:600]); print(\"LEDGER\",json.dumps(g.get(\"ledger_status\"),ensure_ascii=True)[:400]); print(\"COLD\",json.dumps(g.get(\"cold_stats\"),ensure_ascii=True)[:400]); print(\"CHECKED\",g.get(\"checked_at\"))' 2>&1 | head -c 1600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:24:54Z",
+  "request_id": "bbed4f5a-9edb-495b-b98d-4f7305f5ad0d"
+}
