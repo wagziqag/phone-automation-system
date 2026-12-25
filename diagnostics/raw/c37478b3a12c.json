@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:45:01Z",
+  "schema_version": "2",
+  "cmd_id": "c37478b3a12c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c37478b3a12c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Z4\nREG_ADDED ['queryCallAppSchema', 'confirmInvite', 'cptDeviceStep', 'editUserTag', 'syncHealthStatus'] REG_N 63\nDIFF 62 -> 5 NAMES ['queryCallAppSchema', 'confirmInvite', 'cptDeviceStep', 'editUserTag', 'syncHealthStatus']\nTRIALS 200 K_IN []\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:44:58Z",
+    "elapsed_ms": 625,
+    "cmd_sha256": "9504136da670c628",
+    "cmd_len": 1555,
+    "cmd_head": "echo SES_Z4; timeout 45 python3 -c 'import json,os,time,urll"
+  }
+}
