@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "d6b71f6dfbf5",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P35I_BEGIN\nBAK\nBAK_OK\nPATCH\nWD_PATCH_OK\n413:        _ports = [18915]  # v35 edge-tts main; system TTS fallback; sherpa 18918 unused\n414:        for _port in _ports:\nRESTART\nKILL 18520\nNEWPROC\n 5320 18264 python3 /data/data/com.termux/files/home/wake_daemon.py\nRETRY\n11015\n2026-12-25 13:26:46 [tts-retry +1107s] p18918 1 ConnectionRefusedError(111, 'Connection refused')\n2026-12-25 13:27:22 [boot +0s] daemon up pid=5320 asr=True say=True agent=True stream=0\nYB_P35I_END\nYB_P35I_SEND_END\n",
+  "output_b64": "WUJfUDM1SV9CRUdJTgpCQUsKQkFLX09LClBBVENICldEX1BBVENIX09LCjQxMzogICAgICAgIF9wb3J0cyA9IFsxODkxNV0gICMgdjM1IGVkZ2UtdHRzIG1haW47IHN5c3RlbSBUVFMgZmFsbGJhY2s7IHNoZXJwYSAxODkxOCB1bnVzZWQKNDE0OiAgICAgICAgZm9yIF9wb3J0IGluIF9wb3J0czoKUkVTVEFSVApLSUxMIDE4NTIwCk5FV1BST0MKIDUzMjAgMTgyNjQgcHl0aG9uMyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS93YWtlX2RhZW1vbi5weQpSRVRSWQoxMTAxNQoyMDI2LTEyLTI1IDEzOjI2OjQ2IFt0dHMtcmV0cnkgKzExMDdzXSBwMTg5MTggMSBDb25uZWN0aW9uUmVmdXNlZEVycm9yKDExMSwgJ0Nvbm5lY3Rpb24gcmVmdXNlZCcpCjIwMjYtMTItMjUgMTM6Mjc6MjIgW2Jvb3QgKzBzXSBkYWVtb24gdXAgcGlkPTUzMjAgYXNyPVRydWUgc2F5PVRydWUgYWdlbnQ9VHJ1ZSBzdHJlYW09MApZQl9QMzVJX0VORApZQl9QMzVJX1NFTkRfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-25T05:27:23Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
