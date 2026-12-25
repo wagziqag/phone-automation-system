@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Y9; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 14 grep -n -A22 'def v29_register_approved' $E | head -26; echo Z_REGMATCH; timeout 12 sed -n '1374,1390p' $E; echo END",
+  "cmd": "echo SES_Y9; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 14 grep -n -A22 'def v29_register_approved' $E | head -26; echo Z_REGMATCH; timeout 12 sed -n '1374,1390p' $E; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:25:43Z",
+  "request_id": "373df123-3f39-4889-b0e0-7aad63cf7b26"
+}
