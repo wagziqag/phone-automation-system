@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:25:38Z",
+  "schema_version": "2",
+  "cmd_id": "e99099ee76af",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e99099ee76af",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R4S\nsignincointask | ERR:None | 0.3 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"raw\": \"{\\\nquerycointaskpanel | ERR:None | 1.2 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.queryCoinTaskPanel\", \"raw\":\nsignin | ERR:ambiguous_method: alipay.kbmemberprod.ac | 0.1 | {\"ok\": false, \"error\": \"ambiguous_method: alipay.kbmemberprod.action.signIn|alipay.merchant.kmdk.signIn\", \"method\": \"signin\"}\nquerymembersignincalendar | ERR:None | 0.3 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"com.alipay.amic.biz.rpc.signin.h5.queryMemberSigninCalendar\", \"raw\": \"{\\\"ariverRpcT\nreceivepointbyuser | ERR:None | 1.0 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"alipay.antmember.biz.rpc.member.h5.receivePointByUser\", \"raw\": \"{\\\"ariverRpcTraceId\nquerypointballlist | ERR:None | 0.2 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"com.alipay.gamecenteruprod.biz.rpc.v3.queryPointBallList\", \"raw\": \"{\\\"ariverRpcTrac\nbatchreceivepointball | ERR:None | 1.2 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"com.alipay.gamecenteruprod.biz.rpc.v3.batchReceivePointBall\", \"raw\": \"{\\\"ariverRpcT\ncollectenergy | ERR:None | 0.2 | {\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"alipay.antmember.forest.h5.collectEnergy\", \"raw\": \"{\\\"addToTeam\\\":false,\\\"ariverRpc\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:25:30Z",
+    "elapsed_ms": 4812,
+    "cmd_sha256": "9646933cfff291d4",
+    "cmd_len": 1282,
+    "cmd_head": "echo SES_R4S; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
