@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Y6; D=/data/data/com.termux/files/home/Sesame-AG; timeout 18 grep -rn 'approve_proposal' $D --include=*.py 2>/dev/null | head -12; echo Z_TREE; E=$D/serve-debug/explore_server.py; timeout 12 sed -n '1424,1432p;1503,1510p' $E; echo Z_LIVE; timeout 18 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),[str(x.get(\"level\"))[:24] for x in (c.get(\"last_results\") or [])][-3:],\"age\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\"))); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"lastVerdict\"),d.get(\"writer_uid\"))' 2>&1 | head -c 1400; echo END",
+  "cmd": "echo SES_Y6; D=/data/data/com.termux/files/home/Sesame-AG; timeout 18 grep -rn 'approve_proposal' $D --include=*.py 2>/dev/null | head -12; echo Z_TREE; E=$D/serve-debug/explore_server.py; timeout 12 sed -n '1424,1432p;1503,1510p' $E; echo Z_LIVE; timeout 18 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),[str(x.get(\"level\"))[:24] for x in (c.get(\"last_results\") or [])][-3:],\"age\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\"))); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"lastVerdict\"),d.get(\"writer_uid\"))' 2>&1 | head -c 1400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:23:16Z",
+  "request_id": "12da8d09-9ef7-47dc-a836-43f5e93596f9"
+}
