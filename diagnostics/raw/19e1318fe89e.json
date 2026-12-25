@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:45:44Z",
+  "schema_version": "2",
+  "cmd_id": "19e1318fe89e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "19e1318fe89e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Z5\nROUTE\n1718:def _v29_legacy_evolve_trials(share):\n2824:        elif path == \"/api/evolve/trials\":\n4834:            \"injected_into\": \"/api/evolve/trials\"}\n4998:def v29_evolve_trials(share):\nBODY\n    base = _v29_legacy_evolve_trials(share) or {}\n    trials = list(base.get(\"trials\") or [])\n    for t in trials:\n        t.setdefault(\"source\", \"candidate\")\n    reg = _v29_approved_registry(share)\n    have = set(str(t.get(\"method\") or \"\") for t in trials)\n    injected = []\n    for method, meta in (reg.get(\"methods\") or {}).items():\n        if method in have:\n            continue\n        injected.append({\n            \"module\": meta.get(\"module\") or \"approved\", \"method\": method,\n            \"api\": method.split(\".\")[-1], \"rate_limit_ms\": meta.get(\"rate_limit_ms\", 60000),\n            \"risk\": meta.get(\"risk\", \"LOW\"), \"source\": \"approved\",\n            \"approved_at\": meta.get(\"approved_at\"),\n        })\n    trials.extend(injected)\n    return {\"ok\": True, \"total\": len(trials), \"dryrunable_total\": base.get(\"total\", 0),\n            \"approved_injected\": len(injected), \"trials\": trials[:200],\n            \"pending_count\": base.get(\"pending_count\")}\n\n\ndef v49_unified_proposals_list(share):\n    \"\"\"v49: 门禁池 generated_proposals.json + v29 审核池 proposals.json 合并去重。\"\"\"\n    return (load_proposals(share).get(\"proposals\") or []) if isinstance(load_proposals(share), dict) else []\n\n\ndef v29_proposals_pending(share, limit=50):\n    \"\"\"V29：AI 提议面板数据（待批优先、限量、带状态汇总，两池已归一）。\"\"\"\n    try:\n        limit = int(limit or 50)\n    except Exception:\n        limit = 50\n    limit = max(1, min(limit, 200))\n    props = v49_unified_proposals_list(share) or []\n    by = {}\n    for p in props:\n        k = str(p.get(\"status\") or \"UNKNOWN\")\n        by[k] = by.get(k, 0) + 1\n    pending = [p for p in props\n               if str(p.get(\"status\")) == \"PENDING_HUMAN\"\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:45:37Z",
+    "elapsed_ms": 87,
+    "cmd_sha256": "b0ccbf47079f8eff",
+    "cmd_len": 263,
+    "cmd_head": "echo SES_Z5; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
