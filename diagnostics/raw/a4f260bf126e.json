@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:37:17Z",
+  "schema_version": "2",
+  "cmd_id": "a4f260bf126e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a4f260bf126e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H21\nZ_PROBE\n{\"running\": true, \"pids\": [\"3430\"], \"rc\": 0, \"via\": \"root_pidof\", \"cost_ms\": 144, \"ts\": 1795804129, \"at\": \"2026-11-28 02:28:49\"}\nZ_AGE\nAGE 2394504\nZ_PROC\nP68_PROCS 3 [('7419', \"/data/data/com.termux/files/usr/bin/sh -c echo SES_H21; echo Z_PROBE; timeout 12 sh -c 'cat /storage/emulated/\"), ('7427', 'timeout 12 python3 -c import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf8\"'), ('7429', 'python3 -c import glob; r=[(Z_WD\n53:  APF=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/alipay_probe.json\"\n56:    python3 p68_alipay_probe.py >> /sdcard/alipay_probe.log 2>&1\n\nZ_ROOT\n26825\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:37:13Z",
+    "elapsed_ms": 420,
+    "cmd_sha256": "6919309cde760bc0",
+    "cmd_len": 955,
+    "cmd_head": "echo SES_H21; echo Z_PROBE; timeout 12 sh -c 'cat /storage/e"
+  }
+}
