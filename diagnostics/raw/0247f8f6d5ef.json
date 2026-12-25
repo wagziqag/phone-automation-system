@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:07:26Z",
+  "schema_version": "2",
+  "cmd_id": "0247f8f6d5ef",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0247f8f6d5ef",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TTSB_BEGIN]\n[TTSB_BEGIN]\n[EAR_RAW] {\"rms\":0,\"ts\":0,\"age\":1798178829040}\n[HB] 1798178826 1 451\n[TTS_SETTINGS] null\ncom.iflytek.vflynote\n131\n[KWS_TWICE] {\"t0\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 3917, \\\"hits\\\": 0, \\\"last_rms\\\": 109.4, \\\"vad_rms\\\": 600}\", \"t3\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 3920, \\\"hits\\\": 0, \\\"last_rms\\\": 104.9, \\\"vad_rms\\\": 600}\"}\n[SEG_BEFORE] {\"names\": [\"seg_625128.pcm\", \"seg_625129.pcm\", \"seg_625130.pcm\"], \"bytes\": 32000, \"odd_rms\": 0.7}\n[SPEAK] {\"rc\": 0, \"ms\": 4001, \"out\": \"\", \"err\": \"\"}\n[SEG_AFTER] {\"names\": [\"seg_625140.pcm\", \"seg_625141.pcm\", \"seg_625142.pcm\"], \"bytes\": 32000, \"odd_rms\": 0.8, \"kws\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 3929, \\\"hits\\\": 0, \\\"last_rms\\\": 104.8, \\\"vad_rms\\\": 600}\"}\n[TTSB_VERDICT] {\"seg_changed\": true, \"max_odd_rms\": 0.8, \"playback_mute\": {\"mute_wake_asr\": true, \"reason\": \"playback_self_wake_guard\", \"since_ms\": 0, \"mutex_ms\": 3000, \"lease_s\": 8, \"in_mutex\": true}, \"listen_verdict\": \"not_measurable_via_receipt\"}\n[TTSB_END]\nEND\n[TTSB_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:07:19Z",
+    "elapsed_ms": 10736,
+    "cmd_sha256": "cd70e97bc5efd7f2",
+    "cmd_len": 2959,
+    "cmd_head": "echo [TTSB_BEGIN]; echo [TTSB_BEGIN]; export AGENT_PROJECT_R"
+  }
+}
