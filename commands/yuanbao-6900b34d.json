@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_999I; R=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt; echo RM; timeout 12 sed -n '168,212p' $R; echo Z_BIND; timeout 30 python3 -c 'import os,json,glob; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log\"; K=[\"8080\",\"bind\",\"Address already\",\"ModuleHttpServer\",\"NanoHTTPD\",\"\\u79bb\\u7ebf\\u6062\\u590d\",\"setOffline\"]; fs=[p for p in glob.glob(B+\"/*\") if os.path.isfile(p)]; out=[]; [(lambda t,n: [out.append(n+\":\"+json.dumps(x,ensure_ascii=True)[:220]) for x in t.splitlines() if any(k in x for k in K)])(open(p,encoding=\"utf8\",errors=\"ignore\").read(),os.path.basename(p)) for p in fs]; print(\"EVID_N\",len(out)); print(\" || \".join(out[-10:])[:1800])' 2>&1 | head -c 2600; echo END",
+  "cmd": "echo SES_999I; R=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt; echo RM; timeout 12 sed -n '168,212p' $R; echo Z_BIND; timeout 30 python3 -c 'import os,json,glob; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log\"; K=[\"8080\",\"bind\",\"Address already\",\"ModuleHttpServer\",\"NanoHTTPD\",\"\\u79bb\\u7ebf\\u6062\\u590d\",\"setOffline\"]; fs=[p for p in glob.glob(B+\"/*\") if os.path.isfile(p)]; out=[]; [(lambda t,n: [out.append(n+\":\"+json.dumps(x,ensure_ascii=True)[:220]) for x in t.splitlines() if any(k in x for k in K)])(open(p,encoding=\"utf8\",errors=\"ignore\").read(),os.path.basename(p)) for p in fs]; print(\"EVID_N\",len(out)); print(\" || \".join(out[-10:])[:1800])' 2>&1 | head -c 2600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:56:49Z",
+  "request_id": "6900b34d-12dc-4e1f-8c76-64d419494ef7"
+}
