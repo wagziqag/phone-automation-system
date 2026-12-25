@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:12:34Z",
+  "schema_version": "2",
+  "cmd_id": "5cd9095a82e7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5cd9095a82e7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V7\ndef canary_tick(force=False, budget=TICK_BUDGET, interval=TICK_INTERVAL_S):\n    \"\"\"自动调度金丝雀: 取通过 lint+shadow 的 LOW 风险提案, 每 tick 跑 budget 条\n    节流: 距上次 tick 不足 interval 秒且非 force 则跳过\"\"\"\n    now = int(time.time() * 1000)\n    sch = _load(SCHED, {}) or {}\n    last = int(sch.get(\"last_tick\") or 0)\n    if not force and last and (now - last) < interval * 1000:\n        return {\"ok\": True, \"skipped\": \"throttled\", \"next_in_s\": int(interval - (now - last) / 1000),\n                \"last_tick\": last, \"passed\": sch.get(\"passed_n\", 0), \"hits\": sch.get(\"hit_n\", 0)}\n    R = rules()\n    allow = [str(x).upper() for x in (R.get(\"canary_allow_risk\") or [\"LOW\", \"低\", \"\"])]\n    items = _load(os.path.join(STATE, \"proposals.active.json\"), {}).get(\"items\") or []\n    done = set(sch.get(\"done\") or [])\n    cand_, skipped = [], []\n    for it in items:\n        key = str(it.get(\"id\"))\n        if key in done:\n            continue\n        l1 = lint(it)\n        if not l1[\"pass\"]:\n            skipped.append({\"id\": key, \"why\": \"lint\"})\n            continue\n        l2 = shadow(it)\n        if l2[\"level\"] not in (\"SHADOW_OK\", \"SHADOW_READY\", \"SHADOW_READY_LOWCONF\"):\n            skipped.append({\"id\": key, \"why\": l2[\"level\"]})\n            continue\n        risk = str((it.get(\"scope\") or {}).get(\"risk_level\") or it.get(\"risk\") or \"\").upper()\n        if risk not in allow:\n            skipped.append({\"id\": key, \"why\": \"risk_%s\" % (risk or \"none\")})\n            continue\n        cand_.append((key, it, l2))\n        if len(cand_) >= budget:\n            break\n    results = []\n    for key, it, l2 in cand_:\n        l3 = canary(it, confirmed=True)\n        results.append({\"id\": key, \"fqn\": l3.get(\"resolved\") or l2.get(\"resolved\"),\n                        \"level\": l3.get(\"level\"), \"endpoint\": l3.get(\"endpoint\"),\n                        \"note\": (l3.get(\"note\") or \"\")[:80]})\n        if l3.get(\"level\") in (\"CANARY_PASS\", \"SKIP_NOT_WHITELISTED\"):\nZ_SCOPE\nFOUND True\nITEM {\"id\": \"AP-cand-antStall-queryCallAppSchema\", \"type\": \"adapter\", \"chain\": [{\"level\": \"Lint\", \"verdict\": \"pass\", \"errors\": [], \"warnings\": []}, {\"level\": \"SchemaShadow\", \"verdict\": \"pass\", \"would_add\": 0, \"conflict\": 1, \"unknown_source\": 0, \"wrote\": false, \"note\": \"adapter dry-run: method=known module=miss params=1 risk=LOW\"}, {\"level\": \"BehaviorCanary\", \"verdict\": \"pending\", \"module_hits\": 0, \"hook_feed_lines\": 800, \"evidence\": \"gate_report:OBSERVE\", \"weak_n\": 0, \"weak\": [], \"reason\": \"\\u5c1a\\u65e0\\u884c\\u4e3a\\u8bc1\\u636e\\uff0c\\u7b49\\u89c2\\u6d4b\", \"installed\": \"12.12.30.8000\", \"phase\": \"no_evi\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:12:30Z",
+    "elapsed_ms": 141,
+    "cmd_sha256": "d53adfd0a4cbfb61",
+    "cmd_len": 540,
+    "cmd_head": "echo SES_V7; G=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
