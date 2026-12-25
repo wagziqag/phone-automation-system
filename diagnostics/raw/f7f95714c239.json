@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:34:21Z",
+  "schema_version": "2",
+  "cmd_id": "f7f95714c239",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f7f95714c239",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_VER1_BEGIN\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,os,time,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; F=\"/data/data/com.termux/files/home/Sesame-AG\"; print(\"STATE_FILES\",[os.path.basename(f)[:42] for f in glob.glob(S+\"/*\")][:40]); e=json.load(open(S+\"/evolve_status.json\")) if os.path.exists(S+\"/evolve_status.json\") else {}; print(\"EVOLVE\",json.dumps(e,ensure_ascii=True)[:520]); print(\"VERPROF\",os.path.basename(glob.glob(S+\"/*version*\") or [\"NONE\"])[:60]); g=json.load(open(S+\"/generated_proposals.json\")) if os.path.exists(S+\"/generated_proposals.json\") else {}; print(\"PROPOSALS\",json.dumps(g,ensure_ascii=True)[:520])\n                                                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen posixpath>\", line 168, in basename\nTypeError: expected str, bytes or os.PathLike object, not list\nSTATE_FILES ['gate_chain_report.json.bak_evolve_20261211', 'proposals.active.json.bak_evolve_202611290', 'saved_methods.json.bak_evolve_202612070029', 'gate_chain_report.json.bak_evolve_20261126', END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:34:16Z",
+    "elapsed_ms": 2169,
+    "cmd_sha256": "94fb4181303f28e7",
+    "cmd_len": 713,
+    "cmd_head": "echo SES_VER1_BEGIN; timeout 30 python3 -c 'import json,os,t"
+  }
+}
