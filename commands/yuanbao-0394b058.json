@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Z1S; timeout 15 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=set([\"AP-2c608040\",\"AP-49220279\",\"AP-e2e36030\",\"AP-e4bcdcd2\",\"AP-a8dead3a\"]); p=S+\"/state/proposals.json\"; print(\"PEX\",os.path.exists(p)); d=json.load(open(p)) if os.path.exists(p) else {}; ps=d.get(\"proposals\") or []; ids=set(str(x.get(\"id\") or x.get(\"candidate_id\") or \"\") for x in ps); print(\"PN\",len(ps),\"HIT\",sorted(K&ids)); print(\"BAK\",len(glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/backup/*.bak_z*\")))' 2>&1 | head -c 600; echo END",
+  "cmd": "echo SES_Z1S; timeout 15 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=set([\"AP-2c608040\",\"AP-49220279\",\"AP-e2e36030\",\"AP-e4bcdcd2\",\"AP-a8dead3a\"]); p=S+\"/state/proposals.json\"; print(\"PEX\",os.path.exists(p)); d=json.load(open(p)) if os.path.exists(p) else {}; ps=d.get(\"proposals\") or []; ids=set(str(x.get(\"id\") or x.get(\"candidate_id\") or \"\") for x in ps); print(\"PN\",len(ps),\"HIT\",sorted(K&ids)); print(\"BAK\",len(glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/backup/*.bak_z*\")))' 2>&1 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:37:55Z",
+  "request_id": "0394b058-73e4-42dd-8fe0-c6ee0820ede3"
+}
