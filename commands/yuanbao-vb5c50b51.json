@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [VB5_BEGIN]; echo [VB5_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v285.zip AGENT_PRESENT_SEND=1 AGENT_PRESENT_URL=http://192.168.43.103:18917/face; cd $HOME/termux-agent; echo [VF_SUITE]; timeout 65 python3 scripts/voice_fallback_suite.py 2>&1 | tail -n 22; echo [P0_REG]; timeout 55 python3 scripts/capsule_p0_suite.py 2>&1 | grep -E '^\\[CX0|^\\[CAP_P0\\]'; echo [VB5_END]; echo END; echo [VB5_END]; echo END"
+}
