@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_X5; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; m=set(str(x) for x in json.load(open(S+\"/dryrun_whitelist.json\")).get(\"methods\") or []); t=set(x.strip() for x in open(S+\"/canary_whitelist.txt\",errors=\"ignore\") if x.strip()); print(\"M\",len(m),\"T\",len(t),\"EQ\",m==t,\"INTER\",len(m&t)); print(\"SHORT_OF_FQN\",[x.split(\".\")[-1].lower()[:22] for x in sorted(m)[:6]]); c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),[str(x.get(\"level\"))[:26] for x in (c.get(\"last_results\") or [])][-3:]); d=json.load(open(S+\"/research_state.json\")); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"writer_uid\"))' 2>&1 | head -c 900; echo END",
+  "cmd": "echo SES_X5; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; m=set(str(x) for x in json.load(open(S+\"/dryrun_whitelist.json\")).get(\"methods\") or []); t=set(x.strip() for x in open(S+\"/canary_whitelist.txt\",errors=\"ignore\") if x.strip()); print(\"M\",len(m),\"T\",len(t),\"EQ\",m==t,\"INTER\",len(m&t)); print(\"SHORT_OF_FQN\",[x.split(\".\")[-1].lower()[:22] for x in sorted(m)[:6]]); c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),[str(x.get(\"level\"))[:26] for x in (c.get(\"last_results\") or [])][-3:]); d=json.load(open(S+\"/research_state.json\")); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"writer_uid\"))' 2>&1 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:02:49Z",
+  "request_id": "04e51ca8-d28f-44c9-acfb-451287d5a720"
+}
