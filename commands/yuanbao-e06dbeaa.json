@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Y1; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 15 grep -n 'rpc_whitelist_add\\|whitelist_ext\\|rpc_short_name\\|/api/rpc' $E | head -24; echo Z_EXTRA; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; p=S+\"/config/rpc_whitelist_extra.json\"; print(\"EXISTS\",os.path.exists(p),\"SIZE\",os.path.getsize(p) if os.path.exists(p) else -1); e=json.load(open(p)) if os.path.exists(p) else []; print(\"TYPE\",type(e).__name__,\"N\",len(e),\"SAMPLE\",[str(x)[:30] for x in (e if isinstance(e,list) else list(e.keys()))][:8]); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; print(\"K_IN_EXTRA\",[k for k in K if k in set(str(x).lower() for x in (e if isinstance(e,list) else e.keys()))])' 2>&1 | head -c 1200; echo END",
+  "cmd": "echo SES_Y1; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 15 grep -n 'rpc_whitelist_add\\|whitelist_ext\\|rpc_short_name\\|/api/rpc' $E | head -24; echo Z_EXTRA; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; p=S+\"/config/rpc_whitelist_extra.json\"; print(\"EXISTS\",os.path.exists(p),\"SIZE\",os.path.getsize(p) if os.path.exists(p) else -1); e=json.load(open(p)) if os.path.exists(p) else []; print(\"TYPE\",type(e).__name__,\"N\",len(e),\"SAMPLE\",[str(x)[:30] for x in (e if isinstance(e,list) else list(e.keys()))][:8]); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; print(\"K_IN_EXTRA\",[k for k in K if k in set(str(x).lower() for x in (e if isinstance(e,list) else e.keys()))])' 2>&1 | head -c 1200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:18:55Z",
+  "request_id": "e06dbeaa-7b20-4ef9-a727-1b33337500cd"
+}
