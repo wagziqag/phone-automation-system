@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:33:21Z",
+  "schema_version": "2",
+  "cmd_id": "eb3b8b36c222",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eb3b8b36c222",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[KK4_BEGIN]\n[KK4_BEGIN]\n[ZIP] 285350\n[VERIFY] 包内 VERSION=v29.10 cfg_hash=a87db8ce6c7ef9bb82c4e961a06ca9c4813987016ca5b9a874390dd22453fa51\n[END]\n[TX]\n[TW_126030契约] OK {\"bytes\": 126030, \"header\": 78, \"sec\": 3.936, \"fmt\": \"16k/mono/s16le\", \"bad\": []}\n[TW_算式纠偏] OK {\"share_header\": 44, \"real_header\": 78, \"delta\": 34, \"back_total_delta\": 50, \"Y137\": \"不硬编码44B头\"}\n[TW_同句生成] OK {\"status\": 200, \"bytes\": 38478, \"sec\": 1.2, \"header\": 78, \"bad\": []}\n[TW_纯标准库重采样] OK {\"src\": 24000, \"dst\": 16000, \"pure_stdlib\": true, \"note\": \"3.14 无 audioop\"}\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.10\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v29.10\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[KK4_END]\nEND\n[KK4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:33:11Z",
+    "elapsed_ms": 8948,
+    "cmd_sha256": "6c4424b26ec5613e",
+    "cmd_len": 1143,
+    "cmd_head": "echo [KK4_BEGIN]; echo [KK4_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
