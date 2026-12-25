@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W4; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo DRY_FN; timeout 14 grep -n -A16 'def execute_dryrun' $E | head -20; echo Z_ACTION; timeout 14 grep -n 'action.*tree\\|\"action\"\\|registerVersionCandidate' /data/data/com.termux/files/home/Sesame-AG/serve-debug/tree_sync.py | head -10; echo Z_CS; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_KEYS\",list(c.keys())); print(\"LAST\",json.dumps((c.get(\"last_results\") or [])[-3:],ensure_ascii=True)[:500]); h=json.load(open(S+\"/dryrun_history.json\")) if __import__(\"os\").path.exists(S+\"/dryrun_history.json\") else []; print(\"HIST_N\",len(h),\"LAST3\",json.dumps(h[-3:],ensure_ascii=True)[:420])' 2>&1 | head -c 2000; echo END",
+  "cmd": "echo SES_W4; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo DRY_FN; timeout 14 grep -n -A16 'def execute_dryrun' $E | head -20; echo Z_ACTION; timeout 14 grep -n 'action.*tree\\|\"action\"\\|registerVersionCandidate' /data/data/com.termux/files/home/Sesame-AG/serve-debug/tree_sync.py | head -10; echo Z_CS; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_KEYS\",list(c.keys())); print(\"LAST\",json.dumps((c.get(\"last_results\") or [])[-3:],ensure_ascii=True)[:500]); h=json.load(open(S+\"/dryrun_history.json\")) if __import__(\"os\").path.exists(S+\"/dryrun_history.json\") else []; print(\"HIST_N\",len(h),\"LAST3\",json.dumps(h[-3:],ensure_ascii=True)[:420])' 2>&1 | head -c 2000; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:55:16Z",
+  "request_id": "653a4529-bb33-460c-9135-9977adc4ea21"
+}
