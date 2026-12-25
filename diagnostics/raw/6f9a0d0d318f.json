@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:32:37Z",
+  "schema_version": "2",
+  "cmd_id": "6f9a0d0d318f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f9a0d0d318f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R10\ngetmallhome | BRIDGE_OK | PARAM_MISSED\nlistfarmtool | BRIDGE_OK | 101\nlistuserdressforbackpack | BRIDGE_OK | SUCCESS\nqueryanimalstatus | BRIDGE_OK | SUCCESS\nquerybooklist | BRIDGE_OK | PARAMETER_ILLEGAL\nquerycitypath | BRIDGE_OK | BIZ_FAIL\nquerycointaskpanel | BRIDGE_OK | SUCCESS\nquerycultivationlist | BRIDGE_OK | SUCCESS\nqueryenergybubblemodule | NO_WL | \nqueryexpandcontent | NO_WL | \nqueryfoodmaterialpack | BRIDGE_OK | 101\nqueryhome | BRIDGE_OK | SUCCESS\nquerymanureinfo | BRIDGE_OK | P_SOURCE_BLANK\nquerymiscinfo | BRIDGE_OK | PARAM_ILLEGAL\nqueryoceanproplist | BRIDGE_OK | SUCCESS\nqueryprizes | BRIDGE_OK | BIZ_FAIL\nqueryrecentfarmfood | BRIDGE_OK | 101\nquerysigninball | BRIDGE_OK | SUCCESS\nquerytreeforexchange | BRIDGE_OK | PARAM_ILLEGAL\nqueryuserpatrol | NO_WL | \nqueryworldmap | BRIDGE_OK | SUCCESS\ngetproduct | BRIDGE_OK | SUCCESS\ngetuserscore | BRIDGE_OK | BIZ_FAIL\nquerydeliverybannerdetail | NO_WL | \nSUMMARY {\"BRIDGE_OK\": 20, \"NO_WL\": 4} POOL 140 TESTED 24\nZ_SWITCH\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:32:31Z",
+    "elapsed_ms": 28094,
+    "cmd_sha256": "0da91c949221da03",
+    "cmd_len": 1741,
+    "cmd_head": "echo SES_R10; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
