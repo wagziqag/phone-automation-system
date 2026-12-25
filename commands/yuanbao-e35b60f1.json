@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H3; echo Z_START; timeout 20 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 300; sleep 3; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 240; echo; echo Z_8080; curl -s -m 7 -X POST -H 'Content-Type: application/json' -H 'authorization: Bearer ET3vB^#td87sQqKaY*eMUJXP' -d '{\"methodName\":\"alipay.antmember.biz.rpc.member.h5.queryPointCert\",\"requestData\":[{\"page\":1,\"pageSize\":1}]}' http://127.0.0.1:8080/debugHandler | head -c 240; echo; echo Z_C1; curl -s -m 8 -X POST -H 'Content-Type: application/json' -d '{\"method\":\"queryPointCert\",\"params\":{}}' http://127.0.0.1:9527/api/dryrun/execute | head -c 240; echo; echo END",
+  "cmd": "echo SES_H3; echo Z_START; timeout 20 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 300; sleep 3; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 240; echo; echo Z_8080; curl -s -m 7 -X POST -H 'Content-Type: application/json' -H 'authorization: Bearer ET3vB^#td87sQqKaY*eMUJXP' -d '{\"methodName\":\"alipay.antmember.biz.rpc.member.h5.queryPointCert\",\"requestData\":[{\"page\":1,\"pageSize\":1}]}' http://127.0.0.1:8080/debugHandler | head -c 240; echo; echo Z_C1; curl -s -m 8 -X POST -H 'Content-Type: application/json' -d '{\"method\":\"queryPointCert\",\"params\":{}}' http://127.0.0.1:9527/api/dryrun/execute | head -c 240; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:19:52Z",
+  "request_id": "e35b60f1-6d5d-4197-a563-5d37ebaf3b58"
+}
