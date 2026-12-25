@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R7; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember; echo G1; timeout 16 grep -n 'receivePointByUser\\|receiveAllPointByUser\\|signIn\\|queryMemberSigninCalendar\\|taskReceive\\|ballReceive' $P/AntMemberRpcCall.java | head -24; echo G2; timeout 16 grep -n 'receivePoint\\|signIn\\|签到\\|积分' $P/AntMember.kt | head -24; echo END",
+  "cmd": "echo SES_R7; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember; echo G1; timeout 16 grep -n 'receivePointByUser\\|receiveAllPointByUser\\|signIn\\|queryMemberSigninCalendar\\|taskReceive\\|ballReceive' $P/AntMemberRpcCall.java | head -24; echo G2; timeout 16 grep -n 'receivePoint\\|signIn\\|签到\\|积分' $P/AntMember.kt | head -24; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:27:47Z",
+  "request_id": "1d87760b-d141-4fbd-a488-f008051edd0a"
+}
