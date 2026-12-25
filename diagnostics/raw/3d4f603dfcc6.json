@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:26:28Z",
+  "schema_version": "2",
+  "cmd_id": "3d4f603dfcc6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3d4f603dfcc6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F12\nF cooldown_events.log BYTES 6392 LINES 25 AGE 7039 KC {\"RISK_VERIFY\": 25}\n  TAIL \"12-25 11:28:53 RISK_VERIFY method=com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.completeTask scope=method:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.completeTask hits=1 resp={\\\"error\\\":1009,\\\"errorMessage\\\":\\\"\\u4e3a\\u4e86\\u4fdd\\u969c\\u6\nF cooldown_audit.jsonl BYTES 57448 LINES 361 AGE 2053666 KC {}\n  TAIL \"{\\\"ts\\\": 1796122633314, \\\"action\\\": \\\"mcp_tool_call\\\", \\\"keys\\\": [\\\"set_module_enabled\\\"], \\\"reason\\\": \\\"panel\\\", \\\"ok\\\": true}\"\nF v56_audit.jsonl BYTES 107923 LINES 920 AGE 6340 KC {}\n  TAIL \"{\\\"event\\\": \\\"v56_loaded\\\", \\\"ts\\\": 1798160690}\"\nF v61_quota.log BYTES 6386 LINES 137 AGE 2372308 KC {}\n  TAIL \"02:22:57 [skip] alipay not running, wait 300s\"\nF shadowguard_audit.jsonl BYTES 3776 LINES 9 AGE 2378270 KC {}\n  TAIL \"{\\\"event\\\": \\\"healed\\\", \\\"before\\\": {\\\"lowmed_total\\\": 392, \\\"plan_explicit\\\": 0, \\\"plan_stub\\\": 392, \\\"explicit_rate\\\": 0.0}, \\\"after\\\": {\\\"lowmed_total\\\": 392, \\\"plan_explicit\\\": 332, \\\"plan_stub\\\": 60, \\\"explicit_rate\\\": 0.8469}, \\\"built\\\": {\\\"explicit_bui\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:26:26Z",
+    "elapsed_ms": 160,
+    "cmd_sha256": "94e66102d24fcbaa",
+    "cmd_len": 1020,
+    "cmd_head": "echo SES_F12; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
