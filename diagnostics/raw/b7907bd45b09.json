@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:25:37Z",
+  "schema_version": "2",
+  "cmd_id": "b7907bd45b09",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b7907bd45b09",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F11\nG3\n198:def canary(item, confirmed=False):\n211:    body = {\"method\": fqn, \"args\": sc.get(\"param_sample\") or []}\n228:            if \"whitelist\" in e:\n229:                return {\"stage\": \"canary\", \"level\": \"SKIP_NOT_WHITELISTED\", \"pass\": False,\n256:                         \"SKIP_NOT_WHITELISTED\", \"SKIP_HOST_OFFLINE\", \"NO_DRYRUN_CHANNEL\"):\n406:TICK_BUDGET = 3\n409:def canary_tick(force=False, budget=TICK_BUDGET, interval=TICK_INTERVAL_S):\n448:        if l3.get(\"level\") in (\"CANARY_PASS\", \"SKIP_NOT_WHITELISTED\"):\n473:            \"whitelist_n\": len(_load(WHITELIST, {}).get(\"methods\") or []),\n478:WL = os.path.join(STATE, \"dryrun_whitelist.json\")\n480:CANARY_WL = os.path.join(STATE, \"canary_whitelist.txt\")\n527:def init_whitelist(apply=True, limit=200):\n529:    产物: state/dryrun_whitelist.json(methods 数组) + state/canary_whitelist.txt(逐行)\"\"\"\n555:            json.dump({\"updated\": int(time.time() * 1000), \"src\": \"gate3.init_whitelist\",\nES\n1007:def _marvis_rpc_whitelist_ext(share):\n1068:def _resolve_rpc_fqn(share, method):\n1091:def execute_dryrun(share, body):\n1096:        _append_dryrun_history(share, {\"ts\": int(time.time() * 1000), \"method\": method, \"ok\": False, \"error\": \"not in whitelist\"})\n1098:        return {\"ok\": False, \"error\": \"method not in whitelist\", \"whitelist\": wl}\n1330:def dryrun_whitelist(share):\n4036:def _rpc_short_name(m):\nZ_STATE\nFILES [('rollback_shadow.json', 61115, 15686), ('shadowguard_audit.jsonl', 3776, 2378214), ('cooldown_events.log', 6392, 6984), ('shadow_diff_report.json', 164, 3077980), ('dryrun_shadow_probe.json', 552, 2699138), ('shadow_plan_metric.json', 95, 2378214), ('shadow_stub_breakdown_20261127.json', 9145, 2402600), ('anchor_audit.jsonl', 1119, 5868426), ('shadow_baseline.json', 15777, 3077980), ('cooldown_state.json', 2, 3305), ('cooldown_audit.jsonl', 57448, 2053611), ('v61_quota_state.json.bak_p65d_202611271548', 216, 2410805), ('proposal_audit.jsonl', 132, 2042186), ('v61_quota.log', 6386, 2372252), ('promote_audit.jsonl', 1104, 2465169), ('v56_audit.jsonl', 107923, 6285), ('v61_quota_state.json', 38, 2410604), ('root_exec_audit.jsonl', 19311, 2160297), ('schema_shadow_report.json', 3727, 5END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:25:30Z",
+    "elapsed_ms": 1267,
+    "cmd_sha256": "90963691b16200cc",
+    "cmd_len": 805,
+    "cmd_head": "echo SES_F11; D=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
