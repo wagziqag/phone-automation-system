@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T08:01:27Z",
+  "schema_version": "2",
+  "cmd_id": "d7038ca98128",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d7038ca98128",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H14\nZ_LOG500\nZ_DUMPHEAD\nDUMP OF SERVICE package:\nPermission Denial: can't dump PackageManager from from pid=24047, uid=10264 due to missing android.permission.DUMP permission\n\nDUMP OF SERVICE activity:\nPermission Denial: can't dump ActivityManager from from pid=24047, uid=10264 due to missing android.permission.DUMP permission\n\nDUMP OF SERVICE meminfo:\nPermission Denial: can't dump meminfo from from pid=24047, uid=10264 due to missing android.permission.DUMP permission\n\nDUMP OF SERVICE procstats:\nPermission Denial: can't dump ProcessStatsService from from pid=24047, uid=10264 due to missing android.permission.DUMP permission\n\nDUMP OF SERVICE usagestats:\nPermission Denial: can't dump UsageStatsService from from pid=24047, uid=10264 due to missing android.permission.DUMP permission\n\nDUMP OF SERVICE batterystats:\nPeZ_ACTHELP\nActivity manager (activity) commands:\n  help\n      Print this help text.\n  start-activity [-D] [-N] [-W] [-P <FILE>] [--start-profiler <FILE>]\n          [--sampling INTERVAL] [--streaming] [-R COUNT] [-S]\n          [--track-allocation] [--user <USER_ID> | current] <INTENT>\n      Start an Activity.  Options are:\n      -D: enable debugging\n      -N: enable native debugging\n      -W: wait for launch to complete\n      --start-profiler <FILE>: start profiler and send results to <FILE>\n      --samplinZ_PKGHELP\n      -d: filter to only show disabled packages\n      -e: filter to only show enabled packages\n      -i: see the installer for the packages\n      -u: also include uninstalled packages\n  install [-rtfdgw] [-i PACKAGE] [--user USER_ID|all|current]\n       [-p INHERIT_PACKAGE] [--install-location 0/1/2]\n       [--install-reason 0/1/2/3/4] [--originating-uri URI]\n       [--enable-rollback]\n    Install END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T08:01:20Z",
+    "elapsed_ms": 206,
+    "cmd_sha256": "c86420ad3b3f678a",
+    "cmd_len": 492,
+    "cmd_head": "echo SES_H14; echo Z_LOG500; timeout 15 logcat -d -t 500 2>&"
+  }
+}
