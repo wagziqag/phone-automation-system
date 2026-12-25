@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:47:10Z",
+  "schema_version": "2",
+  "cmd_id": "72b5ba26a8da",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "72b5ba26a8da",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V4\nEV_K ['ts', 'at', 'probe', 'proposals', 'chain', 'eval']\nPROBE {\"ok\": true, \"installed\": \"12.12.30.8000\", \"anchor\": \"12.12.30.8000\", \"version_source\": \"apk_badging\", \"local_apk_lib\": [], \"env\": {\"sdk\": \"30\", \"android\": \"11\", \"model\": \"MI 9 Transparent Edition\"}, \"drift\": null, \"sources\": {\"primary\": \"apk_badging\", \"secondary\": \"apk_profile_anchor\", \"third\": \"local_apk_lib(0)\"}, \"market_probe\": {\"supported\": true, \"market_version\": \"12.12.56.8000\", \"market_version_code\": null, \"source\": \"render.alipay.com \\u5386\\u53f2\\u7248\\u672c\\u9875(\\u7ecf\\u641c\\u7d22\\u6458\\u8981\\u6838\\u5b9e, \\u53d1\\u5e03 2026-11-16)\", \"fetched_at\": 1795795712, \"update_available\": true, \"newer\": true, \"compare\": \"versionName 12.12.56.8000 vs 12.12.30.8000\"}}\nVF ['version_line.json', 'alipay_version_history.jsonl', 'alipay_version.json', 'version_diff.json', 'version_drift_alert.json', 'version_chain']\nPROP_T dict {\"proposals\": [{\"action_id\": \"alipay_version_drift\", \"domain\": \"activity\", \"backend\": \"new_rpc\", \"source_event_type\": \"version_change\", \"params\": {\"slots\": [], \"needs_human\": true, \"sig_src\": \"none\"}, \"config_keys\": [], \"rate_limit\": {\"interval_s\": 30, \"max_calls_per_h\": 20, \"jitter_s\": 5}, \"degrade\": {\"condition\": \"err_rate>0.2 or slider_spike\", \"fallback\": \"disable_this_action\"}, \"risk\": \"high\", \"needs_human\": true, \"status\": \"warn\", \"gate\": {\"lint\": \"PASS\", \"shadow\": \"INFO\", \"canary\": \"WARN\", \"overall\": \"WARN\", \"score\": 50}, \"created_at\": 1793891799608, \"reason\": [\"version_change\"], \"capsule_id\": \"index\", \"version_key\": \"12.12.30.8000_212310\", \"id\": \"AP-d0f39645\", \"type\": \"version_adapt\", \"scope\": {\"module\": \"activity\", \"method\": \"\", \"risk_level\": \"HIGH\", \"dryrunable\": true}, \"state\": \"draft\"}, {\"action_id\": \"com.alipay.antmember.biz.rpc.invite.h5.CallAppSchemaQueryFacade#queryCallApp\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:47:05Z",
+    "elapsed_ms": 903,
+    "cmd_sha256": "aa1142a3ba57384e",
+    "cmd_len": 582,
+    "cmd_head": "echo SES_V4; timeout 25 python3 -c 'import json,os,glob; S=\""
+  }
+}
