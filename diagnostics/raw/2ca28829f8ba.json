@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:43:54Z",
+  "schema_version": "2",
+  "cmd_id": "2ca28829f8ba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2ca28829f8ba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G25\nPUT_OK\nPATCH_OK /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py.bak_normgate_1798181019\nMARKS 2 2 2\nZ_RESTART\nOLD_PID\nPING {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798181028, \"alipay_running\"\nZ_PROBE\n  File \"<string>\", line 1\n    import json,urllib.request; U=\"http://127.0.0.1:9527/api/dryrun/execute\"; def q(m,p=None): b=json.dumps({\"method\":m,\"params\":p or {}}).encode(); r=urllib.request.Request(U,data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\");  o=json.loads(urllib.request.urlopen(r,timeout=10).read().decode(\"ascii\",\"ignore\")); return ofor m in [\"com.alipay.antfarm.DrawPrize\",\"queryPointCert\",\"com.alipay.antfarm.exchangeBenefit\"]:  o=q(m); print(\"CASE\",m[:42],o.get(\"ok\"),str(o.get(\"error\") or o.get(\"resp_len\") or \"OK\")[:70])\n                                             END\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import glob; print(\" \".join(p.split(\"/\")[2] for p in glob.glob(\"/proc/[0-9]*/cmdline\") if open(p,\"rb\").read().replace(b\"\\x00\",b\" \").strip().endswith(\"python3 -u explore_server.py\")))\n                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 1, in <genexpr>\n    import glob; print(\" \".join(p.split(\"/\")[2] for p in glob.glob(\"/proc/[0-9]*/cmdline\") if open(p,\"rb\").read().replace(b\"\\x00\",b\" \").strip().endswith(\"python3 -u explore_server.py\")))\n                                                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: endswith first arg must be bytes or a tuple of bytes, not str\n",
+    "timestamp": "2026-12-25T06:43:48Z",
+    "elapsed_ms": 8752,
+    "cmd_sha256": "d84f5503b20d37a3",
+    "cmd_len": 2659,
+    "cmd_head": "echo SES_G25; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
