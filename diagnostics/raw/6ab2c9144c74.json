@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:17:45Z",
+  "schema_version": "2",
+  "cmd_id": "6ab2c9144c74",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6ab2c9144c74",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H1\nPUT_OK\nSAFE_IN 5 {\"index\": \"com.alipay.finaggexpbff.needle.welfareCenter.index\", \"invoke\": \"alipay.mrchservbase.mrchbusiness.sign.transcode.check\", \"record\": \"com.alipay.reading.game.dada.mdap.record\", \"v1\": \"alipay.mrchservbase.mrchpoint.sqyj.homepage.signin.v1\", \"queryenvironmentcertdetaillist\": \"alipay.antforest.forest.h5.queryEnvironmentCertDetailList\"}\nSKIP index ['com.alipay.finaggexpbff.needle.welfareCenter.index']\nSKIP invoke ['alipay.mrchservbase.mrchbusiness.sign.transcode.check']\nSKIP record ['com.alipay.reading.game.dada.mdap.record']\nSKIP v1 ['alipay.mrchservbase.mrchpoint.sqyj.homepage.signin.v1']\nSKIP queryenvironmentcertdetaillist ['alipay.antforest.forest.h5.queryEnvironmentCertDetailList']\nAPPLIED 0 AMBIG_LEFT 15\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:17:42Z",
+    "elapsed_ms": 726,
+    "cmd_sha256": "fe2ace397904056f",
+    "cmd_len": 1670,
+    "cmd_head": "echo SES_H1; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
