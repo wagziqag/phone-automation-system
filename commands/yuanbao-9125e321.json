@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V5; K=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antStall/AntStallRpcCall.kt; timeout 14 sed -n '210,226p' $K; echo Z_CALLERS; timeout 16 grep -rn 'queryCallAppSchema(' /data/data/com.termux/files/home/Sesame-AG/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -10; echo END",
+  "cmd": "echo SES_V5; K=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antStall/AntStallRpcCall.kt; timeout 14 sed -n '210,226p' $K; echo Z_CALLERS; timeout 16 grep -rn 'queryCallAppSchema(' /data/data/com.termux/files/home/Sesame-AG/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -10; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:08:09Z",
+  "request_id": "9125e321-a3b6-447f-9ffd-9fafd5ca3981"
+}
