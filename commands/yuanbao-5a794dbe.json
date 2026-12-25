@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Z7; D=/data/data/com.termux/files/home/Sesame-AG; echo TTL; timeout 18 grep -rn 'ttl_ok_s\\|TTL_OK\\|ttl_s' $D --include=*.py 2>/dev/null | head -12; echo DRIFT; timeout 18 grep -rn 'market_probe\\|update_available' $D --include=*.py 2>/dev/null | head -8; echo LAYER; timeout 20 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); it=g.get(\"items\") or []; p=[x for x in it if x.get(\"final\")==\"promotable\"]; print(\"PROMO\",len(p),\"ERR\",[str(x.get(\"id\") or x.get(\"action_id\"))[:24] for x in p if \"err\" in str(x.get(\"id\") or x.get(\"action_id\"))]); e=json.load(open(S+\"/evolve_status.json\")); pr=e.get(\"probe\") or {}; print(\"DRIFT\",pr.get(\"drift\"),\"MARKET\",(pr.get(\"market_probe\") or {}).get(\"market_version\"))' 2>&1 | head -c 1300; echo END",
+  "cmd": "echo SES_Z7; D=/data/data/com.termux/files/home/Sesame-AG; echo TTL; timeout 18 grep -rn 'ttl_ok_s\\|TTL_OK\\|ttl_s' $D --include=*.py 2>/dev/null | head -12; echo DRIFT; timeout 18 grep -rn 'market_probe\\|update_available' $D --include=*.py 2>/dev/null | head -8; echo LAYER; timeout 20 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); it=g.get(\"items\") or []; p=[x for x in it if x.get(\"final\")==\"promotable\"]; print(\"PROMO\",len(p),\"ERR\",[str(x.get(\"id\") or x.get(\"action_id\"))[:24] for x in p if \"err\" in str(x.get(\"id\") or x.get(\"action_id\"))]); e=json.load(open(S+\"/evolve_status.json\")); pr=e.get(\"probe\") or {}; print(\"DRIFT\",pr.get(\"drift\"),\"MARKET\",(pr.get(\"market_probe\") or {}).get(\"market_version\"))' 2>&1 | head -c 1300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:46:51Z",
+  "request_id": "5a794dbe-4940-45d2-9aac-ac5f0c0889ca"
+}
