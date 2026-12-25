@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:10:06Z",
+  "schema_version": "2",
+  "cmd_id": "43ad745e3b2a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "43ad745e3b2a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_ADV2_BEGIN\nNONINCON ['{\"t\": 1798098587905, \"candidate\": \"feature:AntSports:walkCustomPath\", \"verdict\": \"rolled_back\", \"review\": \"supported\", \"gain\": 0.0, \"base\": -1, \"treat\": -1, \"reason\": \"\\\\u98ce\\\\u63a7\\\\u56de\\\\u6eda\\\\uff0c\\\\u5224\\\\u5b9a\\\\u4e0e\\\\u8b']\nTREE_N 350 RPC_OBS 155 SEEN_SUM 2991 age 112\nTOP3 [('h.biz.rpc.SportsHealthCoinTaskRpc.completeTask', 319), ('rpc_observe:alipay.iblib.channel.data', 106), ('rpc_observe:com.alipay.antfarm.doFarmTask', 99)]\nA2_PKG\npackage:/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk\n\nA3_DRYLAST\nN 97 OK 0 last {'ts': 1798158876411, 'method': 'alipay.antmember.forest.h5.queryCooperatePlant', 'ok': False, 'error': 'offline', 'elapsed_ms': 493, 'code': None} age_s 2126.157\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:10:02Z",
+    "elapsed_ms": 293,
+    "cmd_sha256": "d6052d17cbb41609",
+    "cmd_len": 1283,
+    "cmd_head": "echo SES_ADV2_BEGIN; timeout 20 python3 -c 'import json,os,t"
+  }
+}
