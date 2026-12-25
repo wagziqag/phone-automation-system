@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R12; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main; echo FQN_USE; timeout 18 grep -rn 'kbmemberprod.action.signIn\\|merchant.kmdk.signIn\\|queryPointCert' $D --include=*.kt --include=*.java 2>/dev/null | head -16; echo Z_MAP; timeout 25 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; mp=(json.load(open(S+\"/config/rpc_fqn_map.json\")) or {}).get(\"map\") or {}; K=[\"signin\",\"querypointcert\",\"querypointballlist\",\"querysigninball\",\"tasklistquery\",\"merchantsign\"]; print(\"MAP\",{k:(mp.get(k) or [])[:3] for k in K}); c=json.load(open(S+\"/state/canary_schedule.json\")); print(\"CS_HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\")); r=json.load(open(S+\"/state/research_state.json\")); print(\"RS\",r.get(\"iteration\"),r.get(\"accepted\"),r.get(\"writer_uid\"))' 2>&1 | head -c 1600; echo END",
+  "cmd": "echo SES_R12; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main; echo FQN_USE; timeout 18 grep -rn 'kbmemberprod.action.signIn\\|merchant.kmdk.signIn\\|queryPointCert' $D --include=*.kt --include=*.java 2>/dev/null | head -16; echo Z_MAP; timeout 25 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; mp=(json.load(open(S+\"/config/rpc_fqn_map.json\")) or {}).get(\"map\") or {}; K=[\"signin\",\"querypointcert\",\"querypointballlist\",\"querysigninball\",\"tasklistquery\",\"merchantsign\"]; print(\"MAP\",{k:(mp.get(k) or [])[:3] for k in K}); c=json.load(open(S+\"/state/canary_schedule.json\")); print(\"CS_HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\")); r=json.load(open(S+\"/state/research_state.json\")); print(\"RS\",r.get(\"iteration\"),r.get(\"accepted\"),r.get(\"writer_uid\"))' 2>&1 | head -c 1600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:35:21Z",
+  "request_id": "ec531a72-b99c-4ab2-9150-478f556505ac"
+}
