@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_WRITER1_BEGIN; timeout 30 python3 -c 'import io,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java\"; s=io.open(p,encoding=\"utf-8\").read(); old=\"            w.write(toJson().toString());\"; new=\"            w.write(toJson().put(\\\"writer_uid\\\", android.os.Process.myUid()).toString()); // SOLOWRITER-OBS\"; print(\"ANCHOR_COUNT\",s.count(old)); assert s.count(old)==1,\"ANCHOR_FAIL\"; b=p+\".bak_writerobs_\"+time.strftime(\"%Y%m%d%H%M%S\"); io.open(b,\"w\",encoding=\"utf-8\").write(s); n=s.replace(old,new); io.open(p,\"w\",encoding=\"utf-8\").write(n); print(\"WRITER_OBS_OK\",os.path.basename(b),\"len\",len(n))' 2>&1 | head -6; echo W2_CHK; timeout 8 grep -n 'SOLOWRITER-OBS' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java; echo END",
+  "cmd": "echo SES_WRITER1_BEGIN; timeout 30 python3 -c 'import io,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java\"; s=io.open(p,encoding=\"utf-8\").read(); old=\"            w.write(toJson().toString());\"; new=\"            w.write(toJson().put(\\\"writer_uid\\\", android.os.Process.myUid()).toString()); // SOLOWRITER-OBS\"; print(\"ANCHOR_COUNT\",s.count(old)); assert s.count(old)==1,\"ANCHOR_FAIL\"; b=p+\".bak_writerobs_\"+time.strftime(\"%Y%m%d%H%M%S\"); io.open(b,\"w\",encoding=\"utf-8\").write(s); n=s.replace(old,new); io.open(p,\"w\",encoding=\"utf-8\").write(n); print(\"WRITER_OBS_OK\",os.path.basename(b),\"len\",len(n))' 2>&1 | head -6; echo W2_CHK; timeout 8 grep -n 'SOLOWRITER-OBS' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:45:06Z",
+  "request_id": "ac5c2751-2dc4-423f-804f-218a69d42bdc"
+}
