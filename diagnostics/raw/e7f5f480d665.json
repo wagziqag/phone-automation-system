@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:52:04Z",
+  "schema_version": "2",
+  "cmd_id": "e7f5f480d665",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e7f5f480d665",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_SET1\nSIZES wl 124 rt 184 saved 732 tree_ro 155 unreg 62 unreg_clean 5\nRT_NOT_WL 149 ['ali.user.gw.accountprod.float.layer.query', 'alipay.antaifish.h5.status', 'alipay.antdodo.rpc.h5.homePage', 'alipay.antdodo.rpc.h5.propList', 'alipay.antdodo.rpc.h5.queryAnimalStatus', 'alipay.antdodo.rpc.h5.queryFriend', 'alipay.antdodo.rpc.h5.taskList', 'alipay.antforest.forest.h5.collectAnimalRobE']\nUNREG_NOT_SAVED 4 ['confirmInvite', 'cptDeviceStep', 'editUserTag', 'syncHealthStatus']\nUNREG_NOT_WL 5 ['confirmInvite', 'cptDeviceStep', 'editUserTag', 'queryCallAppSchema', 'syncHealthStatus']\nUNREG_IN_TREE 0\nWL_NOT_RT 89\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:52:01Z",
+    "elapsed_ms": 139,
+    "cmd_sha256": "257abe53965e7dc9",
+    "cmd_len": 1312,
+    "cmd_head": "echo SES_SET1; timeout 45 python3 -c 'import json,os,collect"
+  }
+}
