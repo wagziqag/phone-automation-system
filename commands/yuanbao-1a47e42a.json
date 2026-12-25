@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P36A_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; U=/data/data/com.termux/files/usr/bin; T=/data/data/com.termux/files/home; echo BIN; timeout 12 $A \"ls -l $U/termux-tts-speak $U/termux-tts-engines\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo ENGINES; timeout 20 $A \"$U/termux-tts-engines\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo SAYD_TTS; timeout 20 $A \"grep -nEi \\\"tts-speak|rate|-r |-l |-n |-e |131|engine|MUSIC|voice|say\\\" $T/sayd.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LOCALE; timeout 12 $A \"getprop persist.sys.locale; getprop ro.product.locale; getprop persist.sys.language; pm list packages | grep -Ei \\\"iflytek|vflynote|pico|google.tts\\\"\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo STAT; timeout 15 $A \"cat /sdcard/LX04/sayd.stat 2>/dev/null; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P36A_END; echo YB_P36A_SEND_END",
+  "cmd": "echo YB_P36A_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; U=/data/data/com.termux/files/usr/bin; T=/data/data/com.termux/files/home; echo BIN; timeout 12 $A \"ls -l $U/termux-tts-speak $U/termux-tts-engines\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo ENGINES; timeout 20 $A \"$U/termux-tts-engines\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo SAYD_TTS; timeout 20 $A \"grep -nEi \\\"tts-speak|rate|-r |-l |-n |-e |131|engine|MUSIC|voice|say\\\" $T/sayd.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LOCALE; timeout 12 $A \"getprop persist.sys.locale; getprop ro.product.locale; getprop persist.sys.language; pm list packages | grep -Ei \\\"iflytek|vflynote|pico|google.tts\\\"\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo STAT; timeout 15 $A \"cat /sdcard/LX04/sayd.stat 2>/dev/null; echo; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P36A_END; echo YB_P36A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:42:59Z",
+  "request_id": "1a47e42a-41cb-4e4e-b8b5-09e863c78d76"
+}
