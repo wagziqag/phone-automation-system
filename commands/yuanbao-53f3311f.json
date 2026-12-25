@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DUAL8_BEGIN; for R in 0 999; do echo ROOT=$R; D=/storage/emulated/$R/Android/media/com.eg.android.AlipayGphone/sesame-TK/config; timeout 12 python3 -c 'import os,json,sys; D=sys.argv[1]; print(\"CFG_FILES\",[f.encode(\"unicode_escape\").decode(\"ascii\") for f in os.listdir(D) if f.endswith(\".json\")][:14]); [print(\"F\",f,\"KEYS\",[k for k in json.load(open(D+\"/\"+f)) if any(t in k.lower() for t in [\"autoresearch\",\"research\",\"explore\",\"enable\"])][:10]) for f in os.listdir(D) if f.endswith(\".json\") and os.path.getsize(D+\"/\"+f)<40000]' \"$D\" 2>&1 | head -c 900; done; echo Z1_JAVASWITCH; timeout 8 grep -rn 'autoResearchEnabled' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java | head -5; echo END",
+  "cmd": "echo SES_DUAL8_BEGIN; for R in 0 999; do echo ROOT=$R; D=/storage/emulated/$R/Android/media/com.eg.android.AlipayGphone/sesame-TK/config; timeout 12 python3 -c 'import os,json,sys; D=sys.argv[1]; print(\"CFG_FILES\",[f.encode(\"unicode_escape\").decode(\"ascii\") for f in os.listdir(D) if f.endswith(\".json\")][:14]); [print(\"F\",f,\"KEYS\",[k for k in json.load(open(D+\"/\"+f)) if any(t in k.lower() for t in [\"autoresearch\",\"research\",\"explore\",\"enable\"])][:10]) for f in os.listdir(D) if f.endswith(\".json\") and os.path.getsize(D+\"/\"+f)<40000]' \"$D\" 2>&1 | head -c 900; done; echo Z1_JAVASWITCH; timeout 8 grep -rn 'autoResearchEnabled' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java | head -5; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:49:58Z",
+  "request_id": "53f3311f-ce70-4cbc-a569-20c33d90c15d"
+}
