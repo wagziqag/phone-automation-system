@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:08:42Z",
+  "schema_version": "2",
+  "cmd_id": "df0f12e86d59",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "df0f12e86d59",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P40C_BEGIN\n[SAYD_VARS]\n33:H = '/data/data/com.termux/files/home'\n34:M = H + '/asr/tts'\n35:OUT = '/sdcard/LX04/tts'\n36:CACHE = OUT + '/cache'\n37:LOG = '/sdcard/LX04/sayd.log'\n38:TURN = '/sdcard/LX04/turn.jsonl'\n39:STOP = '/sdcard/LX04/say.stop'\n40:PORT = int(os.environ.get('SAYD_PORT', '18912'))\n41:HOST = os.environ.get('SAYD_HOST', '0.0.0.0')\n42:CAPSULE = 'http://127.0.0.1:18911'\n44:for d in (OUT, CACHE):\n57:PAGE_MSG = '/sdcard/Android/data/com.lx04.capsule/files/msgs.json'\n91:TTS_ENGINE = os.environ.get('SAYD_ENGINE', 'auto')\n92:API_CMD = '/data/data/com.termux/files/usr/bin/termux-tts-speak'\n93:API_ENGINE = os.environ.get('SAYD_API_ENGINE', 'com.iflytek.vflynote')\n120:    path = os.path.join(CACHE, key + '.wav')\n124:    try:  # REMOTE_TTS：MI9 上的 edge-tts，约 1.8s；本机 sherpa 一句 17s，不可用\n127:        _c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\n238:BASE_PUNCT = '。！？!?；;，,、\\n'\n243:_ASCII_MAP = {'(': '（', ')': '）', '[': '（', ']': '）', '/': '或', '\\\\': '或',\n261:SHORT_FIX = {'我在': '我在呢', '嗯': '嗯，我在呢', '在': '在呢', '好': '好的呀'}\n[SAYD_125_150]\n        t1 = time.time()\n        _u = 'http://192.168.43.166:18915/tts?text=' + urllib.parse.quote(text)\n        _c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\n        _c.request('GET', '/tts?text=' + urllib.parse.quote(text))\n        _r = _c.getresponse()\n        _d = _r.read()\n        _c.close()\n        if len(_d) > 2048:\n            _tmp = path + '.rtmp'\n            with open(_tmp, 'wb') as _f:\n                _f.write(_d)\n            os.replace(_tmp, path)\n            _stat['miss'] += 1\n            _stat['synth_ms'] = int((time.time() - t1) * 1000)\n            return path, _stat['synth_ms']\n    except Exception as e:\n        log('remote-tts fail %r' % (e,))\n    t0 = time.time()\n    audio = engine().generate(text, sid=0, speed=speed)\n    samples = list(audio.samples)\n    peak = max((abs(x) for x in samples), default=0.0) or 1e-9\n    a = array.array('h')\n    for x in samples:\n        a.append(max(-32768, min(32767, int(round(x / peak * 0.85 * 32767)))))\n    tmp = path + '.tmp'\n    w = wave.open(tmp, 'wb')\n[LX04_MODELONNX]\n/data/data/com.termux/files/home/asr/tts/model.onnx\n[MI9_MODELONNX]\n/data/data/com.termux/files/home/asr/tts/model.onnx\n/data/data/com.termux/files/home/lx04tts/tts/model.onnx\n[END]\nYB_P40C_END\nYB_P40C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:08:33Z",
+    "elapsed_ms": 3392,
+    "cmd_sha256": "88a380252b7bed1e",
+    "cmd_len": 937,
+    "cmd_head": "echo YB_P40C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
