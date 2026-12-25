@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:48:42Z",
+  "schema_version": "2",
+  "cmd_id": "d303edf8ccf6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d303edf8ccf6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P2\nDRAFT 20\nD alipay_version_drift activity WARN 50\nD com.alipay.antmember.biz.rpc.invite.h5.CallAppSchemaQueryFacade#queryCallAppSc member WARN 50\nD com.alipay.antmember.biz.rpc.invite.h5.InviteFacade#confirmInvite member WARN 50\nD com.alipay.sportsprod.antsports.rpc.StepEditorService#cptDeviceStep sports WARN 50\nD com.alipay.sportsprod.antsports.rpc.StepEditorService#editUserTag sports WARN 50\nD com.alipay.sportsprod.antsports.rpc.StepEditorService#syncHealthStatus sports WARN 50\nD alipay_antforest_forest_h5_takeLook antforest WARN None\nD com_alipay_antfarm_enterFarm antfarm WARN None\nD com_alipay_reading_game_dada_openDailyAnswer_getQuestion reading REJECT 0\nD com_alipay_antfarm_donation antfarm OBSERV None\nD com_alipay_antfarm_listFarmTool antfarm OBSERV None\nD alipay_antforest_forest_h5_queryPropList antforest WARN None\nD com_alipay_antfarm_listActivityInfo antfarm OBSERV None\nD alipay_antforest_forest_h5_queryFriendHomePage antforest REJECT None\nD alipay_antforest_forest_h5_queryTopEnergyChallengeRanking antforest WARN None\nD com_alipay_antfarm_cook antfarm REJECT 0\nD alipay_antmember_forest_h5_queryEnergyRanking antmember WARN None\nD com_alipay_antfarm_listFarmTask antfarm OBSERV None\nD com_alipay_antieptask_listTaskopengreen antieptas PASS 100\nD com_alipay_antstall_friend_home antstall REJECT None\nGATE_OVERALL [('REJECT', 48), ('WARN', 11), ('OBSERVE', 4), ('PASS', 1)]\nSIG [('none', 49), ('None', 14), ('source_kt', 1)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:48:38Z",
+    "elapsed_ms": 104,
+    "cmd_sha256": "aec66dbcb1b34c77",
+    "cmd_len": 691,
+    "cmd_head": "echo SES_P2; timeout 30 python3 -c 'import json,collections;"
+  }
+}
