@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:35:54Z",
+  "schema_version": "2",
+  "cmd_id": "f82aa0d79556",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f82aa0d79556",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F16\nREPLAY_N 203 COUNTS {\"C2_OTHER\": 203}\nC3_LIST []\nHOT_LIST []\nSHADOW_FILE /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/rpc_risk_shadow.jsonl 37342\nZ_FINAL\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.18, 0.21, 0.76, 0.83] BAND [0.7, 0.92] NOW_RATE 0.817\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 71 OTHER_ERR 15 FEED_AGE 30\nTOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 1} C3_HIT 0 SHADOW_N 203\nNORMALIZATION_ERR 11 RISK_ERR 0\nVERDICT NORMAL NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:35:34Z",
+    "elapsed_ms": 541,
+    "cmd_sha256": "8b5348eb608121f0",
+    "cmd_len": 2428,
+    "cmd_head": "echo SES_F16; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
