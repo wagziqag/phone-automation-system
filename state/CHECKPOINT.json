@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_114x_v31",
-  "updated_at": "2026-12-25 11:4x CST (v31 autonomous-learning pet enumeration fold)",
+  "checkpoint_id": "ckpt_20261225_123x_v32",
+  "updated_at": "2026-12-25 12:3x CST (v32 TTS/channel-bug reconciliation fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v31 learning-pet design landed repo-only. Top: A1 采音停更 (approval for v19 B3.1 nine read-only probes) + refresh v30 2 pending probe outputs with NEW marks (no replay); then S0 三件套 from landed_repo_only -> active; learning loop v1 must tolerate UNKNOWN windows so fault is not learned as personality",
+    "next_action": "v32 reconciliation landed. TOP (two independent, both needed): P0-1 asrd.py energy auto channel-select (one judgment, .bak_CHAN_) + P0-2 start ttsd2.py and add to autostart; then P0-3 local-first+hard budget, P0-4 retry breaker; P1-1 A1 诊断 B3.1; gain headroom is B1 baseline calibration NOT a param change. ALL await approval; refresh pending probe with NEW marks (no replay)",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -123,7 +123,9 @@
     "lx04_zerotermux_pkg": "com.termux v0.118.3.64 / vc118 / sdk23-28 / DEBUGGABLE / sig 33019de[8aac902] (2026-12-25 11:10:51 CST)",
     "termux_plugins_installed": "com.termux.api, com.termux.boot, com.termux.tasker (NO gui / NO window)",
     "termuxgui_binding": "absent (ModuleNotFoundError), python3.14.10",
-    "sys_alert_window_appops_com_termux": "allow"
+    "sys_alert_window_appops_com_termux": "allow",
+    "tts_chain_current": "18918 closed / 18915 ttsd2.py closed; only 讯飞 fallback (2026-12-25, user-supplied, 本链复核探针输出待核)",
+    "asr_channel_current": "even 24-27 / odd 3; asrd.py odd-select -> ASR silent (user-supplied)"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -192,10 +194,24 @@
     "design_index_v31_files": [
       "自主学习进化桌宠_深挖穷举_v31.md"
     ],
-    "design_index_v31_note": "design_index remains non-list str; v31 deliverable recorded separately without overwrite"
+    "design_index_v31_note": "design_index remains non-list str; v31 deliverable recorded separately without overwrite",
+    "design_index_v32_files": [
+      "TTS瓶颈与声道bug_对账修复清单_v32.md"
+    ],
+    "pending_probe_marks_v32": [
+      "YB_TTSBUG_PROBE_END"
+    ],
+    "pending_probe_note_v32": "run success, no marked receipt (catcher-target blind spot); executed, output pending verification; NOT replayed",
+    "overturns_v32": [
+      "channel: even 24-27 / odd 3, asrd odd-select reversed; v4 auto-select was design-only",
+      "18918+18915 closed, processes absent, TTS chain collapsed to 讯飞 one tier (current-state overturn)",
+      "LOCAL_FIRST order reversed + no hard budget (auto>120s vs sherpa 20s)",
+      "two independent 没反应 faults: A1 production-layer vs channel content-layer",
+      "MI9 mic_bridge_run.log = concurrent/other-source live wake stream, does not overwrite本域 KWS-废 conclusion"
+    ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 34,
+  "ledger_offset": 35,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -216,6 +232,7 @@
     "design_v28": "R10 Termux:GUI create_web_view/ImageView host design + 3 files landed; local syntax+fallback OK; no真机执行",
     "probe_v29": "LX04 ZeroTermux read-only probe stamped; 2 major overturns; no device change",
     "design_v30": "custom wake voice interaction 9-dim analysis landed; 2 read-only probe batches executed output-pending; no device change",
-    "design_v31": "autonomous learning evolving pet 18 signals x 14 products x 4 layers landed; paper only, no device change"
+    "design_v31": "autonomous learning evolving pet 18 signals x 14 products x 4 layers landed; paper only, no device change",
+    "reconcile_v32": "user TTS/channel measurements reconciled + 5 overturns + derived ranked fix list; 1 business probe executed output-pending; no device change"
   }
 }
