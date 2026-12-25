@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:50:36Z",
+  "schema_version": "2",
+  "cmd_id": "224f123de0cf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "224f123de0cf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DIFF1\nRUNTIME_METHODS 184 FEED_AGE 45\nSAMPLE ['ali.user.gw.accountprod.float.layer.query', 'alipay.antaifish.h5.status', 'alipay.antdodo.rpc.h5.homePage', 'alipay.antdodo.rpc.h5.propList', 'alipay.antdodo.rpc.h5.queryAnimalStatus', 'alipay.antdodo.rpc.h5.queryBookList', 'alipay.antdodo.rpc.h5.queryFriend', 'alipay.antdodo.rpc.h5.taskList']\nDIFF_ENTRIES 62 KIND [('method_unregistered', 62)] MODULE [('antSports', 33), ('antMember', 29)]\nADDED_SAMPLE ['queryCallAppSchema', 'confirmInvite', 'equals', 'fillTagValue', 'hashCode', 'equals', 'fillTagValue', 'hashCode', 'equals', 'fillTagValue']\nDIFF_KEYS ['old_version', 'new_version', 'diff', 'entries', 'entries_source', 'entries_updated_at', 'method_snapshot_digest', 'method_face_by_module']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:50:32Z",
+    "elapsed_ms": 154,
+    "cmd_sha256": "d5e9474bd8cbaf68",
+    "cmd_len": 735,
+    "cmd_head": "echo SES_DIFF1; timeout 40 python3 -c 'import json,collectio"
+  }
+}
