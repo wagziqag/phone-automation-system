@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H15; echo Z_START2; timeout 18 cmd activity start-activity -W --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 500; echo; sleep 3; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 210; echo; echo Z_LOG; timeout 10 logcat -d -t 60 2>&1 | grep -iE 'AlipayGphone|Start proc|denied' | tail -5 | head -c 400; echo END",
+  "cmd": "echo SES_H15; echo Z_START2; timeout 18 cmd activity start-activity -W --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 500; echo; sleep 3; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 210; echo; echo Z_LOG; timeout 10 logcat -d -t 60 2>&1 | grep -iE 'AlipayGphone|Start proc|denied' | tail -5 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T08:01:50Z",
+  "request_id": "e7f88d38-5f57-40cd-b116-04caa9946ecc"
+}
