@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T08:11:02Z",
+  "schema_version": "2",
+  "cmd_id": "7803aad42d1c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7803aad42d1c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P42O_BEGIN\n[MI9_LOCAL]\nLOCAL_MS 566 200 22570 GEN 553\n[LX]\nLOCAL_SHORT ERR ConnectionRefusedError [Errno 111] Connection refused\nLX_SHORT ERR TimeoutError timed out\nLX_LONG MS 2423 200 143432 GEN 2311\n[END]\nYB_P42O_END\nYB_P42O_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T08:10:54Z",
+    "elapsed_ms": 32022,
+    "cmd_sha256": "d16480ffad6b51e8",
+    "cmd_len": 2165,
+    "cmd_head": "echo YB_P42O_BEGIN; echo IyEvYmluL3NoCkE9ImFkYiAtcyAxOTIuMTY"
+  }
+}
