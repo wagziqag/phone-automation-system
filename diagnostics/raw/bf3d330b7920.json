@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:03:22Z",
+  "schema_version": "2",
+  "cmd_id": "bf3d330b7920",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bf3d330b7920",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_X5\nM 124 T 124 EQ True INTER 124\nSHORT_OF_FQN ['collect', 'generatebookmedal', 'querybookinfo', 'querybooklist', 'social', 'queryenvironmentcertde']\nCS 135 9 ['SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nRS 1856 0 None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:03:17Z",
+    "elapsed_ms": 125,
+    "cmd_sha256": "6db2df7741c1acb7",
+    "cmd_len": 766,
+    "cmd_head": "echo SES_X5; timeout 20 python3 -c 'import json,os,time; S=\""
+  }
+}
