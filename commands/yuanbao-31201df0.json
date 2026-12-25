@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35B_BEGIN; echo PROCS; timeout 12 ps ax | grep -Ei \"ttsd|start-gateways|4.py|asrd|omni_gw\" | grep -v grep | tr -cd \"\\11\\12\\15\\40-\\176\"; echo BOOT; timeout 12 grep -nEi \"ttsd|18915|edge\" /data/data/com.termux/files/home/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo TTS; timeout 20 python3 -c \"import http.client,time;t=time.time();c=http.client.HTTPConnection(\\\"127.0.0.1\\\",18915,timeout=8);c.request(\\\"GET\\\",\\\"/tts?text=zi\\\");r=c.getresponse();b=r.read();print(r.status,len(b),int((time.time()-t)*1000),\\\"ms\\\")\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35B_END; echo YB_P35B_SEND_END",
+  "cmd": "echo YB_P35B_BEGIN; echo PROCS; timeout 12 ps ax | grep -Ei \"ttsd|start-gateways|4.py|asrd|omni_gw\" | grep -v grep | tr -cd \"\\11\\12\\15\\40-\\176\"; echo BOOT; timeout 12 grep -nEi \"ttsd|18915|edge\" /data/data/com.termux/files/home/start-gateways.sh 2>/dev/null | tr -cd \"\\11\\12\\15\\40-\\176\"; echo TTS; timeout 20 python3 -c \"import http.client,time;t=time.time();c=http.client.HTTPConnection(\\\"127.0.0.1\\\",18915,timeout=8);c.request(\\\"GET\\\",\\\"/tts?text=zi\\\");r=c.getresponse();b=r.read();print(r.status,len(b),int((time.time()-t)*1000),\\\"ms\\\")\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35B_END; echo YB_P35B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:11:59Z",
+  "request_id": "31201df0-9541-42a4-be8b-1aa3131f5095"
+}
