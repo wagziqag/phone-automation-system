@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [TB4_BEGIN]; echo [TB4_BEGIN]; timeout 40 python3 -c '\nimport urllib.request,json\nL=\"http://192.168.43.103:19998\"\ndef g(u,t=4):\n    try:\n        with urllib.request.urlopen(u,timeout=t) as r:return r.status,r.read().decode(\"utf-8\",\"ignore\")[:220]\n    except Exception as e:return -1,type(e).__name__+\":\"+str(e)[:60]\no={}\nfor q in (\"\",\"/?code=8207152\",\"/?match=8207152\",\"/?k=8207152\",\"/state.js\",\"/health\"):\n    c,b=g(L+q);o[q or \"/\"]={\"c\":c,\"b\":b.strip()}\nprint(json.dumps(o,ensure_ascii=False)[:1800])\n' </dev/null; echo [TB4_END]; echo END; echo [TB4_END]; echo END"
+}
