@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_NEW1; timeout 45 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=json.load(open(S+\"/generated_proposals.json\")).get(\"proposals\") or []; K=set([\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"queryCallAppSchema\",\"syncHealthStatus\"]); q=[x for x in p if str(x.get(\"action_id\")).split(\"#\")[-1] in K]; print(\"MATCH\",len(q)); [print(\"N\",str(x.get(\"action_id\"))[:76],\"sig\",str((x.get(\"params\") or {}).get(\"sig_src\")),\"human\",x.get(\"needs_human\"),\"gate\",json.dumps(x.get(\"gate\",{}),ensure_ascii=True)[:170],\"ver\",str(x.get(\"version_key\"))[:30]) for x in q]; e=json.load(open(S+\"/evolve_status.json\")); print(\"CHAIN\",json.dumps(e.get(\"chain\"),ensure_ascii=True)[:420]); print(\"EVAL\",json.dumps(e.get(\"eval\"),ensure_ascii=True)[:420]); w=S+\"/canary_whitelist.txt\"; print(\"CWL\",os.path.getsize(w) if os.path.exists(w) else \"MISS\",sum(1 for _ in open(w,errors=\"ignore\")) if os.path.exists(w) else 0)' 2>&1 | head -c 2200; echo END",
+  "cmd": "echo SES_NEW1; timeout 45 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=json.load(open(S+\"/generated_proposals.json\")).get(\"proposals\") or []; K=set([\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"queryCallAppSchema\",\"syncHealthStatus\"]); q=[x for x in p if str(x.get(\"action_id\")).split(\"#\")[-1] in K]; print(\"MATCH\",len(q)); [print(\"N\",str(x.get(\"action_id\"))[:76],\"sig\",str((x.get(\"params\") or {}).get(\"sig_src\")),\"human\",x.get(\"needs_human\"),\"gate\",json.dumps(x.get(\"gate\",{}),ensure_ascii=True)[:170],\"ver\",str(x.get(\"version_key\"))[:30]) for x in q]; e=json.load(open(S+\"/evolve_status.json\")); print(\"CHAIN\",json.dumps(e.get(\"chain\"),ensure_ascii=True)[:420]); print(\"EVAL\",json.dumps(e.get(\"eval\"),ensure_ascii=True)[:420]); w=S+\"/canary_whitelist.txt\"; print(\"CWL\",os.path.getsize(w) if os.path.exists(w) else \"MISS\",sum(1 for _ in open(w,errors=\"ignore\")) if os.path.exists(w) else 0)' 2>&1 | head -c 2200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:52:24Z",
+  "request_id": "2d426054-e1b5-4013-a84d-bab6c7b559c6"
+}
