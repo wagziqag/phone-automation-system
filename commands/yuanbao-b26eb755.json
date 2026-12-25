@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H11; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/h11_final.py','wb').write(zlib.decompress(base64.b64decode('eNptkNFLwzAQxt/7V5zxYQ3WBtyLCBNk62QgChuCbyVLr2tYmxxJ6rb/3rQTJsw8HORL7u77frc3ovdObLURaL6BTqGxZprojqwL4Js+6DaDoDvMwPqEYAZMVDLIc1G2ywO6rj+KWrfoRWM7FBv0ssP7l1exlWrfk3CkSqf9vlQNqn1OJ5b4OMkSmpQyQKNspc1uxvpQP7IoOGednzG9M9Yh47lDWaU8sW0V2yY+uPSY7zCkbPzJOJ8k5LSJQrFeL1fF26L8mM8/1+vifV5s4kSfK9vH9ziB80R6j0O8PyI8z2CaAesNHglVwAq8cpoGCJIwGh5ZxA46PQymCe6A5Vu5L6OHWmNblSxKg7fByIAsH0rK4xnj+hiDWqlwWJj9FwOsg4tyvjPGJzw56ND88hr3ho5iKnZgV/Q4SA/1E9T5wemAqY/YLpv/dhO/grZcfRULxpMfsz2q4g==')))\" && echo PUT_OK; timeout 30 python3 $B/h11_final.py 2>&1 | head -c 240; echo Z_FINAL; timeout 30 python3 $B/rpc_risk_check.py 2>&1 | grep -E 'NORMALIZATION_ERR|ENV_|GLOBAL_COOLDOWN|METHOD_COOLDOWN|POST_FIX|VERDICT|COOLDOWN_ENTRIES|NOW_RATE' | head -c 900; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 220; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 340; echo END",
+  "cmd": "echo SES_H11; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/h11_final.py','wb').write(zlib.decompress(base64.b64decode('eNptkNFLwzAQxt/7V5zxYQ3WBtyLCBNk62QgChuCbyVLr2tYmxxJ6rb/3rQTJsw8HORL7u77frc3ovdObLURaL6BTqGxZprojqwL4Js+6DaDoDvMwPqEYAZMVDLIc1G2ywO6rj+KWrfoRWM7FBv0ssP7l1exlWrfk3CkSqf9vlQNqn1OJ5b4OMkSmpQyQKNspc1uxvpQP7IoOGednzG9M9Yh47lDWaU8sW0V2yY+uPSY7zCkbPzJOJ8k5LSJQrFeL1fF26L8mM8/1+vifV5s4kSfK9vH9ziB80R6j0O8PyI8z2CaAesNHglVwAq8cpoGCJIwGh5ZxA46PQymCe6A5Vu5L6OHWmNblSxKg7fByIAsH0rK4xnj+hiDWqlwWJj9FwOsg4tyvjPGJzw56ND88hr3ho5iKnZgV/Q4SA/1E9T5wemAqY/YLpv/dhO/grZcfRULxpMfsz2q4g==')))\" && echo PUT_OK; timeout 30 python3 $B/h11_final.py 2>&1 | head -c 240; echo Z_FINAL; timeout 30 python3 $B/rpc_risk_check.py 2>&1 | grep -E 'NORMALIZATION_ERR|ENV_|GLOBAL_COOLDOWN|METHOD_COOLDOWN|POST_FIX|VERDICT|COOLDOWN_ENTRIES|NOW_RATE' | head -c 900; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 220; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 340; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:46:47Z",
+  "request_id": "b26eb755-8baa-4e04-928b-d35e3b6ffbd7"
+}
