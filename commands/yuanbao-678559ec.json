@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F17; timeout 25 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; L=[json.loads(x) for x in open(S+\"/rpc_risk_shadow.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"N\",len(L)); [print(json.dumps(x,ensure_ascii=True)[:200]) for x in L[:6]]; p=json.load(open(S+\"/proposals.active.json\",encoding=\"utf8\",errors=\"ignore\")); it=p.get(\"items\") if isinstance(p,dict) else p; print(\"ITEMS_N\",len(it or [])); [print(\"RAW\",json.dumps(x,ensure_ascii=True)[:220]) for x in (it or [])[:3]]' 2>&1 | head -c 1800; echo Z_SHORT; timeout 12 sed -n '4036,4050p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo END",
+  "cmd": "echo SES_F17; timeout 25 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; L=[json.loads(x) for x in open(S+\"/rpc_risk_shadow.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()]; print(\"N\",len(L)); [print(json.dumps(x,ensure_ascii=True)[:200]) for x in L[:6]]; p=json.load(open(S+\"/proposals.active.json\",encoding=\"utf8\",errors=\"ignore\")); it=p.get(\"items\") if isinstance(p,dict) else p; print(\"ITEMS_N\",len(it or [])); [print(\"RAW\",json.dumps(x,ensure_ascii=True)[:220]) for x in (it or [])[:3]]' 2>&1 | head -c 1800; echo Z_SHORT; timeout 12 sed -n '4036,4050p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:36:07Z",
+  "request_id": "678559ec-4edc-4ae3-bcbe-30f548f0399c"
+}
