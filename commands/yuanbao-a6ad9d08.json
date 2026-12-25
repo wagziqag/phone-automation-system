@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35K_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; echo XTTS; timeout 30 $X \"echo aW1wb3J0IHNvY2tldCxodHRwLmNsaWVudCx0aW1lCnM9c29ja2V0LnNvY2tldCgpO3Muc2V0dGltZW91dCgyKTtwcmludCgiWENPTk5FQ1QiLHMuY29ubmVjdF9leCgoIjE5Mi4xNjguNDMuMTY2IiwxODkxNSkpKTtzLmNsb3NlKCkKdHJ5OgogdD10aW1lLnRpbWUoKTtjPWh0dHAuY2xpZW50LkhUVFBDb25uZWN0aW9uKCIxOTIuMTY4LjQzLjE2NiIsMTg5MTUsdGltZW91dD02KTtjLnJlcXVlc3QoIkdFVCIsIi90dHM/dGV4dD16aSIpO3I9Yy5nZXRyZXNwb25zZSgpO2I9ci5yZWFkKCk7cHJpbnQoIlhHRVQiLHIuc3RhdHVzLGxlbihiKSxpbnQoKHRpbWUudGltZSgpLXQpKjEwMDApLCJtcyIpCmV4Y2VwdCBFeGNlcHRpb24gYXMgZTpwcmludCgiWEdFVCIsIkVSUiIsdHlwZShlKS5fX25hbWVfXyxzdHIoZSlbOjYwXSkK | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo BIND; timeout 15 grep -nEi \"HTTPServer|bind|127.0.0.1|0.0.0.0|serve_forever|PORT|18915\" $T/ttsd2.py | head -12 | tr -cd '\\11\\12\\15\\40-\\176'; echo WAKETAIL; timeout 12 $X \"tail -3 /sdcard/LX04/wake.log\" | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P35K_END; echo YB_P35K_SEND_END",
+  "cmd": "echo YB_P35K_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; echo XTTS; timeout 30 $X \"echo aW1wb3J0IHNvY2tldCxodHRwLmNsaWVudCx0aW1lCnM9c29ja2V0LnNvY2tldCgpO3Muc2V0dGltZW91dCgyKTtwcmludCgiWENPTk5FQ1QiLHMuY29ubmVjdF9leCgoIjE5Mi4xNjguNDMuMTY2IiwxODkxNSkpKTtzLmNsb3NlKCkKdHJ5OgogdD10aW1lLnRpbWUoKTtjPWh0dHAuY2xpZW50LkhUVFBDb25uZWN0aW9uKCIxOTIuMTY4LjQzLjE2NiIsMTg5MTUsdGltZW91dD02KTtjLnJlcXVlc3QoIkdFVCIsIi90dHM/dGV4dD16aSIpO3I9Yy5nZXRyZXNwb25zZSgpO2I9ci5yZWFkKCk7cHJpbnQoIlhHRVQiLHIuc3RhdHVzLGxlbihiKSxpbnQoKHRpbWUudGltZSgpLXQpKjEwMDApLCJtcyIpCmV4Y2VwdCBFeGNlcHRpb24gYXMgZTpwcmludCgiWEdFVCIsIkVSUiIsdHlwZShlKS5fX25hbWVfXyxzdHIoZSlbOjYwXSkK | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo BIND; timeout 15 grep -nEi \"HTTPServer|bind|127.0.0.1|0.0.0.0|serve_forever|PORT|18915\" $T/ttsd2.py | head -12 | tr -cd '\\11\\12\\15\\40-\\176'; echo WAKETAIL; timeout 12 $X \"tail -3 /sdcard/LX04/wake.log\" | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P35K_END; echo YB_P35K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:30:33Z",
+  "request_id": "a6ad9d08-1572-4d9c-9782-7f5369197bdc"
+}
