@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:55:45Z",
+  "schema_version": "2",
+  "cmd_id": "2ec62ea13ef9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2ec62ea13ef9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W4\nDRY_FN\n1091:def execute_dryrun(share, body):\n1092-    method = (body or {}).get(\"rpc_method\") or (body or {}).get(\"method\") or \"\"\n1093-    params = (body or {}).get(\"params\", {}) or {}\n1094-    wl = dryrun_whitelist(share)\n1095-    if method.lower() not in wl:\n1096-        _append_dryrun_history(share, {\"ts\": int(time.time() * 1000), \"method\": method, \"ok\": False, \"error\": \"not in whitelist\"})\n1097-        _a3_note(share, method, phase=\"whitelist\")\n1098-        return {\"ok\": False, \"error\": \"method not in whitelist\", \"whitelist\": wl}\n1099-    _fqn, _ferr = _resolve_rpc_fqn(share, method)\n1100-    if not _fqn:\n1101-        _append_dryrun_history(share, {\"ts\": int(time.time() * 1000), \"method\": method,\n1102-                                      \"ok\": False, \"error\": _ferr})\n1103-        _a3_note(share, method, err=_ferr, phase=\"resolve\")\n1104-        return {\"ok\": False, \"error\": _ferr, \"method\": method}\n1105-    try:\n1106-        # P126: 优先直连端侧调试桥 8080/debugHandler 真实执行 RPC\n1107-        try:\nZ_ACTION\n9:action=tree）取模块内存实时树，原子落盘覆盖磁盘快照；enabled 统一取\n66:            json.dump({\"id\": rid, \"action\": \"tree\", \"ts\": int(time.time())}, f)\nZ_CS\nCS_KEYS ['last_tick', 'next_at', 'interval_s', 'done', 'done_n', 'passed_n', 'hit_n', 'last_results', 'queue_left']\nLAST [{\"id\": \"AP-cand-antDodo-generateBookMedal\", \"fqn\": \"alipay.antdodo.rpc.h5.generateBookMedal\", \"level\": \"CANARY_PASS\", \"endpoint\": \"/api/dryrun/execute\", \"note\": \"\"}, {\"id\": \"AP-cand-antDodo-queryBookInfo\", \"fqn\": \"alipay.antdodo.rpc.h5.queryBookInfo\", \"level\": \"CANARY_PASS\", \"endpoint\": \"/api/dryrun/execute\", \"note\": \"\"}, {\"id\": \"AP-cand-antDodo-queryBookList\", \"fqn\": \"alipay.antdodo.rpc.h5.queryBookList\", \"level\": \"CANARY_PASS\", \"endpoint\": \"/api/dryrun/execute\", \"note\": \"\"}]\nHIST_N 140 LAST3 [{\"ts\": 1798167881869, \"method\": \"\", \"ok\": false, \"error\": \"not in whitelist\"}, {\"ts\": 1798167933517, \"method\": \"\", \"ok\": false, \"error\": \"not in whitelist\"}, {\"ts\": 1798170538658, \"method\": \"\", \"ok\": false, \"error\": \"not in whitelist\"}]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:55:41Z",
+    "elapsed_ms": 174,
+    "cmd_sha256": "e38630f45b17c8b6",
+    "cmd_len": 845,
+    "cmd_head": "echo SES_W4; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
