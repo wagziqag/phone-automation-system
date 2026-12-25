@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUILD3_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; setsid ./gradlew assembleDebug > /sdcard/LX04/sesame_build3.log 2>&1 < /dev/null & echo BUILD3_SPAWNED pid=$!; echo END",
+  "cmd": "echo SES_BUILD3_BEGIN; cd /data/data/com.termux/files/home/Sesame-AG; setsid ./gradlew assembleDebug > /sdcard/LX04/sesame_build3.log 2>&1 < /dev/null & echo BUILD3_SPAWNED pid=$!; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:46:17Z",
+  "request_id": "e5b18c76-7201-46f5-80d4-3557cfc82141"
+}
