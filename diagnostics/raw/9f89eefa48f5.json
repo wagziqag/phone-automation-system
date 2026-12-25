@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:43:36Z",
+  "schema_version": "2",
+  "cmd_id": "9f89eefa48f5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9f89eefa48f5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P36A_BEGIN\nBIN\n-rwxr-xr-x 1 u0_a44 u0_a44  629 2026-11-30 14:29 /data/data/com.termux/files/usr/bin/termux-tts-engines\n-rwxr-xr-x 1 u0_a44 u0_a44 2062 2026-11-30 14:29 /data/data/com.termux/files/usr/bin/termux-tts-speak\nENGINES\n[\n  {\n    \"name\": \"com.iflytek.vflynote\",\n    \"label\": \"\",\n    \"default\": true\n  }\n]SAYD_TTS\n3:\"\"\"LX04  sayd v2.32026-12-22\n5:  GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n11:  2. /sdcard/LX04/say.stop  LiveKit/Pipecat  cancel \n37:LOG = '/sdcard/LX04/sayd.log'\n39:STOP = '/sdcard/LX04/say.stop'\n40:PORT = int(os.environ.get('SAYD_PORT', '18912'))\n41:HOST = os.environ.get('SAYD_HOST', '0.0.0.0')\n60:def page_say(text):\n91:TTS_ENGINE = os.environ.get('SAYD_ENGINE', 'auto')\n92:API_CMD = '/data/data/com.termux/files/usr/bin/termux-tts-speak'\n93:API_ENGINE = os.environ.get('SAYD_API_ENGINE', 'com.iflytek.vflynote')\n97:def engine():\n143:    audio = engine().generate(text, sid=0, speed=speed)\n153:    w.setframerate(int(audio.sample_rate))\n191:    p = subprocess.Popen([API_CMD, '-e', API_ENGINE, '-l', 'zho', '-n', 'CN',\n248:def say_text(text, engine_mode='auto', split=False):\n249:    page_say(text)\n260:        for i, c in enumerate(clauses):\n264:            mode = engine_mode\n288:           'interrupted': interrupted, 'engine': engine_mode}\n311:        if u.path == '/say':\n315:            eng = (q.get('engine') or [TTS_ENGINE])[0]\n318:                rec = say_text(text, eng, split)\n319:                log('say %d clauses=%d first=%sms total=%sms%s' %\n326:                log('say fail %r' % e)\n340:            return self._send('sayd v2.3 /say?text= /stop /stat')\n345:    log('sayd v2.3 up port=%d engine=%s' % (PORT, TTS_ENGINE))\n347:        threading.Thread(target=engine, daemon=True).start()\nLOCALE\nzh-CN\nen-US\n\npackage:com.iflytek.vflynote\nSTAT\n\n{\"ts\":1798177231,\"rms\":7,\"peak\":32,\"quiet\":96,\"thr\":200,\"floor\":60,\"ring\":\"7,7,5,5,5,5,4,4\",\"state\":\"gated\",\"paused\":false}YB_P36A_END\nYB_P36A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:43:30Z",
+    "elapsed_ms": 7679,
+    "cmd_sha256": "ccbbe6ecd71c72c5",
+    "cmd_len": 879,
+    "cmd_head": "echo YB_P36A_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; U="
+  }
+}
