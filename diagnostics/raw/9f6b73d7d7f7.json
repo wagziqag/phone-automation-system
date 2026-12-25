@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:13:51Z",
+  "schema_version": "2",
+  "cmd_id": "9f6b73d7d7f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9f6b73d7d7f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_VERIFY9_BEGIN\nCS hit 117 pass 4 done 5 lvl ['CANARY_PASS']\nGATE {\"promotable\": 18, \"hold\": 432, \"blocked\": 0, \"reject\": 1, \"covered\": 43, \"effective\": 65}\nTREE seen_sum 2991 age 95\nRS iter 1822 acc 0 last (budget) deferred\nEV 200 nonzero_gain 0 age 605\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:13:47Z",
+    "elapsed_ms": 222,
+    "cmd_sha256": "9a9bdcac7ae0f2f2",
+    "cmd_len": 1215,
+    "cmd_head": "echo SES_VERIFY9_BEGIN; timeout 20 python3 -c 'import json,o"
+  }
+}
