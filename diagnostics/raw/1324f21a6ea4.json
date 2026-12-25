@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:46:32Z",
+  "schema_version": "2",
+  "cmd_id": "1324f21a6ea4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1324f21a6ea4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V3\nE {\"ts\": 1798165577, \"at\": \"2026-12-25 10:26:17\", \"probe\": {\"ok\": true, \"installed\": \"12.12.30.8000\", \"anchor\": \"12.12.30.8000\", \"version_source\": \"apk_badging\", \"local_apk_lib\": [], \"env\": {\"sdk\": \"30\", \"android\": \"11\", \"model\": \"MI 9 Transparent Edition\"}, \"drift\": null, \"sources\": {\"primary\": \"apk_badging\", \"secondary\": \"apk_profile_anchor\", \"third\": \"local_apk_lib(0)\"}, \"market_probe\": {\"supported\": true, \"market_version\": \"12.12.56.8000\", \"market_version_code\": null, \"source\": \"render.alipay.com \\u5386\\u53f2\\u7248\\u672c\\u9875(\\u7ecf\\u641c\\u7d22\\u6458\\u8981\\u6838\\u5b9e, \\u53d1\\u5e03 2026-11-\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:46:29Z",
+    "elapsed_ms": 142,
+    "cmd_sha256": "2f263a84e4f3733c",
+    "cmd_len": 265,
+    "cmd_head": "echo SES_V3; timeout 18 python3 -c 'import json,os; S=\"/stor"
+  }
+}
