@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:27:14Z",
+  "schema_version": "2",
+  "cmd_id": "3380f5bc1cde",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3380f5bc1cde",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G15\n[v59] 面板数据层已装载\nFMAP 464 CT 137 EX 157 PA 674\nPA_PARAM_NAMES 370 PA_PARAM_SAMPLE 13\nVIEW 626\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 3\nCANARY_FORCE_END\nZ_CHECK\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.633\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 74 OTHER_ERR 21 FEED_AGE 1289\nTOP_ERR {\"not in whitelist\": 19, \"<urlopen error [Errno 111] Con\": 3} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 19 RISK_ERR 3\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_PROBE\nC1_PROBE True None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:27:11Z",
+    "elapsed_ms": 10528,
+    "cmd_sha256": "72e899a7fdaa6d9f",
+    "cmd_len": 1511,
+    "cmd_head": "echo SES_G15; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
