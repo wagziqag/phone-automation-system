@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H24; echo Z_SU; timeout 10 su -c 'id' 2>&1 | head -c 130; echo; echo Z_PS; timeout 12 su -c 'ps -A -o PID,ARGS | grep -i alipaygphone | grep -v grep' 2>&1 | head -c 330; echo; echo Z_LISTEN; timeout 12 su -c 'ss -ltn 2>/dev/null || cat /proc/net/tcp' 2>&1 | grep -iE '1F90|2537|State|LISTEN' | head -10 | head -c 420; echo Z_MODCFG; timeout 15 su -c 'ls -l /data/adb/lspd/config/ 2>/dev/null' 2>&1 | head -c 330; echo Z_APK; timeout 12 python3 -c 'import os; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk\"; print(\"APK_SIZE\",os.path.getsize(p),\"AGE\",int(__import__(\"time\").time()-os.path.getmtime(p)))' 2>&1 | head -c 160; echo Z_INST; timeout 20 su -c 'cmd package install -r --user 0 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk' 2>&1 | head -c 300; echo; echo Z_AFTER; curl -s -m 5 -o /dev/null -w 'BRIDGE_8080 %{http_code}' http://127.0.0.1:8080/; echo; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo END",
+  "cmd": "echo SES_H24; echo Z_SU; timeout 10 su -c 'id' 2>&1 | head -c 130; echo; echo Z_PS; timeout 12 su -c 'ps -A -o PID,ARGS | grep -i alipaygphone | grep -v grep' 2>&1 | head -c 330; echo; echo Z_LISTEN; timeout 12 su -c 'ss -ltn 2>/dev/null || cat /proc/net/tcp' 2>&1 | grep -iE '1F90|2537|State|LISTEN' | head -10 | head -c 420; echo Z_MODCFG; timeout 15 su -c 'ls -l /data/adb/lspd/config/ 2>/dev/null' 2>&1 | head -c 330; echo Z_APK; timeout 12 python3 -c 'import os; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk\"; print(\"APK_SIZE\",os.path.getsize(p),\"AGE\",int(__import__(\"time\").time()-os.path.getmtime(p)))' 2>&1 | head -c 160; echo Z_INST; timeout 20 su -c 'cmd package install -r --user 0 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk' 2>&1 | head -c 300; echo; echo Z_AFTER; curl -s -m 5 -o /dev/null -w 'BRIDGE_8080 %{http_code}' http://127.0.0.1:8080/; echo; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:47:54Z",
+  "request_id": "38793784-4bc8-4298-841a-8a4e3d599b3d"
+}
