@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:51:37Z",
+  "schema_version": "2",
+  "cmd_id": "06e222153fa5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "06e222153fa5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H12\nZ_PKG\npackage:com.eg.android.AlipayGphone\n\nZ_DISABLED\nError: Unknown option: --disabled\n\nZ_COMP\npriority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false\ncom.eg.android.AlipayGphone/.AlipayLogin\n\nZ_8080\n000\nZ_WDLOG\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\ncapsule_boot_ok \nevolve_tick_boot_ok\ntelemetry_backfill_boot_ok 793 telemetry+rpc_stats+rpc_observations\n[info] 探索树节点数: 350\n[info] WebUI 启动: http://0.0.0.0:9527/  (share=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore)\n\nZ_SHIZUKU\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trus\nZ_PID\nALIPAY_PROCS 3 [('18215', '/data/data/com.termux/files/usr/bin/sh -c echo SES_H12; echo Z_PKG; timeout 12 cmd package'), ('18257', 'timeout 12 python3 -c import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\\\x00\"'), ('18260', 'python3 -c import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").deco')]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:51:33Z",
+    "elapsed_ms": 331,
+    "cmd_sha256": "15f2f14fa2b65257",
+    "cmd_len": 1026,
+    "cmd_head": "echo SES_H12; echo Z_PKG; timeout 12 cmd package list packag"
+  }
+}
