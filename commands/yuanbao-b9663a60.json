@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V4; D=/data/data/com.termux/files/home/Sesame-AG; echo GREP; timeout 18 grep -rni 'queryCallAppSchema\\|callAppSchema\\|callApp\\.' $D/serve-debug $D/app/src/main --include=*.py --include=*.java --include=*.kt 2>/dev/null | head -14; echo Z_CFG; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; [print(\"F\",f,os.path.getsize(S+\"/state/\"+f) if os.path.exists(S+\"/state/\"+f) else -1) for f in [\"alipay_version.json\",\"evolve_status.json\"]]; e=json.load(open(S+\"/state/evolve_status.json\")); pr=e.get(\"probe\") or {}; print(\"INSTALLED\",pr.get(\"installed\"),\"ANCHOR\",pr.get(\"anchor\"),\"DRIFT\",pr.get(\"drift\"),\"MARKET\",json.dumps(pr.get(\"market_probe\") or {},ensure_ascii=True)[:300])' 2>&1 | head -c 1500; echo END",
+  "cmd": "echo SES_V4; D=/data/data/com.termux/files/home/Sesame-AG; echo GREP; timeout 18 grep -rni 'queryCallAppSchema\\|callAppSchema\\|callApp\\.' $D/serve-debug $D/app/src/main --include=*.py --include=*.java --include=*.kt 2>/dev/null | head -14; echo Z_CFG; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; [print(\"F\",f,os.path.getsize(S+\"/state/\"+f) if os.path.exists(S+\"/state/\"+f) else -1) for f in [\"alipay_version.json\",\"evolve_status.json\"]]; e=json.load(open(S+\"/state/evolve_status.json\")); pr=e.get(\"probe\") or {}; print(\"INSTALLED\",pr.get(\"installed\"),\"ANCHOR\",pr.get(\"anchor\"),\"DRIFT\",pr.get(\"drift\"),\"MARKET\",json.dumps(pr.get(\"market_probe\") or {},ensure_ascii=True)[:300])' 2>&1 | head -c 1500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:06:39Z",
+  "request_id": "b9663a60-8a20-4651-9460-2e97aeee7c24"
+}
