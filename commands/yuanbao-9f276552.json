@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35A_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; timeout 15 $A \"ps -A -o PID,PPID,ARGS | grep -Ei \\\"capsule|ctl|voice|guard|lxwatch|wake|sayd|haru\\\" | grep -v grep\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo HB; timeout 12 $A \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LOG; timeout 12 $A \"grep -nE \\\"sdcard|log|watch.log|open\\\\(\\\" /data/data/com.termux/files/home/lxwatch2.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35A_END; echo YB_P35A_SEND_END",
+  "cmd": "echo YB_P35A_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; timeout 15 $A \"ps -A -o PID,PPID,ARGS | grep -Ei \\\"capsule|ctl|voice|guard|lxwatch|wake|sayd|haru\\\" | grep -v grep\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo HB; timeout 12 $A \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LOG; timeout 12 $A \"grep -nE \\\"sdcard|log|watch.log|open\\\\(\\\" /data/data/com.termux/files/home/lxwatch2.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35A_END; echo YB_P35A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:10:12Z",
+  "request_id": "9f276552-8e75-4f86-9eaf-d0058790225a"
+}
