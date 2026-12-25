@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:23:12Z",
+  "schema_version": "2",
+  "cmd_id": "9faff539bf1e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9faff539bf1e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G12Z\nPUT_OK\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nSRC_FQN 313 SRC_PARAM 9\nADD_FMAP 38 ADD_CT 9 ADD_EXTRA 5 ADD_PA 90\nC3_SKIPPED_FMAP 8 C3_SKIPPED_EXTRA 12\nSAMPLE_FMAP {\"queryenvironmentcertdetaillist\": [\"alipay.antforest.forest.h5.queryEnvironmentCertDetailList\", \"com.alipay.antforest.forest.h5.queryEnvironmentCertDetailList\"], \"queryalldonationprojectnew\": [\"com.alipay.mcaplatformunit.common.mobile.newservice.GreenFinanceDonationService.queryAllDonationProjectNew\"], \"consultprovetasklist\": [\"com.alipay.mcaplatformunit.co\nSAMPLE_CT {\"query\": {\"params\": [{}], \"dynamic\": [], \"src\": \"DebugRpcCall.java\"}, \"queryareatrees\": {\"params\": [{}], \"dynamic\": [], \"src\": \"ReserveRpcCall.java\"}, \"queryenergyraincangrantlist\": {\"params\": [{}], \"dynamic\": [], \"src\": \"AntForestRpcCall.java\"}}\nMODE DRY_NO_WRITE\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:23:09Z",
+    "elapsed_ms": 452,
+    "cmd_sha256": "1f2b07e5cc41a1a3",
+    "cmd_len": 3733,
+    "cmd_head": "echo SES_G12Z; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
