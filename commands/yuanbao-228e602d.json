@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V3; timeout 18 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; e=json.load(open(S+\"/evolve_status.json\")); print(\"E\",json.dumps(e,ensure_ascii=True)[:600])' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_V3; timeout 18 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; e=json.load(open(S+\"/evolve_status.json\")); print(\"E\",json.dumps(e,ensure_ascii=True)[:600])' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:46:04Z",
+  "request_id": "228e602d-a5cd-49e0-9a15-4344e2f15cd1"
+}
