@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:29:28Z",
+  "schema_version": "2",
+  "cmd_id": "50717f107b22",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "50717f107b22",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G17\ndef execute_dryrun(share, body):\n    method = (body or {}).get(\"rpc_method\") or (body or {}).get(\"method\") or \"\"\n    params = (body or {}).get(\"params\", {}) or {}\n    wl = dryrun_whitelist(share)\n    if method.lower() not in wl:\n        _append_dryrun_history(share, {\"ts\": int(time.time() * 1000), \"method\": method, \"ok\": False, \"error\": \"not in whitelist\"})\n        _a3_note(share, method, phase=\"whitelist\")\n        return {\"ok\": False, \"error\": \"method not in whitelist\", \"whitelist\": wl}\n    _fqn, _ferr = _resolve_rpc_fqn(share, method)\n    if not _fqn:\n        _append_dryrun_history(share, {\"ts\": int(time.time() * 1000), \"method\": method,\n                                      \"ok\": False, \"error\": _ferr})\n        _a3_note(share, method, err=_ferr, phase=\"resolve\")\n        return {\"ok\": False, \"error\": _ferr, \"method\": method}\n    try:\n        # P126: 优先直连端侧调试桥 8080/debugHandler 真实执行 RPC\n        try:\n            import urllib.request as _ureq\n            _bpay = json.dumps({'methodName': _fqn, 'requestData': (params or {})}, ensure_ascii=False).encode('utf-8')\n            _breq = _ureq.Request('http://127.0.0.1:8080/debugHandler', data=_bpay, headers={'Content-Type': 'application/json', 'authorization': 'Bearer ET3vB^#td87sQqKaY*eMUJXP'})\nZ_SHORT\ndef _rpc_short_name(m):\n    \"\"\"完整 RPC 方法名取末段短名：alipay.antforest.forest.h5.queryHomePage -> queryHomePage\"\"\"\n    if not m:\n        return m\n    return m.rsplit(\".\", 1)[-1] if \".\" in m else m\n\ndef _marvis_rpc_overview(share):\n    \"\"\"RPC 调试总览：动作清单规模 + 中文覆盖 + 统计新鲜度 + DryRun 就绪。\"\"\"\n    acts = load_json(os.path.join(share, \"config\", \"rpc_actions.json\"), []) or []\n    if not isinstance(acts, list):\n        acts = []\nZ_DRYWL\ndef dryrun_whitelist(share):\n    \"\"\"V45 动态安全试跑白名单：\n    - 基线：6 个硬编码只读查询（兜底，即使候选文件缺失也可用）\n    - 动态扩展：从 state/evolve_candidates.json 读取 dryrunable=True 候选的 api_exact，\n      这些已由 P3 策略层判定为\"安全无参查询/白名单兜底\"，此处仅做执行端闸门放行。\n    统一返回小写集合，供 execute_dryrun 大小写不敏感匹配。\n    \"\"\"\n    base = {s.lower() for s in (\n        \"alipay.antforest.forest.h5.queryHomePage\",\n        \"alipay.antforest.forest.h5.queryFriendEnergy\",\n        \"alipay.antfarm.farm.h5.queryFarm\",\n        \"alipay.antocean.ocean.h5.queryOcean\",\n        \"alipay.antmember.member.h5.queryPoint\",\n        \"alipay.antorchard.orchard.h5.queryTree\",\n    )}\n    cand = load_json(_v29_state_file(share, \"evolve_candidates.json\"), {}) or {}\n    for c in (cand.get(\"candidates\") or []):\n        if c.get(\"dryrunable\"):\n            # 完整 RPC 路径（api_exact）\n            for api in (c.get(\"api_exact\") or []):\n                if isinstance(api, str):\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:29:23Z",
+    "elapsed_ms": 119,
+    "cmd_sha256": "5b3aa2f358b13ace",
+    "cmd_len": 365,
+    "cmd_head": "echo SES_G17; timeout 15 sed -n '1091,1110p' /data/data/com."
+  }
+}
