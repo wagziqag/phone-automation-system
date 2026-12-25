@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "d6b71f6dfbf5",
+  "id": "00d62c8d4a7f",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P35I_BEGIN\nBAK\nBAK_OK\nPATCH\nWD_PATCH_OK\n413:        _ports = [18915]  # v35 edge-tts main; system TTS fallback; sherpa 18918 unused\n414:        for _port in _ports:\nRESTART\nKILL 18520\nNEWPROC\n 5320 18264 python3 /data/data/com.termux/files/home/wake_daemon.py\nRETRY\n11015\n2026-12-25 13:26:46 [tts-retry +1107s] p18918 1 ConnectionRefusedError(111, 'Connection refused')\n2026-12-25 13:27:22 [boot +0s] daemon up pid=5320 asr=True say=True agent=True stream=0\nYB_P35I_END\nYB_P35I_SEND_END\n",
-  "output_b64": "WUJfUDM1SV9CRUdJTgpCQUsKQkFLX09LClBBVENICldEX1BBVENIX09LCjQxMzogICAgICAgIF9wb3J0cyA9IFsxODkxNV0gICMgdjM1IGVkZ2UtdHRzIG1haW47IHN5c3RlbSBUVFMgZmFsbGJhY2s7IHNoZXJwYSAxODkxOCB1bnVzZWQKNDE0OiAgICAgICAgZm9yIF9wb3J0IGluIF9wb3J0czoKUkVTVEFSVApLSUxMIDE4NTIwCk5FV1BST0MKIDUzMjAgMTgyNjQgcHl0aG9uMyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS93YWtlX2RhZW1vbi5weQpSRVRSWQoxMTAxNQoyMDI2LTEyLTI1IDEzOjI2OjQ2IFt0dHMtcmV0cnkgKzExMDdzXSBwMTg5MTggMSBDb25uZWN0aW9uUmVmdXNlZEVycm9yKDExMSwgJ0Nvbm5lY3Rpb24gcmVmdXNlZCcpCjIwMjYtMTItMjUgMTM6Mjc6MjIgW2Jvb3QgKzBzXSBkYWVtb24gdXAgcGlkPTUzMjAgYXNyPVRydWUgc2F5PVRydWUgYWdlbnQ9VHJ1ZSBzdHJlYW09MApZQl9QMzVJX0VORApZQl9QMzVJX1NFTkRfRU5ECg==",
+  "output": "SES_F13\nEVENT_N 25 METHODS {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1, \"queryCoinBubbleModule\": 1}\nHOURS {\"00\": 1, \"01\": 1, \"04\": 1, \"08\": 1, \"09\": 6, \"11\": 2, \"12\": 1, \"14\": 1, \"15\": 2, \"16\": 3, \"19\": 2, \"20\": 2, \"22\": 1, \"23\": 1} SPAN 12-15 16:21:21 -> 12-25 11:29:06\nHOURLY_RATE [[0, 0.76, 41], [1, 0.83, 30], [2, 0.18, 17], [3, 0.21, 24], [4, 0.25, 4], [5, 0.0, 6], [6, 0.0, 6], [7, 0.0, 6], [8, 0.0, 6], [9, 0.0, 6]]\nRATE_MED 0.0 N_BUCKETS 15\nEND\n",
+  "output_b64": "U0VTX0YxMwpFVkVOVF9OIDI1IE1FVEhPRFMgeyJ1c2VGYXJtRm9vZCI6IDE0LCAiY29vayI6IDMsICJmYW1pbHlFYXRUb2dldGhlciI6IDMsICJjb21wbGV0ZVRhc2siOiAyLCAidjEiOiAxLCAicmVjZWl2ZSI6IDEsICJxdWVyeUNvaW5CdWJibGVNb2R1bGUiOiAxfQpIT1VSUyB7IjAwIjogMSwgIjAxIjogMSwgIjA0IjogMSwgIjA4IjogMSwgIjA5IjogNiwgIjExIjogMiwgIjEyIjogMSwgIjE0IjogMSwgIjE1IjogMiwgIjE2IjogMywgIjE5IjogMiwgIjIwIjogMiwgIjIyIjogMSwgIjIzIjogMX0gU1BBTiAxMi0xNSAxNjoyMToyMSAtPiAxMi0yNSAxMToyOTowNgpIT1VSTFlfUkFURSBbWzAsIDAuNzYsIDQxXSwgWzEsIDAuODMsIDMwXSwgWzIsIDAuMTgsIDE3XSwgWzMsIDAuMjEsIDI0XSwgWzQsIDAuMjUsIDRdLCBbNSwgMC4wLCA2XSwgWzYsIDAuMCwgNl0sIFs3LCAwLjAsIDZdLCBbOCwgMC4wLCA2XSwgWzksIDAuMCwgNl1dClJBVEVfTUVEIDAuMCBOX0JVQ0tFVFMgMTUKRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-25T05:27:23Z",
+  "received_at": "2026-12-25T05:27:59Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
