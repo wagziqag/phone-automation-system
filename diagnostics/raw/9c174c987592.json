@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:46:05Z",
+  "schema_version": "2",
+  "cmd_id": "9c174c987592",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9c174c987592",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_WRITER1_BEGIN\nANCHOR_COUNT 1\nWRITER_OBS_OK ResearchState.java.bak_writerobs_20261225094600 len 8060\nW2_CHK\n167:            w.write(toJson().put(\"writer_uid\", android.os.Process.myUid()).toString()); // SOLOWRITER-OBS\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:46:01Z",
+    "elapsed_ms": 1223,
+    "cmd_sha256": "e749b4f9f08a8157",
+    "cmd_len": 870,
+    "cmd_head": "echo SES_WRITER1_BEGIN; timeout 30 python3 -c 'import io,os,"
+  }
+}
