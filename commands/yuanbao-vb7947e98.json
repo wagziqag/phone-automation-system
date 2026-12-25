@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [VB7_BEGIN]; echo [VB7_BEGIN]; export AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q; cd $HOME/termux-agent; timeout 65 python3 scripts/voice_fallback_suite.py 2>&1 | tail -n 20; echo [VB7_END]; echo END; echo [VB7_END]; echo END"
+}
