@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:25:26Z",
+  "schema_version": "2",
+  "cmd_id": "4fac1fd092bd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4fac1fd092bd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Y8\n922:        verdict = \"stable\" if (rate or 100) >= 95 else (\"watch\" if (rate or 100) >= 80 else \"degrade\")\n923:        scored.append({\"module\": mod, \"rate\": rate, \"verdict\": verdict})\n924:    rollback = [s[\"module\"] for s in scored if s[\"verdict\"] == \"degrade\"] + \\\n1685:def _v29_legacy_verdict_proposal(share, body):\n1686:    \"\"\"HTTP 层 verdict：按 candidate_id 置 ACCEPTED/REJECTED（对齐桥 verdictProposal）。\"\"\"\n1689:    verdict = str(body.get(\"verdict\") or \"\")\n1691:    if not cid or not verdict:\n1692:        return {\"ok\": False, \"error\": \"candidate_id/verdict required\"}\n1700:            st = \"ACCEPTED\" if verdict.upper().startswith(\"ACCEPT\") else \"REJECTED\"\n1702:            p[\"verdict\"] = verdict.upper()\n2119:    return {\"ok\": True, \"strategy\": r, \"assess_verdict\": a.get(\"verdict_summary\") or {}}\n2698:        elif path == \"/api/verdict\":\n2701:                from _verdict import judge as _judge\n2712:                                 \"error\": {\"reason\": \"verdict_error\",\n2797:        elif path == \"/api/evolve/review/verdict\":\n2801:                \"verdict\": (qs.get(\"verdict\") or [\"\"])[0],\n2804:            self._send(200, _verdict_proposal(self._share(), vbody))\n3044:        elif path == \"/api/evolve/review/verdict\":\n3045:            self._send(200, _verdict_proposal(self._share(), data))\n3731:            _row60 = {\"ts\": rec.get(\"ts\") or int(time.time() * 1000), \"feature_id\": _pl60.get(\"feature_id\") or \"unknown\", \"verdict\": _pl60.get(\"verdict\") or \"unknown\", \"reason\": _pl60.get(\"reason\") or \"\", \"source\": \"ag\"}\nZ_REGBODY\n            p[\"verdict\"] = verdict.upper()\n            if note:\n                p[\"note\"] = note\n            p[\"reviewed_at\"] = str(_v29_now_ms())\n            target = p\n            found = True\n            break\n    if not found:\n        return {\"ok\": False, \"error\": \"candidate not found: \" + cid}\n    if st == \"ACCEPTED\":\n        applied = v29_register_approved(share, target, None, source=\"p3_verdict\")\n        target[\"applied\"] = applied\n    try:\n        with open(path, \"w\", encoding=\"utf-8\") as f:\n            json.dump({\"proposals\": props}, f, ensure_ascii=False, indent=2)\n    except Exception as e:\n        return {\"ok\": False, \"error\": str(e)}\n    reg = _v29_approved_registry(share)\n    fb = feedback_evolve_candidates(share, cid, st, note)\n    return {\"ok\": True, \"candidate_id\": cid, \"status\": st, \"applied\": applied,\n            \"approved_count\": len(reg.get(\"methods\") or {}), \"feedback\": fb}\n\n\ndef v29_evolve_trials(share):\n    \"\"\"V29：试跑清单 = 候选 dryrunable + 人工已批准 RPC（P3 闭环导通）。\"\"\"\n    base = _v29_legacy_evolve_trials(share) or {}\n    trials = list(base.get(\"trials\") or [])\n    for t in trials:\n        t.setdefault(\"source\", \"candidate\")\n    reg = _v29_approved_registry(share)\n    have = set(str(t.get(\"method\") or \"\") for t in trials)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:25:22Z",
+    "elapsed_ms": 60,
+    "cmd_sha256": "4e888c544305c589",
+    "cmd_len": 214,
+    "cmd_head": "echo SES_Y8; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
