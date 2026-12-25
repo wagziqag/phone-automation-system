@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:18:32Z",
+  "schema_version": "2",
+  "cmd_id": "15326e3f1cc3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "15326e3f1cc3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P37B_BEGIN\n[TEXT] utf8_len=15\n[HB0]\n{\"ts\":1798179280,\"rms\":4,\"peak\":20,\"quiet\":57,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,4,4,5,6,6\",\"state\":\"gated\",\"paused\":false}[SPEAK_DIRECT]\nRC=0 DUR=5s\n[HB1]\n{\"ts\":1798179280,\"rms\":4,\"peak\":20,\"quiet\":57,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,4,4,5,6,6\",\"state\":\"gated\",\"paused\":false}[SAYDLOG]\n12-25 14:16:20 play fail URLError(ConnectionRefusedError(111, 'Connection refused'))\n12-25 14:16:20 say 15 clauses=2 first=17720ms total=78363ms\n12-25 14:16:20 say fail BrokenPipeError(32, 'Broken pipe')\nYB_P37B_END\nYB_P37B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:18:29Z",
+    "elapsed_ms": 5886,
+    "cmd_sha256": "b4346af037303a71",
+    "cmd_len": 962,
+    "cmd_head": "echo YB_P37B_BEGIN; timeout 90 adb -s 192.168.43.103:5555 sh"
+  }
+}
