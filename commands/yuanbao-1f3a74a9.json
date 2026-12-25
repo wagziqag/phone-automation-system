@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H18R; timeout 15 python3 -c 'import os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log\"; F=(\"gate_chain_report.json\",\"evolve_status.json\",\"exploration_tree.json\",\"rpc_health.json\",\"research_state.json\"); [print(\"AGE\",f,int(time.time()-os.path.getmtime(S+\"/\"+f))) for f in F]; [print(\"999\",f,int(time.time()-os.path.getmtime(B+\"/\"+f))) for f in (\"record.log\",\"capture.log\")]' 2>&1 | head -c 400; echo Z_REC; timeout 10 tail -2 /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/record.log | head -c 320; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 170; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo END",
+  "cmd": "echo SES_H18R; timeout 15 python3 -c 'import os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log\"; F=(\"gate_chain_report.json\",\"evolve_status.json\",\"exploration_tree.json\",\"rpc_health.json\",\"research_state.json\"); [print(\"AGE\",f,int(time.time()-os.path.getmtime(S+\"/\"+f))) for f in F]; [print(\"999\",f,int(time.time()-os.path.getmtime(B+\"/\"+f))) for f in (\"record.log\",\"capture.log\")]' 2>&1 | head -c 400; echo Z_REC; timeout 10 tail -2 /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/record.log | head -c 320; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 170; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:28:44Z",
+  "request_id": "1f3a74a9-faf2-4672-bea3-91c443974110"
+}
