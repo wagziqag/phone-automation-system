@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Y4; timeout 30 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; p=S+\"/state/approved_rpc.json\"; r=json.load(open(p)) if os.path.exists(p) else {}; mm=r.get(\"methods\") or {}; print(\"APPROVED\",type(mm).__name__,len(mm),\"KEYS\",list(r.keys())[:8]); ks=set(str(x).lower() for x in (mm.keys() if isinstance(mm,dict) else mm)); print(\"K_IN_APPROVED\",[k for k in K if k in ks]); print(\"SAMPLE\",[str(x)[:34] for x in list(mm)[:6]]); c=S+\"/state/evolve_candidates.json\"; e=json.load(open(c)) if os.path.exists(c) else {}; cs=e.get(\"candidates\") or []; print(\"EVOLVE_CAND\",len(cs),\"DRYRUN\",sum(1 for x in cs if x.get(\"dryrunable\"))); print(\"CAND_SAMPLE\",[str(x.get(\"method\"))[:26] for x in cs[:6]])' 2>&1 | head -c 1000; echo Z_ROUTE; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 12 grep -n 'approved_rpc\\|approve\\|/api/rpc/whitelist' $E | head -18; echo END",
+  "cmd": "echo SES_Y4; timeout 30 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; p=S+\"/state/approved_rpc.json\"; r=json.load(open(p)) if os.path.exists(p) else {}; mm=r.get(\"methods\") or {}; print(\"APPROVED\",type(mm).__name__,len(mm),\"KEYS\",list(r.keys())[:8]); ks=set(str(x).lower() for x in (mm.keys() if isinstance(mm,dict) else mm)); print(\"K_IN_APPROVED\",[k for k in K if k in ks]); print(\"SAMPLE\",[str(x)[:34] for x in list(mm)[:6]]); c=S+\"/state/evolve_candidates.json\"; e=json.load(open(c)) if os.path.exists(c) else {}; cs=e.get(\"candidates\") or []; print(\"EVOLVE_CAND\",len(cs),\"DRYRUN\",sum(1 for x in cs if x.get(\"dryrunable\"))); print(\"CAND_SAMPLE\",[str(x.get(\"method\"))[:26] for x in cs[:6]])' 2>&1 | head -c 1000; echo Z_ROUTE; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 12 grep -n 'approved_rpc\\|approve\\|/api/rpc/whitelist' $E | head -18; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:21:47Z",
+  "request_id": "e62facd5-5049-47a9-9376-6078e194bd19"
+}
