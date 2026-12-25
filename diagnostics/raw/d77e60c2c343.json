@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:46:49Z",
+  "schema_version": "2",
+  "cmd_id": "d77e60c2c343",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d77e60c2c343",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G27\nPUT_OK\nBEFORE_PIDS [10080] PING {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798181196, \"alipay_running\": false, \"java\": {\"ok\": false,\nAFTER_TERM_PIDS [] PING FAIL:<urlopen error [Errno 111] Connection refused>\nSTART1 {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798181206, \"alipay_running\": false, \"java\": {\"ok\": false, PIDS [5919]\nC3_PROBE {\"ok\": false, \"error\": \"risk_policy_c3_deny\", \"method\": \"com.alipay.antfarm.exchangeBenefit\"}\nZ_LOG\nevolve_tick_boot_ok\ntelemetry_backfill_boot_ok 793 telemetry+rpc_stats+rpc_observations\n[info] 探索树节点数: 350\n[info] WebUI 启动: http://0.0.0.0:9527/  (share=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:46:46Z",
+    "elapsed_ms": 9553,
+    "cmd_sha256": "788ee95b965852d8",
+    "cmd_len": 1772,
+    "cmd_head": "echo SES_G27; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
