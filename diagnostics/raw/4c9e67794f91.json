@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:55:38Z",
+  "schema_version": "2",
+  "cmd_id": "4c9e67794f91",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4c9e67794f91",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB8_BEGIN]\n[VB8_BEGIN]\n[ZIP] 259461\n[VERIFY] 包内 VERSION=v28.7 cfg_hash=7a6618104e984278f0b66f3495706fc3d53c4fce4a59f73b4e9074819592ddb6\n[END]\n[VF_FINAL]\n[VF2_no_route200] OK {\"status\": -1, \"state\": \"port_absent\", \"contract\": \"200 no route -> no_route\"}\n[VF2_bad200] OK {\"status\": -1, \"state\": \"port_absent\", \"contract\": \"200 bad -> bad_200\"}\n[VF3_pcm四态] OK {\"state\": \"active\", \"segs\": 11, \"sizes\": [32000], \"seg_bytes\": 32000}\n[VF8_听有活跃段] OK {\"state\": \"active\", \"note\": \"F22 seg 持续落盘，/ear rms=0 不代表段停更\"}\n[VF_UNKNOWN窗] OK {\"unknown\": \"unscored_but_recorded\", \"frozen\": true, \"degrade_to\": [\"device\", \"touch\", \"world\"]}\n[VF_SUITE] PASS=14 FAIL=0 []\n[P0_FINAL]\n[CX0_六维活体回归] FAIL {\"alive\": 2, \"total\": 6, \"face_verdict\": \"http_error\"}\n[CAP_P0] PASS=10 FAIL=2 ['CX4_no_route双判', 'CX0_六维活体回归']\n[GATES]\n{\"facts_version\": \"v28.7\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v28.7\", \"declared\": 133, \"verified\": 133, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[VB8_END]\nEND\n[VB8_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:55:31Z",
+    "elapsed_ms": 3994,
+    "cmd_sha256": "800ca1a86ed571ff",
+    "cmd_len": 1189,
+    "cmd_head": "echo [VB8_BEGIN]; echo [VB8_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
