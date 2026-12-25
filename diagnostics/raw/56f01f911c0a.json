@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:30:31Z",
+  "schema_version": "2",
+  "cmd_id": "56f01f911c0a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "56f01f911c0a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G18\nPUT_OK\n[v59] 面板数据层已装载\nWL_ERR_RECORDS 24 DISTINCT 24 MISSING 5 INVIEW_BUT_ERR 19\nMISSING_LIST [\"batchinvitep2p\", \"querydeliverybannerdetail\", \"queryenergybubblemodule\", \"queryexpandcontent\", \"sharep2ppanelinfo\"]\nINVIEW_SAMPLE [\"com.alipay.antfarm.DeliverMsgSend\", \"com.alipay.antfarm.DrawPrize\", \"com.alipay.antfarm.assignFamilyMember\", \"com.alipay.antfarm.clickForGiftV2\", \"com.alipay.antfarm.collectChickenDiary\", \"com.alipay.antfarm.collectDailyFoodMater\", \"com.alipay.antfarm.collectDailyLimitedFo\", \"com.alipay.antfarm.collectManurePot\", \"com.alipay.antfarm.deliverSubjectRecomme\", \"com.alipay.antfarm.diaryTietie\"]\nVIEW_BEFORE 626\nPOST {\"ok\": true, \"added\": [\"batchinvitep2p\", \"querydeliverybannerdetail\", \"queryenergybubblemodule\", \"queryexpandcontent\", \"sharep2ppanelinfo\"], \"total\": 162}\nVIEW_AFTER 631 GAIN 5\nSTILL_MISSING 0\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_CHECK\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.517\nNORMALIZATION_ERR 25 RISK_ERR 4\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:30:24Z",
+    "elapsed_ms": 3625,
+    "cmd_sha256": "a520c806f16ec665",
+    "cmd_len": 2061,
+    "cmd_head": "echo SES_G18; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
