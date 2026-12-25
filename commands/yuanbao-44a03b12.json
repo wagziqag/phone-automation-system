@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G20; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 40 python3 $B/rpc_wl_backfill.py 2>&1 | tail -7 | head -c 900; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 300; echo Z_FINAL; timeout 30 python3 $B/g5_final.py 2>&1 | grep -E 'POLICY|ACTIVE_RATE|HEALTH_OK|NORMALIZATION_ERR|CS_HIT|SHADOW_COUNTS|LIVE_GATE|VERDICT' | head -c 900; echo END",
+  "cmd": "echo SES_G20; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 40 python3 $B/rpc_wl_backfill.py 2>&1 | tail -7 | head -c 900; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 300; echo Z_FINAL; timeout 30 python3 $B/g5_final.py 2>&1 | grep -E 'POLICY|ACTIVE_RATE|HEALTH_OK|NORMALIZATION_ERR|CS_HIT|SHADOW_COUNTS|LIVE_GATE|VERDICT' | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:33:23Z",
+  "request_id": "44a03b12-bbe6-47f6-a8de-232b4c2b0615"
+}
