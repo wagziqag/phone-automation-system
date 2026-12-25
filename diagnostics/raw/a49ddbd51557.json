@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:58:32Z",
+  "schema_version": "2",
+  "cmd_id": "a49ddbd51557",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a49ddbd51557",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_C2_BEGIN\n[C2] MI9_REACH_LX04_NO_PLUGIN\nX 192.168.43.103 18917 /health ERR ConnectionRefusedError\nX 192.168.43.103 18917 /dev ERR ConnectionRefusedError\nX 192.168.43.103 18917 /params ERR ConnectionRefusedError\nX 192.168.43.103 18917 /world ERR ConnectionRefusedError\nMI9 18915 OPEN\nMI9 18918 CLOSED ConnectionRefusedError\nMI9 18901 OPEN\nMI9 18914 OPEN\nMI9 18200 OPEN\n[C2] DUAL_DIR_DIFF_COUNT\n48\nBAK=0\n[C2] BOOT_AND_GUARD_FILES\n00-rootboot.sh\n60-lx-voice.sh\n70-lx-mqtt.sh\n70-lx-mqtt.sh.bak_broker_20261220\nGUARD\n-rw-rw-rw- 1 u0_a44 u0_a44 4505 2026-12-19 10:22 /data/data/com.termux/files/home/lx04_guard.py\n-rwxr-xr-x 1 u0_a44 u0_a44 3054 2026-12-24 14:07 /data/data/com.termux/files/home/lxwatch2.py\nYB_C2_END\nYB_C2_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:58:25Z",
+    "elapsed_ms": 603,
+    "cmd_sha256": "1066b8d520b154d5",
+    "cmd_len": 2359,
+    "cmd_head": "echo IyEvYmluL2Jhc2gKYXNjKCkgeyB0ciAtY2QgJ1wxMVwxMlwxNVw0MC1"
+  }
+}
