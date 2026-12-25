@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:45:20Z",
+  "schema_version": "2",
+  "cmd_id": "1fdc80414061",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1fdc80414061",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G26\nZ_PROC\nPID 10080 AGE 89 python3 -u explore_server.py\nZ_CASES\nCASE com.alipay.antfarm.DrawPrize\n{\"ok\": false, \"error\": \"method not in whitelist\", \"whitelist\": [\"acceptgift\", \"achievebesharep2p\", \"actioncode\", \"advertisement\", \"alipay.antdodo.rpc.h5.collect\", \"alipay.antdodo.rpc.h5.consumeprop\", \"alipay.antdodo.rpc.h5.generat\nCASE queryPointCert\n{\"ok\": false, \"rsp_ok\": false, \"error\": \"offline\", \"elapsed_ms\": 1582, \"response\": {\"ok\": false, \"dbg_offline\": true, \"rpc_mode\": \"plain\", \"raw\": \"\", \"reason\": \"offline\", \"id\": \"dryrun:1798181109632\"}}\nCASE com.alipay.antfarm.exchangeBenefit\n{\"ok\": false, \"error\": \"method not in whitelist\", \"whitelist\": [\"acceptgift\", \"achievebesharep2p\", \"actioncode\", \"advertisement\", \"alipay.antdodo.rpc.h5.collect\", \"alipay.antdodo.rpc.h5.consumeprop\", \"alipay.antdodo.rpc.h5.generat\nZ_ARGS\n{\"ok\": false, \"rsp_ok\": false, \"error\": \"offline\", \"elapsed_ms\": 1767, \"response\": {\"ok\": false, \"dbg_offline\": true, \"rpc_mode\": \"plain\", \"raw\": \"\", \"reason\": \"offline\", \"id\": \"dryrun:1798181111458\"}}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:45:13Z",
+    "elapsed_ms": 3961,
+    "cmd_sha256": "2a3994c06418acf5",
+    "cmd_len": 860,
+    "cmd_head": "echo SES_G26; echo Z_PROC; timeout 15 python3 -c 'import glo"
+  }
+}
