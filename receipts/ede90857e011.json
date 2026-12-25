@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "ede90857e011",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[CAP4_BEGIN]\n[CAP4_BEGIN]\n[ZIP] 250085\n[VERIFY] 包内 VERSION=v28.3 cfg_hash=9d44f57a650e1978c307d7e2ca7a5ab7e0d8ebb973ffec7fedb693054077b439\n[END]\n[GATES]\n{\"facts_version\": \"v28.3\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v28.3\", \"declared\": 131, \"verified\": 131, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[CAP4_END]\nEND\n[CAP4_END]\nEND\n",
+  "output_b64": "W0NBUDRfQkVHSU5dCltDQVA0X0JFR0lOXQpbWklQXSAyNTAwODUKW1ZFUklGWV0g5YyF5YaFIFZFUlNJT049djI4LjMgY2ZnX2hhc2g9OWQ0NGY1N2E2NTBlMTk3OGMzMDdkN2UyY2E3YTVhYjdlMGQ4ZWJiOTczZmZlYzdmZWRiNjkzMDU0MDc3YjQzOQpbRU5EXQpbR0FURVNdCnsiZmFjdHNfdmVyc2lvbiI6ICJ2MjguMyIsICJpc3N1ZXMiOiBbXSwgIm9rIjogdHJ1ZSwgImFwcGxpZWQiOiBmYWxzZX0KeyJ2ZXJzaW9uIjogInYyOC4zIiwgImRlY2xhcmVkIjogMTMxLCAidmVyaWZpZWQiOiAxMzEsICJiYWQiOiBbXSwgImJhZF9uIjogMCwgInJlc3VsdCI6ICJPSyJ9CnsiY3JlZGVudGlhbF9saXRlcmFscyI6IFtdLCAicHJvYl9nYXRlX2RlZmF1bHRfb2ZmIjogdHJ1ZSwgInByb2JfZ2F0ZV9idWlsZF9sb2NrIjogdHJ1ZSwgInByb2JfZ2F0ZV9wb2xpY3kiOiAibmV2ZXJfZW5hYmxlIChZNjQg5Y+M5ZCm5YazKSIsICJzaGFkb3c0Yl9mb3JjZV9ndWFyZCI6IHRydWUsICJzaGFkb3c0Yl9wb2xpY3kiOiAibm8tZ28gdW50aWwgNEIgZ2d1ZiArIOS6uuWuoSIsICJwcm90b2NvbF9kZWZhdWx0IjogImpzb24iLCAibGFiZWxfbWluX3Byb2IiOiAwLjU1LCAiYmluZF9oaW50IjogIjEyNy4wLjAuMSBvbmx5IChkb2NzL1BPUlRTLm1kKSIsICJ1bnRvdWNoZWQiOiBbIjQucHkiLCAiR2l0ZWUg6Zif5YiXIiwgIue9keWFs+etlueVpSIsICJzdGFydC1nYXRld2F5cy5zaCIsICJzZW5zaXRpdmVfcG9saWN5Il0sICJvayI6IHRydWV9CltDQVA0X0VORF0KRU5ECltDQVA0X0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-25T04:07:05Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
