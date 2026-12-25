@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:38:15Z",
+  "schema_version": "2",
+  "cmd_id": "177c6cb87b55",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "177c6cb87b55",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R13S\nDISAMBIG ['alipay.merchant.kmdk.signIn'] -> ['alipay.merchant.kmdk.signIn']\nCONTRACTS 6 AT /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_param_contracts.json\nZ_REFIND\nsignincointask | BRIDGE_OK | SUCCESS keys=ariverRpcTraceId,data,retryable,success |dyn \nquerymembersignincalendar | BRIDGE_OK | SUCCESS keys=ariverRpcTraceId,autoSignInSuccess,breakSignInPeriod,critical,currentDate |dyn \nquerypointcert | BRIDGE_OK | SUCCESS keys=ariverRpcTraceId,certList,hasNextPage,resultCode,resultDesc |dyn \nreceivepointbyuser | BRIDGE_OK | PARAM_ILLEGAL keys=ariverRpcTraceId,resultCode,resultDesc,retriable,success |dyn certId\nquerycallappschema | BRIDGE_OK | PARAM_ILLEGAL keys=ariverRpcTraceId,resultCode,resultDesc,retriable,success |dyn sceneCode\nsignin | BRIDGE_OK | BIZ_FAIL keys=ariverRpcTraceId,errorCode,errorMsg,success |dyn activityNo\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:38:11Z",
+    "elapsed_ms": 4574,
+    "cmd_sha256": "29eaa61beb8d9254",
+    "cmd_len": 276,
+    "cmd_head": "echo SES_R13S; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
