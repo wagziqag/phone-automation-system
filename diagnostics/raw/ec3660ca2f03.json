@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:58:40Z",
+  "schema_version": "2",
+  "cmd_id": "ec3660ca2f03",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ec3660ca2f03",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G6\nWRITER_UID None ITER 1877 ACC 0 RUNNING True\nZ_PKG\nAPK Sesame-TK-universal-0.9.9-writerobs-debug.apk 41281458\nZ_CMD\n\nException occurred while executing 'install':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\n\tat com.android.server.pm.UserManagerServiEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:58:37Z",
+    "elapsed_ms": 250,
+    "cmd_sha256": "05b7a09d100a7802",
+    "cmd_len": 750,
+    "cmd_head": "echo SES_G6; timeout 20 python3 -c 'import json,os; S=\"/stor"
+  }
+}
