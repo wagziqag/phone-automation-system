@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_145x_v39",
-  "updated_at": "2026-12-25 14:4x CST (v39 change TTS source fold)",
+  "checkpoint_id": "ckpt_20261225_152x_v41",
+  "updated_at": "2026-12-25 15:2x CST (v41 share-doc plan fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "WAIT user ear judgment: did am start VIEW play a softer neural female voice? Then (with approval) root-cause 18911 /play why VoiceService does not bind, restore playback face, freeze MI9 18915 edge-tts as TTS main route (backup+rollback), and re-run /say to get first-byte quantiles. Also refresh P39A2/P39B-softened-RC with NEW marks (no replay). Then resume v35 remaining.",
+    "next_action": "WAIT approval. Then P0 root-cause 18911 /play binding; with NEW marks (no replay) refresh P40E to confirm LX04->MI9 sherpa e2e; P1 freeze 18915 edge main; P2 MI9-sherpa fallback (reuse 18918 or 18915 engine branch); P3 sayd.py hard budget; P4 kokoro capability probe only; P5 conditional backend swap with sid audition + WAV contract via wave.open(). All with backup+rollback, ZERO new ports.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -143,7 +143,10 @@
     "tts_ab_v38": "4 variants spoken: V1 zh-CN full 12s / V2 no-l full 12s / V3 zh pure-chinese 16s / V4 zh -s MUSIC full 36s; all RC=0; user ear judgment pending",
     "tts_paused_v38": "hb.paused=false after all 4 speak calls (4th confirmation system TTS bypasses capsule pause)",
     "tts_edge_v39": "MI9 18915 /tts?text= -> 126030B / 1ch / 16000Hz / 62976 frames / 3.94s; matches 18911 /play 16k-mono wav; voice URL param ignored (md5 identical)",
-    "tts_18911_v39": "111 ConnectionRefused; am startservice .VoiceService says Starting but 4s later still 111; capsule 7059 alive"
+    "tts_18911_v39": "111 ConnectionRefused; am startservice .VoiceService says Starting but 4s later still 111; capsule 7059 alive",
+    "sherpa_timing_v41": "P40D 07:15:32Z: LX local LOAD 23531 GEN 47399 (70.93s first); MI9 LOAD 1433 GEN 574 (2.01s); LX2MI9 18915 157ms/200/38478B; 18918 111 empty; ratio 82.6x gen / 35.3x first",
+    "sherpa_pkg_v41": "MI9 sherpa_onnx 2.0.3 / LX04 2.0.4; both have asr/tts/model.onnx; MI9 also lx04tts/tts/model.onnx",
+    "sayd_route_v41": "synth()=http.client 192.168.43.166:18915/tts then LOCAL sherpa OfflineTts fallback; 18915=ttsd2.py edge-tts; 18911 /play 111"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -293,10 +296,17 @@
       "8a9f8834c1f5",
       "9e9b2296c63e"
     ],
-    "probe_pitfalls_v39": "4622-char CMD > 4000 cap (superseded by new mark, no replay); nested inline-python quotes -> SyntaxError (use file-passed .py); base64 extractor must strip YB_*_BEGIN line before decoding"
+    "probe_pitfalls_v39": "4622-char CMD > 4000 cap (superseded by new mark, no replay); nested inline-python quotes -> SyntaxError (use file-passed .py); base64 extractor must strip YB_*_BEGIN line before decoding",
+    "pending_probe_marks_v41": [
+      "YB_P40E_END"
+    ],
+    "pending_probe_note_v41": "P40E (MI9 sherpa service on empty 18918 + LX04 call) interrupted by user; dispatched, output pending; NOT replayed",
+    "design_index_v41_files": [
+      "离线神经女声与Sherpa兜底_可实施方案_v41.md"
+    ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 42,
+  "ledger_offset": 43,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -325,6 +335,8 @@
     "zh_tts_v36": "10 batches / 5 receipts ok (1 empty); 3 alignments checked, -r pitfall excluded, -l zh fix sent landing-unconfirmed; audible layer needs human ear",
     "user_ear_v37": "FAILED: user said 不行说的不对",
     "user_ear_v38": "PENDING: which of 4 variants correct + error characteristic",
-    "tts_change_v39": "edge-tts replacement wav generated + pushed to LX04; am start VIEW attempted; 18911 playback face still down; user ear judgment pending"
+    "tts_change_v39": "edge-tts replacement wav generated + pushed to LX04; am start VIEW attempted; 18911 playback face still down; user ear judgment pending",
+    "sherpa_timing_v41": "CLOSED by 8748feb1c026",
+    "kokoro_capability_v41": "UNPROBED (2.0.3 Kokoro interface / espeak / ffmpeg / 82M model)"
   }
 }
