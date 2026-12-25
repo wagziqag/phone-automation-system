@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:51:03Z",
+  "schema_version": "2",
+  "cmd_id": "7d4463e0dbb2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7d4463e0dbb2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PL2_BEGIN]\n[PL2_BEGIN]\n[18911_BODY] {\"http://192.168.43.103:18911/play\": [200, \"nofile\"], \"http://192.168.43.103:18911/\": [200, \"bad\"], \"http://192.168.43.103:18912/\": [200, \"sayd v2.3 /say?text= /stop /stat\"]}\n[LX_LOCAL] P=18911\n\nP=18912\n[SAYD_ROUTES] 5:  GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n11:  2. 可打断：/sdcard/LX04/say.stop 存在即中断当前句（借鉴 LiveKit/Pipecat 的 cancel 链）\n17:capsule 自带 127.0.0.1:18911/play?path=<绝对路径> 正常出声。\n31:from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer\n37:LOG = '/sdcard/LX04/sayd.log'\n39:STOP = '/sdcard/LX04/say.stop'\n40:PORT = int(os.environ.get('SAYD_PORT', '18912'))\n42:CAPSULE = 'http://127.0.0.1:18911'\n97:def engine():\n126:        _u = 'http://192.168.43.166:18915/tts?text=' + urllib.parse.quote(text)\n127:        _c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\n143:    audio = engine().generate(text, sid=0, speed=speed)\n165:        url = CAPSULE + '/play?path=' + urllib.parse.quote(path, safe='')\n291:def say_text(text, engine_mode='auto', split=False):\n308:            mode = engine_mode\n309:            # PATCH_S7：auto 改为 缓存 -> edge-tts(18915) -> (仅 edge 失败时) 短句讯飞/长句 sherpa\n347:           'interrupted': interrupted, 'engine': engine_mode}\n367:    def do_GET(self):\n370:        if u.path == '/say':\n374:            eng = (q.get('engine') or\n[SAYD_SD_ROUTES] 5:  GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n11:  2. 可打断：/sdcard/LX04/say.stop 存在即中断当前句（借鉴 LiveKit/Pipecat 的 cancel 链）\n17:capsule 自带 127.0.0.1:18911/play?path=<绝对路径> 正常出声。\n37:LOG = '/sdcard/LX04/sayd.log'\n39:STOP = '/sdcard/LX04/say.stop'\n40:PORT = int(os.environ.get('SAYD_PORT', '18912'))\n42:CAPSULE = 'http://127.0.0.1:18911'\n97:def engine():\n126:        _u = 'http://192.168.43.166:18915/tts?text=' + urllib.parse.quote(text)\n127:        _c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\n143:    audio = engine().generate(text, sid=0, speed=speed)\n165:        url = CAPSULE + '/play?path=' + urllib.parse.quote(path, safe='')\n248:def say_text(text, engine_mode='auto', split=False):\n264:            mode = engine_mode\n288:           'interrupted': interrupted, 'engine': engine_mode}\n311:        if u.path == '/say':\n315:            eng = (q.get('engine') or [TTS_ENGINE])[0]\n340:            return self._send('sayd v2.3 /say?text= /stop /stat')\n345:    log('sayd v2.3 up port=%d engine=%s' % (PORT, TTS_ENGINE))\n347:        threading.Thread(t\n[LX_UNIFIED] 9:T=[(\"sayd\",[PY,H+\"/sayd.py\"]),(\"kwsd2\",[PY,H+\"/kwsd2.py\",\"--pcm-dir\",\"/sdcard/Android/data/com.lx04.capsule/files/pcm\",\"--kw\",H+\"/asr/kw/kw1.txt\",\"--on-wake\",H+\"/on_wake.sh\",\"--log\",\"/sdcard/LX04/kwsd.log\",\"--seg\",\"2\",\"--score\",\"3.0\",\"--threshold\",\"0.1\",\"--threads\",\"2\",\"--inject-port\",\"18990\"]),(\"wake_daemon\",[PY,H+\"/wake_daemon.py\"])]\n[SELFHEAL_TAIL] 12-24 13:30:48 SAMPLE avail=360 lv=3\n12-24 13:30:48 APPLY lv=3 fps=15 visual=0\n12-24 13:46:05 SAMPLE avail=332 lv=3\n12-24 13:46:05 APPLY lv=3 fps=15 visual=0\n12-24 14:09:57 SAMPLE avail=345 lv=3\n12-24 14:09:58 APPLY lv=3 fps=15 visual=0\n12-24 14:11:38 SAMPLE avail=291 lv=3\n12-24 14:11:39 APPLY lv=3 fps=15 visual=0\n12-25 14:30:10 SAMPLE avail=287 lv=3\n12-25 14:30:10 APPLY lv=3 fps=15 visual=0\n[BEAT] 1798185056 1 306\n[PL2_END]\nEND\n[PL2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:50:59Z",
+    "elapsed_ms": 1132,
+    "cmd_sha256": "0105f414ddde895e",
+    "cmd_len": 1658,
+    "cmd_head": "echo [PL2_BEGIN]; echo [PL2_BEGIN]; timeout 60 python3 -c '\n"
+  }
+}
