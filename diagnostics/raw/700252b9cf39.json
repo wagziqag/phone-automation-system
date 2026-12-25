@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:15:50Z",
+  "schema_version": "2",
+  "cmd_id": "700252b9cf39",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "700252b9cf39",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V10\nCANARY_FORCE_BEGIN\nFORCE 3 1\nGT_RESTARTED\nCANARY_FORCE_END\nZ_CS\nALLOW_RISK ['LOW', '低', ''] TICK_BUDGET 3 INTERVAL 300 PATHS ('/api/dryrun/execute',)\nCS_HIT 141 PASS 13 DONE 17 LAST ['CANARY_PASS', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:15:43Z",
+    "elapsed_ms": 1977,
+    "cmd_sha256": "16ce3e6f74ffe3cf",
+    "cmd_len": 733,
+    "cmd_head": "echo SES_V10; timeout 60 bash /data/data/com.termux/files/ho"
+  }
+}
