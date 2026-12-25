@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:24:09Z",
+  "schema_version": "2",
+  "cmd_id": "1624b8b6ec9f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1624b8b6ec9f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F10\nHEALTH {\"ok\": true, \"version\": \"v57\", \"checked_at\": 1798175904, \"feed_age_s\": 736, \"window\": 69, \"ok_count\": 54, \"empty_response_count\": 0, \"timeout_count\": 0, \"other_error_count\": 15, \"feed_tail\": [\"unknown\", \"unknown\", \"unknown\"], \"top_fail\": [{\"k\": \"signin|ambiguous_method: alipay.kbmemberprod.action.signIn|alipay.merchant.kmdk.signIn\", \"n\": 2}, {\"k\": \"?|not in whitelist\", \"n\": 1}, {\"k\": \"com.alipay.antfarm.DrawPrize|not in whitelist\", \"n\": 1}, {\"k\": \"com.alipay.antfarm.assignFamilyMember|not in whitelist\", \"n\": 1}, {\"k\": \"queryenergybubblemodule|not in whitelist\", \"n\": 1}], \"state\": \"ok\", \"root_cause\": \"none\", \"reason\": \"RPC \\u6b63\\u5e38\\uff08\\u7a97\\u53e3 69 \\u6761\\uff0c\\u6210\\u529f 54\\uff09\", \"next_actions\": []}\nHIST_N 200 ERR_DIST {\"OK\": 65, \"offline\": 50, \"<urlopen error [Errno 111] Connection refused>\": 28, \"empty_result\": 22, \"not in whitelist\": 19, \"timeout\": 14, \"ambiguous_method: alipay.kbmemberprod.action.s\": 2}\nTOP_METHODS {\"queryCooperatePlant\": 31, \"cooperateWater\": 30, \"protect\": 29, \"generateBookMedal\": 10, \"queryBookInfo\": 10, \"queryBookList\": 10, \"?\": 6, \"signincointask\": 5, \"querymembersignincalendar\": 5, \"querycointaskpanel\": 4}\nTS_FIRST 1798115189940 LAST 1798176072128 SPAN_H 16.91\nCS_LAST [{\"id\": \"AP-cand-antFarm-collectDailyFoodMaterial\", \"fqn\": \"com.alipay.antfarm.collectDailyFoodMaterial\", \"level\": \"SKIP_NOT_WHITELISTED\", \"endpoint\": \"/api/dryrun/execute\", \"note\": \"\\u65b9\\u6cd5\\u4e0d\\u5728 dryrun \\u767d\\u540d\\u5355, \\u9700\\u5148\\u52a0\\u767d\"}, {\"id\": \"AP-cand-antFarm-collectDailyLimitedFoodMaterial\", \"fqn\": \"com.alipay.\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:24:03Z",
+    "elapsed_ms": 119,
+    "cmd_sha256": "0fcd1d014f5d0c63",
+    "cmd_len": 1334,
+    "cmd_head": "echo SES_F10; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
