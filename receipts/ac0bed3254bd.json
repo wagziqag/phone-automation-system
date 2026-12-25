@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "ac0bed3254bd",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_F8\nSHORT_N 426 C3_SHORT_HIT 16\nHIT [\"consumegoldindex\", \"consumeprop\", \"donate\", \"exchange\", \"exchangebenefit\", \"exchangeitem\", \"exchangepatrolchance\", \"exchangeprop\", \"exchangetimesfromtaskopengreen\", \"exchangetree\", \"querydonaterecord\", \"queryexchangerecordpage\", \"querytreeforexchange\", \"querytreeitemsforexchange\", \"transferenergy\", \"walkdonatesigninfo\"]\nPOLICY_FIXED 16 deny_short_names\nZ_CHECK2\nPOLICY rpc-native FAIL_CLOSED True\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 69 OK_N 54 OTHER_ERR 15 FEED_AGE 736\nDRY60_OK 48 RATE 0.8 BAND [0.7, 0.92] TOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 2}\nCS_LAST ['SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nC3_HIT 0 []\nVERDICT NORMAL NOTE cooldown entries>0 means real risk-verify/ban hit; low rate means slow down, not retry\nEND\n",
+  "output_b64": "U0VTX0Y4ClNIT1JUX04gNDI2IEMzX1NIT1JUX0hJVCAxNgpISVQgWyJjb25zdW1lZ29sZGluZGV4IiwgImNvbnN1bWVwcm9wIiwgImRvbmF0ZSIsICJleGNoYW5nZSIsICJleGNoYW5nZWJlbmVmaXQiLCAiZXhjaGFuZ2VpdGVtIiwgImV4Y2hhbmdlcGF0cm9sY2hhbmNlIiwgImV4Y2hhbmdlcHJvcCIsICJleGNoYW5nZXRpbWVzZnJvbXRhc2tvcGVuZ3JlZW4iLCAiZXhjaGFuZ2V0cmVlIiwgInF1ZXJ5ZG9uYXRlcmVjb3JkIiwgInF1ZXJ5ZXhjaGFuZ2VyZWNvcmRwYWdlIiwgInF1ZXJ5dHJlZWZvcmV4Y2hhbmdlIiwgInF1ZXJ5dHJlZWl0ZW1zZm9yZXhjaGFuZ2UiLCAidHJhbnNmZXJlbmVyZ3kiLCAid2Fsa2RvbmF0ZXNpZ25pbmZvIl0KUE9MSUNZX0ZJWEVEIDE2IGRlbnlfc2hvcnRfbmFtZXMKWl9DSEVDSzIKUE9MSUNZIHJwYy1uYXRpdmUgRkFJTF9DTE9TRUQgVHJ1ZQpDT09MRE9XTl9FTlRSSUVTIDAgSEVBTFRIX09LIFRydWUgV0lOIDY5IE9LX04gNTQgT1RIRVJfRVJSIDE1IEZFRURfQUdFIDczNgpEUlk2MF9PSyA0OCBSQVRFIDAuOCBCQU5EIFswLjcsIDAuOTJdIFRPUF9FUlIgeyJub3QgaW4gd2hpdGVsaXN0IjogMTAsICJhbWJpZ3VvdXNfbWV0aG9kOiBhbGlwYXkua2JtZW0iOiAyfQpDU19MQVNUIFsnU0tJUF9OT1RfV0hJVEVMSVNURUQnLCAnU0tJUF9OT1RfV0hJVEVMSVNURUQnLCAnU0tJUF9OT1RfV0hJVEVMSVNURUQnXQpDM19ISVQgMCBbXQpWRVJESUNUIE5PUk1BTCBOT1RFIGNvb2xkb3duIGVudHJpZXM+MCBtZWFucyByZWFsIHJpc2stdmVyaWZ5L2JhbiBoaXQ7IGxvdyByYXRlIG1lYW5zIHNsb3cgZG93biwgbm90IHJldHJ5CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-25T05:19:59Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
