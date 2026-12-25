@@ -1,5 +1,5 @@
 {
- "step_index": 39,
+ "step_index": 43,
  "steps": [
   {
    "id": "S1",
@@ -360,6 +360,42 @@
    "artifacts": [
     "efe48902c414"
    ]
+  },
+  {
+   "id": "TX1",
+   "status": "done",
+   "input": "TTS中文格式契约与事实源校正",
+   "output": "tts_text_contract.py 八项契约 + tts_lang_suite + facts.tts_text + facts_lint 门禁 + Z251-Z259；332/332 单测",
+   "artifacts": [
+    "9767ad7876c4"
+   ]
+  },
+  {
+   "id": "TX2",
+   "status": "done",
+   "input": "真机只读探测与三件事对齐",
+   "output": "F25-F29 真机事实：讯飞首选/zh-CN/rate131/pitch312/mibrain唯一/tts_enabled_services=null/ASR18914；v29.1 部署门禁全绿",
+   "artifacts": [
+    "d06e4b89b6bd"
+   ]
+  },
+  {
+   "id": "TX3",
+   "status": "done",
+   "input": "Y126-Y130排查修复",
+   "output": "Y126 \\p{P}、Y127 自指、Y128 19998三态(F30)、Y129 旧文案断言、Y130 拆条、Y61 发车门禁 全修；333/333",
+   "artifacts": [
+    "eec6de6e6242"
+   ]
+  },
+  {
+   "id": "TX4",
+   "status": "done",
+   "input": "终验TX/VF两套套件与收敛判定",
+   "output": "v29.3 终验 TX_SUITE 11/11、VF_SUITE 14/14、MANIFEST 135/135、facts/redline ok；主链未破",
+   "artifacts": [
+    "81d037251f50"
+   ]
   }
  ],
  "mqtt": {
@@ -390,5 +426,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T05:04:57Z"
+ "updated_at": "2026-12-25T05:42:31Z"
 }
