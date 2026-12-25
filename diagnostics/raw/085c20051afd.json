@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:16:58Z",
+  "schema_version": "2",
+  "cmd_id": "085c20051afd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "085c20051afd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VD0_BEGIN]\n[VD0_BEGIN]\n[EP] /dev 200 {\"ok\":true,\"seq\":89,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798168584543}\n[EP] /dump 200 {\"ok\":true,\"pkg\":\"com.xiaomi.micolauncher\",\"nodes\":[{\"t\":\"11:16\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[39,0,189,86]},{\"t\":\"\",\"cls\":\"FrameLayout\",\"click\":true,\"editable\":false,\"b\":[300,86,764,462]},{\"t\":\"\",\"cls\":\"RelativeLayout\",\"click\":true,\"edi\n[EP] /dump?full=1 200 {\"ok\":true,\"pkg\":\"com.xiaomi.micolauncher\",\"nodes\":[{\"t\":\"11:16\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[39,0,189,86]},{\"t\":\"\",\"cls\":\"FrameLayout\",\"click\":true,\"editable\":false,\"b\":[300,86,764,462]},{\"t\":\"\",\"cls\":\"RelativeLayout\",\"click\":true,\"edi\n[EP] /launch 200 bad_pkg\n[EP] /tap 200 bad_xy -1,-1\n[DESK_tap] bt=0,lastGreet='',lastTap=0;\n[DESK_world] poll(){getj('world.json?t='+Date.now(),function(w){if(!w)return;\n[DESK_pointer] .25s;pointer-events:none} | system-ui;text-align:center;cursor:pointer;z-index:30} | system-ui;cursor:pointer}\n[DESK_Haru] <title>haru | <h3>Haru | value=\"haru/haru_greeter_t03.model3.json\">haru（默认）</option>\n[DESK_hit] monospace;margin-top:6px;white-space:pre-wrap}\n[DESK_LEN] 7189\n[VD0_END]\nEND\n[VD0_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:16:54Z",
+    "elapsed_ms": 758,
+    "cmd_sha256": "2b6f04e7e7faca4d",
+    "cmd_len": 764,
+    "cmd_head": "echo [VD0_BEGIN]; echo [VD0_BEGIN]; timeout 45 python3 -c '\n"
+  }
+}
