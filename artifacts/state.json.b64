@@ -1,5 +1,5 @@
 {
- "step_index": 51,
+ "step_index": 56,
  "steps": [
   {
    "id": "S1",
@@ -468,6 +468,51 @@
    "artifacts": [
     "615a2bfc76dc"
    ]
+  },
+  {
+   "id": "KK1",
+   "status": "done",
+   "input": "18915后端与wav实存只读探测",
+   "output": "18915 / = ttsd v2 edge-tts；18918/18911 三态；$HOME 多个 wav；sherpa_tts_server.py 在跑",
+   "artifacts": [
+    "000c1f9a565e"
+   ]
+  },
+  {
+   "id": "KK2",
+   "status": "done",
+   "input": "源码与126030B定位",
+   "output": "ttsd2.py VOICE/ffmpeg/md5 缓存；sherpa VITS sid=0 绑 0.0.0.0:18918；126030B 三处实存",
+   "artifacts": [
+    "2e873270fc48"
+   ]
+  },
+  {
+   "id": "KK3",
+   "status": "done",
+   "input": "同句生成与WAV契约实跑",
+   "output": "同句生成三例全 200；126030B=78B头/3.936s/16k mono；Y137 44B 头证伪；纯 stdlib 重采样 24k→16k",
+   "artifacts": [
+    "1a6c5e337eba"
+   ]
+  },
+  {
+   "id": "KK4",
+   "status": "done",
+   "input": "WAV契约落地部署首验",
+   "output": "v29.10 部署 TW 段首验，暴露 Y140 汇总行缺失（get 二元组被按三元组解包）",
+   "artifacts": [
+    "eb3b8b36c222"
+   ]
+  },
+  {
+   "id": "KK5",
+   "status": "done",
+   "input": "Y140修复与完整终验",
+   "output": "v29.11 cfg_hash 必回读；TX_SUITE 23/23、VF 15/15、MANIFEST 136/136、facts/redline ok",
+   "artifacts": [
+    "722883af7759"
+   ]
   }
  ],
  "mqtt": {
@@ -498,5 +543,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T06:52:39Z"
+ "updated_at": "2026-12-25T07:35:39Z"
 }
