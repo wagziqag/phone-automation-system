@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G22; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_BASE; timeout 12 sed -n '1,30p' $D/gate3.py | grep -n 'BASE\\|STATE\\|WHITELIST' ; echo Z_RESOLVE; timeout 12 sed -n '89,120p' $D/gate3.py; echo Z_FQN; timeout 12 sed -n '1068,1090p' $D/explore_server.py; echo Z_BOOT; timeout 20 python3 -c 'import glob,os; out=[]; [out.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:240])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if any(k in open(p,\"rb\").read() for k in (b\"gate_tick\",b\"explore_server\",b\"watch\",b\"keep\"))]; [print(\"P\",a,b) for a,b in out[:14]]' 2>&1 | head -c 1200; echo Z_SCRIPTS; timeout 15 grep -rln 'explore_server.py' /data/data/com.termux/files/home/Sesame-AG/*.sh /data/data/com.termux/files/home/Sesame-AG/serve-debug/*.sh /data/data/com.termux/files/home/*.sh 2>/dev/null | head -12; echo END",
+  "cmd": "echo SES_G22; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_BASE; timeout 12 sed -n '1,30p' $D/gate3.py | grep -n 'BASE\\|STATE\\|WHITELIST' ; echo Z_RESOLVE; timeout 12 sed -n '89,120p' $D/gate3.py; echo Z_FQN; timeout 12 sed -n '1068,1090p' $D/explore_server.py; echo Z_BOOT; timeout 20 python3 -c 'import glob,os; out=[]; [out.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:240])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if any(k in open(p,\"rb\").read() for k in (b\"gate_tick\",b\"explore_server\",b\"watch\",b\"keep\"))]; [print(\"P\",a,b) for a,b in out[:14]]' 2>&1 | head -c 1200; echo Z_SCRIPTS; timeout 15 grep -rln 'explore_server.py' /data/data/com.termux/files/home/Sesame-AG/*.sh /data/data/com.termux/files/home/Sesame-AG/serve-debug/*.sh /data/data/com.termux/files/home/*.sh 2>/dev/null | head -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:38:52Z",
+  "request_id": "7f26b0cf-c489-477f-ad2e-214dbe066902"
+}
