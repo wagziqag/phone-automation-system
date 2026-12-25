@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H19; echo Z_PINGSRC; timeout 12 grep -n 'alipay_running\\|api/ping\\|def .*ping' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -10; echo Z_PINGCTX; timeout 12 grep -n -A6 -B2 'alipay_running' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -24 | head -c 700; echo Z_PMD; timeout 10 pm list packages -d 2>&1 | grep -i alipay | head -c 160; echo; echo Z_PME; timeout 10 pm list packages -e 2>&1 | grep -i alipay | head -c 160; echo; echo Z_PKGUSER; timeout 10 cmd package list packages --user 0 2>&1 | grep -i alipay | head -c 160; echo; echo Z_LOGACT; timeout 10 logcat -d -t 200 2>&1 | grep -iE 'ActivityTaskManager|ActivityManager|Start proc|alipay' | tail -8 | head -c 500; echo END",
+  "cmd": "echo SES_H19; echo Z_PINGSRC; timeout 12 grep -n 'alipay_running\\|api/ping\\|def .*ping' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -10; echo Z_PINGCTX; timeout 12 grep -n -A6 -B2 'alipay_running' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -24 | head -c 700; echo Z_PMD; timeout 10 pm list packages -d 2>&1 | grep -i alipay | head -c 160; echo; echo Z_PME; timeout 10 pm list packages -e 2>&1 | grep -i alipay | head -c 160; echo; echo Z_PKGUSER; timeout 10 cmd package list packages --user 0 2>&1 | grep -i alipay | head -c 160; echo; echo Z_LOGACT; timeout 10 logcat -d -t 200 2>&1 | grep -iE 'ActivityTaskManager|ActivityManager|Start proc|alipay' | tail -8 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:30:02Z",
+  "request_id": "839c3c08-d6e5-4c6f-994d-a2d993372c03"
+}
