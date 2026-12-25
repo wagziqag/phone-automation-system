@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [PL3_BEGIN]; echo [PL3_BEGIN]; timeout 45 python3 -c '\nimport subprocess\nDEV=\"192.168.43.103:5555\"\ndef adb(c,t=12):\n    try:\n        p=subprocess.run([\"adb\",\"-s\",DEV,\"shell\",c],capture_output=True,text=True,timeout=t);return (p.stdout or \"\").strip()[:4200]\n    except Exception as e:return \"EXC:\"+type(e).__name__\nP=\"/data/data/com.termux/files/home/sayd.py\"\nprint(\"[ENGINE_97_175]\",adb(\"sed -n 95,175p \"+P))\nprint(\"[SAY_TEXT_291_355]\",adb(\"sed -n 291,355p \"+P))\nprint(\"[DO_GET_367_400]\",adb(\"sed -n 367,400p \"+P))\nprint(\"[LOG_TAIL]\",adb(\"tail -n 14 /sdcard/LX04/sayd.log 2>/dev/null\"))\n' </dev/null; echo [PL3_END]; echo END; echo [PL3_END]; echo END"
+}
