@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V7; G=/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 14 sed -n '409,448p' $G; echo Z_SCOPE; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); it=g.get(\"items\") or []; x=next((y for y in it if \"queryCallAppSchema\" in json.dumps(y,ensure_ascii=False)),None); print(\"FOUND\",bool(x)); print(\"ITEM\",json.dumps(x,ensure_ascii=True)[:600] if x else \"NONE\")' 2>&1 | head -c 1500; echo END",
+  "cmd": "echo SES_V7; G=/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 14 sed -n '409,448p' $G; echo Z_SCOPE; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); it=g.get(\"items\") or []; x=next((y for y in it if \"queryCallAppSchema\" in json.dumps(y,ensure_ascii=False)),None); print(\"FOUND\",bool(x)); print(\"ITEM\",json.dumps(x,ensure_ascii=True)[:600] if x else \"NONE\")' 2>&1 | head -c 1500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:11:16Z",
+  "request_id": "10036d55-e9a9-4d0d-acc7-aec3c221c643"
+}
