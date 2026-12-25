@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:11:57Z",
+  "schema_version": "2",
+  "cmd_id": "dad0b317f6a2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dad0b317f6a2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_REVIVE1_BEGIN\nR1_RESOLVE\nUnknown command: resolve-activity\n\nR2_START\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nR3_PID\nR4_8080\nCONNECT_8080 0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:11:53Z",
+    "elapsed_ms": 8647,
+    "cmd_sha256": "f7b28bff90839f1d",
+    "cmd_len": 502,
+    "cmd_head": "echo SES_REVIVE1_BEGIN; echo R1_RESOLVE; timeout 12 cmd acti"
+  }
+}
