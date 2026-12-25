@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:19:27Z",
+  "schema_version": "2",
+  "cmd_id": "6afcc654fb36",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6afcc654fb36",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Y1\n966:        ks = _rpc_short_name(k)\n983:    called = {_rpc_short_name(k).lower() for k in dist}\n1007:def _marvis_rpc_whitelist_ext(share):\n1019:    extra = load_json(os.path.join(share, \"config\", \"rpc_whitelist_extra.json\"), []) or []\n1038:def _marvis_rpc_whitelist_add(share, body):\n1039:    \"\"\"追加方法到手动白名单 config/rpc_whitelist_extra.json（去重）。\"\"\"\n1043:    path = os.path.join(share, \"config\", \"rpc_whitelist_extra.json\")\n1355:    extra = load_json(os.path.join(share, \"config\", \"rpc_whitelist_extra.json\"), []) or []\n2742:        elif path == \"/api/rpc/cn_names\":\n2744:        elif path == \"/api/rpc/modules\":\n2746:        elif path == \"/api/rpc/browse\":\n2748:        elif path == \"/api/rpc/stats\":\n2750:        elif path == \"/api/rpc/cncheck\":\n2752:        elif path == \"/api/rpc/overview\":\n2754:        elif path == \"/api/rpc/modstats\":\n2756:        elif path == \"/api/rpc/dryrun/history\":\n2759:        elif path == \"/api/rpc/ledger\":\n2762:        elif path == \"/api/rpc/topfail\":\n2765:        elif path == \"/api/rpc/unused\":\n2768:        elif path == \"/api/rpc/whitelist\":\n2769:            self._send(200, _marvis_rpc_whitelist_ext(self._share()))\n3058:        elif path == \"/api/rpc/whitelist\":\n3060:            self._send(200, _marvis_rpc_whitelist_add(self._share(), body))\n4028:        ks = _rpc_short_name(k)\nZ_EXTRA\nEXISTS True SIZE 3356\nTYPE list N 148 SAMPLE ['queryCoinTaskPanel', 'completeExerciseTasks', 'sportsCheck_in', 'queryCoinBubbleModule', 'receiveCoinAsset', 'join', 'openAndJoinFirst', 'go']\nK_IN_EXTRA []\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:19:21Z",
+    "elapsed_ms": 296,
+    "cmd_sha256": "e1b22b602b35ac5c",
+    "cmd_len": 840,
+    "cmd_head": "echo SES_Y1; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
