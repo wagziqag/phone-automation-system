@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:42:50Z",
+  "schema_version": "2",
+  "cmd_id": "c1146f9b80f3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c1146f9b80f3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F18\nREPLAY_N 584 COUNTS {\"C2_OTHER\": 413, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 26}\nC3_DENY [\"consumeprop\", \"donate\", \"exchangebenefit\", \"exchangeprop\", \"exchangetree\"]\nC2_HOT [\"cook\", \"familyeattogether\", \"receiveallpointbyuser\", \"receivecoinasset\", \"receiveevent\", \"receivefamilyaward\", \"receivefarmawards\", \"receivefarmdrawtimestaskaward\", \"receivefarmtaskaward\", \"receivemoneytreereward\", \"receiveorchardrights\", \"receiveorchardvisitaward\", \"receivepointbyuser\", \"receivereplicataskaward\"]\nC1_READ [\"check\", \"checkandcreateextracollect\", \"checksesamecanrun\", \"getallbooklist\", \"getanswerinfo\", \"getauthcode\", \"getballoonsreadytocollect\", \"getcharityaccount\", \"getcurrentballoonsbytarget\", \"getfengdiedata\", \"getmallhome\", \"getmallitemdetail\", \"getmd5\", \"getproduct\"]\nZ_FINAL\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.18, 0.21, 0.76, 0.83] BAND [0.7, 0.92] NOW_RATE 0.817\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 71 OTHER_ERR 15 FEED_AGE 30\nTOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 1} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 11 RISK_ERR 0\nVERDICT NORMAL NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:42:42Z",
+    "elapsed_ms": 495,
+    "cmd_sha256": "a616024cd737b7d3",
+    "cmd_len": 2522,
+    "cmd_head": "echo SES_F18; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
