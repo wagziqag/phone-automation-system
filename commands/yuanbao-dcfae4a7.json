@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G21; echo Z_PROC; timeout 20 python3 -c 'import os,glob; out=[]; [out.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:220])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"explore_server\" in open(p,\"rb\").read()]; [print(\"PID\",a,b) for a,b in out]' 2>&1 | head -c 600; echo Z_GATE3; timeout 15 grep -n 'def _post\\|def resolve\\|DRYRUN_PATHS\\|def canary' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py | head -12; echo Z_POST; timeout 12 sed -n '186,198p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; echo Z_CALLERS; timeout 25 grep -rn 'api/dryrun/execute\\|execute_dryrun(' /data/data/com.termux/files/home/Sesame-AG/serve-debug/*.py 2>/dev/null | head -18; echo Z_EXEC; timeout 12 sed -n '1091,1099p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo END",
+  "cmd": "echo SES_G21; echo Z_PROC; timeout 20 python3 -c 'import os,glob; out=[]; [out.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:220])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"explore_server\" in open(p,\"rb\").read()]; [print(\"PID\",a,b) for a,b in out]' 2>&1 | head -c 600; echo Z_GATE3; timeout 15 grep -n 'def _post\\|def resolve\\|DRYRUN_PATHS\\|def canary' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py | head -12; echo Z_POST; timeout 12 sed -n '186,198p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; echo Z_CALLERS; timeout 25 grep -rn 'api/dryrun/execute\\|execute_dryrun(' /data/data/com.termux/files/home/Sesame-AG/serve-debug/*.py 2>/dev/null | head -18; echo Z_EXEC; timeout 12 sed -n '1091,1099p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:37:04Z",
+  "request_id": "dcfae4a7-739f-47cc-8e08-5eaab3529575"
+}
