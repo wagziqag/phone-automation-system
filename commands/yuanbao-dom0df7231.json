@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [DOM0_BEGIN]; echo [DOM0_BEGIN]; timeout 40 python3 -c '\nimport urllib.request,json\ndef g(url,tag,t=4):\n    try:\n        with urllib.request.urlopen(url,timeout=t) as r: b=r.read().decode(\"utf-8\",\"ignore\")\n        print(\"[%s] %s %s\"%(tag,r.status,b[:180].replace(chr(10),\" \")))\n    except Exception as e: print(\"[%s] %s\"%(tag,type(e).__name__+\":\"+str(e)[:90]))\ng(\"http://127.0.0.1:18901/health\",\"MI9_GW\")\ng(\"http://127.0.0.1:18914/health\",\"MI9_ASRD\")\ng(\"http://127.0.0.1:19050/health\",\"MI9_KWS\")\ng(\"http://127.0.0.1:18900/health\",\"MI9_DSH\")\ng(\"http://192.168.43.103:18917/health\",\"LX04_CTLSRV\")\ng(\"http://192.168.43.103:18917/world\",\"LX04_WORLD\")\ng(\"http://192.168.43.103:18917/face\",\"LX04_FACE\")\n' </dev/null; echo [DOM0_END]; echo END; echo [DOM0_END]; echo END"
+}
