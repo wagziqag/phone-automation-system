@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:50:33Z",
+  "schema_version": "2",
+  "cmd_id": "0c11e11a86cd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c11e11a86cd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DUAL8_BEGIN\nROOT=0\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os,json,sys; D=sys.argv[1]; print(\"CFG_FILES\",[f.encode(\"unicode_escape\").decode(\"ascii\") for f in os.listdir(D) if f.endswith(\".json\")][:14]); [print(\"F\",f,\"KEYS\",[k for k in json.load(open(D+\"/\"+f)) if any(t in k.lower() for t in [\"autoresearch\",\"research\",\"explore\",\"enable\"])][:10]) for f in os.listdir(D) if f.endswith(\".json\") and os.path.getsize(D+\"/\"+f)<40000]\n                                                                                                                                                                                           ~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/json/__init__.py\", line 298, in load\n    return loads(fp.read(),\n        cls=cls, object_hook=object_hook,\n        parse_float=parse_float, parse_int=parse_int,\n        parse_consROOT=999\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os,json,sys; D=sys.argv[1]; print(\"CFG_FILES\",[f.encode(\"unicode_escape\").decode(\"ascii\") for f in os.listdir(D) if f.endswith(\".json\")][:14]); [print(\"F\",f,\"KEYS\",[k for k in json.load(open(D+\"/\"+f)) if any(t in k.lower() for t in [\"autoresearch\",\"research\",\"explore\",\"enable\"])][:10]) for f in os.listdir(D) if f.endswith(\".json\") and os.path.getsize(D+\"/\"+f)<40000]\n                                                                                                                                                                                           ~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/json/__init__.py\", line 298, in load\n    return loads(fp.read(),\n        cls=cls, object_hook=object_hook,\n        parse_float=parse_float, parse_int=parse_int,\n        parse_consZ1_JAVASWITCH\n162:            autoResearchEnabled = json.optBoolean(PREF_KEY_AUTO_RESEARCH, autoResearchEnabled);\n192:            json.put(PREF_KEY_AUTO_RESEARCH, autoResearchEnabled);\n267:                autoResearchEnabled = value;\n295:        editor.putBoolean(PREF_KEY_AUTO_RESEARCH, autoResearchEnabled);\n309:    public static volatile boolean autoResearchEnabled = true;\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:50:29Z",
+    "elapsed_ms": 451,
+    "cmd_sha256": "78866d194e840158",
+    "cmd_len": 764,
+    "cmd_head": "echo SES_DUAL8_BEGIN; for R in 0 999; do echo ROOT=$R; D=/st"
+  }
+}
