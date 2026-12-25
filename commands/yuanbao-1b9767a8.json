@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_SKILL1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; printf '%s\\n' '#!/data/data/com.termux/files/usr/bin/bash' '# canary_force: gate_tick dies -> force one tick, then restart 1800s cycle' 'SD=/data/data/com.termux/files/home/Sesame-AG/serve-debug' 'echo CANARY_FORCE_BEGIN' 'timeout 60 python3 -c '\\''import sys; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; r=gate3.canary_tick(force=True); print(\"FORCE\",r.get(\"ran\"),r.get(\"canary_pass\"))'\\''' 'if ! ps -A -o args | grep -q \"[g]ate_tick.sh\"; then setsid bash \"$SD/gate_tick.sh\" >/dev/null 2>&1 </dev/null & echo GT_RESTARTED; fi' 'echo CANARY_FORCE_END' > $B/canary_force.sh; chmod +x $B/canary_force.sh; echo WRITTEN=$(wc -l < $B/canary_force.sh); echo K2_DRY; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 350; echo K3_PS; timeout 8 ps -A -o pid,args | grep -E '[g]ate_tick.sh' | head -c 180; echo END",
+  "cmd": "echo SES_SKILL1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; printf '%s\\n' '#!/data/data/com.termux/files/usr/bin/bash' '# canary_force: gate_tick dies -> force one tick, then restart 1800s cycle' 'SD=/data/data/com.termux/files/home/Sesame-AG/serve-debug' 'echo CANARY_FORCE_BEGIN' 'timeout 60 python3 -c '\\''import sys; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; r=gate3.canary_tick(force=True); print(\"FORCE\",r.get(\"ran\"),r.get(\"canary_pass\"))'\\''' 'if ! ps -A -o args | grep -q \"[g]ate_tick.sh\"; then setsid bash \"$SD/gate_tick.sh\" >/dev/null 2>&1 </dev/null & echo GT_RESTARTED; fi' 'echo CANARY_FORCE_END' > $B/canary_force.sh; chmod +x $B/canary_force.sh; echo WRITTEN=$(wc -l < $B/canary_force.sh); echo K2_DRY; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 350; echo K3_PS; timeout 8 ps -A -o pid,args | grep -E '[g]ate_tick.sh' | head -c 180; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:05:15Z",
+  "request_id": "1b9767a8-030c-4d96-a4b4-8c080a671417"
+}
