@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V10; timeout 60 bash /data/data/com.termux/files/home/Sesame-AG/backup/canary_force.sh 2>&1 | head -c 300; echo Z_CS; timeout 20 python3 -c 'import sys,json; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; R=gate3.rules(); print(\"ALLOW_RISK\",R.get(\"canary_allow_risk\"),\"TICK_BUDGET\",gate3.TICK_BUDGET,\"INTERVAL\",gate3.TICK_INTERVAL_S,\"PATHS\",gate3.DRYRUN_PATHS); S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\"),\"DONE\",c.get(\"done_n\"),\"LAST\",[str(x.get(\"level\"))[:20] for x in (c.get(\"last_results\") or [])])' 2>&1 | head -c 800; echo END",
+  "cmd": "echo SES_V10; timeout 60 bash /data/data/com.termux/files/home/Sesame-AG/backup/canary_force.sh 2>&1 | head -c 300; echo Z_CS; timeout 20 python3 -c 'import sys,json; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; R=gate3.rules(); print(\"ALLOW_RISK\",R.get(\"canary_allow_risk\"),\"TICK_BUDGET\",gate3.TICK_BUDGET,\"INTERVAL\",gate3.TICK_INTERVAL_S,\"PATHS\",gate3.DRYRUN_PATHS); S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\"),\"DONE\",c.get(\"done_n\"),\"LAST\",[str(x.get(\"level\"))[:20] for x in (c.get(\"last_results\") or [])])' 2>&1 | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:15:21Z",
+  "request_id": "d298cd0d-3b5b-4367-9238-acb916058691"
+}
