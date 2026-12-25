@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:29:56Z",
+  "schema_version": "2",
+  "cmd_id": "744f3a0fddfc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "744f3a0fddfc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DUAL5_BEGIN\nR1_USERS\n\nException occurred while executing 'list':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\n\tat com.android.server.pm.UserManagerService.getUsers(UserManagerService.java:762)\n\tat com.andr\ncmd: Failure calling service package: Failed transaction (2147483646)\n\nR2_PKG999\n0\nR3_SYSLOG\n]: Alipay v12.12.30.8000 (code=212310)\\n19\\u65e5 13:14:10.53 [DataFlowHarness]: get() called with null context, deferring init\\n19\\u65e5 13:14:10.54 [AlipayAdapter]: Alipay loaded: pkg=com.eg.android.AlipayGphone\\n19\\u65e5 13:14:10.55 [AlipayAdapter]: Alipay hooks installed\\n19\\u65e5 13:14:12.90 [AlipayAdapter]: Alipay v12.12.30.8000 (code=212310)\\n19\\u65e5 13:18:05.75 [DataFlowHarness]: get() called with null context, deferring init\\n19\\u65e5 13:18:05.77 [AlipayAdapter]: Alipay loaded: pkg=com.eg.android.AlipayGphone\\n19\\u65e5 13:18:05.81 [AlipayAdapter]: Alipay hooks installed\\n19\\u65e5 13:18:10.01 [AlipayAdapter]: Alipay v12.12.30.8000 (code=212310)\\n19\\u65e5 13:32:20.78 [DataFlowHarness]: get() called with null context, deferring init\\n19\\u65e5 13:32:20.79 [AlipayAdapter]: Alipay loaded: pkg=com.eg.android.AlipayGphone\\n19\\u65e5 13:32:20.81 [AlipayAdapter]: Alipay hooks installed\\n19\nR4_ARS999\nKEYS ['iteration', 'best_iteration', 'best_score', 'best_feature', 'current_hypothesis', 'last_result', 'last_run_at', 'running', 'paused', 'stall_rounds', 'last_improve_at', 'stall_at', 'stall_signal', 'history']\nK iteration 76\nK best_iteration 15\nK running True\n\nR5_OWNER0\n-rw-rw----. 1 u0_a246 everybody 56990 Dec 25 09:24 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/auto_research_evidence.jsonl\n-rw-rw----. 1 u0_a246 everybody  1125 Dec 25 09:26 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/staEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:29:53Z",
+    "elapsed_ms": 316,
+    "cmd_sha256": "3957e0e828ca42d5",
+    "cmd_len": 1134,
+    "cmd_head": "echo SES_DUAL5_BEGIN; S=/storage/emulated/999/Android/media/"
+  }
+}
