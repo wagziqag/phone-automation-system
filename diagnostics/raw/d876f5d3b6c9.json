@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:52:51Z",
+  "schema_version": "2",
+  "cmd_id": "d876f5d3b6c9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d876f5d3b6c9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_999E\nFILE other.log HITS 0 SIZE 7094\nFILE record.log HITS 7 SIZE 567317\n   \"25\\u65e5 11:28:54.73 [RequestManager]: \\u5f53\\u524d\\u5904\\u4e8e\\u79bb\\u7ebf\\u72b6\\u6001\\uff0c\\u62e6\\u622a\\u8bf7\\u6c42: com.alipay.insmarketingbff.point.queryUserAccountInfo\"\n   \"25\\u65e5 12:25:25.82 [RequestManager]: \\u5f53\\u524d\\u5904\\u4e8e\\u79bb\\u7ebf\\u72b6\\u6001\\uff0c\\u62e6\\u622a\\u8bf7\\u6c42: com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\"\n   \"25\\u65e5 12:26:26.84 [RequestManager]: \\u5f53\\u524d\\u5904\\u4e8e\\u79bb\\u7ebf\\u72b6\\u6001\\uff0c\\u62e6\\u622a\\u8bf7\\u6c42: com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\"\n   \"25\\u65e5 12:27:23.84 [RequestManager]: \\u5f53\\u524d\\u5904\\u4e8e\\u79bb\\u7ebf\\u72b6\\u6001\\uff0c\\u62e6\\u622a\\u8bf7\\u6c42: com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\"\n   \"25\\u65e5 12:38:07.04 [RequestManager]: \\u5f53\\u524d\\u5904\\u4e8e\\u79bb\\u7ebf\\u72b6\\u6001\\uff0c\\u62e6\\u622a\\u8bf7\\u6c42: com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\"\n   \"25\\u65e5 12:39:28.42 [RequestManager]: \\u5f53\\u524d\\u5904\\u4e8e\\u79bb\\u7ebf\\u72b6\\u6001\\uff0c\\u62e6\\u622a\\u8bf7\\u6c42: alipay.antmember.biz.rpc.member.h5.queryPointCert\"\nFILE error.log HITS 10 SIZE 441380\n   \"25\\u65e5 06:34:01.97 [enableGameCenter.signIn err:]: [AntMember] Throwable error: org.json.JSONException: End of input at character 0 of \"\n   \"\\tat fansirsqi.xposed.sesame.task.antMember.AntMember.doRpcSignInClaim(AntMember.kt:1040)\"\n   \"\\tat fansirsqi.xposed.sesame.task.antMember.AntMember.access$doRpcSignInClaim(AntMember.kt:50)\"\n   \"25\\u65e5 06:34:01.97 [enableGameCenter.point err:]: [AntMember] Throwable error: org.json.JSONException: End of input at character 0 of \"\n   \"25\\u65e5 11:28:54.73 [enableGameCenter.signIn err:]: [AntMember] Throwable error: org.json.JSONException: End of input at character 0 of \"\n   \"25\\u65e5 11:28:54.73 [enableGameCenter.point err:]: [AntMember] Throwable error: org.json.JSONException: End of input at character 0 of \"\nFILE debug.log HITS 0 SIZE 11958\nFILE farm.log HITS 0 SIZE 13267\nFILE forest.log HITS 0 SIZE 9587\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:52:46Z",
+    "elapsed_ms": 245,
+    "cmd_sha256": "0a6b7062b9cacee6",
+    "cmd_len": 873,
+    "cmd_head": "echo SES_999E; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
