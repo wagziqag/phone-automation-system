@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:01:53Z",
+  "schema_version": "2",
+  "cmd_id": "516707dd7307",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "516707dd7307",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G32\nPUT_OK\nAMBIG_BEFORE 21 SAFE 5\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nRESOLVE index com.alipay.finaggexpbff.needle.welfareCenter.index \nRESOLVE invoke alipay.mrchservbase.mrchbusiness.sign.transcode.check \nRESOLVE record com.alipay.reading.game.dada.mdap.record \nRESOLVE v1 alipay.mrchservbase.mrchpoint.sqyj.homepage.signin.v1 \nRESOLVE queryenvironmentcertdetaillist alipay.antforest.forest.h5.queryEnvironmentCertDetailList \nHELD 16 UNIQUE_SUCCESS_EVIDENCE 1 {\"queryhomepage\": \"alipay.antforest.forest.h5.queryHomePage\"}\nPOLICY_UPDATED 1798182105 AMBIG_AFTER 16\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:01:46Z",
+    "elapsed_ms": 801,
+    "cmd_sha256": "6682a248681f3bff",
+    "cmd_len": 2531,
+    "cmd_head": "echo SES_G32; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
