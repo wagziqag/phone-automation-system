@@ -1,5 +1,5 @@
 {
- "step_index": 35,
+ "step_index": 39,
  "steps": [
   {
    "id": "S1",
@@ -324,6 +324,42 @@
    "artifacts": [
     "6eedf8de9b60"
    ]
+  },
+  {
+   "id": "VF1",
+   "status": "done",
+   "input": "语音兜底契约与事实源校正",
+   "output": "voice_fallback.py 八项契约 + voice_fallback_suite + facts.voice_fallback + facts_lint 门禁 + Z238-Z247；320/320 单测",
+   "artifacts": [
+    "1a02e035f8dd"
+   ]
+  },
+  {
+   "id": "VF2",
+   "status": "done",
+   "input": "真机探测与第一批判据盖章",
+   "output": "F18-F23 真机事实：18915/18918/19998 带码 port_absent、18916/18911 200 幽灵、pcm seg 32000B 持续落盘、19050 动态 rms；v28.5 部署门禁全绿",
+   "artifacts": [
+    "da5a86a460fa"
+   ]
+  },
+  {
+   "id": "VF3",
+   "status": "done",
+   "input": "Y122-Y125排查修复",
+   "output": "Y122 ls-l 列解析、Y123 自指断言、Y124 瞬时态固定200断言、Y125 CtlServer重启期假FAIL 全修；323/323 单测",
+   "artifacts": [
+    "4c9e67794f91"
+   ]
+  },
+  {
+   "id": "VF4",
+   "status": "done",
+   "input": "终验VF_SUITE与收敛判定",
+   "output": "v28.8 终验 VF_SUITE 14/14；P0 因 18917 不可达正确给 DEGRADED 未标绿；facts/manifest/redline ok",
+   "artifacts": [
+    "efe48902c414"
+   ]
   }
  ],
  "mqtt": {
@@ -354,5 +390,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T04:13:46Z"
+ "updated_at": "2026-12-25T05:04:57Z"
 }
