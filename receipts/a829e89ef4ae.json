@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "a829e89ef4ae",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P35K_BEGIN\nXTTS\nXCONNECT 0\nXGET 200 42318 153 ms\nBIND\n1:import asyncio, hashlib, os, subprocess, tempfile, threading, urllib.parse, wave, array\n2:from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer\n3:import edge_tts\n87:            return self._send(200, b\"ttsd v2 edge-tts 18915 /tts?text=\")\n104:    srv = ThreadingHTTPServer((\"0.0.0.0\", 18915), H)\n105:    print(\"ttsd v2 up port=18915 voice=%s\" % VOICE, flush=True)\n106:    srv.serve_forever()\nWAKETAIL\n2026-12-25 13:30:21 [tts-retry +179s] p18915 0 TimeoutError('timed out')\n2026-12-25 13:30:29 [tts-retry +187s] p18915 1 TimeoutError('timed out')\n2026-12-25 13:30:29 [tts-breaker +187s] edge-tts off for 300s, local only\nYB_P35K_END\nYB_P35K_SEND_END\n",
+  "output_b64": "WUJfUDM1S19CRUdJTgpYVFRTClhDT05ORUNUIDAKWEdFVCAyMDAgNDIzMTggMTUzIG1zCkJJTkQKMTppbXBvcnQgYXN5bmNpbywgaGFzaGxpYiwgb3MsIHN1YnByb2Nlc3MsIHRlbXBmaWxlLCB0aHJlYWRpbmcsIHVybGxpYi5wYXJzZSwgd2F2ZSwgYXJyYXkKMjpmcm9tIGh0dHAuc2VydmVyIGltcG9ydCBCYXNlSFRUUFJlcXVlc3RIYW5kbGVyLCBUaHJlYWRpbmdIVFRQU2VydmVyCjM6aW1wb3J0IGVkZ2VfdHRzCjg3OiAgICAgICAgICAgIHJldHVybiBzZWxmLl9zZW5kKDIwMCwgYiJ0dHNkIHYyIGVkZ2UtdHRzIDE4OTE1IC90dHM/dGV4dD0iKQoxMDQ6ICAgIHNydiA9IFRocmVhZGluZ0hUVFBTZXJ2ZXIoKCIwLjAuMC4wIiwgMTg5MTUpLCBIKQoxMDU6ICAgIHByaW50KCJ0dHNkIHYyIHVwIHBvcnQ9MTg5MTUgdm9pY2U9JXMiICUgVk9JQ0UsIGZsdXNoPVRydWUpCjEwNjogICAgc3J2LnNlcnZlX2ZvcmV2ZXIoKQpXQUtFVEFJTAoyMDI2LTEyLTI1IDEzOjMwOjIxIFt0dHMtcmV0cnkgKzE3OXNdIHAxODkxNSAwIFRpbWVvdXRFcnJvcigndGltZWQgb3V0JykKMjAyNi0xMi0yNSAxMzozMDoyOSBbdHRzLXJldHJ5ICsxODdzXSBwMTg5MTUgMSBUaW1lb3V0RXJyb3IoJ3RpbWVkIG91dCcpCjIwMjYtMTItMjUgMTM6MzA6MjkgW3R0cy1icmVha2VyICsxODdzXSBlZGdlLXR0cyBvZmYgZm9yIDMwMHMsIGxvY2FsIG9ubHkKWUJfUDM1S19FTkQKWUJfUDM1S19TRU5EX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-25T05:31:11Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
