@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:31:23Z",
+  "schema_version": "2",
+  "cmd_id": "1d0c7f0ed5b6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d0c7f0ed5b6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H7\n7:P=L(S+\"/config/rpc_risk_policy.json\"); C=L(S+\"/state/cooldown_state.json\"); H=L(S+\"/state/rpc_health.json\"); D=L(S+\"/state/dryrun_history.json\",[]); CS=L(S+\"/state/canary_schedule.json\")\n14:sh=S+\"/state/rpc_risk_shadow.jsonl\"; shn=sum(1 for _ in open(sh,encoding=\"utf8\",errors=\"ignore\")) if os.path.exists(sh) else 0\n16:print(\"BASELINE\",BL.get(\"risk_verify_n\"),\"VERIFY /\",BL.get(\"risk_ban_n\"),\"BAN\",\"HOT\",json.dumps(BL.get(\"hot_methods\"),ensure_ascii=True)[:220])\n20:norm=sum(1 for x in W if not x.get(\"ok\") and (\"whitelist\" in str(x.get(\"error\")) or \"ambiguous\" in str(x.get(\"error\"))))\n21:print(\"NORMALIZATION_ERR\",norm,\"RISK_ERR\",sum(1 for x in W if not x.get(\"ok\"))-norm)\n23:env=sum(1 for x in W if not x.get(\"ok\") and any(q in str(x.get(\"error\")) for q in (\"offline\",\"Connection refused\",\"timed out\",\"risk_policy\")))\n24:print(\"ENV_OR_POLICY_ERR\",env,\"GLOBAL_COOLDOWN\",gblock,\"METHOD_COOLDOWN\",max(0,cd-gblock))\n32:fnorm=sum(1 for x in FIXW if not x.get(\"ok\") and (\"whitelist\" in str(x.get(\"error\")) or \"ambiguous\" in str(x.get(\"error\"))))\n33:print(\"POST_FIX_N\",len(FIXW),\"OK\",fok,\"RATE\",frate,\"NORM_ERR\",fnorm,\"ERRS\",json.dumps(dict(ferr.most_common(4)),ensure_ascii=True)[:240])\n36:print(\"VERDICT\",verdict,\"NOTE\",\"UNKNOWN on stale bucket; normalization errors are NOT risk events\")\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:31:16Z",
+    "elapsed_ms": 36,
+    "cmd_sha256": "543ec317f61ca7af",
+    "cmd_len": 157,
+    "cmd_head": "echo SES_H7; grep -n 'norm\\|risk\\|RISK_ERR\\|POST_FIX\\|ENV_OR"
+  }
+}
