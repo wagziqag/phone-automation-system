@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F17S; timeout 20 python3 -c 'import json,itertools; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; L=list(itertools.islice((json.loads(x) for x in open(S+\"/rpc_risk_shadow.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()),5)); [print(\"SH\",json.dumps(x,ensure_ascii=True)[:190]) for x in L]; p=json.load(open(S+\"/proposals.active.json\",encoding=\"utf8\",errors=\"ignore\")); it=(p.get(\"items\") if isinstance(p,dict) else p) or []; print(\"ITEMS\",len(it)); [print(\"RAW\",json.dumps(x,ensure_ascii=True)[:190]) for x in it[:2]]' 2>&1 | head -c 1400; echo END",
+  "cmd": "echo SES_F17S; timeout 20 python3 -c 'import json,itertools; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; L=list(itertools.islice((json.loads(x) for x in open(S+\"/rpc_risk_shadow.jsonl\",encoding=\"utf8\",errors=\"ignore\") if x.strip()),5)); [print(\"SH\",json.dumps(x,ensure_ascii=True)[:190]) for x in L]; p=json.load(open(S+\"/proposals.active.json\",encoding=\"utf8\",errors=\"ignore\")); it=(p.get(\"items\") if isinstance(p,dict) else p) or []; print(\"ITEMS\",len(it)); [print(\"RAW\",json.dumps(x,ensure_ascii=True)[:190]) for x in it[:2]]' 2>&1 | head -c 1400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:40:35Z",
+  "request_id": "e7f614ee-e536-4f5c-8666-76c74cc5692f"
+}
