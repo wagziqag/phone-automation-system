@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:40:24Z",
+  "schema_version": "2",
+  "cmd_id": "13bee28f6142",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "13bee28f6142",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G23\nZ_DRYWL2\n                if isinstance(api, str):\n                    base.add(api.lower())\n            # 短方法名（trial 里 method 字段，如 queryHomePage）\n            if isinstance(c.get(\"method\"), str) and c[\"method\"]:\n                base.add(c[\"method\"].lower())\n    extra = load_json(os.path.join(share, \"config\", \"rpc_whitelist_extra.json\"), []) or []\n    if isinstance(extra, list):\n        for m in extra:\n            if isinstance(m, str) and m.strip():\n                base.add(m.strip().lower())\n    return sorted(base)\n\n\n\n\n# MARVIS_PATCH_20261109_reg: 审批注册表(state/approved_rpc.json) -> 树节点 registered 映射\ndef _registered_methods(share):\n    try:\n        reg = load_json(os.path.join(share, \"state\", \"approved_rpc.json\"), {}) or {}\n        return set((reg.get(\"methods\") or {}).keys())\n    except Exception:\n        return set()\n\n\ndef _reg_match(fid, approved):\n    m = str(fid or \"\")\n    if not m or not approved:\n        return False\n    cands = {m}\nZ_WATCH\n#!/data/data/com.termux/files/usr/bin/bash\n# MARVIS: explore_server(9527) + v59_feed 门禁链复算守护\nunset LD_PRELOAD\nSD=/data/data/com.termux/files/home/Sesame-AG/serve-debug\nLOG=/sdcard/es_wd.log\nFLOG=/sdcard/v59_feed.log\n\nwhile true; do\n  # P65-3: 优先用 /api/ping 轻量探活（毫秒级、语义明确），失败再回退整页探测\n  body=$(curl -s -m 3 http://127.0.0.1:9527/api/ping 2>/dev/null)\n  case \"$body\" in\n    *'\"pong\": true'*) code=200 ;;\n    *)\n      code=$(curl -s -m 3 -o /dev/null -w '%{http_code}' http://127.0.0.1:9527/ 2>/dev/null)\n      [ -z \"$code\" ] && code=000\n      ;;\n  esac\n  if [ \"$code\" != \"200\" ]; then\n    echo \"$(date '+%Y-%m-%d %H:%M:%S') down(code=$code) -> restart\" >> \"$LOG\"\n    cd \"$SD\" || exit 1\n    nohup setsid python3 -u explore_server.py >> \"$LOG\" 2>&1 < /dev/null &\n    sleep 8\n  fi\n  if ! pgrep -f \"v59_feed.py\" > /dev/null 2>&1; then\n    echo \"$(date '+%Y-%m-%d %H:%M:%S') feed_daemon down -> restart\" >> \"$LOG\"\n    cd \"$SD\" || exit 1\n    nohup setsid python3 -u v59_feed.py >> \"$FLOG\" 2>&1 < /dev/null &\n  fi\n  if ! pgrep -f \"v61_quota.py\" > /dev/null 2>&1; then\n    echo \"$(date '+%Y-%m-%d %H:%M:%S') quota_sched down -> restart\" >> \"$LOG\"\nZ_WPROC\nP 30491 /data/data/com.termux/files/usr/bin/sh -c echo SES_G23; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_DRYWL2; timeout 12 sed -n '1350,1378p' \nP 30499 timeout 15 python3 -c import glob; [print(\"P\",p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:160]) for p in glob.glob(\"/proc\nP 30501 python3 -c import glob; [print(\"P\",p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:160]) for p in glob.glob(\"/proc/[0-9]*/cmd\nZ_VIEW_SHAPE\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nN 631 DOT 107 SHORT 524\nSAMPLE [\"acceptgift\", \"achievebesharep2p\", \"actioncode\", \"advertisement\", \"alipay.antdodo.rpc.h5.collect\", \"alipay.antdodo.rpc.h5.consumeprop\"]\nBAD_N 36 BAD_DOT 26 BAD_SHORT 10\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:40:17Z",
+    "elapsed_ms": 421,
+    "cmd_sha256": "91a00a069e1aef56",
+    "cmd_len": 1244,
+    "cmd_head": "echo SES_G23; D=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
