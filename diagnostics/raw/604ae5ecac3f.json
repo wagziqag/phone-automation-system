@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:38:30Z",
+  "schema_version": "2",
+  "cmd_id": "604ae5ecac3f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "604ae5ecac3f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H22\nZ_ID\nuid=0(root) gid=0(root) groups=0(root) context=u:r:magisk:s0\n\nZ_PID\n26825\n\nZ_MAPS\nPID_VAR 26825\n6\nZ_TCP\n\nZ_8080\n000\nZ_LSP\nconfig\nlock\nlog\nlog.old\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:38:24Z",
+    "elapsed_ms": 922,
+    "cmd_sha256": "9d89e43fbfeed520",
+    "cmd_len": 663,
+    "cmd_head": "echo SES_H22; echo Z_ID; timeout 10 su -c 'id' 2>&1 | head -"
+  }
+}
