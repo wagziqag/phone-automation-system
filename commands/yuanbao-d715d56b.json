@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F1; D=/data/data/com.termux/files/home/Sesame-AG; echo JAVA; timeout 25 grep -rln 'CooldownManager\\|AntiRiskGate\\|RiskLevel\\|C3\\|riskLevel\\|quota\\|Quota' $D/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -30; echo PY; timeout 20 grep -rln 'security_guard\\|anti_risk\\|C3\\|risk_gate\\|quota' $D/serve-debug $D/core 2>/dev/null | head -20; echo Z_RM; timeout 14 sed -n '55,90p' $D/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt; echo END",
+  "cmd": "echo SES_F1; D=/data/data/com.termux/files/home/Sesame-AG; echo JAVA; timeout 25 grep -rln 'CooldownManager\\|AntiRiskGate\\|RiskLevel\\|C3\\|riskLevel\\|quota\\|Quota' $D/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -30; echo PY; timeout 20 grep -rln 'security_guard\\|anti_risk\\|C3\\|risk_gate\\|quota' $D/serve-debug $D/core 2>/dev/null | head -20; echo Z_RM; timeout 14 sed -n '55,90p' $D/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:11:16Z",
+  "request_id": "d715d56b-3bde-493b-b187-dfab3bcbbacd"
+}
