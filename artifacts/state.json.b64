@@ -1,5 +1,5 @@
 {
- "step_index": 31,
+ "step_index": 35,
  "steps": [
   {
    "id": "S1",
@@ -288,6 +288,42 @@
    "artifacts": [
     "7c0ce3f29e4a"
    ]
+  },
+  {
+   "id": "CAP1",
+   "status": "done",
+   "input": "capsule P0 [Z] 落地与事实源校正",
+   "output": "capsule_contract.py 七项契约、facts 校正(CX1-CX8)、present_sender/desk_sense/zero_pair 接线、capsule_p0_suite、Z225-Z236；310/310 单测",
+   "artifacts": [
+    "c80494de11f8"
+   ]
+  },
+  {
+   "id": "CAP2",
+   "status": "done",
+   "input": "真机部署与P0逐段验收",
+   "output": "v28.3 部署门禁全绿；真机 CAP_P0 11/12，暴露 Y120 空窗误判；F13 greet 脉冲实证",
+   "artifacts": [
+    "851921341659"
+   ]
+  },
+  {
+   "id": "CAP3",
+   "status": "done",
+   "input": "Y120排查修复与复验",
+   "output": "v28.4 修 Y120：dump_state+observed 三态；真机 CAP_P0 12/12、六维 6/6、HARU_LIVENESS 11/11；F16 self_restart 新设备态",
+   "artifacts": [
+    "cd5e2350b057"
+   ]
+  },
+  {
+   "id": "CAP4",
+   "status": "done",
+   "input": "Q1发送链回归与收敛排查",
+   "output": "Q1 发送链 CX15/CX16 接线真机盖章；Y121 doctor 路径修正后健康聚合正常；连跑稳定、门禁全绿",
+   "artifacts": [
+    "6eedf8de9b60"
+   ]
   }
  ],
  "mqtt": {
@@ -318,5 +354,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T03:44:48Z"
+ "updated_at": "2026-12-25T04:13:46Z"
 }
