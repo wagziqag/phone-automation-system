@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G12R; B=/data/data/com.termux/files/home/Sesame-AG/backup; if [ -f $B/rpc_autofill.py ]; then timeout 45 python3 $B/rpc_autofill.py --dry 2>&1 | head -c 2200; else echo NOFILE; fi; echo END",
+  "cmd": "echo SES_G12R; B=/data/data/com.termux/files/home/Sesame-AG/backup; if [ -f $B/rpc_autofill.py ]; then timeout 45 python3 $B/rpc_autofill.py --dry 2>&1 | head -c 2200; else echo NOFILE; fi; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:21:56Z",
+  "request_id": "da4d7a50-e24e-4dee-aa71-c90365c5c654"
+}
