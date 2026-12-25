@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:32:04Z",
+  "schema_version": "2",
+  "cmd_id": "0f643b121f80",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0f643b121f80",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TB3_BEGIN]\n[TB3_BEGIN]\n[TX_SUITE]\n[TX_引擎] OK {\"default_synth\": \"com.iflytek.vflynote\", \"expect\": \"com.iflytek.vflynote\"}\n[TX_131语义] OK {\"system_rate\": \"131\", \"kind\": \"system_percent\", \"speak_rate\": 1.0, \"never\": \"不直传 -r 131\"}\n[TX_locale] OK {\"locale\": \"zh-CN\", \"target\": \"zh-CN / Locale.CHINA\"}\n[TX_MI9引擎面] OK {\"mi9_engines\": \"[\\n  {\\n    \\\"name\\\": \\\"com.xiaomi.mibrain.speech\\\",\\n    \\\"label\\\": \\\"系统语音引擎\\\",\\n    \\\"default\\\": true\\n  }\\n]\", \"note\": \"MI9 无讯飞；TTS 实际在 LX04，术语不可混\"}\n[TX_ASR另一条链] OK {\"port\": 18914, \"model\": \"paraformer-zh-small\", \"pcm_side\": \"LX04\"}\n[TX_文本格式] OK {\"normal\": \"我一切正常呀\", \"ssml_rejected\": 2, \"tag_rejected\": 1, \"digits\": \"今天三点\"}\n[TX_探针模板] OK {\"rate\": 1.0, \"lang\": \"zh\", \"engine\": \"com.iflytek.vflynote\", \"played\": false}\n[TX_探针判读] OK {\"stdin\": \"stdin_encoding\", \"engine\": \"engine_not_selected\"}\n[TX_术语分工] OK {\"tts\": \"com.iflytek.vflynote\", \"asr\": \"paraformer-zh-small\"}\n[TX_预算复用] OK {\"budget_ms\": 800, \"route\": [\"iflytek\", \"edge-tts\", \"system-tts\"]}\n[TX_主链未破] OK {\"gw\": 200}\n[TX_SUITE] PASS=11 FAIL=0 []\n[TX_SUITE_END]\n[VF_REG]\n[VF_SUITE] PASS=13 FAIL=1 ['VF2_19998带码']\n[TB3_END]\nEND\n[TB3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:32:00Z",
+    "elapsed_ms": 5365,
+    "cmd_sha256": "c2451b67ea16f145",
+    "cmd_len": 361,
+    "cmd_head": "echo [TB3_BEGIN]; echo [TB3_BEGIN]; export AGENT_PROJECT_ROO"
+  }
+}
