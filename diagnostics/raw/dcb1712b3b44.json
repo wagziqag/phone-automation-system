@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:39:24Z",
+  "schema_version": "2",
+  "cmd_id": "dcb1712b3b44",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dcb1712b3b44",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H23\nZ_MAPS6\n758f42c000-758f473000 r-xp 00000000 103:36 2367242                       /data/data/com.eg.android.AlipayGphone/app_sesame_libs/libdexkit.so\n758f476000-758f478000 r--p 00046000 103:36 2367242                       /data/data/com.eg.android.AlipayGphone/app_sesame_libs/libdexkit.so\n758f47b000-758f47c000 rw-p 00047000 103:36 2367242                       /data/data/com.eg.android.AlipayGphone/app_sesame_libs/libdexkit.so\n758f486000-758f567000 r-xp 00000000 103:36 2367241                       /data/data/com.eg.android.AlipayGphone/app_sesame_libs/libchecker.so\n758f56a000-758f574000 r--p 000e0000\nZ_CONFIG\ntotal 560\n-rwxr-xr-x 1 root root  45056 2026-12-09 09:22 modules_config.db\n-rwxr-xr-x 1 root root  32768 2026-12-25 14:01 modules_config.db-shm\n-rwxr-xr-x 1 root root 416152 2026-12-25 14:01 modules_config.db-wal\n-rwxr-xr-x 1 root root  32768 2026-10-17 10:15 modules_config.db.bak_marvis_reenable_1792203302\n-rwxr-xr-x 1 root root  45056 2026-10-25 08:58 modules_config.db.bak_marvis_v38_1792889900\n\nZ_LOG\n[vendor.audio.offload.multiple.enabled]: [false]\n[vendor.audio.offload.passthrough]: [false]\n[vendor.audio.offload.track.enable]: [false]\n[ 2026-12-25T15:32:04.001     1000:  2796:  2796 E/LSPosed-Bridge  ] java.lang.NoSuchFieldError: com.android.systemui.statusbar.policy.MiuiClock#mMiuiStatusBarClockController\n[ 2026-12-25T15:58:51.003     1000:  2796:  2796 E/LSPosed-Bridge  ] java.lang.NoSuchFieldError: com.android.systemui.statusbar.policy.MiuiClock#mMiuiStatusBarClockController\n[ 2026-12-25T16:26:23.004     1000:  2796:  2796 E/LSPosed-Bridge  ] java.lang.NoSuchFieldError: com.android.systemui.statusbar.policy.MiuiClock#mMiuiStatusBarClockController\n[ 2026-12-25T16:54:27.001     1000:  \nZ_APK\n-rw------- 1 u0_a264 u0_a264 41281458 2026-12-25 09:49 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:39:18Z",
+    "elapsed_ms": 745,
+    "cmd_sha256": "6a8ef339eff95fc4",
+    "cmd_len": 559,
+    "cmd_head": "echo SES_H23; echo Z_MAPS6; timeout 12 su -c 'cat /proc/2682"
+  }
+}
