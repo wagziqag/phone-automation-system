@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P36I_BEGIN; timeout 25 adb -s 192.168.43.103:5555 shell \"echo Z3JlcCAtbiAiQVBJX0NNRCIgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvc2F5ZC5weSB8IGhlYWQgLTIKZ3JlcCAtbiAiemhvIiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5IHwgaGVhZCAtMgpncmVwIC1uICInemgnIiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5IHwgaGVhZCAtMgpscyAtbCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5LmJha19WMzZfMjAyNjEyMjUKcHMgLUEgLW8gUElELFBQSUQsQVJHUyB8IGdyZXAgc2F5ZC5weSB8IGdyZXAgLXYgZ3JlcAo= | base64 -d | sh\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P36I_END; echo YB_P36I_SEND_END",
+  "cmd": "echo YB_P36I_BEGIN; timeout 25 adb -s 192.168.43.103:5555 shell \"echo Z3JlcCAtbiAiQVBJX0NNRCIgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvc2F5ZC5weSB8IGhlYWQgLTIKZ3JlcCAtbiAiemhvIiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5IHwgaGVhZCAtMgpncmVwIC1uICInemgnIiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5IHwgaGVhZCAtMgpscyAtbCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5LmJha19WMzZfMjAyNjEyMjUKcHMgLUEgLW8gUElELFBQSUQsQVJHUyB8IGdyZXAgc2F5ZC5weSB8IGdyZXAgLXYgZ3JlcAo= | base64 -d | sh\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P36I_END; echo YB_P36I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:00:15Z",
+  "request_id": "13229f29-83dc-4cdb-9e95-41b5e7656a2a"
+}
