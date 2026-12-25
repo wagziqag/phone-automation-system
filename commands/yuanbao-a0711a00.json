@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DUAL6_BEGIN; A=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo U1_A_ROOT; timeout 10 ls -la \"$A\" 2>&1 | head -c 700; echo; echo U2_NEWEST; timeout 20 python3 -c 'import os,time,sys; R=sys.argv[1:]; L=[(time.time()-os.path.getmtime(os.path.join(dp,f)),os.path.join(dp,f)) for r in R for dp,dn,fn in os.walk(r) for f in fn]; L.sort(); [print(\"AGE\",int(a),p.replace(\"/storage/emulated/\",\"E/\")) for a,p in L[:14]]' \"$A\" \"$B\" 2>&1 | head -c 1600; echo U3_MODSTATUS0; timeout 8 python3 -c 'import os,sys; p=sys.argv[1]+\"/ModuleStatus.json\"; print(\"EXISTS\",os.path.exists(p)); print(open(p,encoding=\"utf8\",errors=\"ignore\").read().encode(\"unicode_escape\").decode(\"ascii\")[:220] if os.path.exists(p) else \"\")' \"$A\"; echo END",
+  "cmd": "echo SES_DUAL6_BEGIN; A=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo U1_A_ROOT; timeout 10 ls -la \"$A\" 2>&1 | head -c 700; echo; echo U2_NEWEST; timeout 20 python3 -c 'import os,time,sys; R=sys.argv[1:]; L=[(time.time()-os.path.getmtime(os.path.join(dp,f)),os.path.join(dp,f)) for r in R for dp,dn,fn in os.walk(r) for f in fn]; L.sort(); [print(\"AGE\",int(a),p.replace(\"/storage/emulated/\",\"E/\")) for a,p in L[:14]]' \"$A\" \"$B\" 2>&1 | head -c 1600; echo U3_MODSTATUS0; timeout 8 python3 -c 'import os,sys; p=sys.argv[1]+\"/ModuleStatus.json\"; print(\"EXISTS\",os.path.exists(p)); print(open(p,encoding=\"utf8\",errors=\"ignore\").read().encode(\"unicode_escape\").decode(\"ascii\")[:220] if os.path.exists(p) else \"\")' \"$A\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:30:21Z",
+  "request_id": "a0711a00-4bd4-459f-a419-ac1b9867c788"
+}
