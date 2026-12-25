@@ -1,5 +1,5 @@
 {
- "step_index": 47,
+ "step_index": 51,
  "steps": [
   {
    "id": "S1",
@@ -432,6 +432,42 @@
    "artifacts": [
     "e254b0555586"
    ]
+  },
+  {
+   "id": "SR1",
+   "status": "done",
+   "input": "分享架构核对落地映射表与语义分句",
+   "output": "ERROR_MAP 8类+SWITCH_TABLE+split_utterance 落 voice_fallback/tts_text_contract；v29.6 真机 TX 17/17 VF 15/15",
+   "artifacts": [
+    "5a758461959e"
+   ]
+  },
+  {
+   "id": "SR2",
+   "status": "done",
+   "input": "真机暴露Y135自指扫描",
+   "output": "Y135 裸扫描自指命中 turn_v3.py（注释+断言行）；CEIL 即时态 chunks4953/hits0、dev seq=4 kind=cam state=motion",
+   "artifacts": [
+    "2f50a44cb1a6"
+   ]
+  },
+  {
+   "id": "SR3",
+   "status": "done",
+   "input": "Y136与审计口径固化",
+   "output": "audit_scope 代码引用面 + Y135/Y136 字样入事实源；断言拼接改钉功能；本地 343/343",
+   "artifacts": [
+    "615a2bfc76dc"
+   ]
+  },
+  {
+   "id": "SR4",
+   "status": "done",
+   "input": "v29.8部署终验与收敛",
+   "output": "v29.8 cfg_hash 必回读；CODE_REF hits=0、MAP aligned 8类、TX17/VF15、MANIFEST135、facts/redline ok",
+   "artifacts": [
+    "615a2bfc76dc"
+   ]
   }
  ],
  "mqtt": {
@@ -462,5 +498,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T06:18:21Z"
+ "updated_at": "2026-12-25T06:52:39Z"
 }
