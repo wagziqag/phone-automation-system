@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F4; D=/data/data/com.termux/files/home/Sesame-AG; N=$D/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/bridge/NewRpcBridge.java; echo NECK; timeout 12 sed -n '190,215p' $N; echo DUR; timeout 12 sed -n '140,158p' $D/app/src/main/java/fansirsqi/xposed/sesame/hook/CooldownManager.java; echo CLASSIFY; timeout 12 sed -n '478,520p' $D/app/src/main/java/fansirsqi/xposed/sesame/hook/CooldownManager.java; echo QUOTA; timeout 14 grep -n 'def \\|QUOTA\\|limit\\|daily\\|C3\\|risk\\|deny' $D/serve-debug/v61_quota.py | head -26; echo END",
+  "cmd": "echo SES_F4; D=/data/data/com.termux/files/home/Sesame-AG; N=$D/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/bridge/NewRpcBridge.java; echo NECK; timeout 12 sed -n '190,215p' $N; echo DUR; timeout 12 sed -n '140,158p' $D/app/src/main/java/fansirsqi/xposed/sesame/hook/CooldownManager.java; echo CLASSIFY; timeout 12 sed -n '478,520p' $D/app/src/main/java/fansirsqi/xposed/sesame/hook/CooldownManager.java; echo QUOTA; timeout 14 grep -n 'def \\|QUOTA\\|limit\\|daily\\|C3\\|risk\\|deny' $D/serve-debug/v61_quota.py | head -26; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:14:19Z",
+  "request_id": "fde2c1f0-8d6e-4bb2-8431-9bc39766eb83"
+}
