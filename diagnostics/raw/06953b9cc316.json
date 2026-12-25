@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:45:44Z",
+  "schema_version": "2",
+  "cmd_id": "06953b9cc316",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "06953b9cc316",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P36B_BEGIN\n[CODE]\n\n\ndef speak_once(text):\n    \"\"\" (ms, interrupted)\"\"\"\n    t0 = time.time()\n    p = subprocess.Popen([API_CMD, '-e', API_ENGINE, '-l', 'zho', '-n', 'CN',\n                          '-r', '1.0', '-p', '1.0', text],\n                         stdout=subprocess.PIPE, stderr=subprocess.PIPE)\n    _cur['proc'] = p\n    _cur['text'] = text\n    interrupted = False\n    try:\n        while p.poll() is None:\n            if stop_hit():\n                interrupted = True\n[HB0]\n{\"ts\":1798177231,\"rms\":7,\"peak\":32,\"quiet\":96,\"thr\":200,\"floor\":60,\"ring\":\"7,7,5,5,5,5,4,4\",\"state\":\"gated\",\"paused\":false}[T1 -l zh arg]\nRC=0 DUR=7\n[T2 stdin]\nRC=0 DUR=5\n[T3 -l zho control]\nRC=0 DUR=4\n[T4 -l zh + -e iflytek]\nRC=0 DUR=4\n[HB1]\n{\"ts\":1798177231,\"rms\":7,\"peak\":32,\"quiet\":96,\"thr\":200,\"floor\":60,\"ring\":\"7,7,5,5,5,5,4,4\",\"state\":\"gated\",\"paused\":false}[SAYDLOG]\n12-25 13:45:09 sayd v2.3 up port=18912 engine=auto\n12-25 13:45:09 warmup started\n12-25 13:45:27 sayd v2.3 up port=18912 engine=auto\n12-25 13:45:27 warmup started\nYB_P36B_END\nYB_P36B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:45:40Z",
+    "elapsed_ms": 20646,
+    "cmd_sha256": "729b8066c27d27ce",
+    "cmd_len": 1713,
+    "cmd_head": "echo YB_P36B_BEGIN; timeout 150 adb -s 192.168.43.103:5555 s"
+  }
+}
