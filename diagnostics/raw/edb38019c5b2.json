@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:52:18Z",
+  "schema_version": "2",
+  "cmd_id": "edb38019c5b2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "edb38019c5b2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB6R_BEGIN]\n[VB6_BEGIN]\n[ZIP] 259043\n[VERIFY] 包内 VERSION=v28.6 cfg_hash=95e7ff26a24b4b582fd9269fc3e1ef39c08e71e3d596e9e98fb8fb5b5c6b4529\n[END]\n[VF]\n[VF3_pcm四态] OK {\"state\": \"active\", \"segs\": 11, \"sizes\": [32000], \"seg_bytes\": 32000}\n[VF8_听有活跃段] OK {\"state\": \"active\", \"note\": \"F22 seg 持续落盘，/ear rms=0 不代表段停更\"}\n[VF_UNKNOWN窗] OK {\"unknown\": \"unscored_but_recorded\", \"frozen\": true, \"degrade_to\": [\"device\", \"touch\", \"world\"]}\n[VF_SUITE] PASS=12 FAIL=2 ['VF2_no_route200', 'VF2_bad200']\n[GATES]\n{\"facts_version\": \"v28.6\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v28.6\", \"declared\": 133, \"verified\": 133, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[VB6_END]\nEND\n[VB6R_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:52:11Z",
+    "elapsed_ms": 4392,
+    "cmd_sha256": "04b3701d59131894",
+    "cmd_len": 1123,
+    "cmd_head": "echo [VB6R_BEGIN]; echo [VB6_BEGIN]; export STATE_FILE=$HOME"
+  }
+}
