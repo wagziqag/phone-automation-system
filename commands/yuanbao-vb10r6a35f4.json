@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [VB10R_BEGIN]; echo [VB10_BEGIN]; export AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_PRESENT_SEND=1; cd $HOME/termux-agent; echo [CTL]; timeout 20 python3 -c '\nimport urllib.request,json\nfor p in (\"/health\",\"/ear\",\"/dev\"):\n    try:\n        with urllib.request.urlopen(\"http://192.168.43.103:18917\"+p,timeout=4) as r: print(\"[C]\",p,r.status,r.read().decode()[:110])\n    except Exception as e: print(\"[C]\",p,type(e).__name__,str(e)[:45])\n' </dev/null; echo [P0_RETRY]; timeout 60 python3 scripts/capsule_p0_suite.py 2>&1 | grep -E '^\\[CX4|^\\[CX0|^\\[CAP_P0\\]'; echo [VB10_END]; echo END; echo [VB10R_END]; echo END"
+}
