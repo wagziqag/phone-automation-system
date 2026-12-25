@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:27:05Z",
+  "schema_version": "2",
+  "cmd_id": "ae43f193e2ce",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ae43f193e2ce",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DUAL2_BEGIN\nROOT=0\nDIR True\nFILES ['p70_skill_bloat.json', 'noev_probe2.json', 'dryrun_whitelist.json', 'telemetry_merge_anchor.json', 'v11_batch_c_result.json', 'env_proposals.json', 'approved_api_backfill.json', 'rpc_autoconfig_suggest.json']\nAGES {'research_state.json': 33, 'exploration_tree.json': 104, 'auto_research_evidence.jsonl': 129, 'canary_schedule.json': 857, 'dryrun_history.json': 857}\nRS 1828 0 20749 deferred (budget)\nTREE 350 2991\nCS 117 4\nROOT=999\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import os,json,time,sys; S=sys.argv[1]; print(\"DIR\",os.path.isdir(S)); print(\"FILES\",[f.encode(\"unicode_escape\").decode(\"ascii\") for f in os.listdir(S) if f.endswith(\".json\")][:8] if os.path.isdir(S) else []); print(\"AGES\",{f:int(time.time()-os.path.getmtime(S+\"/\"+f)) for f in [\"research_state.json\",\"exploration_tree.json\",\"auto_research_evidence.jsonl\",\"canary_schedule.json\",\"dryrun_history.json\"] if os.path.exists(S+\"/\"+f)}); d=json.load(open(S+\"/research_state.json\")); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"inconclusive\"),d.get(\"lastVerdict\"),str(d.get(\"lastCandidate\"))[:24].encode(\"unicode_escape\").decode(\"ascii\")); t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or []; print(\"TREE\",len(n),sum(int(y.get(\"seen\") or 0) for y in n if str(y.get(\"kind\"))==\"rpc_observe\")); c=json.lEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:27:02Z",
+    "elapsed_ms": 1636,
+    "cmd_sha256": "f9d93685436b2f0c",
+    "cmd_len": 1113,
+    "cmd_head": "echo SES_DUAL2_BEGIN; for R in 0 999; do echo ROOT=$R; S=/st"
+  }
+}
