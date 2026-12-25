@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_UID1_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo X1_INSTALL; timeout 10 sed -n '305,325p' $H/extension/ExtensionModule.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1300])'; echo X2_UIDAPI; timeout 12 grep -rn 'myUserId\\|myUid()\\|UserHandle\\|userId\\|getUserId' $H --include=*.java --include=*.kt | head -14; echo X3_SAVE; timeout 10 grep -n 'saveToDisk\\|ensureLoaded\\|FileWriter\\|FileOutputStream\\|JSONObject.*put' $H/autoresearch/ResearchState.java | head -20; echo X4_SAVEBODY; timeout 10 sed -n '20,75p' $H/autoresearch/ResearchState.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2400])'; echo END",
+  "cmd": "echo SES_UID1_BEGIN; H=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo X1_INSTALL; timeout 10 sed -n '305,325p' $H/extension/ExtensionModule.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1300])'; echo X2_UIDAPI; timeout 12 grep -rn 'myUserId\\|myUid()\\|UserHandle\\|userId\\|getUserId' $H --include=*.java --include=*.kt | head -14; echo X3_SAVE; timeout 10 grep -n 'saveToDisk\\|ensureLoaded\\|FileWriter\\|FileOutputStream\\|JSONObject.*put' $H/autoresearch/ResearchState.java | head -20; echo X4_SAVEBODY; timeout 10 sed -n '20,75p' $H/autoresearch/ResearchState.java | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:2400])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:41:21Z",
+  "request_id": "500bcbe7-4593-4cca-8229-121e364fa5f0"
+}
