@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:55:55Z",
+  "schema_version": "2",
+  "cmd_id": "6a17526cc617",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6a17526cc617",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H25\nZ_PKGPATH\npackage:/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk\n\nZ_MODPKG\npackage:fansirsqi.xposed.sesame\npackage:io.github.lazyimmortal.sesame\n\nZ_LSPDB\n/system/bin/sh: python3: inaccessible or not found\nZ_APKCHK\nMD5 4fc1f26c42c18668\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:55:51Z",
+    "elapsed_ms": 604,
+    "cmd_sha256": "f46c6840019cd143",
+    "cmd_len": 921,
+    "cmd_head": "echo SES_H25; echo Z_PKGPATH; timeout 12 su -c 'cmd package "
+  }
+}
