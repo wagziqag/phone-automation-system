@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:44:13Z",
+  "schema_version": "2",
+  "cmd_id": "8087215bcd06",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8087215bcd06",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F19\nFINAL_REPLAY 584 {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nHOT_RULE [\"usefarmfood\", \"cook\", \"familyeattogether\", \"completetask\"]\nZ_CHECK_UP\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.18, 0.21, 0.76, 0.83] BAND [0.7, 0.92] NOW_RATE 0.817\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 71 OTHER_ERR 15 FEED_AGE 30\nTOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 1} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 11 RISK_ERR 0\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nVERDICT NORMAL NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:44:08Z",
+    "elapsed_ms": 593,
+    "cmd_sha256": "eb1c8099a50b7b76",
+    "cmd_len": 2816,
+    "cmd_head": "echo SES_F19; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
