@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35J_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; echo RETRY; timeout 12 $X \"grep -c tts-retry /sdcard/LX04/wake.log; tail -3 /sdcard/LX04/wake.log\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo FACES; timeout 25 $X \"/data/data/com.termux/files/usr/bin/python3 $T/lx_face_guard.py\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo WATCH; timeout 12 $X \"tail -3 /sdcard/LX04/watch.log\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo MI9TTS; timeout 20 python3 -c \"import http.client,time;t=time.time();c=http.client.HTTPConnection(\\\"127.0.0.1\\\",18915,timeout=8);c.request(\\\"GET\\\",\\\"/tts?text=zi\\\");r=c.getresponse();b=r.read();print(r.status,len(b),int((time.time()-t)*1000),\\\"ms\\\")\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo CNT; timeout 12 ps ax | grep -c \"[t]tsd2.py\"; echo YB_P35J_END; echo YB_P35J_SEND_END",
+  "cmd": "echo YB_P35J_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; echo RETRY; timeout 12 $X \"grep -c tts-retry /sdcard/LX04/wake.log; tail -3 /sdcard/LX04/wake.log\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo FACES; timeout 25 $X \"/data/data/com.termux/files/usr/bin/python3 $T/lx_face_guard.py\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo WATCH; timeout 12 $X \"tail -3 /sdcard/LX04/watch.log\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo MI9TTS; timeout 20 python3 -c \"import http.client,time;t=time.time();c=http.client.HTTPConnection(\\\"127.0.0.1\\\",18915,timeout=8);c.request(\\\"GET\\\",\\\"/tts?text=zi\\\");r=c.getresponse();b=r.read();print(r.status,len(b),int((time.time()-t)*1000),\\\"ms\\\")\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo CNT; timeout 12 ps ax | grep -c \"[t]tsd2.py\"; echo YB_P35J_END; echo YB_P35J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:28:34Z",
+  "request_id": "420bea1f-785d-4fc2-9efa-dc389e5cd2dc"
+}
