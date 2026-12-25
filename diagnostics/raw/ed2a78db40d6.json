@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:51:20Z",
+  "schema_version": "2",
+  "cmd_id": "ed2a78db40d6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ed2a78db40d6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G30\nPUT_OK\nPOST_WL {\"ok\": true, \"added\": [\"invitep2p\"], \"total\": 163}\nAMBIG_TOTAL 21 SAFE 5 KEEP 16\nSAFE_MAP {\"index\": \"com.alipay.finaggexpbff.needle.welfareCenter.index\", \"invoke\": \"alipay.mrchservbase.mrchbusiness.sign.transcode.check\", \"record\": \"com.alipay.reading.game.dada.mdap.record\", \"v1\": \"alipay.mrchservbase.mrchpoint.sqyj.homepage.signin.v1\", \"queryenvironmentcertdetaillist\": \"alipay.antforest.forest.h5.queryEnvironmentCertDetailList\"}\nKEEP [[\"consumeprop\", \"C3_SKIP\"], [\"exchangebenefit\", \"C3_SKIP\"], [\"exchangetree\", \"C3_SKIP\"], [\"finish\", \"SRC_HITS_2\"], [\"go\", \"SRC_HITS_3\"], [\"home\", \"SRC_HITS_2\"], [\"homepage\", \"SRC_HITS_3\"], [\"join\", \"SRC_HITS_2\"], [\"query\", \"SRC_HITS_6\"], [\"queryareatrees\", \"SRC_HITS_5\"]]\nREPORT_SAVED\nCHECK_UPGRADED\nZ_CHECK\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.133\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 41 OTHER_ERR 28 FEED_AGE 238\nTOP_ERR {\"not in whitelist\": 29, \"<urlopen error [Errno 111] Con\": 13, \"offline\": 9} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 29 RISK_ERR 23\nENV_OR_POLICY_ERR 10 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:51:13Z",
+    "elapsed_ms": 641,
+    "cmd_sha256": "7cf2d7e5dd286f7f",
+    "cmd_len": 2803,
+    "cmd_head": "echo SES_G30; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
