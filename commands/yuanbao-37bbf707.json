@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H13R2; echo Z_LOGCAT; timeout 12 logcat -d -t 80 2>&1 | tail -20 | head -c 900; echo Z_AMLOG; timeout 10 logcat -d -t 120 -s ActivityManager ActivityTaskManager 2>&1 | grep -iE 'alipay|start|denied|abort' | tail -12 | head -c 700; echo Z_PROCS; timeout 12 python3 -c 'import glob; n=0; [0 for p in glob.glob(\"/proc/[0-9]*/cmdline\")]; print(\"VISIBLE_PROCS\",len(glob.glob(\"/proc/[0-9]*/cmdline\")))'; echo Z_999; timeout 12 sh -c 'ls -lt /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/ 2>/dev/null | head -5' | head -c 300; echo END",
+  "cmd": "echo SES_H13R2; echo Z_LOGCAT; timeout 12 logcat -d -t 80 2>&1 | tail -20 | head -c 900; echo Z_AMLOG; timeout 10 logcat -d -t 120 -s ActivityManager ActivityTaskManager 2>&1 | grep -iE 'alipay|start|denied|abort' | tail -12 | head -c 700; echo Z_PROCS; timeout 12 python3 -c 'import glob; n=0; [0 for p in glob.glob(\"/proc/[0-9]*/cmdline\")]; print(\"VISIBLE_PROCS\",len(glob.glob(\"/proc/[0-9]*/cmdline\")))'; echo Z_999; timeout 12 sh -c 'ls -lt /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/ 2>/dev/null | head -5' | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:59:13Z",
+  "request_id": "37bbf707-6be7-417c-abd2-bd83217dc88d"
+}
