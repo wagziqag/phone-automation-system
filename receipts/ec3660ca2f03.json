@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "ec3660ca2f03",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_G6\nWRITER_UID None ITER 1877 ACC 0 RUNNING True\nZ_PKG\nAPK Sesame-TK-universal-0.9.9-writerobs-debug.apk 41281458\nZ_CMD\n\nException occurred while executing 'install':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermission(UserManagerService.java:2395)\n\tat com.android.server.pm.UserManagerServiEND\n",
+  "output_b64": "U0VTX0c2CldSSVRFUl9VSUQgTm9uZSBJVEVSIDE4NzcgQUNDIDAgUlVOTklORyBUcnVlClpfUEtHCkFQSyBTZXNhbWUtVEstdW5pdmVyc2FsLTAuOS45LXdyaXRlcm9icy1kZWJ1Zy5hcGsgNDEyODE0NTgKWl9DTUQKCkV4Y2VwdGlvbiBvY2N1cnJlZCB3aGlsZSBleGVjdXRpbmcgJ2luc3RhbGwnOgpqYXZhLmxhbmcuU2VjdXJpdHlFeGNlcHRpb246IFlvdSBlaXRoZXIgbmVlZCBNQU5BR0VfVVNFUlMgb3IgQ1JFQVRFX1VTRVJTIHBlcm1pc3Npb24gdG86IHF1ZXJ5IHVzZXJzCglhdCBjb20uYW5kcm9pZC5zZXJ2ZXIucG0uVXNlck1hbmFnZXJTZXJ2aWNlLmNoZWNrTWFuYWdlT3JDcmVhdGVVc2Vyc1Blcm1pc3Npb24oVXNlck1hbmFnZXJTZXJ2aWNlLmphdmE6MjM5NSkKCWF0IGNvbS5hbmRyb2lkLnNlcnZlci5wbS5Vc2VyTWFuYWdlclNlcnZpRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-25T05:58:37Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
