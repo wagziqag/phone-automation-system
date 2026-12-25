@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:56:28Z",
+  "schema_version": "2",
+  "cmd_id": "a7faa97ea705",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a7faa97ea705",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W5\n1068:def _resolve_rpc_fqn(share, method):\n1069-    \"\"\"short/simple name -> full rpc method used by Java requestString.\"\"\"\n1070-    m = str(method or \"\").strip()\n1071-    if not m:\n1072-        return None, \"empty_method\"\n1073-    if m.startswith(\"com.alipay.\"):\n1074-        return m, \"\"\n1075-    if m.startswith(\"alipay.\"):\n1076-        return \"com.\" + m, \"\"\n1077-    mp = {}\n1078-    try:\n1079-        with open(os.path.join(share, \"config\", \"rpc_fqn_map.json\"), encoding=\"utf-8\") as f:\n1080-            mp = (json.load(f) or {}).get(\"map\") or {}\n1081-    except Exception:\n1082-        mp = {}\n1083-    cand = mp.get(m.lower()) or []\n1084-    if len(cand) == 1:\n1085-        return cand[0], \"\"\n1086-    if len(cand) > 1:\n1087-        return None, \"ambiguous_method: \" + \"|\".join(cand)\n1088-    return None, \"no_fqn_mapping: \" + m\n1089-\n1090-\n1091-def execute_dryrun(share, body):\n1092-    method = (body or {}).get(\"rpc_method\") or (body or {}).get(\"method\") or \"\"\n1093-    params = (body or {}).get(\"params\", {}) or {}\n1094-    wl = dryrun_whitelist(share)\nZ_KEYS\nSM_TYPE dict N 732\nSM_SAMPLE ['queryCoinTaskPanel', 'completeExerciseTasks', 'sportsCheck_in', 'queryCoinBubbleModule']\nSM_VAL0 查询金币任务面板\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:56:21Z",
+    "elapsed_ms": 145,
+    "cmd_sha256": "508b92a3ecedb4eb",
+    "cmd_len": 540,
+    "cmd_head": "echo SES_W5; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
