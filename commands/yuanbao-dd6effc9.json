@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_X7; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 15 grep -n 'whitelist\\|WHITELIST\\|617\\|lower()' $E | head -22; echo Z2_SET; timeout 30 python3 -c 'import json,urllib.request; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; b=json.dumps({\"methodName\":\"zzz_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); w=set(str(x).lower() for x in (json.loads(urllib.request.urlopen(r,timeout=10).read().decode()).get(\"whitelist\") or [])); sv=set(k.lower() for k in json.load(open(S+\"/saved_methods.json\")).keys()); rt=set(str(x).split(\".\")[-1].lower() for x in json.load(open(S+\"/alipay_version.json\")).get(\"methods\") or []); print(\"617\",len(w),\"SAVED\",len(sv),\"RT_TAIL\",len(rt)); print(\"617_IN_SAVED\",len(w&sv),\"617_IN_RT\",len(w&rt),\"SAVED_IN_617\",len(sv&w)/max(len(sv),1)); print(\"RT_TAIL_NOT_IN_617\",len(rt-w),[x[:22] for x in sorted(rt-w)[:8]])' 2>&1 | head -c 1100; echo END",
+  "cmd": "echo SES_X7; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 15 grep -n 'whitelist\\|WHITELIST\\|617\\|lower()' $E | head -22; echo Z2_SET; timeout 30 python3 -c 'import json,urllib.request; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; b=json.dumps({\"methodName\":\"zzz_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); w=set(str(x).lower() for x in (json.loads(urllib.request.urlopen(r,timeout=10).read().decode()).get(\"whitelist\") or [])); sv=set(k.lower() for k in json.load(open(S+\"/saved_methods.json\")).keys()); rt=set(str(x).split(\".\")[-1].lower() for x in json.load(open(S+\"/alipay_version.json\")).get(\"methods\") or []); print(\"617\",len(w),\"SAVED\",len(sv),\"RT_TAIL\",len(rt)); print(\"617_IN_SAVED\",len(w&sv),\"617_IN_RT\",len(w&rt),\"SAVED_IN_617\",len(sv&w)/max(len(sv),1)); print(\"RT_TAIL_NOT_IN_617\",len(rt-w),[x[:22] for x in sorted(rt-w)[:8]])' 2>&1 | head -c 1100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:05:05Z",
+  "request_id": "dd6effc9-c6fd-4dcf-9718-3412788db693"
+}
