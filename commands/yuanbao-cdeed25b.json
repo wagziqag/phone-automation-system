@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F3; D=/data/data/com.termux/files/home/Sesame-AG; echo BRIDGE_HITS; timeout 20 grep -rn 'CooldownManager\\|RpcErrorClassifier\\|isBlocked\\|recordHit\\|isGlobalBlocked' $D/app/src/main --include=*.java --include=*.kt 2>/dev/null | head -34; echo Z_QUOTA; timeout 14 grep -n 'def \\|QUOTA\\|limit\\|200\\|30\\|20\\|daily\\|per_day\\|C3' $D/serve-debug/v61_quota.py | head -30; echo Z_CFGK; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; [print(\"F\",f,os.path.getsize(S+\"/state/\"+f) if os.path.exists(S+\"/state/\"+f) else -1) for f in [\"cooldown_state.json\",\"throttle_state.json\",\"rpc_health.json\"]]; p=S+\"/state/cooldown_state.json\"; print(\"CD\",json.dumps(json.load(open(p)),ensure_ascii=True)[:500] if os.path.exists(p) else \"MISSING\")' 2>&1 | head -c 1400; echo END",
+  "cmd": "echo SES_F3; D=/data/data/com.termux/files/home/Sesame-AG; echo BRIDGE_HITS; timeout 20 grep -rn 'CooldownManager\\|RpcErrorClassifier\\|isBlocked\\|recordHit\\|isGlobalBlocked' $D/app/src/main --include=*.java --include=*.kt 2>/dev/null | head -34; echo Z_QUOTA; timeout 14 grep -n 'def \\|QUOTA\\|limit\\|200\\|30\\|20\\|daily\\|per_day\\|C3' $D/serve-debug/v61_quota.py | head -30; echo Z_CFGK; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; [print(\"F\",f,os.path.getsize(S+\"/state/\"+f) if os.path.exists(S+\"/state/\"+f) else -1) for f in [\"cooldown_state.json\",\"throttle_state.json\",\"rpc_health.json\"]]; p=S+\"/state/cooldown_state.json\"; print(\"CD\",json.dumps(json.load(open(p)),ensure_ascii=True)[:500] if os.path.exists(p) else \"MISSING\")' 2>&1 | head -c 1400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:13:30Z",
+  "request_id": "cdeed25b-9948-4cb5-b6fa-784d4dc5767b"
+}
