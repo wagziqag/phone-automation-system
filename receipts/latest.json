@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "b451b33f791d",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "SES_H9\n22:print(\"NORMALIZATION_ERR\",norm,\"RISK_ERR\",sum(1 for x in W if not x.get(\"ok\"))-norm-env,\"ENV_DEGRADED\",env,\"RATE_POLLUTED\",env>0)\nZ_RUN\nNORMALIZATION_ERR 4 RISK_ERR 27 ENV_DEGRADED 27 RATE_POLLUTED True\nENV_OR_POLICY_ERR 27 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nPOST_FIX_N 53 OK 2 RATE 0.038 NORM_ERR 0 ERRS {\"?\": 26, \"offline\": 24, \"risk_policy_c3_deny\": 1}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
-  "output_b64": "U0VTX0g5CjIyOnByaW50KCJOT1JNQUxJWkFUSU9OX0VSUiIsbm9ybSwiUklTS19FUlIiLHN1bSgxIGZvciB4IGluIFcgaWYgbm90IHguZ2V0KCJvayIpKS1ub3JtLWVudiwiRU5WX0RFR1JBREVEIixlbnYsIlJBVEVfUE9MTFVURUQiLGVudj4wKQpaX1JVTgpOT1JNQUxJWkFUSU9OX0VSUiA0IFJJU0tfRVJSIDI3IEVOVl9ERUdSQURFRCAyNyBSQVRFX1BPTExVVEVEIFRydWUKRU5WX09SX1BPTElDWV9FUlIgMjcgR0xPQkFMX0NPT0xET1dOIDAgTUVUSE9EX0NPT0xET1dOIDEKUE9TVF9GSVhfTiA1MyBPSyAyIFJBVEUgMC4wMzggTk9STV9FUlIgMCBFUlJTIHsiPyI6IDI2LCAib2ZmbGluZSI6IDI0LCAicmlza19wb2xpY3lfYzNfZGVueSI6IDF9ClZFUkRJQ1QgU0xPV19ET1dOIE5PVEUgVU5LTk9XTiBvbiBzdGFsZSBidWNrZXQ7IG5vcm1hbGl6YXRpb24gZXJyb3JzIGFyZSBOT1QgcmlzayBldmVudHMKRU5ECg==",
-  "stderr": "",
-  "received_at": "2026-12-25T07:39:28Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "b7e13be1e3e6",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-25T07:45:04Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
