@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:36:33Z",
+  "schema_version": "2",
+  "cmd_id": "db8080e46ef9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "db8080e46ef9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R12\nFQN_USE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt:14: *   2 会员积分证书（queryPointCert + receivePointByUser）\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt:93:                val jo = parse(AntMemberRpcCall.queryPointCert(p, PAGE_SIZE))\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt:309:            \"queryPointCert\" to { AntMemberRpcCall.queryPointCert(1, 1) },\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt:360:        arr.put(probe(\"queryPointCert\") { AntMemberRpcCall.queryPointCert(1, 1) })\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt:381:        arr.put(probe(\"queryPointCert\") { AntMemberRpcCall.queryPointCert(1, 5) })\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/CapsuleHub.kt:66:        \"queryMemberSigninCalendar\", \"queryPointCert\", \"queryPointBallList\",\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMemberRpcCall.java:21:    public static String queryPointCert(int page, int pageSize) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMemberRpcCall.java:23:        return RequestManager.requestString(\"alipay.antmember.biz.rpc.member.h5.queryPointCert\", args1);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMemberRpcCall.java:38:        return RequestManager.requestString(\"alipay.merchant.kmdk.signIn\",\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMember.kt:1075:            queryPointCert(1, 8)\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMember.kt:2647:        private suspend fun queryPointCert(page: Int, pageSize: Int) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMember.kt:2649:                var s = AntMemberRpcCall.queryPointCert(page, pageSize)\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMember.kt:2670:                        queryPointCert(page + 1, pageSize)\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMember.kt:2677:                Log.printStackTrace(TAG, \"queryPointCert err:\", t)\nZ_MAP\nMAP {'signin': ['alipay.kbmemberprod.action.signIn', 'alipay.merchant.kmdk.signIn'], 'querypointcert': ['alipay.antmember.biz.rpc.member.h5.queryPointCert'], 'querypointballlist': ['com.alipay.gamecenteruprod.biz.rpc.v3.queryPointBallList'], 'querysigninball': ['com.alipay.gamecenteruprod.biz.rpc.v3.querySignInBall'], 'tasklistquery': [], 'merchantsign': []}\nCS_HIT 141 PASS 13\nRS 1865 0 None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:36:30Z",
+    "elapsed_ms": 297,
+    "cmd_sha256": "631c0b4459781223",
+    "cmd_len": 852,
+    "cmd_head": "echo SES_R12; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
