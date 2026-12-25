@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H13R1; timeout 12 cmd package dump com.eg.android.AlipayGphone 2>&1 | grep -iE 'stopped=|versionName|lastUpdateTime|suspended' | head -8 | head -c 400; echo Z_STARTW; timeout 15 am start --user 0 -W -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 400; echo; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo END",
+  "cmd": "echo SES_H13R1; timeout 12 cmd package dump com.eg.android.AlipayGphone 2>&1 | grep -iE 'stopped=|versionName|lastUpdateTime|suspended' | head -8 | head -c 400; echo Z_STARTW; timeout 15 am start --user 0 -W -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 400; echo; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:58:04Z",
+  "request_id": "cacaafd9-5684-43f4-af35-aed7dcdac947"
+}
