@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DIFF1; timeout 40 python3 -c 'import json,collections,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; v=json.load(open(S+\"/alipay_version.json\")); m=v.get(\"methods\") or []; print(\"RUNTIME_METHODS\",len(m),\"FEED_AGE\",v.get(\"feed_age_s\")); print(\"SAMPLE\",[str(x)[:48] for x in m[:8]]); d=json.load(open(S+\"/version_diff.json\")); en=d.get(\"entries\") or []; print(\"DIFF_ENTRIES\",len(en),\"KIND\",collections.Counter(str(x.get(\"kind\")) for x in en).most_common(),\"MODULE\",collections.Counter(str(x.get(\"module\")) for x in en).most_common(8)); print(\"ADDED_SAMPLE\",[str((x.get(\"added\") or [\"\"])[0])[:46] for x in en[:10]]); print(\"DIFF_KEYS\",list(d.keys()))' 2>&1 | head -c 1600; echo END",
+  "cmd": "echo SES_DIFF1; timeout 40 python3 -c 'import json,collections,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; v=json.load(open(S+\"/alipay_version.json\")); m=v.get(\"methods\") or []; print(\"RUNTIME_METHODS\",len(m),\"FEED_AGE\",v.get(\"feed_age_s\")); print(\"SAMPLE\",[str(x)[:48] for x in m[:8]]); d=json.load(open(S+\"/version_diff.json\")); en=d.get(\"entries\") or []; print(\"DIFF_ENTRIES\",len(en),\"KIND\",collections.Counter(str(x.get(\"kind\")) for x in en).most_common(),\"MODULE\",collections.Counter(str(x.get(\"module\")) for x in en).most_common(8)); print(\"ADDED_SAMPLE\",[str((x.get(\"added\") or [\"\"])[0])[:46] for x in en[:10]]); print(\"DIFF_KEYS\",list(d.keys()))' 2>&1 | head -c 1600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:49:48Z",
+  "request_id": "5426d554-e575-47e5-ad13-d87c181c5881"
+}
