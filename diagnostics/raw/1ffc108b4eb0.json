@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:10:55Z",
+  "schema_version": "2",
+  "cmd_id": "1ffc108b4eb0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1ffc108b4eb0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_ZT_PROBE_BEGIN\n[1] ID_AND_PACKAGES\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\npackage:com.termux\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.termux.tasker\n[2] TERMUX_MAIN\n    versionCode=118 minSdk=23 targetSdk=28\n    versionName=0.118.3.64\n    firstInstallTime=2026-12-01 14:53:18\n    lastUpdateTime=2026-12-11 17:01:12\n[3] TERMUX_GUI\n[4] SIG_MAIN\n    signatures=PackageSignatures{33019de [8aac902]}\n    installPermissionsFixed=true installStatus=1\n    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]\n[5] DOT_TERMUX\nboot\ntermux.properties\n[6] BOOT_DIR\n00-rootboot.sh\n60-lx-voice.sh\n70-lx-mqtt.sh\n70-lx-mqtt.sh.bak_broker_20261220\n[7] FLOAT_PROPS\n[8] PYTHON\nPython 3.14.10\n    import termuxgui; print(chr(84)+chr(71)+chr(95)+chr(79)+chr(75))\n    ^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'termuxgui'\n[9] BINS\npython3\npython3-config\npython3.14\npython3.14-config\n[10] PROCS\n 1641  1639 python3 haru_ctl.py\n 2564     1 busybox sh /data/adb/service.d/99-lx-sayd.sh.off\n 3005     1 sshd -f /data/data/com.termux/files/usr/etc/ssh/sshd_config_root\n12350  2564 python3 /data/data/com.termux/files/home/sayd.py\n12599 11656 com.termux\n13967     1 python3 /data/data/com.termux/files/home/lxwatch2.py\n18803     1 sh -c cd /data/data/com.termux/files/home/lx04 && LD_LIBRARY_PATH=/data/data/com.termux/files/usr/lib setsid nohup /data/data/com.termux/files/usr/bin/python3 agent_server.py >> /data/data/com.termux/files/home/lx04/logs/agent.log 2>&1 </dev/null &\n18804 18803 python3 agent_server.py\n18908 13967 [python3]\n22616 13967 python3 /data/data/com.termux/files/home/wake_daemon.py\n22636 13967 python3 /data/data/com.termux/files/home/wake_asr.py\n[11] APPOPS\nSYSTEM_ALERT_WINDOW: allow\n[12] HARU_FILES\n-rw-rw---- 1 u0_a56 sdcard_rw  8335 2026-12-24 11:31 /sdcard/Android/data/com.lx04.capsule/files/haru.html\n-rw-rw---- 1 u0_a56 sdcard_rw 43316 2026-12-24 11:25 /sdcard/Android/data/com.lx04.capsule/files/haru_core.js\nWWW\nlx04_verify.js\nparse_intent.js\nselftest_matrix.txt\nworld_bridge.js\nworld_core.js\n[13] MEM\nMemAvailable:     341160 kB\nHighFree:          59568 kB\nYB_ZT_PROBE_END\nYB_ZT_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:10:51Z",
+    "elapsed_ms": 8523,
+    "cmd_sha256": "48aff8cc0cf79733",
+    "cmd_len": 2691,
+    "cmd_head": "echo IyEvYmluL2Jhc2gKQT0iYWRiIC1zIDE5Mi4xNjguNDMuMTAzOjU1NTU"
+  }
+}
