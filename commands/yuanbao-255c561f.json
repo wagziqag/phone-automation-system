@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H22; echo Z_ID; timeout 10 su -c 'id' 2>&1 | head -c 120; echo; echo Z_PID; timeout 10 su -c 'pidof com.eg.android.AlipayGphone' 2>&1 | head -c 120; echo; echo Z_MAPS; P=$(timeout 8 su -c 'pidof com.eg.android.AlipayGphone' 2>/dev/null | tr -d '\\r' | awk '{print $1}'); echo PID_VAR \"$P\"; timeout 12 su -c \"cat /proc/$P/maps 2>/dev/null | grep -icE 'sesame|lsposed|xposed'\"; echo Z_TCP; timeout 10 su -c \"cat /proc/net/tcp 2>/dev/null | grep -i ':1F90 '\" | head -c 200; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_LSP; timeout 12 su -c 'ls /data/adb/lspd/ 2>/dev/null' | head -c 200; echo; echo END",
+  "cmd": "echo SES_H22; echo Z_ID; timeout 10 su -c 'id' 2>&1 | head -c 120; echo; echo Z_PID; timeout 10 su -c 'pidof com.eg.android.AlipayGphone' 2>&1 | head -c 120; echo; echo Z_MAPS; P=$(timeout 8 su -c 'pidof com.eg.android.AlipayGphone' 2>/dev/null | tr -d '\\r' | awk '{print $1}'); echo PID_VAR \"$P\"; timeout 12 su -c \"cat /proc/$P/maps 2>/dev/null | grep -icE 'sesame|lsposed|xposed'\"; echo Z_TCP; timeout 10 su -c \"cat /proc/net/tcp 2>/dev/null | grep -i ':1F90 '\" | head -c 200; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_LSP; timeout 12 su -c 'ls /data/adb/lspd/ 2>/dev/null' | head -c 200; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:37:43Z",
+  "request_id": "255c561f-f0c3-4afc-ab00-126baa28244a"
+}
