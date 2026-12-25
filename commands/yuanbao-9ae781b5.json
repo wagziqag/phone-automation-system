@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Z3; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo V2ROUTE; timeout 12 grep -n 'pending/approve\\|pending/auto' $E | head -14; echo Z_REG; timeout 30 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; r=json.load(open(S+\"/state/approved_rpc.json\")); m=r.get(\"methods\") or {}; k=list(m)[0]; print(\"REG_N\",len(m),\"ENTRY0\",k,json.dumps(m[k],ensure_ascii=True)[:220]); t=json.load(open(S+\"/state/exploration_tree.json\")); n=t.get(\"nodes\") or []; print(\"TREE_N\",len(n),\"REGISTERED\",sum(1 for x in n if x.get(\"registered\"))); print(\"NODE0\",json.dumps(n[0],ensure_ascii=True)[:220])' 2>&1 | head -c 1300; echo END",
+  "cmd": "echo SES_Z3; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo V2ROUTE; timeout 12 grep -n 'pending/approve\\|pending/auto' $E | head -14; echo Z_REG; timeout 30 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; r=json.load(open(S+\"/state/approved_rpc.json\")); m=r.get(\"methods\") or {}; k=list(m)[0]; print(\"REG_N\",len(m),\"ENTRY0\",k,json.dumps(m[k],ensure_ascii=True)[:220]); t=json.load(open(S+\"/state/exploration_tree.json\")); n=t.get(\"nodes\") or []; print(\"TREE_N\",len(n),\"REGISTERED\",sum(1 for x in n if x.get(\"registered\"))); print(\"NODE0\",json.dumps(n[0],ensure_ascii=True)[:220])' 2>&1 | head -c 1300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:42:48Z",
+  "request_id": "9ae781b5-f178-4d7f-b658-c4369ebd395a"
+}
