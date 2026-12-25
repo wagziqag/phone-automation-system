@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:10:23Z",
+  "schema_version": "2",
+  "cmd_id": "cd5e2350b057",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cd5e2350b057",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[CAP6A_BEGIN]\n[CAP6A_BEGIN]\n[ZIP] 250486\n[VERIFY] 包内 VERSION=v28.4 cfg_hash=f05a59334acff807dd42038bafb328fb58f43fb102fe300a5b0d77f3915c98ec\n[END]\n[P0]\n[CX0_六维活体回归] OK {\"alive\": 6, \"total\": 6, \"face_verdict\": \"ok\"}\n[CAP_P0] PASS=12 FAIL=0 []\n[LIVE]\n[L2_能看桌面] OK {\"ok\": true, \"dump_state\": \"ok\", \"dump_http\": 200, \"observed\": true, \"pkg\": \"android\", \"nodes\": 1, \"dev_event\": {\"kind\": \"cam\", \"state\": \"self_restart\", \"seq\": 15}, \"pixel_capture\": false, \"study_side\": \"MI9\"}\n[HARU_LIVENESS] PASS=11 FAIL=0 []\n[CAP6A_END]\nEND\n[CAP6A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:10:17Z",
+    "elapsed_ms": 3937,
+    "cmd_sha256": "49d3e73868a122f1",
+    "cmd_len": 1011,
+    "cmd_head": "echo [CAP6A_BEGIN]; echo [CAP6A_BEGIN]; export STATE_FILE=$H"
+  }
+}
