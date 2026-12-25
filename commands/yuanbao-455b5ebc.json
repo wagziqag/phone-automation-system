@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V4; timeout 25 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; e=json.load(open(S+\"/evolve_status.json\")); print(\"EV_K\",list(e.keys())); print(\"PROBE\",json.dumps(e.get(\"probe\",{}),ensure_ascii=True)[:1500]); print(\"VF\",[os.path.basename(f)[:46] for f in glob.glob(S+\"/*version*\")][:6]); g=json.load(open(S+\"/generated_proposals.json\")) if os.path.exists(S+\"/generated_proposals.json\") else None; print(\"PROP_T\",type(g).__name__,json.dumps(g,ensure_ascii=True)[:900])' 2>&1 | head -c 2600; echo END",
+  "cmd": "echo SES_V4; timeout 25 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; e=json.load(open(S+\"/evolve_status.json\")); print(\"EV_K\",list(e.keys())); print(\"PROBE\",json.dumps(e.get(\"probe\",{}),ensure_ascii=True)[:1500]); print(\"VF\",[os.path.basename(f)[:46] for f in glob.glob(S+\"/*version*\")][:6]); g=json.load(open(S+\"/generated_proposals.json\")) if os.path.exists(S+\"/generated_proposals.json\") else None; print(\"PROP_T\",type(g).__name__,json.dumps(g,ensure_ascii=True)[:900])' 2>&1 | head -c 2600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:46:43Z",
+  "request_id": "455b5ebc-0946-452e-9699-e1681d17a55a"
+}
