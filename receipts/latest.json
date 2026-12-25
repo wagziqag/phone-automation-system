@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "f7f95714c239",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "SES_VER1_BEGIN\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,os,time,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; F=\"/data/data/com.termux/files/home/Sesame-AG\"; print(\"STATE_FILES\",[os.path.basename(f)[:42] for f in glob.glob(S+\"/*\")][:40]); e=json.load(open(S+\"/evolve_status.json\")) if os.path.exists(S+\"/evolve_status.json\") else {}; print(\"EVOLVE\",json.dumps(e,ensure_ascii=True)[:520]); print(\"VERPROF\",os.path.basename(glob.glob(S+\"/*version*\") or [\"NONE\"])[:60]); g=json.load(open(S+\"/generated_proposals.json\")) if os.path.exists(S+\"/generated_proposals.json\") else {}; print(\"PROPOSALS\",json.dumps(g,ensure_ascii=True)[:520])\n                                                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen posixpath>\", line 168, in basename\nTypeError: expected str, bytes or os.PathLike object, not list\nSTATE_FILES ['gate_chain_report.json.bak_evolve_20261211', 'proposals.active.json.bak_evolve_202611290', 'saved_methods.json.bak_evolve_202612070029', 'gate_chain_report.json.bak_evolve_20261126', END\n",
-  "output_b64": "U0VTX1ZFUjFfQkVHSU4KVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAxLCBpbiA8bW9kdWxlPgogICAgaW1wb3J0IGpzb24sb3MsdGltZSxnbG9iOyBTPSIvc3RvcmFnZS9lbXVsYXRlZC8wL0FuZHJvaWQvbWVkaWEvY29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lL3Nlc2FtZS1USy9leHBsb3JlL3N0YXRlIjsgRj0iL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvU2VzYW1lLUFHIjsgcHJpbnQoIlNUQVRFX0ZJTEVTIixbb3MucGF0aC5iYXNlbmFtZShmKVs6NDJdIGZvciBmIGluIGdsb2IuZ2xvYihTKyIvKiIpXVs6NDBdKTsgZT1qc29uLmxvYWQob3BlbihTKyIvZXZvbHZlX3N0YXR1cy5qc29uIikpIGlmIG9zLnBhdGguZXhpc3RzKFMrIi9ldm9sdmVfc3RhdHVzLmpzb24iKSBlbHNlIHt9OyBwcmludCgiRVZPTFZFIixqc29uLmR1bXBzKGUsZW5zdXJlX2FzY2lpPVRydWUpWzo1MjBdKTsgcHJpbnQoIlZFUlBST0YiLG9zLnBhdGguYmFzZW5hbWUoZ2xvYi5nbG9iKFMrIi8qdmVyc2lvbioiKSBvciBbIk5PTkUiXSlbOjYwXSk7IGc9anNvbi5sb2FkKG9wZW4oUysiL2dlbmVyYXRlZF9wcm9wb3NhbHMuanNvbiIpKSBpZiBvcy5wYXRoLmV4aXN0cyhTKyIvZ2VuZXJhdGVkX3Byb3Bvc2Fscy5qc29uIikgZWxzZSB7fTsgcHJpbnQoIlBST1BPU0FMUyIsanNvbi5kdW1wcyhnLGVuc3VyZV9hc2NpaT1UcnVlKVs6NTIwXSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB+fn5+fn5+fn5+fn5+fn5+Xl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eCiAgRmlsZSAiPGZyb3plbiBwb3NpeHBhdGg+IiwgbGluZSAxNjgsIGluIGJhc2VuYW1lClR5cGVFcnJvcjogZXhwZWN0ZWQgc3RyLCBieXRlcyBvciBvcy5QYXRoTGlrZSBvYmplY3QsIG5vdCBsaXN0ClNUQVRFX0ZJTEVTIFsnZ2F0ZV9jaGFpbl9yZXBvcnQuanNvbi5iYWtfZXZvbHZlXzIwMjYxMjExJywgJ3Byb3Bvc2Fscy5hY3RpdmUuanNvbi5iYWtfZXZvbHZlXzIwMjYxMTI5MCcsICdzYXZlZF9tZXRob2RzLmpzb24uYmFrX2V2b2x2ZV8yMDI2MTIwNzAwMjknLCAnZ2F0ZV9jaGFpbl9yZXBvcnQuanNvbi5iYWtfZXZvbHZlXzIwMjYxMTI2JywgRU5ECg==",
-  "stderr": "",
-  "received_at": "2026-12-25T02:34:16Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "835e7d37b917",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-25T02:39:33Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
