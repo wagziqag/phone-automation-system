@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Z9; timeout 20 python3 -c 'import json,urllib.request; b=json.dumps({\"methodName\":\"zzz_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); w=set(str(x).lower() for x in (json.loads(urllib.request.urlopen(r,timeout=10).read().decode()).get(\"whitelist\") or [])); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; print(\"WL_N\",len(w),\"K_HIT\",[k for k in K if k in w])' 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_Z9; timeout 20 python3 -c 'import json,urllib.request; b=json.dumps({\"methodName\":\"zzz_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); w=set(str(x).lower() for x in (json.loads(urllib.request.urlopen(r,timeout=10).read().decode()).get(\"whitelist\") or [])); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; print(\"WL_N\",len(w),\"K_HIT\",[k for k in K if k in w])' 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:48:28Z",
+  "request_id": "a6aeab10-d88b-4c04-912b-535578b970d8"
+}
