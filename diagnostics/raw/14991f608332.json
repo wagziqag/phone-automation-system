@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:38:49Z",
+  "schema_version": "2",
+  "cmd_id": "14991f608332",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "14991f608332",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P42C_BEGIN\n[WRITE_CLIENT]\n[RUN_CLIENT]\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 510, in read\n    s = self._safe_read(self.length)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 667, in _safe_read\n    data = self.fp.read(cursize)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\n[PULL_APK]\n/data/app/com.lx04.capsule-QaLLZT2RFxAZNsRmdt4Acg==/base.apk: 1 file pulled, 0 skipped. 2.3 MB/s (7603143 bytes in 3.183s)\n[DEXSTR]\nLcom/lx04/capsule/CtlServer$6;\n[P4]\nKOKORO_CFG True VER 2.0.3\n/data/data/com.termux/files/usr/bin/espeak-ng\n/data/data/com.termux/files/usr/bin/ffmpeg\n[END]\nYB_P42C_END\nYB_P42C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:38:46Z",
+    "elapsed_ms": 35847,
+    "cmd_sha256": "391762e70e91f85f",
+    "cmd_len": 3293,
+    "cmd_head": "echo YB_P42C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
