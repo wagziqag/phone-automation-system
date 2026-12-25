@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H18; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_HOST; timeout 45 sh $B/host_online_check.sh 2>&1 | head -c 700; echo Z_LAUNCH; timeout 18 cmd activity start-activity -W --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.eg.android.AlipayGphone 2>&1 | head -c 350; echo; sleep 3; echo Z_AFTER; curl -s -m 5 -o /dev/null -w 'BRIDGE_8080 %{http_code}' http://127.0.0.1:8080/; echo; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo Z_999; timeout 12 sh -c 'ls -lt /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/*.log 2>/dev/null | head -4' | head -c 260; echo Z_INSTALL; timeout 15 cmd package install -r --user 0 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk 2>&1 | head -c 260; echo END",
+  "cmd": "echo SES_H18; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_HOST; timeout 45 sh $B/host_online_check.sh 2>&1 | head -c 700; echo Z_LAUNCH; timeout 18 cmd activity start-activity -W --user 0 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.eg.android.AlipayGphone 2>&1 | head -c 350; echo; sleep 3; echo Z_AFTER; curl -s -m 5 -o /dev/null -w 'BRIDGE_8080 %{http_code}' http://127.0.0.1:8080/; echo; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo Z_999; timeout 12 sh -c 'ls -lt /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/*.log 2>/dev/null | head -4' | head -c 260; echo Z_INSTALL; timeout 15 cmd package install -r --user 0 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk 2>&1 | head -c 260; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:41:27Z",
+  "request_id": "0cff2417-90e7-4219-bcef-e9ede16a23c9"
+}
