@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:04:08Z",
+  "schema_version": "2",
+  "cmd_id": "7aa26dfebab9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7aa26dfebab9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G34\n#!/usr/bin/env python3\nimport json,os,time,collections\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\ndef L(p,d=None):\n    try: return json.load(open(p,encoding=\"utf8\",errors=\"ignore\"))\n    except Exception: return d if d is not None else {}\nP=L(S+\"/config/rpc_risk_policy.json\"); C=L(S+\"/state/cooldown_state.json\"); H=L(S+\"/state/rpc_health.json\"); D=L(S+\"/state/dryrun_history.json\",[]); CS=L(S+\"/state/canary_schedule.json\")\nW=(D if isinstance(D,list) else [])[-60:]; ok=sum(1 for x in W if x.get(\"ok\")); rate=round(ok/max(1,len(W)),3)\nerrs=collections.Counter(str(x.get(\"error\") or x.get(\"err\") or \"?\")[:30] for x in W if not x.get(\"ok\"))\ncd=len(C.get(\"entries\") or C) if isinstance(C,dict) else 0\nband=P.get(\"quota\",{}).get(\"success_rate_band\") or [0,1]; BL=P.get(\"baseline\",{})\ndeny=P.get(\"semantic_classes\",{}).get(\"C3\",{}).get(\"deny_short_names\") or []\nhit=[m for m in (H.get(\"feed_tail\") or []) if str(m).split(\".\")[-1].lower() in deny]\nsh=S+\"/state/rpc_risk_shadow.jsonl\"; shn=sum(1 for _ in open(sh,encoding=\"utf8\",errors=\"ignore\")) if os.path.exists(sh) else 0\nprint(\"POLICY\",P.get(\"mode\"),\"FAIL_CLOSED\",P.get(\"fail_closed\"))\nprint(\"BASELINE\",BL.get(\"risk_verify_n\"),\"VERIFY /\",BL.get(\"risk_ban_n\"),\"BAN\",\"HOT\",json.dumps(BL.get(\"hot_methods\"),ensure_ascii=True)[:220])\nprint(\"ACTIVE_RATE\",BL.get(\"active_window_rate\"),\"BAND\",band,\"NOW_RATE\",rate)\nprint(\"COOLDOWN_ENTRIES\",cd,\"HEALTH_OK\",H.get(\"ok\"),\"WIN\",H.get(\"window\"),\"OTHER_ERR\",H.get(\"other_error_count\"),\"FEED_AGE\",H.get(\"feed_age_s\"))\nprint(\"TOP_ERR\",json.dumps(dict(errs.most_common(3)),ensure_ascii=True)[:200],\"C3_HIT\",len(hit),\"SHADOW_N\",shn)\nnorm=sum(1 for x in W if not x.get(\"ok\") and (\"whitelist\" in str(x.get(\"error\")) or \"ambiguous\" in str(x.get(\"error\"))))\nprint(\"NORMALIZATION_ERR\",norm,\"RISK_ERR\",sum(1 for x in W if not x.get(\"ok\"))-norm)\ngblock=sum(1 for k,v in (C.get(\"entries\") or C).items() if isinstance(v,dict) and (v.get(\"scope\")==\"global\" or \"global\" in str(k))) if isinstance(C,dict) else 0\nenv=sum(1 for x in W if not x.get(\"ok\") and any(q in str(x.get(\"error\")) for q in (\"offline\",\"Connection refused\",\"timed out\",\"risk_policy\")))\nprint(\"ENV_OR_POLICY_ERR\",env,\"GLOBAL_COOLDOWN\",gblock,\"METHOD_COOLDOWN\",max(0,cd-gblock))\nverdict=\"FREEZE\" if gblock>0 else (\"SLOW_DOWN\" if rate<band[0] else \"NORMAL\")\nshc=collections.Counter(str(json.loads(x).get(\"level\")) for x in open(sh,encoding=\"utf8\",errors=\"ignore\") if x.strip()) if os.path.exists(sh) else {}\nprint(\"SHADOW_COUNTS\",json.dumps(dict(shc),ensure_ascii=True)[:240])\nprint(\"VERDICT\",verdict,\"NOTE\",\"UNKNOWN on stale bucket; normalization errors are NOT risk events\")\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:04:01Z",
+    "elapsed_ms": 25,
+    "cmd_sha256": "67b49eb837a94e4f",
+    "cmd_len": 117,
+    "cmd_head": "echo SES_G34; timeout 15 cat /data/data/com.termux/files/hom"
+  }
+}
