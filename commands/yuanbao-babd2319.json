@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W7S; timeout 25 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; d=json.load(open(S+\"/config/rpc_fqn_map.json\")); jf=json.dumps(d.get(\"java_fqn\") or {},ensure_ascii=True).lower(); sk=json.dumps(d.get(\"short_keys\") or {},ensure_ascii=True).lower(); print(\"K_IN_JAVAFQN\",[(k,k in jf) for k in K],\"K_IN_SHORTKEYS\",[(k,k in sk) for k in K]); a=json.load(open(S+\"/state/alipay_version.json\")); ms=a.get(\"methods\") or []; sm=set(str(x).split(\".\")[-1].lower() for x in ms); print(\"RT_N\",len(ms),\"K_IN_RT\",[k for k in K if k in sm]); v=json.load(open(S+\"/state/version_diff.json\")); print(\"VKEYS\",list(v.keys())[:12]); print(\"ENTRY0\",json.dumps((v.get(\"entries\") or [])[0],ensure_ascii=True)[:300])' 2>&1 | head -c 1100; echo END",
+  "cmd": "echo SES_W7S; timeout 25 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; d=json.load(open(S+\"/config/rpc_fqn_map.json\")); jf=json.dumps(d.get(\"java_fqn\") or {},ensure_ascii=True).lower(); sk=json.dumps(d.get(\"short_keys\") or {},ensure_ascii=True).lower(); print(\"K_IN_JAVAFQN\",[(k,k in jf) for k in K],\"K_IN_SHORTKEYS\",[(k,k in sk) for k in K]); a=json.load(open(S+\"/state/alipay_version.json\")); ms=a.get(\"methods\") or []; sm=set(str(x).split(\".\")[-1].lower() for x in ms); print(\"RT_N\",len(ms),\"K_IN_RT\",[k for k in K if k in sm]); v=json.load(open(S+\"/state/version_diff.json\")); print(\"VKEYS\",list(v.keys())[:12]); print(\"ENTRY0\",json.dumps((v.get(\"entries\") or [])[0],ensure_ascii=True)[:300])' 2>&1 | head -c 1100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:58:26Z",
+  "request_id": "babd2319-c6b7-4693-bc6c-64ab040e70b0"
+}
