@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_VD1; timeout 30 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; F=[\"version_diff.json\",\"version_drift_alert.json\",\"version_line.json\",\"alipay_version.json\"]; [print(\"F\",f,os.path.getsize(S+\"/\"+f) if os.path.exists(S+\"/\"+f) else \"MISS\",json.dumps(json.load(open(S+\"/\"+f)),ensure_ascii=True)[:420] if os.path.exists(S+\"/\"+f) else \"\") for f in F]; H=S+\"/alipay_version_history.jsonl\"; print(\"HIST_N\",sum(1 for _ in open(H,errors=\"ignore\")) if os.path.exists(H) else \"MISS\"); print(\"HIST_TAIL\",[x.strip()[:130] for x in open(H,errors=\"ignore\").readlines()[-3:]]) if os.path.exists(H) else None' 2>&1 | head -c 2200; echo END",
+  "cmd": "echo SES_VD1; timeout 30 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; F=[\"version_diff.json\",\"version_drift_alert.json\",\"version_line.json\",\"alipay_version.json\"]; [print(\"F\",f,os.path.getsize(S+\"/\"+f) if os.path.exists(S+\"/\"+f) else \"MISS\",json.dumps(json.load(open(S+\"/\"+f)),ensure_ascii=True)[:420] if os.path.exists(S+\"/\"+f) else \"\") for f in F]; H=S+\"/alipay_version_history.jsonl\"; print(\"HIST_N\",sum(1 for _ in open(H,errors=\"ignore\")) if os.path.exists(H) else \"MISS\"); print(\"HIST_TAIL\",[x.strip()[:130] for x in open(H,errors=\"ignore\").readlines()[-3:]]) if os.path.exists(H) else None' 2>&1 | head -c 2200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:48:59Z",
+  "request_id": "39cfac18-e07e-4eb6-8f25-fee3a40950eb"
+}
