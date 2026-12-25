@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:48:07Z",
+  "schema_version": "2",
+  "cmd_id": "3c27432f1f48",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3c27432f1f48",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P42F_BEGIN\n[SAYD_291_340]\ndef say_text(text, engine_mode='auto', split=False):\n    page_say(text)\n    \"\"\"整段播报：分句即播 + 可打断。返回指标 dict。\"\"\"\n    text = SHORT_FIX.get(text.strip(), text)\n    t0 = time.time()\n    first_ms = None\n    total_chars = 0\n    interrupted = False\n    clauses = split_clauses(text) if split else [text]\n\n    clauses = [sanitize_for_tts(c) for c in clauses]\n    clear_stop()\n    with _lock:\n        for i, c in enumerate(clauses):\n            if stop_hit():\n                interrupted = True\n                break\n            mode = engine_mode\n            # PATCH_S7：auto 改为 缓存 -> edge-tts(18915) -> (仅 edge 失败时) 短句讯飞/长句 sherpa\n            if mode == 'api' and os.path.exists(API_CMD):\n                try:\n                    ms, itp = speak_once(c)\n                    if first_ms is None:\n                        first_ms = int((time.time() - t0) * 1000)\n                    total_chars += len(c)\n                    if itp:\n                        interrupted = True\n                        break\n                    continue\n                except Exception as e:\n                    log('api fail %r -> fallback' % e)\n                    if 'api-hang' not in str(e):\n                        raise\n            path, _s7ms, _s7src = synth(c)\n            log('s7 synth src=%s %dms len=%d' % (_s7src, _s7ms, len(c)))\n            if _s7src == 'sherpa' and mode == 'auto' and len(c) <= 24 and os.path.exists(API_CMD):\n                try:\n                    ms, itp = speak_once(c)\n                    log('s7 short->api %dms' % ms)\n                    if first_ms is None:\n                        first_ms = int((time.time() - t0) * 1000)\n                    total_chars += len(c)\n                    if itp:\n                        interrupted = True\n                        break\n                    continue\n                except Exception as e:\n                    log('s7 short api fail %r -> sherpa wav' % e)\n            play(path)\n            if first_ms is None:\n[SAYD_355_372]\n\n    def log_message(self, *a):\n        pass\n\n    def _send(self, body, code=200):\n        b = body.encode('utf-8') if isinstance(body, str) else body\n        self.send_response(code)\n        self.send_header('Content-Type', 'text/plain; charset=utf-8')\n        self.send_header('Content-Length', str(len(b)))\n        self.end_headers()\n        self.wfile.write(b)\n\n    def do_GET(self):\n        u = urllib.parse.urlsplit(self.path)\n        q = urllib.parse.parse_qs(u.query)\n        if u.path == '/say':\n            text = (q.get('text') or [''])[0].strip()\n            if not text:\n[PORTS]\n   0: 00000000:49E0 00000000:0000 0A 000\n   1: 0100007F:13AD 00000000:0000 0A 000\n   2: 00000000:4A2E 00000000:0000 0A 000\n   3: 0100007F:D432 00000000:0000 0A 000\n   4: 0100007F:46B3 00000000:0000 0A 000\n   5: 0100007F:4A33 00000000:0000 0A 000\n   6: 0100007F:D433 00000000:0000 0A 000\n   7: 00000000:1F56 00000000:0000 0A 000\n[HEALTH18916]\n    sock.connect(sa)\n    ~~~~~~~~~~~~^^^^\nConnectionRefusedError: [Errno 111] Connection refused\n[SAYD_STAT]\n{\"api\": 0, \"hit\": 1, \"miss\": 3, \"synth_ms\": 19777, \"play_ms\": 105, \"interrupt\": 0}\n[END]\nYB_P42F_END\nYB_P42F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:48:00Z",
+    "elapsed_ms": 5434,
+    "cmd_sha256": "94fc2ee364d035c0",
+    "cmd_len": 1245,
+    "cmd_head": "echo YB_P42F_BEGIN; echo IyEvYmluL3NoClU9L2RhdGEvZGF0YS9jb20"
+  }
+}
