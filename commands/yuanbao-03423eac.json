@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_VER2_BEGIN; timeout 30 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; print(\"VF\",[os.path.basename(f)[:50] for f in glob.glob(S+\"/*version*\")][:6]); e=json.load(open(S+\"/evolve_status.json\")) if os.path.exists(S+\"/evolve_status.json\") else {}; print(\"EVOLVE\",json.dumps(e,ensure_ascii=True)[:600]); g=json.load(open(S+\"/generated_proposals.json\")) if os.path.exists(S+\"/generated_proposals.json\") else {}; print(\"PROP_TYPE\",type(g).__name__); print(\"PROPOSALS\",json.dumps(g,ensure_ascii=True)[:900])' 2>&1 | head -c 1800; echo END",
+  "cmd": "echo SES_VER2_BEGIN; timeout 30 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; print(\"VF\",[os.path.basename(f)[:50] for f in glob.glob(S+\"/*version*\")][:6]); e=json.load(open(S+\"/evolve_status.json\")) if os.path.exists(S+\"/evolve_status.json\") else {}; print(\"EVOLVE\",json.dumps(e,ensure_ascii=True)[:600]); g=json.load(open(S+\"/generated_proposals.json\")) if os.path.exists(S+\"/generated_proposals.json\") else {}; print(\"PROP_TYPE\",type(g).__name__); print(\"PROPOSALS\",json.dumps(g,ensure_ascii=True)[:900])' 2>&1 | head -c 1800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:34:31Z",
+  "request_id": "03423eac-22fc-4ecb-a968-e80442675c0a"
+}
