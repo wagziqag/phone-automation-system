@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:59:28Z",
+  "schema_version": "2",
+  "cmd_id": "c80494de11f8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c80494de11f8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[CAP3_BEGIN]\n[CAP3_BEGIN]\n{\"unknown_route\": [200, \"no route\"], \"ctl18999_from_lan\": [-1, \"URLError:<urlopen error [Errno 111] Connection refused>\"], \"dump\": {\"pkg\": null, \"n\": 0, \"clickable\": 0, \"neg_box\": [], \"newline_text\": 0, \"max_box\": null}, \"face_1\": [200, \"ok state=idle text=\"], \"face_2\": [200, \"ok state=idle text=\"], \"world\": {\"gen\": 2704, \"note\": \"午 探索 n=694\", \"greet\": \"\", \"sceneBias\": {\"room\": -0.06}, \"hist\": [\"GEN2702 room+\", \"GEN2703 want+\", \"GEN2704 want+\"]}, \"evo_dims\": 13, \"/ear\": \"{\\\"rms\\\":0,\\\"ts\\\":0,\\\"age\\\":1798171160555}\", \"/avpos\": \"{\\\"x\\\":0.62,\\\"y\\\":0.92}\", \"/tap\": \"bad_xy -1,-1\", \"/dev\": \"{\\\"ok\\\":true,\\\"seq\\\":1,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798171142298}\", \"/health\": \"{\\\"ok\\\":true,\\\"vol\\\":11,\\\"max\\\":20,\\\"hud\\\":\\\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\\\"}\"}\n[CAP3_END]\nEND\n[CAP3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:59:21Z",
+    "elapsed_ms": 798,
+    "cmd_sha256": "bb9fbdf8d0353fbc",
+    "cmd_len": 1710,
+    "cmd_head": "echo [CAP3_BEGIN]; echo [CAP3_BEGIN]; timeout 60 python3 -c "
+  }
+}
