@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:05:18Z",
+  "schema_version": "2",
+  "cmd_id": "e3607952d909",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e3607952d909",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P36J_BEGIN\n1\n2\nYB_P36J_END\nYB_P36J_SEND_END\n",
+    "stderr": "ls: /data/data/com.termux/files/home/sayd.py.bak_V36_20261225: No such file or directory\n",
+    "timestamp": "2026-12-25T06:05:14Z",
+    "elapsed_ms": 203,
+    "cmd_sha256": "d99676e77b3166ab",
+    "cmd_len": 307,
+    "cmd_head": "echo YB_P36J_BEGIN; timeout 15 adb -s 192.168.43.103:5555 sh"
+  }
+}
