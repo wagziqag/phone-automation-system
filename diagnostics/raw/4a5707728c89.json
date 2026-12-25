@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:05:17Z",
+  "schema_version": "2",
+  "cmd_id": "4a5707728c89",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4a5707728c89",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G35\nPUT_OK\nFIX_AT 1798181019\nCHECK_POSTFIX_UPGRADED\nPOLICY_FINAL 1798182309\nCHK POLICY rpc-native FAIL_CLOSED True\nCHK COOLDOWN_ENTRIES 1 HEALTH_OK True WIN 68 OTHER_ERR 40 FEED_AGE 642\nCHK ENV_OR_POLICY_ERR 14 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nCHK POST_FIX_N 36 OK 2 RATE 0.056 NORM_ERR 5 ERRS {\"?\": 15, \"offline\": 13, \"not in whitelist\": 5, \"risk_policy_c3_deny\": 1}\nCHK VERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:05:09Z",
+    "elapsed_ms": 381,
+    "cmd_sha256": "2fc78e9cc83435f9",
+    "cmd_len": 2775,
+    "cmd_head": "echo SES_G35; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
