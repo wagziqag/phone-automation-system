@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:28:45Z",
+  "schema_version": "2",
+  "cmd_id": "8e486a930a97",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8e486a930a97",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DUAL4_BEGIN\nQ1_EXPLORE\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/autoresearch_state.json\n\nQ2_MODSTATUS\n{\"framework\":\"Unknown Activated\",\"timestamp\":1798161676436,\"packageName\":\"com.eg.android.AlipayGphone\"}\nQ3_LOGS\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/system.log\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/record.log\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/farm.log\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/forest.log\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/captcha.log\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log/capture.log\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/se\nQ4_JAVASHARE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:68:    public static final String SHARE_DIR = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\";\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:75:        return new java.io.File(SHARE_DIR);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:80:        return new java.io.File(SHARE_DIR);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:84:    public static final String STATE_DIR = SHARE_DIR + \"/state\";\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:85:    public static final String CONFIG_DIR = SHARE_DIR + \"/config\";\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fan\nQ5_PYSHARE\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:17:SH = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:127:DEFAULT_SHARE = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:7606:    return \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_bridge.py:6:SHARE = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:28:39Z",
+    "elapsed_ms": 183,
+    "cmd_sha256": "c8480e80181829d5",
+    "cmd_len": 1084,
+    "cmd_head": "echo SES_DUAL4_BEGIN; S=/storage/emulated/999/Android/media/"
+  }
+}
