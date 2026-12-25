@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "8f2b7d9bc159",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_Z6\nR2824\n                _bd = None\n            self._send(200, {\"ok\": True, \"bridge\": _bd or \"unknown\", \"ts\": int(time.time() * 1000)})\n        elif path == \"/api/evolve/trials\":\n            self._send(200, evolve_trials(self._share()))\n        elif path == \"/api/export\":\n            view = build_view(self._share())\n            summary = build_summary(self._share())\nZ_LIVE\nKEYS ['ok', 'total', 'dryrunable_total', 'approved_injected', 'trials', 'pending_count']\nTOTAL 254 INJECTED 54 DRY 408 PENDING None N 200\nWL 621 EXTRA None\nEND\n",
+  "output_b64": "U0VTX1o2ClIyODI0CiAgICAgICAgICAgICAgICBfYmQgPSBOb25lCiAgICAgICAgICAgIHNlbGYuX3NlbmQoMjAwLCB7Im9rIjogVHJ1ZSwgImJyaWRnZSI6IF9iZCBvciAidW5rbm93biIsICJ0cyI6IGludCh0aW1lLnRpbWUoKSAqIDEwMDApfSkKICAgICAgICBlbGlmIHBhdGggPT0gIi9hcGkvZXZvbHZlL3RyaWFscyI6CiAgICAgICAgICAgIHNlbGYuX3NlbmQoMjAwLCBldm9sdmVfdHJpYWxzKHNlbGYuX3NoYXJlKCkpKQogICAgICAgIGVsaWYgcGF0aCA9PSAiL2FwaS9leHBvcnQiOgogICAgICAgICAgICB2aWV3ID0gYnVpbGRfdmlldyhzZWxmLl9zaGFyZSgpKQogICAgICAgICAgICBzdW1tYXJ5ID0gYnVpbGRfc3VtbWFyeShzZWxmLl9zaGFyZSgpKQpaX0xJVkUKS0VZUyBbJ29rJywgJ3RvdGFsJywgJ2RyeXJ1bmFibGVfdG90YWwnLCAnYXBwcm92ZWRfaW5qZWN0ZWQnLCAndHJpYWxzJywgJ3BlbmRpbmdfY291bnQnXQpUT1RBTCAyNTQgSU5KRUNURUQgNTQgRFJZIDQwOCBQRU5ESU5HIE5vbmUgTiAyMDAKV0wgNjIxIEVYVFJBIE5vbmUKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-25T03:46:22Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
