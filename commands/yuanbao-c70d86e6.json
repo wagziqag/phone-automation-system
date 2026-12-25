@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FACE1; timeout 40 python3 -c 'import json,os,glob,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; F=\"/data/data/com.termux/files/home/Sesame-AG\"; d=json.load(open(S+\"/version_diff.json\")); print(\"ENTRY_SRC\",str(d.get(\"entries_source\"))[:120],\"UPD\",d.get(\"entries_updated_at\"),\"DIGEST\",str(d.get(\"method_snapshot_digest\"))[:60]); mf=d.get(\"method_face_by_module\") or {}; print(\"FACE_TYPE\",type(mf).__name__,\"KEYS\",list(mf.keys())[:12] if isinstance(mf,dict) else len(mf)); print(\"FACE\",json.dumps(mf,ensure_ascii=True)[:700]); print(\"WL_FILES\",[os.path.basename(x)[:44] for x in glob.glob(S+\"/*whitelist*\")+glob.glob(F+\"/**/*whitelist*\",recursive=True)][:10]); sm=json.load(open(S+\"/saved_methods.json\")) if os.path.exists(S+\"/saved_methods.json\") else None; print(\"SAVED_T\",type(sm).__name__,len(sm) if hasattr(sm,\"__len__\") else \"NA\",str(sm)[:180])' 2>&1 | head -c 1900; echo END",
+  "cmd": "echo SES_FACE1; timeout 40 python3 -c 'import json,os,glob,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; F=\"/data/data/com.termux/files/home/Sesame-AG\"; d=json.load(open(S+\"/version_diff.json\")); print(\"ENTRY_SRC\",str(d.get(\"entries_source\"))[:120],\"UPD\",d.get(\"entries_updated_at\"),\"DIGEST\",str(d.get(\"method_snapshot_digest\"))[:60]); mf=d.get(\"method_face_by_module\") or {}; print(\"FACE_TYPE\",type(mf).__name__,\"KEYS\",list(mf.keys())[:12] if isinstance(mf,dict) else len(mf)); print(\"FACE\",json.dumps(mf,ensure_ascii=True)[:700]); print(\"WL_FILES\",[os.path.basename(x)[:44] for x in glob.glob(S+\"/*whitelist*\")+glob.glob(F+\"/**/*whitelist*\",recursive=True)][:10]); sm=json.load(open(S+\"/saved_methods.json\")) if os.path.exists(S+\"/saved_methods.json\") else None; print(\"SAVED_T\",type(sm).__name__,len(sm) if hasattr(sm,\"__len__\") else \"NA\",str(sm)[:180])' 2>&1 | head -c 1900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:50:49Z",
+  "request_id": "c70d86e6-96a7-4e51-bff2-e2355ee832a9"
+}
