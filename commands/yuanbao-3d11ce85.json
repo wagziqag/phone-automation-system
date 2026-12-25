@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35M_BEGIN; timeout 25 adb -s 192.168.43.103:5555 shell \"echo c2VkIC1uICczOTYsNDQ2cCcgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvd2FrZV9kYWVtb24ucHkK | base64 -d | sh\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P35M_END; echo YB_P35M_SEND_END",
+  "cmd": "echo YB_P35M_BEGIN; timeout 25 adb -s 192.168.43.103:5555 shell \"echo c2VkIC1uICczOTYsNDQ2cCcgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvd2FrZV9kYWVtb24ucHkK | base64 -d | sh\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P35M_END; echo YB_P35M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:34:06Z",
+  "request_id": "3d11ce85-9a67-412e-872c-6315f0999c3b"
+}
