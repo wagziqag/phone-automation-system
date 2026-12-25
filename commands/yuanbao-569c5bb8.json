@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_STAGE1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG; mkdir -p $B/backup; SRC=$(ls $B/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk 2>/dev/null || ls $B/app/build/outputs/apk/*/Sesame-TK-universal-0.9.9-debug.apk 2>/dev/null | head -1); DST=$B/backup/Sesame-TK-universal-0.9.9-budgetfix-debug.apk; cp -f \"$SRC\" \"$DST\"; timeout 15 python3 -c 'import hashlib,os,sys; p=sys.argv[1]; b=open(p,\"rb\").read(); print(\"STAGED\",os.path.basename(p),\"size\",len(b),\"md5\",hashlib.md5(b).hexdigest())' \"$DST\"; echo S1_SIGN; timeout 15 apksigner verify --print-certs \"$DST\" 2>&1 | head -c 260; echo; echo S2_SRC; timeout 8 ls -l \"$SRC\" | head -c 180; echo; echo END",
+  "cmd": "echo SES_STAGE1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG; mkdir -p $B/backup; SRC=$(ls $B/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk 2>/dev/null || ls $B/app/build/outputs/apk/*/Sesame-TK-universal-0.9.9-debug.apk 2>/dev/null | head -1); DST=$B/backup/Sesame-TK-universal-0.9.9-budgetfix-debug.apk; cp -f \"$SRC\" \"$DST\"; timeout 15 python3 -c 'import hashlib,os,sys; p=sys.argv[1]; b=open(p,\"rb\").read(); print(\"STAGED\",os.path.basename(p),\"size\",len(b),\"md5\",hashlib.md5(b).hexdigest())' \"$DST\"; echo S1_SIGN; timeout 15 apksigner verify --print-certs \"$DST\" 2>&1 | head -c 260; echo; echo S2_SRC; timeout 8 ls -l \"$SRC\" | head -c 180; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:14:19Z",
+  "request_id": "569c5bb8-3a58-4a8c-8a4e-54398961a0c7"
+}
