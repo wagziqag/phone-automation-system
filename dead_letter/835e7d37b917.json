@@ -1,0 +1,15 @@
+{
+  "schema_version": "2",
+  "id": "835e7d37b917",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-25T02:39:33Z",
+  "source": "mi9:4.py → gitee → github:receipts",
+  "dead_lettered_at": "2026-12-25T02:39:33Z",
+  "command": "",
+  "retry": "命令原文缺失（旧死信），需人工补 command 后重投",
+  "hint": "GitHub 侧 relay_catcher.py 已在投递瞬间高频捕获（4.py 未修改）；仍超时则查 diagnostics/catcher.json、MI9 result_queue_local.json 与 diagnostics/gitee-snapshot.json，确认 4.py 是否在线、回执是否被 10 条窗口裁剪后重投"
+}
