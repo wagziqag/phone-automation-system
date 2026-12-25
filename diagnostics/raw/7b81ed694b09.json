@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:11:50Z",
+  "schema_version": "2",
+  "cmd_id": "7b81ed694b09",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7b81ed694b09",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[CAP6B_BEGIN]\n[CAP6B_BEGIN]\n[Q1_SEND]\n\"S7_sent\": true\n\"feedback_text\": \"午，我刚在房间待了会儿\"\n[SENT_LOG]\n[ROW] {\"target\": \"lx04:/face\", \"kind\": \"fallback\", \"verified\": true, \"msg_id\": null, \"schema_ver\": null, \"readback_verdict\": null, \"redact_hits\": [], \"zero_overlay\": true}\n[ROW] {\"target\": \"lx04:/face\", \"kind\": \"fallback\", \"verified\": true, \"msg_id\": \"0e287d63d9d5\", \"schema_ver\": 2, \"readback_verdict\": \"ok\", \"redact_hits\": [], \"zero_overlay\": true}\n[DOCTOR]\npython3: can't open file '/data/data/com.termux/files/home/termux-agent/scripts/doctor.py': [Errno 2] No such file or directory\n[GATES]\n{\"facts_version\": \"v28.4\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v28.4\", \"declared\": 131, \"verified\": 131, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[CAP6B_END]\nEND\n[CAP6B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:11:45Z",
+    "elapsed_ms": 1088,
+    "cmd_sha256": "756a53d4a9f4f7d6",
+    "cmd_len": 1284,
+    "cmd_head": "echo [CAP6B_BEGIN]; echo [CAP6B_BEGIN]; export STATE_FILE=$H"
+  }
+}
