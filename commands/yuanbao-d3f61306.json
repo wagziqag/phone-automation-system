@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P36H_BEGIN; echo DEV; timeout 12 adb devices | tr -cd \"\\11\\12\\15\\40-\\176\"; echo ID; timeout 12 adb -s 192.168.43.103:5555 shell id | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P36H_END; echo YB_P36H_SEND_END",
+  "cmd": "echo YB_P36H_BEGIN; echo DEV; timeout 12 adb devices | tr -cd \"\\11\\12\\15\\40-\\176\"; echo ID; timeout 12 adb -s 192.168.43.103:5555 shell id | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P36H_END; echo YB_P36H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:58:34Z",
+  "request_id": "d3f61306-dc88-4154-9658-f58eb4af455c"
+}
