@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:18:32Z",
+  "schema_version": "2",
+  "cmd_id": "fa8f3d7d0355",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fa8f3d7d0355",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F7\nPOLICY_OK /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_risk_policy.json 9 classes 3 semantic\nZ_CHECK\nPOLICY rpc-native FAIL_CLOSED True\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 74 OK_N 57 OTHER_ERR 14 FEED_AGE 353\nDRY60_OK 48 RATE 0.8 BAND [0.7, 0.92] TOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 2}\nCS_LAST ['SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nC3_HIT 2 ['alipay.antmember.biz.rpc.member.h5.queryPointCert', 'alipay.antmember.biz.rpc.member.h5.queryPointCert']\nVERDICT NORMAL NOTE cooldown entries>0 means real risk-verify/ban hit; low rate means slow down, not retry\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:18:22Z",
+    "elapsed_ms": 319,
+    "cmd_sha256": "89da9add2429adc9",
+    "cmd_len": 4164,
+    "cmd_head": "echo SES_F7; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
