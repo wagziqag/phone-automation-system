@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H14; echo Z_LOG500; timeout 15 logcat -d -t 500 2>&1 | grep -iE 'AlipayGphone|AlipayLogin|Start proc|Force stopping|Activity start|permission denial' | tail -16 | head -c 900; echo Z_DUMPHEAD; timeout 12 cmd package dump com.eg.android.AlipayGphone 2>&1 | head -24 | head -c 800; echo Z_ACTHELP; timeout 10 cmd activity help 2>&1 | head -18 | head -c 500; echo Z_PKGHELP; timeout 10 cmd package help 2>&1 | grep -iE 'install|suspend|enable|disable' | head -10 | head -c 400; echo END",
+  "cmd": "echo SES_H14; echo Z_LOG500; timeout 15 logcat -d -t 500 2>&1 | grep -iE 'AlipayGphone|AlipayLogin|Start proc|Force stopping|Activity start|permission denial' | tail -16 | head -c 900; echo Z_DUMPHEAD; timeout 12 cmd package dump com.eg.android.AlipayGphone 2>&1 | head -24 | head -c 800; echo Z_ACTHELP; timeout 10 cmd activity help 2>&1 | head -18 | head -c 500; echo Z_PKGHELP; timeout 10 cmd package help 2>&1 | grep -iE 'install|suspend|enable|disable' | head -10 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T08:00:53Z",
+  "request_id": "8fe4b55e-e857-4bb8-80db-4ea6e070005e"
+}
