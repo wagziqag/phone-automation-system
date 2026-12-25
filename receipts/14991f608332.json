@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "14991f608332",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P42C_BEGIN\n[WRITE_CLIENT]\n[RUN_CLIENT]\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 510, in read\n    s = self._safe_read(self.length)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 667, in _safe_read\n    data = self.fp.read(cursize)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\n[PULL_APK]\n/data/app/com.lx04.capsule-QaLLZT2RFxAZNsRmdt4Acg==/base.apk: 1 file pulled, 0 skipped. 2.3 MB/s (7603143 bytes in 3.183s)\n[DEXSTR]\nLcom/lx04/capsule/CtlServer$6;\n[P4]\nKOKORO_CFG True VER 2.0.3\n/data/data/com.termux/files/usr/bin/espeak-ng\n/data/data/com.termux/files/usr/bin/ffmpeg\n[END]\nYB_P42C_END\nYB_P42C_SEND_END\n",
+  "output_b64": "WUJfUDQyQ19CRUdJTgpbV1JJVEVfQ0xJRU5UXQpbUlVOX0NMSUVOVF0KICBGaWxlICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2xpYi9weXRob24zLjE0L2h0dHAvY2xpZW50LnB5IiwgbGluZSA1MTAsIGluIHJlYWQKICAgIHMgPSBzZWxmLl9zYWZlX3JlYWQoc2VsZi5sZW5ndGgpCiAgRmlsZSAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9saWIvcHl0aG9uMy4xNC9odHRwL2NsaWVudC5weSIsIGxpbmUgNjY3LCBpbiBfc2FmZV9yZWFkCiAgICBkYXRhID0gc2VsZi5mcC5yZWFkKGN1cnNpemUpCiAgRmlsZSAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9saWIvcHl0aG9uMy4xNC9zb2NrZXQucHkiLCBsaW5lIDcyOSwgaW4gcmVhZGludG8KICAgIHJldHVybiBzZWxmLl9zb2NrLnJlY3ZfaW50byhiKQogICAgICAgICAgIH5+fn5+fn5+fn5+fn5+fn5+fn5+Xl5eClRpbWVvdXRFcnJvcjogdGltZWQgb3V0CltQVUxMX0FQS10KL2RhdGEvYXBwL2NvbS5seDA0LmNhcHN1bGUtUWFMTFpUMlJGeEFaTnNSbWR0NEFjZz09L2Jhc2UuYXBrOiAxIGZpbGUgcHVsbGVkLCAwIHNraXBwZWQuIDIuMyBNQi9zICg3NjAzMTQzIGJ5dGVzIGluIDMuMTgzcykKW0RFWFNUUl0KTGNvbS9seDA0L2NhcHN1bGUvQ3RsU2VydmVyJDY7CltQNF0KS09LT1JPX0NGRyBUcnVlIFZFUiAyLjAuMwovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9lc3BlYWstbmcKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9iaW4vZmZtcGVnCltFTkRdCllCX1A0MkNfRU5ECllCX1A0MkNfU0VORF9FTkQK",
+  "stderr": "",
+  "received_at": "2026-12-25T07:38:46Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
