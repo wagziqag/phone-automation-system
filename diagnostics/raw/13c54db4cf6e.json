@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:27:30Z",
+  "schema_version": "2",
+  "cmd_id": "13c54db4cf6e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "13c54db4cf6e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R6\nsignincointask | 0.4 | success=True rc=None desc=None keys=ariverRpcTraceId,data,retryable,success\nquerycointaskpanel | 1.2 | success=True rc=None desc=None keys=ariverRpcTraceId,data,retryable,success\nquerymembersignincalendar | 0.3 | success=True rc=SUCCESS desc= keys=ariverRpcTraceId,autoSignInSuccess,breakSignInPeriod,critical,currentDate,currentSigninStatus,firstSignInDate,flexibleSigninRecords\nreceivepointbyuser | 0.9 | success=False rc=PARAM_ILLEGAL desc= keys=ariverRpcTraceId,resultCode,resultDesc,retriable,success\nquerypointballlist | 0.5 | success=True rc=None desc=None keys=ariverRpcTraceId,retryable,success\nbatchreceivepointball | 0.9 | success=True rc=None desc=None keys=ariverRpcTraceId,retryable,success\ncollectenergy | 0.3 | success=False rc=PARAM_ILLEGAL desc=~ keys=addToTeam,ariverRpcTraceId,crossPhase,resultCode,resultDesc,retriable,robExpandOverLimitToday,success\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:27:28Z",
+    "elapsed_ms": 4572,
+    "cmd_sha256": "79a589520e7c4078",
+    "cmd_len": 1289,
+    "cmd_head": "echo SES_R6; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
