@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:55:21Z",
+  "schema_version": "2",
+  "cmd_id": "08a98ceb33b3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "08a98ceb33b3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_EVID1_BEGIN\nV1_ASSIGN\n65:                             long rolloutStartMs, long attemptStartMs) {\n69:        long now = System.currentTimeMillis();\n90:                .append(\",\\\"rollout_start\\\":\").append(rolloutStartMs)\n91:                .append(\",\\\"attempt_start\\\":\").append(attemptStartMs)\n\nV2_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchStatus.java:59:            o.put(\"evidence\", EvidenceLog.stats(evidenceDir()));\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchStatus.java:108:            java.util.List<String> rows = EvidenceLog.recent(evidenceDir(), n);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:143:        EvidenceLog.record(evidenceDir(), candidate, v.verdict, review, v.baseMedian, v.treatMedian);\n\nV3_SCRIPT\nSCRIPT_LINES=5\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:55:15Z",
+    "elapsed_ms": 90,
+    "cmd_sha256": "ba98837ecaad4452",
+    "cmd_len": 1620,
+    "cmd_head": "echo SES_EVID1_BEGIN; E=/data/data/com.termux/files/home/Ses"
+  }
+}
