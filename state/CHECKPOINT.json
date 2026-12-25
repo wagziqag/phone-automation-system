@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_161x_v42",
-  "updated_at": "2026-12-25 16:1x CST (v42 P0/P1/P2/P4 real-device fold)",
+  "checkpoint_id": "ckpt_20261225_202x_v43",
+  "updated_at": "2026-12-25 20:2x CST (v43 direction overturn + channel-stall fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "WAIT user ear judgment on offline sherpa voice. Then coordinate concurrent writers before P3 (sayd.py hard 800ms route budget + 18918 remote fallback + ConnectionRefused breaker, with backup+rollback); long-run 18918 contention; confirm 18916 status; P5 kokoro ONLY after model size_gate/sha/license + sid audition (no edge main replacement). Refresh P42D with NEW marks (no replay).",
+    "next_action": "WAIT channel recovery. Re-fetch ALL P43A pending items with NEW marks (no replay). If Kokoro model present -> deploy tts_kokoro_edge.py on 18915 with backup+rollback (sayd.py untouched); else deliver model-landing three-piece (download channel + size_gate + sha + license) for approval. Then sid audition, 3-tier acceptance, 30min 18918 contention long-run. Coordinate concurrent writers before any P3 sayd.py change.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -150,7 +150,9 @@
     "playback_face_v42": "OVERTURNED: 18911/18917 bind IPv6 (tcp6 49DF/49E5 LISTEN); IPv4-only probe was false negative; /play returns ok; 18916 still [待核]; capsule 58-scan",
     "offline_sherpa_v42": "MI9 18918 service v2 landed + registered in start-gateways; LX2MI9 short 789ms (GEN594), long 2423ms (GEN2311); transient contention under concurrent load; raw socket /health 243ms",
     "kokoro_capability_v42": "GREEN: sherpa_onnx 2.0.3 OfflineTtsKokoroModelConfig=True, espeak-ng + ffmpeg present; model NOT installed",
-    "sayd_drift_v42": "PATCH_S7 3-tuple synth on device (concurrent writer), differs from P40C 2-tuple -> P3 deferred"
+    "sayd_drift_v42": "PATCH_S7 3-tuple synth on device (concurrent writer), differs from P40C 2-tuple -> P3 deferred",
+    "tts_direction_v43": "OVERTURNED: Kokoro main, edge fallback, sherpa18918 last; NOT YET LANDED (channel stalled)",
+    "kokoro_model_assets_v43": "UNVERIFIED (P43A no receipt): kokoro-multi-lang-v1_1 / voices.bin / espeak-ng-data / 82M / disk; capability interface green since v42"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -318,10 +320,20 @@
     "rollback_v42": "cp start-gateways.sh.bak_V42_1798185128 start-gateways.sh; cp sherpa_tts_server.py.bak_V42_<ts> sherpa_tts_server.py; exact /proc pid TERM then setsid restart",
     "design_index_v42_files": [
       "v42_P0P4真机推进与验证报告.md"
+    ],
+    "direction_v43": "Kokoro MAIN -> edge FALLBACK -> MI9 sherpa 18918 LAST TIER; v41 P1 / P5 and v42 edge-main stance VOID",
+    "pending_probe_marks_v43": [
+      "YB_P43A_END",
+      "YB_P43CHK_END",
+      "YB_P43R_END"
+    ],
+    "pending_probe_note_v43": "4 batches run success but receipt empty / caught=false (catcher-target concurrent occupancy). Marked 已执行/输出待核; NEVER replay.",
+    "design_index_v43_files": [
+      "v43_Kokoro主路_edge兜底_方案与通道状态.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 44,
+  "ledger_offset": 45,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -355,6 +367,7 @@
     "kokoro_capability_v41": "UNPROBED (2.0.3 Kokoro interface / espeak / ffmpeg / 82M model)",
     "p0_playback_v42": "ok (3cef8bc01c02) via IPv6 bind discovery",
     "p2_offline_e2e_v42": "789ms short / 2423ms long (3cef8bc01c02, 7803aad42d1c)",
-    "p4_kokoro_v42": "capability green (14991f608332)"
+    "p4_kokoro_v42": "capability green (14991f608332)",
+    "v43_direction": "registered in ledger; no real-device verification this turn (channel stall)"
   }
 }
