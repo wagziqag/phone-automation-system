@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:34:06Z",
+  "schema_version": "2",
+  "cmd_id": "ee96232ced4e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ee96232ced4e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P42A_BEGIN\n[PORTS_LX]\n   0: 00000000:49E0 00000000:0000 0A 00000000:00000000 00:00000000 00000000 10044        0 46762 1 00000000 100 0 0 10 0                             \n   8: 0100007F:B9F2 0100007F:49E5 06 00000000:00000000 03:000014CF 00000000     0        0 0 3 00000000                                              \n   9: 0100007F:BA40 0100007F:49E5 06 00000000:00000000 03:00001531 00000000     0        0 0 3 00000000                                              \n  10: 0100007F:B962 0100007F:49E5 06 00000000:00000000 03:000013D9 00000000     0        0 0 3 00000000                                              \n  11: 0100007F:B31E 0100007F:49E5 06 00000000:00000000 03:00000AEC 00000000     0        0 0 3 00000000                                              \n  12: 0100007F:B1DE 0100007F:49E5 06 00000000:00000000 03:000007F2 00000000     0        0 0 3 00000000                                              \n  13: 0100007F:B9FA 0100007F:49E5 06 00000000:00000000 03:000014DA 00000000     0        0 0 3 00000000                                              \n  14: 0100007F:B35C 0100007F:49E5 06 00000000:00000000 03:00000B40 00000000     0        0 0 3 00000000                                              \n  15: 0100007F:49E0 0100007F:CDB4 08 00000000:00000001 00:00000000 00000000 10044        0 3552372 1 00000000 20 4 30 10 -1                          \n  16: 0100007F:B1BE 0100007F:49E5 06 00000000:00000000 03:000007B3 00000000     0        0 0 3 00000000                                              \n  17: 0100007F:B092 0100007F:49E5 06 00000000:00000000 03:00000528 00000000     0        0 0 3 00000000                                              \n  18: 0100007F:B120 0100007F:49E5 06 00000000:00000000 03:0000061B 00000000     0        0 0 3 00000000                                              \n[SERVICES]\n  * ServiceRecord{d4c2d8 u0 com.lx04.capsule/.VoiceService}\n    intent={cmp=com.lx04.capsule/.VoiceService}\n    app=ProcessRecord{a3aa880 20194:com.lx04.capsule/u0a56}\n    lastActivity=-3s926ms restartTime=-3s926ms createdFromFg=true\n    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1\n  * ServiceRecord{d5ccdbb u0 com.lx04.capsule/.L2DOverlayService}\n    app=ProcessRecord{a3aa880 20194:com.lx04.capsule/u0a56}\n    lastActivity=-3s415ms restartTime=-3s939ms createdFromFg=false\n    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=2\n[LOGCAT]\n[APKPATH]\npackage:/data/app/com.lx04.capsule-QaLLZT2RFxAZNsRmdt4Acg==/base.apk\n0\n[P40E_MI9]\nP40E_FILE=1361\nMI9_18918 0\n[P40E_LX]\nLX2MI9_18918 0\n[P4_KOKORO]\nKOKORO_CFG True VER 2.0.3\n[P4_TOOLS]\n/data/data/com.termux/files/usr/bin/espeak-ng\n/data/data/com.termux/files/usr/bin/ffmpeg\n[END]\nYB_P42A_END\nYB_P42A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:33:58Z",
+    "elapsed_ms": 10083,
+    "cmd_sha256": "06cd697d27211d03",
+    "cmd_len": 1897,
+    "cmd_head": "echo YB_P42A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
