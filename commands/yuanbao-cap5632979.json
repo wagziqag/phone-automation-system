@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [CAP5_BEGIN]; echo [CAP5_BEGIN]; export STATE_FILE=$HOME/state.json AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q AGENT_ZIP=$HOME/_v283.zip AGENT_PRESENT_SEND=1 AGENT_PRESENT_URL=http://192.168.43.103:18917/face; cd $HOME/termux-agent; echo [P0_SUITE]; timeout 60 python3 scripts/capsule_p0_suite.py 2>&1 | tail -n 18; echo [LIVENESS]; timeout 55 python3 scripts/haru_liveness_suite.py 2>&1 | grep -E '^\\[L3|^\\[B2|^\\[HARU_LIVENESS\\]'; echo [CAP5_END]; echo END; echo [CAP5_END]; echo END"
+}
