@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:28:39Z",
+  "schema_version": "2",
+  "cmd_id": "4f9f9a65ed8c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4f9f9a65ed8c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H5\nPUT_OK\nSOURCE_UNIQUE {\"queryareatrees\": \"alipay.antforest.forest.h5.queryTreeItemsForExchange\"}\nAPPLIED {\"queryareatrees\": \"alipay.antforest.forest.h5.queryTreeItemsForExchange\"} AMBIG_LEFT 14\nTAX_ANCHOR_MISS\nRESOLVE queryareatrees ('alipay.antforest.forest.h5.queryTreeItemsForExchange', '')\nZ_CHECK\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.033\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 77 OTHER_ERR 43 FEED_AGE 1657\nNORMALIZATION_ERR 9 RISK_ERR 49\nENV_OR_POLICY_ERR 24 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_IDEMPOTENT\nADD_FMAP 0 ADD_CT 0 ADD_EXTRA 0 ADD_PA 0\nZ_WL\nWL_ERR_RECORDS 31 DISTINCT 31 MISSING 0 INVIEW_BUT_ERR 31\nMISSING_LIST []\nVIEW_BEFORE 632\nNO_ADD\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:28:35Z",
+    "elapsed_ms": 10618,
+    "cmd_sha256": "c7b8acaaae155388",
+    "cmd_len": 2276,
+    "cmd_head": "echo SES_H5; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
