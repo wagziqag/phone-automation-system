@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:26:06Z",
+  "schema_version": "2",
+  "cmd_id": "cd6106bcab05",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cd6106bcab05",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_DUAL1_BEGIN\nD1_DIRS\ndrwxrwx---. 226 root everybody 24576 Dec 24 14:24 /storage/emulated/0\ndrwxrwx---.  25 root  99909997  4096 Jan  3  2025 /storage/emulated/999\ndrwxrwx---.   3 root  99909997  4096 Dec  5  2024 /storage/emulated/999/Android/media\n\nD2_SESAME999\n/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK\nD3_CMP\n  File \"<string>\", line 1\n    import os,json,time; B=[\"/storage/emulated/0\",\"/storage/emulated/999\"]; S=lambda r:r+\"/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; [(print(\"ROOT\",r,\"DIR\",os.path.isdir(S(r)),\"JSONFILES\",[f for f in os.listdir(S(r)) if f.endswith(\".json\")][:6] if os.path.isdir(S(r)) else [])),print(\"AGES\",{f:int(time.time()-os.path.getmtime(S(r)+\"/\"+f)) for f in [\"research_state.json\",\"exploration_tree.json\",\"auto_research_evidence.jsonl\",\"canary_schedule.json\",\"dryrun_history.json\"] if os.path.exists(S(r)+\"/\"+f)}),print(\"RS\",(lambda x:(x.get(\"iteration\"),x.get(\"accepted\"),x.get(\"inconclusive\"),x.get(\"lastVerdict\")))(json.load(open(S(r)+\"/research_state.json\"))) if os.path.exists(S(r)+\"/research_state.json\") else None),print(\"TREE\",(lambda t:(len(t.get(\"nodes\") or []),sum(int(y.get(\"seen\") or 0) for y in (t.get(\"nodes\") or []) if str(y.get(\"kind\"))==\"rpc_observe\")))(json.load(open(S(r)+\"/exploration_tree.json\"))) if os.path.exists(S(r)+\"/exploration_tree.json\") else None),print(\"CS\",(lambda c:(c.get(\"hit_n\"),c.get(\"passed_n\")))(json.load(open(S(r)+\"/canary_schedule.json\"))) if os.path.exists(S(r)+\"/canary_schedule.json\") else None)) for r in B]\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:26:02Z",
+    "elapsed_ms": 3482,
+    "cmd_sha256": "4ad1d4059a393f45",
+    "cmd_len": 1511,
+    "cmd_head": "echo SES_DUAL1_BEGIN; echo D1_DIRS; timeout 10 ls -ld /stora"
+  }
+}
