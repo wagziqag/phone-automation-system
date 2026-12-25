@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_POST1_BEGIN; echo P1_BRIDGE; timeout 30 python3 -c 'import urllib.request,json,time; b=json.dumps({\"methodName\":\"com.alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:8080/debugHandler\",data=b,headers={\"Content-Type\":\"application/json\",\"authorization\":\"Bearer ET3vB^#td87sQqKaY*eMUJXP\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=24); d=x.read(220).decode(\"utf8\",\"ignore\"); print(\"BRIDGE\",\"elapsed\",round(time.time()-t,1),\"status\",x.status,\"body\",d.encode(\"unicode_escape\").decode(\"ascii\")[:200])' 2>&1 | tail -3; echo P2_TICK; cd /data/data/com.termux/files/home/Sesame-AG/serve-debug; timeout 40 python3 -c 'import time,gate3; t=time.time(); r=gate3.canary_tick(force=True,budget=1); print(\"ELAPSED\",round(time.time()-t,1),\"pass\",r.get(\"canary_pass\"),\"LVL\",[x.get(\"level\") for x in r.get(\"results\",[])])' 2>&1 | tail -3; echo END",
+  "cmd": "echo SES_POST1_BEGIN; echo P1_BRIDGE; timeout 30 python3 -c 'import urllib.request,json,time; b=json.dumps({\"methodName\":\"com.alipay.greenmatrix.rpc.h5.ancienttree.districtDetail\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:8080/debugHandler\",data=b,headers={\"Content-Type\":\"application/json\",\"authorization\":\"Bearer ET3vB^#td87sQqKaY*eMUJXP\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=24); d=x.read(220).decode(\"utf8\",\"ignore\"); print(\"BRIDGE\",\"elapsed\",round(time.time()-t,1),\"status\",x.status,\"body\",d.encode(\"unicode_escape\").decode(\"ascii\")[:200])' 2>&1 | tail -3; echo P2_TICK; cd /data/data/com.termux/files/home/Sesame-AG/serve-debug; timeout 40 python3 -c 'import time,gate3; t=time.time(); r=gate3.canary_tick(force=True,budget=1); print(\"ELAPSED\",round(time.time()-t,1),\"pass\",r.get(\"canary_pass\"),\"LVL\",[x.get(\"level\") for x in r.get(\"results\",[])])' 2>&1 | tail -3; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:12:13Z",
+  "request_id": "5e496bb6-9b28-474e-a228-53f0f69db433"
+}
