@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "00d62c8d4a7f",
+  "id": "677811d87bd8",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_F13\nEVENT_N 25 METHODS {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1, \"queryCoinBubbleModule\": 1}\nHOURS {\"00\": 1, \"01\": 1, \"04\": 1, \"08\": 1, \"09\": 6, \"11\": 2, \"12\": 1, \"14\": 1, \"15\": 2, \"16\": 3, \"19\": 2, \"20\": 2, \"22\": 1, \"23\": 1} SPAN 12-15 16:21:21 -> 12-25 11:29:06\nHOURLY_RATE [[0, 0.76, 41], [1, 0.83, 30], [2, 0.18, 17], [3, 0.21, 24], [4, 0.25, 4], [5, 0.0, 6], [6, 0.0, 6], [7, 0.0, 6], [8, 0.0, 6], [9, 0.0, 6]]\nRATE_MED 0.0 N_BUCKETS 15\nEND\n",
-  "output_b64": "U0VTX0YxMwpFVkVOVF9OIDI1IE1FVEhPRFMgeyJ1c2VGYXJtRm9vZCI6IDE0LCAiY29vayI6IDMsICJmYW1pbHlFYXRUb2dldGhlciI6IDMsICJjb21wbGV0ZVRhc2siOiAyLCAidjEiOiAxLCAicmVjZWl2ZSI6IDEsICJxdWVyeUNvaW5CdWJibGVNb2R1bGUiOiAxfQpIT1VSUyB7IjAwIjogMSwgIjAxIjogMSwgIjA0IjogMSwgIjA4IjogMSwgIjA5IjogNiwgIjExIjogMiwgIjEyIjogMSwgIjE0IjogMSwgIjE1IjogMiwgIjE2IjogMywgIjE5IjogMiwgIjIwIjogMiwgIjIyIjogMSwgIjIzIjogMX0gU1BBTiAxMi0xNSAxNjoyMToyMSAtPiAxMi0yNSAxMToyOTowNgpIT1VSTFlfUkFURSBbWzAsIDAuNzYsIDQxXSwgWzEsIDAuODMsIDMwXSwgWzIsIDAuMTgsIDE3XSwgWzMsIDAuMjEsIDI0XSwgWzQsIDAuMjUsIDRdLCBbNSwgMC4wLCA2XSwgWzYsIDAuMCwgNl0sIFs3LCAwLjAsIDZdLCBbOCwgMC4wLCA2XSwgWzksIDAuMCwgNl1dClJBVEVfTUVEIDAuMCBOX0JVQ0tFVFMgMTUKRU5ECg==",
+  "output": "YB_P35J_BEGIN\nRETRY\n11020\n2026-12-25 13:28:20 [tts-retry +58s] p18915 0 TimeoutError('timed out')\n2026-12-25 13:28:28 [tts-retry +66s] p18915 1 TimeoutError('timed out')\n2026-12-25 13:28:28 [tts-breaker +66s] edge-tts off for 300s, local only\nFACES\nFG faces[play=DOWN,sayd=UP,health=DOWN,ctl=UP] hb.ts=1798176215 quiet=41 state=gated paused=False seq=624082 seg_age=324s\nFG revive down=[18911, 18916]\nFG after play=DOWN,sayd=UP,health=DOWN,ctl=UP\nFG_END\nWATCH\n2026-12-25 13:29:00 [face_guard] revive down=[18911, 18916]\n2026-12-25 13:29:05 [face_guard] after play=DOWN,sayd=UP,health=DOWN,ctl=UP\n2026-12-25 13:29:05 restart agent\nMI9TTS\n200 42318 15 ms\nCNT\n1\nYB_P35J_END\nYB_P35J_SEND_END\n",
+  "output_b64": "WUJfUDM1Sl9CRUdJTgpSRVRSWQoxMTAyMAoyMDI2LTEyLTI1IDEzOjI4OjIwIFt0dHMtcmV0cnkgKzU4c10gcDE4OTE1IDAgVGltZW91dEVycm9yKCd0aW1lZCBvdXQnKQoyMDI2LTEyLTI1IDEzOjI4OjI4IFt0dHMtcmV0cnkgKzY2c10gcDE4OTE1IDEgVGltZW91dEVycm9yKCd0aW1lZCBvdXQnKQoyMDI2LTEyLTI1IDEzOjI4OjI4IFt0dHMtYnJlYWtlciArNjZzXSBlZGdlLXR0cyBvZmYgZm9yIDMwMHMsIGxvY2FsIG9ubHkKRkFDRVMKRkcgZmFjZXNbcGxheT1ET1dOLHNheWQ9VVAsaGVhbHRoPURPV04sY3RsPVVQXSBoYi50cz0xNzk4MTc2MjE1IHF1aWV0PTQxIHN0YXRlPWdhdGVkIHBhdXNlZD1GYWxzZSBzZXE9NjI0MDgyIHNlZ19hZ2U9MzI0cwpGRyByZXZpdmUgZG93bj1bMTg5MTEsIDE4OTE2XQpGRyBhZnRlciBwbGF5PURPV04sc2F5ZD1VUCxoZWFsdGg9RE9XTixjdGw9VVAKRkdfRU5ECldBVENICjIwMjYtMTItMjUgMTM6Mjk6MDAgW2ZhY2VfZ3VhcmRdIHJldml2ZSBkb3duPVsxODkxMSwgMTg5MTZdCjIwMjYtMTItMjUgMTM6Mjk6MDUgW2ZhY2VfZ3VhcmRdIGFmdGVyIHBsYXk9RE9XTixzYXlkPVVQLGhlYWx0aD1ET1dOLGN0bD1VUAoyMDI2LTEyLTI1IDEzOjI5OjA1IHJlc3RhcnQgYWdlbnQKTUk5VFRTCjIwMCA0MjMxOCAxNSBtcwpDTlQKMQpZQl9QMzVKX0VORApZQl9QMzVKX1NFTkRfRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-25T05:27:59Z",
+  "received_at": "2026-12-25T05:29:06Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
