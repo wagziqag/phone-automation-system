@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:06:49Z",
+  "schema_version": "2",
+  "cmd_id": "908472a87992",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "908472a87992",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G36\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nPOST_FIX_BAD 5\nB 1798181109497 com.alipay.antfarm.DrawPrize SHORT drawprize IN_VIEW True\nB 1798181111313 com.alipay.antfarm.exchangeBenefit SHORT exchangebenefit IN_VIEW True\nB 1798181177039 com.alipay.antfarm.harvestProduce SHORT harvestproduce IN_VIEW True\nB 1798181177194 com.alipay.antfarm.hireAnimal SHORT hireanimal IN_VIEW True\nB 1798181177328 com.alipay.antfarm.initFarmGame SHORT initfarmgame IN_VIEW True\nVIEW 632 VS 541\nZ_CALLERS\n2:# v61_quota: 低频配额补证调度器（规避 alipay error 3000 风控）\n12:STATE = os.path.join(ST, \"v61_quota_state.json\")\n13:LOG = os.path.join(ST, \"v61_quota.log\")\n167:            resp = {\"ok\": True, \"raw\": raw, \"src\": \"v61_quota\"}\n191:            note = \"v61_quota raw_len=%d c6=%s\" % (len(raw), c6.get(\"actual\"))\n192:            ev = es._ledger_append(SH, \"evidence\", subj, checks, v, \"v61_quota\", None, note)\n193:            es._ledger_append(SH, \"conclusion\", subj, checks, v, \"v61_quota\", [ev] if ev else None, note)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:06:43Z",
+    "elapsed_ms": 342,
+    "cmd_sha256": "ec6a528db1e330a7",
+    "cmd_len": 1010,
+    "cmd_head": "echo SES_G36; timeout 25 python3 -c 'import json,sys,time; S"
+  }
+}
