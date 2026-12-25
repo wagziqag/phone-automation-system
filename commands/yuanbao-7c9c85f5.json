@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W6; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo ROUTES; timeout 14 grep -n 'rpc_fqn_map\\|fqn_map' $E | head -14; echo Z_MAP; timeout 25 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; p=S+\"/config/rpc_fqn_map.json\"; print(\"PEX\",os.path.exists(p),\"SIZE\",os.path.getsize(p) if os.path.exists(p) else -1); d=json.load(open(p)) if os.path.exists(p) else {}; mp=d.get(\"map\") or {}; print(\"KEYS\",list(d.keys())[:8],\"MAP_N\",len(mp)); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; print(\"K_MAP\",{k:(mp.get(k) or [])[:2] for k in K}); ks=list(mp)[:2]; print(\"SAMPLE\",{k:mp[k] for k in ks})' 2>&1 | head -c 1300; echo END",
+  "cmd": "echo SES_W6; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo ROUTES; timeout 14 grep -n 'rpc_fqn_map\\|fqn_map' $E | head -14; echo Z_MAP; timeout 25 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; p=S+\"/config/rpc_fqn_map.json\"; print(\"PEX\",os.path.exists(p),\"SIZE\",os.path.getsize(p) if os.path.exists(p) else -1); d=json.load(open(p)) if os.path.exists(p) else {}; mp=d.get(\"map\") or {}; print(\"KEYS\",list(d.keys())[:8],\"MAP_N\",len(mp)); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; print(\"K_MAP\",{k:(mp.get(k) or [])[:2] for k in K}); ks=list(mp)[:2]; print(\"SAMPLE\",{k:mp[k] for k in ks})' 2>&1 | head -c 1300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:56:45Z",
+  "request_id": "7c9c85f5-63da-4b09-90d2-07394b98fac5"
+}
