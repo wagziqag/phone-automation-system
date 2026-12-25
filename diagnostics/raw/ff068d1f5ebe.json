@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:35:56Z",
+  "schema_version": "2",
+  "cmd_id": "ff068d1f5ebe",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ff068d1f5ebe",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB3B_BEGIN]\n[VB3B_BEGIN]\n[PYFILES] [\"c.py\", \"down.py\", \"pt_mem.py\", \"state4.py\", \"tune3.py\", \"mk_v3.py\", \"pdb.py\", \"face3.py\", \"_ptest.py\", \"probe3.py\", \"ifly.py\", \"an1.py\", \"4.py\", \"mkbg.py\", \"probe16.py\", \"t9.py\", \"zt_probe_all.py\", \"lv.py\", \"ip2.py\", \"off.py\", \"probe13.py\", \"tune.py\", \"lat3.py\", \"inst14.py\", \"patch_face_rms.py\", \"kw1.py\", \"probe18.py\", \"patch_env2.py\", \"kw3.py\", \"p.py\", \"st.py\", \"t4.py\", \"devbus.py\", \"_t_asrd2.py\", \"dbg20.py\", \"px.py\", \"micprobe.py\", \"a16.py\", \"cap3.py\", \"p1.py\"]\n[CODEHITS] [[\"state4.py\", 931, [\"seg_\"]], [\"probe3.py\", 1519, [\"sherpa\"]], [\"an1.py\", 626, [\"seg_\"]], [\"probe16.py\", 1908, [\"sherpa\", \"seg_\"]], [\"t9.py\", 1065, [\"seg_\"]], [\"ip2.py\", 1539, [\"seg_\"]], [\"probe13.py\", 1769, [\"sherpa\", \"seg_\"]], [\"lat3.py\", 609, [\"18915\"]], [\"probe18.py\", 2383, [\"sherpa\", \"seg_\"]], [\"t4.py\", 1310, [\"seg_\"]], [\"_t_asrd2.py\", 507, [\"/listen\"]], [\"micprobe.py\", 1228, [\"seg_\"]], [\"a16.py\", 857, [\"/ask\"]], [\"p1.py\", 122, [\"18918\"]]]\n[TTSD2] [\"import asyncio, hashlib, os, subprocess, tempfile, threading, urllib.parse, wave, array\", \"from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer\", \"import edge_tts\", \"\", \"CACHE = os.path.expanduser(\\\"~/tts_cache\\\")\", \"os.makedirs(CACHE, exist_ok=True)\", \"VOICE = \\\"zh-CN-XiaoxiaoNeural\\\"\", \"ALT = \\\"zh-CN-XiaoyiNeural\\\"\", \"LOCK = threading.Lock()\", \"\", \"\", \"def synth_mp3(text, voice, speed=1.0):\"]\n[T_ttsd2.o] [\"ttsd v2 up port=18915 voice=zh-CN-XiaoxiaoNeural\"]\n[T_ttsd.lo] [\"ConnectionResetError: [Errno 104] Connection reset by peer\", \"----------------------------------------\"]\n[T_mic_bri] [\"{\\\"round\\\": 1301, \\\"posted\\\": 3, \\\"why\\\": \\\"\\\"}\", \"{\\\"round\\\": 1302, \\\"posted\\\": 3, \\\"why\\\": \\\"\\\"}\"]\n[T_asrd.lo] [\"ConnectionAbortedError: [Errno 103] Software caused connection abort\", \"----------------------------------------\"]\n[T_asrd_bo] [\"asrd v3 up port=18914\", \"asrd v3 up port=18914\"]\n[WDAEMON] {\"len\": 20180, \"keys\": [\"timeout\", \"熔断\", \"代次\"]}\n[ASRDH] {\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"192.168.43.103:5555\"}\n[VB3B_END]\nEND\n[VB3B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:35:50Z",
+    "elapsed_ms": 523,
+    "cmd_sha256": "8a85654272ead149",
+    "cmd_len": 1752,
+    "cmd_head": "echo [VB3B_BEGIN]; echo [VB3B_BEGIN]; timeout 45 python3 -c "
+  }
+}
