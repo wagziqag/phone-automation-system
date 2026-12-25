@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:54:48Z",
+  "schema_version": "2",
+  "cmd_id": "8f74663ed330",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f74663ed330",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W3\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.result.EditUserTagResultPB:fillTagValue KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.antmember.biz.rpc.invite.h5.CallAppSchemaQueryFacade:queryCallAppSchema KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.request.EditUserTagRequestPB:fillTagValue KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.StepEditorService:cptDeviceStep KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.request.EditUserTagRequestPB:equals KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_observe:alipay.antmember.callApp.queryCallAppSchema KIND rpc_observe SEEN 6 ST CANDIDATE\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.request.EditUserTagRequestPB:hashCode KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.StepEditorService:syncHealthStatus KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.StepEditorService:editUserTag KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.result.EditUserTagResultPB:equals KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.antmember.biz.rpc.invite.h5.InviteFacade:confirmInvite KIND rpc_probe SEEN 0 ST PROBING\nNODE rpc_probe:com.alipay.sportsprod.antsports.rpc.result.EditUserTagResultPB:hashCode KIND rpc_probe SEEN 0 ST PROBING\nREG_MATCH_NODES 21 AP_N 63\nCS 138 12 RS 1865 0 None GATE_PROMO 18\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:54:41Z",
+    "elapsed_ms": 176,
+    "cmd_sha256": "779c873a5a0cf094",
+    "cmd_len": 1117,
+    "cmd_head": "echo SES_W3; timeout 35 python3 -c 'import json,os,time; S=\""
+  }
+}
