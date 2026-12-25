@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_ATTR1_BEGIN; J=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java; echo C1_TIMEFIELDS; timeout 12 grep -rn 'rollout_start\\|attempt_start' $J --include=*.java | head -c 700; echo; echo C2_SETTERS; timeout 12 grep -rn 'setQueueBusy\\|setContractDirty\\|setManualPaused' $J --include=*.java | head -c 550; echo; echo C3_EVWRITER; timeout 12 grep -rln 'auto_research_evidence\\|recordEvidence\\|appendEvidence' $J --include=*.java | head -8; echo C4_SERVEVAR; timeout 10 python3 -c 'import os,time; D=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/var\"; print(\"FILES\",[(f,int(time.time()-os.path.getmtime(D+\"/\"+f))) for f in os.listdir(D)] if os.path.isdir(D) else \"NO_DIR\")' 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_ATTR1_BEGIN; J=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java; echo C1_TIMEFIELDS; timeout 12 grep -rn 'rollout_start\\|attempt_start' $J --include=*.java | head -c 700; echo; echo C2_SETTERS; timeout 12 grep -rn 'setQueueBusy\\|setContractDirty\\|setManualPaused' $J --include=*.java | head -c 550; echo; echo C3_EVWRITER; timeout 12 grep -rln 'auto_research_evidence\\|recordEvidence\\|appendEvidence' $J --include=*.java | head -8; echo C4_SERVEVAR; timeout 10 python3 -c 'import os,time; D=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/var\"; print(\"FILES\",[(f,int(time.time()-os.path.getmtime(D+\"/\"+f))) for f in os.listdir(D)] if os.path.isdir(D) else \"NO_DIR\")' 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:53:59Z",
+  "request_id": "d05958c8-fede-4aec-8a01-801070e1ae3c"
+}
