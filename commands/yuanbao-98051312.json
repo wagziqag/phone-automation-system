@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_REST1_BEGIN; SD=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo R1_FORCE; timeout 50 python3 -c 'import sys,json; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; r=gate3.canary_tick(force=True); print(\"FORCE_OK\",\"ran\",r.get(\"ran\"),\"pass\",r.get(\"canary_pass\"),\"tick\",r.get(\"tick\")); print(\"LEVELS\",[str(x.get(\"level\")) for x in (r.get(\"results\") or [])]); print(\"SCHED\",json.dumps(r.get(\"canary_sched\"),ensure_ascii=True)[:240])' 2>&1 | head -c 700; echo R2_REST; setsid bash \"$SD/gate_tick.sh\" > /dev/null 2>&1 < /dev/null & echo GT_SPAWNED pid=$!; sleep 2; echo R3_PS; timeout 8 ps -A -o pid,args 2>/dev/null | grep -E 'gate_tick.sh|explore_server' | grep -v grep | head -c 300; echo END",
+  "cmd": "echo SES_REST1_BEGIN; SD=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo R1_FORCE; timeout 50 python3 -c 'import sys,json; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; r=gate3.canary_tick(force=True); print(\"FORCE_OK\",\"ran\",r.get(\"ran\"),\"pass\",r.get(\"canary_pass\"),\"tick\",r.get(\"tick\")); print(\"LEVELS\",[str(x.get(\"level\")) for x in (r.get(\"results\") or [])]); print(\"SCHED\",json.dumps(r.get(\"canary_sched\"),ensure_ascii=True)[:240])' 2>&1 | head -c 700; echo R2_REST; setsid bash \"$SD/gate_tick.sh\" > /dev/null 2>&1 < /dev/null & echo GT_SPAWNED pid=$!; sleep 2; echo R3_PS; timeout 8 ps -A -o pid,args 2>/dev/null | grep -E 'gate_tick.sh|explore_server' | grep -v grep | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:03:14Z",
+  "request_id": "98051312-3e1e-4e4e-8b45-8df372530eab"
+}
