@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V8; timeout 30 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=S+\"/proposals.active.json\"; print(\"PEX\",os.path.exists(p),\"AGE\",int(time.time()-os.path.getmtime(p)) if os.path.exists(p) else -1); d=json.load(open(p)) if os.path.exists(p) else {}; it=d.get(\"items\") or []; print(\"KEYS\",list(d.keys())[:10],\"N\",len(it)); print(\"ITEM0\",json.dumps(it[0],ensure_ascii=True)[:520] if it else \"NONE\"); K=[\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\",\"queryCallAppSchema\"]; print(\"K_IN\",[(k,sum(1 for x in it if k.lower() in json.dumps(x,ensure_ascii=False).lower())) for k in K]); print(\"HAS_PARAM\",sum(1 for x in it if (x.get(\"scope\") or {}).get(\"param_sample\")))' 2>&1 | head -c 1700; echo END",
+  "cmd": "echo SES_V8; timeout 30 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=S+\"/proposals.active.json\"; print(\"PEX\",os.path.exists(p),\"AGE\",int(time.time()-os.path.getmtime(p)) if os.path.exists(p) else -1); d=json.load(open(p)) if os.path.exists(p) else {}; it=d.get(\"items\") or []; print(\"KEYS\",list(d.keys())[:10],\"N\",len(it)); print(\"ITEM0\",json.dumps(it[0],ensure_ascii=True)[:520] if it else \"NONE\"); K=[\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\",\"queryCallAppSchema\"]; print(\"K_IN\",[(k,sum(1 for x in it if k.lower() in json.dumps(x,ensure_ascii=False).lower())) for k in K]); print(\"HAS_PARAM\",sum(1 for x in it if (x.get(\"scope\") or {}).get(\"param_sample\")))' 2>&1 | head -c 1700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:12:48Z",
+  "request_id": "9e38edd8-8bac-4e3a-a48f-add034459346"
+}
