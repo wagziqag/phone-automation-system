@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:06:11Z",
+  "schema_version": "2",
+  "cmd_id": "0dd60b99fae9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0dd60b99fae9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P40B2_BEGIN\n[SAYD_96_125]\n# ---------------- sherpa 兜底 ----------------\ndef engine():\n    global _tts\n    if _tts is not None:\n        return _tts\n    with _tts_lock:\n        if _tts is not None:\n            return _tts\n        import sherpa_onnx\n        t0 = time.time()\n        cfg = sherpa_onnx.OfflineTtsConfig(\n            model=sherpa_onnx.OfflineTtsModelConfig(\n                vits=sherpa_onnx.OfflineTtsVitsModelConfig(\n                    model=M + '/model.onnx', lexicon=M + '/lexicon.txt',\n                    tokens=M + '/tokens.txt', dict_dir=M + '/dict', data_dir=''),\n                num_threads=4, provider='cpu'),\n            rule_fsts=M + '/date.fst,' + M + '/number.fst', max_num_sentences=1)\n        _tts = sherpa_onnx.OfflineTts(cfg)\n        log('sherpa ready load=%.1fs' % (time.time() - t0))\n        return _tts\n\n\ndef synth(text, speed=1.0):\n    key = hashlib.md5((text + '|%.2f' % speed).encode('utf-8')).hexdigest()\n    path = os.path.join(CACHE, key + '.wav')\n    if os.path.exists(path) and os.path.getsize(path) > 1024:\n        _stat['hit'] += 1\n        return path, 0\n    try:  # REMOTE_TTS：MI9 上的 edge-tts，约 1.8s；本机 sherpa 一句 17s，不可用\n        t1 = time.time()\n[MI9_IMPORT]\nOK 2.0.3\n[LX04_IMPORT]\nOK 2.0.4\n[END]\nYB_P40B2_END\nYB_P40B2_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:06:02Z",
+    "elapsed_ms": 1186,
+    "cmd_sha256": "8c54133502ae0816",
+    "cmd_len": 749,
+    "cmd_head": "echo YB_P40B2_BEGIN; echo IyEvYmluL3NoClU9L2RhdGEvZGF0YS9jb2"
+  }
+}
