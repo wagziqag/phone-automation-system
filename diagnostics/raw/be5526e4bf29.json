@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:23:51Z",
+  "schema_version": "2",
+  "cmd_id": "be5526e4bf29",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be5526e4bf29",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R3\nS1\n     *   - \"signIn\" - 执行签到\n     *   - \"query\" - 查询签到状态\n     * \n     * @return RPC调用结果的 JSON 字符串\n     * \n     * @remark 对应API：com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\n     */\n    fun signInCoinTask(operatorType: String): String {\n        val args1 = \"\"\"[{\"apiVersion\":\"energy\",\"chInfo\":\"medical_health\",\"clientOS\":\"android\",\"features\":$FEATURES,\"operatorType\":\"$operatorType\"}]\"\"\"\n        return RequestManager.requestString(\"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", args1)\n    }\n\n    //━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n    // 能量球模块接口\n    //━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n    /**\nS2\n     * @remark 对应API：com.alipay.sportshealth.biz.rpc.SportsHealthCoinCenterRpc.receiveCoinAsset\n     */\n    fun receiveCoinAsset(assetId: String, coinAmount: Int): String {\n        return RequestManager.requestString(\n            \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinCenterRpc.receiveCoinAsset\",\n            \"\"\"[{\"assetId\":\"$assetId\",\"chInfo\":\"$CH_INFO\",\"clientOS\":\"android\",\"coinAmount\":$coinAmount,\"features\":[\"DAILY_STEPS_RANK_V2\",\"STEP_BATTLE\",\"CLUB_HOME_CARD\",\"NEW_HOME_PAGE_STATIC\",\"CLOUD_SDK_AUTH\",\"STAY_ON_COMPLETE\",\"EXTRA_TREASURE_BOX\",\"NEW_HOME_PAGE_STATIC\",\"SUPPORT_TAB3\",\"SUPPORT_FLYRABBIT\",\"PROP\",\"PROPV2\",\"ASIAN_GAMES\"],\"tracertPos\":\"首页金币收集\"}]\"\"\"\n        )\n    }\n\n    //━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n    // 运动币兑换模块\nS3\n     * @brief 运动签到：先 query 再 signIn\n     */\n    private fun sportsCheckIn() {\n        try {\n            val queryJo = JSONObject(AntSportsRpcCall.signInCoinTask(\"query\"))\n            if (ResChecker.checkRes(TAG, queryJo)) {\n                val data = queryJo.getJSONObject(\"data\")\n                val isSigned = data.getBoolean(\"signed\")\n\n                if (!isSigned) {\n                    val signConfigList = data.getJSONArray(\"signConfigList\")\n                    for (i in 0 until signConfigList.length()) {\n                        val configItem = signConfigList.getJSONObject(i)\n                        val toDay = configItem.getBoolean(\"toDay\")\n                        val itemSigned = configItem.getBoolean(\"signed\")\n\n                        if (toDay && !itemSigned) {\n                            val coinAmount = configItem.getInt(\"coinAmount\")\n                            val signJo = JSONObject(AntSportsRpcCall.signInCoinTask(\"signIn\"))\n                            if (ResChecker.checkRes(TAG, signJo)) {\n                                val signData = signJo.getJSONObject(\"data\")\n                                val subscribeConfig = if (signData.has(\"subscribeConfig\"))\n                                    signData.getJSONObject(\"subscribeConfig\")\n                                else JSONObject()\n\n                                val expireDays = if (subscribeConfig.has(\"subscribeExpireDays\"))\n                                    subscribeConfig.getString(\"subscribeExpireDays\")\n                                else \"未知\"\nZ_MEMBER\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMemberRpcCall.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember/AntMember.kt\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:23:46Z",
+    "elapsed_ms": 84,
+    "cmd_sha256": "933b055cfea63fd6",
+    "cmd_len": 518,
+    "cmd_head": "echo SES_R3; P=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
