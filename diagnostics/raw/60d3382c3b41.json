@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:49:41Z",
+  "schema_version": "2",
+  "cmd_id": "60d3382c3b41",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60d3382c3b41",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_BUILD3CHK_BEGIN\nB1_TAIL\nrmDebugClassesWithAsm\\n> Task :app:dexBuilderDebug\\n> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE\\n> Task :app:mergeProjectDexDebug\\n> Task :app:packageDebug\\n> Task :app:assembleDebug\\n> Task :app:createDebugApkListingFileRedirect UP-TO-DATE\\n\\nBUILD SUCCESSFUL in 2m 40s\\n40 actionable tasks: 6 executed, 34 up-to-date\\nConfiguration cache entr\nB2_STAGE\nAPK Sesame-TK-universal-0.9.9-writerobs-debug.apk 41281458 md5 4fc1f26c42c1\nDEX 19 MD5 e8880f30451b\nWRITERUID_STR True CLS_BUDGET True CLS_RS True\nB3_JAVAC\n1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:49:34Z",
+    "elapsed_ms": 1273,
+    "cmd_sha256": "5c1cfe31d8281dae",
+    "cmd_len": 1025,
+    "cmd_head": "echo SES_BUILD3CHK_BEGIN; echo B1_TAIL; timeout 8 tail -c 35"
+  }
+}
