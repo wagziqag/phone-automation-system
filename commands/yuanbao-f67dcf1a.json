@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V9; timeout 35 python3 -c 'import sys,json; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/proposals.active.json\")); it=next(x for x in d[\"items\"] if x.get(\"id\")==\"AP-cand-antStall-queryCallAppSchema\"); print(\"LINT\",gate3.lint(it)[\"pass\"],\"SHADOW\",gate3.shadow(it)[\"level\"],\"RESOLVE\",gate3.resolve(it)); print(\"CANARY\",json.dumps(gate3.canary(it,confirmed=True),ensure_ascii=True)[:600]); c=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/canary_schedule.json\")); print(\"DONE_HIT\",\"AP-cand-antStall-queryCallAppSchema\" in set(c.get(\"done\") or []),\"DONE_N\",len(c.get(\"done\") or []))' 2>&1 | head -c 1200; echo END",
+  "cmd": "echo SES_V9; timeout 35 python3 -c 'import sys,json; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import gate3; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/proposals.active.json\")); it=next(x for x in d[\"items\"] if x.get(\"id\")==\"AP-cand-antStall-queryCallAppSchema\"); print(\"LINT\",gate3.lint(it)[\"pass\"],\"SHADOW\",gate3.shadow(it)[\"level\"],\"RESOLVE\",gate3.resolve(it)); print(\"CANARY\",json.dumps(gate3.canary(it,confirmed=True),ensure_ascii=True)[:600]); c=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/canary_schedule.json\")); print(\"DONE_HIT\",\"AP-cand-antStall-queryCallAppSchema\" in set(c.get(\"done\") or []),\"DONE_N\",len(c.get(\"done\") or []))' 2>&1 | head -c 1200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:14:12Z",
+  "request_id": "f67dcf1a-f720-494e-bc16-f3ed24eb2f2f"
+}
