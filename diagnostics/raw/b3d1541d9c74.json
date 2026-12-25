@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:24:10Z",
+  "schema_version": "2",
+  "cmd_id": "b3d1541d9c74",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b3d1541d9c74",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G13A\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nSRC_FQN 313 SRC_PARAM 9\nADD_FMAP 38 ADD_CT 9 ADD_EXTRA 5 ADD_PA 90\nC3_SKIPPED_FMAP 8 C3_SKIPPED_EXTRA 12\nSAMPLE_FMAP {\"queryenvironmentcertdetaillist\": [\"alipay.antforest.forest.h5.queryEnvironmentCertDetailList\", \"com.alipay.antforest.forest.h5.queryEnvironmentCertDetailList\"], \"queryalldonationprojectnew\": [\"com.alipay.mcaplatformunit.common.mobile.newservice.GreenFinanceDonationService.queryAllDonationProjectNew\"], \"consultprovetasklist\": [\"com.alipay.mcaplatformunit.co\nSAMPLE_CT {\"query\": {\"params\": [{}], \"dynamic\": [], \"src\": \"DebugRpcCall.java\"}, \"queryareatrees\": {\"params\": [{}], \"dynamic\": [], \"src\": \"ReserveRpcCall.java\"}, \"queryenergyraincangrantlist\": {\"params\": [{}], \"dynamic\": [], \"src\": \"AntForestRpcCall.java\"}}\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/Sesame-AG/backup/rpc_autofill.py\", line 127, in <module>\n    PA[\"revision\"] = (PA.get(\"revision\") or 0) + 1\n                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\nTypeError: can only concatenate str (not \"int\") to str\nZ_STATE\nFMAP 464 CT 15 EX 157 PA 584 AUTOFILL 1798179846\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:24:07Z",
+    "elapsed_ms": 1469,
+    "cmd_sha256": "0549a8edafac7526",
+    "cmd_len": 663,
+    "cmd_head": "echo SES_G13A; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
