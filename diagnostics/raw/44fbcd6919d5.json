@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:54:40Z",
+  "schema_version": "2",
+  "cmd_id": "44fbcd6919d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "44fbcd6919d5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H24R\nuid=0(root) gid=0(root) groups=0(root) context=u:r:magisk:s0\n\n 26825 com.eg.android.AlipayGphone\n 27542 com.eg.android.AlipayGphone:push\nZ_INST\nSuccess\n\nZ_AFTER\nB8080 000\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798199673, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\": \"支付宝进程未运行，Ja\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:54:33Z",
+    "elapsed_ms": 1197,
+    "cmd_sha256": "ec540ad4bcdc150a",
+    "cmd_len": 511,
+    "cmd_head": "echo SES_H24R; timeout 10 su -c 'id' 2>&1 | head -c 110; ech"
+  }
+}
