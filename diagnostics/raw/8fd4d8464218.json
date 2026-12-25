@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:34:03Z",
+  "schema_version": "2",
+  "cmd_id": "8fd4d8464218",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8fd4d8464218",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G20\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nWL_ERR_RECORDS 27 DISTINCT 27 MISSING 0 INVIEW_BUT_ERR 27\nMISSING_LIST []\nINVIEW_SAMPLE [\"com.alipay.antfarm.DeliverMsgSend\", \"com.alipay.antfarm.DrawPrize\", \"com.alipay.antfarm.assignFamilyMember\", \"com.alipay.antfarm.clickForGiftV2\", \"com.alipay.antfarm.collectChickenDiary\", \"com.alipay.antfarm.collectDailyFoodMater\", \"com.alipay.antfarm.collectDailyLimitedFo\", \"com.alipay.antfarm.collectManurePot\", \"com.alipay.antfarm.deliverSubjectRecomme\", \"com.alipay.antfarm.diaryTietie\"]\nVIEW_BEFORE 631\nNO_ADD\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_FINAL\nPOLICY rpc-native FAIL_CLOSED True BASELINE_AT 1798176580\nACTIVE_RATE [0.83] JITTER_N 15 BAND [0.7, 0.92] NOW_RATE 0.467\nHEALTH_OK True WIN 41 FEED_AGE 309 COOLDOWN_ENTRIES 0\nNORMALIZATION_ERR 28 RISK_ERR 4 CS_HIT 168 PASS 16 DONE 44 LAST [\"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\"]\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nLIVE_GATE gate3.py patched GATE3_AGE 2344\nVERDICT SLOW_DOWN NOTE active rate from refined buckets only; normalization errors are NOT risk events; shadow replay != live\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:34:00Z",
+    "elapsed_ms": 4637,
+    "cmd_sha256": "4d42b39f8d134d03",
+    "cmd_len": 381,
+    "cmd_head": "echo SES_G20; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
