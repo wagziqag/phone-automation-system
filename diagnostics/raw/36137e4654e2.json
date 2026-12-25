@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:58:32Z",
+  "schema_version": "2",
+  "cmd_id": "36137e4654e2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "36137e4654e2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[DOM0_BEGIN]\n[DOM0_BEGIN]\n[MI9_GW] 200 {\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_unti\n[MI9_ASRD] 200 {\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"19\n[MI9_KWS] 200 {\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5290, \"hits\": 0, \"last_rms\": 141.6, \"vad_rms\": 600}\n[MI9_DSH] 200 {\"ok\":true,\"service\":\"our-free-model-standalone\",\"product\":\"standalone\",\"version\":\"2.7.1\",\"capabilities\":{\"anonymous\":true,\"kilo\":true,\"eac\":true,\"accountChannels\":true,\"webUi\":tru\n[LX04_CTLSRV] 200 {\"ok\":true,\"vol\":11,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[LX04_WORLD] 200 {\"rev\": 1798167284, \"gen\": 2704, \"note\": \"早 探索 n=683\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"gen\": 2704, \"hist\": [\"GEN2701 eat+\", \"GEN2702 room+\", \"GEN2703 want+\", \"G\n[LX04_FACE] 200 ok state=idle text=\n[DOM0_END]\nEND\n[DOM0_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:58:22Z",
+    "elapsed_ms": 1710,
+    "cmd_sha256": "2843015a6a9e6e35",
+    "cmd_len": 768,
+    "cmd_head": "echo [DOM0_BEGIN]; echo [DOM0_BEGIN]; timeout 40 python3 -c "
+  }
+}
