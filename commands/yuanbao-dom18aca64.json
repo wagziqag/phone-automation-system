@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [DOM1_BEGIN]; echo [DOM1_BEGIN]; timeout 40 python3 -c '\nimport urllib.request,json\nB=\"http://192.168.43.103:18917\"\nfor p in (\"/evo\",\"/ear\",\"/tap\",\"/avpos\",\"/desk\"):\n    try:\n        with urllib.request.urlopen(B+p,timeout=4) as r: t=r.read().decode(\"utf-8\",\"ignore\")\n        print(\"[LX04]\",p,r.status,t[:200].replace(chr(10),\" \"))\n    except Exception as e: print(\"[LX04]\",p,type(e).__name__,str(e)[:80])\n' </dev/null; echo [DOM1_END]; echo END; echo [DOM1_END]; echo END"
+}
