@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:24:38Z",
+  "schema_version": "2",
+  "cmd_id": "02b6f61f1895",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "02b6f61f1895",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_C3\nG_KEYS ['ok', 'ts', 'checked_at', 'count', 'items', 'ledger_status', 'summary', 'covered', 'cold_stats', 'canary_phase']\nITEMS 451\nPHASE [('None', 451)]\nFINAL [('hold', 425), ('promotable', 25), ('reject', 1)]\nCS_LAST ['CANARY_PASS', 'CANARY_PASS', 'SKIP_NOT_WHITELISTED']\nCS_TICK 1798164342110\nDRY_N 104 TAIL ['None', 'None', 'None', 'None', 'not in whitelist']\nZ_PS\n 6840 python3 -u explore_server.py\n13230 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:24:31Z",
+    "elapsed_ms": 1295,
+    "cmd_sha256": "749d5d58e2cb6cb1",
+    "cmd_len": 1005,
+    "cmd_head": "echo SES_C3; timeout 25 python3 -c 'import json,os,time,coll"
+  }
+}
