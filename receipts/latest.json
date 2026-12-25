@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "80d1884bfcc2",
+  "id": "4ba0279dbf3f",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_F9\nDENY_FINAL 12 [\"consumegoldindex\", \"consumeprop\", \"donate\", \"exchange\", \"exchangebenefit\", \"exchangeitem\", \"exchangepatrolchance\", \"exchangeprop\", \"exchangetimesfromtaskopengreen\", \"exchangetree\", \"transferenergy\", \"walkdonatesigninfo\"]\nPROBE queryPointCert | CLEAN | 0.3\nPROBE queryMemberSigninCalendar | CLEAN | 1.0\nZ_FINAL\nPOLICY rpc-native FAIL_CLOSED True\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 69 OK_N 54 OTHER_ERR 15 FEED_AGE 736\nDRY60_OK 49 RATE 0.817 BAND [0.7, 0.92] TOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 1}\nCS_LAST ['SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nC3_HIT 0 []\nVERDICT NORMAL NOTE cooldown entries>0 means real risk-verify/ban hit; low rate means slow down, not retry\nEND\n",
-  "output_b64": "U0VTX0Y5CkRFTllfRklOQUwgMTIgWyJjb25zdW1lZ29sZGluZGV4IiwgImNvbnN1bWVwcm9wIiwgImRvbmF0ZSIsICJleGNoYW5nZSIsICJleGNoYW5nZWJlbmVmaXQiLCAiZXhjaGFuZ2VpdGVtIiwgImV4Y2hhbmdlcGF0cm9sY2hhbmNlIiwgImV4Y2hhbmdlcHJvcCIsICJleGNoYW5nZXRpbWVzZnJvbXRhc2tvcGVuZ3JlZW4iLCAiZXhjaGFuZ2V0cmVlIiwgInRyYW5zZmVyZW5lcmd5IiwgIndhbGtkb25hdGVzaWduaW5mbyJdClBST0JFIHF1ZXJ5UG9pbnRDZXJ0IHwgQ0xFQU4gfCAwLjMKUFJPQkUgcXVlcnlNZW1iZXJTaWduaW5DYWxlbmRhciB8IENMRUFOIHwgMS4wClpfRklOQUwKUE9MSUNZIHJwYy1uYXRpdmUgRkFJTF9DTE9TRUQgVHJ1ZQpDT09MRE9XTl9FTlRSSUVTIDAgSEVBTFRIX09LIFRydWUgV0lOIDY5IE9LX04gNTQgT1RIRVJfRVJSIDE1IEZFRURfQUdFIDczNgpEUlk2MF9PSyA0OSBSQVRFIDAuODE3IEJBTkQgWzAuNywgMC45Ml0gVE9QX0VSUiB7Im5vdCBpbiB3aGl0ZWxpc3QiOiAxMCwgImFtYmlndW91c19tZXRob2Q6IGFsaXBheS5rYm1lbSI6IDF9CkNTX0xBU1QgWydTS0lQX05PVF9XSElURUxJU1RFRCcsICdTS0lQX05PVF9XSElURUxJU1RFRCcsICdTS0lQX05PVF9XSElURUxJU1RFRCddCkMzX0hJVCAwIFtdClZFUkRJQ1QgTk9STUFMIE5PVEUgY29vbGRvd24gZW50cmllcz4wIG1lYW5zIHJlYWwgcmlzay12ZXJpZnkvYmFuIGhpdDsgbG93IHJhdGUgbWVhbnMgc2xvdyBkb3duLCBub3QgcmV0cnkKRU5ECg==",
+  "output": "YB_P35F_BEGIN\nHOOKFIX\nHOOK_FIX_OK\n53:if [ -f \"/data/data/com.termux/files/home/lx_face_guard.py\" ]; then log \"face_guard once\"; /data/data/com.termux/files/usr/bin/python3 \"/data/data/com.termux/files/home/lx_face_guard.py\" --once >> /sdcard/LX04/watch.log 2>&1 </dev/null; fi\nBACKUP\nBAK_OK\nSGPATCH\nSG_PATCH_OK\nLIST\n  ttsd2-edge  probe=proc:ttsd2.py\nPROCCOUNT\n1\nYB_P35F_END\nYB_P35F_SEND_END\n",
+  "output_b64": "WUJfUDM1Rl9CRUdJTgpIT09LRklYCkhPT0tfRklYX09LCjUzOmlmIFsgLWYgIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2x4X2ZhY2VfZ3VhcmQucHkiIF07IHRoZW4gbG9nICJmYWNlX2d1YXJkIG9uY2UiOyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9weXRob24zICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9seF9mYWNlX2d1YXJkLnB5IiAtLW9uY2UgPj4gL3NkY2FyZC9MWDA0L3dhdGNoLmxvZyAyPiYxIDwvZGV2L251bGw7IGZpCkJBQ0tVUApCQUtfT0sKU0dQQVRDSApTR19QQVRDSF9PSwpMSVNUCiAgdHRzZDItZWRnZSAgcHJvYmU9cHJvYzp0dHNkMi5weQpQUk9DQ09VTlQKMQpZQl9QMzVGX0VORApZQl9QMzVGX1NFTkRfRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-25T05:21:12Z",
+  "received_at": "2026-12-25T05:21:47Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
