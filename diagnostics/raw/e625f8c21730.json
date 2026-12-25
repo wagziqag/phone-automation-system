@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:44:24Z",
+  "schema_version": "2",
+  "cmd_id": "e625f8c21730",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e625f8c21730",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB5_BEGIN]\n[VB5_BEGIN]\n[VF_SUITE]\n[VF2_18915] OK {\"state\": \"port_absent\"}\n[VF2_no_route200] OK {\"status\": 200, \"body\": \"no route\"}\n[VF2_bad200] OK {\"status\": 200, \"body\": \"bad\"}\n[VF2_19998带码] OK {\"state\": \"port_absent\"}\n[VF3_pcm四态] OK {\"state\": \"unknown\", \"segs\": 0, \"sizes\": [], \"seg_bytes\": 32000}\n[VF8_听有活跃段] FAIL {\"state\": \"unknown\", \"note\": \"F22 seg 持续落盘，/ear rms=0 不代表段停更\"}\n[VF8_保活检测] OK {\"restart_hint\": \"voice_service_no_selfheal\", \"channel_change\": false}\n[VF15_零模型能量门] OK {\"rms\": 225.9, \"vad\": 600, \"hits\": 0, \"gain_hint\": \"none\"}\n[VF_TTS预算] OK {\"no_remote\": \"system-tts\", \"over_budget\": \"hard_budget\", \"route_order\": [\"iflytek\", \"edge-tts\", \"system-tts\"]}\n[VF_播放静音] OK {\"idle\": \"idle\", \"playing\": \"playback_self_wake_guard\", \"mutex_ms\": 3000}\n[VF_唤醒仲裁] OK {\"primary\": \"sherpa-kws\", \"secondary\": \"wake_asr\", \"mutex_ms\": 3000}\n[VF_UNKNOWN窗] OK {\"unknown\": \"unscored_but_recorded\", \"frozen\": true, \"degrade_to\": [\"device\", \"touch\", \"world\"]}\n[VF_契约复用] OK {\"schema_ver\": 2}\n[VF_主链未破] OK {\"gw\": 200}\n[VF_SUITE] PASS=13 FAIL=1 ['VF8_听有活跃段']\n[VF_SUITE_END]\n[P0_REG]\n[CX0_六维活体回归] OK {\"alive\": 6, \"total\": 6, \"face_verdict\": \"ok\"}\n[CAP_P0] PASS=12 FAIL=0 []\n[VB5_END]\nEND\n[VB5_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:44:17Z",
+    "elapsed_ms": 1191,
+    "cmd_sha256": "c4561e7073cc23df",
+    "cmd_len": 494,
+    "cmd_head": "echo [VB5_BEGIN]; echo [VB5_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
