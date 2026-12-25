@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H19R; timeout 10 grep -n 'alipay_running' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -6; echo Z_PMD; timeout 8 pm list packages -d 2>&1 | grep -i alipay | head -c 120; echo; echo Z_PME; timeout 8 pm list packages -e 2>&1 | grep -i alipay | head -c 120; echo; echo END",
+  "cmd": "echo SES_H19R; timeout 10 grep -n 'alipay_running' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -6; echo Z_PMD; timeout 8 pm list packages -d 2>&1 | grep -i alipay | head -c 120; echo; echo Z_PME; timeout 8 pm list packages -e 2>&1 | grep -i alipay | head -c 120; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:34:49Z",
+  "request_id": "d7504dfd-8996-4b2d-a595-008ba12c4eb9"
+}
