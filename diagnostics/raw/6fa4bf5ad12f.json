@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:22:11Z",
+  "schema_version": "2",
+  "cmd_id": "6fa4bf5ad12f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6fa4bf5ad12f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Y4\nAPPROVED dict 58 KEYS ['version', 'methods', 'updated_at', 'backfilled_at', 'backfill_note', 'p69_quarantine_at', 'p69_quarantine_note']\nK_IN_APPROVED []\nSAMPLE ['AnimalConsumeProp', 'antiepSign', 'closeWhackMole', 'collectAnimalRobEnergy', 'collectBatchEnergy', 'collectEnergy']\nEVOLVE_CAND 568 DRYRUN 408\nCAND_SAMPLE ['districtDetail', 'homePage', 'projectDetail', 'protect', 'queryTreeItemsForExchange', 'collectTaskPrize']\nZ_ROUTE\n1177:def _v29_legacy_approve_proposal(share, pid):\n1196:            p[\"approvedAt\"] = int(time.time() * 1000)\n1365:# MARVIS_PATCH_20261109_reg: 审批注册表(state/approved_rpc.json) -> 树节点 registered 映射\n1368:        reg = load_json(os.path.join(share, \"state\", \"approved_rpc.json\"), {}) or {}\n1374:def _reg_match(fid, approved):\n1376:    if not m or not approved:\n1387:    return bool(cands & approved)\n1403:            \"total\": 0, \"approved\": 0, \"sensitive\": 0, \"progress\": 0,\n1417:                s[\"approved\"] += 1\n1418:        s[\"progress\"] = round(s[\"approved\"] / s[\"total\"] * 100) if s[\"total\"] else 0\n1427:        _approved_m = _registered_methods(share)\n1444:            if _n.get(\"registered\") or _reg_match(_n.get(\"featureId\", \"\"), _approved_m):\n1471:    _approved = _registered_methods(share)\n1507:                    \"registered\": bool(node.get(\"registered\", False) or _reg_match(fid, _approved)),\n2768:        elif path == \"/api/rpc/whitelist\":\n2873:            if _op_p.startswith((\"/api/evolve/v2/gray\", \"/api/evolve/v2/zh/extend\", \"/api/evolve/v2/pending/approve\", \"/api/evolve/v2/pending/auto\")):\n3030:        elif path == \"/api/proposals/approve\":\n3032:            self._send(200, approve_proposal(self._share(), body.get(\"id\")))\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:22:08Z",
+    "elapsed_ms": 189,
+    "cmd_sha256": "6dddf7517565605a",
+    "cmd_len": 1050,
+    "cmd_head": "echo SES_Y4; timeout 30 python3 -c 'import json,os; S=\"/stor"
+  }
+}
