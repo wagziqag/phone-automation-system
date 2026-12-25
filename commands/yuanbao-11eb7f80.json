@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G26; echo Z_PROC; timeout 15 python3 -c 'import glob,os,time; [print(\"PID\",p.split(\"/\")[2],\"AGE\",int(time.time()-os.stat(p).st_ctime),open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:110]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"explore_server.py\" in open(p,\"rb\").read() and b\"timeout\" not in open(p,\"rb\").read()]' 2>&1 | head -c 700; echo Z_CASES; for m in com.alipay.antfarm.DrawPrize queryPointCert com.alipay.antfarm.exchangeBenefit; do echo CASE $m; curl -s -m 8 -X POST -H 'Content-Type: application/json' -d \"{\\\"method\\\":\\\"$m\\\",\\\"params\\\":{}}\" http://127.0.0.1:9527/api/dryrun/execute | head -c 230; echo; done; echo Z_ARGS; curl -s -m 8 -X POST -H 'Content-Type: application/json' -d '{\"method\":\"queryPointCert\",\"args\":[{\"page\":1,\"pageSize\":1}]}' http://127.0.0.1:9527/api/dryrun/execute | head -c 230; echo; echo END",
+  "cmd": "echo SES_G26; echo Z_PROC; timeout 15 python3 -c 'import glob,os,time; [print(\"PID\",p.split(\"/\")[2],\"AGE\",int(time.time()-os.stat(p).st_ctime),open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:110]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"explore_server.py\" in open(p,\"rb\").read() and b\"timeout\" not in open(p,\"rb\").read()]' 2>&1 | head -c 700; echo Z_CASES; for m in com.alipay.antfarm.DrawPrize queryPointCert com.alipay.antfarm.exchangeBenefit; do echo CASE $m; curl -s -m 8 -X POST -H 'Content-Type: application/json' -d \"{\\\"method\\\":\\\"$m\\\",\\\"params\\\":{}}\" http://127.0.0.1:9527/api/dryrun/execute | head -c 230; echo; done; echo Z_ARGS; curl -s -m 8 -X POST -H 'Content-Type: application/json' -d '{\"method\":\"queryPointCert\",\"args\":[{\"page\":1,\"pageSize\":1}]}' http://127.0.0.1:9527/api/dryrun/execute | head -c 230; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:44:10Z",
+  "request_id": "11eb7f80-c267-41a7-ada7-eba8fbabe64d"
+}
