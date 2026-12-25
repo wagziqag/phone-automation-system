@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "aab8f95f6335",
+  "id": "700252b9cf39",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_V9\nLINT True SHADOW SHADOW_OK RESOLVE ('alipay.antmember.callApp.queryCallAppSchema', 'func')\nCANARY {\"stage\": \"canary\", \"level\": \"CANARY_PASS\", \"pass\": true, \"endpoint\": \"/api/dryrun/execute\", \"resp_len\": null, \"src\": \"dryrun\", \"resolved\": \"alipay.antmember.callApp.queryCallAppSchema\"}\nDONE_HIT False DONE_N 14\nEND\n",
-  "output_b64": "U0VTX1Y5CkxJTlQgVHJ1ZSBTSEFET1cgU0hBRE9XX09LIFJFU09MVkUgKCdhbGlwYXkuYW50bWVtYmVyLmNhbGxBcHAucXVlcnlDYWxsQXBwU2NoZW1hJywgJ2Z1bmMnKQpDQU5BUlkgeyJzdGFnZSI6ICJjYW5hcnkiLCAibGV2ZWwiOiAiQ0FOQVJZX1BBU1MiLCAicGFzcyI6IHRydWUsICJlbmRwb2ludCI6ICIvYXBpL2RyeXJ1bi9leGVjdXRlIiwgInJlc3BfbGVuIjogbnVsbCwgInNyYyI6ICJkcnlydW4iLCAicmVzb2x2ZWQiOiAiYWxpcGF5LmFudG1lbWJlci5jYWxsQXBwLnF1ZXJ5Q2FsbEFwcFNjaGVtYSJ9CkRPTkVfSElUIEZhbHNlIERPTkVfTiAxNApFTkQK",
+  "output": "SES_V10\nCANARY_FORCE_BEGIN\nFORCE 3 1\nGT_RESTARTED\nCANARY_FORCE_END\nZ_CS\nALLOW_RISK ['LOW', '低', ''] TICK_BUDGET 3 INTERVAL 300 PATHS ('/api/dryrun/execute',)\nCS_HIT 141 PASS 13 DONE 17 LAST ['CANARY_PASS', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nEND\n",
+  "output_b64": "U0VTX1YxMApDQU5BUllfRk9SQ0VfQkVHSU4KRk9SQ0UgMyAxCkdUX1JFU1RBUlRFRApDQU5BUllfRk9SQ0VfRU5EClpfQ1MKQUxMT1dfUklTSyBbJ0xPVycsICfkvY4nLCAnJ10gVElDS19CVURHRVQgMyBJTlRFUlZBTCAzMDAgUEFUSFMgKCcvYXBpL2RyeXJ1bi9leGVjdXRlJywpCkNTX0hJVCAxNDEgUEFTUyAxMyBET05FIDE3IExBU1QgWydDQU5BUllfUEFTUycsICdTS0lQX05PVF9XSElURUxJU1RFRCcsICdTS0lQX05PVF9XSElURUxJU1RFRCddCkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-25T04:14:57Z",
+  "received_at": "2026-12-25T04:15:43Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
