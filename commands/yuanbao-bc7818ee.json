@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Z6; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo R2824; timeout 12 sed -n '2822,2828p' $E; echo Z_LIVE; timeout 25 python3 -c 'import json,urllib.request; j=json.loads(urllib.request.urlopen(\"http://127.0.0.1:9527/api/evolve/trials\",timeout=10).read().decode()); print(\"KEYS\",list(j.keys())); print(\"TOTAL\",j.get(\"total\"),\"INJECTED\",j.get(\"approved_injected\"),\"DRY\",j.get(\"dryrunable_total\"),\"PENDING\",j.get(\"pending_count\"),\"N\",len(j.get(\"trials\") or [])); q=json.loads(urllib.request.urlopen(\"http://127.0.0.1:9527/api/rpc/whitelist\",timeout=10).read().decode()); print(\"WL\",q.get(\"total\"),\"EXTRA\",q.get(\"extra_count\"))' 2>&1 | head -c 900; echo END",
+  "cmd": "echo SES_Z6; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo R2824; timeout 12 sed -n '2822,2828p' $E; echo Z_LIVE; timeout 25 python3 -c 'import json,urllib.request; j=json.loads(urllib.request.urlopen(\"http://127.0.0.1:9527/api/evolve/trials\",timeout=10).read().decode()); print(\"KEYS\",list(j.keys())); print(\"TOTAL\",j.get(\"total\"),\"INJECTED\",j.get(\"approved_injected\"),\"DRY\",j.get(\"dryrunable_total\"),\"PENDING\",j.get(\"pending_count\"),\"N\",len(j.get(\"trials\") or [])); q=json.loads(urllib.request.urlopen(\"http://127.0.0.1:9527/api/rpc/whitelist\",timeout=10).read().decode()); print(\"WL\",q.get(\"total\"),\"EXTRA\",q.get(\"extra_count\"))' 2>&1 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:45:53Z",
+  "request_id": "bc7818ee-e870-4aaf-96ae-d19ac1970765"
+}
