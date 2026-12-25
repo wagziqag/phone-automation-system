@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Y5; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo APPROVE_FN; timeout 12 grep -rn -A18 'def approve_proposal' $E/*.py | head -24; echo IDS; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=json.load(open(S+\"/generated_proposals.json\")).get(\"proposals\") or []; K=set([\"queryCallAppSchema\",\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\"]); [print(\"ID\",str(x.get(\"id\"))[:18],str(x.get(\"action_id\"))[:76],\"state\",x.get(\"state\"),\"sig\",str((x.get(\"params\") or {}).get(\"sig_src\"))) for x in p if str(x.get(\"action_id\")).split(\"#\")[-1] in K]' 2>&1 | head -c 1600; echo END",
+  "cmd": "echo SES_Y5; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo APPROVE_FN; timeout 12 grep -rn -A18 'def approve_proposal' $E/*.py | head -24; echo IDS; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=json.load(open(S+\"/generated_proposals.json\")).get(\"proposals\") or []; K=set([\"queryCallAppSchema\",\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\"]); [print(\"ID\",str(x.get(\"id\"))[:18],str(x.get(\"action_id\"))[:76],\"state\",x.get(\"state\"),\"sig\",str((x.get(\"params\") or {}).get(\"sig_src\"))) for x in p if str(x.get(\"action_id\")).split(\"#\")[-1] in K]' 2>&1 | head -c 1600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:22:27Z",
+  "request_id": "20b377db-810e-4b5e-9e7e-ac68f867f2c2"
+}
