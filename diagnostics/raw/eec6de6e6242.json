@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:33:04Z",
+  "schema_version": "2",
+  "cmd_id": "eec6de6e6242",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eec6de6e6242",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TB4_BEGIN]\n[TB4_BEGIN]\n{\"/\": {\"c\": 200, \"b\": \"{\\\"ok\\\":false,\\\"locked\\\":true,\\\"service\\\":\\\"ZeroTermux External AI Debug API\\\",\\\"port\\\":19998,\\\"version\\\":6,\\\"auth\\\":{\\\"required\\\":true,\\\"match_code\\\":{\\\"format\\\":\\\"7-digit number\\\",\\\"query_param\\\":\\\"code\\\",\\\"header\\\":\\\"X-Zt-Ai-Debug-Code\\\",\\\"example\\\"\"}, \"/?code=8207152\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"locked\\\":false,\\\"service\\\":\\\"ZeroTermux External AI Debug API\\\",\\\"port\\\":19998,\\\"version\\\":6,\\\"auth\\\":{\\\"match_code_required\\\":true,\\\"query_param\\\":\\\"code\\\",\\\"header\\\":\\\"X-Zt-Ai-Debug-Code\\\",\\\"usage\\\":\\\"Append ?code\\\\u003d7-digit-cod\"}, \"/?match=8207152\": {\"c\": 200, \"b\": \"{\\\"ok\\\":false,\\\"locked\\\":true,\\\"service\\\":\\\"ZeroTermux External AI Debug API\\\",\\\"port\\\":19998,\\\"version\\\":6,\\\"auth\\\":{\\\"required\\\":true,\\\"match_code\\\":{\\\"format\\\":\\\"7-digit number\\\",\\\"query_param\\\":\\\"code\\\",\\\"header\\\":\\\"X-Zt-Ai-Debug-Code\\\",\\\"example\\\"\"}, \"/?k=8207152\": {\"c\": 200, \"b\": \"{\\\"ok\\\":false,\\\"locked\\\":true,\\\"service\\\":\\\"ZeroTermux External AI Debug API\\\",\\\"port\\\":19998,\\\"version\\\":6,\\\"auth\\\":{\\\"required\\\":true,\\\"match_code\\\":{\\\"format\\\":\\\"7-digit number\\\",\\\"query_param\\\":\\\"code\\\",\\\"header\\\":\\\"X-Zt-Ai-Debug-Code\\\",\\\"example\\\"\"}, \"/state.js\": {\"c\": 200, \"b\": \"{\\\"ok\\\":false,\\\"error\\\":\\\"invalid or missing match_code\\\",\\\"auth\\\":{\\\"param\\\":\\\"code\\\",\\\"header\\\":\\\"X-Zt-Ai-Debug-Code\\\",\\\"format\\\":\\\"7-digit number\\\"},\\\"hint_for_ai\\\":\\\"Read GET / or GET /?code\\\\u003d... for full multilingual docs (docs.i18n.z\"}, \"/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\":false,\\\"error\\\":\\\"invalid or missing match_code\\\",\\\"auth\\\":{\\\"param\\\":\\\"code\\\",\\\"header\\\":\\\"X-Zt-Ai-Debug-Code\\\",\\\"format\\\":\\\"7-digit number\\\"},\\\"hint_for_ai\\\":\\\"Read GET / or GET /?code\\\\u003d... for full multilingual docs (docs.i18n.z\"}}\n[TB4_END]\nEND\n[TB4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:33:01Z",
+    "elapsed_ms": 2449,
+    "cmd_sha256": "64fde4c6ae096af2",
+    "cmd_len": 572,
+    "cmd_head": "echo [TB4_BEGIN]; echo [TB4_BEGIN]; timeout 40 python3 -c '\n"
+  }
+}
