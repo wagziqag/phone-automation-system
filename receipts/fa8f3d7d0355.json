@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "fa8f3d7d0355",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_F7\nPOLICY_OK /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_risk_policy.json 9 classes 3 semantic\nZ_CHECK\nPOLICY rpc-native FAIL_CLOSED True\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 74 OK_N 57 OTHER_ERR 14 FEED_AGE 353\nDRY60_OK 48 RATE 0.8 BAND [0.7, 0.92] TOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 2}\nCS_LAST ['SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nC3_HIT 2 ['alipay.antmember.biz.rpc.member.h5.queryPointCert', 'alipay.antmember.biz.rpc.member.h5.queryPointCert']\nVERDICT NORMAL NOTE cooldown entries>0 means real risk-verify/ban hit; low rate means slow down, not retry\nEND\n",
+  "output_b64": "U0VTX0Y3ClBPTElDWV9PSyAvc3RvcmFnZS9lbXVsYXRlZC8wL0FuZHJvaWQvbWVkaWEvY29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lL3Nlc2FtZS1USy9leHBsb3JlL2NvbmZpZy9ycGNfcmlza19wb2xpY3kuanNvbiA5IGNsYXNzZXMgMyBzZW1hbnRpYwpaX0NIRUNLClBPTElDWSBycGMtbmF0aXZlIEZBSUxfQ0xPU0VEIFRydWUKQ09PTERPV05fRU5UUklFUyAwIEhFQUxUSF9PSyBUcnVlIFdJTiA3NCBPS19OIDU3IE9USEVSX0VSUiAxNCBGRUVEX0FHRSAzNTMKRFJZNjBfT0sgNDggUkFURSAwLjggQkFORCBbMC43LCAwLjkyXSBUT1BfRVJSIHsibm90IGluIHdoaXRlbGlzdCI6IDEwLCAiYW1iaWd1b3VzX21ldGhvZDogYWxpcGF5LmtibWVtIjogMn0KQ1NfTEFTVCBbJ1NLSVBfTk9UX1dISVRFTElTVEVEJywgJ1NLSVBfTk9UX1dISVRFTElTVEVEJywgJ1NLSVBfTk9UX1dISVRFTElTVEVEJ10KQzNfSElUIDIgWydhbGlwYXkuYW50bWVtYmVyLmJpei5ycGMubWVtYmVyLmg1LnF1ZXJ5UG9pbnRDZXJ0JywgJ2FsaXBheS5hbnRtZW1iZXIuYml6LnJwYy5tZW1iZXIuaDUucXVlcnlQb2ludENlcnQnXQpWRVJESUNUIE5PUk1BTCBOT1RFIGNvb2xkb3duIGVudHJpZXM+MCBtZWFucyByZWFsIHJpc2stdmVyaWZ5L2JhbiBoaXQ7IGxvdyByYXRlIG1lYW5zIHNsb3cgZG93biwgbm90IHJldHJ5CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-25T05:18:22Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
