@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:17:21Z",
+  "schema_version": "2",
+  "cmd_id": "b6f6b643c240",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b6f6b643c240",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F6\nRISK_CFG ['a3_gray_deny.json.bak.gatev2_20261116_224445']\nFQNMAP_N 426\nHIST_N 200 LAST_TS 1798175755647 NOW 1798175835363\nLAST60 {\"OK\": 48, \"not in whitelist\": 10, \"ambiguous_method: alipay.kbmemberprod.action\": 2}\nOK_LAST60 48\nCONTRACT_KEYS ['signincointask', 'querymembersignincalendar', 'querypointcert', 'receivepointbyuser', 'querycallappschema', 'signin']\nZ_CDEF\n188:                       if str(c.get(\"name\") or \"\")[:2] in (\"C1\", \"C2\", \"C3\", \"C4\", \"C7\"))\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:17:15Z",
+    "elapsed_ms": 832,
+    "cmd_sha256": "71e7244dc878ffc4",
+    "cmd_len": 1270,
+    "cmd_head": "echo SES_F6; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
