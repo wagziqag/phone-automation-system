@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H10R; timeout 15 python3 -c 'import json; H=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/dryrun_history.json\")); b=[x for x in H[-80:] if not x.get(\"ok\") and not (x.get(\"error\") or \"\")]; print(\"NOERR_N\",len(b)); [print(\"S\",json.dumps(x,ensure_ascii=True)[:200]) for x in b[:2]]' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_H10R; timeout 15 python3 -c 'import json; H=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/dryrun_history.json\")); b=[x for x in H[-80:] if not x.get(\"ok\") and not (x.get(\"error\") or \"\")]; print(\"NOERR_N\",len(b)); [print(\"S\",json.dumps(x,ensure_ascii=True)[:200]) for x in b[:2]]' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:45:33Z",
+  "request_id": "6db9cffb-d81a-4ef1-acb9-888568f63871"
+}
