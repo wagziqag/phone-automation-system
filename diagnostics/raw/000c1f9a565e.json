@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:26:26Z",
+  "schema_version": "2",
+  "cmd_id": "000c1f9a565e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "000c1f9a565e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[KK1R_BEGIN]\n[KK1_BEGIN]\n[EP] {\"http://127.0.0.1:18915/health\": {\"c\": -1, \"b\": \"HTTPError:HTTP Error 404: Not Found\"}, \"http://127.0.0.1:18915/\": {\"c\": 200, \"b\": \"ttsd v2 edge-tts 18915 /tts?text=\"}, \"http://127.0.0.1:18918/health\": {\"c\": -1, \"b\": \"HTTPError:HTTP Error 404: Not Found\"}, \"http://192.168.43.103:18911/\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"http://192.168.43.103:18911/play\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}}\n[WAV] /data/data/com.termux/files/home/pz_final_3d72.wav 64044\n/data/data/com.termux/files/home/t2.wav 316004\n/data/data/com.termux/files/home/sq_9295.wav 32044\n/data/data/com.termux/files/home/ar_0449.wav 32044\n/data/data/com.termux/files/home/ar_763e.wav 32044\n/data/data/com.termux/files/home/b2.wav 65580\n/data/data/com.termux/files/home/ar_64a4.wav 32044\n/data/data/com.termux/files/home/c6.wav 44\n/data/data/com.termux/files/home/r1.wav 44\n/data/data/com.termux/files/home/ar_0afb.wav 32044\n/data/data/com.termux/files/home/refcmd.wav 256804\n/data/data/com.termux/files/home/t10.wav 44\n[TTS_FILES] -rw-------. 1 u0_a264 u0_a264 3522 Dec 23 15:44 /data/data/com.termux/files/home/ttsd2.py\nttsd3.py\nttsd4.out\nttsd4.py\nttsl.out\nttsl.py\nttsl_sup.log\nttsl_sup.py\nttslog.sh\nttsrec.log\nttst.sh\nup_tts.py\nv39a.wav\nv39b.wav\nvc_g.wav\nvcloop.wav\nvsil.wav\nwake16k.wav\nwtts\nx.wav\nxiaoai.wav\n[TOOLS] /data/data/com.termux/files/usr/bin/ffmpeg\n/data/data/com.termux/files/usr/bin/espeak-ng\n3.14.8 (main, Oct 18 2026, 13:48:52) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d\n[PROC] u0_a264  13962     1  0  2022 ?        00:00:29 python3 ttsd2.py\nu0_a264  24577     1  0  2022 ?        00:00:03 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/sherpa_tts_server.py\n[PORTS] \n[KK1_END]\nEND\n[KK1R_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:26:15Z",
+    "elapsed_ms": 773,
+    "cmd_sha256": "4041ad4ef627a4f4",
+    "cmd_len": 1479,
+    "cmd_head": "echo [KK1R_BEGIN]; echo [KK1_BEGIN]; timeout 60 python3 -c '"
+  }
+}
