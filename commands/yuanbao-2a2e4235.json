@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_REVIVE1_BEGIN; echo R1_RESOLVE; timeout 12 cmd activity resolve-activity --brief --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 220; echo; echo R2_START; timeout 15 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 320; echo; sleep 8; echo R3_PID; timeout 8 pidof com.eg.android.AlipayGphone; echo R4_8080; timeout 8 python3 -c 'import socket; s=socket.socket(); s.settimeout(2); print(\"CONNECT_8080\",s.connect_ex((\"127.0.0.1\",8080)))'; echo END",
+  "cmd": "echo SES_REVIVE1_BEGIN; echo R1_RESOLVE; timeout 12 cmd activity resolve-activity --brief --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 220; echo; echo R2_START; timeout 15 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 320; echo; sleep 8; echo R3_PID; timeout 8 pidof com.eg.android.AlipayGphone; echo R4_8080; timeout 8 python3 -c 'import socket; s=socket.socket(); s.settimeout(2); print(\"CONNECT_8080\",s.connect_ex((\"127.0.0.1\",8080)))'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:11:24Z",
+  "request_id": "2a2e4235-2332-4064-a35a-d996fc861500"
+}
