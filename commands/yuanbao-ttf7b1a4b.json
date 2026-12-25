@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [TTF_BEGIN]; echo [TTF_BEGIN]; timeout 40 python3 -c '\nimport os,json,urllib.request\nh=os.environ.get(\"HOME\",\".\")\np=os.path.join(h,\"lx04\",\"asrd.py\")\nprint(\"[FILE]\",p,os.path.exists(p))\nif os.path.exists(p):\n    L=open(p,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n    kw=(\"listen\",\"/last\",\"back\",\"seg=\",\"vad\",\"gain\",\"peak\",\"last_text\",\"do_GET\",\"path ==\")\n    out=[str(i)+\":\"+x.strip()[:150] for i,x in enumerate(L,1) if any(k in x for k in kw)]\n    print(\"[LINES]\");print(\"\\n\".join(out[:32]))\ndef g(u,t=8):\n    try:\n        with urllib.request.urlopen(u,timeout=t) as r:return r.read().decode(\"utf-8\",\"ignore\")[:400]\n    except Exception as e:return \"EXC:\"+type(e).__name__\nprint(\"[LISTEN_PLAIN]\",g(\"http://127.0.0.1:18914/listen\",30))\n' </dev/null; echo [TTF_END]; echo END; echo [TTF_END]; echo END"
+}
