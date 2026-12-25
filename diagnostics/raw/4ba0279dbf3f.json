@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:21:53Z",
+  "schema_version": "2",
+  "cmd_id": "4ba0279dbf3f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4ba0279dbf3f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35F_BEGIN\nHOOKFIX\nHOOK_FIX_OK\n53:if [ -f \"/data/data/com.termux/files/home/lx_face_guard.py\" ]; then log \"face_guard once\"; /data/data/com.termux/files/usr/bin/python3 \"/data/data/com.termux/files/home/lx_face_guard.py\" --once >> /sdcard/LX04/watch.log 2>&1 </dev/null; fi\nBACKUP\nBAK_OK\nSGPATCH\nSG_PATCH_OK\nLIST\n  ttsd2-edge  probe=proc:ttsd2.py\nPROCCOUNT\n1\nYB_P35F_END\nYB_P35F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:21:47Z",
+    "elapsed_ms": 1326,
+    "cmd_sha256": "c9666ce4dfc9c423",
+    "cmd_len": 1396,
+    "cmd_head": "echo YB_P35F_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T="
+  }
+}
