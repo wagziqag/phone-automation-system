@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Z5; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo ROUTE; timeout 12 grep -n 'api/evolve/trials\\|def v29_evolve_trials\\|def _v29_legacy_evolve_trials' $E | head -12; echo BODY; timeout 12 sed -n '5000,5040p' $E; echo END",
+  "cmd": "echo SES_Z5; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo ROUTE; timeout 12 grep -n 'api/evolve/trials\\|def v29_evolve_trials\\|def _v29_legacy_evolve_trials' $E | head -12; echo BODY; timeout 12 sed -n '5000,5040p' $E; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:45:15Z",
+  "request_id": "80c6c2c0-cb6a-435f-9475-2bd2506578d0"
+}
