@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R9; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt; echo FN; timeout 16 grep -n 'fun claimAll\\|fun autoDetect\\|fun runSmokeTest\\|receivePointByUser\\|certId\\|SIGN\\|claimOne' $P | head -24; echo Z_CFG; timeout 30 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; c=S+\"/config/config.json\"; d=json.load(open(c)) if os.path.exists(c) else {}; print(\"CFG_KEYS\",list(d.keys())[:20]); print(\"RPC_SIGN_CLAIM\",json.dumps({k:v for k,v in d.items() if \"rpcSignInClaim\" in json.dumps({k:v},ensure_ascii=False) or \"signIn\" in str(k).lower()},ensure_ascii=True)[:300]); L=glob.glob(S+\"/**/*log*\",recursive=True)[:12]; print(\"LOGS\",[os.path.basename(x) for x in L])' 2>&1 | head -c 1400; echo END",
+  "cmd": "echo SES_R9; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/rpcpoint/RpcPointClaim.kt; echo FN; timeout 16 grep -n 'fun claimAll\\|fun autoDetect\\|fun runSmokeTest\\|receivePointByUser\\|certId\\|SIGN\\|claimOne' $P | head -24; echo Z_CFG; timeout 30 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; c=S+\"/config/config.json\"; d=json.load(open(c)) if os.path.exists(c) else {}; print(\"CFG_KEYS\",list(d.keys())[:20]); print(\"RPC_SIGN_CLAIM\",json.dumps({k:v for k,v in d.items() if \"rpcSignInClaim\" in json.dumps({k:v},ensure_ascii=False) or \"signIn\" in str(k).lower()},ensure_ascii=True)[:300]); L=glob.glob(S+\"/**/*log*\",recursive=True)[:12]; print(\"LOGS\",[os.path.basename(x) for x in L])' 2>&1 | head -c 1400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:30:06Z",
+  "request_id": "48eb089e-9502-4b67-b063-dd515c7f7221"
+}
