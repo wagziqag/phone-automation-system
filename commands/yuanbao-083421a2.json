@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H9; B=/data/data/com.termux/files/home/Sesame-AG/backup; grep -n 'RISK_ERR\\|ENV_DEGRADED' $B/rpc_risk_check.py | head -4; echo Z_RUN; timeout 30 python3 $B/rpc_risk_check.py 2>&1 | grep -E 'NORMALIZATION_ERR|ENV_|GLOBAL_COOLDOWN|POST_FIX|VERDICT' | head -c 700; echo END",
+  "cmd": "echo SES_H9; B=/data/data/com.termux/files/home/Sesame-AG/backup; grep -n 'RISK_ERR\\|ENV_DEGRADED' $B/rpc_risk_check.py | head -4; echo Z_RUN; timeout 30 python3 $B/rpc_risk_check.py 2>&1 | grep -E 'NORMALIZATION_ERR|ENV_|GLOBAL_COOLDOWN|POST_FIX|VERDICT' | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:39:02Z",
+  "request_id": "083421a2-1e32-45b8-82fc-143a9ac1a245"
+}
