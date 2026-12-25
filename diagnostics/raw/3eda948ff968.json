@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:19:01Z",
+  "schema_version": "2",
+  "cmd_id": "3eda948ff968",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3eda948ff968",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB1_BEGIN]\n[VB1_BEGIN]\n{\"18917/ear\": {\"c\": 200, \"b\": \"{\\\"rms\\\":0,\\\"ts\\\":0,\\\"age\\\":1798172335549}\"}, \"18917/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"vol\\\":11,\\\"max\\\":20,\\\"hud\\\":\\\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\\\"}\"}, \"18917/dev\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"seq\\\":45,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798172315079}\"}, \"18917/avpos\": {\"c\": 200, \"b\": \"{\\\"x\\\":0.62,\\\"y\\\":0.92}\"}, \"18917/tap\": {\"c\": 200, \"b\": \"bad_xy -1,-1\"}, \"18917/face\": {\"c\": 200, \"b\": \"ok state=idle text=\"}, \"18917/dump\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.xiaomi.micolauncher\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"12:18\\\",\\\"cls\\\":\\\"TextView\\\",\\\"click\\\":false,\\\"editable\\\":fal\"}, \"19998/\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"19998/health\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"8083/status\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"8083/scenes\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"8083/modules\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"8083/statusbar\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused>\"}, \"18916/\": {\"c\": 200, \"b\": \"no route\"}, \"18911/\": {\"c\": 200, \"b\": \"bad\"}, \"mi18901/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\":\"}, \"mi18901/v1/models\": {\"c\": 200, \"b\": \"{\\\"object\\\":\\\"list\\\",\\\"data\\\":[{\\\"id\\\":\\\"big-pickle\\\",\\\"object\\\":\\\"model\\\",\\\"created\\\":1798172336,\\\"owned_by\\\":\\\"our-free-model\\\",\"}, \"mi18914/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\"\"}, \"mi19050/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 1029, \\\"hits\\\": 0, \\\"last_rms\\\": 160.7, \\\"vad_rms\\\": 600}\"}}\n[VB1_END]\nEND\n[VB1_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:18:56Z",
+    "elapsed_ms": 799,
+    "cmd_sha256": "86ae4e73a9051e63",
+    "cmd_len": 1057,
+    "cmd_head": "echo [VB1_BEGIN]; echo [VB1_BEGIN]; timeout 60 python3 -c '\n"
+  }
+}
