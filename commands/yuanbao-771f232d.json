@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W5; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 14 grep -n -A26 'def _resolve_rpc_fqn' $E | head -30; echo Z_KEYS; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/saved_methods.json\")); print(\"SM_TYPE\",type(d).__name__,\"N\",len(d)); ks=list(d)[:4]; print(\"SM_SAMPLE\",[str(k)[:60] for k in ks]); print(\"SM_VAL0\",str(d[ks[0]])[:100] if isinstance(d,dict) else \"\")' 2>&1 | head -c 1600; echo END",
+  "cmd": "echo SES_W5; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; timeout 14 grep -n -A26 'def _resolve_rpc_fqn' $E | head -30; echo Z_KEYS; timeout 20 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/saved_methods.json\")); print(\"SM_TYPE\",type(d).__name__,\"N\",len(d)); ks=list(d)[:4]; print(\"SM_SAMPLE\",[str(k)[:60] for k in ks]); print(\"SM_VAL0\",str(d[ks[0]])[:100] if isinstance(d,dict) else \"\")' 2>&1 | head -c 1600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:55:56Z",
+  "request_id": "771f232d-7f5d-41eb-9bf5-7855d6c56d77"
+}
