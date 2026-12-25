@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:38:48Z",
+  "schema_version": "2",
+  "cmd_id": "1a02e035f8dd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1a02e035f8dd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB2_BEGIN]\n[VB2_BEGIN]\n[ADB]\n/data/data/com.termux/files/usr/bin/adb\nList of devices attached\n192.168.43.103:5555\tdevice\n\n[FILES]\n00-ofm-guard.sh\nAtomicJson.java\n_guard.py\n_micprobe.wav\n_seg.pcm\n_t_asrd.py\n_t_asrd2.py\n_tts_local.wav\n_vosk_guard_v2.py\nan_seg.py\nasr\nasr14\nasr_cmp.py\nasr_para\nasr_parabig\nasr_py.py\nasr_run.py\nasrd.log\nasrd_boot.out\nasrt2\nb1a6_guard.py\nb_say76246.json\nc2_1.pcm\nc2_2.pcm\nc2_3.pcm\n[PROBE]\n{\"18915/health\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused\"}, \"18918/health\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused\"}, \"18917/ear\": {\"c\": 200, \"b\": \"{\\\"rms\\\":0,\\\"ts\\\":0,\\\"age\\\":1798173522111}\"}, \"18917/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"vol\\\":11,\\\"max\\\":20,\\\"hud\\\":\\\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.stat\"}, \"18917/dev\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"seq\\\":116,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798173505815}\"}, \"18917/face\": {\"c\": 200, \"b\": \"ok state=idle text=\"}, \"19998?code=8207152\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused\"}, \"19998?match=8207152\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused\"}, \"19998?k=8207152\": {\"c\": -1, \"b\": \"URLError:<urlopen error [Errno 111] Connection refused\"}, \"mi18901/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabl\"}, \"mi18914/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\", \\\"pcm\\\": \\\"/sdcard/An\"}, \"mi19050/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 2307, \\\"hits\\\": 0, \\\"last_rms\\\": 166.7, \\\"vad_rms\\\": 600}\"}, \"mi18200/health\": {\"c\": 200, \"b\": \"{\\\"status\\\":\\\"ok\\\"}\"}}\n[VB2_END]\nEND\n[VB2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:38:42Z",
+    "elapsed_ms": 414,
+    "cmd_sha256": "f6e23c4dfe6805bd",
+    "cmd_len": 1181,
+    "cmd_head": "echo [VB2_BEGIN]; echo [VB2_BEGIN]; echo [ADB]; command -v a"
+  }
+}
