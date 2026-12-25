@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:35:38Z",
+  "schema_version": "2",
+  "cmd_id": "bf9d261291bf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bf9d261291bf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H19R\n1799:def _alipay_running(ttl=5):\n1821:        found = _alipay_running_cached()\n1831:def _alipay_running_cached(ttl=180):\n1848:def _alipay_running_root(timeout=2.5, ttl=30):\n1850:    无 root 时 _alipay_running 会对运行中的支付宝假阴性。su 必须以 argv[0]=su 直调\n1980:    if _alipay_running():\nZ_PMD\n\nZ_PME\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:35:33Z",
+    "elapsed_ms": 168,
+    "cmd_sha256": "361be3412a6aee22",
+    "cmd_len": 313,
+    "cmd_head": "echo SES_H19R; timeout 10 grep -n 'alipay_running' /data/dat"
+  }
+}
