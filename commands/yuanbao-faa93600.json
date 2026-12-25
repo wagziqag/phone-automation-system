@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V6; timeout 25 python3 -c 'import json,urllib.request,time; b=json.dumps({\"rpc_method\":\"queryCallAppSchema\",\"params\":[{\"sceneCode\":\"ANTSTALL\"}]}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=15); o=x.read(400).decode(\"ascii\",\"ignore\"); print(\"DRY_ARR\",round(time.time()-t,1),o)' 2>&1 | head -c 700; echo Z_CANARY_SRC; G=/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 16 grep -n -A16 'def canary' $G | head -22; echo END",
+  "cmd": "echo SES_V6; timeout 25 python3 -c 'import json,urllib.request,time; b=json.dumps({\"rpc_method\":\"queryCallAppSchema\",\"params\":[{\"sceneCode\":\"ANTSTALL\"}]}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=15); o=x.read(400).decode(\"ascii\",\"ignore\"); print(\"DRY_ARR\",round(time.time()-t,1),o)' 2>&1 | head -c 700; echo Z_CANARY_SRC; G=/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 16 grep -n -A16 'def canary' $G | head -22; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:09:59Z",
+  "request_id": "faa93600-34f5-44cd-b710-f4f16e4ddf4c"
+}
