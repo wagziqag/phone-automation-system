@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:13:53Z",
+  "schema_version": "2",
+  "cmd_id": "98d5ed0b0b2c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "98d5ed0b0b2c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TTF_BEGIN]\n[TTF_BEGIN]\n[FILE] /data/data/com.termux/files/home/lx04/asrd.py True\n[LINES]\n3:# LX04 ASR 服务端（MI9 侧）v2 —— 实现 wake_daemon 的 /listen 契约\n11:#      保留整齐的 /listen 契约与 reason/rms/peak/ms 诊断字段。\n42:def fetch(seg=4):\n64:def _trim(raw, head=0.0, vad=True):\n74:if (not vad) or len(a) < 1600:\n108:peak = max(1, max(max(a), -min(a)))\n109:if rms < 30 or peak < 60:\n110:return '', rms, peak, 1.0   # 静音别硬抬 12 倍去解码，Paraformer 会对纯噪声编出“好的的的的好了”\n112:gain = min(12.0, 0.5 * 32767.0 / peak)\n113:if gain < 1.0:\n114:gain = 1.0\n117:st.accept_waveform(16000, [max(-32767, min(32767, int(x * gain))) / 32768.0 for x in a])\n119:return (st.result.text or '').strip(), rms, peak, round(gain, 2)\n136:def do_GET(self):\n145:if p == '/last':\n147:if p == '/listen':\n151:vad = (q.get('vad') or ['1'])[0] != '0'\n153:raw, cut = _trim(raw, head, vad)\n154:txt, rms, peak, gain = recognize(raw)\n163:'reason': reason, 'rms': rms, 'peak': peak,\n164:'gain': gain, 'bytes': len(raw),\n[LISTEN_PLAIN] {\"ok\": true, \"text\": \"and 美有\", \"segs\": 4, \"ms\": 489, \"reason\": \"ok\", \"rms\": 171, \"peak\": 661, \"gain\": 12.0, \"bytes\": 12800, \"cut\": {\"head\": 0.0, \"voiced\": 0.4, \"cut0\": 1.6, \"cut1\": 2.0}, \"sec\": 0.4}\n[TTF_END]\nEND\n[TTF_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:13:47Z",
+    "elapsed_ms": 759,
+    "cmd_sha256": "387360eef43f1668",
+    "cmd_len": 816,
+    "cmd_head": "echo [TTF_BEGIN]; echo [TTF_BEGIN]; timeout 40 python3 -c '\n"
+  }
+}
