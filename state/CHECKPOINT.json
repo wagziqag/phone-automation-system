@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_140x_v36",
-  "updated_at": "2026-12-25 14:0x CST (v36 zh-TTS effect-test fold)",
+  "checkpoint_id": "ckpt_20261225_142x_v37",
+  "updated_at": "2026-12-25 14:2x CST (v37 user-ear TTS speak fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v36 effect-test landed. NEXT: refresh P36F/I/J landing with NEW marks (no replay); if -l zh confirmed, run 18912 /say with fresh marks to get sayd.log first/total and /stat synth_ms quantiles; human-ear check for audible garble; if still bad -> 讯飞 UI 合成系统接口/全局生效/离线发音人 + logcat setLanguage evidence. Then resume v35 remaining: 18911/18916 root, breaker-aware fix verify, 800ms ROUTE budget, sayd double-instance arbitration",
+    "next_action": "WAIT for user ear-judgment on the spoken sentence. If clear -> v36 -l zh + iflytek config considered user-verified, then resume v35 remaining (18911/18916 root, breaker-aware fix verify, 800ms ROUTE budget, sayd double-instance). If garbled -> 讯飞 UI 合成系统接口/全局生效/离线发音人 + logcat setLanguage evidence via NEW marks",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -138,7 +138,8 @@
     "tts_sayd_args_v36": "-e com.iflytek.vflynote -l zho -n CN -r 1.0 -p 1.0 (v36 fix to -l zh SENT, landing unconfirmed)",
     "tts_engines_v36": "only com.iflytek.vflynote default=true; no Pico; persist.sys.locale=zh-CN",
     "tts_rate_note_v36": "rate=131 is 讯飞 system-setting pct, NEVER passed to -r; -r 1.0 already explicit; share pitfall DISPROVEN",
-    "tts_effect_v36": "4 speak probes RC=0 4-7s; hb.json unchanged -> system TTS does not set paused; mute gate must be explicit"
+    "tts_effect_v36": "4 speak probes RC=0 4-7s; hb.json unchanged -> system TTS does not set paused; mute gate must be explicit",
+    "tts_speak_v37": "此处是温柔贩卖机，24小时营业 via direct termux-tts-speak -l zh -n CN -r 1.0 -p 1.0 RC=0 5s; 18912 /say chain did NOT play"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -273,10 +274,11 @@
     "pending_probe_note_v36": "C/D/F/I/J run success no marked receipt (catcher-target blind spot); G receipt empty body; executed, output/landing pending verification; NOT replayed",
     "backups_v36": [
       "sayd.py.bak_V36_20261225"
-    ]
+    ],
+    "verify_v37": "2 batches both ok receipts; 18912 /say 50s client timeout + 78s sayd run + 18911 play refused; direct termux-tts-speak RC=0 5s -> user ear judgment pending"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 39,
+  "ledger_offset": 40,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -302,6 +304,7 @@
     "reconcile_v33": "3 user corrections accepted; 7-layer reconciliation + P1 5-item 3-piece plan + zero-new-port table landed; 1 probe executed output-pending; NO device change",
     "capsule_4in1_v34": "4 batches sent, 2 receipts ok (a49ddbd51557, 3952c1c3f54f); architecture holds with bind-face limit; 2 HTTP faces down; zero device change",
     "rollout_v35": "15 batches sent / 11 receipts ok / 4 output-pending; 4 landings, backups present, zero new ports, no plugin/APK/boot change",
-    "zh_tts_v36": "10 batches / 5 receipts ok (1 empty); 3 alignments checked, -r pitfall excluded, -l zh fix sent landing-unconfirmed; audible layer needs human ear"
+    "zh_tts_v36": "10 batches / 5 receipts ok (1 empty); 3 alignments checked, -r pitfall excluded, -l zh fix sent landing-unconfirmed; audible layer needs human ear",
+    "user_ear_v37": "baad9b965654 / 15326e3f1cc3 both ok; audible judgment delegated to user"
   }
 }
