@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:01:07Z",
+  "schema_version": "2",
+  "cmd_id": "3e96641ef0de",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3e96641ef0de",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P40A_BEGIN\n[MI9_FILES]\n_tts_local.wav\nfix_ttsd.py\nlx04tts\nsherpa-onnx-paraformer-zh-small-2024-03-09\ntts1.jpg\ntts1.png\ntts1.py\ntts2.py\ntts3.py\ntts4.py\ntts5.py\ntts_cache\ntts_cache_local\ntts_test.pcm\ntts_test.wav\nttschk.py\nttsd.log\nttsd.out\nttsd.py\nttsd2.log\n[MI9_DEEP]\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01\n/data/data/com.termux/files/home/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared\n/data/data/com.termux/files/home/sherpa-onnx-paraformer-zh-small-2024-03-09\n[MI9_PROC]\nerror: unknown user-defined format specifier \"PID\"\n\nUsage:\n ps [options]\n\n Try 'ps --help <simple|list|output|threads|misc|all>'\n  or 'ps --help <s|l|o|t|m|a>'\n for additional help text.\n\nFor more details see ps(1).\n[MI9_PORT18918]\n111\n[LX04_FILES]\nt_tts.py\n[LX04_DEEP]\n/data/data/com.termux/files/home/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01\n/data/data/com.termux/files/home/tw/sherpa_onnx_core-2.0.4-py3-none-android_24_armeabi_v7a.whl\n[LX04_PROC]\n[SAYD_ENGINES]\n5:  GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n91:TTS_ENGINE = os.environ.get('SAYD_ENGINE', 'auto')\n93:API_ENGINE = os.environ.get('SAYD_API_ENGINE', 'com.iflytek.vflynote')\n96:# ---------------- sherpa 兜底 ----------------\n97:def engine():\n104:        import sherpa_onnx\n106:        cfg = sherpa_onnx.OfflineTtsConfig(\n107:            model=sherpa_onnx.OfflineTtsModelConfig(\n108:                vits=sherpa_onnx.OfflineTtsVitsModelConfig(\n113:        _tts = sherpa_onnx.OfflineTts(cfg)\n114:        log('sherpa ready load=%.1fs' % (time.time() - t0))\n124:    try:  # REMOTE_TTS：MI9 上的 edge-tts，约 1.8s；本机 sherpa 一句 17s，不可用\n143:    audio = engine().generate(text, sid=0, speed=speed)\n192:    # 否则找不到 libtermux-api / PREFIX，进程静默失败 → 一直落到 sherpa(20s)\n201:    p = subprocess.Popen([API_CMD, '-e', API_ENGINE, '-l', 'zh', '-n', 'CN',\n291:def say_text(text, engine_mode='auto', split=False):\n308:            mode = engine_mode\n321:                    # PATCH_S5：超时/挂死（api-hang）不算硬失败，即使 engine=api 也回落，\n334:           'interrupted': interrupted, 'engine': engine_mode}\n361:            eng = (q.get('engine') or [TTS_ENGINE])[0]\n[END]\nYB_P40A_END\nYB_P40A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:01:00Z",
+    "elapsed_ms": 2360,
+    "cmd_sha256": "9ded8ad752a53a7a",
+    "cmd_len": 1413,
+    "cmd_head": "echo YB_P40A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
