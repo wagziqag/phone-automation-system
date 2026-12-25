@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:54:42Z",
+  "schema_version": "2",
+  "cmd_id": "9027af01aff8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9027af01aff8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_999G\nAH1\n        var dayCalendar: Calendar?\n\n        @JvmField\n        @Volatile\n        var offline: Boolean = false\n\n        @Volatile\n        private var offlineUntil: Long = 0L\n\n        private const val OFFLINE_AUTO_RECOVER_MS = 10 * 60 * 1000L\n\n        @JvmStatic\n        fun setOffline(value: Boolean) {\n            offline = value\n            offlineUntil = if (value) System.currentTimeMillis() + OFFLINE_AUTO_RECOVER_MS else 0L\n        }\n\n        @JvmStatic\n        fun isOffline(): Boolean {\n            if (offline && offlineUntil > 0L && System.currentTimeMillis() > offlineUntil) {\n                // 熔断到期自动恢复：否则一次错误会永久掐断所有请求，只能重启宿主\n                offline = false\n                offlineUntil = 0L\n                fansirsqi.xposed.sesame.util.Log.record(\"ApplicationHook\", \"离线熔断已到期，自动恢复\")\n            }\n            return offline\n        }\n\n        @Volatile\nAH2\n            sendBroadcast(BroadcastActions.RESTART)\n        }\n\n        fun reOpenApp() {\n            ensureScheduler()\n            schedule(20000L, \"重新登录\") {\n                try {\n                    val intent = Intent(Intent.ACTION_VIEW)\n                    intent.setClassName(General.PACKAGE_NAME, General.CURRENT_USING_ACTIVITY)\n                    intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)\n                    offline = true\n                    if (appContext != null) appContext!!.startActivity(intent)\n                } catch (e: Exception) {\n                    error(TAG, \"重启Activity失败: \" + e.message)\n                }\n            }\n        }\n\nAH3\n                updateDay()\n\n                val successMsg = \"Loaded SesameTk \" + BuildConfig.VERSION_NAME + \"✨\"\n                record(successMsg)\n                show(successMsg)\n\n                offline = false\n                init = true\n                execHandler()\n                return true\n            } catch (th: Throwable) {\nDH\n\n        if (request.methodName.isBlank() || dataStr.isBlank()) {\n            return badRequest(\"Fields cannot be empty\")\n        }\n\n        return try {\n            var result = RequestManager.requestString(request.methodName, dataStr)\n            var retried = false\n            if (result.isBlank() && ApplicationHook.isOffline()) {\n                ApplicationHook.offline = false\n                retried = true\n                result = RequestManager.requestString(request.methodName, dataStr)\n            }\n            if (result.isBlank()) {\n                json(Response.Status.OK, mapOf(\"status\" to \"empty\", \"retried\" to retried, \"diag\" to RequestManager.diag()))\n            } else {\n                NanoHTTPD.newFixedLengthResponse(Response.Status.OK, MIME_JSON, result)\n            }\n        } catch (e: Exception) {\nZ_CFG999\nK_HIT [('rpcSignInClaim', 1), ('enableGameCenter', 1), ('offline', 0), ('cooldown', 0), ('memberSign', 1), ('signIn', 0)]\nSNIP [{\"activedUser\": {\"userId\": \"2088802955539259\", \"account\": \"1064033425@qq.com\", \"friendStatus\": 1, \"realName\": \"\\u738b\\u5fd7\\u5f3a\", \"nickName\": \"wagziqag\", \"remarkName\": null, \"fullName\": \"wagziqag|\\u738b\\u5fd7\\u5f3a(1064033425@qq.com)\", \"maskName\": \"wagziqag|*\\u5fd7\\u5f3a\", \"showName\": \"wagziqag\"}, \"SPORTS_TASKS_COMPLETED_DATE\": \"2026-01-19\", \"plate\": [], \"cached_location\": {\"latitude\": 31.34556\nMODSTATUS {\"framework\": \"Unknown Activated\", \"timestamp\": 1798169213368, \"packageName\": \"com.eg.android.AlipayGphone\"}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:54:37Z",
+    "elapsed_ms": 205,
+    "cmd_sha256": "6a0e33fecdbdedaf",
+    "cmd_len": 1028,
+    "cmd_head": "echo SES_999G; A=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
