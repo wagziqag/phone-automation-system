@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T08:14:13Z",
+  "schema_version": "2",
+  "cmd_id": "5021c021a8a5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5021c021a8a5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H17\nSKILL_OK\n41\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_CHECK\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.033\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 94 OTHER_ERR 50 FEED_AGE 4695\nNORMALIZATION_ERR 0 RISK_ERR 0 ENV_DEGRADED 58 RATE_POLLUTED True\nPOST_FIX_N 71 OK 2 RATE 0.028 NORM_ERR 0 ERRS {\"?\": 35, \"offline\": 33, \"risk_policy_c3_deny\": 1}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING False JAVA_OK False\nBRIDGE_8080 000\nAGE research_state.json 16\nAGE canary_schedule.json 0\nAGE dryrun_history.json 0\nITER 1887 ACC 0 WRITER_UID None\nCS_HIT 201 PASS 18 LAST ['SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nLAST12_OK 0\nHOST_END\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1887 d_iter 53\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T08:14:07Z",
+    "elapsed_ms": 9257,
+    "cmd_sha256": "df0c74a4f90cc86a",
+    "cmd_len": 3955,
+    "cmd_head": "echo SES_H17; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
