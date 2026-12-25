@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F11; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo G3; timeout 16 grep -n 'def canary\\|ALLOW_RISK\\|TICK_BUDGET\\|param_sample\\|SKIP_NOT_WHITELISTED\\|def canary_tick\\|whitelist' $D/gate3.py | head -28; echo ES; timeout 16 grep -n 'def execute_dryrun\\|def dryrun_whitelist\\|def _resolve_rpc_fqn\\|def _rpc_short_name\\|def _marvis_rpc_whitelist_ext\\|not in whitelist' $D/explore_server.py | head -28; echo Z_STATE; timeout 20 python3 -c 'import os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; K=[\"quota\",\"cooldown\",\"risk\",\"throttle\",\"audit\",\"shadow\"]; print(\"FILES\",[(f,os.path.getsize(S+\"/\"+f),int(time.time()-os.path.getmtime(S+\"/\"+f))) for f in os.listdir(S) if any(k in f.lower() for k in K)][:20])' 2>&1 | head -c 800; echo END",
+  "cmd": "echo SES_F11; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo G3; timeout 16 grep -n 'def canary\\|ALLOW_RISK\\|TICK_BUDGET\\|param_sample\\|SKIP_NOT_WHITELISTED\\|def canary_tick\\|whitelist' $D/gate3.py | head -28; echo ES; timeout 16 grep -n 'def execute_dryrun\\|def dryrun_whitelist\\|def _resolve_rpc_fqn\\|def _rpc_short_name\\|def _marvis_rpc_whitelist_ext\\|not in whitelist' $D/explore_server.py | head -28; echo Z_STATE; timeout 20 python3 -c 'import os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; K=[\"quota\",\"cooldown\",\"risk\",\"throttle\",\"audit\",\"shadow\"]; print(\"FILES\",[(f,os.path.getsize(S+\"/\"+f),int(time.time()-os.path.getmtime(S+\"/\"+f))) for f in os.listdir(S) if any(k in f.lower() for k in K)][:20])' 2>&1 | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:24:26Z",
+  "request_id": "ef2ce259-e709-4e5c-b98f-ded92cca0ed6"
+}
