@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:41:51Z",
+  "schema_version": "2",
+  "cmd_id": "0706b06927b8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0706b06927b8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PAIR3_BEGIN]\n[PAIR1_BEGIN]\n[ZIP] 242653\n[VERIFY] 包内 VERSION=v28.1 cfg_hash=bcb30457dc0f981d9d7c4b73944fb1048e6397e6543c9848bff1d9cd6ed3029c\n[END]\n[ZERO_PAIR]\n\"zero_install\": true\n\"alive\": 6\n\"total\": 6\n\"verdict\": \"alive\"\n\"zero_install\": true\n\"plugin_needed\": false\n[HARU_LIVENESS]\n[A1_翻案钉入事实源] OK {\"actual\": \"原版 com.termux v0.118.3.64（非 ZeroTermux fork）\", \"absent\": [\"com.termux.gui\", \"com.termux.window\", \"com.termux.float\"]}\n[A2_两端ZT是控制面非宿主] OK {\"lx04\": \"原版 com.termux v0.118.3.64（无 GUI/Float 插件）\", \"mi9\": \"大脑 / 合成工厂 / ASR / 永久存储\", \"body\": \"com.lx04.capsule 自身 WebView（/desk /face /dump）\"}\n[A3_零装机零遮挡] OK {\"zero_install\": true, \"zero_overlay\": true, \"apk_modified\": false, \"plugin_needed\": false}\n[L1_世界在动] OK {\"ok\": true, \"gen\": 2704, \"note\": \"午 探索 n=691\", \"evo_dims\": 13, \"top\": [\"room\", \"game\", \"eat\"]}\n[L2_能看桌面] OK {\"ok\": true, \"pkg\": \"com.xiaomi.micolauncher\", \"nodes\": 3, \"dev_event\": {\"kind\": \"cam\", \"state\": \"motion\", \"seq\": 143}, \"pixel_capture\": false, \"study_side\": \"MI9\"}\n[L3_能说话] OK {\"ok\": true, \"face_http\": 200, \"face\": \"ok state=idle text=\", \"gate\": true, \"consumer\": \"lx04:18917/face\", \"zero_overlay\": true}\n[L4_身体随世界变] OK {\"ok\": true, \"world_poll\": true, \"bubble_api\": true, \"pointer_events_none\": true, \"haru_model3\": true, \"avatar_pos\": {\"x\": 0.62, \"y\": 0.92}}\n[L5_热更新在位] OK {\"ok\": true, \"stage_side\": \"MI9 隔离 staging\", \"pushed_to_lx04\": false, \"license_gate\": \"lxp_license_gate.py\", \"atomic\": true, \"hit_no_index\": true}\n[L6_越用越像] OK {\"ok\": true, \"pet_evolution_rows\": 4, \"desk_insight_rows\": 1, \"memory\": \"skills + 全局合并库 + 语义检索\", \"weights_mutated\": false, \"l3_l4_blocked\": true}\n[B1_插件前提已作废] OK {\"N-13\": \"把 GUI/Float 当零装机宿主 = 永不重议\", \"C-08\": \"插件供应链需签名/来源/授权框对账 + 人审\"}\n[B2_边界未破] OK {\"pixel_capture\": false, \"pushed_to_lx04\": false, \"weights_mutated\": false, \"l3_l4_blocked\": true}\n[HARU_LIVENESS] PASS=11 FAIL=0 []\n[HARU_LIVENESS_END]\n[PET_LINK]\n\"weights_mutated\": false\n\"S7_sent\": true\n\"feedback_text\": \"午，我刚在房间待了会儿\"\n\"weights_mutated\": false\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v28.1\", \"declared\": 129, \"verified\": 129, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v28.1\", \"issues\": [], \"ok\": true, \"applied\": false}\n[PAIR1_END]\nEND\n[PAIR3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:41:45Z",
+    "elapsed_ms": 3259,
+    "cmd_sha256": "1dc7fb3d47747a68",
+    "cmd_len": 1473,
+    "cmd_head": "echo [PAIR3_BEGIN]; echo [PAIR1_BEGIN]; cd $HOME; timeout 30"
+  }
+}
