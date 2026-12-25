@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:07:54Z",
+  "schema_version": "2",
+  "cmd_id": "38825c7eb86c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "38825c7eb86c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G37\nWINDOW_FIXED\nZ_CHECK\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.117\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 68 OTHER_ERR 40 FEED_AGE 642\nTOP_ERR {\"not in whitelist\": 20, \"<urlopen error [Errno 111] Con\": 19, \"offline\": 13} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 20 RISK_ERR 33\nENV_OR_POLICY_ERR 14 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nPOST_FIX_N 27 OK 2 RATE 0.074 NORM_ERR 0 ERRS {\"?\": 13, \"offline\": 11, \"risk_policy_c3_deny\": 1}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_PROC\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1881 d_iter 47\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:07:50Z",
+    "elapsed_ms": 9145,
+    "cmd_sha256": "07e0c2fb162f22ad",
+    "cmd_len": 992,
+    "cmd_head": "echo SES_G37; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
