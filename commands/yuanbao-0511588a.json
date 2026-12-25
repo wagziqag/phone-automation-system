@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W7; timeout 35 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; d=json.load(open(S+\"/config/rpc_fqn_map.json\")); [print(\"META\",k,str(d.get(k))[:180]) for k in [\"generated_at\",\"source\",\"fqn_total\",\"ambiguous_keys\",\"unresolved_short\",\"stats\"]]; us=set(str(x).lower() for x in (d.get(\"unresolved_short\") or [])); print(\"K_IN_UNRESOLVED\",[k for k in K if k in us]); jf=json.dumps(d.get(\"java_fqn\") or {},ensure_ascii=True); print(\"K_IN_JAVAFQN\",[(k,k in jf.lower()) for k in K]); a=json.load(open(S+\"/state/alipay_version.json\")); ms=a.get(\"methods\") or []; sm=set(str(x).split(\".\")[-1].lower() for x in ms); print(\"RT_N\",len(ms),\"K_IN_RT\",[k for k in K if k in sm]); v=json.load(open(S+\"/state/version_diff.json\")); print(\"ENTRY0\",json.dumps((v.get(\"entries\") or [])[0],ensure_ascii=True)[:340]); print(\"VKEYS\",list(v.keys())[:12])' 2>&1 | head -c 1800; echo END",
+  "cmd": "echo SES_W7; timeout 35 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; d=json.load(open(S+\"/config/rpc_fqn_map.json\")); [print(\"META\",k,str(d.get(k))[:180]) for k in [\"generated_at\",\"source\",\"fqn_total\",\"ambiguous_keys\",\"unresolved_short\",\"stats\"]]; us=set(str(x).lower() for x in (d.get(\"unresolved_short\") or [])); print(\"K_IN_UNRESOLVED\",[k for k in K if k in us]); jf=json.dumps(d.get(\"java_fqn\") or {},ensure_ascii=True); print(\"K_IN_JAVAFQN\",[(k,k in jf.lower()) for k in K]); a=json.load(open(S+\"/state/alipay_version.json\")); ms=a.get(\"methods\") or []; sm=set(str(x).split(\".\")[-1].lower() for x in ms); print(\"RT_N\",len(ms),\"K_IN_RT\",[k for k in K if k in sm]); v=json.load(open(S+\"/state/version_diff.json\")); print(\"ENTRY0\",json.dumps((v.get(\"entries\") or [])[0],ensure_ascii=True)[:340]); print(\"VKEYS\",list(v.keys())[:12])' 2>&1 | head -c 1800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:57:42Z",
+  "request_id": "0511588a-d665-4d5c-afab-f623ca93ea79"
+}
