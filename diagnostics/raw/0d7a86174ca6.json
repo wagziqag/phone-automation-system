@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:57:54Z",
+  "schema_version": "2",
+  "cmd_id": "0d7a86174ca6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0d7a86174ca6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G5\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_FINAL\nPOLICY rpc-native FAIL_CLOSED True BASELINE_AT 1798176580\nBASELINE_VERIFY 25 BAN 0 HOT_RULE [\"usefarmfood\", \"cook\", \"familyeattogether\", \"completetask\"]\nACTIVE_RATE [0.83] JITTER_N 15 BAND [0.7, 0.92] NOW_RATE 0.717\nQUOTA_REVIEW {\"at\": 1798178175, \"event_span_days\": 10, \"hourly_peak_verify\": 6, \"hour_cap\": 8, \"daily_cap\": 60, \"verdict\": \"cap not exceeded by observed verify events (6/h peak vs cap 8)\", \"note\": \"review after 7d of live gate data; empirical starting point\"}\nHEALTH_OK True WIN 73 FEED_AGE 1009 COOLDOWN_ENTRIES 0\nNORMALIZATION_ERR 17 RISK_ERR 0 CS_HIT 153 PASS 13 DONE 29 LAST [\"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\"]\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nLIVE_GATE gate3.py patched GATE3_AGE 175\nBACKUPS 1 gate3 3647 policy\nVERDICT NORMAL NOTE active rate from refined buckets only; normalization errors are NOT risk events; shadow replay != live\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:57:51Z",
+    "elapsed_ms": 3938,
+    "cmd_sha256": "9877f8821ab82030",
+    "cmd_len": 3994,
+    "cmd_head": "echo SES_G5; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
