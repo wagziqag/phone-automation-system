@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:12:33Z",
+  "schema_version": "2",
+  "cmd_id": "3ae2f39a61dd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3ae2f39a61dd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TTE_BEGIN]\n[TTE_BEGIN]\n[BASELINE] {\"ok\": true, \"text\": \"and 美有\", \"ts\": 1798179030}\n[A_zho] {\"speak_rc\": 0, \"speak_ms\": 4334, \"asr\": {\"text\": \"and 美有\", \"segs\": 6, \"ms\": 535, \"rms\": 171, \"peak\": 661, \"gain\": 12.0}}\n[B_zh] {\"speak_rc\": 0, \"speak_ms\": 3621, \"asr\": {\"text\": \"and 美有\", \"segs\": 6, \"ms\": 526, \"rms\": 171, \"peak\": 661, \"gain\": 12.0}}\n[LAST] {\"ok\": true, \"text\": \"and 美有\", \"ts\": 1798179145}\n[TTE_END]\nEND\n[TTE_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:12:25Z",
+    "elapsed_ms": 9266,
+    "cmd_sha256": "fc6f08160c7f8e90",
+    "cmd_len": 1524,
+    "cmd_head": "echo [TTE_BEGIN]; echo [TTE_BEGIN]; export AGENT_PROJECT_ROO"
+  }
+}
