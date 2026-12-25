@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:20:04Z",
+  "schema_version": "2",
+  "cmd_id": "ac0bed3254bd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ac0bed3254bd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F8\nSHORT_N 426 C3_SHORT_HIT 16\nHIT [\"consumegoldindex\", \"consumeprop\", \"donate\", \"exchange\", \"exchangebenefit\", \"exchangeitem\", \"exchangepatrolchance\", \"exchangeprop\", \"exchangetimesfromtaskopengreen\", \"exchangetree\", \"querydonaterecord\", \"queryexchangerecordpage\", \"querytreeforexchange\", \"querytreeitemsforexchange\", \"transferenergy\", \"walkdonatesigninfo\"]\nPOLICY_FIXED 16 deny_short_names\nZ_CHECK2\nPOLICY rpc-native FAIL_CLOSED True\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 69 OK_N 54 OTHER_ERR 15 FEED_AGE 736\nDRY60_OK 48 RATE 0.8 BAND [0.7, 0.92] TOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 2}\nCS_LAST ['SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED', 'SKIP_NOT_WHITELISTED']\nC3_HIT 0 []\nVERDICT NORMAL NOTE cooldown entries>0 means real risk-verify/ban hit; low rate means slow down, not retry\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:19:59Z",
+    "elapsed_ms": 424,
+    "cmd_sha256": "ba6caa922c0daa75",
+    "cmd_len": 1349,
+    "cmd_head": "echo SES_F8; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
