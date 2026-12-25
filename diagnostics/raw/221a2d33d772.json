@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:19:32Z",
+  "schema_version": "2",
+  "cmd_id": "221a2d33d772",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "221a2d33d772",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H2\nPUT_OK\nFMAP_AGE_S 104 POLICY_AGE_S 103\nFMAP_META {\"generated_at\": \"2026-11-27T17:11:58\", \"source\": \"legalize(152 keys) + whitelist_fqn_fill(27) @20261116_001926 + p1_pool_scan(106) @20261127_171158\", \"java_fqn\": 151, \"short_keys\": 420, \"fqn_total\": 330, \"ambiguous_keys\": 4, \"unresolved_short\": 998, \"stats\": {\"unique\": 294, \"unresolved\": 245, \"ambiguous\": 20, \"disambig_by_module\": 3, \"path_form\": 192, \"map_keys\": 426, \"a3_added\": [\"enterDrawMachine\", \"queryDrawMachineActivity\"], \"fqn_total\": 359, \"short_key_coverage\": 289, \"short_key_total\": 534, \"p1_added\": 106, \nFMAP_BAKS [[\"rpc_fqn_map.json.bak_autofill_1798179846\", 45447], [\"rpc_fqn_map.json.bak_disamb2_1798182105\", 49295], [\"rpc_fqn_map.json.bak_disambig2_1798183062\", 48925], [\"rpc_fqn_map.json.bak_disambig_1798173449\", 41464], [\"rpc_fqn_map.json.bak_eviddisamb_1798182158\", 48975]]\nSAFE_CONFIRMED 5 / 5 {\"index\": \"com.alipay.finaggexpbff.needle.welfareCenter.index\", \"invoke\": \"alipay.mrchservbase.mrchbusiness.sign.transcode.check\", \"record\": \"com.alipay.reading.game.dada.mdap.record\", \"v1\": \"alipay.mrchservbase.mrchpoint.sqyj.homepage.signin.v1\", \"queryenvironmentcertdetaillist\": \"alipay.antforest.forest.h5.queryEnvironmentCertDetailList\"}\nAMBIG_NOW 15 C3_IN_AMBIG 3 KEYS [\"consumeprop\", \"exchangebenefit\", \"exchangetree\", \"finish\", \"go\", \"home\", \"homepage\", \"join\", \"list\", \"query\", \"queryareatrees\", \"querytasklist\", \"receive\", \"submit\", \"trigger\"]\nREPORT_FIXED\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:19:27Z",
+    "elapsed_ms": 1025,
+    "cmd_sha256": "14c5238d644a1df7",
+    "cmd_len": 1647,
+    "cmd_head": "echo SES_H2; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
