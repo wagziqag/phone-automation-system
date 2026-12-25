@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:57:20Z",
+  "schema_version": "2",
+  "cmd_id": "efe48902c414",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "efe48902c414",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB9_BEGIN]\n[VB9_BEGIN]\n[ZIP] 259857\n[VERIFY] 包内 VERSION=v28.8 cfg_hash=57db600a00363929dadb566b27139070751b8524aa30b40aa4c73ba508104d6b\n[END]\n[P0]\n[CAP_P0] DEGRADED ctl_server_unreachable http=-1 (未实测，不标绿)\n[VF]\n[VF3_pcm四态] OK {\"state\": \"active\", \"segs\": 11, \"sizes\": [32000], \"seg_bytes\": 32000}\n[VF8_听有活跃段] OK {\"state\": \"active\", \"note\": \"F22 seg 持续落盘，/ear rms=0 不代表段停更\"}\n[VF_SUITE] PASS=14 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v28.8\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v28.8\", \"declared\": 133, \"verified\": 133, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[VB9_END]\nEND\n[VB9_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:57:12Z",
+    "elapsed_ms": 3754,
+    "cmd_sha256": "44950d96c673dee0",
+    "cmd_len": 1211,
+    "cmd_head": "echo [VB9_BEGIN]; echo [VB9_BEGIN]; export STATE_FILE=$HOME/"
+  }
+}
