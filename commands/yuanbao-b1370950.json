@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_999J; B=/data/data/com.termux/files/home/Sesame-AG/backup; printf '%s\\n' '#!/usr/bin/env python3' 'import os,json' 'D=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log\"' 'K=[\"queryPointCert\",\"certList\",\"receivePointByUser\",\"queryPointBallList\",\"batchReceivePointBall\",\"receiveTaskAward\",\"signInCoinTask\",\"happyPoint\",\"pointAmount\",\"canReceive\",\"unclaimed\"]' 't=open(os.path.join(D,\"capture.log\"),encoding=\"utf8\",errors=\"ignore\").read()' 'L=t.splitlines(); print(\"LINES\",len(L))' 'H=[x for x in L if any(k in x for k in K)]' 'print(\"HITS\",len(H))' 'for k in K: print(\"K\",k,sum(1 for x in L if k in x))' 'for x in H[-12:]: print(\"TAIL\",json.dumps(x,ensure_ascii=True)[:280])' > $B/cap999_scan.py; timeout 50 python3 $B/cap999_scan.py 2>&1 | head -c 3000; echo Z_RECOVER; timeout 16 grep -rn '正在尝试执行离线恢复策略\\|离线恢复策略' /data/data/com.termux/files/home/Sesame-AG/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -8; echo END",
+  "cmd": "echo SES_999J; B=/data/data/com.termux/files/home/Sesame-AG/backup; printf '%s\\n' '#!/usr/bin/env python3' 'import os,json' 'D=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log\"' 'K=[\"queryPointCert\",\"certList\",\"receivePointByUser\",\"queryPointBallList\",\"batchReceivePointBall\",\"receiveTaskAward\",\"signInCoinTask\",\"happyPoint\",\"pointAmount\",\"canReceive\",\"unclaimed\"]' 't=open(os.path.join(D,\"capture.log\"),encoding=\"utf8\",errors=\"ignore\").read()' 'L=t.splitlines(); print(\"LINES\",len(L))' 'H=[x for x in L if any(k in x for k in K)]' 'print(\"HITS\",len(H))' 'for k in K: print(\"K\",k,sum(1 for x in L if k in x))' 'for x in H[-12:]: print(\"TAIL\",json.dumps(x,ensure_ascii=True)[:280])' > $B/cap999_scan.py; timeout 50 python3 $B/cap999_scan.py 2>&1 | head -c 3000; echo Z_RECOVER; timeout 16 grep -rn '正在尝试执行离线恢复策略\\|离线恢复策略' /data/data/com.termux/files/home/Sesame-AG/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:58:12Z",
+  "request_id": "b1370950-d67e-464f-a11c-f1fcd0e387a1"
+}
