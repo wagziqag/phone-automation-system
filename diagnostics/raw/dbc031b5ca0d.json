@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:41:23Z",
+  "schema_version": "2",
+  "cmd_id": "dbc031b5ca0d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dbc031b5ca0d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R15\nLOGS\nHITS\n25日 11:30:10.68 [RpcPointClaim]: Check failed: [来源: task.rpcpoint.RpcPointClaim.ok:29 <- task.rpcpoint.RpcPointClaim.merchantPoints:152 <- task.rpcpoint.RpcPointClaim.claimAll:215 <- task.antMember.AntMember.doRpcSignInClaim:1047] {\"success\":false,\"message\":\"empty\"}\n25日 11:30:12.82 [RpcPointClaim]: Check failed: [来源: task.rpcpoint.RpcPointClaim.ok:29 <- task.rpcpoint.RpcPointClaim.mercZ_CHECK\nREG 63 K_REG 5\nEXTRA 152 K_EXTRA 4\nFQNMAP 426 K_FQN ['querycallappschema']\nENTRIES 5\nTREE 350 RO_SEEN 2991 TREE_AGE 90\nCS 141 13 RS 1871 0 None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:41:19Z",
+    "elapsed_ms": 20517,
+    "cmd_sha256": "235fa576d952d695",
+    "cmd_len": 480,
+    "cmd_head": "echo SES_R15; D=/storage/emulated/0/Android/media/com.eg.and"
+  }
+}
