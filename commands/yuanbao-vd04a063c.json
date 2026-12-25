@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [VD0_BEGIN]; echo [VD0_BEGIN]; timeout 45 python3 -c '\nimport urllib.request,json,re\nB=\"http://192.168.43.103:18917\"\ndef g(p):\n    try:\n        with urllib.request.urlopen(B+p,timeout=5) as r: return r.status,r.read().decode(\"utf-8\",\"ignore\")\n    except Exception as e: return -1,type(e).__name__+\":\"+str(e)[:80]\nfor p in (\"/dev\",\"/dump\",\"/dump?full=1\",\"/launch\",\"/tap\"):\n    c,t=g(p); print(\"[EP]\",p,c,t[:260].replace(chr(10),\" \"))\nc,h=g(\"/desk\")\nfor kw in (\"dump\",\"tap\",\"face\",\"world\",\"pointer\",\"touch\",\"overlay\",\"Haru\",\"hit\"):\n    ms=re.findall(r\"[^ \\n]{0,70}\"+kw+r\"[^ \\n]{0,90}\",h,re.I)[:3]\n    if ms: print(\"[DESK_%s]\"%kw,\" | \".join(x.strip()[:150] for x in ms))\nprint(\"[DESK_LEN]\",len(h))\n' </dev/null; echo [VD0_END]; echo END; echo [VD0_END]; echo END"
+}
