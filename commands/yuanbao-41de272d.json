@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_Y2; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo ADD_BODY; timeout 12 sed -n '1038,1062p' $E; echo MERGE_1355; timeout 12 sed -n '1350,1366p' $E; echo SHORTNAME; timeout 12 grep -n -A6 'def _rpc_short_name' $E | head -10; echo END",
+  "cmd": "echo SES_Y2; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo ADD_BODY; timeout 12 sed -n '1038,1062p' $E; echo MERGE_1355; timeout 12 sed -n '1350,1366p' $E; echo SHORTNAME; timeout 12 grep -n -A6 'def _rpc_short_name' $E | head -10; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:19:45Z",
+  "request_id": "41de272d-dc30-42ea-b90a-b3532a3a4f30"
+}
