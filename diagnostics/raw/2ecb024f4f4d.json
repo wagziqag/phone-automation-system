@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:12:49Z",
+  "schema_version": "2",
+  "cmd_id": "2ecb024f4f4d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2ecb024f4f4d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_POST1_BEGIN\nP1_BRIDGE\nBRIDGE elapsed 0.0 status 200 body {\"status\":\"empty\",\"retried\":false,\"diag\":\"{\\\\\"offline\\\\\":false,\\\\\"bridge\\\\\":\\\\\"NewRpcBridge\\\\\"}\"}\nP2_TICK\nELAPSED 0.3 pass 1 LVL ['CANARY_PASS']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:12:45Z",
+    "elapsed_ms": 658,
+    "cmd_sha256": "522502e65829e9ae",
+    "cmd_len": 939,
+    "cmd_head": "echo SES_POST1_BEGIN; echo P1_BRIDGE; timeout 30 python3 -c "
+  }
+}
