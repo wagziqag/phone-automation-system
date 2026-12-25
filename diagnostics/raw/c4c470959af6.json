@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:12:36Z",
+  "schema_version": "2",
+  "cmd_id": "c4c470959af6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c4c470959af6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35B_BEGIN\nPROCS\n 9693 ?        S<s    0:01 sh /data/data/com.termux/files/home/omni_gw_keep_v3.sh\n 9730 ?        S<sl   0:05 python3 /data/data/com.termux/files/home/lx04/asrd.py\n10251 pts/0    S<l+   1:40 python 4.py\n13962 ?        S<s    0:01 python3 ttsd2.py\nBOOT\nTTS\n200 42318 9 ms\nYB_P35B_END\nYB_P35B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:12:29Z",
+    "elapsed_ms": 212,
+    "cmd_sha256": "5a060bf288b92df8",
+    "cmd_len": 615,
+    "cmd_head": "echo YB_P35B_BEGIN; echo PROCS; timeout 12 ps ax | grep -Ei "
+  }
+}
