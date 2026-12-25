@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:35:01Z",
+  "schema_version": "2",
+  "cmd_id": "99ed379edd74",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "99ed379edd74",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R11\nCLAIM\n                    if (p == 1) errors.put(\"query:\" + code(jo))\n                    break\n                }\n                val list = jo.optJSONArray(\"certList\") ?: JSONArray()\n                if (list.length() == 0) break\n                for (i in 0 until list.length()) {\n                    val item = list.optJSONObject(i) ?: continue\n                    val id = item.optString(\"id\", \"\")\n                    if (id.isEmpty()) continue\n                    val rj = parse(AntMemberRpcCall.receivePointByUser(id))\n                    if (ok(rj)) {\n                        count++\n                        points += item.optInt(\"pointAmount\", 0)\n                    } else {\n                        errors.put(\"receive:\" + code(rj))\n                    }\n                }\n                if (!jo.optBoolean(\"hasNextPage\", false)) break\n            }\n            o.put(\"ok\", count > 0)\n            o.put(\"count\", count)\nALL\n    fun claimAll(): String {\n        val root = JSONObject()\n        var total = 0\n        var any = false\n        val parts = JSONArray()\n\n        val ms = memberSignin(); parts.put(ms)\n        if (ms.optBoolean(\"ok\", false)) { any = true; total += ms.optInt(\"points\", 0) }\n        val mp = claimMemberPoints(); parts.put(mp)\n        if (mp.optBoolean(\"ok\", false)) { any = true; total += mp.optInt(\"points\", 0) }\n        val pb = claimPointBalls(); parts.put(pb)\n        if (pb.optBoolean(\"ok\", false)) any = true\n        val mch = merchantPoints(); parts.put(mch)\n        if (mch.optBoolean(\"ok\", false)) { any = true; total += mch.optInt(\"points\", 0) }\n\n        root.put(\"module\", \"claimAll\")\n        root.put(\"ok\", any)\n        root.put(\"totalPoints\", total)\n        root.put(\"parts\", parts)\n        root.put(\"ts\", System.currentTimeMillis())\n        return root.toString()\n    }\n\n    // ── 自动检测：只读探测 + 返回结构画像（定位字段名不匹配 / 空返回） ──\n    private fun keysOf(o: JSONObject?, n: Int): String {\n        if (o == null) return \"-\"\n        val ks = o.keys()\n        val sb = StringBuilder()\n        var i = 0\n        while (ks.hasNext() && i < n) {\nDETECT\n    fun autoDetect(maxAgeMs: Long, deep: Boolean): String {\n        val now = System.currentTimeMillis()\n        if (maxAgeMs > 0L && lastDetect.isNotEmpty() && now - lastDetectTs < maxAgeMs) return lastDetect\n        val o = JSONObject().put(\"module\", \"detect\").put(\"ts\", now).put(\"deep\", deep)\n        val arr = JSONArray()\n        var pass = 0\n        val list = listOf<Pair<String, () -> String?>>(\n            \"queryMemberSigninCalendar\" to { AntMemberRpcCall.queryMemberSigninCalendar() },\n            \"queryPointCert\" to { AntMemberRpcCall.queryPointCert(1, 1) },\n            \"queryPointBallList\" to { AntMemberRpcCall.queryPointBallList() },\n            \"querySignInBall\" to { AntMemberRpcCall.querySignInBall() },\n            \"merchantSign\" to { AntMemberRpcCall.merchantSign() },\n            \"taskListQuery\" to { AntMemberRpcCall.taskListQuery() },\n            \"queryUserAccountInfo\" to { AntMemberRpcCall.queryUserAccountInfo(\"INS_BLUE_BEAN\") }\n        )\n        for ((name, fn) in list) {\n            val it = try {\n                probeShape(name, deep, fn)\n            } catch (t: Throwable) {\n                JSONObject().put(\"method\", name).put(\"ok\", false)\n                    .put(\"code\", t.javaClass.simpleName)\n            }\n            if (it.optBoolean(\"ok\", false)) pass++\n            arr.put(it)\n        }\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:34:57Z",
+    "elapsed_ms": 128,
+    "cmd_sha256": "1ec8e0f6783d50be",
+    "cmd_len": 274,
+    "cmd_head": "echo SES_R11; P=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
