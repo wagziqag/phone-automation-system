@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P38B_BEGIN; timeout 90 adb -s 192.168.43.103:5555 shell \"echo IyEvYmluL3NoCmVjaG8gIltTMV9zeW50aF0iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19kZWZhdWx0X3N5bnRoIDI+JjEKZWNobyAiW1MyX3JhdGVdIjsgc2V0dGluZ3MgZ2V0IHNlY3VyZSB0dHNfZGVmYXVsdF9yYXRlIDI+JjEKZWNobyAiW1MzX3BpdGNoXSI7IHNldHRpbmdzIGdldCBzZWN1cmUgdHRzX2RlZmF1bHRfcGl0Y2ggMj4mMQplY2hvICJbUzRfcGx1Z2luc10iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19lbmFibGVkX3BsdWdpbnMgMj4mMQplY2hvICJbUzVfbG9jYWxlXSI7IGdldHByb3AgcGVyc2lzdC5zeXMubG9jYWxlIDI+JjEKZWNobyAiW1NIX0I2NF0iCmJhc2U2NCA8IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy91c3IvYmluL3Rlcm11eC10dHMtc3BlYWsK | base64 -d | sh | base64\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P38B_END; echo YB_P38B_SEND_END",
+  "cmd": "echo YB_P38B_BEGIN; timeout 90 adb -s 192.168.43.103:5555 shell \"echo IyEvYmluL3NoCmVjaG8gIltTMV9zeW50aF0iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19kZWZhdWx0X3N5bnRoIDI+JjEKZWNobyAiW1MyX3JhdGVdIjsgc2V0dGluZ3MgZ2V0IHNlY3VyZSB0dHNfZGVmYXVsdF9yYXRlIDI+JjEKZWNobyAiW1MzX3BpdGNoXSI7IHNldHRpbmdzIGdldCBzZWN1cmUgdHRzX2RlZmF1bHRfcGl0Y2ggMj4mMQplY2hvICJbUzRfcGx1Z2luc10iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19lbmFibGVkX3BsdWdpbnMgMj4mMQplY2hvICJbUzVfbG9jYWxlXSI7IGdldHByb3AgcGVyc2lzdC5zeXMubG9jYWxlIDI+JjEKZWNobyAiW1NIX0I2NF0iCmJhc2U2NCA8IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy91c3IvYmluL3Rlcm11eC10dHMtc3BlYWsK | base64 -d | sh | base64\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P38B_END; echo YB_P38B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:26:52Z",
+  "request_id": "60e5d692-3c30-48a9-8093-4bf0bae69efb"
+}
