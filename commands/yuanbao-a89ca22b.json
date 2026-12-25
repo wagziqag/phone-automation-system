@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35H_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; timeout 20 $X \"grep -nEi \\\"18918|18915|tts-retry|TTS_|BUDGET|DEADLINE|retry|timeout|edge|sherpa|p189|ports|LOCAL_FALLBACK\\\" $T/wake_daemon.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo RETRYTAIL; timeout 12 $X \"grep -c tts-retry /sdcard/LX04/wake.log; tail -2 /sdcard/LX04/wake.log\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35H_END; echo YB_P35H_SEND_END",
+  "cmd": "echo YB_P35H_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; timeout 20 $X \"grep -nEi \\\"18918|18915|tts-retry|TTS_|BUDGET|DEADLINE|retry|timeout|edge|sherpa|p189|ports|LOCAL_FALLBACK\\\" $T/wake_daemon.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo RETRYTAIL; timeout 12 $X \"grep -c tts-retry /sdcard/LX04/wake.log; tail -2 /sdcard/LX04/wake.log\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35H_END; echo YB_P35H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:24:25Z",
+  "request_id": "a89ca22b-d3c7-443e-bc82-9f60b09a54cf"
+}
