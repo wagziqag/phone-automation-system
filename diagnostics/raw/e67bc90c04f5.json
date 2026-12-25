@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:03:54Z",
+  "schema_version": "2",
+  "cmd_id": "e67bc90c04f5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e67bc90c04f5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_REST1_BEGIN\nR1_FORCE\nFORCE_OK ran 3 pass 3 tick 1798164223428\nLEVELS ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nSCHED null\nR2_REST\nGT_SPAWNED pid=13230\nR3_PS\n 6840 python3 -u explore_server.py\n13230 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:03:48Z",
+    "elapsed_ms": 5420,
+    "cmd_sha256": "857eb0ad5341bb96",
+    "cmd_len": 753,
+    "cmd_head": "echo SES_REST1_BEGIN; SD=/data/data/com.termux/files/home/Se"
+  }
+}
