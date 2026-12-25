@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:09:10Z",
+  "schema_version": "2",
+  "cmd_id": "65287f81d198",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "65287f81d198",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[TTSC_BEGIN]\n[TTSC_BEGIN]\n[V1_zho_no_stream] {\"name\": \"V1_zho_no_stream\", \"rc\": 0, \"ms\": 4333, \"before\": [0.7, 0.7], \"after\": [293.4, 85.2, 0.7], \"peak_odd_rms\": 293.4, \"audible\": true, \"seg_moved\": true}\n[V2_zh_MUSIC] {\"name\": \"V2_zh_MUSIC\", \"rc\": 0, \"ms\": 3820, \"before\": [0.7, 0.7], \"after\": [181.8, 0.7, 0.7], \"peak_odd_rms\": 181.8, \"audible\": false, \"seg_moved\": true}\n[V3_zho_MUSIC] {\"name\": \"V3_zho_MUSIC\", \"rc\": 0, \"ms\": 4752, \"before\": [0.7, 0.7], \"after\": [168.4, 0.7, 0.7], \"peak_odd_rms\": 168.4, \"audible\": false, \"seg_moved\": true}\n[V4_no_engine] {\"name\": \"V4_no_engine\", \"rc\": 0, \"ms\": 4482, \"before\": [0.7, 0.7], \"after\": [0.7, 153.7, 288.3], \"peak_odd_rms\": 288.3, \"audible\": true, \"seg_moved\": true}\n[TTSC_SUITE] {\"n\": 4, \"rc0\": 4, \"audible\": 2, \"max_peak\": 293.4, \"verdict\": \"mixed\"}\n[TTSC_END]\nEND\n[TTSC_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:09:04Z",
+    "elapsed_ms": 27146,
+    "cmd_sha256": "0df9ccef18e7b57a",
+    "cmd_len": 2361,
+    "cmd_head": "echo [TTSC_BEGIN]; echo [TTSC_BEGIN]; export AGENT_PROJECT_R"
+  }
+}
