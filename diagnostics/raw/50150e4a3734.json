@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:42:27Z",
+  "schema_version": "2",
+  "cmd_id": "50150e4a3734",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "50150e4a3734",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Z2\nADD {\"ok\": true, \"added\": [\"confirminvite\", \"cptdevicestep\", \"editusertag\", \"synchealthstatus\"], \"total\": 152}\nEXTRA_N 152 K_IN 4\nP_METH_SAMPLE ['cand:ancientTree:districtD', 'cand:ancientTree:homePage', 'cand:ancientTree:projectDe', 'cand:ancientTree:protect', 'cand:ancientTree:queryTree', 'cand:antBookRead:collectTa']\nP_KEYS0 ['id', 'source_rpc', 'module', 'type', 'description', 'target_field', 'suggested_value', 'riskLevel', 'status', 'auto_score', 'seenCount', 'created_at']\nZ_ROUTE\n2873:            if _op_p.startswith((\"/api/evolve/v2/gray\", \"/api/evolve/v2/zh/extend\", \"/api/evolve/v2/pending/approve\", \"/api/evolve/v2/pending/auto\")):\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:42:22Z",
+    "elapsed_ms": 403,
+    "cmd_sha256": "e08d1f6125793af1",
+    "cmd_len": 1078,
+    "cmd_head": "echo SES_Z2; timeout 45 python3 -c 'import json,urllib.reque"
+  }
+}
