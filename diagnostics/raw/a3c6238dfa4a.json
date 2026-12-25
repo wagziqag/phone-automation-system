@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:55:36Z",
+  "schema_version": "2",
+  "cmd_id": "a3c6238dfa4a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a3c6238dfa4a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PL4_BEGIN]\n[PL4_BEGIN]\n[SHERPA_INTROSPECT] ver 2.0.3\ncfg_attrs ['debug', 'kitten', 'kokoro', 'matcha', 'num_threads', 'pocket', 'provider', 'supertonic', 'vits', 'zipvoice']\nvits ['data_dir', 'dict_dir', 'length_scale', 'lexicon', 'model', 'noise_scale', 'noise_scale_w', 'tokens', 'validate']\nhas_kokoro True kokoro_in_module ['OfflineTtsKokoroModelConfig']\n[18911_PATH_PROBE] {\"http://192.168.43.103:18911/play?path=/sdcard/Android/data/com.lx04.capsule/files/__nonexistent_probe.wav\": [200, \"fail\"], \"http://192.168.43.103:18911/play\": [200, \"nofile\"]}\n[18912_STAT] [200, \"{\\\"api\\\": 0, \\\"hit\\\": 1, \\\"miss\\\": 5, \\\"synth_ms\\\": 8884, \\\"play_ms\\\": 271, \\\"interrupt\\\": 0}\"]\n[SAYD_LOG_TAIL] 12-25 15:53:53 sayd v2.3 up port=18912 engine=auto\n12-25 15:53:53 warmup started\n12-25 15:54:11 sayd v2.3 up port=18912 engine=auto\n12-25 15:54:11 warmup started\n12-25 15:54:30 sayd v2.3 up port=18912 engine=auto\n12-25 15:54:30 warmup started\n12-25 15:54:48 sayd v2.3 up port=18912 engine=auto\n12-25 15:54:48 warmup started\n12-25 15:55:06 sayd v2.3 up port=18912 engine=auto\n12-25 15:55:06 warmup started\n12-25 15:55:24 sayd v2.3 up port=18912 engine=auto\n12-25 15:55:24 warmup started\n[PL4_END]\nEND\n[PL4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:55:27Z",
+    "elapsed_ms": 674,
+    "cmd_sha256": "41bff26aa682d568",
+    "cmd_len": 1502,
+    "cmd_head": "echo [PL4_BEGIN]; echo [PL4_BEGIN]; timeout 55 python3 -c '\n"
+  }
+}
