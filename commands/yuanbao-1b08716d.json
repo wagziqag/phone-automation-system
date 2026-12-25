@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H25; echo Z_PKGPATH; timeout 12 su -c 'cmd package path com.eg.android.AlipayGphone' 2>&1 | head -c 220; echo; echo Z_MODPKG; timeout 12 su -c 'pm list packages | grep -iE \"sesame|fansirsqi|tkaxv\"' 2>&1 | head -c 220; echo; echo Z_LSPDB; timeout 25 su -c 'python3 -c \"import sqlite3; c=sqlite3.connect(\\\"/data/adb/lspd/config/modules_config.db\\\"); print(c.execute(\\\"select name from sqlite_master where type=\\\\\\\"table\\\\\\\"\\\").fetchall()); [print(t,c.execute(\\\"select * from \\\"+t+\\\" limit 6\\\").fetchall()) for t in (\\\"modules\\\",\\\"scope\\\") if t in [x[0] for x in c.execute(\\\"select name from sqlite_master where type=\\\\\\\"table\\\\\\\"\\\").fetchall()]]\"' 2>&1 | head -c 700; echo Z_APKCHK; timeout 15 python3 -c 'import hashlib; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk\"; print(\"MD5\",hashlib.md5(open(p,\"rb\").read()).hexdigest()[:16])' 2>&1 | head -c 80; echo END",
+  "cmd": "echo SES_H25; echo Z_PKGPATH; timeout 12 su -c 'cmd package path com.eg.android.AlipayGphone' 2>&1 | head -c 220; echo; echo Z_MODPKG; timeout 12 su -c 'pm list packages | grep -iE \"sesame|fansirsqi|tkaxv\"' 2>&1 | head -c 220; echo; echo Z_LSPDB; timeout 25 su -c 'python3 -c \"import sqlite3; c=sqlite3.connect(\\\"/data/adb/lspd/config/modules_config.db\\\"); print(c.execute(\\\"select name from sqlite_master where type=\\\\\\\"table\\\\\\\"\\\").fetchall()); [print(t,c.execute(\\\"select * from \\\"+t+\\\" limit 6\\\").fetchall()) for t in (\\\"modules\\\",\\\"scope\\\") if t in [x[0] for x in c.execute(\\\"select name from sqlite_master where type=\\\\\\\"table\\\\\\\"\\\").fetchall()]]\"' 2>&1 | head -c 700; echo Z_APKCHK; timeout 15 python3 -c 'import hashlib; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk\"; print(\"MD5\",hashlib.md5(open(p,\"rb\").read()).hexdigest()[:16])' 2>&1 | head -c 80; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:55:11Z",
+  "request_id": "1b08716d-c17d-4e30-b54c-f647f1de0690"
+}
