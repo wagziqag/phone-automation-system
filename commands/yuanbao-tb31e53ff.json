@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [TB3_BEGIN]; echo [TB3_BEGIN]; export AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q; cd $HOME/termux-agent; echo [TX_SUITE]; timeout 65 python3 scripts/tts_lang_suite.py 2>&1 | tail -n 18; echo [VF_REG]; timeout 60 python3 scripts/voice_fallback_suite.py 2>&1 | grep -E '^\\[VF_SUITE\\]'; echo [TB3_END]; echo END; echo [TB3_END]; echo END"
+}
