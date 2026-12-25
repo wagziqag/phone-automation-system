@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_113x_v30",
-  "updated_at": "2026-12-25 11:3x CST (v30 custom-wake analysis fold)",
+  "checkpoint_id": "ckpt_20261225_114x_v31",
+  "updated_at": "2026-12-25 11:4x CST (v31 autonomous-learning pet enumeration fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v30 custom-wake analysis landed repo-only. Top: A1 采音停更 (approval for v19 B3.1 nine read-only probes) + refresh the 2 pending probe outputs with NEW marks (no replay); then zero-compile ack-adaptive/playback-head/ECHO_ACK-BYE merge; acoustic hotword biasing remains architecturally impossible (paraformer-zh-small non-transducer)",
+    "next_action": "v31 learning-pet design landed repo-only. Top: A1 采音停更 (approval for v19 B3.1 nine read-only probes) + refresh v30 2 pending probe outputs with NEW marks (no replay); then S0 三件套 from landed_repo_only -> active; learning loop v1 must tolerate UNKNOWN windows so fault is not learned as personality",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -188,10 +188,14 @@
       "YB_WAKE_CHAN_END",
       "YB_WAKE_PROBE_END"
     ],
-    "pending_probe_note": "run success, no marked receipt (catcher-target blind spot); executed, output pending verification; NOT replayed"
+    "pending_probe_note": "run success, no marked receipt (catcher-target blind spot); executed, output pending verification; NOT replayed",
+    "design_index_v31_files": [
+      "自主学习进化桌宠_深挖穷举_v31.md"
+    ],
+    "design_index_v31_note": "design_index remains non-list str; v31 deliverable recorded separately without overwrite"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 33,
+  "ledger_offset": 34,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -211,6 +215,7 @@
     "design_v27": "Float refactor R2 dual-view design + 4 files landed; local syntax OK; no真机执行",
     "design_v28": "R10 Termux:GUI create_web_view/ImageView host design + 3 files landed; local syntax+fallback OK; no真机执行",
     "probe_v29": "LX04 ZeroTermux read-only probe stamped; 2 major overturns; no device change",
-    "design_v30": "custom wake voice interaction 9-dim analysis landed; 2 read-only probe batches executed output-pending; no device change"
+    "design_v30": "custom wake voice interaction 9-dim analysis landed; 2 read-only probe batches executed output-pending; no device change",
+    "design_v31": "autonomous learning evolving pet 18 signals x 14 products x 4 layers landed; paper only, no device change"
   }
 }
