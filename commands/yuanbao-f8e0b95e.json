@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_C5; G=/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 12 grep -n 'TICK_BUDGET\\|TICK_INTERVAL_S\\|CATCH_WAIT\\|ttl_ok\\|TTL' $G | head -20; echo Z2_FORCELOOP; for i in 1 2 3; do timeout 55 bash /data/data/com.termux/files/home/Sesame-AG/backup/canary_force.sh 2>&1 | grep -E 'FORCE|GT_' | head -2; done; echo END",
+  "cmd": "echo SES_C5; G=/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py; timeout 12 grep -n 'TICK_BUDGET\\|TICK_INTERVAL_S\\|CATCH_WAIT\\|ttl_ok\\|TTL' $G | head -20; echo Z2_FORCELOOP; for i in 1 2 3; do timeout 55 bash /data/data/com.termux/files/home/Sesame-AG/backup/canary_force.sh 2>&1 | grep -E 'FORCE|GT_' | head -2; done; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:25:54Z",
+  "request_id": "f8e0b95e-0f8f-4464-a5c7-4a86f6dc3ce4"
+}
