@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:41:10Z",
+  "schema_version": "2",
+  "cmd_id": "24e3ed6e52f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "24e3ed6e52f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F17S\nSH {\"ts\": 1798176934, \"short\": \"ap-cand-ancienttree-districtdetail\", \"level\": \"C2_OTHER\", \"src\": \"AP-cand-ancientTree-districtDetail\", \"replayed\": true, \"live\": false, \"policy\": 1798176580}\nSH {\"ts\": 1798176934, \"short\": \"ap-cand-ancienttree-homepage\", \"level\": \"C2_OTHER\", \"src\": \"AP-cand-ancientTree-homePage\", \"replayed\": true, \"live\": false, \"policy\": 1798176580}\nSH {\"ts\": 1798176934, \"short\": \"ap-cand-ancienttree-projectdetail\", \"level\": \"C2_OTHER\", \"src\": \"AP-cand-ancientTree-projectDetail\", \"replayed\": true, \"live\": false, \"policy\": 1798176580}\nSH {\"ts\": 1798176934, \"short\": \"ap-cand-ancienttree-protect\", \"level\": \"C2_OTHER\", \"src\": \"AP-cand-ancientTree-protect\", \"replayed\": true, \"live\": false, \"policy\": 1798176580}\nSH {\"ts\": 1798176934, \"short\": \"ap-cand-ancienttree-querytreeitemsforexchange\", \"level\": \"C2_OTHER\", \"src\": \"AP-cand-ancientTree-queryTreeItemsForExchange\", \"replayed\": true, \"live\": false, \"po\nITEMS 581\nRAW {\"id\": \"AP-cand-ancientTree-districtDetail\", \"type\": \"adapter\", \"title\": \"\\u9002\\u914d ancientTree.districtDetail\\uff08district\\u8be6\\u60c5\\uff09\", \"scope\": {\"module\": \"ancientTree\", \"method\nRAW {\"id\": \"AP-cand-ancientTree-homePage\", \"type\": \"adapter\", \"title\": \"\\u9002\\u914d ancientTree.homePage\\uff08\\u9996\\u9875\\u9875\\u9762\\uff09\", \"scope\": {\"module\": \"ancientTree\", \"method\": \"home\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:41:00Z",
+    "elapsed_ms": 152,
+    "cmd_sha256": "6c7f87ef14709891",
+    "cmd_len": 606,
+    "cmd_head": "echo SES_F17S; timeout 20 python3 -c 'import json,itertools;"
+  }
+}
