@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:52:13Z",
+  "schema_version": "2",
+  "cmd_id": "46708ca10304",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "46708ca10304",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P42H_BEGIN\n[SG_HEAD]\n1:#!/data/data/com.termux/files/usr/bin/bash\n6:#   ~/.bashrc 已有 [ -f \"$HOME/start-gateways.sh\" ] && bash \"$HOME/start-gateways.sh\"\n7:#   但该文件此前不存在 → bashrc 自启链空转，六端口长期 000。\n8:#   本文件补齐该落点，无需改动 .bashrc；同时由 ~/.termux/boot/90-lx04-unified-autostart.sh\n13:#   - 全部 setsid nohup 后台，脚本自身秒级返回，不卡住 bashrc\n15:#   - 外部命令带 timeout + </dev/null，不用 pkill、不 force-stop、不改现有 boot 脚本\n21:#   bash ~/start-gateways.sh            # 幂等拉起全部\n22:#   bash ~/start-gateways.sh --status   # 只读体检，不拉起\n23:#   bash ~/start-gateways.sh --list     # 列服务清单与冲突裁决\n38:http_ok() { curl -s -m 3 -o /dev/null \"http://127.0.0.1:$1$2\" </dev/null 2>/dev/null; }\n53:  if [ -d \"$lockd\" ] && ! pgrep -f \"omni_gw_keep\" >/dev/null 2>&1; then\n[TCP6_LISTEN]\n   0: 00000000000000000000000000000000:49E5 0\n   1: 00000000000000000000000000000000:4DEF 0\n   2: 00000000000000000000000000000000:15B3 0\n   3: 00000000000000000000000000000000:4DF4 0\n   4: 0000000000000000FFFF0000672BA8C0:AC9A 0\n   5: 00000000000000000000000000000000:4E1E 0\n   6: 00000000000000000000000000000000:49DF 0\n   7: 00000000000000000000000000000000:4E1F 0\n[PATCH]\nBACKUP /data/data/com.termux/files/home/start-gateways.sh.bak_V42_1798185128\nPATCHED\n[VERIFY]\nBASHN_RC=0\n1\n== 裁决 ==\n  CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\n  AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\n  MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\n  AUDIT   keywords.txt 已人审统一: 豆包豆包(主) / 小豆包(兜底); 小爱系近音词全部退役\n  FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\n[INSTANCE_CNT]\n1\n[END]\nYB_P42H_END\nYB_P42H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:52:09Z",
+    "elapsed_ms": 390,
+    "cmd_sha256": "a9c203d0b88c4039",
+    "cmd_len": 2057,
+    "cmd_head": "echo YB_P42H_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
