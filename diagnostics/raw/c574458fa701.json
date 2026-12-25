@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:57:16Z",
+  "schema_version": "2",
+  "cmd_id": "c574458fa701",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c574458fa701",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W6\nROUTES\n1079:        with open(os.path.join(share, \"config\", \"rpc_fqn_map.json\"), encoding=\"utf-8\") as f:\n1088:    return None, \"no_fqn_mapping: \" + m\nZ_MAP\nPEX True SIZE 41464\nKEYS ['generated_at', 'source', 'java_fqn', 'short_keys', 'fqn_total', 'ambiguous_keys', 'unresolved_short', 'stats'] MAP_N 426\nK_MAP {'confirminvite': [], 'cptdevicestep': [], 'editusertag': [], 'synchealthstatus': [], 'querycallappschema': ['alipay.antmember.callApp.queryCallAppSchema']}\nSAMPLE {'acceptgift': ['com.alipay.antfarm.acceptGift'], 'account': ['alipay.tiyubiz.user.asset.query.account']}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:57:10Z",
+    "elapsed_ms": 151,
+    "cmd_sha256": "61ef3413eec7325e",
+    "cmd_len": 767,
+    "cmd_head": "echo SES_W6; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
