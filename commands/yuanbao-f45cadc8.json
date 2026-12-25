@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_999D; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; timeout 12 ls -la $B/log/ 2>/dev/null | head -20; echo EXP; timeout 12 find $B/explore -type f -printf '%p %s\\n' 2>/dev/null | head -30; echo END",
+  "cmd": "echo SES_999D; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; timeout 12 ls -la $B/log/ 2>/dev/null | head -20; echo EXP; timeout 12 find $B/explore -type f -printf '%p %s\\n' 2>/dev/null | head -30; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:50:26Z",
+  "request_id": "f45cadc8-b698-4d23-ae65-64294e0f50e4"
+}
