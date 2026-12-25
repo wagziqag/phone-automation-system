@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:29:47Z",
+  "schema_version": "2",
+  "cmd_id": "b639062e1e36",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b639062e1e36",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F14\nPOLICY_UPDATED 25 events 6 hot BACKUP .bak_calib_1798176580\nZ_CHECK\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.18, 0.21, 0.76, 0.83] BAND [0.7, 0.92] NOW_RATE 0.817\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 69 OTHER_ERR 15 FEED_AGE 736\nTOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 1} C3_HIT 0 SHADOW_N 0\nNORMALIZATION_ERR 11 RISK_ERR 0\nVERDICT NORMAL NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:29:40Z",
+    "elapsed_ms": 492,
+    "cmd_sha256": "f77ad9416cc717fa",
+    "cmd_len": 4285,
+    "cmd_head": "echo SES_F14; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
