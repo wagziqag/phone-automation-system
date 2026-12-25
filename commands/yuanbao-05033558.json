@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P36E_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; timeout 30 $A \"/data/data/com.termux/files/usr/bin/termux-tts-speak -l zh -n CN -r 1.0 \\\"\\$(cat /sdcard/LX04/tt_v36.txt)\\\"; echo RC=\\$?\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P36E_END; echo YB_P36E_SEND_END",
+  "cmd": "echo YB_P36E_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; timeout 30 $A \"/data/data/com.termux/files/usr/bin/termux-tts-speak -l zh -n CN -r 1.0 \\\"\\$(cat /sdcard/LX04/tt_v36.txt)\\\"; echo RC=\\$?\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P36E_END; echo YB_P36E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:52:00Z",
+  "request_id": "05033558-d695-4367-afa9-f1e6b92af0c4"
+}
