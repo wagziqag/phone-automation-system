@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P38C_BEGIN; timeout 40 adb -s 192.168.43.103:5555 shell \"echo IyEvYmluL3NoCmVjaG8gIltTMV0iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19kZWZhdWx0X3N5bnRoIDI+JjEKZWNobyAiW1MyXSI7IHNldHRpbmdzIGdldCBzZWN1cmUgdHRzX2RlZmF1bHRfcmF0ZSAyPiYxCmVjaG8gIltTM10iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19kZWZhdWx0X3BpdGNoIDI+JjEKZWNobyAiW1M0XSI7IHNldHRpbmdzIGdldCBzZWN1cmUgdHRzX2VuYWJsZWRfcGx1Z2lucyAyPiYxCg== | base64 -d | sh | base64\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P38C_END; echo YB_P38C_SEND_END",
+  "cmd": "echo YB_P38C_BEGIN; timeout 40 adb -s 192.168.43.103:5555 shell \"echo IyEvYmluL3NoCmVjaG8gIltTMV0iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19kZWZhdWx0X3N5bnRoIDI+JjEKZWNobyAiW1MyXSI7IHNldHRpbmdzIGdldCBzZWN1cmUgdHRzX2RlZmF1bHRfcmF0ZSAyPiYxCmVjaG8gIltTM10iOyBzZXR0aW5ncyBnZXQgc2VjdXJlIHR0c19kZWZhdWx0X3BpdGNoIDI+JjEKZWNobyAiW1M0XSI7IHNldHRpbmdzIGdldCBzZWN1cmUgdHRzX2VuYWJsZWRfcGx1Z2lucyAyPiYxCg== | base64 -d | sh | base64\" 2>&1 | tr -cd '\\11\\12\\15\\40-\\176'; echo YB_P38C_END; echo YB_P38C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:30:11Z",
+  "request_id": "2e0018ed-0a12-4e5f-9c18-fce7029eeb1e"
+}
