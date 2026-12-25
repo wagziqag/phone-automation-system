@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G6; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\",encoding=\"utf8\",errors=\"ignore\")); print(\"WRITER_UID\",d.get(\"writer_uid\"),\"ITER\",d.get(\"iteration\"),\"ACC\",d.get(\"accepted\"),\"RUNNING\",d.get(\"running\"))' 2>&1 | head -c 300; echo Z_PKG; timeout 20 python3 -c 'import glob,os; B=\"/data/data/com.termux/files/home/Sesame-AG/backup\"; [print(\"APK\",os.path.basename(f),os.path.getsize(f)) for f in glob.glob(B+\"/*writerobs*.apk\")]' 2>&1 | head -c 300; echo Z_CMD; timeout 15 cmd package install -r /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_G6; timeout 20 python3 -c 'import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\",encoding=\"utf8\",errors=\"ignore\")); print(\"WRITER_UID\",d.get(\"writer_uid\"),\"ITER\",d.get(\"iteration\"),\"ACC\",d.get(\"accepted\"),\"RUNNING\",d.get(\"running\"))' 2>&1 | head -c 300; echo Z_PKG; timeout 20 python3 -c 'import glob,os; B=\"/data/data/com.termux/files/home/Sesame-AG/backup\"; [print(\"APK\",os.path.basename(f),os.path.getsize(f)) for f in glob.glob(B+\"/*writerobs*.apk\")]' 2>&1 | head -c 300; echo Z_CMD; timeout 15 cmd package install -r /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:58:14Z",
+  "request_id": "2a4a7f4f-9cdc-4a18-bbd1-11b82cef655a"
+}
