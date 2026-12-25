@@ -1,5 +1,5 @@
 {
- "step_index": 24,
+ "step_index": 26,
  "steps": [
   {
    "id": "S1",
@@ -225,6 +225,24 @@
    "artifacts": [
     "f268b7db0713"
    ]
+  },
+  {
+   "id": "DOM1",
+   "status": "done",
+   "input": "桌宠域拓扑盘点并落地pet_loop八段编排",
+   "output": "真机确认 18914 paraformer-zh-small src=capsule-seg / 19050 kws / 18901 gw / LX04 world+evo live13；落地 pet_loop.py + pet_domain_suite.py + Z204-Z209；281→282 单测",
+   "artifacts": [
+    "36137e4654e2/1cc8b96051d2"
+   ]
+  },
+  {
+   "id": "DOM2",
+   "status": "done",
+   "input": "真机八段联调与证据交付",
+   "output": "PET1 八段 8/8 + S7_sent=true；PET2 中文气泡『午，我刚在房间待了会儿』真上屏、PET_DOMAIN 8/8、MANIFEST 123/123、REDLINE ok",
+   "artifacts": [
+    "3ec35d6e61ee/106668527ab0"
+   ]
   }
  ],
  "mqtt": {
@@ -255,5 +273,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-24T04:37:27Z"
+ "updated_at": "2026-12-25T03:06:44Z"
 }
