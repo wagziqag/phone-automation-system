@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:01:04Z",
+  "schema_version": "2",
+  "cmd_id": "d5844b3b82e0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d5844b3b82e0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_X2\nFQN_SAMPLE ['alipay.antdodo.rpc.h5.collect', 'alipay.antdodo.rpc.h5.consumeprop', 'alipay.antdodo.rpc.h5.generatebookmedal', 'alipay.antdodo.rpc.h5.homepage', 'alipay.antdodo.rpc.h5.proplist', 'alipay.antdodo.rpc.h5.queryanimalstatus']\nSHORT_SAMPLE ['acceptgift', 'achievebesharep2p', 'actioncode', 'advertisement', 'animalconsumeprop', 'answerquestion']\nFILE124 124 IN_617 5 NOT_IN_617 119\nPROMO 8 ['AP-cand-antFarm-feedAnimal', 'AP-cand-antFarm-queryLoveCabin', 'AP-cand-antFarm-receiveFarmTaskAward', 'AP-cand-antStall-home', 'AP-err-9e5e0c52', 'AP-err-0b1ee71e', 'AP-err-39c66c97', 'AP-err-977179b3']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:00:53Z",
+    "elapsed_ms": 320,
+    "cmd_sha256": "d3ae06bb31de3d91",
+    "cmd_len": 1115,
+    "cmd_head": "echo SES_X2; timeout 45 python3 -c 'import json,os,urllib.re"
+  }
+}
