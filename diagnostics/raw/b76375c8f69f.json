@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:27:16Z",
+  "schema_version": "2",
+  "cmd_id": "b76375c8f69f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b76375c8f69f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H4\nPUT_OK\nAMB consumeprop C3_HOLD TOP alipay.antforest.forest.h5.consumeProp src 3 hist 0 seen 0 gap 1\nAMB exchangebenefit C3_HOLD TOP com.alipay.antcommonweal.exchange.h5.exchangeBenefit src 3 hist 0 seen 0 gap 1\nAMB exchangetree C3_HOLD TOP alipay.antmember.forest.h5.exchangeTree src 1 hist 0 seen 0 gap 0\nAMB finish NEEDS_HUMAN TOP com.alipay.adtask.biz.mobilegw.service.interaction.finish src 3 hist 0 seen 4 gap 0\nAMB go NEEDS_HUMAN TOP alipay.antsports.walk.map.go src 1 hist 0 seen 0 gap 0\nAMB home NEEDS_HUMAN TOP alipay.charity.mobile.donate.walk.home src 1 hist 0 seen 11 gap 0\nAMB homepage NEEDS_HUMAN TOP alipay.antdodo.rpc.h5.homePage src 1 hist 0 seen 2 gap 0\nAMB join NEEDS_HUMAN TOP alipay.antsports.walk.map.join src 1 hist 0 seen 0 gap 0\nAMB list NEEDS_HUMAN TOP com.alipay.antstall.project.list src 1 hist 0 seen 16 gap 0\nAMB query NEEDS_HUMAN TOP alipay.mrchservbase.task.more.query src 1 hist 0 seen 12 gap 0\nAMB queryareatrees SOURCE_UNIQUE TOP alipay.antforest.forest.h5.queryTreeItemsForExchange src 3 hist 0 seen 31 gap 2\nAMB querytasklist NEEDS_HUMAN TOP alipay.antforest.forest.h5.queryTaskList src 2 hist 0 seen 17 gap 0\nAMB receive NEEDS_HUMAN TOP alipay.mrchservbase.mrchpoint.ball.receive src 1 hist 0 seen 4 gap 0\nAMB submit NEEDS_HUMAN TOP com.alipay.reading.game.dadaDaily.submit src 1 hist 0 seen 1 gap 0\nAMB trigger NEEDS_HUMAN TOP alipay.content.reading.life.prize.trigger src 1 hist 0 seen 0 gap 0\nGRADES {\"C3_HOLD\": 3, \"NEEDS_HUMAN\": 11, \"SOURCE_UNIQUE\": 1}\nREPORT_SAVED 15\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_CHECK\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.033\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 77 OTHER_ERR 43 FEED_AGE 1657\nNORMALIZATION_ERR 9 RISK_ERR 49\nENV_OR_POLICY_ERR 24 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_LIB\n[v59] 面板数据层已装载\nFMAP 464 CT 137 EX 163 PA 674 VIEW 632\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1881 d_iter 47\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:27:10Z",
+    "elapsed_ms": 9270,
+    "cmd_sha256": "bcda06fad14848b2",
+    "cmd_len": 3222,
+    "cmd_head": "echo SES_H4; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
