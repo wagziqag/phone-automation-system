@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DUAL7_BEGIN; A=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/log; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log; timeout 20 python3 -c 'import os,sys; K=[\"EvolutionBridge\",\"AutoResearch\",\"RpcRailWire\",\"CooldownManager\",\"ResearchScheduler\",\"budget\"]; [ (print(\"SIDE\",r.replace(\"/storage/emulated/\",\"E/\")), [print(\"HIT\",k,sum(1 for l in open(os.path.join(r,f),encoding=\"utf8\",errors=\"ignore\") if k in l),os.path.basename(f)) for f in os.listdir(r) if os.path.isfile(os.path.join(r,f)) for k in K if any(k in l for l in open(os.path.join(r,f),encoding=\"utf8\",errors=\"ignore\"))]) for r in sys.argv[1:]]' \"$A\" \"$B\" 2>&1 | head -c 1500; echo END",
+  "cmd": "echo SES_DUAL7_BEGIN; A=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/log; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/log; timeout 20 python3 -c 'import os,sys; K=[\"EvolutionBridge\",\"AutoResearch\",\"RpcRailWire\",\"CooldownManager\",\"ResearchScheduler\",\"budget\"]; [ (print(\"SIDE\",r.replace(\"/storage/emulated/\",\"E/\")), [print(\"HIT\",k,sum(1 for l in open(os.path.join(r,f),encoding=\"utf8\",errors=\"ignore\") if k in l),os.path.basename(f)) for f in os.listdir(r) if os.path.isfile(os.path.join(r,f)) for k in K if any(k in l for l in open(os.path.join(r,f),encoding=\"utf8\",errors=\"ignore\"))]) for r in sys.argv[1:]]' \"$A\" \"$B\" 2>&1 | head -c 1500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:31:43Z",
+  "request_id": "104d4ce3-e09e-48b0-97aa-2213da2d40f7"
+}
