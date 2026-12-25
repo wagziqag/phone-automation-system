@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:05:32Z",
+  "schema_version": "2",
+  "cmd_id": "87659bf93a9f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "87659bf93a9f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V2\nSCENE\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/batch_a.py:4:D1='[{\"requestType\":\"NORMAL\",\"sceneCode\":\"DIARY\",\"source\":\"antfarm_icon\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/batch_a.py:5:D2='[{\"queryDayStr\":\"2026-11-20\",\"requestType\":\"NORMAL\",\"sceneCode\":\"DIARY\",\"source\":\"antfarm_icon\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/batch_a.py:6:D3='[{\"bizType\":\"ANTFARM_GAME_CENTER\",\"pageSize\":10,\"requestType\":\"NORMAL\",\"sceneCode\":\"ANTFARM\",\"source\":\"H5\",\"startIndex\":0}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/batch_a.py:7:D4='[{\"bizType\":\"ANTFARM\",\"commonDegradeFilterRequest\":{\"deviceLevel\":\"high\",\"platform\":\"Android\",\"unityDeviceLevel\":\"high\"},\"recentAppRecordList\":[],\"requestType\":\"NORMAL\",\"sceneCode\":\"ANTFARM\",\"source\":\"H5\",\"version\":\"'+V+'\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1236:        \"sceneCode\": body.get(\"sceneCode\", \"\"),\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:4827:        \"scene\": p.get(\"sceneCode\") or \"\",\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_ingest.py:11:D1 = '[{\"requestType\":\"NORMAL\",\"sceneCode\":\"DIARY\",\"source\":\"antfarm_icon\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_ingest.py:12:D2 = '[{\"queryDayStr\":\"2026-11-20\",\"requestType\":\"NORMAL\",\"sceneCode\":\"DIARY\",\"source\":\"antfarm_icon\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_ingest.py:13:D3 = '[{\"bizType\":\"ANTFARM_GAME_CENTER\",\"pageSize\":10,\"requestType\":\"NORMAL\",\"sceneCode\":\"ANTFARM\",\"source\":\"H5\",\"startIndex\":0}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_ingest.py:14:D4 = '[{\"bizType\":\"ANTFARM\",\"commonDegradeFilterRequest\":{\"deviceLevel\":\"high\",\"platform\":\"Android\",\"unityDeviceLevel\":\"high\"},\"recentAppRecordList\":[],\"requestType\":\"NORMAL\",\"sceneCode\":\"ANTFARM\",\"source\":\"H5\",\"version\":\"' + V + '\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_ingest2.py:9:D1 = '[{\"requestType\":\"NORMAL\",\"sceneCode\":\"DIARY\",\"source\":\"antfarm_icon\"}]'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/v13_ingest2.py:10:D2 = '[{\"queryDayStr\":\"2026-11-20\",\"requestType\":\"NORMAL\",\"sceneCode\":\"DIARY\",\"source\":\"antfarm_icon\"}]'\nZ_GATE\nGATE_N 452\nCS_QL 0 DONE_N 14\nH_LAST3 [{\"ts\": 1798167933517, \"method\": \"\", \"ok\": false, \"error\": \"not in whitelist\"}, {\"ts\": 1798170538658, \"method\": \"\", \"ok\": false, \"error\": \"not in whitelist\"}, {\"ts\": 1798171479544, \"method\": \"queryCallAppSchema\", \"ok\": true, \"error\": \"\", \"elapsed_ms\": 1401, \"code\": null}]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:05:29Z",
+    "elapsed_ms": 313,
+    "cmd_sha256": "7b7a30b0c3f922bf",
+    "cmd_len": 917,
+    "cmd_head": "echo SES_V2; D=/data/data/com.termux/files/home/Sesame-AG; e"
+  }
+}
