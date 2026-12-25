@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:16:02Z",
+  "schema_version": "2",
+  "cmd_id": "baad9b965654",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "baad9b965654",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P37A_BEGIN\n[P37_TEXT] utf8_len=15 percent_encoded=1\n[BEFORE]\n{\"api\": 0, \"hit\": 1, \"miss\": 2, \"synth_ms\": 34725, \"play_ms\": 3, \"interrupt\": 0}\n[SAY]\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import http.client as h,time;t=time.time();c=h.HTTPConnection(\"127.0.0.1\",18912,timeout=50);c.request(\"GET\",\"/say?text=%E6%AD%A4%E5%A4%84%E6%98%AF%E6%B8%A9%E6%9F%94%E8%B4%A9%E5%8D%96%E6%9C%BA%EF%BC%8C24%E5%B0%8F%E6%97%B6%E8%90%A5%E4%B8%9A&engine=api&play=1\");r=c.getresponse();print(\"HTTP\",r.status,r.read(400).decode(\"ascii\",\"replace\"),int((time.time()-t)*1000),\"ms\")\n                                                                                                                                                                                                                                                                         ~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 1478, in getresponse\n    response.begin()\n    ~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 343, in begin\n    version, status, reason = self._read_status()\n                              ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 304, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\n[AFTER]\n{\"api\": 0, \"hit\": 1, \"miss\": 3, \"synth_ms\": 2634, \"play_ms\": 3, \"interrupt\": 0}\n[SAYDLOG]\n12-25 14:12:31 say 2 clauses=1 first=17668ms total=17668ms\n12-25 14:15:17 api hang >15s, kill -> fallback\n12-25 14:15:17 api fail RuntimeError('api-hang') -> fallback\n12-25 14:15:19 play fail URLError(ConnectionRefusedError(111, 'Connection refused'))\n12-25 14:15:35 api hang >15s, kill -> fallback\n12-25 14:15:35 api fail RuntimeError('api-hang') -> fallback\n[HB]\n{\"ts\":1798179280,\"rms\":4,\"peak\":20,\"quiet\":57,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,4,4,5,6,6\",\"state\":\"gated\",\"paused\":false}YB_P37A_END\nYB_P37A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:15:53Z",
+    "elapsed_ms": 52898,
+    "cmd_sha256": "401e4c595e56a6b5",
+    "cmd_len": 1601,
+    "cmd_head": "echo YB_P37A_BEGIN; timeout 130 adb -s 192.168.43.103:5555 s"
+  }
+}
