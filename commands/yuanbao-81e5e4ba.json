@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R8; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember; echo CERT; timeout 12 sed -n '24,42p' $P/AntMemberRpcCall.java; echo SWITCH; timeout 12 sed -n '100,114p' $P/AntMember.kt; echo CLAIM; timeout 12 sed -n '1030,1060p' $P/AntMember.kt; echo RPCPOINT; timeout 16 grep -rn 'class RpcPointClaim\\|RpcPointClaim' /data/data/com.termux/files/home/Sesame-AG/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -12; echo END",
+  "cmd": "echo SES_R8; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember; echo CERT; timeout 12 sed -n '24,42p' $P/AntMemberRpcCall.java; echo SWITCH; timeout 12 sed -n '100,114p' $P/AntMember.kt; echo CLAIM; timeout 12 sed -n '1030,1060p' $P/AntMember.kt; echo RPCPOINT; timeout 16 grep -rn 'class RpcPointClaim\\|RpcPointClaim' /data/data/com.termux/files/home/Sesame-AG/app/src/main --include=*.kt --include=*.java 2>/dev/null | head -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:28:51Z",
+  "request_id": "81e5e4ba-7913-42cf-8a6a-2b0f9cc4271a"
+}
