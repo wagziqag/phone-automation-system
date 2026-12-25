@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_133x_v35",
-  "updated_at": "2026-12-25 13:3x CST (v35 two-end ZeroTermux rollout fold)",
+  "checkpoint_id": "ckpt_20261225_140x_v36",
+  "updated_at": "2026-12-25 14:0x CST (v36 zh-TTS effect-test fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v35 ZeroTermux rollout landed. NEXT: verify P35N/O with NEW marks (breaker-aware _ports), diagnose 18911/18916 (capsule HTTP-server ownership via dumpsys; do NOT force-stop capsule), then 800ms ROUTE budget (distinct from synth timeout=8), sayd double-instance arbitration, playback mute, MI9 software AGC. ALL further changes with backup+rollback",
+    "next_action": "v36 effect-test landed. NEXT: refresh P36F/I/J landing with NEW marks (no replay); if -l zh confirmed, run 18912 /say with fresh marks to get sayd.log first/total and /stat synth_ms quantiles; human-ear check for audible garble; if still bad -> 讯飞 UI 合成系统接口/全局生效/离线发音人 + logcat setLanguage evidence. Then resume v35 remaining: 18911/18916 root, breaker-aware fix verify, 800ms ROUTE budget, sayd double-instance arbitration",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -134,7 +134,11 @@
     "landings_v35": "lx_face_guard.py + lx_recover hook + start-gateways ttsd2-edge + wake_daemon main=18915",
     "selfheal_proof_v35": "TERM wake_daemon 18520 -> lxwatch2 pulled 5320 boot+0s asr=True say=True agent=True",
     "faces_v35": "18911 DOWN / 18912 UP / 18916 DOWN / 18917 UP(local); 18911/18916 root TBD",
-    "capture_v35": "hb.ts 1798175405 seg_age=547s -> 1798176199 seg_age=0s (recovered)"
+    "capture_v35": "hb.ts 1798175405 seg_age=547s -> 1798176199 seg_age=0s (recovered)",
+    "tts_sayd_args_v36": "-e com.iflytek.vflynote -l zho -n CN -r 1.0 -p 1.0 (v36 fix to -l zh SENT, landing unconfirmed)",
+    "tts_engines_v36": "only com.iflytek.vflynote default=true; no Pico; persist.sys.locale=zh-CN",
+    "tts_rate_note_v36": "rate=131 is 讯飞 system-setting pct, NEVER passed to -r; -r 1.0 already explicit; share pitfall DISPROVEN",
+    "tts_effect_v36": "4 speak probes RC=0 4-7s; hb.json unchanged -> system TTS does not set paused; mute gate must be explicit"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -255,10 +259,24 @@
       "start-gateways.sh.bak_V35_20261225",
       "wake_daemon.py.bak_V35_20261225",
       "lx_face_guard.py(new)"
+    ],
+    "design_index_v36_files": [
+      "讯飞中文朗读修复_真机测试效果_v36.md"
+    ],
+    "pending_probe_marks_v36": [
+      "YB_P36C_END",
+      "YB_P36D_END",
+      "YB_P36F_END",
+      "YB_P36I_END",
+      "YB_P36J_END"
+    ],
+    "pending_probe_note_v36": "C/D/F/I/J run success no marked receipt (catcher-target blind spot); G receipt empty body; executed, output/landing pending verification; NOT replayed",
+    "backups_v36": [
+      "sayd.py.bak_V36_20261225"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 38,
+  "ledger_offset": 39,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -283,6 +301,7 @@
     "reconcile_v32": "user TTS/channel measurements reconciled + 5 overturns + derived ranked fix list; 1 business probe executed output-pending; no device change",
     "reconcile_v33": "3 user corrections accepted; 7-layer reconciliation + P1 5-item 3-piece plan + zero-new-port table landed; 1 probe executed output-pending; NO device change",
     "capsule_4in1_v34": "4 batches sent, 2 receipts ok (a49ddbd51557, 3952c1c3f54f); architecture holds with bind-face limit; 2 HTTP faces down; zero device change",
-    "rollout_v35": "15 batches sent / 11 receipts ok / 4 output-pending; 4 landings, backups present, zero new ports, no plugin/APK/boot change"
+    "rollout_v35": "15 batches sent / 11 receipts ok / 4 output-pending; 4 landings, backups present, zero new ports, no plugin/APK/boot change",
+    "zh_tts_v36": "10 batches / 5 receipts ok (1 empty); 3 alignments checked, -r pitfall excluded, -l zh fix sent landing-unconfirmed; audible layer needs human ear"
   }
 }
