@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:24:57Z",
+  "schema_version": "2",
+  "cmd_id": "de83103775f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "de83103775f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35H_BEGIN\n184:ASK_TIMEOUT = float(os.environ.get(\"ASK_TIMEOUT\", \"12\"))\n277:def fetch(url, timeout=25):\n287:                    c = _HC(key[0], key[1], timeout=timeout)\n289:                c.timeout = timeout\n291:                    c.sock.settimeout(timeout)\n308:def http(url, timeout=25):\n309:    code, body = fetch(url, min(timeout, 6))\n316:def probe(host, port, timeout=0.8):\n322:        sk.settimeout(timeout)\n356:        urllib.request.urlopen(DING_URL, timeout=2).read()\n367:        c = _hc.HTTPConnection(\"127.0.0.1\", 18917, timeout=1.5)\n392:TTS_ONE = threading.Lock()\n393:TTS_BREAKER = {\"fail\": 0, \"until\": 0.0}  # TTS_BREAKERedge-tts  2  300s\n396:def _tts_fetch(text):\n397:    \"\"\"LOCAL_FIRST MI9  TTS(18918, 2s) edge-tts(18915)\"\"\"\n410:    _guard = TTS_ONE\n413:        _ports = [18918] if time.time() < TTS_BREAKER[\"until\"] else [18918, 18915]\n414:        for _port in _ports:\n417:                    c = _hc.HTTPConnection(\"192.168.43.166\", _port, timeout=8)\n427:                    log(\"tts-retry\", \"p%d %d %r\" % (_port, _try, e))\n428:                    if _port == 18915:\n429:                        TTS_BREAKER[\"fail\"] += 1\n430:                        if TTS_BREAKER[\"fail\"] >= 2:\n431:                            TTS_BREAKER[\"until\"] = time.time() + 300\n432:                            TTS_BREAKER[\"fail\"] = 0\n433:                            log(\"tts-breaker\", \"edge-tts off for 300s, local only\")\n437:                if _port == 18915:\n438:                    TTS_BREAKER[\"fail\"] = 0\n468:                    _tts_fetch(t)\n511:        return list(ex.map(_tts_fetch, parts))\n524:            _p = _tts_fetch(text)\n532:            _p0 = _tts_fetch(_parts[0])\n536:            _fut = _ex.submit(_tts_fetch, _parts[1]) if len(_parts) > 1 else None\n547:                    _fut = _ex.submit(_tts_fetch, _parts[_i + 1])\n556:        # LOCAL_FALLBACK TTS 4s\n559:                                 \"-r\", \"1.1\", text], capture_output=True, timeout=30)\n628:        log(\"asr-stream\", \"timeout %.1fs\" % (time.time() - t0))\n660:    return http(AGENT + \"?q=\" + urllib.parse.quote(q) + \"&fmt=text\", ASK_TIMEOUT)\n760:        out = subprocess.run([\"tinymix\"], capture_output=True, timeout=6).stdout.decode(\"utf-8\", \"replace\")\n839:        _record({\"t\": int(time.time()), \"mode\": \"retry\", \"reason\": reason})\n882:            _c = _hc.HTTPConnection(\"127.0.0.1\", 18917, timeout=2.5)\nRETRYTAIL\n10993\n2026-12-25 13:24:39 [tts-retry +980s] p18918 0 ConnectionRefusedError(111, 'Connection refused')\n2026-12-25 13:24:39 [tts-retry +981s] p18918 1 ConnectionRefusedError(111, 'Connection refused')\nYB_P35H_END\nYB_P35H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:24:49Z",
+    "elapsed_ms": 603,
+    "cmd_sha256": "ec972ec20c214550",
+    "cmd_len": 439,
+    "cmd_head": "echo YB_P35H_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T="
+  }
+}
