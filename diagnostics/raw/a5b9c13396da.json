@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:02:50Z",
+  "schema_version": "2",
+  "cmd_id": "a5b9c13396da",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a5b9c13396da",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G33\nZ_APPLY_EVID\nBEFORE ['alipay.antforest.forest.h5.queryHomePage', 'alipay.antocean.ocean.h5.queryHomePage', 'alipay.ecolife.rpc.h5.queryHomePage']\nAPPLIED ['alipay.antforest.forest.h5.queryHomePage']\nZ_RESOLVE\n[v59] 面板数据层已装载\nQHP ('alipay.antforest.forest.h5.queryHomePage', '')\nZ_NEAR\nLAST20_OK 2\nERRS {\"None\": 10, \"offline\": 8}\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_CHECK\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.117\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 41 OTHER_ERR 28 FEED_AGE 238\nTOP_ERR {\"not in whitelist\": 20, \"<urlopen error [Errno 111] Con\": 19, \"offline\": 13} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 20 RISK_ERR 33\nENV_OR_POLICY_ERR 14 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_IDEM\nADD_FMAP 0 ADD_CT 0 ADD_EXTRA 0 ADD_PA 0\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1881 d_iter 47\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nZ_INSTALL\n\nException occurred while executing 'install':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserMa\nZ_SHIZUKU\nNO_FILE\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:02:48Z",
+    "elapsed_ms": 9312,
+    "cmd_sha256": "092e0a9e294ee0de",
+    "cmd_len": 2088,
+    "cmd_head": "echo SES_G33; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
