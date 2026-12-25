@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G37; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c 'import os,shutil; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/rpc_risk_check.py\"; s=open(p).read(); a=\"fixms=1798181019000\"; assert s.count(a)==1; s=s.replace(a,\"fixms=1798181206000 # G27 START1 /api/ping ts: new explore_server pid 5919 live\",1); t=p+\".tmp\"; open(t,\"w\").write(s); os.replace(t,p); print(\"WINDOW_FIXED\")'; echo Z_CHECK; timeout 35 python3 $B/rpc_risk_check.py 2>&1 | tail -9 | head -c 900; echo Z_PROC; timeout 15 python3 -c 'import glob,os,time; [print(\"PID\",p.split(\"/\")[2],os.stat(p).st_ctime|0,open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:80]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"python3 -u explore_server.py\" in open(p,\"rb\").read() and b\"timeout\" not in open(p,\"rb\").read()]' 2>&1 | head -c 300; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 250; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_G37; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c 'import os,shutil; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/rpc_risk_check.py\"; s=open(p).read(); a=\"fixms=1798181019000\"; assert s.count(a)==1; s=s.replace(a,\"fixms=1798181206000 # G27 START1 /api/ping ts: new explore_server pid 5919 live\",1); t=p+\".tmp\"; open(t,\"w\").write(s); os.replace(t,p); print(\"WINDOW_FIXED\")'; echo Z_CHECK; timeout 35 python3 $B/rpc_risk_check.py 2>&1 | tail -9 | head -c 900; echo Z_PROC; timeout 15 python3 -c 'import glob,os,time; [print(\"PID\",p.split(\"/\")[2],os.stat(p).st_ctime|0,open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:80]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"python3 -u explore_server.py\" in open(p,\"rb\").read() and b\"timeout\" not in open(p,\"rb\").read()]' 2>&1 | head -c 300; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 250; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:07:12Z",
+  "request_id": "377c79ac-7ecb-4132-81e2-d9be033e472a"
+}
