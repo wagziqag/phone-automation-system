@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f82aa0d79556",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_F16\nREPLAY_N 203 COUNTS {\"C2_OTHER\": 203}\nC3_LIST []\nHOT_LIST []\nSHADOW_FILE /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/rpc_risk_shadow.jsonl 37342\nZ_FINAL\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.18, 0.21, 0.76, 0.83] BAND [0.7, 0.92] NOW_RATE 0.817\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 71 OTHER_ERR 15 FEED_AGE 30\nTOP_ERR {\"not in whitelist\": 10, \"ambiguous_method: alipay.kbmem\": 1} C3_HIT 0 SHADOW_N 203\nNORMALIZATION_ERR 11 RISK_ERR 0\nVERDICT NORMAL NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+  "output_b64": "U0VTX0YxNgpSRVBMQVlfTiAyMDMgQ09VTlRTIHsiQzJfT1RIRVIiOiAyMDN9CkMzX0xJU1QgW10KSE9UX0xJU1QgW10KU0hBRE9XX0ZJTEUgL3N0b3JhZ2UvZW11bGF0ZWQvMC9BbmRyb2lkL21lZGlhL2NvbS5lZy5hbmRyb2lkLkFsaXBheUdwaG9uZS9zZXNhbWUtVEsvZXhwbG9yZS9zdGF0ZS9ycGNfcmlza19zaGFkb3cuanNvbmwgMzczNDIKWl9GSU5BTApQT0xJQ1kgcnBjLW5hdGl2ZSBGQUlMX0NMT1NFRCBUcnVlCkJBU0VMSU5FIDI1IFZFUklGWSAvIDAgQkFOIEhPVCB7InVzZUZhcm1Gb29kIjogMTQsICJjb29rIjogMywgImZhbWlseUVhdFRvZ2V0aGVyIjogMywgImNvbXBsZXRlVGFzayI6IDIsICJ2MSI6IDEsICJyZWNlaXZlIjogMX0KQUNUSVZFX1JBVEUgWzAuMTgsIDAuMjEsIDAuNzYsIDAuODNdIEJBTkQgWzAuNywgMC45Ml0gTk9XX1JBVEUgMC44MTcKQ09PTERPV05fRU5UUklFUyAwIEhFQUxUSF9PSyBUcnVlIFdJTiA3MSBPVEhFUl9FUlIgMTUgRkVFRF9BR0UgMzAKVE9QX0VSUiB7Im5vdCBpbiB3aGl0ZWxpc3QiOiAxMCwgImFtYmlndW91c19tZXRob2Q6IGFsaXBheS5rYm1lbSI6IDF9IEMzX0hJVCAwIFNIQURPV19OIDIwMwpOT1JNQUxJWkFUSU9OX0VSUiAxMSBSSVNLX0VSUiAwClZFUkRJQ1QgTk9STUFMIE5PVEUgVU5LTk9XTiBvbiBzdGFsZSBidWNrZXQ7IG5vcm1hbGl6YXRpb24gZXJyb3JzIGFyZSBOT1QgcmlzayBldmVudHMKRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-25T05:35:34Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
