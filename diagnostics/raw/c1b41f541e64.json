@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:31:36Z",
+  "schema_version": "2",
+  "cmd_id": "c1b41f541e64",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c1b41f541e64",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB2_BEGIN]\n[VB2_BEGIN]\n{\"port18914\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \"}, \"port18915\": {\"c\": -1, \"b\": \"URLError\"}, \"port18918\": {\"c\": -1, \"b\": \"URLError\"}, \"port19050\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 1836, \\\"hits\\\": 0, \\\"last_rms\\\": 128.\"}, \"port18901\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"]\"}, \"port18200\": {\"c\": 200, \"b\": \"{\\\"status\\\":\\\"ok\\\"}\"}, \"port1883\": {\"c\": -1, \"b\": \"RemoteDisconnected\"}, \"home_assets\": {\"asrd.py\": false, \"ttsd2.py\": true, \"daemon.out\": false, \"mic_bridge_run.log\": true, \"wake_daemon.py\": true, \"sayd.py\": false, \"wake.req\": false, \"kws-model/keywords.txt\": true}, \"glob_wake*\": [\"wake1.py\", \"wake_watch.py\", \"wake2.py\", \"wake16k.wav\", \"wake_daemon.py\"], \"glob_sayd*\": [\"sayd_dbg.log\"], \"glob_ttsd*\": [\"ttsd.log\", \"ttsd.out\", \"ttsd2.out\", \"ttsd2.py\", \"ttsd4.out\", \"ttsd3.out\", \"ttsd3.py\", \"ttsd4.py\"], \"glob_asrd*\": [\"asrd.log\", \"asrd_boot.out\"], \"glob_pcm/se\": [], \"zt19998_q\": {\"c\": -1, \"b\": \"URLError\"}, \"zt19998_h\": {\"c\": -1, \"b\": \"URLError\"}, \"zt19998_s\": {\"c\": -1, \"b\": \"URLError\"}, \"lx/ear\": {\"c\": 200, \"b\": \"{\\\"rms\\\":0,\\\"ts\\\":0,\\\"age\\\":1798173087352}\"}, \"lx/dev\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"seq\\\":93,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798173086777}\"}, \"lx/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"vol\\\":11,\\\"max\\\":20,\\\"hud\\\":\\\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.stat\"}, \"asrd/health\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\", \\\"pcm\\\": \\\"/sdcard/An\"}, \"asrd/status\": {\"c\": -1, \"b\": \"HTTPError\"}}\n[VB2_END]\nEND\n[VB2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:31:27Z",
+    "elapsed_ms": 547,
+    "cmd_sha256": "db3bf21293e48afb",
+    "cmd_len": 1887,
+    "cmd_head": "echo [VB2_BEGIN]; echo [VB2_BEGIN]; timeout 70 python3 -c '\n"
+  }
+}
