@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:39:32Z",
+  "schema_version": "2",
+  "cmd_id": "b451b33f791d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b451b33f791d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H9\n22:print(\"NORMALIZATION_ERR\",norm,\"RISK_ERR\",sum(1 for x in W if not x.get(\"ok\"))-norm-env,\"ENV_DEGRADED\",env,\"RATE_POLLUTED\",env>0)\nZ_RUN\nNORMALIZATION_ERR 4 RISK_ERR 27 ENV_DEGRADED 27 RATE_POLLUTED True\nENV_OR_POLICY_ERR 27 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 1\nPOST_FIX_N 53 OK 2 RATE 0.038 NORM_ERR 0 ERRS {\"?\": 26, \"offline\": 24, \"risk_policy_c3_deny\": 1}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:39:28Z",
+    "elapsed_ms": 253,
+    "cmd_sha256": "c9dbc5c5de7fc441",
+    "cmd_len": 279,
+    "cmd_head": "echo SES_H9; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
