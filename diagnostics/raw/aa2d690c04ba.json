@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:13:06Z",
+  "schema_version": "2",
+  "cmd_id": "aa2d690c04ba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aa2d690c04ba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G9\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nSIZES {\"fmap\": 426, \"sm\": 513, \"ap\": 63, \"ct\": 6, \"ex\": 150, \"pa\": 444, \"view621\": 621, \"tree_ro\": 155}\nSM_NOT_FMAP 205 [\"animalconsumeprop\", \"answerquestion\", \"ballreceive\", \"batchhireanimal\", \"batchhireanimalrecommend\", \"batchsteal\", \"beanexchange\", \"beanexchangedetail\", \"beanquerysigninprocess\", \"beansignintrigger\", \"camptrigger\", \"chouchouledofarmtask\", \"chouchoulelistfarmtask\", \"chouchoulereceivefarmtaskaward\", \"closewhackmole\", \"collectallcreditfeedback\", \"collectbatchenergy\", \"collectinsuredgold\", \"collectmanure\", \"collecttaskprize\"]\nSM_NOT_VIEW 5 [\"patrolgo\", \"patrolkeepgoing\", \"queryanimalandpiece\", \"queryfriendhomepage\", \"queryuserpatrol\"]\nTREE_NOT_FMAP 1 [\"list\"]\nVIEW_NOT_FMAP 216 [\"animalconsumeprop\", \"answerquestion\", \"ant_forest\", \"antfarm\", \"ballreceive\", \"batchhireanimal\", \"batchhireanimalrecommend\", \"batchsteal\", \"beanexchange\", \"beanexchangedetail\", \"beanquerysigninprocess\", \"beansignintrigger\", \"camptrigger\", \"chouchouledofarmtask\", \"chouchoulelistfarmtask\", \"chouchoulereceivefarmtaskaward\", \"closewhackmole\", \"collectallcreditfeedback\", \"collectbatchenergy\", \"collectinsuredgold\"]\nSM_NOT_PA 147 [\"advertisement\", \"animalconsumeprop\", \"antiepsign\", \"batchselfcollect\", \"batchsteal\", \"buymember\", \"camptrigger\", \"closewhackmole\", \"collectanimalrobenergy\", \"collectbatchenergy\", \"collectbubble\", \"collectfriendgiftbox\", \"collectprop\", \"collectrebornenergy\", \"collectrobexpandenergy\", \"combineanimalpiece\"]\nSM_NOT_CT 507 [\"acceptgift\", \"achievebesharep2p\", \"actioncode\", \"advertisement\", \"animalconsumeprop\", \"answerquestion\", \"antiepsign\", \"applygoldanimalcert\", \"applytask\", \"assignfamilymember\", \"ballqueryv1\", \"ballreceive\", \"batchhireanimal\", \"batchhireanimalrecommend\", \"batchreceivepointball\", \"batchselfcollect\"]\nTREE_FQN_SAMPLE {\"signincointask\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"data\": \"alipay.iblib.channel.data\", \"orchardindex\": \"com.alipay.antfarm.orchardIndex\"}\nRPCCALL_FILES 17 TOTAL_CALLSITES 532 TOP {\"AntFarmRpcCall.java\": 113, \"AntMemberRpcCall.java\": 77, \"AntSportsRpcCall.kt\": 75, \"AntForestRpcCall.java\": 73, \"AntStallRpcCall.kt\": 41, \"AntOceanRpcCall.java\": 36, \"Credit2101RpcCall.kt\": 26, \"AntOrchardRpcCall.kt\": 20}\nSM_AGE 231 FMAP_AGE 5733 PA_AGE 328\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:13:02Z",
+    "elapsed_ms": 498,
+    "cmd_sha256": "8611cb12cedb679e",
+    "cmd_len": 4789,
+    "cmd_head": "echo SES_G9; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
