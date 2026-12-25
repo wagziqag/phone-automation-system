@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_C3; timeout 25 python3 -c 'import json,os,time,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); c=json.load(open(S+\"/canary_schedule.json\")); print(\"G_KEYS\",list(g.keys())[:14]); it=g.get(\"items\") or []; print(\"ITEMS\",len(it)); print(\"PHASE\",collections.Counter(str(x.get(\"phase\")) for x in it).most_common(8) if it else \"NO_ITEMS\"); print(\"FINAL\",collections.Counter(str(x.get(\"final\")) for x in it).most_common(8) if it else \"NO\"); print(\"CS_LAST\",[str(x.get(\"level\"))[:26] for x in (c.get(\"last_results\") or [])][-5:]); print(\"CS_TICK\",c.get(\"last_tick\")); h=json.load(open(S+\"/dryrun_history.json\")) if os.path.exists(S+\"/dryrun_history.json\") else []; print(\"DRY_N\",len(h),\"TAIL\",[str(x.get(\"status\") or x.get(\"error\"))[:18] for x in h[-5:]])' 2>&1 | head -c 1000; echo Z_PS; timeout 8 ps -A -o pid,args 2>/dev/null | grep -E '[g]ate_tick|[e]xplore_server|[_]p112' | head -c 260; echo END",
+  "cmd": "echo SES_C3; timeout 25 python3 -c 'import json,os,time,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); c=json.load(open(S+\"/canary_schedule.json\")); print(\"G_KEYS\",list(g.keys())[:14]); it=g.get(\"items\") or []; print(\"ITEMS\",len(it)); print(\"PHASE\",collections.Counter(str(x.get(\"phase\")) for x in it).most_common(8) if it else \"NO_ITEMS\"); print(\"FINAL\",collections.Counter(str(x.get(\"final\")) for x in it).most_common(8) if it else \"NO\"); print(\"CS_LAST\",[str(x.get(\"level\"))[:26] for x in (c.get(\"last_results\") or [])][-5:]); print(\"CS_TICK\",c.get(\"last_tick\")); h=json.load(open(S+\"/dryrun_history.json\")) if os.path.exists(S+\"/dryrun_history.json\") else []; print(\"DRY_N\",len(h),\"TAIL\",[str(x.get(\"status\") or x.get(\"error\"))[:18] for x in h[-5:]])' 2>&1 | head -c 1000; echo Z_PS; timeout 8 ps -A -o pid,args 2>/dev/null | grep -E '[g]ate_tick|[e]xplore_server|[_]p112' | head -c 260; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:23:56Z",
+  "request_id": "be1bc1c3-64be-4928-8a0d-1695188cb2fe"
+}
