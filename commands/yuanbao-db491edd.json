@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W2; J=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java; timeout 14 sed -n '70,145p' $J; echo Z_TRACE; timeout 25 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or []; K=[\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\",\"queryCallAppSchema\"]; print(\"K_IN_TREE\",[(k,sum(1 for x in n if k.lower() in str(x.get(\"featureId\")).lower())) for k in K]); print(\"TREE_AGE_S\",int(time.time()-os.path.getmtime(S+\"/exploration_tree.json\"))); [print(\"CHAN\",f,(\"age_s=\"+str(int(time.time()-os.path.getmtime(S+\"/\"+f)))) if os.path.exists(S+\"/\"+f) else \"MISSING\") for f in [\"requests.json\",\"responses.json\"]]' 2>&1 | head -c 2100; echo END",
+  "cmd": "echo SES_W2; J=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java; timeout 14 sed -n '70,145p' $J; echo Z_TRACE; timeout 25 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or []; K=[\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\",\"queryCallAppSchema\"]; print(\"K_IN_TREE\",[(k,sum(1 for x in n if k.lower() in str(x.get(\"featureId\")).lower())) for k in K]); print(\"TREE_AGE_S\",int(time.time()-os.path.getmtime(S+\"/exploration_tree.json\"))); [print(\"CHAN\",f,(\"age_s=\"+str(int(time.time()-os.path.getmtime(S+\"/\"+f)))) if os.path.exists(S+\"/\"+f) else \"MISSING\") for f in [\"requests.json\",\"responses.json\"]]' 2>&1 | head -c 2100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:53:32Z",
+  "request_id": "db491edd-94d1-4412-9a5a-c52a9b75369b"
+}
