@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:06:20Z",
+  "schema_version": "2",
+  "cmd_id": "ffb69ec71d67",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ffb69ec71d67",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_V3\n    try:\n        # P126: 优先直连端侧调试桥 8080/debugHandler 真实执行 RPC\n        try:\n            import urllib.request as _ureq\n            _bpay = json.dumps({'methodName': _fqn, 'requestData': (params or {})}, ensure_ascii=False).encode('utf-8')\n            _breq = _ureq.Request('http://127.0.0.1:8080/debugHandler', data=_bpay, headers={'Content-Type': 'application/json', 'authorization': 'Bearer ET3vB^#td87sQqKaY*eMUJXP'})\n            with _ureq.urlopen(_breq, timeout=25) as _bf:\n                _btxt = _bf.read().decode('utf-8', 'replace').strip()\n            if _btxt and 'empty' not in _btxt:\n                _append_dryrun_history(share, {'ts': int(time.time() * 1000), 'method': method, 'ok': True, 'src': 'bridge_8080'})\n                return {'ok': True, 'mode': 'bridge_8080', 'method': _fqn, 'raw': _btxt, 'response': {'ok': True, 'raw': _btxt}, 'note': '端侧调试桥8080真实执行'}\n        except Exception as _be:\n            try:\n                _append_dryrun_history(share, {'ts': int(time.time() * 1000), 'method': method, 'ok': False, 'src': 'bridge_8080', 'err': str(_be)[:80]})\n            except Exception:\n                pass\n        _rpc_data = json.dumps([params] if isinstance(params, dict) and params else [{}], ensure_ascii=False)\n    except Exception:\n        _rpc_data = \"[{}]\"\n    req = {\"id\": \"dryrun:\" + str(int(time.time() * 1000)), \"ts\": int(time.time() * 1000),\n           \"action\": \"rpc_call\", \"rpc_method\": _fqn, \"rpc_data\": _rpc_data}\n    resp_path = os.path.join(share, \"state\", \"responses.json\")\n    req_path = os.path.join(share, \"state\", \"requests.json\")\n    start_ts = time.time()\n    try:\n        os.makedirs(os.path.dirname(req_path), exist_ok=True)\n        with open(req_path, \"w\", encoding=\"utf-8\") as f:\n            json.dump(req, f, ensure_ascii=False)\nZ_1236\n        return {\"ok\": False, \"error\": \"method required\"}\n    path = os.path.join(share, \"state\", \"proposals.json\")\n    data = load_json(path, {\"proposals\": []})\n    props = data.get(\"proposals\", data if isinstance(data, list) else [])\n    p = {\n        \"id\": \"manual:\" + str(int(time.time() * 1000)),\n        \"method\": body.get(\"method\"),\n        \"source\": body.get(\"source\", \"manual\"),\n        \"sceneCode\": body.get(\"sceneCode\", \"\"),\n        \"riskLevel\": body.get(\"riskLevel\", \"MEDIUM\"),\n        \"status\": \"PENDING_HUMAN\",\n        \"description\": body.get(\"description\", \"\"),\n        \"targetField\": body.get(\"targetField\", \"\"),\n        \"suggestedValue\": body.get(\"suggestedValue\", \"\"),\n        \"seenCount\": 1,\n    }\n    # 与面板字段对齐（source_rpc / target_field / suggested_value / module / type）\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:06:11Z",
+    "elapsed_ms": 71,
+    "cmd_sha256": "bdc13329c296d0f7",
+    "cmd_len": 180,
+    "cmd_head": "echo SES_V3; E=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
