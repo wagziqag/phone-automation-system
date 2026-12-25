@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:49:31Z",
+  "schema_version": "2",
+  "cmd_id": "35972844bec6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "35972844bec6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_VD1\nF version_diff.json 27324 {\"old_version\": \"none\", \"new_version\": \"12.12.30.8000_212310\", \"diff\": [], \"entries\": [{\"module\": \"antMember\", \"method\": \"com.alipay.antmember.biz.rpc.invite.h5.CallAppSchemaQueryFacade#queryCallAppSchema\", \"name\": \"queryCallAppSchema\", \"added\": [\"queryCallAppSchema\"], \"changed\": [], \"source\": \"drift\", \"kind\": \"method_unregistered\", \"anchor_version\": \"12.12.30.8000\", \"runtime_version\": \"12.12.30.8000@212310#4735c5885\nF version_drift_alert.json 455 {\"generated_at\": \"2026-10-12T10:12:42+00:00\", \"anchor_version\": \"12.12.30.8000\", \"runtime_version\": \"12.12.30.8000\", \"drift\": true, \"resolved\": true, \"action\": \"needs_adaptation_review\", \"code_drift\": {\"anchor_code\": 212270, \"runtime_code\": 212310}, \"drift_kind\": \"version_code\", \"resolution\": \"anchor_updated\", \"resolved_at\": 1792307903882, \"resolved_by\": \"marvis_v32_auto\", \"resolution_proposal\": \"drift_v35_test2\"}\nF version_line.json 188 {\"version_name\": \"12.12.30.8000\", \"version_code\": 212310, \"fingerprint\": \"none\", \"captured_at\": 1792342966701, \"source\": \"explore_maintenance\", \"refreshed_at\": 1793496602357}\nF alipay_version.json 9046 {\"ts\": 1798166028596, \"pkg\": \"com.eg.android.AlipayGphone\", \"version\": {\"versionName\": \"\", \"versionCode\": \"\", \"raw_ok\": false}, \"feed_age_s\": 45, \"methods\": [\"ali.user.gw.accountprod.float.layer.query\", \"alipay.antaifish.h5.status\", \"alipay.antdodo.rpc.h5.homePage\", \"alipay.antdodo.rpc.h5.propList\", \"alipay.antdodo.rpc.h5.queryAnimalStatus\", \"alipay.antdodo.rpc.h5.queryBookList\", \"alipay.antdodo.rpc.h5.queryFriend\", \nHIST_N 42\nHIST_TAIL ['{\"ts\": 1798158852389, \"version\": {\"versionName\": \"\", \"versionCode\": \"\", \"raw_ok\": false}, \"n\": 155}', '{\"ts\": 1798164227121, \"version\": {\"versionName\": \"\", \"versionCode\": \"\", \"raw_ok\": false}, \"n\": 184}', '{\"ts\": 1798166028596, \"version\": {\"versionName\": \"\", \"versionCode\": \"\", \"raw_ok\": false}, \"n\": 184}']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:49:27Z",
+    "elapsed_ms": 172,
+    "cmd_sha256": "e1baf8c21bf902c8",
+    "cmd_len": 700,
+    "cmd_head": "echo SES_VD1; timeout 30 python3 -c 'import json,os; S=\"/sto"
+  }
+}
