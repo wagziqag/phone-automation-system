@@ -1,5 +1,5 @@
 {
- "step_index": 26,
+ "step_index": 28,
  "steps": [
   {
    "id": "S1",
@@ -243,6 +243,24 @@
    "artifacts": [
     "3ec35d6e61ee/106668527ab0"
    ]
+  },
+  {
+   "id": "VIS1",
+   "status": "done",
+   "input": "桌面感知/穿透/热更新三件套落地与真机首验",
+   "output": "真机探明 /dump=micolauncher 节点树、/dev=cam motion、/desk pointer-events:none 与 world.json?t= 轮询；落地 desk_sense/hit_through/lxp_hotupdate + visual_domain_suite + Z210-Z216；VIS1 暴露 Y111-Y113",
+   "artifacts": [
+    "085c20051afd/b10859771311/9a1fd6c7bee8"
+   ]
+  },
+  {
+   "id": "VIS2",
+   "status": "done",
+   "input": "Y111-Y113修复与9项全绿复验",
+   "output": "Y111 verdict 归入 plan、Y112 LICENSE 纳入 blobs、Y113 固定 cur+独立 HOME；真机 VISUAL_DOMAIN 9/9、V1 动态抓到音乐播放页、MANIFEST 127/127、REDLINE ok",
+   "artifacts": [
+    "b2ef67a81f77"
+   ]
   }
  ],
  "mqtt": {
@@ -273,5 +291,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T03:06:44Z"
+ "updated_at": "2026-12-25T03:24:07Z"
 }
