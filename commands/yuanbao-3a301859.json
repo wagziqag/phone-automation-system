@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G36; timeout 25 python3 -c 'import json,sys,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import explore_server as es; V=set(str(x).lower() for x in es.dryrun_whitelist(S)); VS=set(str(x).rsplit(\".\",1)[-1].lower() for x in V); H=json.load(open(S+\"/state/dryrun_history.json\")); F=1798181019*1000; W=[x for x in H if int(x.get(\"ts\") or 0)>=F]; bad=[x for x in W if not x.get(\"ok\") and \"not in whitelist\" in str(x.get(\"error\"))]; print(\"POST_FIX_BAD\",len(bad)); [print(\"B\",x.get(\"ts\"),str(x.get(\"method\"))[:100],\"SHORT\",str(x.get(\"method\")).rsplit(\".\",1)[-1].lower(),\"IN_VIEW\",str(x.get(\"method\")).rsplit(\".\",1)[-1].lower() in VS) for x in bad]; print(\"VIEW\",len(V),\"VS\",len(VS))' 2>&1 | tail -9 | head -c 1400; echo Z_CALLERS; timeout 20 grep -rn 'v61_quota\\|/api/dryrun/execute' /data/data/com.termux/files/home/Sesame-AG/serve-debug/v61_quota.py 2>/dev/null | head -12; echo END",
+  "cmd": "echo SES_G36; timeout 25 python3 -c 'import json,sys,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; sys.path.insert(0,\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"); import explore_server as es; V=set(str(x).lower() for x in es.dryrun_whitelist(S)); VS=set(str(x).rsplit(\".\",1)[-1].lower() for x in V); H=json.load(open(S+\"/state/dryrun_history.json\")); F=1798181019*1000; W=[x for x in H if int(x.get(\"ts\") or 0)>=F]; bad=[x for x in W if not x.get(\"ok\") and \"not in whitelist\" in str(x.get(\"error\"))]; print(\"POST_FIX_BAD\",len(bad)); [print(\"B\",x.get(\"ts\"),str(x.get(\"method\"))[:100],\"SHORT\",str(x.get(\"method\")).rsplit(\".\",1)[-1].lower(),\"IN_VIEW\",str(x.get(\"method\")).rsplit(\".\",1)[-1].lower() in VS) for x in bad]; print(\"VIEW\",len(V),\"VS\",len(VS))' 2>&1 | tail -9 | head -c 1400; echo Z_CALLERS; timeout 20 grep -rn 'v61_quota\\|/api/dryrun/execute' /data/data/com.termux/files/home/Sesame-AG/serve-debug/v61_quota.py 2>/dev/null | head -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T07:05:37Z",
+  "request_id": "3a301859-fdbf-4f53-a858-4f2a874115f4"
+}
