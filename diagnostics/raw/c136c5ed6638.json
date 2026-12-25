@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T11:36:33Z",
+  "schema_version": "2",
+  "cmd_id": "c136c5ed6638",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c136c5ed6638",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H20\ndef _alipay_running(ttl=5):\n    \"\"\"探测支付宝进程是否存在（5s 缓存），用于快速判定 Java 侧通道可达性\"\"\"\n    now = time.time()\n    if now - _ALIPAY_CACHE[\"ts\"] < ttl:\n        return _ALIPAY_CACHE[\"v\"]\n    found = False\n    try:\n        for p in os.listdir(\"/proc\"):\n            if not p.isdigit():\n                continue\n            try:\n                with open(\"/proc/%s/cmdline\" % p, \"rb\") as f:\n                    argv0 = f.read(512).split(b\"\\x00\", 1)[0]\n                if argv0 == b\"com.eg.android.AlipayGphone\" or \\\n                        argv0.startswith(b\"com.eg.android.AlipayGphone:\"):\n                    found = True\n                    break\n            except Exception:\n                continue\n    except Exception:\n        found = False\n    if not found:\n        found = _alipay_running_cached()\n    _ALIPAY_CACHE[\"ts\"] = now\n    _ALIPAY_CACHE[\"v\"] = found\n    return found\n\n\n_ALIPAY_ROOT_CACHE = {\"ts\": 0, \"v\": False}\n_ALIPAY_PROBE_FILE = \"state/alipay_probe.json\"\n\n\ndef _alipay_running_cached(ttl=180):\n    \"\"\"读低频探针（p68_alipay_probe.py 经 root pidof 写入）的结论。\n    /proc 直读受 SELinux 跨 uid 限制会假阴性，但 su 在服务进程内单次约 2s，\n    不能放进 ping 热路径，故由外部探针定期落盘、此处零成本读取。\"\"\"\n    try:\n        share = (globals().get(\"SHARE\") or os.environ.get(\"SESAME_SHARE\")\n                 or globals().get(\"DEFAULT_SHARE\") or \"\")\n        p = os.path.join(share, _ALIPAY_PROBE_FILE)\n        d = json.load(open(p, encoding=\"utf-8\"))\n        if int(time.time()) - int(d.get(\"ts\") or 0) <= ttl:\n            return bool(d.get(\"running\"))\n    except Exception:\n        pass\n    return False\n\n\n\ndef _alipay_running_root(timeout=2.5, ttl=30):\n    \"\"\"root 侧 pidof 兜底：Android 11 SELinux 禁止跨 uid 读 /proc/<pid>/cmdline，\n    无 root 时 _alipay_running \nZ_PINGCALL\n    st = load_json(os.path.join(share, \"state\", \"shizuku_status.json\"), {}) or {}\n    rp = root_probe(timeout=3)\n    out = {\"ok\": True, \"server\": {\"shizuku\": st, \"root\": rp,\n           \"effective\": (\"shizuku\" if (st.get(\"ready\") and st.get(\"authorized\", True)) else (\"root\" if rp.get(\"available\") else \"none\"))}}\n    # P65-6: 支付宝未运行时 Java 侧必然 4s 超时，直接短路返回，避免 overview 首屏卡顿\n    if _alipay_running():END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T11:36:27Z",
+    "elapsed_ms": 76,
+    "cmd_sha256": "c6e00746a3989ecd",
+    "cmd_len": 284,
+    "cmd_head": "echo SES_H20; timeout 12 sed -n '1799,1875p' /data/data/com."
+  }
+}
