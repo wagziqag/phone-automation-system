@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:02:07Z",
+  "schema_version": "2",
+  "cmd_id": "590ac3eedc96",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "590ac3eedc96",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_ENV2_BEGIN\nTREE 350 rpc_observe 155 seen_sum 2991\nEV_N 200\nEV feature:AntOcean:cleanOcean inconclusive 0.0 \\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\nEV feature:AntOcean:enable inconclusive 0.0 \\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\nEV feature:AntSports:openTreasureBox inconclusive 0.0 \\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\nEV feature:AntFarm:paradiseCoinExchangeBenefit inconclusive 0.0 \\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\nCS 117 4 1798161165155\nDRYRUN [(None, 'offline', 'alipay.antmember.forest.h5.q'), (None, 'empty_result', 'alipay.greenmatrix.rpc.h5.an'), (None, 'offline', 'alipay.antmember.forest.h5.c'), (None, 'offline', 'alipay.antmember.forest.h5.q'), (None, None, 'alipay.greenmatrix.rpc.h5.an')]\nZ_GATETICK\n 6840 python3 -u explore_server.py\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:02:00Z",
+    "elapsed_ms": 217,
+    "cmd_sha256": "5e6e30e462158d42",
+    "cmd_len": 1151,
+    "cmd_head": "echo SES_ENV2_BEGIN; timeout 30 python3 -c 'import json,os,t"
+  }
+}
