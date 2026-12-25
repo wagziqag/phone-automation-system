@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:54:58Z",
+  "schema_version": "2",
+  "cmd_id": "d8ab0f3e86b9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d8ab0f3e86b9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G3\nPATCH_OK /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py.bak_risklive_1798178094 GATE_REFS 2 NEW_LEVELS 6\nZ_VERIFY\nC3_RESULT {\"stage\": \"canary\", \"level\": \"SKIP_RISK_POLICY_C3\", \"pass\": false, \"note\": \"C3 hard deny by short name (no live RPC)\", \"short\": \"exchangebenefit\"} REAL_RPC_CALLS 0\nC1_RESULT {\"stage\": \"canary\", \"level\": \"NO_DRYRUN_CHANNEL\", \"pass\": false, \"note\": \"\\u672a\\u627e\\u5230\\u53ef\\u7528 dryrun \\u901a\\u9053\", \"detail\": [\"/api/dryrun/execute:should-not-reach\"]} REAL_RPC_CALLS 1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:54:55Z",
+    "elapsed_ms": 373,
+    "cmd_sha256": "23b061ce7ef586bb",
+    "cmd_len": 3283,
+    "cmd_head": "echo SES_G3; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
