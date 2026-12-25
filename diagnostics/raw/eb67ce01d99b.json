@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:16:08Z",
+  "schema_version": "2",
+  "cmd_id": "eb67ce01d99b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eb67ce01d99b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_F5\nF state/cooldown_state.json EX True AGE 2737 KEYS []\n  BODY {}\nF state/throttle_state.json EX True AGE 4750456 KEYS []\n  BODY {}\nF state/rpc_health.json EX True AGE 836 KEYS ['ok', 'version', 'checked_at', 'feed_age_s', 'window', 'ok_count', 'empty_response_count', 'timeout_count']\n  BODY {\"ok\": true, \"version\": \"v57\", \"checked_at\": 1798174926, \"feed_age_s\": 353, \"window\": 74, \"ok_count\": 57, \"empty_response_count\": 3, \"timeout_count\": 0, \"other_error_count\": 14, \"feed_tail\": [\"unknown\", \"alipay.antmember.biz.rpc.member.h5.queryPointCert\", \"alipay.antmember.biz.rpc.member.h5.queryPointCert\"], \"top_fail\": [{\"k\": \"?|not in whitelist\", \"n\": 3}, {\"k\": \"signin|ambiguous_method: alipay.kbmemberprod.action.s\nCONTRACTS 6\nEXTRA_N 152\nZ_QUOTA_SRC\n        out.append(fqn)\n    return sorted(set(out))\n\n\ndef main():\n    interval = 900\n    for a in sys.argv:\n        if a.startswith(\"--interval=\"):\n            interval = int(a.split(\"=\")[1])\n    st = rj(STATE, {}) or {}\n    st.setdefault(\"done\", {})\n    st.setdefault(\"fails\", {})\n    st.setdefault(\"rounds\", 0)\n    import explore_server as es\n    import evolve_chain as ec\n    backoff = 1\n    cur = interval\n    log(\"[start] interval=%d\" % interval)\n    for _ in range(100000):\n        if not _alipay_running():\n            # P65-4: 支付宝未运行 -> 通道不可达，跳过整轮，避免假失败污染方法级退避\n            log(\"[skip] alipay not running, wait %ds\" % min(cur, 300))\n            time.sleep(min(cur, 300))\n            continue\n        cand = candidates()\n        if not cand:\n            log(\"[idle] no candidates, sleep 600\")\n            time.sleep(600)\n            continue\n        # 优先级: 失败次数少 + 最久未试\n        cand.sort(key=lambda f: (st[\"fails\"].get(f, 0), st[\"done\"].get(f, 0)))\n        fqn = cand[0]\n        r = rpc_call(fqn)\n        raw = str(r.get(\"raw\") or \"\")\n        biz = \"\"\n        try:\n            if raw.strip().startswith(\"{\"):\n                j = json.loads(raw)\n                biz = str(j.get(\"error\") or j.get(\"errorNo\") or \"\")\n        except Exception:\n            pass\n        if not raw.strip() and biz != \"3000\":\n            # P65-4: 空回执=Java 侧通道不可达，非业务失败，不计 fails\n            backoff = min(backoff * 2, 8)\n            log(\"[channel] %s empty reply(java unreachable) backoff=%d not_counted\" % (fqn, backoff))\n            time.sleep(cur * backoff)\n            continue\n        if biz == \"3000\":\n            st[\"fails\"][fqn] = st[\"fails\"].get(fqn, 0) + 1\n            backoff = min(backoff * 2, 8)\n            log(\"[throttle] %s biz=%s fails=%d backoff=%d\" % (fqn, biz, st[\"fails\"][fqn], backoff))\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:16:02Z",
+    "elapsed_ms": 174,
+    "cmd_sha256": "6adc031081e81462",
+    "cmd_len": 1110,
+    "cmd_head": "echo SES_F5; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
