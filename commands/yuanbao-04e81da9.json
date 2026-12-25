@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H24R; timeout 10 su -c 'id' 2>&1 | head -c 110; echo; timeout 12 su -c 'ps -A -o PID,ARGS | grep -i alipaygphone | grep -v grep' 2>&1 | head -c 220; echo Z_INST; timeout 25 su -c 'cmd package install -r --user 0 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk' 2>&1 | head -c 260; echo; echo Z_AFTER; curl -s -m 5 -o /dev/null -w 'B8080 %{http_code}' http://127.0.0.1:8080/; echo; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo; echo END",
+  "cmd": "echo SES_H24R; timeout 10 su -c 'id' 2>&1 | head -c 110; echo; timeout 12 su -c 'ps -A -o PID,ARGS | grep -i alipaygphone | grep -v grep' 2>&1 | head -c 220; echo Z_INST; timeout 25 su -c 'cmd package install -r --user 0 /data/data/com.termux/files/home/Sesame-AG/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk' 2>&1 | head -c 260; echo; echo Z_AFTER; curl -s -m 5 -o /dev/null -w 'B8080 %{http_code}' http://127.0.0.1:8080/; echo; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T11:54:02Z",
+  "request_id": "04e81da9-e3e5-4b0b-bcf0-749f8cd144d9"
+}
