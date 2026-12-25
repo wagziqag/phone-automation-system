@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_W1S; timeout 25 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); print(\"TKEYS\",list(t.keys())[:10]); n=t.get(\"nodes\") or []; print(\"N\",len(n),\"NODE_KEYS\",list(n[0].keys())); print(\"NODE0\",json.dumps(n[0],ensure_ascii=True)[:300]); ro=[x for x in n if x.get(\"kind\")==\"rpc_observe\"]; print(\"RO\",len(ro),\"SEEN\",sum(int(x.get(\"seen\") or 0) for x in ro))' 2>&1 | head -c 800; echo Z_SYNC; timeout 14 sed -n '1,40p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/tree_sync.py; echo END",
+  "cmd": "echo SES_W1S; timeout 25 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); print(\"TKEYS\",list(t.keys())[:10]); n=t.get(\"nodes\") or []; print(\"N\",len(n),\"NODE_KEYS\",list(n[0].keys())); print(\"NODE0\",json.dumps(n[0],ensure_ascii=True)[:300]); ro=[x for x in n if x.get(\"kind\")==\"rpc_observe\"]; print(\"RO\",len(ro),\"SEEN\",sum(int(x.get(\"seen\") or 0) for x in ro))' 2>&1 | head -c 800; echo Z_SYNC; timeout 14 sed -n '1,40p' /data/data/com.termux/files/home/Sesame-AG/serve-debug/tree_sync.py; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:52:50Z",
+  "request_id": "cb4d6ef9-40e0-4845-9548-8363afb7ac2e"
+}
