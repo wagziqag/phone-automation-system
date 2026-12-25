@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:02:57Z",
+  "schema_version": "2",
+  "cmd_id": "bece20f734f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bece20f734f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_GT1_BEGIN\nG1_FILES\n-rw-------. 1 u0_a264 u0_a264  2817 Nov 28 10:34 /data/data/com.termux/files/home/Sesame-AG/serve-debug/_p112_run.py\n-rw-------. 1 u0_a264 u0_a264 82741 Nov 27 23:47 /data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py\n-rw-------. 1 u0_a264 u0_a264 24986 Dec 24 15:46 /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py\n-rwx------. 1 u0_a264 u0_a264   823 Nov 28 09:23 /data/data/com.termux/files/home/Sesame-AG/serve-de\nG2_TICKSH\n#!/data/data/com.termux/files/usr/bin/bash\\n# MARVIS: \\u95e8\\u7981\\u5468\\u671f\\u89e6\\u53d1\\uff08gate_lint / gate_shadow / gate_canary\\uff09\\uff0c\\u4ec5\\u8bfb telemetry \\u5e76\\u91cd\\u5199 gate_report.json\\nLOG=/sdcard/es_gate.log\\nINTERVAL=${GATE_INTERVAL:-1800}\\nSD=/data/data/com.termux/files/home/Sesame-AG/serve-debug\\nwhile true; do\\n  code=$(curl -s -o /dev/null -w '%{http_code}' -m 120 http://127.0.0.1:9527/api/canary/status 2>/dev/null)\\n  [ -z \"$code\" ] && code=000\\n  echo \"$(date '+%Y-%m-%d %H:%M:%S') gate tick code=$code\" >> \"$LOG\"\\n  # MARVIS_P109_RECALLBENCH \\u53ec\\u56de\\u81ea\\u8bc4\\uff1a\\u8d70\\u72ec\\u7acb\\u811a\\u672c\\uff0c\\u907f\\u514d\\u5185\\u8054\\u5f15\\u53f7\\u95ee\\u9898\\n  python3 \"$SD/_rb_run.py\" >> \"$LOG\" 2>&1\\n  # MARVIS_P111_SENTINEL \\u7248\\u672c\\u54e8\\u5175\\n  python3 \"$SD/_us_run.py\" >> \"$LOG\" 2>&1\\n  # MARVIS_P112 \\u611f\\u77e5\\u81ea\\u6108/\\u6f02\\u79fb/\\u8bc4\\u5206/\\u80f\nG3_FORCEFUNC\n5:  1. canary 通道顺序错误: 真实路由是 /api/dryrun/execute, 原把不存在的 /api/rpc/dryrun/execute 排第一\n198:def canary(item, confirmed=False):\n203:        return {\"stage\": \"canary\", \"level\": \"SKIP_NEED_CONFIRM\", \"pass\": False,\n206:        return {\"stage\": \"canary\", \"level\": \"SKIP_RISK\", \"pass\": False,\n209:        return {\"stage\": \"canary\", \"level\": \"SKIP_UNRESOLVED\", \"pass\": False,\n218:                return {\"stage\": \"canary\", \"level\": \"CANARY_PASS\", \"pass\": True,\n224:                return {\"stage\": \"canary\", \"level\": \"SKIP_HOST_OFFLINE\", \"pass\": False,\n229:                return {\"stage\": \"canary\", \"level\": \"SKIP_NOT_WHITELISTED\", \"pass\": False,\n237:    return {\"stage\": \"canary\", \"level\": lvl, \"pass\": False,\n248:    l3 = canary(item, confirmed=confirmed)\n271:            \"gate\": [\"lint\", \"shadow\", \"canary\"],\n404:SCHED = os.path.join(STATE, \"canary_schedule.json\")\n409:def canary_tick(force=False, budget=TICK_BUDGET, interval=TICK_INTERVAL_S):\n411:    节流: 距上次 tick 不足 interval 秒且非 force 则跳过\"\"\"\n415:    if not force and last and (now - last) < interval * 1000:\n419:    allow = [str(x).upper() for x in (R.get(\"canary_allow_risk\") or [\"LOW\", \"低\", \"\"])]\n444:        l3 = canary(it, confirmed=True)\n460:    return {\"ok\": True, \"tick\": now, \"ran\": len(results), \"canary_pass\": hit,\n472:            \"canary_endpoint\": DRYRUN_PATHS[0],\n474:            \"canary_sched\": {k: (_load(SCHED, {}) or {}).get(k)\nG4_LOG\n\"\\n[OK] gate3_canary 18597ms {\"ok\": true, \"tick\": 1798158853322, \"ran\": 3, \"canary_pass\": 0, \"results\": [{\"id\": \"AP-cand-ancientTree-protect\", \"fqn\": \"alipay.greenmatrix.rpc.h5.ancienttree.protect\", \"level\": \"\\n[OK] gate3_gray_guard 13ms {\"ok\": true, \"active\": false, \"basedir\": \"state/gray_baseline\"\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:02:51Z",
+    "elapsed_ms": 164,
+    "cmd_sha256": "7c2087705afc17c7",
+    "cmd_len": 688,
+    "cmd_head": "echo SES_GT1_BEGIN; B=/data/data/com.termux/files/home/Sesam"
+  }
+}
