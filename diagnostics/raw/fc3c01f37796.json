@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:19:24Z",
+  "schema_version": "2",
+  "cmd_id": "fc3c01f37796",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fc3c01f37796",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35E_BEGIN\nBACKUP\n-rwxr-xr-x 1 root root 1853 2026-12-25 13:19 /data/data/com.termux/files/home/lx_recover.sh.bak_V35_20261225\nPUSH\n-rw-rw-rw- 1 root root 1379 2026-12-25 13:19 /data/data/com.termux/files/home/lx_face_guard.py\nHOOK\n53:if [ -f \"/data/data/com.termux/files/home/lx_face_guard.py\" ]; then log \"face_guard once\"; /data/data/com.termux/files/usr/bin/python3 \"/data/data/com.termux/files/home/lx_face_guard.py\" --once >>  2>&1 </dev/null; fi\nONCE\nFG faces[play=DOWN,sayd=UP,health=DOWN,ctl=UP] hb.ts=1798175405 quiet=136 state=gated paused=False seq=623888 seg_age=547s\nFG revive down=[18911, 18916]\nFG after play=DOWN,sayd=UP,health=DOWN,ctl=UP\nFG_END\nWATCHTAIL\n2026-12-25 13:19:09 restart say\n2026-12-25 13:19:12 [face_guard] faces[play=DOWN,sayd=UP,health=DOWN,ctl=UP] hb.ts=1798175405 quiet=136 state=gated paused=False seq=623888 seg_age=547s\n2026-12-25 13:19:12 [face_guard] revive down=[18911, 18916]\n2026-12-25 13:19:18 [face_guard] after play=DOWN,sayd=UP,health=DOWN,ctl=UP\nYB_P35E_END\nYB_P35E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:19:19Z",
+    "elapsed_ms": 8256,
+    "cmd_sha256": "139af0ec950322df",
+    "cmd_len": 2844,
+    "cmd_head": "echo YB_P35E_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; T="
+  }
+}
