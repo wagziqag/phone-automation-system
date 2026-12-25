@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_X1; timeout 45 python3 -c 'import json,os,urllib.request; K=[\"queryCallAppSchema\",\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\"]; b=json.dumps({\"methodName\":\"zzz_not_in_whitelist_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); d=json.loads(urllib.request.urlopen(r,timeout=10).read().decode()); w=d.get(\"whitelist\") or []; print(\"WL617\",len(w),\"ERR\",str(d.get(\"error\"))[:50]); print(\"SAMPLE\",[str(x)[:40] for x in w[:4]]); print(\"HIT_SHORT\",[k for k in K if any(k.lower() in str(x).lower() for x in w)]); print(\"WL_IS_FQN\",sum(1 for x in w if \"#\" in str(x) or \".\" in str(x))); print(\"K_IN_WL_EXACT\",[k for k in K if k in [str(x) for x in w]])' 2>&1 | head -c 900; echo Z_SRC; timeout 12 grep -rln 'source_kt' /data/data/com.termux/files/home/Sesame-AG/serve-debug /data/data/com.termux/files/home/Sesame-AG/app/src/main 2>/dev/null | head -6; echo END",
+  "cmd": "echo SES_X1; timeout 45 python3 -c 'import json,os,urllib.request; K=[\"queryCallAppSchema\",\"confirmInvite\",\"cptDeviceStep\",\"editUserTag\",\"syncHealthStatus\"]; b=json.dumps({\"methodName\":\"zzz_not_in_whitelist_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); d=json.loads(urllib.request.urlopen(r,timeout=10).read().decode()); w=d.get(\"whitelist\") or []; print(\"WL617\",len(w),\"ERR\",str(d.get(\"error\"))[:50]); print(\"SAMPLE\",[str(x)[:40] for x in w[:4]]); print(\"HIT_SHORT\",[k for k in K if any(k.lower() in str(x).lower() for x in w)]); print(\"WL_IS_FQN\",sum(1 for x in w if \"#\" in str(x) or \".\" in str(x))); print(\"K_IN_WL_EXACT\",[k for k in K if k in [str(x) for x in w]])' 2>&1 | head -c 900; echo Z_SRC; timeout 12 grep -rln 'source_kt' /data/data/com.termux/files/home/Sesame-AG/serve-debug /data/data/com.termux/files/home/Sesame-AG/app/src/main 2>/dev/null | head -6; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:58:56Z",
+  "request_id": "1d556bdb-518b-41b2-87ea-e892b8facfba"
+}
