@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F12; B=/data/data/com.termux/files/home/Sesame-AG/backup; printf '%s\\n' '#!/usr/bin/env python3' 'import json,os,time,collections' 'S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"' 'K=[\"RISK_BAN\",\"RISK_VERIFY\",\"AUTH_DENIED\",\"REMOTE_CLOSED\",\"NETWORK\",\"RPC_UNSUPPORTED\",\"REMOTE_INVOKE\",\"EMPTY_RESPONSE\",\"UNKNOWN\",\"bypass\",\"global\"]' 'for f in [\"cooldown_events.log\",\"cooldown_audit.jsonl\",\"v56_audit.jsonl\",\"v61_quota.log\",\"shadowguard_audit.jsonl\"]:' '    p=os.path.join(S,f)' '    if not os.path.exists(p): print(\"MISS\",f); continue' '    t=open(p,encoding=\"utf8\",errors=\"ignore\").read(); L=t.splitlines()' '    c={k:t.count(k) for k in K if t.count(k)>0}' '    print(\"F\",f,\"BYTES\",os.path.getsize(p),\"LINES\",len(L),\"AGE\",int(time.time()-os.path.getmtime(p)),\"KC\",json.dumps(c,ensure_ascii=True)[:300])' '    print(\"  TAIL\",json.dumps(L[-2],ensure_ascii=True)[:260] if L else \"EMPTY\")' > $B/f12_audit.py; timeout 40 python3 $B/f12_audit.py 2>&1 | head -c 2400; echo END",
+  "cmd": "echo SES_F12; B=/data/data/com.termux/files/home/Sesame-AG/backup; printf '%s\\n' '#!/usr/bin/env python3' 'import json,os,time,collections' 'S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"' 'K=[\"RISK_BAN\",\"RISK_VERIFY\",\"AUTH_DENIED\",\"REMOTE_CLOSED\",\"NETWORK\",\"RPC_UNSUPPORTED\",\"REMOTE_INVOKE\",\"EMPTY_RESPONSE\",\"UNKNOWN\",\"bypass\",\"global\"]' 'for f in [\"cooldown_events.log\",\"cooldown_audit.jsonl\",\"v56_audit.jsonl\",\"v61_quota.log\",\"shadowguard_audit.jsonl\"]:' '    p=os.path.join(S,f)' '    if not os.path.exists(p): print(\"MISS\",f); continue' '    t=open(p,encoding=\"utf8\",errors=\"ignore\").read(); L=t.splitlines()' '    c={k:t.count(k) for k in K if t.count(k)>0}' '    print(\"F\",f,\"BYTES\",os.path.getsize(p),\"LINES\",len(L),\"AGE\",int(time.time()-os.path.getmtime(p)),\"KC\",json.dumps(c,ensure_ascii=True)[:300])' '    print(\"  TAIL\",json.dumps(L[-2],ensure_ascii=True)[:260] if L else \"EMPTY\")' > $B/f12_audit.py; timeout 40 python3 $B/f12_audit.py 2>&1 | head -c 2400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:25:54Z",
+  "request_id": "2590ebec-fb6a-4e74-a70d-8d8e59489d31"
+}
