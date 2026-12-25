@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:28:28Z",
+  "schema_version": "2",
+  "cmd_id": "585470419ce8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "585470419ce8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G16\nINVIEW queryenergybubblemodule False\nINVIEW queryexpandcontent False\nINVIEW queryuserpatrol True\nINVIEW querydeliverybannerdetail False\nINVIEW listFarmTask True\nINVIEW clickForGiftV2 True\nCS_HIT 159 PASS 16 DONE 35 LAST [\"CANARY_PASS\", \"CANARY_PASS\", \"CANARY_PASS\"]\nZ_FORCE2\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_CHECK2\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.567\nNORMALIZATION_ERR 22 RISK_ERR 4\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:28:23Z",
+    "elapsed_ms": 2752,
+    "cmd_sha256": "a7db8c3577a4a730",
+    "cmd_len": 1328,
+    "cmd_head": "echo SES_G16; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
