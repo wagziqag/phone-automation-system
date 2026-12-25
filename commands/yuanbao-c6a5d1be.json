@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P2; timeout 30 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=json.load(open(S+\"/generated_proposals.json\")).get(\"proposals\") or []; d=[x for x in p if x.get(\"state\")==\"draft\"]; print(\"DRAFT\",len(d)); [print(\"D\",str(x.get(\"action_id\"))[:78],str(x.get(\"domain\"))[:9],str(x.get(\"gate\",{}).get(\"overall\"))[:6],str(x.get(\"gate\",{}).get(\"score\"))[:4]) for x in d]; print(\"GATE_OVERALL\",collections.Counter(str(x.get(\"gate\",{}).get(\"overall\")) for x in p).most_common()); print(\"SIG\",collections.Counter(str((x.get(\"params\") or {}).get(\"sig_src\")) for x in p).most_common())' 2>&1 | head -c 2400; echo END",
+  "cmd": "echo SES_P2; timeout 30 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=json.load(open(S+\"/generated_proposals.json\")).get(\"proposals\") or []; d=[x for x in p if x.get(\"state\")==\"draft\"]; print(\"DRAFT\",len(d)); [print(\"D\",str(x.get(\"action_id\"))[:78],str(x.get(\"domain\"))[:9],str(x.get(\"gate\",{}).get(\"overall\"))[:6],str(x.get(\"gate\",{}).get(\"score\"))[:4]) for x in d]; print(\"GATE_OVERALL\",collections.Counter(str(x.get(\"gate\",{}).get(\"overall\")) for x in p).most_common()); print(\"SIG\",collections.Counter(str((x.get(\"params\") or {}).get(\"sig_src\")) for x in p).most_common())' 2>&1 | head -c 2400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:48:02Z",
+  "request_id": "c6a5d1be-b71c-4211-9396-f82d371a092f"
+}
