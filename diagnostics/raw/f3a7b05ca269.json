@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:00:11Z",
+  "schema_version": "2",
+  "cmd_id": "f3a7b05ca269",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f3a7b05ca269",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_X1\nWL617 617 ERR method not in whitelist\nSAMPLE ['acceptgift', 'achievebesharep2p', 'actioncode', 'advertisement']\nHIT_SHORT ['queryCallAppSchema']\nWL_IS_FQN 107\nK_IN_WL_EXACT []\nZ_SRC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:59:59Z",
+    "elapsed_ms": 1630,
+    "cmd_sha256": "1934da16f8c27bfe",
+    "cmd_len": 1002,
+    "cmd_head": "echo SES_X1; timeout 45 python3 -c 'import json,os,urllib.re"
+  }
+}
