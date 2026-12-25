@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "2ecb024f4f4d",
+  "id": "9f6b73d7d7f7",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_POST1_BEGIN\nP1_BRIDGE\nBRIDGE elapsed 0.0 status 200 body {\"status\":\"empty\",\"retried\":false,\"diag\":\"{\\\\\"offline\\\\\":false,\\\\\"bridge\\\\\":\\\\\"NewRpcBridge\\\\\"}\"}\nP2_TICK\nELAPSED 0.3 pass 1 LVL ['CANARY_PASS']\nEND\n",
-  "output_b64": "U0VTX1BPU1QxX0JFR0lOClAxX0JSSURHRQpCUklER0UgZWxhcHNlZCAwLjAgc3RhdHVzIDIwMCBib2R5IHsic3RhdHVzIjoiZW1wdHkiLCJyZXRyaWVkIjpmYWxzZSwiZGlhZyI6IntcXCJvZmZsaW5lXFwiOmZhbHNlLFxcImJyaWRnZVxcIjpcXCJOZXdScGNCcmlkZ2VcXCJ9In0KUDJfVElDSwpFTEFQU0VEIDAuMyBwYXNzIDEgTFZMIFsnQ0FOQVJZX1BBU1MnXQpFTkQK",
+  "output": "SES_VERIFY9_BEGIN\nCS hit 117 pass 4 done 5 lvl ['CANARY_PASS']\nGATE {\"promotable\": 18, \"hold\": 432, \"blocked\": 0, \"reject\": 1, \"covered\": 43, \"effective\": 65}\nTREE seen_sum 2991 age 95\nRS iter 1822 acc 0 last (budget) deferred\nEV 200 nonzero_gain 0 age 605\nEND\n",
+  "output_b64": "U0VTX1ZFUklGWTlfQkVHSU4KQ1MgaGl0IDExNyBwYXNzIDQgZG9uZSA1IGx2bCBbJ0NBTkFSWV9QQVNTJ10KR0FURSB7InByb21vdGFibGUiOiAxOCwgImhvbGQiOiA0MzIsICJibG9ja2VkIjogMCwgInJlamVjdCI6IDEsICJjb3ZlcmVkIjogNDMsICJlZmZlY3RpdmUiOiA2NX0KVFJFRSBzZWVuX3N1bSAyOTkxIGFnZSA5NQpSUyBpdGVyIDE4MjIgYWNjIDAgbGFzdCAoYnVkZ2V0KSBkZWZlcnJlZApFViAyMDAgbm9uemVyb19nYWluIDAgYWdlIDYwNQpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-25T01:12:45Z",
+  "received_at": "2026-12-25T01:13:47Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
