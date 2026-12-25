@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:14:53Z",
+  "schema_version": "2",
+  "cmd_id": "2a14dea614bb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2a14dea614bb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_STAGE1_BEGIN\nSTAGED Sesame-TK-universal-0.9.9-budgetfix-debug.apk size 41281458 md5 d19a3d319bfed86022c97b1003e30448\nS1_SIGN\nV2 Signer: certificate DN: C=US, O=Android, CN=Android Debug\nV2 Signer: certificate SHA-256 digest: b0352e8a229b63475da0d1fe0ac38be5b39c89ed08913516c57498df2446eb04\nV2 Signer: certificate SHA-1 digest: 4e4fbed35198d5def0b23d054a74d7ff55a5be05\nV2 Signer: certif\nS2_SRC\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec 24 16:32 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:14:48Z",
+    "elapsed_ms": 1506,
+    "cmd_sha256": "2b5856abc11efa19",
+    "cmd_len": 682,
+    "cmd_head": "echo SES_STAGE1_BEGIN; B=/data/data/com.termux/files/home/Se"
+  }
+}
