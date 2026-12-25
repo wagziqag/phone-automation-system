@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V1; timeout 30 python3 /data/data/com.termux/files/home/Sesame-AG/backup/newrpc_chain_check.py 2>&1 | head -c 700; echo Z_DRY; timeout 20 python3 -c 'import json,urllib.request,time; b=json.dumps({\"rpc_method\":\"queryCallAppSchema\",\"params\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=12); o=x.read(300).decode(\"ascii\",\"ignore\"); print(\"DRY_QCS\",round(time.time()-t,1),o)' 2>&1 | head -c 500; echo END",
+  "cmd": "echo SES_V1; timeout 30 python3 /data/data/com.termux/files/home/Sesame-AG/backup/newrpc_chain_check.py 2>&1 | head -c 700; echo Z_DRY; timeout 20 python3 -c 'import json,urllib.request,time; b=json.dumps({\"rpc_method\":\"queryCallAppSchema\",\"params\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); t=time.time(); x=urllib.request.urlopen(r,timeout=12); o=x.read(300).decode(\"ascii\",\"ignore\"); print(\"DRY_QCS\",round(time.time()-t,1),o)' 2>&1 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:04:07Z",
+  "request_id": "489d4cb4-8a4d-403d-8ba9-1cd0ab89fad2"
+}
