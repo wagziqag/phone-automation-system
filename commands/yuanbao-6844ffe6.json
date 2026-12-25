@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R3; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antSports; echo S1; timeout 12 sed -n '149,165p' $P/AntSportsRpcCall.kt; echo S2; timeout 12 sed -n '249,259p' $P/AntSportsRpcCall.kt; echo S3; timeout 12 sed -n '685,712p' $P/AntSports.kt; echo Z_MEMBER; timeout 18 grep -rln 'receivePointByUser\\|queryMemberSigninCalendar\\|signIn' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember 2>/dev/null | head -8; echo END",
+  "cmd": "echo SES_R3; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antSports; echo S1; timeout 12 sed -n '149,165p' $P/AntSportsRpcCall.kt; echo S2; timeout 12 sed -n '249,259p' $P/AntSportsRpcCall.kt; echo S3; timeout 12 sed -n '685,712p' $P/AntSports.kt; echo Z_MEMBER; timeout 18 grep -rln 'receivePointByUser\\|queryMemberSigninCalendar\\|signIn' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antMember 2>/dev/null | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:23:06Z",
+  "request_id": "6844ffe6-01fc-49ae-84b7-f349126f0c52"
+}
