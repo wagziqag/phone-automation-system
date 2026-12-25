@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:40:21Z",
+  "schema_version": "2",
+  "cmd_id": "da5a86a460fa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "da5a86a460fa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VB3_BEGIN]\n[VB3_BEGIN]\n{\"id\": \"uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\\n\", \"ps\": \"system         370     1    4512   1660 __skb_recv_datagram a7112320 S sysenv_daemon\\n\", \"capsule_files\": \"desktop_v3.html.bak_preNATIVE_1153\\ndesktop_v3.html.bak_prePANEL\\nevo.json\\nharu.html\\nharu_core.js\\nhud.dbg\\nhud.state\\nintent.txt\\ninteract.json\\nl2d.mouth\\nl2d.on\\nl2dtest.html\\nlearn.json\\nlearn.json.bak\\nlearn.json.bak_preLEARN\\nlearn.json.bak_preZOOM\\nlx_boot.ping\\nmemory.md\\nmsgs.json\\npcm\\nprobe.html\\nprobe.log\\nres\\nselfheal.log\\nskills.json\\nvoice.beat\\nvosk-model-small-cn-0.22\\nvosk_text.txt\\nworld.json\\nworld.json.bak_STEP4\\n\", \"hb\": \"|ERR:\", \"pcmdir\": \"-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622258.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622259.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622260.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622261.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622262.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622263.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622264.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622265.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622266.pcm\\n-rw-rw---- 1 u0_a56 sdcard_rw 32000 2026-12-25 12:40 seg_622267.pcm\\n-rw-rw---- 1 u0_a56 \", \"sdcard_root\": \"Android\\nHan.GJZS\\ntts_cap.wav\\ntv.danmaku.bili\\n\", \"props\": \"[init.svc.audio-hal-2-0]: [running]\\n[init.svc.audioserver]: [running]\\n[ro.audio.silent]: [0]\\n[ro.boottime.audio-hal-2-0]: [3920110922]\\n[ro.boottime.audioserver]: [7768722230]\\n[ro.mtk_audio_alac_support]: [1]\\n[ro.mtk_audio_ape_support]: [1]\\n[ro.mtk_audio_tuning_tool_ver]: [V2.2]\\n\"}\n[VB3_END]\nEND\n[VB3_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:40:08Z",
+    "elapsed_ms": 1194,
+    "cmd_sha256": "bcd9bc92f7b66bb2",
+    "cmd_len": 1022,
+    "cmd_head": "echo [VB3_BEGIN]; echo [VB3_BEGIN]; timeout 60 python3 -c '\n"
+  }
+}
