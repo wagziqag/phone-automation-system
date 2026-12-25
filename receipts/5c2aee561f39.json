@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "5c2aee561f39",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_V5\n     * @brief 查询应用跳转 Schema\n     * @param sceneCode 场景代码\n     * @return 响应字符串\n     */\n    fun queryCallAppSchema(sceneCode: String): String {\n        return RequestManager.requestString(\n            \"alipay.antmember.callApp.queryCallAppSchema\",\n            \"[{\\\"sceneCode\\\":\\\"$sceneCode\\\" }]\"\n        )\n    }\n\n    /**\n     * @brief 领取任务奖励 (IEP 接口)\n     * @param taskType 任务类型\n     * @return 响应字符串\n     */\n    fun receiveTaskAward(taskType: String): String {\nZ_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/task/antStall/AntStallRpcCall.kt:214:    fun queryCallAppSchema(sceneCode: String): String {\nEND\n",
+  "output_b64": "U0VTX1Y1CiAgICAgKiBAYnJpZWYg5p+l6K+i5bqU55So6Lez6L2sIFNjaGVtYQogICAgICogQHBhcmFtIHNjZW5lQ29kZSDlnLrmma/ku6PnoIEKICAgICAqIEByZXR1cm4g5ZON5bqU5a2X56ym5LiyCiAgICAgKi8KICAgIGZ1biBxdWVyeUNhbGxBcHBTY2hlbWEoc2NlbmVDb2RlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBSZXF1ZXN0TWFuYWdlci5yZXF1ZXN0U3RyaW5nKAogICAgICAgICAgICAiYWxpcGF5LmFudG1lbWJlci5jYWxsQXBwLnF1ZXJ5Q2FsbEFwcFNjaGVtYSIsCiAgICAgICAgICAgICJbe1wic2NlbmVDb2RlXCI6XCIkc2NlbmVDb2RlXCIgfV0iCiAgICAgICAgKQogICAgfQoKICAgIC8qKgogICAgICogQGJyaWVmIOmihuWPluS7u+WKoeWlluWKsSAoSUVQIOaOpeWPoykKICAgICAqIEBwYXJhbSB0YXNrVHlwZSDku7vliqHnsbvlnosKICAgICAqIEByZXR1cm4g5ZON5bqU5a2X56ym5LiyCiAgICAgKi8KICAgIGZ1biByZWNlaXZlVGFza0F3YXJkKHRhc2tUeXBlOiBTdHJpbmcpOiBTdHJpbmcgewpaX0NBTExFUlMKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvU2VzYW1lLUFHL2FwcC9zcmMvbWFpbi9qYXZhL2ZhbnNpcnNxaS94cG9zZWQvc2VzYW1lL3Rhc2svYW50U3RhbGwvQW50U3RhbGxScGNDYWxsLmt0OjIxNDogICAgZnVuIHF1ZXJ5Q2FsbEFwcFNjaGVtYShzY2VuZUNvZGU6IFN0cmluZyk6IFN0cmluZyB7CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-25T04:09:41Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
