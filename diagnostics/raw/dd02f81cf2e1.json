@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:54:23Z",
+  "schema_version": "2",
+  "cmd_id": "dd02f81cf2e1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dd02f81cf2e1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[EFFR_BEGIN]\n[EFF_BEGIN]\n[VER]\nv29.3\n[TX]\n[TX_131语义] OK {\"system_rate\": \"131\", \"kind\": \"system_percent\", \"speak_rate\": 1.0, \"never\": \"不直传 -r 131\"}\n[TX_文本格式] OK {\"normal\": \"我一切正常呀\", \"ssml_rejected\": 2, \"tag_rejected\": 1, \"digits\": \"今天三点\"}\n[TX_术语分工] OK {\"tts\": \"com.iflytek.vflynote\", \"asr\": \"paraformer-zh-small\"}\n[TX_SUITE] PASS=11 FAIL=0 []\n[VF]\n[VF2_19998带码] OK {\"state\": \"ok\", \"code_unlock\": true, \"wrong_param_locked\": true, \"note\": \"port_absent 时只记瞬时不可达，不标绿\"}\n[VF3_pcm四态] OK {\"state\": \"active\", \"segs\": 11, \"sizes\": [32000], \"seg_bytes\": 32000}\n[VF_UNKNOWN窗] OK {\"unknown\": \"unscored_but_recorded\", \"frozen\": true, \"degrade_to\": [\"device\", \"touch\", \"world\"]}\n[VF_SUITE] PASS=14 FAIL=0 []\n[LIVE]\n{\"gw\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\":\"}, \"asr\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\"\"}, \"kws\": {\"c\": 200, \"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 3873, \\\"hits\\\": 0, \\\"last_rms\\\": 126.6, \\\"vad_rms\\\": 600}\"}, \"small\": {\"c\": 200, \"b\": \"{\\\"status\\\":\\\"ok\\\"}\"}, \"ctl\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"vol\\\":11,\\\"max\\\":20,\\\"hud\\\":\\\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\\\"}\"}, \"zt\": {\"c\": 200, \"b\": \"{\\\"ok\\\":true,\\\"locked\\\":false,\\\"service\\\":\\\"ZeroTermux External AI Debug API\\\",\\\"port\\\":19998,\\\"version\\\":6,\\\"auth\\\":{\\\"match\"}}\n[END]\nEND\n[EFFR_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:54:16Z",
+    "elapsed_ms": 13181,
+    "cmd_sha256": "06ddea1f293c9bd1",
+    "cmd_len": 1098,
+    "cmd_head": "echo [EFFR_BEGIN]; echo [EFF_BEGIN]; export AGENT_PROJECT_RO"
+  }
+}
