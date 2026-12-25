@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:33:03Z",
+  "schema_version": "2",
+  "cmd_id": "bba9c3aae8b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bba9c3aae8b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G19\nPUT_OK\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nNEAR120_ERR_CLASS {\"OTHER\": 21, \"MISSING_WL\": 6, \"FQN_NOT_NORMALIZED\": 27, \"AMBIG\": 2}\nPOLICY_NOTED 1798180377\nIDEMPOTENT SRC_FQN 348 SRC_PARAM 9\nIDEMPOTENT ADD_FMAP 0 ADD_CT 0 ADD_EXTRA 0 ADD_PA 0\nCS_HIT 165 PASS 16 DONE 41 LAST [\"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\"]\nRS_ITER 1877 ACC 0 WRITER_UID None\nVIEW_FINAL 631\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1877 d_iter 43\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:32:58Z",
+    "elapsed_ms": 1291,
+    "cmd_sha256": "e29f2135319da00d",
+    "cmd_len": 2712,
+    "cmd_head": "echo SES_G19; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
