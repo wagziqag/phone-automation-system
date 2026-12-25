@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:54:03Z",
+  "schema_version": "2",
+  "cmd_id": "25c844864181",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "25c844864181",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W2\n        }\n        n.touch();\n        dirty = true;\n    }\n\n    /** 被动观察:只记不写,seen>=N 升级为 CANDIDATE */\n    public static void observe(String method, String response) {\n        if (!active()) return;\n        if (method == null) return;\n        String id = \"rpc_observe:\" + method;\n        ExploreNode n = nodes.get(id);\n        if (n == null) {\n            n = ExploreNode.observe(method, method);\n            nodes.put(id, n);\n        }\n        n.seen.incrementAndGet();\n        if (n.seen.get() >= ExploreConfig.OBS_THRESHOLD && \"PROBING\".equals(n.status)) {\n            n.status = \"CANDIDATE\";\n            n.sensitive = isSensitive(method, response);\n        }\n        n.touch();\n        dirty = true;\n    }\n\n    /**\n     * #16 版本变化发现候选：NEW_METHOD 直接登记为 rpc_observe 候选（不增加观察计数）。\n     * 与 observe() 的区别：observe 是真实调用命中 +1，这里是版本漂移推断出的潜在新入口，\n     * 直接置为 CANDIDATE 以便 HypothesisGenerator 立即收录。\n     */\n    public static void registerVersionCandidate(String method) {\n        if (!active()) return;\n        if (method == null || method.isEmpty()) return;\n        // L2 敏感拦截兜底：命中关键词直接不注册，防试探支付/风控链路\n        if (isSensitive(method, null)) {\n            ExploreLog.i(\"[Registry] 版本候选敏感拦截: \" + method);\n            return;\n        }\n        String id = \"rpc_observe:\" + method;\n        ExploreNode n = nodes.get(id);\n        if (n == null) {\n            n = ExploreNode.observe(method, method);\n            nodes.put(id, n);\n        }\n        if (\"PROBING\".equals(n.status)) {\n            n.status = \"CANDIDATE\";\n        }\n        // 已存在节点也重算敏感标记（不遗漏后续变更）\n        n.sensitive = isSensitive(method, null);\n        n.touch();\n        dirty = true;\n        // 版本候选低频，直接落盘：HypothesisGenerator 读磁盘树，不刷盘则新候选永远进不了研究循环\n        flush();\n        ExploreLog.i(\"[Registry] 版本候选注册: \" + id);\n    }\n\n    /**\n     * #11 版本切换清理：将已消失方法的探索树节点标记为 STALE。\n     * @param removedMethods 已消失的方法名列表\n     */\n    public static void handleVersionCleanup(List<String> removedMethods) {\n        if (removedMethods == null || removedMethods.isEmpty()) return;\n        int staled = 0;\n        for (String method : removedMethods) {\n            // 观察源节点: rpc_observe:<method>\n            ExploreNode obs = nodes.get(\"rpc_observe:\" + method);\n            if (obs != null && !\"STALE\".equals(obs.status)) {\n                obs.status = \"STALE\";\n                obs.touch();\n                staled++;\n            }\n            // 探针节点: rpc_probe:<cls>:<method> — 遍历匹配方法名后缀\n            for (java.util.Map.Entry<String, ExploreNode> e : nodes.entrySet()) {\n                String k = e.getKey();\n                if (k.startsWith(\"rpc_probe:\") && k.endsWith(\":\" + method)) {\n                    ExploreNode pn = e.getValue();\n                    if (pn != null && !\"STALE\".equals(pn.status)) {\nZ_TRACE\nK_IN_TREE [('confirmInvite', 1), ('cptDeviceStep', 1), ('editUserTag', 7), ('syncHealthStatus', 1), ('queryCallAppSchema', 2)]\nTREE_AGE_S 30\nCHAN requests.json MISSING\nCHAN responses.json age_s=2985\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:53:56Z",
+    "elapsed_ms": 155,
+    "cmd_sha256": "0ecad266beb72e36",
+    "cmd_len": 855,
+    "cmd_head": "echo SES_W2; J=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
