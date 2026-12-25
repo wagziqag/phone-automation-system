@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_123x_v32",
-  "updated_at": "2026-12-25 12:3x CST (v32 TTS/channel-bug reconciliation fold)",
+  "checkpoint_id": "ckpt_20261225_125x_v33",
+  "updated_at": "2026-12-25 12:5x CST (v33 three-corrections fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "v32 reconciliation landed. TOP (two independent, both needed): P0-1 asrd.py energy auto channel-select (one judgment, .bak_CHAN_) + P0-2 start ttsd2.py and add to autostart; then P0-3 local-first+hard budget, P0-4 retry breaker; P1-1 A1 诊断 B3.1; gain headroom is B1 baseline calibration NOT a param change. ALL await approval; refresh pending probe with NEW marks (no replay)",
+    "next_action": "v33 corrections landed. AGREE do P1 item [1] start ttsd2.py (reuse 18915) and [4] GuardService pcm-stop detection FIRST (1 immediately audible, 4 prevents recurrence), then [2] 800ms budget, [3] playback mute, [5] lxwatch2 log path. ALL await approval; this round read-only. Refresh pending probe with NEW marks (no replay). OPEN: define offline <2.5s baseline scope given system-TTS 4.1s",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -125,7 +125,10 @@
     "termuxgui_binding": "absent (ModuleNotFoundError), python3.14.10",
     "sys_alert_window_appops_com_termux": "allow",
     "tts_chain_current": "18918 closed / 18915 ttsd2.py closed; only 讯飞 fallback (2026-12-25, user-supplied, 本链复核探针输出待核)",
-    "asr_channel_current": "even 24-27 / odd 3; asrd.py odd-select -> ASR silent (user-supplied)"
+    "asr_channel_current": "even 24-27 / odd 3; asrd.py odd-select -> ASR silent (user-supplied)",
+    "asr_channel_corrected": "odd = main mic CORRECT, asrd.py must NOT be changed; quiet even 25-30 = noise floor (user-stamped 2026-12-25)",
+    "a1_root_cause": "KEEPALIVE: VoiceService terminated 10:13:20 and no self-heal (quiet=2666 proves sampling was fine); NOT capture-layer",
+    "mic_health": "normal, peak 3788 ~12% FS; no hardware/gain/source change"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -208,10 +211,25 @@
       "LOCAL_FIRST order reversed + no hard budget (auto>120s vs sherpa 20s)",
       "two independent 没反应 faults: A1 production-layer vs channel content-layer",
       "MI9 mic_bridge_run.log = concurrent/other-source live wake stream, does not overwrite本域 KWS-废 conclusion"
+    ],
+    "design_index_v33_files": [
+      "三处更正与第一批修复_对账落地_v33.md"
+    ],
+    "pending_probe_marks_v33": [
+      "YB_P1_READ_END"
+    ],
+    "pending_probe_note_v33": "run success, no marked receipt (catcher-target blind spot); executed, output pending verification; NOT replayed",
+    "overturns_v33": [
+      "channel NOT reversed: odd is main mic (even 814/odd 3788 during ack.wav playback); asrd odd-select CORRECT, DO NOT MODIFY; quiet even 25-30 is noise floor",
+      "mic+capture normal, peak 3788 ~12% FS; gain-headroom/B1 tension CLOSED; 3m need -> MI9 software AGC on pcm, no ALSA/gain/threshold change",
+      "A1 = KEEPALIVE not capture: quiet=2666 continuous sampling; 10:13:20 gap 8141s == daemon.out tts-retry +8123s; process terminated no self-heal; converges to ONE root cause",
+      "播放期两路归零 vs ack.wav odd 3788 = conditional/path split; mute gate must be explicit config not depend on paused",
+      "TTS: main edge-tts (18915), fallback SYSTEM TTS not sherpa; 18918 stays unenabled",
+      "wake arbitration: 本域 wake_asr vs [并发/他源] MI9 mic_bridge sherpa KWS split; /dev + 3s lease, no 19050 reuse"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 35,
+  "ledger_offset": 36,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -233,6 +251,7 @@
     "probe_v29": "LX04 ZeroTermux read-only probe stamped; 2 major overturns; no device change",
     "design_v30": "custom wake voice interaction 9-dim analysis landed; 2 read-only probe batches executed output-pending; no device change",
     "design_v31": "autonomous learning evolving pet 18 signals x 14 products x 4 layers landed; paper only, no device change",
-    "reconcile_v32": "user TTS/channel measurements reconciled + 5 overturns + derived ranked fix list; 1 business probe executed output-pending; no device change"
+    "reconcile_v32": "user TTS/channel measurements reconciled + 5 overturns + derived ranked fix list; 1 business probe executed output-pending; no device change",
+    "reconcile_v33": "3 user corrections accepted; 7-layer reconciliation + P1 5-item 3-piece plan + zero-new-port table landed; 1 probe executed output-pending; NO device change"
   }
 }
