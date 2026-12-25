@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:46:29Z",
+  "schema_version": "2",
+  "cmd_id": "e8079a87c068",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e8079a87c068",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H10R\nNOERR_N 32\nS {\"ts\": 1798180022443, \"method\": \"alipay.antdodo.rpc.h5.queryAnimalStatus\", \"ok\": false, \"src\": \"bridge_8080\", \"err\": \"<urlopen error [Errno 111] Connection refused>\"}\nS {\"ts\": 1798180024505, \"method\": \"alipay.antdodo.rpc.h5.queryFriend\", \"ok\": false, \"src\": \"bridge_8080\", \"err\": \"<urlopen error [Errno 111] Connection refused>\"}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:46:24Z",
+    "elapsed_ms": 112,
+    "cmd_sha256": "0b79970b30827dc8",
+    "cmd_len": 373,
+    "cmd_head": "echo SES_H10R; timeout 15 python3 -c 'import json; H=json.lo"
+  }
+}
