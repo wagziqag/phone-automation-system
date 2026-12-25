@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_999F; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main; echo OFFLINE_SRC; timeout 18 grep -rn '当前处于离线状态\\|offline' $D --include=*.java --include=*.kt 2>/dev/null | head -24; echo Z_GAMECENTER; timeout 16 grep -rn 'enableGameCenter' $D --include=*.kt --include=*.java 2>/dev/null | head -14; echo END",
+  "cmd": "echo SES_999F; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main; echo OFFLINE_SRC; timeout 18 grep -rn '当前处于离线状态\\|offline' $D --include=*.java --include=*.kt 2>/dev/null | head -24; echo Z_GAMECENTER; timeout 16 grep -rn 'enableGameCenter' $D --include=*.kt --include=*.java 2>/dev/null | head -14; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:53:05Z",
+  "request_id": "04f04564-2995-4229-9633-2f414fbf8845"
+}
