@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:54:36Z",
+  "schema_version": "2",
+  "cmd_id": "6f94e0d97c65",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f94e0d97c65",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_ATTR1_BEGIN\nC1_TIMEFIELDS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/EvidenceLog.java:90:                .append(\",\\\"rollout_start\\\":\").append(rolloutStartMs)\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/EvidenceLog.java:91:                .append(\",\\\"attempt_start\\\":\").append(attemptStartMs)\n\nC2_SETTERS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LearningCoordinator.java:40:    public synchronized void setManualPaused(boolean v) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LearningCoordinator.java:44:    public synchronized void setQueueBusy(boolean v) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/LearningCoordinator.java:48:    public synchronized void setContractDirty(boolean v) {\n\nC3_EVWRITER\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/EvidenceLog.java\nC4_SERVEVAR\nFILES [('metrics.jsonl', 2162637), ('anchor_heat.json', 2162346), ('operations.jsonl', 2165446), ('server.log', 2163176)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:54:30Z",
+    "elapsed_ms": 255,
+    "cmd_sha256": "d2c156f30f33d2f1",
+    "cmd_len": 724,
+    "cmd_head": "echo SES_ATTR1_BEGIN; J=/data/data/com.termux/files/home/Ses"
+  }
+}
