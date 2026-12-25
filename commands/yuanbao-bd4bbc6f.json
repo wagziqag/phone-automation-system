@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_BUILD3CHK_BEGIN; echo B1_TAIL; timeout 8 tail -c 350 /sdcard/LX04/sesame_build3.log | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:350])'; echo B2_STAGE; B=/data/data/com.termux/files/home/Sesame-AG; SRC=$B/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk; DST=$B/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk; cp -f \"$SRC\" \"$DST\"; timeout 25 python3 -c 'import zipfile,hashlib,os,sys; p=sys.argv[1]; b=open(p,\"rb\").read(); z=zipfile.ZipFile(p); ds=sorted(n for n in z.namelist() if n.endswith(\".dex\")); dx=b\"\".join(z.read(n) for n in ds); print(\"APK\",os.path.basename(p),len(b),\"md5\",hashlib.md5(b).hexdigest()[:12]); print(\"DEX\",len(ds),\"MD5\",hashlib.md5(dx).hexdigest()[:12]); print(\"WRITERUID_STR\",b\"writer_uid\" in dx,\"CLS_BUDGET\",b\"ExplorationBudget\" in dx,\"CLS_RS\",b\"ResearchState\" in dx)' \"$DST\" 2>&1 | tail -4; echo B3_JAVAC; timeout 8 grep -c 'compileDebugJavaWithJavac' /sdcard/LX04/sesame_build3.log; echo END",
+  "cmd": "echo SES_BUILD3CHK_BEGIN; echo B1_TAIL; timeout 8 tail -c 350 /sdcard/LX04/sesame_build3.log | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:350])'; echo B2_STAGE; B=/data/data/com.termux/files/home/Sesame-AG; SRC=$B/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk; DST=$B/backup/Sesame-TK-universal-0.9.9-writerobs-debug.apk; cp -f \"$SRC\" \"$DST\"; timeout 25 python3 -c 'import zipfile,hashlib,os,sys; p=sys.argv[1]; b=open(p,\"rb\").read(); z=zipfile.ZipFile(p); ds=sorted(n for n in z.namelist() if n.endswith(\".dex\")); dx=b\"\".join(z.read(n) for n in ds); print(\"APK\",os.path.basename(p),len(b),\"md5\",hashlib.md5(b).hexdigest()[:12]); print(\"DEX\",len(ds),\"MD5\",hashlib.md5(dx).hexdigest()[:12]); print(\"WRITERUID_STR\",b\"writer_uid\" in dx,\"CLS_BUDGET\",b\"ExplorationBudget\" in dx,\"CLS_RS\",b\"ResearchState\" in dx)' \"$DST\" 2>&1 | tail -4; echo B3_JAVAC; timeout 8 grep -c 'compileDebugJavaWithJavac' /sdcard/LX04/sesame_build3.log; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:49:10Z",
+  "request_id": "bd4bbc6f-5241-477d-b030-c0de3ce6140b"
+}
