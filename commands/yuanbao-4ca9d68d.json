@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_V2; D=/data/data/com.termux/files/home/Sesame-AG; echo SCENE; timeout 18 grep -rn 'sceneCode' $D/serve-debug --include=*.py 2>/dev/null | head -12; echo Z_GATE; timeout 30 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); it=g.get(\"items\") or []; K=set([\"AP-2c608040\",\"AP-49220279\",\"AP-e2e36030\",\"AP-e4bcdcd2\",\"AP-a8dead3a\"]); [print(\"ITEM\",str(x.get(\"id\") or x.get(\"action_id\"))[:20],\"FINAL\",x.get(\"final\"),\"PHASE\",x.get(\"phase\"),\"SCORE\",x.get(\"score\")) for x in it if str(x.get(\"id\") or x.get(\"action_id\")) in K]; print(\"GATE_N\",len(it)); c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_QL\",str(c.get(\"queue_left\"))[:120],\"DONE_N\",c.get(\"done_n\")); h=json.load(open(S+\"/dryrun_history.json\")); print(\"H_LAST3\",json.dumps(h[-3:],ensure_ascii=True)[:400])' 2>&1 | head -c 1700; echo END",
+  "cmd": "echo SES_V2; D=/data/data/com.termux/files/home/Sesame-AG; echo SCENE; timeout 18 grep -rn 'sceneCode' $D/serve-debug --include=*.py 2>/dev/null | head -12; echo Z_GATE; timeout 30 python3 -c 'import json; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; g=json.load(open(S+\"/gate_chain_report.json\")); it=g.get(\"items\") or []; K=set([\"AP-2c608040\",\"AP-49220279\",\"AP-e2e36030\",\"AP-e4bcdcd2\",\"AP-a8dead3a\"]); [print(\"ITEM\",str(x.get(\"id\") or x.get(\"action_id\"))[:20],\"FINAL\",x.get(\"final\"),\"PHASE\",x.get(\"phase\"),\"SCORE\",x.get(\"score\")) for x in it if str(x.get(\"id\") or x.get(\"action_id\")) in K]; print(\"GATE_N\",len(it)); c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_QL\",str(c.get(\"queue_left\"))[:120],\"DONE_N\",c.get(\"done_n\")); h=json.load(open(S+\"/dryrun_history.json\")); print(\"H_LAST3\",json.dumps(h[-3:],ensure_ascii=True)[:400])' 2>&1 | head -c 1700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:04:58Z",
+  "request_id": "4ca9d68d-8b14-4098-aea6-446bd7c91caf"
+}
