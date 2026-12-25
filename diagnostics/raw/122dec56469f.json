@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T02:47:46Z",
+  "schema_version": "2",
+  "cmd_id": "122dec56469f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "122dec56469f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P1\nN 64 GKEYS ['proposals', 'updated_at', 'sig_backfill_at', 'noise_archived', 'p0c', 'normalized_at', 'normalize_fixed']\nBACKEND [('new_rpc', 64)]\nDOMAIN [('activity', 26), ('forest', 7), ('farm', 6), ('antfarm', 6), ('ocean', 5), ('antforest', 4), ('member', 3), ('sports', 3), ('reading', 1), ('antmember', 1)]\nSTATE [('rejected', 44), ('draft', 20)]\nNEW_RPC_N 64\nNR alipay_version_drift version_adapt WARN\nNR com.alipay.antmember.biz.rpc.invite.h5.CallAppSchemaQueryFacade#queryCallAppSche adapter WARN\nNR com.alipay.antmember.biz.rpc.invite.h5.InviteFacade#confirmInvite adapter WARN\nNR com.alipay.sportsprod.antsports.rpc.StepEditorService#cptDeviceStep adapter WARN\nNR com.alipay.sportsprod.antsports.rpc.StepEditorService#editUserTag adapter WARN\nNR com.alipay.sportsprod.antsports.rpc.StepEditorService#syncHealthStatus adapter WARN\nNR alipay.antforest.forest.h5.queryTreeItemsForExchange adapter REJECT\nNR alipay.antocean.ocean.h5.queryCultivationList adapter REJECT\nNR alipay.antforest.forest.h5.queryFriendHomePage adapter REJECT\nNR alipay.antmember.forest.h5.collectEnergy adapter REJECT\nNR alipay.antforest.forest.h5.queryHomePage adapter REJECT\nNR alipay.antforest.forest.h5.queryUserPatrol adapter REJECT\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T02:47:42Z",
+    "elapsed_ms": 95,
+    "cmd_sha256": "1ea55c8fec6e4331",
+    "cmd_len": 766,
+    "cmd_head": "echo SES_P1; timeout 30 python3 -c 'import json,collections;"
+  }
+}
