@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:14:33Z",
+  "schema_version": "2",
+  "cmd_id": "4f257128f93d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4f257128f93d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35C_BEGIN\nR 18911 /health ERR ConnectionRefusedError\nR 18912 /stat 200 {\"api\": 0, \"hit\": 0, \"miss\": 1, \"synth_ms\": 20286, \"play_ms\": 257, \"interrupt\": 0}\nR 18916 /health ERR ConnectionRefusedError\nR 18917 /health 200 {\"ok\":true,\"vol\":11,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.stat\nR 18917 /dev 200 {\"ok\":true,\"seq\":18,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798175661774}\nR 18917 /params 200 {\"ok\":true,\"file\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/capsule_params.json\",\"v\":\nR 18917 /world 200 {\"rev\": 1798175439, \"gen\": 2704, \"note\": \"  n=707\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \nR 18917 /evo 200 {\"live\": {\"room\": 2.2, \"game\": 2.2, \"eat\": 2.2, \"sleep\": 2.2, \"want\": 2.2, \"study\": 2.2, \"balcony\": \nF haru.html 8335\nF haru_core.js 43316\nF world.json 202\nF evo.json 649\nF learn.json 326\nF interact.json 164\nF desktop_v3.html 7362\nS l2d.on 1\nS l2d.mouth 0.0\nL watch.log 15178 ['2026-12-25 13:14:17 restart agent', '2026-12-25 13:14:20 restart say']\nL wawake.log 1280 ['11:41:09 skip [] segs=13', '13:08:20 === wake_asr v3 start ===']\nL wake.log 12999 [\"2026-12-25 13:14:23 [tts-retry +364s] p18918 0 ConnectionRefusedError(111, 'Connection refused')\", \"2026-12-25 13:14:23 [tts-retry +364s] p18918 1 ConnectionRefusedError(111, 'Connection refused')\"]\nYB_P35C_END\nYB_P35C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:14:27Z",
+    "elapsed_ms": 1420,
+    "cmd_sha256": "ffd180efac699719",
+    "cmd_len": 1700,
+    "cmd_head": "echo YB_P35C_BEGIN; timeout 60 adb -s 192.168.43.103:5555 sh"
+  }
+}
