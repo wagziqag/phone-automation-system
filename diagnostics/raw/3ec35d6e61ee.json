@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:03:58Z",
+  "schema_version": "2",
+  "cmd_id": "3ec35d6e61ee",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3ec35d6e61ee",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PET1_BEGIN]\n[PET1_BEGIN]\n[ZIP] 224409\n[VERIFY] 包内 VERSION=v27.7 cfg_hash=836e1ce73196e116e17f33fe914d2f28270dc8d4c9c2013fc620e6319901791c\n[END]\n[PET_LOOP_SEND]\n{\"trace_id\": \"pet_6b2ddd1b\", \"domain\": \"lx04_pet\", \"S1_lx04_endpoints\": {\"/health\": 200, \"/ear\": 200, \"/tap\": 200, \"/avpos\": 200, \"/face\": 200, \"/world\": 200, \"/evo\": 200}, \"S2_S3_mi9\": {\"gw\": 200, \"asrd\": 200, \"kws\": 200}, \"S4_world_gen\": 2704, \"S4_note\": \"早 探索 n=684\", \"S5_signals\": {\"voice_active\": false, \"ear_rms\": 0, \"tap_hit\": false, \"avatar_pos\": {\"x\": 0.62, \"y\": 0.92}, \"world_gen\": 2704, \"world_note\": \"早 探索 n=684\", \"scene_bias\": {\"room\": -0.06}, \"evo_live_dims\": 13, \"evo_top_dims\": [\"room\", \"game\", \"eat\", \"sleep\", \"want\"], \"asr_model\": \"paraformer-zh-small\", \"asr_src\": \"capsule-seg\", \"gw_alive\": true, \"kws_hits\": 0}, \"S6_evolution\": {\"governor\": {\"allowed_levels\": [\"L1_context\", \"L2_skill\"], \"forbidden_levels\": [\"L3_fleet\", \"L4_policy\"], \"scope\": \"session→device→fleet，跳级直接 A3\", \"rule\": \"只产权重/同义建议，不自动改核心判据（自动改 _SYN / 效用权重 = L4，硬性禁止）\"}, \"suggestions\": [{\"level\": \"L1_context\", \"key\": \"scene_bias\", \"hint\": \"效用权重 top=['room', 'game', 'eat']，可据此调气泡文案偏好（需人审）\"}], \"weights_mutated\": false, \"l3_l4_blocked\": true, \"verdict\": \"自演化在跑（gen/note/evo live）；互动反馈已归一化为建议，未自动改权重\"}, \"S7_sent\": true, \"S8_log\": \"pet_evolution.jsonl\", \"feedback_text\": \"早，我刚在room待了会儿\", \"dry_run\": false, \"weights_mutated\": false, \"lx04_process_added\": false, \"model_run\": false, \"applied\": true}\n[PET_LOOP_END]\n[PET_DOMAIN]\n[S1_采集] OK {\"/health\": 200, \"/ear\": 200, \"/tap\": 200, \"/avpos\": 200, \"/face\": 200, \"/world\": 200, \"/evo\": 200}\n[S2_ASR在MI9] OK {\"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"note\": \"LX04 采音段送 MI9 推理\"}\n[S3_大脑网关] OK {\"gw\": 200, \"model\": \"auto 泛指\"}\n[S4_自演化] OK {\"gen\": 2704, \"note\": \"早 探索 n=684\", \"evo_dims\": 13}\n[S5_反馈归一] OK {\"voice_active\": false, \"tap_hit\": false, \"top\": [\"room\", \"game\", \"eat\", \"sleep\", \"want\"]}\n[S6_治理门禁] OK {\"verdict\": \"自演化在跑（gen/note/evo live）；互动反馈已归一化为建议，未自动改权重\", \"allowed\": [\"L1_context\", \"L2_skill\"]}\n[S7_上屏放行] OK {\"gate\": true, \"consumer\": \"lx04:18917/face\", \"zero_overlay\": true}\n[S8_永久存储] OK {\"log\": \"pet_evolution.jsonl\", \"rows\": 1, \"side\": \"MI9 $HOME\"}\n[PET_DOMAIN] PASS=8 FAIL=0 []\n[PET_DOMAIN_END]\n[PET1_END]\nEND\n[PET1_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:03:55Z",
+    "elapsed_ms": 3394,
+    "cmd_sha256": "fa4a3f14575b2580",
+    "cmd_len": 949,
+    "cmd_head": "echo [PET1_BEGIN]; echo [PET1_BEGIN]; cd $HOME; timeout 30 c"
+  }
+}
