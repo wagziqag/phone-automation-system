@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T08:00:35Z",
+  "schema_version": "2",
+  "cmd_id": "2f7a74d62c53",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2f7a74d62c53",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H13R2\nZ_LOGCAT\n12-25 16:00:20.974 23569 23569 W sh      : type=1400 audit(0.0:9396113): avc: granted { execute } for name=\"curl\" dev=\"sda31\" ino=3672838 scontext=u:r:untrusted_app_25:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=file app=com.termux.api\n12-25 16:00:20.974 23569 23569 W sh      : type=1400 audit(0.0:9396114): avc: granted { execute } for name=\"curl\" dev=\"sda31\" ino=3672838 scontext=u:r:untrusted_app_25:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=file app=com.termux.api\n12-25 16:00:20.974 23569 23569 W sh      : type=1400 audit(0.0:9396115): avc: granted { execute_no_trans } for path=\"/data/data/com.termux/files/usr/bin/curl\" dev=\"sda31\" ino=3672838 scontext=u:r:untrusted_app_25:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=file app=com.termux.api\n12-25 16:00:20.974 23569 23569 W curl    : type=1400 audit(0.0:9396116): avc: Z_AMLOG\nZ_PROCS\nVISIBLE_PROCS 30\nZ_999\ntotal 4416\n-rw-rw----. 1 u999_a246 99909997  578793 Dec 25 14:03 record.log\n-rw-rw----. 1 u999_a246 99909997  455768 Dec 25 14:02 error.log\n-rw-rw----. 1 u999_a246 99909997 3319508 Dec 25 13:33 capture.log\n-rw-rw----. 1 u999_a246 99909997   12386 Dec 25 13:19 debug.log\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T08:00:30Z",
+    "elapsed_ms": 330,
+    "cmd_sha256": "885014b525093300",
+    "cmd_len": 569,
+    "cmd_head": "echo SES_H13R2; echo Z_LOGCAT; timeout 12 logcat -d -t 80 2>"
+  }
+}
