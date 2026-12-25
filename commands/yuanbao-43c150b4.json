@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_G13A; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 50 python3 $B/rpc_autofill.py 2>&1 | head -c 1800; echo Z_STATE; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; f=json.load(open(S+\"/config/rpc_fqn_map.json\")); c=json.load(open(S+\"/config/rpc_param_contracts.json\")); e=json.load(open(S+\"/config/rpc_whitelist_extra.json\")); p=json.load(open(S+\"/state/proposals.active.json\")); print(\"FMAP\",len(f.get(\"map\") or {}),\"CT\",len(c.get(\"contracts\") or {}),\"EX\",len(e),\"PA\",len(p.get(\"items\") or []),\"AUTOFILL\",f.get(\"autofill_at\"))' 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_G13A; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 50 python3 $B/rpc_autofill.py 2>&1 | head -c 1800; echo Z_STATE; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; f=json.load(open(S+\"/config/rpc_fqn_map.json\")); c=json.load(open(S+\"/config/rpc_param_contracts.json\")); e=json.load(open(S+\"/config/rpc_whitelist_extra.json\")); p=json.load(open(S+\"/state/proposals.active.json\")); print(\"FMAP\",len(f.get(\"map\") or {}),\"CT\",len(c.get(\"contracts\") or {}),\"EX\",len(e),\"PA\",len(p.get(\"items\") or []),\"AUTOFILL\",f.get(\"autofill_at\"))' 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T06:23:30Z",
+  "request_id": "43c150b4-c583-4095-b507-5c4c7865529d"
+}
