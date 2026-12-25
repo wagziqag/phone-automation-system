@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:52:50Z",
+  "schema_version": "2",
+  "cmd_id": "c25891a0d951",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c25891a0d951",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G31\nZ_LIB\n[v59] 面板数据层已装载\nFMAP 464 CT 137 EX 163 PA 674 VIEW 632\nPARAM_NAMES 370\nZ_IDEMPOTENT\nSRC_FQN 348 SRC_PARAM 9\nADD_FMAP 0 ADD_CT 0 ADD_EXTRA 0 ADD_PA 0\nZ_WL2\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\nWL_ERR_RECORDS 35 DISTINCT 34 MISSING 0 INVIEW_BUT_ERR 34\nMISSING_LIST []\nVIEW_BEFORE 632\nNO_ADD\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 2\nCANARY_FORCE_END\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1881 d_iter 47\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798181566, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\"\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:52:46Z",
+    "elapsed_ms": 10206,
+    "cmd_sha256": "677534483d0467b2",
+    "cmd_len": 1262,
+    "cmd_head": "echo SES_G31; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
