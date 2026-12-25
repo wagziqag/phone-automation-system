@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:46:27Z",
+  "schema_version": "2",
+  "cmd_id": "c31ab2b22ef8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c31ab2b22ef8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G1\n\n\ndef canary(item, confirmed=False):\n    sc = item.get(\"scope\") or {}\n    risk = str(sc.get(\"risk_level\") or item.get(\"risk\") or \"\").upper()\n    fqn, how = resolve(item)\n    if not confirmed:\n        return {\"stage\": \"canary\", \"level\": \"SKIP_NEED_CONFIRM\", \"pass\": False,\n                \"note\": \"行为金丝雀会真实调用宿主 RPC, 需 confirmed=True\", \"resolved\": fqn}\n    if risk not in (\"LOW\", \"低\", \"\"):\n        return {\"stage\": \"canary\", \"level\": \"SKIP_RISK\", \"pass\": False,\n                \"note\": \"仅 LOW 风险方法允许金丝雀, 当前 %s\" % (risk or \"unknown\")}\n    if not fqn:\n        return {\"stage\": \"canary\", \"level\": \"SKIP_UNRESOLVED\", \"pass\": False,\n                \"note\": \"方法未能归一到 FQN(%s)\" % how}\n    body = {\"method\": fqn, \"args\": sc.get(\"param_sample\") or []}\n    errs = []\n    timeouts = 0\n    for p in DRYRUN_PATHS:\n        try:\n            r = _post(p, body)\n            if isinstance(r, dict) and r.get(\"ok\"):\n                return {\"stage\": \"canary\", \"level\": \"CANARY_PASS\", \"pass\": True,\n                        \"endpoint\": p, \"resp_len\": r.get(\"resp_len\"),\n                        \"src\": r.get(\"src\") or \"dryrun\", \"resolved\": fqn}\n            e = str((r or {}).get(\"error\") or r)[:120]\n            rsp = (r or {}).get(\"response\") or {}\n            if \"offline\" in e or (isinstance(rsp, dict) and rsp.get(\"dbg_offline\")):\n                return {\"stage\": \"canary\", \"level\": \"SKIP_HOST_OFFLINE\", \"pass\": False,\n                        \"endpoint\": p,\n                        \"note\": \"dryrun 通道存在但宿主调试桥离线(支付宝未运行/未连调), 非通道缺失\",\n                        \"reason\": str((rsp or {}).get(\"reason\") or \"\")[:80]}\n            if \"whitelist\" in e:\n                return {\"stage\": \"canary\", \"level\": \"SKIP_NOT_WHITELISTED\", \"pass\": False,\n                        \"endpoint\": p, \"note\": \"方法不在 dryrun 白名单, 需先加白\", \"error\": e}\n            errs.append(\"%s:%s\" % (p, e))\n        except Exception as e:\n            errs.append(\"%s:%s\" % (p, str(e)[:50]))\n            if isinstance(e, (TimeoutError, OSError)) or \"timed out\" in str(e).lower():\n                timeouts += 1\n    lvl = \"SKIP_HOST_OFFLINE\" if timeouts else \"NO_DRYRUN_CHANNEL\"\n    return {\"stage\": \"canary\", \"level\": lvl, \"pass\": False,\n            \"note\": \"未找到可用 dryrun 通道\", \"detail\": errs[:3]}\n\n\ndef run_gate(item, confirmed=False):\n    l1 = lint(item)\n    if not l1[\"pass\"]:\n        return {\"verdict\": \"REJECT_LINT\", \"stages\": [l1]}\n    l2 = shadow(item)\n    if l2[\"level\"] == \"SHADOW_MISMATCH\":\n        return {\"verdict\": \"REJECT_SHADOW\", \"stages\": [l1, l2]}\n    l3 = canary(item, confirmed=confirmed)\n    if l3[\"level\"] == \"CANARY_PASS\":\n        v = \"PASS_ALL\"\n    elif l2[\"level\"] == \"NO_BASELINE\":\n        v = \"HOLD_NEED_BASELINE\"\n    elif l2[\"level\"] == \"SHADOW_LOWCONF_DIVERGE\":\n        v = \"HOLD_LOWCONF_DIVERGE\"\n    elif l3[\"level\"] in (\"SKIP_NEED_CONFIRM\", \"SKIP_RISK\", \"SKIP_UNRESOLVED\",\n                         \"SKIP_NOT_WHITELISTED\", \"SKIP_HOST_OFFLINE\", \"NO_DRYRUN_CHANNEL\"):\n        v = \"HOLD_CANARY_PENDING\"\n    else:\n        v = \"REJECT_CANARY\"\n    return {\"verdict\": v, \"stages\": [l1, l2, l3]}\n\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:46:20Z",
+    "elapsed_ms": 39,
+    "cmd_sha256": "8887b743e219ee99",
+    "cmd_len": 115,
+    "cmd_head": "echo SES_G1; timeout 15 sed -n '196,262p' /data/data/com.ter"
+  }
+}
