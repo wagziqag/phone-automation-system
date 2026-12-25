@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_143x_v38",
-  "updated_at": "2026-12-25 14:3x CST (v38 user-judged-wrong A/B speak fold)",
+  "checkpoint_id": "ckpt_20261225_145x_v39",
+  "updated_at": "2026-12-25 14:4x CST (v39 change TTS source fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "WAIT user ear judgment on P38D 4 variants. If one variant correct -> freeze that -l/-n/-s combo in sayd.py (backup+rollback) and re-run 18912 /say with fresh marks; if ALL wrong -> 讯飞语记 UI 合成系统接口/全局生效/离线发音人 + logcat setLanguage evidence via NEW marks, then consider MI9 18915 edge-tts wav + restore 18911 /play. Also refresh P38B/P38C with NEW marks (no replay) for tts_default_synth / script full text. Then resume v35 remaining.",
+    "next_action": "WAIT user ear judgment: did am start VIEW play a softer neural female voice? Then (with approval) root-cause 18911 /play why VoiceService does not bind, restore playback face, freeze MI9 18915 edge-tts as TTS main route (backup+rollback), and re-run /say to get first-byte quantiles. Also refresh P39A2/P39B-softened-RC with NEW marks (no replay). Then resume v35 remaining.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -141,7 +141,9 @@
     "tts_effect_v36": "4 speak probes RC=0 4-7s; hb.json unchanged -> system TTS does not set paused; mute gate must be explicit",
     "tts_speak_v37": "此处是温柔贩卖机，24小时营业 via direct termux-tts-speak -l zh -n CN -r 1.0 -p 1.0 RC=0 5s; 18912 /say chain did NOT play",
     "tts_ab_v38": "4 variants spoken: V1 zh-CN full 12s / V2 no-l full 12s / V3 zh pure-chinese 16s / V4 zh -s MUSIC full 36s; all RC=0; user ear judgment pending",
-    "tts_paused_v38": "hb.paused=false after all 4 speak calls (4th confirmation system TTS bypasses capsule pause)"
+    "tts_paused_v38": "hb.paused=false after all 4 speak calls (4th confirmation system TTS bypasses capsule pause)",
+    "tts_edge_v39": "MI9 18915 /tts?text= -> 126030B / 1ch / 16000Hz / 62976 frames / 3.94s; matches 18911 /play 16k-mono wav; voice URL param ignored (md5 identical)",
+    "tts_18911_v39": "111 ConnectionRefused; am startservice .VoiceService says Starting but 4s later still 111; capsule 7059 alive"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -283,10 +285,18 @@
       "YB_P38C_END"
     ],
     "pending_probe_note_v38": "P38B(settings+termux-tts-speak full text base64)/P38C(tiny settings) run success no marked receipt (catcher target dominated by SES_G16/G18); executed, output pending; NOT replayed",
-    "degraded_probe_v38": "P38A used device-side tr -cd which destroyed Chinese-containing lines; only ASCII fragments readable; do not repeat this filter on Chinese output"
+    "degraded_probe_v38": "P38A used device-side tr -cd which destroyed Chinese-containing lines; only ASCII fragments readable; do not repeat this filter on Chinese output",
+    "pending_probe_marks_v39": [
+      "YB_P39A2_END"
+    ],
+    "truncated_receipts_v39": [
+      "8a9f8834c1f5",
+      "9e9b2296c63e"
+    ],
+    "probe_pitfalls_v39": "4622-char CMD > 4000 cap (superseded by new mark, no replay); nested inline-python quotes -> SyntaxError (use file-passed .py); base64 extractor must strip YB_*_BEGIN line before decoding"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 41,
+  "ledger_offset": 42,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -314,6 +324,7 @@
     "rollout_v35": "15 batches sent / 11 receipts ok / 4 output-pending; 4 landings, backups present, zero new ports, no plugin/APK/boot change",
     "zh_tts_v36": "10 batches / 5 receipts ok (1 empty); 3 alignments checked, -r pitfall excluded, -l zh fix sent landing-unconfirmed; audible layer needs human ear",
     "user_ear_v37": "FAILED: user said 不行说的不对",
-    "user_ear_v38": "PENDING: which of 4 variants correct + error characteristic"
+    "user_ear_v38": "PENDING: which of 4 variants correct + error characteristic",
+    "tts_change_v39": "edge-tts replacement wav generated + pushed to LX04; am start VIEW attempted; 18911 playback face still down; user ear judgment pending"
   }
 }
