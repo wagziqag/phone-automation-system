@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_H15R; timeout 15 cmd activity start-activity -W --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 300; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo END",
+  "cmd": "echo SES_H15R; timeout 15 cmd activity start-activity -W --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin 2>&1 | head -c 300; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T08:07:38Z",
+  "request_id": "b309d166-b0d8-4c44-b6b0-52461198db55"
+}
