@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:58:14Z",
+  "schema_version": "2",
+  "cmd_id": "8c4c053770ff",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8c4c053770ff",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_W7\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\"]; d=json.load(open(S+\"/config/rpc_fqn_map.json\")); [print(\"META\",k,str(d.get(k))[:180]) for k in [\"generated_at\",\"source\",\"fqn_total\",\"ambiguous_keys\",\"unresolved_short\",\"stats\"]]; us=set(str(x).lower() for x in (d.get(\"unresolved_short\") or [])); print(\"K_IN_UNRESOLVED\",[k for k in K if k in us]); jf=json.dumps(d.get(\"java_fqn\") or {},ensure_ascii=True); print(\"K_IN_JAVAFQN\",[(k,k in jf.lower()) for k in K]); a=json.load(open(S+\"/state/alipay_version.json\")); ms=a.get(\"methods\") or []; sm=set(str(x).split(\".\")[-1].lower() for x in ms); print(\"RT_N\",len(ms),\"K_IN_RT\",[k for k in K if k in sm]); v=json.load(open(S+\"/state/version_diff.json\")); print(\"ENTRY0\",json.dumps((v.get(\"entries\") or [])[0],ensure_ascii=True)[:340]); print(\"VKEYS\",list(v.keys())[:12])\n                                                                                                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'int' object is not iterable\nMETA generated_at 2026-11-27T17:11:58\nMETA source legalize(152 keys) + whitelist_fqn_fill(27) @20261116_001926 + p1_pool_scan(106) @20261127_171158\nMETA fqn_total 330\nMETA ambiguous_keys 4\nMETA unresolved_short 998\nMETA stats {'unique': 294, 'unresolved': 245, 'ambiguous': 20, 'disambig_by_module': 3, 'path_form': 192, 'map_keEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:58:10Z",
+    "elapsed_ms": 183,
+    "cmd_sha256": "a6589dcfb7429ea3",
+    "cmd_len": 1002,
+    "cmd_head": "echo SES_W7; timeout 35 python3 -c 'import json,os; S=\"/stor"
+  }
+}
