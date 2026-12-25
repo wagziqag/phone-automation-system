@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [TB5B_BEGIN]; echo [TB5B_BEGIN]; export AGENT_PROJECT_ROOT=$HOME/termux-agent AGENT_HOME=$HOME/.agt_v27q; cd $HOME/termux-agent; echo [TX_FINAL]; timeout 65 python3 scripts/tts_lang_suite.py 2>&1 | grep -E '^\\[TX_引擎|^\\[TX_131|^\\[TX_文本格式|^\\[TX_术语分工|^\\[TX_SUITE\\]'; echo [VF_FINAL]; timeout 65 python3 scripts/voice_fallback_suite.py 2>&1 | grep -E '^\\[VF2_19998|^\\[VF3|^\\[VF_SUITE\\]'; echo [TB5B_END]; echo END; echo [TB5B_END]; echo END"
+}
