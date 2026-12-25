@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:10:48Z",
+  "schema_version": "2",
+  "cmd_id": "42715f3551da",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "42715f3551da",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35A_BEGIN\n 1641  1639 python3 haru_ctl.py\n 2564     1 busybox sh /data/adb/service.d/99-lx-sayd.sh.off\n 2586     1 busybox sh /data/adb/modules/lx04-capsule-guard/service.sh\n12350  2564 python3 /data/data/com.termux/files/home/sayd.py\n18264     1 python3 /data/data/com.termux/files/home/lxwatch2.py\n18520 18264 python3 /data/data/com.termux/files/home/wake_daemon.py\n18589 18264 python3 /data/data/com.termux/files/home/wake_asr.py\n26980 11656 com.lx04.capsule\n29641 18264 python3 /data/data/com.termux/files/home/sayd.py\nHB\n{\"ts\":1798175405,\"rms\":7,\"peak\":34,\"quiet\":136,\"thr\":200,\"floor\":60,\"ring\":\"7,8,5,6,11,7,7,4\",\"state\":\"gated\",\"paused\":false}LOG\n5:LOG = \"/sdcard/LX04/watch.log\"\n16:def log(s):\n18:        with open(LOG, \"a\", encoding=\"utf-8\") as f:\n34:                    for x in open(\"/proc/%d/cmdline\" % pid, \"rb\").read().split(b\"\\0\") if x]\n45:    with open(\"/sdcard/LX04/%s.out\" % name, \"ab\") as lf:\n46:        subprocess.Popen([PY, path], cwd=HOME, stdout=lf, stderr=lf,\n56:            log(\"restart \" + str(name))\n78:        log(\"[overlay] restarted\")\n80:        log(\"[overlay] ERR %r\" % (e,))\n84:log(\"=== lxwatch start pid=%d ===\" % os.getpid())\n96:                    log(\"[trim] freed=%dKB files=%d rot=%d\" % (_f // 1024, _c, _r))\n98:                log(\"[trim] ERR %r\" % (e,))\n102:                log(\"[overlay] ERR %r\" % (e,))\n104:        log(\"tick ERR %r\" % (e,))\nYB_P35A_END\nYB_P35A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:10:44Z",
+    "elapsed_ms": 948,
+    "cmd_sha256": "fd60aaf7da3c3f24",
+    "cmd_len": 501,
+    "cmd_head": "echo YB_P35A_BEGIN; A=\"adb -s 192.168.43.103:5555 shell\"; ti"
+  }
+}
