@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35G_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; echo HOOK; timeout 15 $X \"grep -n face_guard $T/lx_recover.sh; ls -l $T/lx_recover.sh.bak_V35_20261225 $T/lx_face_guard.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo SG; timeout 15 grep -n \"ttsd2-edge\" $T/start-gateways.sh | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LIST; timeout 25 bash $T/start-gateways.sh --list 2>/dev/null | grep -i ttsd2 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo CNT; timeout 12 ps ax | grep -c \"[t]tsd2.py\"; echo FACES; timeout 25 $X \"/data/data/com.termux/files/usr/bin/python3 $T/lx_face_guard.py\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35G_END; echo YB_P35G_SEND_END",
+  "cmd": "echo YB_P35G_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; echo HOOK; timeout 15 $X \"grep -n face_guard $T/lx_recover.sh; ls -l $T/lx_recover.sh.bak_V35_20261225 $T/lx_face_guard.py\" | tr -cd \"\\11\\12\\15\\40-\\176\"; echo SG; timeout 15 grep -n \"ttsd2-edge\" $T/start-gateways.sh | tr -cd \"\\11\\12\\15\\40-\\176\"; echo LIST; timeout 25 bash $T/start-gateways.sh --list 2>/dev/null | grep -i ttsd2 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo CNT; timeout 12 ps ax | grep -c \"[t]tsd2.py\"; echo FACES; timeout 25 $X \"/data/data/com.termux/files/usr/bin/python3 $T/lx_face_guard.py\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35G_END; echo YB_P35G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:22:26Z",
+  "request_id": "8396103d-fa07-468c-aa38-04b948b4076c"
+}
