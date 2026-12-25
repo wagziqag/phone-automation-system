@@ -1,5 +1,5 @@
 {
- "step_index": 43,
+ "step_index": 47,
  "steps": [
   {
    "id": "S1",
@@ -396,6 +396,42 @@
    "artifacts": [
     "81d037251f50"
    ]
+  },
+  {
+   "id": "TP1",
+   "status": "done",
+   "input": "真发声A/B探针放行执行",
+   "output": "3 次发声 rc=0 (4443/3058/3070ms)；契约 rate1.0/zh/CN/讯飞；MUTE_GATE 与 WAKE_ARB 盖章",
+   "artifacts": [
+    "8337e3e84b87"
+   ]
+  },
+  {
+   "id": "TP2",
+   "status": "done",
+   "input": "连续段RMS与stream/语言码裁定",
+   "output": "F31-F33：4 变体 peak odd_rms 293.4/181.8/168.4/288.3；-s MUSIC 降峰值；zho 与 zh 均出声；KWS chunks 3917→3929 活跃、hits=0",
+   "artifacts": [
+    "65287f81d198"
+   ]
+  },
+  {
+   "id": "TP3",
+   "status": "done",
+   "input": "Y131-Y133排查与acoustic_verdict固化",
+   "output": "Y131 单段漏峰、Y132 ASR回环恒定'and 美有'不可判清晰度、Y133 断言文案；acoustic_verdict + facts.tts_probe + Z261-Z264 + 337/337",
+   "artifacts": [
+    "98d5ed0b0b2c"
+   ]
+  },
+  {
+   "id": "TP4",
+   "status": "done",
+   "input": "v29.5部署终验与收敛",
+   "output": "v29.5 部署 cfg_hash 必回读；TX_SUITE 12/12、VF_SUITE 14/14、MANIFEST 135/135、facts/redline ok",
+   "artifacts": [
+    "e254b0555586"
+   ]
   }
  ],
  "mqtt": {
@@ -426,5 +462,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T05:42:31Z"
+ "updated_at": "2026-12-25T06:18:21Z"
 }
