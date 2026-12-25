@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:24:10Z",
+  "schema_version": "2",
+  "cmd_id": "308c83bbe105",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "308c83bbe105",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Y6\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:1177:def _v29_legacy_approve_proposal(share, pid):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:3032:            self._send(200, approve_proposal(self._share(), body.get(\"id\")))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:4933:def v29_approve_proposal(share, pid, overrides=None):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:5398:            self._send(200, v29_approve_proposal(self._share(), body.get(\"id\"), body))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:5450:globals()[\"approve_proposal\"] = v29_approve_proposal\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:6045:    {\"name\": \"approve_proposal\", \"description\": \"批准一条 AI 提议（写）：传 id 与可选 notes\",\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:6047:     \"fn\": lambda share, args: v29_approve_proposal(share, str(args.get(\"id\") or \"\"), args)},\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:7580: \"get_observations\":\"查询观察记录\",\"reset_cooldown\":\"解除冷却\",\"approve_proposal\":\"批准提议\",\nZ_TREE\n            for _it in (_g.get(\"items\") or []):\n                if _it.get(\"featureId\"):\n                    _mapped.add(_it[\"featureId\"])\n        _approved_m = _registered_methods(share)\n        for _n in ((load_tree(share) or {}).get(\"nodes\") or []):\n            _fid = _n.get(\"featureId\", \"\")\n            if _fid and _fid in _mapped:\n                continue\n            stats[\"total\"] += 1\n                    \"fieldName\": field_val.get(\"fieldName\", field_key),\n                    \"label\": field_val.get(\"label\", field_key),\n                    \"sensitive\": field_val.get(\"sensitive\", False),\n                    \"featureId\": fid,\n                    \"registered\": bool(node.get(\"registered\", False) or _reg_match(fid, _approved)),\n                    \"status\": node.get(\"status\", \"UNKNOWN\"),\n                    \"kind\": node.get(\"kind\", \"feature\"),\n                    \"seen\": node.get(\"seen\", 0),\nZ_LIVE\nCS 138 12 ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS'] age 1192\nRS 1856 0 deferred None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:24:03Z",
+    "elapsed_ms": 560,
+    "cmd_sha256": "fff7afa34cd92438",
+    "cmd_len": 778,
+    "cmd_head": "echo SES_Y6; D=/data/data/com.termux/files/home/Sesame-AG; t"
+  }
+}
