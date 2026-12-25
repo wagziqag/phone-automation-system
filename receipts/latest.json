@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "50c645394962",
+  "id": "55503dd665f7",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_EFF1_BEGIN\nCS 120 7 8 age 61\nGATE {\"promotable\": 31, \"hold\": 419, \"blocked\": 0, \"reject\": 1, \"covered\": 44, \"effective\": 80} d_promotable 12 d_hold -12\nRS 1840 0 deferred writer_uid None\nSEEN 2991 d 0\nEV 200 nonzero_gain 0\nEND\n",
-  "output_b64": "U0VTX0VGRjFfQkVHSU4KQ1MgMTIwIDcgOCBhZ2UgNjEKR0FURSB7InByb21vdGFibGUiOiAzMSwgImhvbGQiOiA0MTksICJibG9ja2VkIjogMCwgInJlamVjdCI6IDEsICJjb3ZlcmVkIjogNDQsICJlZmZlY3RpdmUiOiA4MH0gZF9wcm9tb3RhYmxlIDEyIGRfaG9sZCAtMTIKUlMgMTg0MCAwIGRlZmVycmVkIHdyaXRlcl91aWQgTm9uZQpTRUVOIDI5OTEgZCAwCkVWIDIwMCBub256ZXJvX2dhaW4gMApFTkQK",
+  "output": "SES_SKILL1_BEGIN\nWRITTEN=7\nK2_DRY\nCANARY_FORCE_BEGIN\nFORCE 3 2\nCANARY_FORCE_END\nK3_PS\n13230 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\n15588 /data/data/com.termux/files/usr/bin/sh -c echo SES_SKILL1_BEGIN; B=/data/data/com.termux/files/END\n",
+  "output_b64": "U0VTX1NLSUxMMV9CRUdJTgpXUklUVEVOPTcKSzJfRFJZCkNBTkFSWV9GT1JDRV9CRUdJTgpGT1JDRSAzIDIKQ0FOQVJZX0ZPUkNFX0VORApLM19QUwoxMzIzMCBiYXNoIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRy9zZXJ2ZS1kZWJ1Zy9nYXRlX3RpY2suc2gKMTU1ODggL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9iaW4vc2ggLWMgZWNobyBTRVNfU0tJTEwxX0JFR0lOOyBCPS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9FTkQK",
   "stderr": "",
-  "received_at": "2026-12-25T02:04:48Z",
+  "received_at": "2026-12-25T02:05:44Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
