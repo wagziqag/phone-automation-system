@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T04:22:05Z",
+  "schema_version": "2",
+  "cmd_id": "73bfb626a8ad",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "73bfb626a8ad",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_R1\nSIZES sm 732 rt 117 fqnmap 426 extra 152 approved 63\nHIT_N 392\nHIT KMDKSignIn|KMDKSignUp|PDLqueryTaskList|PDLreceiveTaskAward|RandomScore|antBookRead.collectTaskPrize|antBookRead.queryMiniTaskCenterInfo|antBookRead.queryReaderForestEnergyInfo|antBookRead.queryTaskCenterPage|antBookRead.serviceTaskFinish|antBookRead.serviceTaskQuery|antBookRead.taskFinish|antDodo.collect|antDodo.finishTask|antDodo.receiveTaskAward|antDodo.taskList|antFarm.doFarmTask|antFarm.listFarmDrawTimesTask|antFarm.listFarmTask|antFarm.receiveFarmDrawTimesTaskAward|antFarm.receiveFarmTaskAward|antFarm.sign|antForest.collectEnergy|antForest.collectFriendGiftBox|antForest.finishCurrentTask|antForest.finishTask|antForest.harvestForestEnergy|antForest.harvest_forest_energy|antForest.produceForestEnergy|antForest.produce_forest_energy|antForest.queryEnergyRanking|antForest.queryForestEnergy|antForest.queryTaskList|antForest.queryTaskListV2|antForest.queryTopEnergyChallengeRanking|antForest.query_forest_energy|antForest.receiveTaskAward|antForest.receiveTaskAwardV2|antForest.transferEnergy|antMember.ballReceive|antMember.continueSignIn|antMember.forestTask|antMember.goldBillCollect|antMember.oceanTask|antMember.openBoxAward|antMember.queryAllStatusTaskList|antMember.queryMemberSigninCalendar|antMember.queryPointBallList|antMember.receiveAllPointByUser|antMember.receivePointByUser|antMember.signIn|antMember.signPageTaskList|antMember.signUp|antMember.signinCalendar|antMember.taskFinish|antMember.taskListQuery|antMember.taskListQueryV2|antMember.taskReceive|antOcean.collectEnergy|antOcean.finishTask|antOcean.queryTaskList|antOcean.receiveTaskAward|antOrchard.finishTask|antOrchard.orchardListTask|antOrchard.orchardSign|antOrchard.receiveTaskAward|antSports.collectBubble|antSports.completeTask|antSports.queryCoinTaskPanel|antSports.receiveCoinAsset|antSports.rewardReceive|antSports.signInCoinTask|antSports.signUpTask|antSports.userTaskComplete|antSports.userTaskGroupQuery|antStall.finishTask|antStall.rankCoinDonate|antStall.receiveTaskAward|antStall.signToday|antStall.taskAward|antStall.taskFinish|antStall.taskList|antiepSign|antiepsign|applyTask|applytask|assignFamilyMember|assignfamilymember|award|awardtask|ballReceive|batchReceivePointBall|batchSelfCollect|batchqueryexpirepointguideinfo|batchreceivepointball|batchselfcollect|beanQuerySignInProcess|beanSignInTrigger|checkin|chouchouleDoFarmTask|chouchouleListFarmTask|chouchouleReceiveFarmTaskAward|collect|collectAllCreditFeedback|collectAnimalRobEnergy|collectBatchEnergy|collectBubble|collectChickenDiary|collectCreditFeedback|collectDailyFoodMaterial|collectDailyLimitedFoodMaterial|collectEnergy|collectFriendGiftBox|collectInsuredGold|collectKitchenGarbage|collectManure|collectManurePot|collectProp|collectRebornEnergy|collectReplicaAsset\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T04:21:59Z",
+    "elapsed_ms": 276,
+    "cmd_sha256": "2135827d0940f7e5",
+    "cmd_len": 938,
+    "cmd_head": "echo SES_R1; timeout 45 python3 -c 'import json,os,time; S=\""
+  }
+}
