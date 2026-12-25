@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:48:47Z",
+  "schema_version": "2",
+  "cmd_id": "8128011e865c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8128011e865c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G28\nZ_CASES\nCASE com.alipay.antfarm.DrawPrize\n{\"ok\": false, \"rsp_ok\": false, \"error\": \"offline\", \"elapsed_ms\": 2025, \"response\": {\"ok\": false, \"dbg_offline\": true, \"rpc_mode\": \"plain\", \"raw\": \"\", \"reason\": \"offline\", \"id\": \"dryrun:1798181298703\"}}\nCASE queryPointCert\n{\"ok\": false, \"rsp_ok\": false, \"error\": \"offline\", \"elapsed_ms\": 1840, \"response\": {\"ok\": false, \"dbg_offline\": true, \"rpc_mode\": \"plain\", \"raw\": \"\", \"reason\": \"offline\", \"id\": \"dryrun:1798181300943\"}}\nCASE com.alipay.antfarm.collectChickenDiary\n{\"ok\": false, \"rsp_ok\": false, \"error\": \"offline\", \"elapsed_ms\": 2040, \"response\": {\"ok\": false, \"dbg_offline\": true, \"rpc_mode\": \"plain\", \"raw\": \"\", \"reason\": \"offline\", \"id\": \"dryrun:1798181303013\"}}\nZ_ARGS\n{\"ok\": false, \"rsp_ok\": false, \"error\": \"offline\", \"elapsed_ms\": 1490, \"response\": {\"ok\": false, \"dbg_offline\": true, \"rpc_mode\": \"plain\", \"raw\": \"\", \"reason\": \"offline\", \"id\": \"dryrun:1798181305404\"}}\nZ_HIST\nLAST25_OK 0\nERRS {\"not in whitelist\": 12, \"None\": 6, \"offline\": 6, \"risk_policy_c3_deny\": 1}\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_CHECK\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.133\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 41 OTHER_ERR 28 FEED_AGE 238\nTOP_ERR {\"not in whitelist\": 29, \"<urlopen error [Errno 111] Con\": 13, \"offline\": 9} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 29 RISK_ERR 23\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nVERDICT FREEZE NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:48:35Z",
+    "elapsed_ms": 17157,
+    "cmd_sha256": "cf1c29fdf0c1654a",
+    "cmd_len": 1214,
+    "cmd_head": "echo SES_G28; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
