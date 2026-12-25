@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_DUAL4_BEGIN; S=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo Q1_EXPLORE; timeout 12 find \"$S/explore\" -maxdepth 3 2>/dev/null | head -c 1200; echo; echo Q2_MODSTATUS; timeout 8 python3 -c 'import sys;print(open(sys.argv[1],encoding=\"utf8\",errors=\"ignore\").read().encode(\"unicode_escape\").decode(\"ascii\")[:300])' \"$S/ModuleStatus.json\"; echo Q3_LOGS; timeout 10 find \"$S/log\" -type f 2>/dev/null | head -c 600; echo; echo Q4_JAVASHARE; timeout 12 grep -rn 'getExternalStorage\\|storage/emulated\\|SHARE_DIR\\|sesame-TK' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server 2>/dev/null | head -c 1000; echo; echo Q5_PYSHARE; timeout 10 grep -rn 'SHARE *=\\|storage/emulated' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py /data/data/com.termux/files/home/Sesame-AG/serve-debug/_bridge.py 2>/dev/null | head -c 800; echo END",
+  "cmd": "echo SES_DUAL4_BEGIN; S=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo Q1_EXPLORE; timeout 12 find \"$S/explore\" -maxdepth 3 2>/dev/null | head -c 1200; echo; echo Q2_MODSTATUS; timeout 8 python3 -c 'import sys;print(open(sys.argv[1],encoding=\"utf8\",errors=\"ignore\").read().encode(\"unicode_escape\").decode(\"ascii\")[:300])' \"$S/ModuleStatus.json\"; echo Q3_LOGS; timeout 10 find \"$S/log\" -type f 2>/dev/null | head -c 600; echo; echo Q4_JAVASHARE; timeout 12 grep -rn 'getExternalStorage\\|storage/emulated\\|SHARE_DIR\\|sesame-TK' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server 2>/dev/null | head -c 1000; echo; echo Q5_PYSHARE; timeout 10 grep -rn 'SHARE *=\\|storage/emulated' /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py /data/data/com.termux/files/home/Sesame-AG/serve-debug/_bridge.py 2>/dev/null | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:28:15Z",
+  "request_id": "e311fe26-e465-46e7-8722-ccdc16d571ad"
+}
