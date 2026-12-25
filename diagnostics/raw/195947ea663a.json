@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:39:23Z",
+  "schema_version": "2",
+  "cmd_id": "195947ea663a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "195947ea663a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G22\nZ_BASE\n18:STATE = os.path.join(SH, \"state\")\n19:SIG = os.path.join(STATE, \"rpc_signatures.json\")\n20:OUT = os.path.join(STATE, \"gate3_state.json\")\n21:RULES = os.path.join(STATE, \"lint_rules.json\")\n22:SNAPD = os.path.join(STATE, \"gray_snapshots\")\n23:BASE = \"http://127.0.0.1:9527\"\nZ_RESOLVE\ndef resolve(item):\n    \"\"\"短名 -> FQN; 返回 (fqn|None, how)\"\"\"\n    sc = item.get(\"scope\") or {}\n    m = sc.get(\"method\") or item.get(\"method\") or \"\"\n    if not m:\n        return None, \"empty\"\n    low = m.lower()\n    by, lowidx, funcs = _indexes()\n    if low in lowidx:\n        return lowidx[low], \"fqn\"\n    hits = list(dict.fromkeys(funcs.get(low) or []))\n    if len(hits) == 1:\n        return hits[0], \"func\"\n    if len(hits) > 1:\n        mods = _module_of(item)\n        scored = sorted(((x, _affinity(x, mods)) for x in hits), key=lambda t: -t[1])\n        if scored and scored[0][1] > 0 and (len(scored) == 1 or scored[1][1] < scored[0][1]):\n            return scored[0][0], \"func+module\"\n        return None, \"ambiguous_%d\" % len(hits)\n    sfx = [f for f in by if f.lower().endswith(\".\" + low)]\n    if len(sfx) == 1:\n        return sfx[0], \"suffix\"\n    if len(sfx) > 1:\n        return None, \"suffix_ambiguous_%d\" % len(sfx)\n    return None, \"none\"\n\n\n# ---------- L1 Lint ----------\ndef lint(item):\n    R = rules()\n    sc = item.get(\"scope\") or {}\n    method = sc.get(\"method\") or item.get(\"method\") or \"\"\nZ_FQN\ndef _resolve_rpc_fqn(share, method):\n    \"\"\"short/simple name -> full rpc method used by Java requestString.\"\"\"\n    m = str(method or \"\").strip()\n    if not m:\n        return None, \"empty_method\"\n    if m.startswith(\"com.alipay.\"):\n        return m, \"\"\n    if m.startswith(\"alipay.\"):\n        return \"com.\" + m, \"\"\n    mp = {}\n    try:\n        with open(os.path.join(share, \"config\", \"rpc_fqn_map.json\"), encoding=\"utf-8\") as f:\n            mp = (json.load(f) or {}).get(\"map\") or {}\n    except Exception:\n        mp = {}\n    cand = mp.get(m.lower()) or []\n    if len(cand) == 1:\n        return cand[0], \"\"\n    if len(cand) > 1:\n        return None, \"ambiguous_method: \" + \"|\".join(cand)\n    return None, \"no_fqn_mapping: \" + m\n\n\nZ_BOOT\nP 9679 sh /data/data/com.termux/files/home/dsh_direct_keep.sh\nP 9693 sh /data/data/com.termux/files/home/omni_gw_keep_v3.sh\nP 10080 python3 -u explore_server.py\nP 11796 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\nP 29994 /data/data/com.termux/files/usr/bin/sh -c echo SES_G22; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_BASE; timeout 12 sed -n '1,30p' $D/gate3.py | grep -n 'BASE\\|STATE\\|WHITELIST' ; echo Z_RESOLVE; timeout 12 sed -n '89,\nP 30003 timeout 20 python3 -c import glob,os; out=[]; [out.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:240])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if any(k in open(p,\"rb\").read() for k in (b\"gate\nP 30005 python3 -c import glob,os; out=[]; [out.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:240])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if any(k in open(p,\"rb\").read() for k in (b\"gate_tick\",b\"ex\nZ_SCRIPTS\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/watchdog_9527.sh\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:39:20Z",
+    "elapsed_ms": 396,
+    "cmd_sha256": "87c502155478980f",
+    "cmd_len": 876,
+    "cmd_head": "echo SES_G22; D=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
