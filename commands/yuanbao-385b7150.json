@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P35O_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; timeout 15 $X \"grep -n _ports $T/wake_daemon.py | head -2; ps -A -o PID,PPID,ARGS | grep wake_daemon | grep -v grep; tail -2 /sdcard/LX04/wake.log; grep -c tts-retry /sdcard/LX04/wake.log; ls $T/*.bak_V35_20261225\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35O_END; echo YB_P35O_SEND_END",
+  "cmd": "echo YB_P35O_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T=/data/data/com.termux/files/home; timeout 15 $X \"grep -n _ports $T/wake_daemon.py | head -2; ps -A -o PID,PPID,ARGS | grep wake_daemon | grep -v grep; tail -2 /sdcard/LX04/wake.log; grep -c tts-retry /sdcard/LX04/wake.log; ls $T/*.bak_V35_20261225\" 2>&1 | tr -cd \"\\11\\12\\15\\40-\\176\"; echo YB_P35O_END; echo YB_P35O_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:38:00Z",
+  "request_id": "385b7150-575f-4514-891e-1a12645c263a"
+}
