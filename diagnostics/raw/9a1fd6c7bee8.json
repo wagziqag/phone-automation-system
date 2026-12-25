@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:21:00Z",
+  "schema_version": "2",
+  "cmd_id": "9a1fd6c7bee8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9a1fd6c7bee8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[VIS1_BEGIN]\n[VIS1_BEGIN]\n[ZIP] 235020\n[VERIFY] 包内 VERSION=v27.9 cfg_hash=5e28277c77a1fe36117a28d0e0f6098ab9dcd651404731f11ce840afb13340ef\n[END]\n[DESK_SENSE]\n\"foreground_pkg\": \"com.xiaomi.micolauncher\"\n\"node_count\": 3\n\"pointer_events_none\": true\n\"world_poll\": true\n\"pixel_capture\": false\n[HIT_THROUGH]\n{\"verdict\": true, \"bad\": [], \"contract\": {\"schema_ver\": 1, \"render_layer\": \"com.lx04.capsule 自身 WebView / 目标态 LiveWallpaper\", \"transparent_layer\": {\"web\": \"pointer-events:none (#bubble 已现成)\", \"native_hint\": \"FLAG_NOT_TOUCHABLE（仅配置建议，不新增窗口）\"}, \"hit_area\": {\"source\": \"moc3 内嵌 HitArea/HitArea2 + Id/Name\", \"no_index\": true, \"cdi3\": false, \"note\": \"命中定义内嵌 moc3；不补 index、不改 model3.json 结构\"}, \"forbidden\": [\"TYPE_APPLICATION_OVERLAY 常驻窗口\", \"全屏触摸拦截\", \"force-stop 桌面\", \"截屏/MediaProjection\"], \"zero_overlay\": true, \"single_avatar\": \"haru\"}, \"observed\": {\"foreground_pkg\": \"com.xiaomi.micolauncher\", \"clickable_nodes\": 0, \"pointer_events_none\": true, \"haru_model3\": true}, \"desk_click_eaten\": false, \"apk_modified\": false, \"overlay_added\": false, \"lx04_process_added\": false, \"emit\": true, \"path\": \"hit_through_contract.json\"}\n[HIT_THROUGH_END]\n[VISUAL_DOMAIN]\n[V1_桌面感知] OK {\"pkg\": \"com.xiaomi.micolauncher\", \"nodes\": 3, \"texts\": [\"11:20\", \"12月25日 周五\", \"7°\"], \"clickable\": 0}\n[V2_研究在MI9] OK {\"no_screenshot\": true, \"no_model_call\": true, \"l3_l4_blocked\": true}\n[V3_世界热更新钩子] OK {\"poll\": true, \"gen\": 2704, \"bubble_api\": true}\n[V4_点击穿透契约] OK {\"bad\": [], \"no_index\": true, \"zero_overlay\": true, \"desk_click_eaten\": false}\n[V5_热更新基线pass] FAIL {\"version\": 1, \"payload\": [\"config/hit.json\", \"world.json\"]}\n[V6_篡改包拒绝] FAIL {\"reason\": \"sha_mismatch\", \"sha_mismatch\": [\"world.json\"]}\n[V7_版本不递增拒绝] FAIL {\"manifest_version\": 0, \"current_version\": 0}\n[V8_禁入清单拒绝] FAIL {\"hits\": []}\n[V9_原子切换与回读] OK {\"current\": 1, \"stage\": \"v1\", \"rollback_to\": null}\n[VISUAL_DOMAIN] PASS=5 FAIL=4 ['V5_热更新基线pass', 'V6_篡改包拒绝', 'V7_版本不递增拒绝', 'V8_禁入清单拒绝']\n[VISUAL_DOMAIN_END]\n[PET_LINK]\n\"weights_mutated\": false\n\"S7_sent\": true\n\"feedback_text\": \"午，我刚在房间待了会儿\"\n\"weights_mutated\": false\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v27.9\", \"declared\": 127, \"verified\": 127, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v27.9\", \"issues\": [], \"ok\": true, \"applied\": false}\n[VIS1_END]\nEND\n[VIS1_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:20:54Z",
+    "elapsed_ms": 5262,
+    "cmd_sha256": "3339e5bb6d17fa2d",
+    "cmd_len": 1587,
+    "cmd_head": "echo [VIS1_BEGIN]; echo [VIS1_BEGIN]; cd $HOME; timeout 30 c"
+  }
+}
