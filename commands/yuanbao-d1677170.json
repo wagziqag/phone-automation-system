@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_999B; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo CFG_TREE; timeout 15 find $B/config -maxdepth 2 -type f -printf '%p %s %TY-%Tm-%Td %TH:%TM:%TS\\n' 2>/dev/null | head -30; echo LOG_TREE; timeout 15 find $B/log -maxdepth 2 -type f -printf '%p %s %TY-%Tm-%Td %TH:%TM:%TS\\n' 2>/dev/null | head -30; echo EXP_TREE; timeout 15 find $B/explore -maxdepth 3 -type f -printf '%p %s\\n' 2>/dev/null | head -40; echo END",
+  "cmd": "echo SES_999B; B=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo CFG_TREE; timeout 15 find $B/config -maxdepth 2 -type f -printf '%p %s %TY-%Tm-%Td %TH:%TM:%TS\\n' 2>/dev/null | head -30; echo LOG_TREE; timeout 15 find $B/log -maxdepth 2 -type f -printf '%p %s %TY-%Tm-%Td %TH:%TM:%TS\\n' 2>/dev/null | head -30; echo EXP_TREE; timeout 15 find $B/explore -maxdepth 3 -type f -printf '%p %s\\n' 2>/dev/null | head -40; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:45:19Z",
+  "request_id": "d1677170-ddd5-4ad1-9353-d44ed33f9c9a"
+}
