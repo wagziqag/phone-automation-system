@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_F2; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook; echo CD_FN; timeout 14 grep -n 'class\\|fun \\|static \\|const\\|val \\|isGlobalBlocked\\|setBypass\\|record\\|check' $P/CooldownManager.java | head -40; echo REC; timeout 14 grep -n 'class\\|C1\\|C2\\|C3\\|classify\\|RISK\\|risk\\|static ' $P/rpc/RpcErrorClassifier.java | head -40; echo THR; timeout 14 grep -n 'class\\|fun \\|static \\|const\\|delay\\|gap\\|interval' $P/../extension/throttle/TaskThrottleManager.java | head -40; echo END",
+  "cmd": "echo SES_F2; P=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook; echo CD_FN; timeout 14 grep -n 'class\\|fun \\|static \\|const\\|val \\|isGlobalBlocked\\|setBypass\\|record\\|check' $P/CooldownManager.java | head -40; echo REC; timeout 14 grep -n 'class\\|C1\\|C2\\|C3\\|classify\\|RISK\\|risk\\|static ' $P/rpc/RpcErrorClassifier.java | head -40; echo THR; timeout 14 grep -n 'class\\|fun \\|static \\|const\\|delay\\|gap\\|interval' $P/../extension/throttle/TaskThrottleManager.java | head -40; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T05:12:02Z",
+  "request_id": "5a83dfa4-f7f1-4b25-abe6-87c3b78ae906"
+}
