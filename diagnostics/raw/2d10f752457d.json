@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:16:44Z",
+  "schema_version": "2",
+  "cmd_id": "2d10f752457d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2d10f752457d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G11\nPA_KEYS [\"items\", \"schema\", \"updated\", \"revision\"] N 584\nITEM {\"id\": \"AP-cand-ancientTree-districtDetail\", \"type\": \"adapter\", \"title\": \"\\u9002\\u914d ancientTree.districtDetail\\uff08district\\u8be6\\u60c5\\uff09\", \"scope\": {\"module\": \"ancientTree\", \"method\": \"districtDetail\", \"module_cn\": \"\\u53e4\\u6811\", \"param_names\": [\"districtCode\"], \"risk_level\": \"LOW\", \"dryrunable\": true, \"adapt_status\": \"unparameterized\", \"dryrun_plan\": {\"mutating\": false, \"source\": \"a1_bridge_v1\", \"built_at\": 1794752730532, \"mode\": \"adapter\", \"route\": \"ready\", \"reason\": \"rpc_call_bridge_available\", \"rpc_method\": \"com.alipay.greenmatrix.rpc.h5.an\nITEM {\"id\": \"AP-cand-ancientTree-homePage\", \"type\": \"adapter\", \"title\": \"\\u9002\\u914d ancientTree.homePage\\uff08\\u9996\\u9875\\u9875\\u9762\\uff09\", \"scope\": {\"module\": \"ancientTree\", \"method\": \"homePage\", \"module_cn\": \"\\u53e4\\u6811\", \"param_names\": [\"selectCityCode\"], \"risk_level\": \"LOW\", \"dryrunable\": true, \"adapt_status\": \"unparameterized\", \"dryrun_plan\": {\"mutating\": false, \"source\": \"a1_bridge_v1\", \"built_at\": 1794752730532, \"mode\": \"adapter\", \"route\": \"ready\", \"reason\": \"rpc_call_bridge_available\", \"rpc_method\": \"com.alipay.antdodo.rpc.h5.homePage\", \"rpc_sh\nWITH_PARAM 0 NONE\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nWHITELIST_ADD def _marvis_rpc_whitelist_add(share, body):\n    \"\"\"追加方法到手动白名单 config/rpc_whitelist_extra.json（去重）。\"\"\"\n    ms = (body or {}).get(\"methods\") or []\n    if not isinstance(ms, list) or not ms:\n        return {\"ok\": False, \"error\": \"methods list required\"}\n    path = os.path.join(share, \"config\", \"rpc_whitelist_extra.json\")\n    extra = load_json(path, []) or []\n    if not isinstance(extra, list):\n        extra = []\n    cur = {str(x).strip().lower() for x in extra if isinstance(x, str) and x.strip()}\n    added = []\n    for m in ms:\n        m = str(m).strip()\n        if not m:\n            continue\n        low = m.lower()\n        if low in cur:\n            continue\n        extra.append(m)\n        cur\nFMAP_TOP {\"generated_at\": \"2026-11-27T17:11:58\", \"source\": \"legalize(152 keys) + whitelist_fqn_fill(27) @20261116_001926 + p1_pool_scan(106) @20261127_171158\", \"java_fqn\": 151, \"short_keys\": 420, \"fqn_total\": 330, \"ambiguous_keys\": 4, \"unresolved_short\": 998, \"stats\": {\"unique\": 294, END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:16:41Z",
+    "elapsed_ms": 295,
+    "cmd_sha256": "b1ca63ed95babff5",
+    "cmd_len": 1602,
+    "cmd_head": "echo SES_G11; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
