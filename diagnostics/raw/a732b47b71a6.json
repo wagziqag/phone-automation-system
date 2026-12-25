@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:09:44Z",
+  "schema_version": "2",
+  "cmd_id": "a732b47b71a6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a732b47b71a6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G7\nLIB_SIZES {\"fqn_map\": 426, \"whitelist124\": 121, \"extra\": 150, \"approved_rpc\": 7, \"proposals_active\": 444, \"saved_methods\": 0, \"runtime\": 140, \"tree_observe\": 140, \"contracts\": 6, \"version_diff\": 5}\nRT_N 140 SM_N 0 PA_N 444 TREE_N 140\nFMAP_NOT_WL 306 [\"acceptgift\", \"account\", \"actioncode\", \"activity\", \"advertisement\", \"ancie\", \"antiepsign\", \"applygoldanimalcert\", \"applytask\", \"awardtask\", \"ballqueryv1\", \"batchqueryexpirepointguideinfo\", \"batchreceivepointball\", \"batchselfcollect\", \"buy\", \"buymallitem\"]\nFMAP_NOT_EX 339 [\"acceptgift\", \"account\", \"achievebesharep2p\", \"actioncode\", \"activity\", \"ancie\", \"applygoldanimalcert\", \"applytask\", \"assignfamilymember\", \"award\", \"awardtask\", \"ballqueryv1\", \"batchinvitep2p\", \"batchqueryexpirepointguideinfo\", \"batchreceivepointball\", \"buy\"]\nWL_NOT_FMAP 1 [\"queryenvironmentcertdetaillist\"]\nFMAP_NOT_AP 426 [\"acceptgift\", \"account\", \"achievebesharep2p\", \"actioncode\", \"activity\", \"advertisement\", \"ancie\", \"antiepsign\", \"applygoldanimalcert\", \"applytask\", \"assignfamilymember\", \"award\"]\nFMAP_NOT_PA 207 [\"account\", \"activity\", \"advertisement\", \"ancie\", \"antiepsign\", \"award\", \"awardtask\", \"batchinvitep2p\", \"batchqueryexpirepointguideinfo\", \"batchselfcollect\", \"buy\", \"buymallitem\"]\nFMAP_NOT_CT 420 [\"acceptgift\", \"account\", \"achievebesharep2p\", \"actioncode\", \"activity\", \"advertisement\", \"ancie\", \"antiepsign\", \"applygoldanimalcert\", \"applytask\", \"assignfamilymember\", \"award\"]\nFMAP_NOT_TREE 287 [\"acceptgift\", \"achievebesharep2p\", \"actioncode\", \"advertisement\", \"ancie\", \"antiepsign\", \"applygoldanimalcert\", \"applytask\", \"assignfamilymember\", \"award\", \"awardtask\", \"ballqueryv1\"]\nRT_NOT_FMAP 23 [\"batchapplytask\", \"consult\", \"consultfloor\", \"consultpointbenefitactivity\", \"consulttrigger\", \"consulttriggerbatch\", \"fatigue\", \"joinactivity\", \"jshook_engine\", \"list\", \"pushactivity\", \"queryguide\", \"queryindexnavibenefitflowv2\", \"querylistv3\", \"querymemberhometabinfo\", \"querysigninbenefittraction\"]\nPA_NOT_FMAP 225 [\"82\", \"<model>\", \"animalreserve\", \"animalsleepnow\", \"animalwakeupnow\", \"answerquestion\", \"ballreceive\", \"batchhireanimal\", \"batchhireanimalrecommend\", \"batchstealfriend\", \"beanexchange\", \"beanexchangebubbleboost\"]\nSM_NOT_FMAP 0 []\nCT_NOT_FMAP 0 []\nFMAP_VALUE_TYPES {\"list\": 50}\nFMAP_SAMPLE {\"acceptgift\": \"['com.alipay.antfarm.acceptGift']\", \"account\": \"['alipay.tiyubiz.user.asset.query.account']\", \"actioncode\": \"['alipay.mrchservbase.task.query.by.actioncode']\"}\nAGE_S {'fmap': 5528, 'extra': 415, 'wl': 2345604, 'ap': 8679, 'pa': 123, 'ct': 5491}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:09:37Z",
+    "elapsed_ms": 352,
+    "cmd_sha256": "21f903d84cfd1a69",
+    "cmd_len": 6835,
+    "cmd_head": "echo SES_G7; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
