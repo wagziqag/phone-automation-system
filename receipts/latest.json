@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "53ed97e12cf9",
+  "id": "bba9c3aae8b4",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P38D_BEGIN\n[VARIANT_1 zh-CN full]\nRC=0 DUR=12s\n[VARIANT_2 no -l full]\nRC=0 DUR=12s\n[VARIANT_3 zh pure-chinese]\nRC=0 DUR=16s\n[VARIANT_4 zh with -s MUSIC full]\nRC=0 DUR=36s\n[HB]\n{\"ts\":1798180339,\"rms\":5,\"peak\":22,\"quiet\":314,\"thr\":200,\"floor\":60,\"ring\":\"5,4,7,6,5,6,5,5\",\"state\":\"gated\",\"paused\":false}YB_P38D_END\nYB_P38D_SEND_END\n",
-  "output_b64": "WUJfUDM4RF9CRUdJTgpbVkFSSUFOVF8xIHpoLUNOIGZ1bGxdClJDPTAgRFVSPTEycwpbVkFSSUFOVF8yIG5vIC1sIGZ1bGxdClJDPTAgRFVSPTEycwpbVkFSSUFOVF8zIHpoIHB1cmUtY2hpbmVzZV0KUkM9MCBEVVI9MTZzCltWQVJJQU5UXzQgemggd2l0aCAtcyBNVVNJQyBmdWxsXQpSQz0wIERVUj0zNnMKW0hCXQp7InRzIjoxNzk4MTgwMzM5LCJybXMiOjUsInBlYWsiOjIyLCJxdWlldCI6MzE0LCJ0aHIiOjIwMCwiZmxvb3IiOjYwLCJyaW5nIjoiNSw0LDcsNiw1LDYsNSw1Iiwic3RhdGUiOiJnYXRlZCIsInBhdXNlZCI6ZmFsc2V9WUJfUDM4RF9FTkQKWUJfUDM4RF9TRU5EX0VORAo=",
+  "output": "SES_G19\nPUT_OK\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nNEAR120_ERR_CLASS {\"OTHER\": 21, \"MISSING_WL\": 6, \"FQN_NOT_NORMALIZED\": 27, \"AMBIG\": 2}\nPOLICY_NOTED 1798180377\nIDEMPOTENT SRC_FQN 348 SRC_PARAM 9\nIDEMPOTENT ADD_FMAP 0 ADD_CT 0 ADD_EXTRA 0 ADD_PA 0\nCS_HIT 165 PASS 16 DONE 41 LAST [\"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\", \"SKIP_NOT_WHITELISTED\"]\nRS_ITER 1877 ACC 0 WRITER_UID None\nVIEW_FINAL 631\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1877 d_iter 43\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+  "output_b64": "U0VTX0cxOQpQVVRfT0sKW3YyMF0gcmVhbCBiYWNrZW5kczogb2JzZXJ2YXRpb25zL3RlbGVtZXRyeS9ob29rL2Fzc2VydGlvbnMvdGVtcGxhdGVzClt2MjRdIGhvb2sgaW5nZXN0IHJlYWR5OiBQT1NUIC9hcGkvaG9vay9mZWVkIC0+IHJwYy9ob29rX2ZlZWQuanNvbmwKW3YzNV0ganNob29rIHByb2JlcyArIGNvbXBhdCBtYXRyaXggcmVhZHk6IC9hcGkvanNob29rL3Byb2JlcyAvYXBpL2NvbXBhdC9zdGF0dXMKW3Y1NV0gaG9vayBhbGlhcyByZWFkeTogUE9TVCAvaG9vayAtPiBycGMvaG9va19mZWVkLmpzb25sClt2NThdIGhvb2sgZmVlZCBmaXggcmVhZHk6IHNpbmNlPW1zIC8gYXNjIC8gdGFpbC1saW1pdApbdjU5XSDpnaLmnb/mlbDmja7lsYLlt7Loo4Xovb0KTkVBUjEyMF9FUlJfQ0xBU1MgeyJPVEhFUiI6IDIxLCAiTUlTU0lOR19XTCI6IDYsICJGUU5fTk9UX05PUk1BTElaRUQiOiAyNywgIkFNQklHIjogMn0KUE9MSUNZX05PVEVEIDE3OTgxODAzNzcKSURFTVBPVEVOVCBTUkNfRlFOIDM0OCBTUkNfUEFSQU0gOQpJREVNUE9URU5UIEFERF9GTUFQIDAgQUREX0NUIDAgQUREX0VYVFJBIDAgQUREX1BBIDAKQ1NfSElUIDE2NSBQQVNTIDE2IERPTkUgNDEgTEFTVCBbIlNLSVBfTk9UX1dISVRFTElTVEVEIiwgIlNLSVBfTk9UX1dISVRFTElTVEVEIiwgIlNLSVBfTk9UX1dISVRFTElTVEVEIl0KUlNfSVRFUiAxODc3IEFDQyAwIFdSSVRFUl9VSUQgTm9uZQpWSUVXX0ZJTkFMIDYzMQpaX0RPRApET0RfQkVHSU4Kd3JpdGVyX3VpZCBOb25lIGl0ZXIgMTg3NyBkX2l0ZXIgNDMKYWNjZXB0ZWQgMCBub256ZXJvX2dhaW4gMCBzZWVuX2RlbHRhIDAKbGFzdFZlcmRpY3QgZGVmZXJyZWQgZXZfbGFzdCBpbmNvbmNsdXNpdmUKRE9EX0VORApFTkQK",
   "stderr": "",
-  "received_at": "2026-12-25T06:32:20Z",
+  "received_at": "2026-12-25T06:32:58Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
