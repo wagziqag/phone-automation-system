@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:59:59Z",
+  "schema_version": "2",
+  "cmd_id": "6f80255d599e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6f80255d599e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P42K_BEGIN\n[AB]\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 510, in read\n    s = self._safe_read(self.length)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 667, in _safe_read\n    data = self.fp.read(cursize)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\nTimeoutError: timed out\n[END]\nYB_P42K_END\nYB_P42K_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:59:55Z",
+    "elapsed_ms": 19642,
+    "cmd_sha256": "d00533a1c42d7d0a",
+    "cmd_len": 1968,
+    "cmd_head": "echo YB_P42K_BEGIN; echo IyEvYmluL3NoCkE9ImFkYiAtcyAxOTIuMTY"
+  }
+}
