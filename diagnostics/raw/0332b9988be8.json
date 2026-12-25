@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T07:47:27Z",
+  "schema_version": "2",
+  "cmd_id": "0332b9988be8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0332b9988be8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_H11\nPUT_OK\nERRFIELD_OCCURRENCES 5\nERRFIELD_FIXED\nZ_FINAL\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.033\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 89 OTHER_ERR 50 FEED_AGE 2725\nNORMALIZATION_ERR 1 RISK_ERR 0 ENV_DEGRADED 57 RATE_POLLUTED True\nENV_OR_POLICY_ERR 57 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 0\nPOST_FIX_N 59 OK 2 RATE 0.034 NORM_ERR 0 ERRS {\"?\": 29, \"offline\": 27, \"risk_policy_c3_deny\": 1}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_DOD\nDOD_BEGIN\nwriter_uid None iter 1887 d_iter 53\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T07:47:21Z",
+    "elapsed_ms": 9362,
+    "cmd_sha256": "c08c0ca97c7d8d5a",
+    "cmd_len": 1045,
+    "cmd_head": "echo SES_H11; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
