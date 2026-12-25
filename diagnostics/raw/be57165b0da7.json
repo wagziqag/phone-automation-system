@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T01:44:36Z",
+  "schema_version": "2",
+  "cmd_id": "be57165b0da7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be57165b0da7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_MW1_BEGIN\nS 0 now 1798162998 iter 1828 lastRun 1798162952481 mtime 1798162952 uid 10246 gid 9997\nS 1 now 1798163007 iter 1828 lastRun 1798163000589 mtime 1798162952 uid 10246 gid 9997\nS 2 now 1798163016 iter 1828 lastRun 1798163000589 mtime 1798162952 uid 10246 gid 9997\nS 3 now 1798163025 iter 1828 lastRun 1798163000589 mtime 1798162952 uid 10246 gid 9997\nS 4 now 1798163034 iter 1828 lastRun 1798163000589 mtime 1798162952 uid 10246 gid 9997\nS 5 now 1798163043 iter 1828 lastRun 1798163000589 mtime 1798162952 uid 10246 gid 9997\nS 6 now 1798163052 iter 1828 lastRun 1798163048682 mtime 1798162952 uid 10246 gid 9997\nS 7 now 1798163061 iter 1828 lastRun 1798163048682 mtime 1798162952 uid 10246 gid 9997\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T01:44:30Z",
+    "elapsed_ms": 72349,
+    "cmd_sha256": "de4a2d3ce7ee0259",
+    "cmd_len": 448,
+    "cmd_head": "echo SES_MW1_BEGIN; timeout 85 python3 -c 'import json,os,ti"
+  }
+}
