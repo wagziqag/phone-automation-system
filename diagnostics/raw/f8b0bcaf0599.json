@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T06:11:26Z",
+  "schema_version": "2",
+  "cmd_id": "f8b0bcaf0599",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f8b0bcaf0599",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G8\nF state/approved_rpc.json TYPE dict BYTES 30716 AGE 8781\n  KEYS [\"version\", \"methods\", \"updated_at\", \"backfilled_at\", \"backfill_note\", \"p69_quarantine_at\", \"p69_quarantine_note\"]\n  VAL version 1\n  VAL methods {\"AnimalConsumeProp\": {\"proposal_id\": \"cand:antForest:AnimalConsumeProp\", \"approved_at\": 1792262094933, \"source\": \"approve\", \"module\": \"antForest\", \"risk\": \"HIGH\", \"rate_limit_ms\": 60000, \"scene\": \"\", \"desc\": \"\\u65e0\\u89c2\\u6d4b\\u6837\\u672c\nF state/saved_methods.json TYPE dict BYTES 31838 AGE 128\n  KEYS [\"queryCoinTaskPanel\", \"completeExerciseTasks\", \"sportsCheck_in\", \"queryCoinBubbleModule\", \"receiveCoinAsset\", \"queryMyHomePage\", \"join\", \"openAndJoinFirst\", \"go\", \"openTreasureBox\"]\n  VAL queryCoinTaskPanel \"\\u67e5\\u8be2\\u91d1\\u5e01\\u4efb\\u52a1\\u9762\\u677f\"\n  VAL completeExerciseTasks \"\\u5b8c\\u6210ExerciseTasks\"\nMISS config/saved_methods.json\nF state/dryrun_whitelist.json TYPE dict BYTES 5253 AGE 2345706\n  KEYS [\"updated\", \"src\", \"methods\"]\n  VAL updated 1795833373587\n  VAL src \"gate3.init_whitelist\"\nF config/rpc_whitelist_extra.json TYPE list BYTES 3433 AGE 517\n  LEN 152 SAMPLE [\"queryCoinTaskPanel\", \"completeExerciseTasks\"]\nFMAP 426 AMBIG 19 SAMPLE {\"consumeprop\": [\"alipay.antdodo.rpc.h5.consumeProp\", \"alipay.antforest.forest.h5.consumeProp\"], \"exchangebenefit\": [\"com.alipay.alipaymember.biz.rpc.exchange.h5.exchangeBenefit\", \"com.alipay.antcommonweal.exchange.h5.exchangeBenefit\"], \"exchangetree\": [\"alipay.antmember.forest.h5.exchangeTree\", \"al\nFMAP_SINGLE 407\nTREE_RO 155 SAMPLE [{\"featureId\": \"rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"kind\": \"rpc_observe\", \"seen\": \"30\"}, {\"featureId\": \"rpc_observe:alipay.iblib.channel.data\", \"kind\": \"rpc_observe\", \"seen\": \"106\"}, {\"featureId\": \"rpc_observe:com.alipay.antfarm.orchardIndex\", \"kind\": \"rpc_observe\", \"seen\": \"30\"}]\n[v20] real backends: observations/telemetry/hook/assertions/templates\n[v24] hook ingest ready: POST /api/hook/feed -> rpc/hook_feed.jsonl\n[v35] jshook probes + compat matrix ready: /api/jshook/probes /api/compat/status\n[v55] hook alias ready: POST /hook -> rpc/hook_feed.jsonl\n[v58] hook feed fix ready: since=ms / asc / tail-limit\n[v59] 面板数据层已装载\nVIEW621 621 TYPE list SAMPLE [\"acceptgift\", \"achievebesharep2p\", \"actioncode\"]\nRPCCALL_FILES 17 [\"DebugRpcCall.java\", \"ReserveRpcCall.java\", \"AntSportsRpcCall.kt\", \"ReadingDadaRpcCall.kt\", \"AntStallRpcCall.kt\", \"AntForestRpcCall.java\", \"GreenFinanceRpcCall.java\", \"AntDodoRpcCall.java\", \"DadaDailyRpcCall.java\", \"AntFarmRpcCall.java\", \"Credit2101RpcCall.kt\", \"AntCooperateRpcCall.kt\"]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T06:11:20Z",
+    "elapsed_ms": 578,
+    "cmd_sha256": "6b48ef1cbfbce7a0",
+    "cmd_len": 3601,
+    "cmd_head": "echo SES_G8; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
