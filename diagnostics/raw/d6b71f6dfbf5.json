@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:27:32Z",
+  "schema_version": "2",
+  "cmd_id": "d6b71f6dfbf5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6b71f6dfbf5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P35I_BEGIN\nBAK\nBAK_OK\nPATCH\nWD_PATCH_OK\n413:        _ports = [18915]  # v35 edge-tts main; system TTS fallback; sherpa 18918 unused\n414:        for _port in _ports:\nRESTART\nKILL 18520\nNEWPROC\n 5320 18264 python3 /data/data/com.termux/files/home/wake_daemon.py\nRETRY\n11015\n2026-12-25 13:26:46 [tts-retry +1107s] p18918 1 ConnectionRefusedError(111, 'Connection refused')\n2026-12-25 13:27:22 [boot +0s] daemon up pid=5320 asr=True say=True agent=True stream=0\nYB_P35I_END\nYB_P35I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:27:23Z",
+    "elapsed_ms": 20441,
+    "cmd_sha256": "7889d12e2310c28f",
+    "cmd_len": 1683,
+    "cmd_head": "echo YB_P35I_BEGIN; X=\"adb -s 192.168.43.103:5555 shell\"; T="
+  }
+}
