@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R15; D=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo LOGS; timeout 20 grep -rl 'RPC签到领积分\\|claimAll\\|doRpcSignInClaim\\|totalPoints' $D/log $D/explore/state $D/explore/config 2>/dev/null | head -10; echo HITS; timeout 20 grep -rh 'RPC签到领积分\\|claimAll\\|totalPoints' $D/log 2>/dev/null | tail -6 | head -c 400; echo Z_CHECK; timeout 30 python3 /data/data/com.termux/files/home/Sesame-AG/backup/newrpc_chain_check.py 2>&1 | head -c 600; echo END",
+  "cmd": "echo SES_R15; D=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; echo LOGS; timeout 20 grep -rl 'RPC签到领积分\\|claimAll\\|doRpcSignInClaim\\|totalPoints' $D/log $D/explore/state $D/explore/config 2>/dev/null | head -10; echo HITS; timeout 20 grep -rh 'RPC签到领积分\\|claimAll\\|totalPoints' $D/log 2>/dev/null | tail -6 | head -c 400; echo Z_CHECK; timeout 30 python3 /data/data/com.termux/files/home/Sesame-AG/backup/newrpc_chain_check.py 2>&1 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:39:50Z",
+  "request_id": "3e5d70b5-c7dd-46bc-9739-e7a086622685"
+}
