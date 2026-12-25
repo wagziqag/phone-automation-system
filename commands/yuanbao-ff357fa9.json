@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_X6; timeout 30 python3 -c 'import json,urllib.request; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; m=[str(x) for x in json.load(open(S+\"/dryrun_whitelist.json\")).get(\"methods\") or []]; b=json.dumps({\"methodName\":\"zzz_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); w=set(str(x).lower() for x in (json.loads(urllib.request.urlopen(r,timeout=10).read().decode()).get(\"whitelist\") or [])); tail=[x.split(\".\")[-1].split(\"#\")[-1].lower() for x in m]; hit=[x for x in tail if x in w or any(x in y for y in w)]; print(\"TAIL_HIT\",len(hit),\"/\",len(m)); print(\"MISS_SAMPLE\",[x[:26] for x in tail if x not in w and not any(x in y for y in w)][:10]); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; print(\"NEW5_TAIL_IN_617\",[k for k in K if k in w or any(k in y for y in w)])' 2>&1 | head -c 900; echo END",
+  "cmd": "echo SES_X6; timeout 30 python3 -c 'import json,urllib.request; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; m=[str(x) for x in json.load(open(S+\"/dryrun_whitelist.json\")).get(\"methods\") or []]; b=json.dumps({\"methodName\":\"zzz_probe\",\"requestData\":{}}).encode(); r=urllib.request.Request(\"http://127.0.0.1:9527/api/dryrun/execute\",data=b,headers={\"Content-Type\":\"application/json\"},method=\"POST\"); w=set(str(x).lower() for x in (json.loads(urllib.request.urlopen(r,timeout=10).read().decode()).get(\"whitelist\") or [])); tail=[x.split(\".\")[-1].split(\"#\")[-1].lower() for x in m]; hit=[x for x in tail if x in w or any(x in y for y in w)]; print(\"TAIL_HIT\",len(hit),\"/\",len(m)); print(\"MISS_SAMPLE\",[x[:26] for x in tail if x not in w and not any(x in y for y in w)][:10]); K=[\"confirminvite\",\"cptdevicestep\",\"editusertag\",\"synchealthstatus\",\"querycallappschema\"]; print(\"NEW5_TAIL_IN_617\",[k for k in K if k in w or any(k in y for y in w)])' 2>&1 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T03:03:40Z",
+  "request_id": "ff357fa9-fda9-4574-998d-78820e5d7360"
+}
