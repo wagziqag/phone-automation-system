@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T05:53:28Z",
+  "schema_version": "2",
+  "cmd_id": "89bcc69eddb8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "89bcc69eddb8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_G2B\nCOMPILE_OK\nCASE consumeprop {\"level\": \"C3_DENY\", \"short\": \"consumeprop\", \"note\": \"C3 hard deny by short name (no live RPC)\", \"policy\": 1798176580}\nCASE queryPointCert {\"level\": \"OK\", \"short\": \"querypointcert\", \"class\": \"C1_READ\"}\nCASE useFarmFood {\"level\": \"OK\", \"short\": \"usefarmfood\", \"class\": \"C2_HOT\", \"hits\": 0, \"cap\": 8}\nCASE com.alipay.antfarm.exchangeBenefit {\"level\": \"C3_DENY\", \"short\": \"exchangebenefit\", \"note\": \"C3 hard deny by short name (no live RPC)\", \"policy\": 1798176580}\nCASE  {\"level\": \"C3_DENY\", \"short\": \"\", \"note\": \"fail-closed: unresolvable short name\", \"policy\": 1798176580}\nCASE AP-cand-antTree-homePage {\"level\": \"OK\", \"short\": \"homepage\", \"class\": \"C2_OTHER\"}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T05:53:25Z",
+    "elapsed_ms": 390,
+    "cmd_sha256": "b0c8e6ba18132d65",
+    "cmd_len": 3765,
+    "cmd_head": "echo SES_G2B; D=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
