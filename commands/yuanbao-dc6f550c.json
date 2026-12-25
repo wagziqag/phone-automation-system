@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_C2; timeout 25 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); g=json.load(open(S+\"/gate_chain_report.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"AGES\",[int(time.time()-os.path.getmtime(S+\"/\"+f)) for f in [\"canary_schedule.json\",\"gate_chain_report.json\",\"research_state.json\"]]); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),c.get(\"done_n\")); print(\"GATE\",json.dumps(g.get(\"summary\",{}))[:200]); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"lastVerdict\"),d.get(\"writer_uid\"))' 2>&1 | head -c 800; echo END",
+  "cmd": "echo SES_C2; timeout 25 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); g=json.load(open(S+\"/gate_chain_report.json\")); d=json.load(open(S+\"/research_state.json\")); print(\"AGES\",[int(time.time()-os.path.getmtime(S+\"/\"+f)) for f in [\"canary_schedule.json\",\"gate_chain_report.json\",\"research_state.json\"]]); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),c.get(\"done_n\")); print(\"GATE\",json.dumps(g.get(\"summary\",{}))[:200]); print(\"RS\",d.get(\"iteration\"),d.get(\"accepted\"),d.get(\"lastVerdict\"),d.get(\"writer_uid\"))' 2>&1 | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T02:23:05Z",
+  "request_id": "dc6f550c-ec43-44fc-9a4a-811256e9fb4e"
+}
