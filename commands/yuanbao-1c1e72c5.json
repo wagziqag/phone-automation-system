@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_R4; timeout 80 python3 -c 'import json,urllib.request,time; T=[(\"signincointask\",[{\"apiVersion\":\"energy\",\"chInfo\":\"medical_health\",\"clientOS\":\"android\",\"operatorType\":\"query\"}]),(\"querycointaskpanel\",[{}]),(\"signin\",[{}]),(\"querymembersignincalendar\",[{}]),(\"receivepointbyuser\",[{}]),(\"querypointballlist\",[{}]),(\"batchreceivepointball\",[{}]),(\"collectenergy\",[{}])]; U=\"http://127.0.0.1:9527/api/dryrun/execute\"; [ (lambda m,p: (lambda t: print(m,\"|\",(lambda d: (\"OK_BRIDGE\" if d.get(\"ok\") and d.get(\"rsp_ok\") else (\"NO_WL\" if \"whitelist\" in str(d.get(\"error\")) else (\"NO_FQN\" if \"fqn\" in str(d.get(\"error\")) else \"ERR:\"+str(d.get(\"error\"))[:38]))),round(time.time()-t,1),str(json.dumps(d,ensure_ascii=True))[:150]) )(json.loads(urllib.request.urlopen(urllib.request.Request(U,data=json.dumps({\"rpc_method\":m,\"params\":p}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"),timeout=8).read().decode(\"ascii\",\"ignore\"))))(time.time()))(*x) for x in T ]' 2>&1 | head -c 2600; echo END",
+  "cmd": "echo SES_R4; timeout 80 python3 -c 'import json,urllib.request,time; T=[(\"signincointask\",[{\"apiVersion\":\"energy\",\"chInfo\":\"medical_health\",\"clientOS\":\"android\",\"operatorType\":\"query\"}]),(\"querycointaskpanel\",[{}]),(\"signin\",[{}]),(\"querymembersignincalendar\",[{}]),(\"receivepointbyuser\",[{}]),(\"querypointballlist\",[{}]),(\"batchreceivepointball\",[{}]),(\"collectenergy\",[{}])]; U=\"http://127.0.0.1:9527/api/dryrun/execute\"; [ (lambda m,p: (lambda t: print(m,\"|\",(lambda d: (\"OK_BRIDGE\" if d.get(\"ok\") and d.get(\"rsp_ok\") else (\"NO_WL\" if \"whitelist\" in str(d.get(\"error\")) else (\"NO_FQN\" if \"fqn\" in str(d.get(\"error\")) else \"ERR:\"+str(d.get(\"error\"))[:38]))),round(time.time()-t,1),str(json.dumps(d,ensure_ascii=True))[:150]) )(json.loads(urllib.request.urlopen(urllib.request.Request(U,data=json.dumps({\"rpc_method\":m,\"params\":p}).encode(),headers={\"Content-Type\":\"application/json\"},method=\"POST\"),timeout=8).read().decode(\"ascii\",\"ignore\"))))(time.time()))(*x) for x in T ]' 2>&1 | head -c 2600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:24:07Z",
+  "request_id": "1c1e72c5-0d0c-4c45-9ed8-1482d5eb9f12"
+}
