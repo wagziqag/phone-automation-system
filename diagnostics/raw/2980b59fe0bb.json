@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:47:20Z",
+  "schema_version": "2",
+  "cmd_id": "2980b59fe0bb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2980b59fe0bb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_Z7\nTTL\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/sesame_gate.py:243:    ttl = float(t.get(\"ttl_sec\") or 1800)\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/sesame_gate.py:496:          \"tickets\": {\"enabled\": True, \"path\": tk, \"ttl_sec\": 1800}, \"source\": \"t\"}\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/sesame_gate.py:524:    ccl = dict(cg, tickets={\"enabled\": True, \"path\": tk, \"ttl_sec\": 1800,\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:272:LEDGER_TTL_OK = int(os.environ.get(\"A3_LEDGER_TTL_OK\", \"86400\") or 86400)\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:334:    d[\"ttl_ok_s\"] = LEDGER_TTL_OK\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:477:    A3_B3_LEDGER: ledger ts 参与 TTL（pass 用 LEDGER_TTL_OK，fail 用 LEDGER_TTL_FAIL），\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:526:    _ttl = LEDGER_TTL_OK if _v == \"ok\" else LEDGER_TTL_FAIL\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/autofix_engine.py:390:        _ttl_ok = int((rep.get(\"ledger_status\") or {}).get(\"ttl_ok_s\") or 86400)\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py:567:        if payload.get(\"ttl_sec\") is not None:\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py:569:                t[\"ttl_sec\"] = max(10, int(payload[\"ttl_sec\"]))\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py:607:def live_task_stale(tid, note=\"\", ttl_sec=None):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py:616:                if ttl_sec is not None:\nDRIFT\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:636:            \"market_probe\": _market_probe(installed=local)}\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:642:def _market_probe(installed=None, installed_code=None):\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/evolve_chain.py:671:            \"update_available\": upd, \"newer\": newer, \"compare\": reason}\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py:2481:                vd[\"market\"] = _ec_p101._market_probe(installed=_inst_p101)\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_p101_patch.py:11:                vd[\"market\"] = _ec_p101._market_probe(installed=_inst_p101)\nLAYER\nPROMO 18 ERR ['AP-err-9e5e0c52', 'AP-err-77f25fe1', 'AP-err-8d881ba9', 'AP-err-9807b61e', 'AP-err-0b1ee71e', 'AP-err-39c66c97', 'AP-err-8212c984', 'AP-err-3874f9cf', 'AP-err-18eaebcd', 'AP-err-0cd71471', 'AP-err-b5d0cce2', 'AP-err-650f8e3a', 'AP-err-2a70da3c', 'AP-err-977179b3']\nDRIFT None MARKET 12.12.56.8000\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:47:15Z",
+    "elapsed_ms": 757,
+    "cmd_sha256": "7727f2ea01580efc",
+    "cmd_len": 867,
+    "cmd_head": "echo SES_Z7; D=/data/data/com.termux/files/home/Sesame-AG; e"
+  }
+}
