@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FINAL1_BEGIN; E=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/EvidenceLog.java; echo F1_OVERLOAD; timeout 10 sed -n '40,70p' $E | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1300])'; echo F2_DRY; timeout 25 bash /data/data/com.termux/files/home/Sesame-AG/backup/dod_verify.sh 2>&1 | head -c 500; echo END",
+  "cmd": "echo SES_FINAL1_BEGIN; E=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/EvidenceLog.java; echo F1_OVERLOAD; timeout 10 sed -n '40,70p' $E | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode(\"ascii\")[:1300])'; echo F2_DRY; timeout 25 bash /data/data/com.termux/files/home/Sesame-AG/backup/dod_verify.sh 2>&1 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T01:55:36Z",
+  "request_id": "10095503-5daf-46d1-b2bd-f815cb134f02"
+}
