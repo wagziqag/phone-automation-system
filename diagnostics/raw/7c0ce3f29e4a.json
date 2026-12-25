@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-25T03:44:21Z",
+  "schema_version": "2",
+  "cmd_id": "7c0ce3f29e4a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7c0ce3f29e4a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[PAIR4_BEGIN]\n[PAIR4_BEGIN]\n[ZIP] 243353\n[VERIFY] 包内 VERSION=v28.2 cfg_hash=16d1b7c093b698167381942be2fe411f685a0c96f4df6923d66c25a47ef36c6b\n[END]\n[LIVE]\n[L1_世界在动] OK {\"ok\": true, \"gen\": 2704, \"note\": \"午 探索 n=691\", \"world_n\": 691, \"evo_dims\": 13, \"top\": [\"room\", \"game\", \"eat\"]}\n[L2_能看桌面] OK {\"ok\": true, \"pkg\": \"com.xiaomi.micolauncher\", \"nodes\": 3, \"dev_event\": {\"kind\": \"cam\", \"state\": \"motion\", \"seq\": 3}, \"pixel_capture\": false, \"study_side\": \"MI9\"}\n[HARU_LIVENESS] PASS=11 FAIL=0 []\n[N_DELTA]\n[N] 691 -> 691 moving= False\n[GATES]\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n{\"version\": \"v28.2\", \"declared\": 129, \"verified\": 129, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"facts_version\": \"v28.2\", \"issues\": [], \"ok\": true, \"applied\": false}\n[PAIR4_END]\nEND\n[PAIR4_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-25T03:44:13Z",
+    "elapsed_ms": 7341,
+    "cmd_sha256": "ef0b67a5c15b5845",
+    "cmd_len": 1362,
+    "cmd_head": "echo [PAIR4_BEGIN]; echo [PAIR4_BEGIN]; cd $HOME; timeout 30"
+  }
+}
