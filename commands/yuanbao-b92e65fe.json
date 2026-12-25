@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_999G; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/ApplicationHook.kt; echo AH1; timeout 12 sed -n '508,536p' $A; echo AH2; timeout 12 sed -n '848,865p' $A; echo AH3; timeout 12 sed -n '724,734p' $A; echo DH; timeout 12 sed -n '24,42p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/handlers/DebugHandler.kt; echo Z_CFG999; timeout 30 python3 -c 'import json,os; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; S=json.dumps([json.load(open(B+\"/config/DataStore.json\",encoding=\"utf8\",errors=\"ignore\")),json.load(open(B+\"/config/2088802955539259/config_v2.json\",encoding=\"utf8\",errors=\"ignore\"))],ensure_ascii=True); K=[\"rpcSignInClaim\",\"enableGameCenter\",\"offline\",\"cooldown\",\"memberSign\",\"signIn\"]; print(\"K_HIT\",[(k,S.count(k)) for k in K]); print(\"SNIP\",S[:400]); print(\"MODSTATUS\",json.dumps(json.load(open(B+\"/ModuleStatus.json\")),ensure_ascii=True)[:200])' 2>&1 | head -c 2200; echo END",
+  "cmd": "echo SES_999G; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/ApplicationHook.kt; echo AH1; timeout 12 sed -n '508,536p' $A; echo AH2; timeout 12 sed -n '848,865p' $A; echo AH3; timeout 12 sed -n '724,734p' $A; echo DH; timeout 12 sed -n '24,42p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/server/handlers/DebugHandler.kt; echo Z_CFG999; timeout 30 python3 -c 'import json,os; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; S=json.dumps([json.load(open(B+\"/config/DataStore.json\",encoding=\"utf8\",errors=\"ignore\")),json.load(open(B+\"/config/2088802955539259/config_v2.json\",encoding=\"utf8\",errors=\"ignore\"))],ensure_ascii=True); K=[\"rpcSignInClaim\",\"enableGameCenter\",\"offline\",\"cooldown\",\"memberSign\",\"signIn\"]; print(\"K_HIT\",[(k,S.count(k)) for k in K]); print(\"SNIP\",S[:400]); print(\"MODSTATUS\",json.dumps(json.load(open(B+\"/ModuleStatus.json\")),ensure_ascii=True)[:200])' 2>&1 | head -c 2200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-25T04:54:11Z",
+  "request_id": "b92e65fe-c4c0-427f-bd40-3d0260bbe57c"
+}
