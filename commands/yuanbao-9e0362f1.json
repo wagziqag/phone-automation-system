@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L13; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_LOG; timeout 12 ls -l $D/backup/gradle_l10.log 2>&1 | head -c 140; echo; timeout 12 tail -18 $D/backup/gradle_l10.log 2>/dev/null | head -c 1200; echo Z_PROC; timeout 14 python3 -c 'import glob; r=[]; [r.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:110])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"gradle\" in open(p,\"rb\").read().lower()]; print(\"N\",len(r)); [print(\" \",x) for x in r[:6]]' 2>&1 | head -c 600; echo Z_SRC; timeout 12 grep -c 'preferObservable' $D/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java | head -c 30; echo Z_LOGS; timeout 12 ls -lt $D/backup/gradle*.log 2>/dev/null | head -6 | head -c 400; echo END",
+  "cmd": "echo SES_L13; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_LOG; timeout 12 ls -l $D/backup/gradle_l10.log 2>&1 | head -c 140; echo; timeout 12 tail -18 $D/backup/gradle_l10.log 2>/dev/null | head -c 1200; echo Z_PROC; timeout 14 python3 -c 'import glob; r=[]; [r.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:110])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"gradle\" in open(p,\"rb\").read().lower()]; print(\"N\",len(r)); [print(\" \",x) for x in r[:6]]' 2>&1 | head -c 600; echo Z_SRC; timeout 12 grep -c 'preferObservable' $D/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java | head -c 30; echo Z_LOGS; timeout 12 ls -lt $D/backup/gradle*.log 2>/dev/null | head -6 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:42:38Z",
+  "request_id": "9e0362f1-10b0-4db7-becb-51e6406d1cdd"
+}
