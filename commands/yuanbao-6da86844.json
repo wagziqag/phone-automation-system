@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K22; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 120; echo; sleep 14; timeout 22 su -c 'logcat -d </dev/null > /sdcard/boot2.txt; chmod 666 /sdcard/boot2.txt' 2>&1 | head -c 80; echo Z_LINES; timeout 10 wc -l /sdcard/boot2.txt | head -c 60; echo Z_SEQ; timeout 14 grep -iE 'RpcObserve|ExtensionModule|ExploreConfig' /sdcard/boot2.txt | tail -32 | head -c 2600; echo Z_CNT; timeout 14 grep -ci 'RpcObserve' /sdcard/boot2.txt | head -c 30; echo Z_THROTTLE; timeout 12 grep -i 'Throttle' /sdcard/boot2.txt | tail -3 | head -c 300; echo END",
+  "cmd": "echo SES_K22; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 120; echo; sleep 14; timeout 22 su -c 'logcat -d </dev/null > /sdcard/boot2.txt; chmod 666 /sdcard/boot2.txt' 2>&1 | head -c 80; echo Z_LINES; timeout 10 wc -l /sdcard/boot2.txt | head -c 60; echo Z_SEQ; timeout 14 grep -iE 'RpcObserve|ExtensionModule|ExploreConfig' /sdcard/boot2.txt | tail -32 | head -c 2600; echo Z_CNT; timeout 14 grep -ci 'RpcObserve' /sdcard/boot2.txt | head -c 30; echo Z_THROTTLE; timeout 12 grep -i 'Throttle' /sdcard/boot2.txt | tail -3 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:50:54Z",
+  "request_id": "6da86844-f473-4faf-bbff-c5e6add3923e"
+}
