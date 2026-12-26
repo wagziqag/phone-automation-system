@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:07:21Z",
+  "schema_version": "2",
+  "cmd_id": "633da61a3208",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "633da61a3208",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L19\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798265237, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798248806\"}}\nI 2060 A 0 V inconclusive\n\n2026-12-26 13:54:40.958993951 +0800\n\n    lastUpdateTime=2026-12-26 13:42:03\nFailed to write whileEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:07:17Z",
+    "elapsed_ms": 1477,
+    "cmd_sha256": "92ee795692384dbd",
+    "cmd_len": 619,
+    "cmd_head": "echo SES_L19; curl -s -m 4 http://127.0.0.1:9527/api/ping | "
+  }
+}
