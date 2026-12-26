@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:38:20Z",
+  "schema_version": "2",
+  "cmd_id": "3623c0aee937",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3623c0aee937",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P46C_BEGIN\n[VOICES_MAP]\n-rw-------. 1 u0_a264 u0_a264 53790720 Oct 26 17:09 /data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1/voices.bin\n[99TTS_ENV]\n4:export PREFIX=/data/data/com.termux/files/usr\n5:export PATH=$PREFIX/bin:/system/bin\n6:export LD_LIBRARY_PATH=$PREFIX/lib/python3.14/site-packages/sherpa_onnx/lib:$PREFIX/lib\n7:export HOME=/data/data/com.termux/files/home\n8:export TMPDIR=$PREFIX/tmp\n14:  if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1; then\n16:    ( cd $HOME && setsid nohup $PREFIX/bin/python3 $HOME/sherpa_tts_server.py >> $HOME/tts18.out 2>&1 < /dev/null & )\n18:  if ! $PREFIX/bin/pgrep -f 'python3 .*ttsd_kokoro\\.py' > /dev/null 2>&1; then\n20:    ( cd $HOME && PORT=18915 KOKORO_SID=10 KOKORO_THREADS=4 KOKORO_MAX=10 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_kokoro.py >> $HOME/ko15.out 2>&1 < /dev/null & )\n22:  sleep 40\n[GUARD_LOG]\n/data/data/com.termux/files/home/tts_guard.out:2:[Sat Dec 26 10:11:17 CST 2026] restart kokoro 18915\n/data/data/com.termux/files/home/tts_guard.out:4:[Sat Dec 26 10:12:57 CST 2026] restart kokoro 18915\n[END]\nYB_P46C_END\nYB_P46C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:38:15Z",
+    "elapsed_ms": 884,
+    "cmd_sha256": "98c659fa0a83b128",
+    "cmd_len": 941,
+    "cmd_head": "echo YB_P46C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
