@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J22R; timeout 16 su -c 'logcat -d -t 6000 </dev/null | grep -F \"跳过禁用扩展\" | tail -10' 2>&1 | head -c 500; echo Z_543; timeout 10 sed -n '538,548p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 500; echo END",
+  "cmd": "echo SES_J22R; timeout 16 su -c 'logcat -d -t 6000 </dev/null | grep -F \"跳过禁用扩展\" | tail -10' 2>&1 | head -c 500; echo Z_543; timeout 10 sed -n '538,548p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:26:21Z",
+  "request_id": "ddc75ded-00e7-4d55-a968-1a775e933ef4"
+}
