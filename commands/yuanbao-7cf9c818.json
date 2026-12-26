@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J7; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; timeout 16 grep -rn '触及小时预算' $D --include=*.java 2>/dev/null | head -3 | head -c 260; echo Z_CFG; timeout 12 grep -rnE 'isEnabled\\(|EXPLORE_ENABLED|extensionEnabled' $D/data/ExploreConfig.java 2>/dev/null | head -6 | head -c 400; echo Z_PAUSED; timeout 10 python3 -c 'import json;r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"));print(\"P\",r.get(\"paused\"),\"LC\",r.get(\"lastCandidate\"))' 2>&1 | head -c 100; echo END",
+  "cmd": "echo SES_J7; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; timeout 16 grep -rn '触及小时预算' $D --include=*.java 2>/dev/null | head -3 | head -c 260; echo Z_CFG; timeout 12 grep -rnE 'isEnabled\\(|EXPLORE_ENABLED|extensionEnabled' $D/data/ExploreConfig.java 2>/dev/null | head -6 | head -c 400; echo Z_PAUSED; timeout 10 python3 -c 'import json;r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"));print(\"P\",r.get(\"paused\"),\"LC\",r.get(\"lastCandidate\"))' 2>&1 | head -c 100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:47:44Z",
+  "request_id": "7cf9c818-eac8-4581-b429-e571d11d35c7"
+}
