@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:49:59Z",
+  "schema_version": "2",
+  "cmd_id": "3f0dca97393a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3f0dca97393a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J9\nZ_CFG_FILE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java.bak_v61\nZ_ENABLED\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:192:    public static boolean isEnabled() {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:73:    public boolean isEnabled() {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/seZ_INIT\n            case \"explore_registry\":\n                ExploreRegistry.bootstrap();\n                break;\n            case \"dex_probe\":\n                DexProbeAdapter.init(loader);\n                break;\n            case \"rpc_observe\":\n                RpcObserveAdapter.init();\n                break;\n            case \"feature_adapter\":\n                FeatureAdapter.loadMapping();\n                break;\n            case \"cooldown\":\nZ_LOGCAT\nZ_SHARE_CFG\ntotal 128\n-rw-rw----. 1 u0_a246 everybody  7690 Dec 26 09:34 DataStore.json\n-rw-rw----. 1 u0_a246 everybody   233 Dec 25 11:29 BeachMap.json\n-rw-rw----. 1 u0_a246 everybody     3 Dec 25 09:49 ReserveaMap.json\ndrwxrwx---. 2 u0_a246 everybody  4096 Dec  1 13:52 2088312434666766\n-rw-rw----. 1 u0_a246 everybody 18185 Dec  1 09:48 config_v2.json\n-rw-rw----. 1 u0_a246 everybody  3414 Nov 27 13:05 rpc_whitelist.json\n-rw-rw----. 1 u0_a246 everybody 28624 Nov 27 13:05 rpc_actions.json\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:49:54Z",
+    "elapsed_ms": 658,
+    "cmd_sha256": "7e9ed57c3a9a02d2",
+    "cmd_len": 709,
+    "cmd_head": "echo SES_J9; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
