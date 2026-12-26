@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_124x_v51",
-  "updated_at": "2026-12-26 12:4x CST (v51 unified config + sync fold)",
+  "checkpoint_id": "ckpt_20261226_133x_v53",
+  "updated_at": "2026-12-26 13:3x CST (v53 six-capability + scene route fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers first. Then (1) 18918 offline-last-tier restore root cause + 99-tts.sh guard coverage (top stability item), (2) B1-1 PLAN selection: PLAN B favored after host-layer confirm (PIXI shares #c), execute with .bak_B1_20261226_123632 rollback + eyeself.py selfview A/B + user eye/ear green; B1-1 and A6 NOT same batch, (3) confirm piper branch reads CFG[max] BEFORE any /cfg?max=4, (4) Piper live-main supplemental 3-way A/B + ear, (5) register A6/F3/C1 into existing lx_face_guard / BUDGET_ARBITER / SCHEMA_REGISTRY (landed_repo_only), (6) 18999 root cause & dual-dir sync. Read state/CONFIG_INDEX.json (ENTRY v2 section3 item 8) before ANY config work. Zero new ports, no replay, refresh pending with NEW marks.",
+    "next_action": "COORDINATE concurrent writers FIRST. Then ONE variable per batch with .bak_ROUTE_<ts>: (1) GO_HOME/GO_WORK clause in parse_intent.js parseClause, (2) mode field via 18917 /world?set=, (3) one mode branch in desktop_v3.html poll(), (4) user eye/ear green (checklist green != screen green). Also: restore 18918 offline last tier; confirm piper branch reads CFG[max] before /cfg?max=4; register A6/F3/C1 into lx_face_guard/BUDGET_ARBITER/SCHEMA_REGISTRY; 18999 root cause; dual-dir sync. Read state/CONFIG_INDEX.json (ENTRY v2 section3 item 8 + section 9) before ANY config work. Zero new ports, no replay, refresh pending with NEW marks.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -177,7 +177,9 @@
     "ports_v50": "LX04 18911/18912/18916/18917 OPEN, 18999=111; MI9 18915/18918/18914/18901=200",
     "planning_corpus_v50": "[他源·设计态] world engine/12 locations/multi-outfit/.lxp/sqlite/WorldSim/AvatarView/desktop whitelist/SoundPool/3 red lines/webpage demo - NOT implemented, does not overwrite real_state",
     "config_index_v51": "state/CONFIG_INDEX.json landed; LX04 conf/CONFIG_MANIFEST.json 3254B/14; MI9 lx_conf/CONFIG_MANIFEST.json 2093B/10; 6 .bak_B1_20261226_123632",
-    "live_v51": "18915 piper kokoro:false; 18918 DOWN; 18914/18901 200; /dev seq=1 cam motion; LX04 18911/18916/18917 OPEN; 18999=111"
+    "live_v51": "18915 piper kokoro:false; 18918 DOWN; 18914/18901 200; /dev seq=1 cam motion; LX04 18911/18916/18917 OPEN; 18999=111",
+    "scene_v53": "SCENE_ROUTE.json 2399B both hosts; /desk 200 HTML; /world 200 world.json rev=1798262581 n=830; 18999=111; 18918=111; sid=11; /dev seq=3",
+    "sceneBias_v53": "13-scene weight bias consumed by tint() only, NOT desk<->world switch (P53A/P53C confirmed)"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -433,10 +435,19 @@
     "design_index_v51_files": [
       "v51_统一配置目录与同步报告.md",
       "state/CONFIG_INDEX.json"
+    ],
+    "scene_route_v53": "vision_only -> contract_landed/wiring_pending; SCENE_ROUTE.json on LX04 conf + MI9 lx_conf (2399B each); CONFIG_INDEX section_9; GO_HOME->world / GO_WORK->desk; wiring NOT applied",
+    "wiring_points_v53": "parse_intent.js :42/:56/:135/:178; desktop_v3.html :61/:64/:65/:67/:69; 18917 /desk returns HTML, /world returns world.json & writable via ?set=; worldgen.py:100; patch_poll.py injector",
+    "six_cap_v53": "listen/speak/think/interact/see-own-screen LIVE; operate PARTIAL (18999=111); home/work vision_only -> contract_landed",
+    "p52h_v53": "[已翻案 Y176] interrupted tool call DID land: clean rollback verified (lx_recover :46/47, lxwatch2 :76, l2d.on=1, 4 services, lxwatch2 pid 15173/15852 double); conf 10 files = manifest+6 bak_B1+3 bak_B1B",
+    "evolution_v53": "worldgen.py 3639B GET /evo -> world.db snapshots 829->830 -> /world?set= -> world.json gen=2704 sceneBias.room=-0.06 -> desktop poll 4000ms; MI9 $HOME pet_loop.py/governor.py/pet_evolution.jsonl/evo.json/world.json MISS [他源·未复核]",
+    "design_index_v53_files": [
+      "v53_六能桌宠与双场景路由推进.md",
+      "state/CONFIG_INDEX.json section_9"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 53,
+  "ledger_offset": 54,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -487,6 +498,8 @@
     "v50_overturn": "Piper main path live by concurrent domain; v49 asset-zero/shadow-only overturned; no execution claimed by this chain",
     "v50_userdocs": "5 parse failures = channel unavailable, restamps v4 section2 discipline; 18901/health 200",
     "v51_unify": "3 batches ok exit=0; SHA_MATCH 14/14 & 10/10; 6 BAKOK; CONFIG_INDEX.json PUT; EVENTS/CHECKPOINT synced",
-    "v51_p0": "18918 offline last tier DOWN not fixed (read-only discipline)"
+    "v51_p0": "18918 offline last tier DOWN not fixed (read-only discipline)",
+    "v53": "4 batches ok exit=0; P52H rollback confirmed; evolution chain independently verified; wiring points nailed; contract landed both hosts + CONFIG_INDEX section9",
+    "v53_absent": "shared-doc pet_loop.py/governor.py/pet_evolution.jsonl/evo.json/world.json NOT at MI9 $HOME [他源·未复核]"
   }
 }
