@@ -1,5 +1,5 @@
 {
- "step_index": 66,
+ "step_index": 73,
  "steps": [
   {
    "id": "S1",
@@ -603,6 +603,69 @@
    "artifacts": [
     "0a2d1ef2ca08"
    ]
+  },
+  {
+   "id": "V46A",
+   "status": "done",
+   "input": "局域网端点RTT与可达性只读探针",
+   "output": "MI9本机TCP 0.4-0.8ms/HTTP 2.3-4.3ms；LX04 LAN TCP 7.7-110.7ms/HTTP 22-40ms；.208 80端口10-15ms、.132 105-375ms抖动大；19998带码458-495ms",
+   "artifacts": [
+    "28080fc247e2"
+   ]
+  },
+  {
+   "id": "V46B",
+   "status": "done",
+   "input": "MI9 LAN侧与keepalive对比",
+   "output": "MI9 LAN IP 各端口0.3-0.7ms、18200 port_absent(N-06)；keepalive复用2.0ms vs 新建1.7ms本机差异小；sayd PATCH_S8 hard_len=16只读实锤",
+   "artifacts": [
+    "194519b3fb0f"
+   ]
+  },
+  {
+   "id": "V46C",
+   "status": "done",
+   "input": "LX04到MI9跨机RTT与sayd保活逻辑",
+   "output": "LX04→MI9 TCP 7.1-59.9ms；发现 sayd.py PATCH_S13 12s WiFi保活/S12 首包丢重试2次/S14 只连18915；http.client短超时探针全失败(Y156)",
+   "artifacts": [
+    "404895b58013"
+   ]
+  },
+  {
+   "id": "V46D",
+   "status": "done",
+   "input": "NAT首包延迟与12s保活线程实测",
+   "output": "保活生效实证：18918 HTTP 94.3/26.2ms、18915 17.2/45.4ms，无21s首包；sayd日志 keepalive started 12s、5线程",
+   "artifacts": [
+    "93ac450a8531d"
+   ]
+  },
+  {
+   "id": "V46E",
+   "status": "done",
+   "input": "v29.19部署首验暴露Y157",
+   "output": "v29.19部署 LAN三段全绿；LAN_保活与探针定性假FAIL暴露Y157（数值锚点列表被当字符串找）",
+   "artifacts": [
+    "3916438a1bce"
+   ]
+  },
+  {
+   "id": "V46F",
+   "status": "done",
+   "input": "v29.20完整终验",
+   "output": "v29.20 cfg_hash必回读；TX_SUITE 37/37、VF 15/15、MANIFEST 136/136、facts/redline ok；八组43项穷举落地",
+   "artifacts": [
+    "8d88b2c31609"
+   ]
+  },
+  {
+   "id": "V46G",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地381/381；根因结论=传输层非瓶颈；P1首选MQTT长连未切；DEGRADE_MATRIX分栏与skill沉淀完成",
+   "artifacts": [
+    "8d88b2c31609"
+   ]
   }
  ],
  "mqtt": {
@@ -633,5 +696,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T02:47:18Z"
+ "updated_at": "2026-12-26T03:16:26Z"
 }
