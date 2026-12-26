@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:51:26Z",
+  "schema_version": "2",
+  "cmd_id": "8148e632915a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8148e632915a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P2\nZ_REGCLASS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionRegistry.java\n11:public final class ExtensionRegistry {\n13:    private static volatile ExtensionRegistry instance;\n15:    private final Map<String, ExtensionMeta> metas = new ConcurrentHashMap<>();\n16:    private final Map<String, ExtensionComponent> components = new ConcurrentHashMap<>();\n18:    public ExtensionRegistry() {\n21:    public static void setInstance(ExtensionRegistry reg) {\n25:    public static ExtensionRegistry getInstance() {\n30:    public static void add(ExtensionMeta meta) {\n37:    public void register(ExtensionMeta meta) {\n43:    public void add(ExtensionMeta meta, ExtensionComponent component) {\n50:    public ExtensionMeta getExtension(String id) {\n54:    public ExtensionComponent getComponent(String id) {\n58:    public List<ExtensionMeta> getAll() {\n59:        return new ArrayList<>(metas.values());\nZ_SAVE\n148:        saveRegistryToDisk();\n149-\n150-        // === G5: ä¸»å¨æ¢ç´¢ç¶ææ¢å¤ï¼toggleExplore æ­é¾é­åï¼===\n151-        try {\n152-            if (fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled()) {\n153-                fansirsqi.xposed.sesame.data.state.ExploreStateService.getInstance().toggleExplore(true);\n154-                ExploreLog.i(TAG + \" explore enabled (toggleExplore wired)\");\n155-            }\n156-        } catch (Throwable t) {\n157-            ExploreLog.w(TAG + \" toggleExplore failed: \" + t.getMessage());\n158-        }\n159-    }\n160-\n161-    /**\n162-     * 注册 fallback 扩展（向后兼容）。\n163-     *\n164-     * 已有适配器如果后续加上 @Extension 注解，scanner 会发现它们，\n165-     * 这里的 fallback 会通过 deduplicate() 去重，不会重复注册。\n166-     *\n167-     * 设计决策：\n168-     *   - 这些 fallback 注册只在 scanner 没发现它们时生效\n169-     *   - 手动构造的 ExtensionMeta 使用 Category.EXPLORE（中层）作为默认分类\n170-     *   - enabled 状态由 ExploreConfig 对应开关控制\n--\n617:    private static void saveRegistryToDisk() {\n618-        java.io.File exploreDir = ExploreConfig.getExploreDir();\n619-        if (exploZ_SCANNER\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/AnnotationScanner.java:29: * 注解扫描器 —— 扫描 extension/ 包下所有 @Extension 注解类，\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/AnnotationScanner.java:36: *   List<ExtensionMeta> exts = AnnotationScanner.scan(loader);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/AnnotationScanner.java:40:public final class AnnotationScanner {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/AnnotationScanner.java:52:     * 2. 反射读取 @Extension 注解\n/data/data/com.termux/files/home/Sesame-AG/app/src/mainZ_DISK\n/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/extensions_config.json\n/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:51:24Z",
+    "elapsed_ms": 10595,
+    "cmd_sha256": "3cc7fd603f973021",
+    "cmd_len": 806,
+    "cmd_head": "echo SES_P2; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
