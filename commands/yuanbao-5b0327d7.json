@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J18; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_PID; timeout 10 su -c 'pidof com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 100; echo; echo Z_LOG3000; timeout 18 su -c 'logcat -d -t 3000 </dev/null | grep -iE \"RpcObserve|ExploreConfig|ExtensionModule|hook\" | tail -14' 2>&1 | head -c 900; echo Z_LOADFROMDISK; timeout 14 grep -rn 'loadFromDisk()\\|rpcObserveEnabled' $D --include=*.java 2>/dev/null | head -14 | head -c 800; echo Z_CASE; timeout 12 sed -n '196,212p' $D/extension/ExtensionModule.java | head -c 600; echo END",
+  "cmd": "echo SES_J18; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_PID; timeout 10 su -c 'pidof com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 100; echo; echo Z_LOG3000; timeout 18 su -c 'logcat -d -t 3000 </dev/null | grep -iE \"RpcObserve|ExploreConfig|ExtensionModule|hook\" | tail -14' 2>&1 | head -c 900; echo Z_LOADFROMDISK; timeout 14 grep -rn 'loadFromDisk()\\|rpcObserveEnabled' $D --include=*.java 2>/dev/null | head -14 | head -c 800; echo Z_CASE; timeout 12 sed -n '196,212p' $D/extension/ExtensionModule.java | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:12:13Z",
+  "request_id": "5b0327d7-d6f4-4363-8e65-94f2fd5e2f06"
+}
