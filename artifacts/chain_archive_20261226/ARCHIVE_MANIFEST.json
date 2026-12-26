@@ -1,0 +1,13 @@
+{
+ "archive": "artifacts/chain_archive_20261226/",
+ "purpose": "链路下已消费/已用过的 commands 与 receipts 集中归档，不删除",
+ "moved_this_run": 1457,
+ "bytes_this_run": 5431156,
+ "batches": 4,
+ "remaining_live": 0,
+ "remaining_note": "归档后新产生的命令/回执，属最近窗口，保留原地",
+ "rule": "commands/<name> -> artifacts/chain_archive_20261226/commands/<name>；receipts/<id>.json -> .../receipts/<id>.json",
+ "rollback": "按 rule 反向移动；复用 blob sha，内容完全一致",
+ "verify": "归档 blob sha 与原 tree 一致",
+ "concurrency": "并发写者推过 probe commit，按 Y117 纪律 drain/非快进重试；前三批 1200 文件成果保留"
+}
