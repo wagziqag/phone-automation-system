@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:40:13Z",
+  "schema_version": "2",
+  "cmd_id": "9f7b8e0d34bf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9f7b8e0d34bf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V52C_BEGIN]\n[V52C_BEGIN]\n[V52C_LX] {\"counts\": {\"lx_bak\": 85, \"lx_wav\": 3}, \"bytes\": {\"lx_bak\": 735578, \"lx_wav\": 997892}, \"skip\": [\"ack.wav\"], \"home_files_after\": 206, \"manifest\": true, \"sample\": [\"asrtest.py.bak_E1797895606\", \"face.py.bak_164830\", \"fastpath.py.bak.eye\", \"kws.conf.bak.deb\", \"kws.conf.bak_v3_20261219\"]}\n[V52C_END]\nEND\n[V52C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:40:05Z",
+    "elapsed_ms": 2911,
+    "cmd_sha256": "ce0eea7c9cd4ea19",
+    "cmd_len": 1992,
+    "cmd_head": "echo [V52C_BEGIN]; echo [V52C_BEGIN]; timeout 65 python3 -c "
+  }
+}
