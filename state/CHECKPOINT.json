@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_113x_v49",
-  "updated_at": "2026-12-26 11:3x CST (v49 Piper reconciliation + cfg implementation fold)",
+  "checkpoint_id": "ckpt_20261226_121x_v50",
+  "updated_at": "2026-12-26 12:1x CST (v50 B1 dual-stack root cause + Piper live overturn fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT approval on v48/v49 item 0 (/cfg?max=4 hot write + /health readback, NEVER threads) OR 1 (D2 pre-synth cache投放 + A/B ear) - MUTEX, one variable at a time; coordinate concurrent writers first. Piper branch: N1 fetch-channel + size_gate + sha + license gate (raw.githubusercontent.com blacklisted; use Contents API base64 or Gitee ferry), then N2 shadow 2-voice 3-way A/B to REFILL RTF table (no extrapolation as acceptance), NO 18915/18918 tier change. Then N3 streaming ASR via asrd.py reusing 18914, N4 AudioTrack warm (capsule APK, separate approval), N5 static MAC binding + shorter guard window (mDNS ruled unavailable), N6 lxwatch2->lx04_guard independent governance. Refresh YB_P49B/YB_P48C with NEW marks (no replay) for WiFi sleep/wakelock/keepalive, 18918 timings, MQTT publish points. Then v48 items 2-9. ZERO new ports throughout.",
+    "next_action": "AWAIT approval on B1-1: backup the SIX real files (.bak_B1_<ts>), then a READ-ONLY confirm of B-stack host layer and #c canvas drawing, then choose PLAN A (L2D_LAYER->true) or PLAN B (remove B stack + l2d.on=0), then eyeself.py selfview A/B + central black-pixel ratio and user eye/ear green; rollback by restoring .bak_B1_*. B1-1 and A6 NOT same batch. Coordinate concurrent writers first. Then register A6/F3/C1 into existing lx_face_guard / BUDGET_ARBITER / SCHEMA_REGISTRY (landed_repo_only). Also: confirm whether piper branch reads CFG[max] BEFORE any /cfg?max=4; produce Piper live-main supplemental 3-way A/B table + ear judgment (N1 gate obsolete). Refresh [待核] with NEW marks only, no replay.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -171,7 +171,11 @@
     "asrd_v48": "lx04-asrd v3 paraformer-zh-small src=capsule-seg; ONLY do_GET /listen, NO do_POST/stream/chunk",
     "soc_v49": "msmnile / Qualcomm Technologies, Inc SM8150 (stamped); core clocks [other] unverified",
     "models_v49": "kokoro-int8-multi-lang-v1_1 207M; $H/asr/tts 119M VITS; NO piper/*.onnx.json/huayan/xiao_ya assets",
-    "ports_v49": "MI9 18915/18918/18914/18901/18200/1883 = 200/0; 18919=111, 5353=111; LX04 18919=111 5353=111 18911=0"
+    "ports_v49": "MI9 18915/18918/18914/18901/18200/1883 = 200/0; 18919=111, 5353=111; LX04 18919=111 5353=111 18911=0",
+    "b1_live_v50": "04:13Z seq=292 cam motion; 18916 busy=false; 18917 vol=11/max=20; l2d.on=1; l2d.mouth=0.0; avatar.json model=koharu zoom=0.863 boot=0 fs=1 fps=15",
+    "piper_v50": "18915 mode=piper max=10 sid=10 threads=4; /health kokoro:true (stale name); ~14 piper assets under ~/asr/tts_piper + ~/piper_eval.py",
+    "ports_v50": "LX04 18911/18912/18916/18917 OPEN, 18999=111; MI9 18915/18918/18914/18901=200",
+    "planning_corpus_v50": "[他源·设计态] world engine/12 locations/multi-outfit/.lxp/sqlite/WorldSim/AvatarView/desktop whitelist/SoundPool/3 red lines/webpage demo - NOT implemented, does not overwrite real_state"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -410,10 +414,19 @@
     ],
     "design_index_v49_files": [
       "v49_Piper方案对账与真机拆账复核.md"
+    ],
+    "direction_v50": "UNCHANGED four-in-one carrier; authority still CHECKPOINT/EVENTS/PROMPT_v9_FULL/ENTRY_v2; v4 is OLD DRAFT",
+    "b1_root_cause_v50": "NOT drawAvatar-called-twice nor lone black fallback: TWO independent HTML stacks each load haru_core.js drawAvatar; stackA haru.html :128, stackB res/avatar.html :970 with :73 L2D_LAYER=false so :968 guard never fires; black = :19 body#000 + :731 fillStyle#000 + texture-not-loaded; #fb force-hidden by :47 not culprit",
+    "b1_backup_v50": "index.html / page.js DO NOT EXIST; correct backup = res/avatar.html, haru.html, haru_core.js, desktop_v3.html, avatar.json, l2d.on as .bak_B1_<ts>",
+    "b1_plan_v50": "AWAIT approval: PLAN A res/avatar.html:73 L2D_LAYER false->true (minimal, but :1265 sprite may still draw -> confirm host first); PLAN B remove B stack + l2d.on=0. Verify with eyeself.py selfview A/B + central black-pixel ratio, user eye/ear green; restore .bak_B1_* to rollback",
+    "piper_live_v50": "[已翻案 v49] mode=piper in tts_cfg.json & /health; huayan-medium + xiao_ya-medium-int8 .onnx/.onnx.json landed; ttsd_kokoro.py:189 try_piper/:209-211/:272 extended; N1 gate -> need supplemental 3-way A/B + ear. /health kokoro:true is stale field name; confirm piper branch reads CFG[max] before /cfg?max=4",
+    "new_faces_v50": "desktop_v3.html tuning via 18999 /set? /state.js (18999=111 currently); avatar.json has boot:0 & fps:15 (boot-follow hook); www/ 5 files vs sdcard full res/ +14 bak (dual-dir desync); eyeself.py 2745B exists",
+    "design_index_v50_files": [
+      "v50_B1黑块根因定案与Piper上线翻案.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 51,
+  "ledger_offset": 52,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -459,6 +472,9 @@
     "v48_lan": "2 batches ok exit=0; 7 faces / 43 cases delivered; /cfg hot-write + playback-plane caliber + third wake path stamped",
     "v48_channel": "catcher caught=True; YB_P48C_END pending (concurrent SES_J17)",
     "v49_reconcile": "2 batches ok exit=0; directional ICMP, SM8150, Piper asset absence, 18919/5353 absence, /cfg impl + cache key all stamped",
-    "v49_other": "breakdown same direction as v48; P0 Piper column extrapolation, 2 red-line collisions vetoed"
+    "v49_other": "breakdown same direction as v48; P0 Piper column extrapolation, 2 red-line collisions vetoed",
+    "v50_b1": "4 batches ok exit=0; dual-stack root cause, guard false, black sources, correct backup set all stamped",
+    "v50_overturn": "Piper main path live by concurrent domain; v49 asset-zero/shadow-only overturned; no execution claimed by this chain",
+    "v50_userdocs": "5 parse failures = channel unavailable, restamps v4 section2 discipline; 18901/health 200"
   }
 }
