@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:36:36Z",
+  "schema_version": "2",
+  "cmd_id": "8611394c0bd1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8611394c0bd1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L8\nPUT_OK\nANCHOR 1\nPATCH_OK\nBACKUP SensitiveGuard.java.bak_sensnorm_1798263388\nZ_HEAD\n        if (input == null || input.isEmpty()) {\n            return false;\n        }\n        String lower = input.toLowerCase();\n        // MARVIS: \"pay\" must be matched on the SHORT method name, not the full FQN.\n        // Package prefix \"com.alipay...\" contains \"pay\" and falsely filtered\n        // 164/169 rpc_observe candidates, leaving seenOf() with no matching nodes.\n        String shortLower = lower;\n        int cut = Math.max(lower.lastIndexOf('.'), lower.lastIndexOf(':'));\n        if (cut >= 0) {\n            shortLower = lower.substring(cut + 1);\n        }\n        for (String kw : ExploreConfig.SENSITIVE_KEYWORDS) {\n            String k = kw.toLowerCase();\n            if (\"pay\".equals(k)) {\n                if (shortLower.contains(k)) {\n                    return true;\n                }\n            } else if (lower.contains(k)) {\n                return true;\n            }\n        }\n        // 额外硬编码兜底（AutoResearch 红线，不依赖配置）\n        if (shortLower.contains(\"pay\") || lower.contains(\"transfer\") || lower.contains(\"withdraw\")\n                || loweEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:36:28Z",
+    "elapsed_ms": 162,
+    "cmd_sha256": "dd9baa9b743e9b8a",
+    "cmd_len": 1750,
+    "cmd_head": "echo SES_L8; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
