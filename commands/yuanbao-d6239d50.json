@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_M8; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_EXTIDS; timeout 12 grep -nA18 'collectExtensionIds' $D/autoresearch/HypothesisGenerator.java | tail -20 | head -c 900; echo Z_GETEXT; timeout 12 grep -nA22 'getExtensionEnabled' $D/data/state/ExploreConfig.java | head -30 | head -c 1200; echo Z_INCONST; timeout 12 grep -nE 'INCONCLUSIVE_STREAK_COOLDOWN|INCONCLUSIVE_COOLDOWN_MS|EXPLORE_RATE|MIN_SAMPLES|OBSERVE_WINDOW_MS|MAX_OBSERVE' $D/autoresearch/ResearchPolicy.java $D/autoresearch/ExperimentScorer.java | head -14 | head -c 700; echo END",
+  "cmd": "echo SES_M8; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_EXTIDS; timeout 12 grep -nA18 'collectExtensionIds' $D/autoresearch/HypothesisGenerator.java | tail -20 | head -c 900; echo Z_GETEXT; timeout 12 grep -nA22 'getExtensionEnabled' $D/data/state/ExploreConfig.java | head -30 | head -c 1200; echo Z_INCONST; timeout 12 grep -nE 'INCONCLUSIVE_STREAK_COOLDOWN|INCONCLUSIVE_COOLDOWN_MS|EXPLORE_RATE|MIN_SAMPLES|OBSERVE_WINDOW_MS|MAX_OBSERVE' $D/autoresearch/ResearchPolicy.java $D/autoresearch/ExperimentScorer.java | head -14 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:14:19Z",
+  "request_id": "d6239d50-ee65-418b-ab09-a683fc80fcb2"
+}
