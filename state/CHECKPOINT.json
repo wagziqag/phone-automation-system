@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_203x_v44",
-  "updated_at": "2026-12-25 20:3x CST (v44 two-share reconciliation fold)",
+  "checkpoint_id": "ckpt_20261226_100x_v45",
+  "updated_at": "2026-12-26 10:0x CST (v45 real-device compare + 800ms verdict fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "WAIT channel recovery + approval. Re-fetch ALL P43A pending items with NEW marks (no replay), TOP item = 18918 model stack / COLLISION_RISK. Run tts-v43-gate BEFORE any 18915 swap (BLOCK => forbid). Then deploy tts_kokoro_edge.py on 18915 with backup+rollback (sayd.py untouched) or deliver model-landing three-piece; sid audition; 800ms-priority 3-tier acceptance; 30min 18918 contention long-run. P44 candidate: map xiaozhi MCP idempotency/confirmation semantics to m9sight 5 actions + /arm tok (semantics only, no framework). Coordinate concurrent writers before any P3 sayd.py change.",
+    "next_action": "AWAIT user choice: A (RECOMMENDED) Kokoro demoted to offline pre-synth / timbre tier (MI9 nightly batch -> 16k mono wav cache, runtime cache-hit latency), preserving timbre intent without breaking 800ms/P0; B relax budget to 3.5s (violates user <1.5s/<2.5s baseline, not recommended); C continue selection chain (provider / smaller quant / clause-streaming) after A. Then: license 3-tier + sha256 manifest re-verify, sid 3-57 audition, 800ms-priority 3-tier acceptance, 30min 18918 contention long-run. Refresh YB_P45A with NEW mark (no replay). Coordinate concurrent writers before any P3 sayd.py change.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -154,7 +154,11 @@
     "tts_direction_v43": "OVERTURNED: Kokoro main, edge fallback, sherpa18918 last; NOT YET LANDED (channel stalled)",
     "kokoro_model_assets_v43": "UNVERIFIED (P43A no receipt): kokoro-multi-lang-v1_1 / voices.bin / espeak-ng-data / 82M / disk; capability interface green since v42",
     "share_docs_v44": "两份问答分享正文随 user_doc 给出; 链接解析通道不可用; 54/54 与星数/板型数均 [他源] 未本链复核",
-    "three_calibration_splits_v44": "(a) 真人未盖章/KWS空转=他源域, 本链v8翻案+v34 kwsd2复活; (b) asrok>=1=芝麻域P0, 本域P0=喊一声→说一句→它听懂并回应; (c) T2>T6>T3=他源选型链不并入13阶段"
+    "three_calibration_splits_v44": "(a) 真人未盖章/KWS空转=他源域, 本链v8翻案+v34 kwsd2复活; (b) asrok>=1=芝麻域P0, 本域P0=喊一声→说一句→它听懂并回应; (c) T2>T6>T3=他源选型链不并入13阶段",
+    "kokoro_assets_v45": "LANDED on MI9 (V44A 01:36 BLOCK was true-at-timestamp; P45B 01:46 found 7 assets incl voices.bin/model.int8.onnx/espeak-ng-data)",
+    "18918_stack_v45": "CONFIRMED OfflineTtsVitsModelConfig (VITS, 16k out); heterogeneous vs Kokoro at model layer",
+    "tts_latency_v45": "EDGE 7ms cache / VITS 569-1410ms / Kokoro 2705ms short 13842ms long +297ms resample; all live values",
+    "sayd_path_v45": "sayd.py NOT in MI9 $HOME (lives on LX04); V44A sayd.missing and P45B GATE_F are wrong-path probes"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -341,10 +345,20 @@
     "channel_jitter_v44": "run success + caught=false + output empty = RECEIPT channel (v23 catcher-target), NOT execution/MI9/RST/18915; both fallback jobs preserved; no replay",
     "design_index_v44_files": [
       "v44_两份分享对账与借鉴清单.md"
+    ],
+    "channel_v45": "RECOVERED: catcher caught=True from 01:36Z; v43 stall resolved; A still gitee 403 -> channel_fallback B",
+    "gate_v45": "PASS (Kokoro model fully on MI9, disk 69% used/31% free, iface True, 18918=VITS model-layer heterogeneous)",
+    "verdict_v45": "800ms BREAKER BLOCKS Kokoro main: short 2705ms + 297ms resample ~3.0s, long 13842ms; num_threads 2/4/8 all worse; 18915 swap NOT executed by design",
+    "pitfall_v45": "pybind11 OfflineTtsKokoroModelConfig cannot inspect.signature (ValueError); construct directly",
+    "pending_probe_marks_v45": [
+      "YB_P45A_END"
+    ],
+    "design_index_v45_files": [
+      "v45_真机比对与推进_Kokoro主路800ms判定.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 46,
+  "ledger_offset": 47,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -380,6 +394,8 @@
     "p2_offline_e2e_v42": "789ms short / 2423ms long (3cef8bc01c02, 7803aad42d1c)",
     "p4_kokoro_v42": "capability green (14991f608332)",
     "v43_direction": "registered in ledger; no real-device verification this turn (channel stall)",
-    "v44_reconciliation": "paper only; no real-device verification this turn (channel still stalled)"
+    "v44_reconciliation": "paper only; no real-device verification this turn (channel still stalled)",
+    "v45_shadow": "dd6c6cba730f LOAD3172 SHORT2705 LONG13842 SR24000",
+    "v45_gate": "PASS; 800ms breaker = BLOCK; 18915 swap deliberately not executed"
   }
 }
