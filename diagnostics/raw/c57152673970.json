@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:36:07Z",
+  "schema_version": "2",
+  "cmd_id": "c57152673970",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c57152673970",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V44A_BEGIN]\n[V44A_BEGIN]\n[V44A_JSON] {\"18918_stack\": {\"vits\": true, \"kokoro\": false, \"asr_tts\": true, \"bind0000\": true}, \"sherpa_ver\": \"2.0.3\", \"kokoro_iface\": true, \"sherpa_err\": \"ValueError\", \"collision\": {\"kokoro_sherpa\": true, \"18918_sherpa\": true, \"COLLISION_RISK\": true, \"verdict\": \"same_stack_no_hetero\"}, \"model_assets\": {\"found\": [], \"kokoro_present\": false, \"size_gate_block\": true}, \"disk\": {\"total\": 242349658112, \"free\": 76500889600, \"free_pct\": 31.6, \"ge30\": true}, \"18915_contract\": {\"tts_path\": true, \"voice_param\": true, \"engine_param\": false, \"sid_param\": false, \"edge\": true}, \"sayd\": {\"missing\": true}, \"budget\": {\"hard_ms\": 800, \"route\": [\"iflytek\", \"edge-tts\", \"system-tts\"], \"err_kinds\": 8}, \"facts_ver\": \"v29.11\", \"ep\": {\"18915\": [200, \"ttsd v2 edge-tts 18915 /tts?text=\"], \"18918\": [200, \"ok\"], \"18912stat\": [200, \"{\\\"api\\\": 0, \\\"hit\\\": 0, \\\"miss\\\": 0, \\\"synth_ms\\\": 0, \\\"play_ms\\\": 0, \\\"interrupt\\\": 0}\"], \"18911play\": [200, \"nofile\"]}}\n[V44A_END]\nEND\n[V44A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:36:05Z",
+    "elapsed_ms": 575,
+    "cmd_sha256": "4cb7ed5f31092c0d",
+    "cmd_len": 2859,
+    "cmd_head": "echo [V44A_BEGIN]; echo [V44A_BEGIN]; timeout 70 python3 -c "
+  }
+}
