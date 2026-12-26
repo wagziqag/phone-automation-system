@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K16; echo Z_SQLITE; timeout 12 su -c 'command -v sqlite3 || echo NONE' </dev/null 2>&1 | head -c 100; echo Z_CPDB; timeout 18 su -c 'cp /data/adb/lspd/config/modules_config.db /sdcard/lsp_modules.db; cp /data/adb/lspd/config/modules_config.db-wal /sdcard/lsp_modules.db-wal 2>/dev/null' </dev/null 2>&1 | head -c 120; echo; timeout 10 ls -l /sdcard/lsp_modules.db* 2>/dev/null | head -c 220; echo Z_LOADLOG; timeout 18 su -c 'logcat -d </dev/null | grep -iE \"Loading module|module loaded|Loaded module|fansirsqi|sesame.*apk|handleLoadPackage\" | tail -14' 2>&1 | head -c 1000; echo Z_LSPVER; timeout 14 su -c 'logcat -d </dev/null | grep -iE \"LSPosed.*version|Zygisk|Riru\" | tail -5' 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_K16; echo Z_SQLITE; timeout 12 su -c 'command -v sqlite3 || echo NONE' </dev/null 2>&1 | head -c 100; echo Z_CPDB; timeout 18 su -c 'cp /data/adb/lspd/config/modules_config.db /sdcard/lsp_modules.db; cp /data/adb/lspd/config/modules_config.db-wal /sdcard/lsp_modules.db-wal 2>/dev/null' </dev/null 2>&1 | head -c 120; echo; timeout 10 ls -l /sdcard/lsp_modules.db* 2>/dev/null | head -c 220; echo Z_LOADLOG; timeout 18 su -c 'logcat -d </dev/null | grep -iE \"Loading module|module loaded|Loaded module|fansirsqi|sesame.*apk|handleLoadPackage\" | tail -14' 2>&1 | head -c 1000; echo Z_LSPVER; timeout 14 su -c 'logcat -d </dev/null | grep -iE \"LSPosed.*version|Zygisk|Riru\" | tail -5' 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:40:08Z",
+  "request_id": "7533dc4c-c147-453c-98a5-e8dfb62b0bda"
+}
