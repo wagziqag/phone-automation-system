@@ -207,7 +207,9 @@
     "seq_note": "v50 seq=292 -> v51 seq=1 = per-process counter restart (5th stamp), NEVER an absolute value",
     "18999": "111 (desktop_v3.html /set tuning face down)",
     "LX04_ports": "18911/18916/18917 OPEN",
-    "tts_cache": "12 -> 17 entries between P51A and P51C"
+    "tts_cache": "12 -> 17 entries between P51A and P51C",
+    "scene_route_v53": "contract_landed; wiring NOT applied; 18999=111; 18918=111; sid=11; snapshots 829->830; /dev seq=3",
+    "18917_v53": "/desk 200 HTML; /world 200 world.json (rev=1798262581 gen=2704 note n=830 sceneBias.room=-0.06)"
   },
   "known_facts_not_overwritten": [
     "dual-directory desync: www/ 5 js/txt vs sdcard files full res/ +14 .bak_*",
@@ -220,5 +222,27 @@
     "LX04": "adb -s 192.168.43.103:5555 shell cat <unified_dir>/CONFIG_MANIFEST.json",
     "MI9": "cat <unified_dir>/CONFIG_MANIFEST.json"
   },
-  "next": "coordinate concurrent writers; B1-1 PLAN A/B choice still pending (this turn did backup + host-layer read-only confirm only); restore .bak_B1_20261226_123632 to rollback"
+  "next": "coordinate concurrent writers; B1-1 PLAN A/B choice still pending (this turn did backup + host-layer read-only confirm only); restore .bak_B1_20261226_123632 to rollback",
+  "section_9_scene_route": {
+    "name": "SCENE_ROUTE_CONTRACT",
+    "state": "contract_landed / wiring_pending",
+    "files": {
+      "LX04": "/sdcard/Android/data/com.lx04.capsule/files/conf/SCENE_ROUTE.json",
+      "MI9": "/data/data/com.termux/files/home/lx_conf/SCENE_ROUTE.json"
+    },
+    "size": 2399,
+    "intents": [
+      "GO_HOME->world",
+      "GO_WORK->desk"
+    ],
+    "wiring_points": {
+      "intent_parser": "res/parse_intent.js :42 PLACES :56 parseClause :135 parseIntent :178 root.parseIntent",
+      "page_consumer": "desktop_v3.html :61 getj :64 poll(world.json) :65 sceneBias->tint :67 greet->bubble :69 setInterval(poll,4000)",
+      "world_write": "18917 /world?set= (worldgen.py:100 post)",
+      "desk_page": "18917 /desk returns HTML <title>haru desk",
+      "event_source": "18917 /dev per-process seq"
+    },
+    "acceptance": "voice->parseIntent->world.json mode->poll 4s->user eye/ear",
+    "guard": "coordinate concurrent writers before touching parse_intent.js/desktop_v3.html/worldgen.py; one variable at a time; .bak_ROUTE_<ts> rollback"
+  }
 }
