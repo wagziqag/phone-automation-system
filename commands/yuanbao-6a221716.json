@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K7; E=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; B=/data/data/com.termux/files/home/Sesame-AG/backup; O=/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug; echo Z_MTIME; timeout 12 stat -c '%y %n' $E 2>/dev/null | head -c 160; echo; echo Z_APKS; timeout 14 ls -lt $B/*.apk $O/*.apk 2>/dev/null | head -12 | head -c 800; echo Z_SUID; timeout 12 su -c 'id' </dev/null 2>&1 | head -c 120; echo; echo Z_SUAPKPATH; timeout 14 su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>&1 | head -c 200; echo; echo Z_SUVER; timeout 14 su -c 'dumpsys package fansirsqi.xposed.sesame | grep -m3 -E \"versionCode|versionName|lastUpdateTime\"' </dev/null 2>&1 | head -c 260; echo; echo Z_BAK; timeout 12 ls -lt $B/*.bak_* $B/backup 2>/dev/null | head -8 | head -c 500; echo END",
+  "cmd": "echo SES_K7; E=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; B=/data/data/com.termux/files/home/Sesame-AG/backup; O=/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug; echo Z_MTIME; timeout 12 stat -c '%y %n' $E 2>/dev/null | head -c 160; echo; echo Z_APKS; timeout 14 ls -lt $B/*.apk $O/*.apk 2>/dev/null | head -12 | head -c 800; echo Z_SUID; timeout 12 su -c 'id' </dev/null 2>&1 | head -c 120; echo; echo Z_SUAPKPATH; timeout 14 su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>&1 | head -c 200; echo; echo Z_SUVER; timeout 14 su -c 'dumpsys package fansirsqi.xposed.sesame | grep -m3 -E \"versionCode|versionName|lastUpdateTime\"' </dev/null 2>&1 | head -c 260; echo; echo Z_BAK; timeout 12 ls -lt $B/*.bak_* $B/backup 2>/dev/null | head -8 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:21:34Z",
+  "request_id": "6a221716-9497-4ba6-8ca0-a6bb4516a130"
+}
