@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:52:42Z",
+  "schema_version": "2",
+  "cmd_id": "b0d561558b80",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b0d561558b80",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I3\nZ_SU_START\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\nWarning: Activity not started, intent has been delivered to currently running top-most instance.\n\nZ_8080\n404\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798249958, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\": \"支付宝进程未运行，Java 侧握手通道不可达\"}}\nZ_SU_PKGPATH\npackage:/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk\n\nZ_SU_VER\n    versionCode=212310 minSdk=24 targetSdk=35\n    versionName=12.12.30.8000\n\nZ_SU_STOPPED\n    User 0: ceDataInode=1577460 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false\n    User 999: ceDataInode=3277089 i\nZ_SU_LSP\nAdGuardHome\nAutomatic_brick_rescue\nOpenSELinux\nRescueBrick\nWorkSettingPro\ncustom\nmillet_config\nmubei\nriru-core\nriru-sui\nriru_lsposed\n\nZ_SU_PKGS\npackage:org.lsposed.manager\npackage:fansirsqi.xposed.sesame\npackage:io.github.lazyimmortal.sesame\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:52:39Z",
+    "elapsed_ms": 5154,
+    "cmd_sha256": "d7daa07b94a640f5",
+    "cmd_len": 989,
+    "cmd_head": "echo SES_I3; echo Z_SU_START; timeout 18 su -c 'am start --u"
+  }
+}
