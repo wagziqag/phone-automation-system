@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_121x_v50",
-  "updated_at": "2026-12-26 12:1x CST (v50 B1 dual-stack root cause + Piper live overturn fold)",
+  "checkpoint_id": "ckpt_20261226_124x_v51",
+  "updated_at": "2026-12-26 12:4x CST (v51 unified config + sync fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT approval on B1-1: backup the SIX real files (.bak_B1_<ts>), then a READ-ONLY confirm of B-stack host layer and #c canvas drawing, then choose PLAN A (L2D_LAYER->true) or PLAN B (remove B stack + l2d.on=0), then eyeself.py selfview A/B + central black-pixel ratio and user eye/ear green; rollback by restoring .bak_B1_*. B1-1 and A6 NOT same batch. Coordinate concurrent writers first. Then register A6/F3/C1 into existing lx_face_guard / BUDGET_ARBITER / SCHEMA_REGISTRY (landed_repo_only). Also: confirm whether piper branch reads CFG[max] BEFORE any /cfg?max=4; produce Piper live-main supplemental 3-way A/B table + ear judgment (N1 gate obsolete). Refresh [待核] with NEW marks only, no replay.",
+    "next_action": "COORDINATE concurrent writers first. Then (1) 18918 offline-last-tier restore root cause + 99-tts.sh guard coverage (top stability item), (2) B1-1 PLAN selection: PLAN B favored after host-layer confirm (PIXI shares #c), execute with .bak_B1_20261226_123632 rollback + eyeself.py selfview A/B + user eye/ear green; B1-1 and A6 NOT same batch, (3) confirm piper branch reads CFG[max] BEFORE any /cfg?max=4, (4) Piper live-main supplemental 3-way A/B + ear, (5) register A6/F3/C1 into existing lx_face_guard / BUDGET_ARBITER / SCHEMA_REGISTRY (landed_repo_only), (6) 18999 root cause & dual-dir sync. Read state/CONFIG_INDEX.json (ENTRY v2 section3 item 8) before ANY config work. Zero new ports, no replay, refresh pending with NEW marks.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -175,7 +175,9 @@
     "b1_live_v50": "04:13Z seq=292 cam motion; 18916 busy=false; 18917 vol=11/max=20; l2d.on=1; l2d.mouth=0.0; avatar.json model=koharu zoom=0.863 boot=0 fs=1 fps=15",
     "piper_v50": "18915 mode=piper max=10 sid=10 threads=4; /health kokoro:true (stale name); ~14 piper assets under ~/asr/tts_piper + ~/piper_eval.py",
     "ports_v50": "LX04 18911/18912/18916/18917 OPEN, 18999=111; MI9 18915/18918/18914/18901=200",
-    "planning_corpus_v50": "[他源·设计态] world engine/12 locations/multi-outfit/.lxp/sqlite/WorldSim/AvatarView/desktop whitelist/SoundPool/3 red lines/webpage demo - NOT implemented, does not overwrite real_state"
+    "planning_corpus_v50": "[他源·设计态] world engine/12 locations/multi-outfit/.lxp/sqlite/WorldSim/AvatarView/desktop whitelist/SoundPool/3 red lines/webpage demo - NOT implemented, does not overwrite real_state",
+    "config_index_v51": "state/CONFIG_INDEX.json landed; LX04 conf/CONFIG_MANIFEST.json 3254B/14; MI9 lx_conf/CONFIG_MANIFEST.json 2093B/10; 6 .bak_B1_20261226_123632",
+    "live_v51": "18915 piper kokoro:false; 18918 DOWN; 18914/18901 200; /dev seq=1 cam motion; LX04 18911/18916/18917 OPEN; 18999=111"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -423,10 +425,18 @@
     "new_faces_v50": "desktop_v3.html tuning via 18999 /set? /state.js (18999=111 currently); avatar.json has boot:0 & fps:15 (boot-follow hook); www/ 5 files vs sdcard full res/ +14 bak (dual-dir desync); eyeself.py 2745B exists",
     "design_index_v50_files": [
       "v50_B1黑块根因定案与Piper上线翻案.md"
+    ],
+    "config_unified_v51": "state/CONFIG_INDEX.json = ENTRY v2 section3 item 8 single cross-session config-discovery index; device unified dirs LX04 $D/conf & MI9 ~/lx_conf with CONFIG_MANIFEST.json (14/10 entries, sha verified 14/14 & 10/10); INDEX ONLY mirror-not-move; sensitive content NOT mirrored; plain TOKENS never in repo",
+    "b1_backup_done_v51": "6 .bak_B1_20261226_123632 files landed (corrected set, index.html/page.js do not exist); host-layer confirm: res/avatar.html :1230 PIXI.Application uses SAME #c canvas => PLAN A may only deform black block, PLAN B (remove B stack + l2d.on=0) safer; NOT executed, one-variable-at-a-time",
+    "piper_v51": "mode=piper unchanged; /health kokoro:false (v50 was true) = stale field name + concurrent writer; piper CFG[max] read check still PENDING before /cfg?max=4",
+    "stability_v51": "18918 OFFLINE LAST TIER VITS DOWN (ConnectionRefused 3 batches, 111), 40s 99-tts.sh guard did NOT restore; /dev seq=1 vs v50 292 = 5th per-process restart stamp; 18999=111; tts_cache 12->17",
+    "design_index_v51_files": [
+      "v51_统一配置目录与同步报告.md",
+      "state/CONFIG_INDEX.json"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 52,
+  "ledger_offset": 53,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -475,6 +485,8 @@
     "v49_other": "breakdown same direction as v48; P0 Piper column extrapolation, 2 red-line collisions vetoed",
     "v50_b1": "4 batches ok exit=0; dual-stack root cause, guard false, black sources, correct backup set all stamped",
     "v50_overturn": "Piper main path live by concurrent domain; v49 asset-zero/shadow-only overturned; no execution claimed by this chain",
-    "v50_userdocs": "5 parse failures = channel unavailable, restamps v4 section2 discipline; 18901/health 200"
+    "v50_userdocs": "5 parse failures = channel unavailable, restamps v4 section2 discipline; 18901/health 200",
+    "v51_unify": "3 batches ok exit=0; SHA_MATCH 14/14 & 10/10; 6 BAKOK; CONFIG_INDEX.json PUT; EVENTS/CHECKPOINT synced",
+    "v51_p0": "18918 offline last tier DOWN not fixed (read-only discipline)"
   }
 }
