@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "054b79d8c812",
-  "status": "ok",
+  "id": "e604543d7347",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "YB_P45B_BEGIN\n[GATE_A_MODEL_ASSETS]\n/data/data/com.termux/files/home/asr/tts_kokoro\n/data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1\n/data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1/voices.bin\n/data/data/com.termux/files/home/dl_kokoro.py\n/data/data/com.termux/files/home/dl_kokoro.progress\n/data/data/com.termux/files/home/kokoro-int8-multi-lang-v1_1.tar.bz2\n/data/data/com.termux/files/home/dl_kokoro.out\nFOUND_CNT=7\n[GATE_B_DISK]\n/dev/block/bootdevice/by-name/userdata  473339176 324424560 148619704      69% /data/user/0\n[GATE_C_18918_STACK]\n3:c=S.OfflineTtsConfig(model=S.OfflineTtsModelConfig(vits=S.OfflineTtsVitsModelConfig(model=M+'/model.onnx',lexicon=M+'/lexicon.txt',tokens=M+'/tokens.txt',dict_dir=M+'/dict',data_dir=''),num_threads=4,provider='cpu'),rule_fsts=M+'/date.fst,'+M+'/number.fst',max_num_sentences=1)\n4:t=S.OfflineTts(c);L=threading.Lock()\n[GATE_D_KOKORO_IFACE]\nVER 2.0.3 KOKORO True VITS True\n[GATE_E_EP]\n18915=200 0.004982\nok\n[GATE_F_SAYD]\nls: cannot access '/data/data/com.termux/files/home/sayd.py': No such file or directory\n[END]\nYB_P45B_END\nYB_P45B_SEND_END\n",
-  "output_b64": "WUJfUDQ1Ql9CRUdJTgpbR0FURV9BX01PREVMX0FTU0VUU10KL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvYXNyL3R0c19rb2tvcm8KL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvYXNyL3R0c19rb2tvcm8va29rb3JvLWludDgtbXVsdGktbGFuZy12MV8xCi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2Fzci90dHNfa29rb3JvL2tva29yby1pbnQ4LW11bHRpLWxhbmctdjFfMS92b2ljZXMuYmluCi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2RsX2tva29yby5weQovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9kbF9rb2tvcm8ucHJvZ3Jlc3MKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUva29rb3JvLWludDgtbXVsdGktbGFuZy12MV8xLnRhci5iejIKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvZGxfa29rb3JvLm91dApGT1VORF9DTlQ9NwpbR0FURV9CX0RJU0tdCi9kZXYvYmxvY2svYm9vdGRldmljZS9ieS1uYW1lL3VzZXJkYXRhICA0NzMzMzkxNzYgMzI0NDI0NTYwIDE0ODYxOTcwNCAgICAgIDY5JSAvZGF0YS91c2VyLzAKW0dBVEVfQ18xODkxOF9TVEFDS10KMzpjPVMuT2ZmbGluZVR0c0NvbmZpZyhtb2RlbD1TLk9mZmxpbmVUdHNNb2RlbENvbmZpZyh2aXRzPVMuT2ZmbGluZVR0c1ZpdHNNb2RlbENvbmZpZyhtb2RlbD1NKycvbW9kZWwub25ueCcsbGV4aWNvbj1NKycvbGV4aWNvbi50eHQnLHRva2Vucz1NKycvdG9rZW5zLnR4dCcsZGljdF9kaXI9TSsnL2RpY3QnLGRhdGFfZGlyPScnKSxudW1fdGhyZWFkcz00LHByb3ZpZGVyPSdjcHUnKSxydWxlX2ZzdHM9TSsnL2RhdGUuZnN0LCcrTSsnL251bWJlci5mc3QnLG1heF9udW1fc2VudGVuY2VzPTEpCjQ6dD1TLk9mZmxpbmVUdHMoYyk7TD10aHJlYWRpbmcuTG9jaygpCltHQVRFX0RfS09LT1JPX0lGQUNFXQpWRVIgMi4wLjMgS09LT1JPIFRydWUgVklUUyBUcnVlCltHQVRFX0VfRVBdCjE4OTE1PTIwMCAwLjAwNDk4MgpvawpbR0FURV9GX1NBWURdCmxzOiBjYW5ub3QgYWNjZXNzICcvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zYXlkLnB5JzogTm8gc3VjaCBmaWxlIG9yIGRpcmVjdG9yeQpbRU5EXQpZQl9QNDVCX0VORApZQl9QNDVCX1NFTkRfRU5ECg==",
-  "stderr": "",
-  "received_at": "2026-12-26T01:46:55Z",
+  "exit_code": "-99",
+  "output": "",
+  "output_b64": "",
+  "stderr": "'utf-8' codec can't decode byte 0xe8 in position 527: invalid continuation byte",
+  "received_at": "2026-12-26T01:47:35Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
