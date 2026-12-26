@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_110x_v47",
-  "updated_at": "2026-12-26 11:0x CST (v47 share reconciliation + cfg single-source fold)",
+  "checkpoint_id": "ckpt_20261226_112x_v48",
+  "updated_at": "2026-12-26 11:2x CST (v48 LAN voice exhaustive enumeration fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT approval: (1) threshold 4 via ~/tts_cfg.json max 10->4 ONLY (backup + /health readback cfg.max=4 with observed_at), coordinate concurrent writers first since they tuned 8->10 within 6min; re-run 3/8/12ch timing. (2) timbre KEEP zf_008 (sid=10), no switch; if user insists zf_001 need zf_00x<->sid mapping probe. (3) after A/B ear green, Kokoro offline pre-synth 16k mono cache to repay voice-consistency debt (uniform timbre + <2.5s + zero new ports). Refresh YB_P47B with NEW mark (no replay) for tts_cfg.json body/load_cfg()/tts_guard.out/ko15.out/writer attribution. Then 800ms-priority 3-tier acceptance + 30min 18918 contention long-run. Coordinate concurrent writers before ANY config change.",
+    "next_action": "AWAIT approval on v48 ordered 0-9 list: 0(/cfg hot write max=4 + /health readback, coordinate concurrent writers) OR 1(D2 pre-synth 16k mono cache投放 + A/B ear) - MUTEX not same batch; then 2(B3/C4/E2 VAD event on lx04/+/state, audio stays seg->18914), 3(playhead + ack adaptive), 4(WRITERS coordination + observed_at), 5(three-party 3s arbitration), 6(streaming ASR via asrd.py reusing 18914), 7(ITN/dict + 800ms route budget), 8(event-level acceptance), 9(30min 18918 contention long-run). Refresh YB_P48C with NEW mark (no replay) for /cfg /tts implementation, cache key, MQTT publish points. Coordinate concurrent writers before ANY cfg change.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -165,7 +165,10 @@
     "timbre_v46": "KOKORO_SID=10 <-> zf_008 only pair known; zf_00x<->sid full mapping [待核] (README no hit, voices.bin 53790720B)",
     "cfg_timeline_v47": "10:38 flat max=10 | share max=6 | 10:51:24 cfg{max:8,sid:9} | 10:57:07 cfg{max:10,sid:10} -> ALL true at own timestamps; pid 16353->31680",
     "procs_v47": "sherpa_tts_server.py 12585 / 99-tts.sh 16344 / ttsd_kokoro.py 31680; 18915/18918 OPEN; start-gateways.sh:71=tts-guard; sleep 40",
-    "share_selftest_v47": "373/373, TX_SUITE 33/33, VF 15/15, v29.18, state 67 done = [他源/他域] not re-verified; state 67 belongs sesame-domain, v9 G2 disambiguation"
+    "share_selftest_v47": "373/373, TX_SUITE 33/33, VF 15/15, v29.18, state 67 done = [他源/他域] not re-verified; state 67 belongs sesame-domain, v9 G2 disambiguation",
+    "lan_census_v48": "MI9 18915/18914/18918/18901/18200=200 MQTT1883=0; LX04 local 18911/18912/18916/18917/18990/8022/5555 OPEN; 192.168.43.103/24 wlan0",
+    "lx04_procs_v48": "lxwatch2 2362 / wake_daemon 2396 / wake_asr 2403 / sayd 3367 / lx04_guard 28999 / kwsd2 29026 --pcm-dir; seg_716031 writing",
+    "asrd_v48": "lx04-asrd v3 paraformer-zh-small src=capsule-seg; ONLY do_GET /listen, NO do_POST/stream/chunk"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -381,10 +384,21 @@
     ],
     "design_index_v47_files": [
       "v47_分享对账_cfg单源与判据治理.md"
+    ],
+    "direction_v48": "UNCHANGED (Kokoro hybrid main / VITS last); LAN is NOT the bottleneck (103-157ms vs 2400-4275ms generation)",
+    "cfg_hotwrite_v48": "GET /cfg?mode=&max=&sid= is HOT WRITE persisting ~/tts_cfg.json; v47 file-edit diff replaceable by /cfg?max=4 + /health readback; NEVER call as probe",
+    "lan_bus_v48": "MQTT 1883 event bus ALREADY RUNNING (cam/+/cmd,state; lx04/+/cmd,state; sensor/+/state); events yes / audio frames NO",
+    "three_wake_v48": "LX04 kwsd2(--pcm-dir) + wake_asr + MI9 sherpa KWS = 3 chains; v33 3s mutex arbitration expands to 3 parties",
+    "rank_v48": "D2 pre-synth cache > C2 streaming ASR/C4 VAD-front-shift > E2 event-audio separation; UDP/TCP push lowest-benefit highest-risk",
+    "pending_probe_marks_v48": [
+      "YB_P48C_END"
+    ],
+    "design_index_v48_files": [
+      "v48_局域网更稳更快语音交互穷举.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 49,
+  "ledger_offset": 50,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -426,6 +440,8 @@
     "v46_live": "3 batches ok exit=0; processes/env/guard-log/sayd/backup all stamped; gate effectiveness independently rechecked",
     "v45_verdict": "OVERTURNED by caliber change (800ms per-request -> char gate)",
     "v47_cfg": "2 batches ok exit=0; cfg single-source + zombie injection + 4-value timeline stamped",
-    "v47_share": "no overturn of v46; share max=6 and v46 max=10 both superseded by live cfg timeline"
+    "v47_share": "no overturn of v46; share max=6 and v46 max=10 both superseded by live cfg timeline",
+    "v48_lan": "2 batches ok exit=0; 7 faces / 43 cases delivered; /cfg hot-write + playback-plane caliber + third wake path stamped",
+    "v48_channel": "catcher caught=True; YB_P48C_END pending (concurrent SES_J17)"
   }
 }
