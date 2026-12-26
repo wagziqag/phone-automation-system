@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J23; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo Z_REGFILES; timeout 14 find $S -maxdepth 3 -iname '*registry*' -o -iname '*extension*' 2>/dev/null | head -12 | head -c 500; echo Z_CONTENT; timeout 16 python3 -c 'import glob,json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; fs=[p for p in glob.glob(S+\"/**/*\",recursive=True) if os.path.isfile(p) and (\"registry\" in p.lower() or \"extension\" in p.lower()) and p.endswith(\".json\")]; print(\"N\",len(fs)); [(lambda t: print(os.path.basename(p),[ (x.get(\"id\"),x.get(\"enabled\")) for x in (t if isinstance(t,list) else (t.get(\"extensions\") or t.get(\"items\") or []))] if isinstance(t,(list,dict)) else \"NA\"))(json.load(open(p,encoding=\"utf8\",errors=\"ignore\"))) for p in fs[:4]]' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_J23; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo Z_REGFILES; timeout 14 find $S -maxdepth 3 -iname '*registry*' -o -iname '*extension*' 2>/dev/null | head -12 | head -c 500; echo Z_CONTENT; timeout 16 python3 -c 'import glob,json,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; fs=[p for p in glob.glob(S+\"/**/*\",recursive=True) if os.path.isfile(p) and (\"registry\" in p.lower() or \"extension\" in p.lower()) and p.endswith(\".json\")]; print(\"N\",len(fs)); [(lambda t: print(os.path.basename(p),[ (x.get(\"id\"),x.get(\"enabled\")) for x in (t if isinstance(t,list) else (t.get(\"extensions\") or t.get(\"items\") or []))] if isinstance(t,(list,dict)) else \"NA\"))(json.load(open(p,encoding=\"utf8\",errors=\"ignore\"))) for p in fs[:4]]' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:31:15Z",
+  "request_id": "39b75514-e363-46b9-8e8c-456b86e840a5"
+}
