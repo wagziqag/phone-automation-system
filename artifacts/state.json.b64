@@ -1,5 +1,5 @@
 {
- "step_index": 81,
+ "step_index": 89,
  "steps": [
   {
    "id": "S1",
@@ -738,6 +738,78 @@
    "artifacts": [
     "4174daf43a4a"
    ]
+  },
+  {
+   "id": "V48A",
+   "status": "done",
+   "input": "核验B1双栈与Piper上线",
+   "output": "tts_cfg.json mode=piper；/health kokoro:false；~/asr/tts_piper 两套 onnx 齐备；ttsd_kokoro.py 扩 try_piper/mode/(/cfg)；PIPER=18919 已起（V47A 时 port_absent）；18999 从 MI9 侧 111；18901/health 200",
+   "artifacts": [
+    "0140ff0f389b"
+   ]
+  },
+  {
+   "id": "V48B",
+   "status": "done",
+   "input": "MI9侧重名副本排查与截断违规",
+   "output": "MI9 侧 avatar.html 8 副本、$HOME/avatar.json zoom=1.05；确认 B1 主体在 LX04 capsule files；探针用 head -c 触发 byte_cutters（Y174）",
+   "artifacts": [
+    "091d71d40112"
+   ]
+  },
+  {
+   "id": "V48C",
+   "status": "done",
+   "input": "LX04侧capsule源码行与备份集",
+   "output": "LX04 capsule files/res/avatar.html=119079B/2521行；:73 L2D_LAYER=false、:968 if(L2D_LAYER)return、:720/:970 drawAvatar、:1265 use('sprite')、:19 background:#000；备份 6 文件在位",
+   "artifacts": [
+    "015da9b07179"
+   ]
+  },
+  {
+   "id": "V48D",
+   "status": "done",
+   "input": "补齐B1后半段与端点态",
+   "output": ":47 #fb display:none!important、:731 fillStyle='#000'；index.html/page.js 不存在；avatar.json zoom=0.863/boot=0/fps=15；l2d.on=1；18999 本机也 111；18917/dev seq=17、state.js=no route",
+   "artifacts": [
+    "5b896899a951d"
+   ]
+  },
+  {
+   "id": "V48E",
+   "status": "done",
+   "input": "v29.25部署首验暴露Y175",
+   "output": "v29.25 部署：B1_*/PIPER_*/V48_* 全绿但 TW_同句生成 FAIL=1；facts/redline/MANIFEST 全 ok",
+   "artifacts": [
+    "96f0599efa78"
+   ]
+  },
+  {
+   "id": "V48F",
+   "status": "done",
+   "input": "Piper /tts回包诊断",
+   "output": "诊断 Y175：Piper /tts 回 33516B/16k/mono/s16le/78B头/1.0449s，格式全对却因 head_sil/tail_sil=False 被判 wav_bad",
+   "artifacts": [
+    "af97c57fab21"
+   ]
+  },
+  {
+   "id": "V48G",
+   "status": "done",
+   "input": "v29.26完整终验",
+   "output": "v29.26 终验：TW_同句生成 OK（9366B/0.2903s）、TX_SUITE 47/47、VF 15/15、MANIFEST 136/136、三门禁 ok、双回读 v29.26",
+   "artifacts": [
+    "d76034f56a1e"
+   ]
+  },
+  {
+   "id": "V48H",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地 400/400；B1 渲染层定位 + Piper 上线翻案 + 8 处纠偏落地；甲乙未执行、设计态分栏、skill 沉淀完成",
+   "artifacts": [
+    "d76034f56a1e"
+   ]
   }
  ],
  "mqtt": {
@@ -768,5 +840,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T03:41:49Z"
+ "updated_at": "2026-12-26T04:49:22Z"
 }
