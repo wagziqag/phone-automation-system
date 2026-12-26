@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:03:02Z",
+  "schema_version": "2",
+  "cmd_id": "61e77dfff674",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "61e77dfff674",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I12\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 3\nCANARY_FORCE_END\nZ_STATE\nITER 2001 ACC 0 UID 10246 VERD deferred\nSEEN 2991 TREE_AGE 46\nEV_N 200 GAIN 0 EV_AGE 1524\nCS_HIT 306 PASS 24 LAST ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nGATE {\"promotable\": 12, \"hold\": 531, \"blocked\": 0, \"reject\": 2, \"covered\": 43, \"effective\": 59}\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK True\nBRIDGE_8080 404\nAGE research_state.json 33\nAGE canary_schedule.json 2\nAGE dryrun_history.json 2\nITER 2001 ACC 0 WRITER_UID 10246\nCS_HIT 306 PASS 24 LAST ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nLAST12_OK 7\nHOST_END\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2001 d_iter 167\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:02:59Z",
+    "elapsed_ms": 26785,
+    "cmd_sha256": "496b9ebac8ee8414",
+    "cmd_len": 1422,
+    "cmd_head": "echo SES_I12; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
