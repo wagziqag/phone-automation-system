@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:14:45Z",
+  "schema_version": "2",
+  "cmd_id": "f9b693ba7176",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f9b693ba7176",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K33\nPUT_OK\nZ_SEENOF\n221:    private static int seenOf(String candidate) {\n222-        int raw = seenOfRaw(candidate);\n223-        if (raw >= 0) return raw;\n224-        try {\n225-            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n226-            if (nodes == null || nodes.isEmpty() || candidate == null) return -1;\n227-            int p = candidate.lastIndexOf(':');\n228-            String t = (p >= 0 ? candidate.substring(p + 1) : candidate).toLowerCase();\n229-            if (t.isEmpty()) return -1;\n230-            for (java.util.Map.Entry<String, ExploreNode> e : nodes.entrySet()) {\n231-                String k = e.getKey();\n232-                if (k == null || !k.startsWith(\"rpc_observe:\")) continue;\n233-                String kl = k.toLowerCase();\n234-                if (kl.endsWith(\".\" + t) || kl.endsWith(\":\" + t) || kl.endsWith(t))\n235-                    return e.getValue().seen.get();\n236-            }\n237-        } catch (Throwable ignored) {}\n238-        return -1;\n239-    }\n240-\n241-    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\n242-        long deadline = android.os.SystemClock.elapsedRealtime() + maxWaitMs;\n243-        while (android.os.SystemClock.elapsedRealtime() < deadline) {\n244-            sleepQuiet(200);\n245-            int cur = seenOf(candidate);\n--\n251:    private static int seenOfRaw(String candidate) {\n252-\nZ_MAPFILES\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreNode.java:10: * kind: feature(已知功能自报) / rpc_probe(探针,只登记不调) / rpc_observe(被动观察)\nSKILL_APPENDED 7272\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:14:44Z",
+    "elapsed_ms": 253,
+    "cmd_sha256": "e8ffcf8981d3e598",
+    "cmd_len": 3142,
+    "cmd_head": "echo SES_K33; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
