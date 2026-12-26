@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:39:09Z",
+  "schema_version": "2",
+  "cmd_id": "e1af7d0eaae2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1af7d0eaae2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V52B2_BEGIN]\n[V52B2_BEGIN]\n[V52B2_STAGE1] refs=14307 txt=2000179\n[V52B2_STAGE2] moved={'agt_hist': 136, 'tmp_old': 346, 'root_old': 2364}\n[V52B2_END]\nEND\n[V52B2_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 51, in <module>\n    \"manifest\":True,\"protect\":len(P),sample:M[\"root_old\"][:6]},ensure_ascii=True)[:1200])\n                                     ^^^^^^\nNameError: name 'sample' is not defined\n",
+    "timestamp": "2026-12-26T06:39:04Z",
+    "elapsed_ms": 4607,
+    "cmd_sha256": "5a353d88286e166e",
+    "cmd_len": 3212,
+    "cmd_head": "echo [V52B2_BEGIN]; echo [V52B2_BEGIN]; timeout 65 python3 -"
+  }
+}
