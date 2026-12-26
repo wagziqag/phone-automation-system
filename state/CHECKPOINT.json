@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_104x_v46",
-  "updated_at": "2026-12-26 10:4x CST (v46 Kokoro-live reconciliation fold)",
+  "checkpoint_id": "ckpt_20261226_110x_v47",
+  "updated_at": "2026-12-26 11:0x CST (v47 share reconciliation + cfg single-source fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT user approval: (1) threshold recommend KOKORO_MAX=4 (change 99-tts.sh:20 + sync source default 999->10/4, backup + /health readback); (2) timbre report zf_001 (inferred from user preference order, NOT ear judgment) -> need zf_001<->KOKORO_SID value or fresh read-only speaker-order probe; (3) FOURTH PATH recommended for voice-consistency: Kokoro offline pre-synth 16k mono cache (uses stamped cache 74-350ms / 3-10ms), uniform timbre + <2.5s + zero new ports. Then A/B ear green, 800ms-priority 3-tier acceptance, 30min 18918 contention long-run. Coordinate concurrent writers before any config change.",
+    "next_action": "AWAIT approval: (1) threshold 4 via ~/tts_cfg.json max 10->4 ONLY (backup + /health readback cfg.max=4 with observed_at), coordinate concurrent writers first since they tuned 8->10 within 6min; re-run 3/8/12ch timing. (2) timbre KEEP zf_008 (sid=10), no switch; if user insists zf_001 need zf_00x<->sid mapping probe. (3) after A/B ear green, Kokoro offline pre-synth 16k mono cache to repay voice-consistency debt (uniform timbre + <2.5s + zero new ports). Refresh YB_P47B with NEW mark (no replay) for tts_cfg.json body/load_cfg()/tts_guard.out/ko15.out/writer attribution. Then 800ms-priority 3-tier acceptance + 30min 18918 contention long-run. Coordinate concurrent writers before ANY config change.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -162,7 +162,10 @@
     "tts_live_v46": "MI9: ttsd_kokoro.py(18915) + sherpa_tts_server.py(18918 VITS) + 99-tts.sh guard; start-gateways.sh:71=tts-guard; /health kokoro=true sid=10 threads=4 max=10 err=None",
     "tts_timing_v46": "MI9 /tts roundtrip: 3ch 2400ms / 8ch 4275ms / 12ch->VITS 1613ms / 23ch->VITS 3772ms; cache 3-10ms; all 1ch/16000/s16",
     "sayd_v46": "LX04 sayd.py:148 timeout=15 (6s->15s landed); :124 18918 socket timeout=4",
-    "timbre_v46": "KOKORO_SID=10 <-> zf_008 only pair known; zf_00x<->sid full mapping [待核] (README no hit, voices.bin 53790720B)"
+    "timbre_v46": "KOKORO_SID=10 <-> zf_008 only pair known; zf_00x<->sid full mapping [待核] (README no hit, voices.bin 53790720B)",
+    "cfg_timeline_v47": "10:38 flat max=10 | share max=6 | 10:51:24 cfg{max:8,sid:9} | 10:57:07 cfg{max:10,sid:10} -> ALL true at own timestamps; pid 16353->31680",
+    "procs_v47": "sherpa_tts_server.py 12585 / 99-tts.sh 16344 / ttsd_kokoro.py 31680; 18915/18918 OPEN; start-gateways.sh:71=tts-guard; sleep 40",
+    "share_selftest_v47": "373/373, TX_SUITE 33/33, VF 15/15, v29.18, state 67 done = [他源/他域] not re-verified; state 67 belongs sesame-domain, v9 G2 disambiguation"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -366,10 +369,22 @@
     "gate_priority_v46": "800ms no longer runtime admission; char-count gate + tiered downgrade is",
     "design_index_v46_files": [
       "v46_Kokoro主路上线对账与取舍.md"
+    ],
+    "direction_v47": "UNCHANGED from v46 (Kokoro main hybrid / VITS last); cfg is LIVE and continuously tuned -> not pinned to any observation",
+    "cfg_source_v47": "SINGLE SOURCE ~/tts_cfg.json + DEFAULTS{mode:hybrid,max:10,sid:10,threads:4}; ttsd_kokoro.py 313 lines; sid10=zf_008; VOICE=XiaoxiaoNeural ALT=XiaoyiNeural",
+    "zombie_inject_v47": "99-tts.sh:20 KOKORO_* env injection INERT (source no longer reads, /proc/31680/environ only PORT=18915); guard restart does NOT override cfg",
+    "threshold_diff_v47": "VOID: edit 99-tts.sh:20 / sync source default. CORRECT: edit ~/tts_cfg.json max 10->4, backup + /health readback cfg.max=4 with observed_at, coordinate concurrent writers first",
+    "timbre_v47": "KEEP zf_008 (sid=10) do not switch; withdrawn v46 zf_001 report; one-variable-at-a-time for A/B",
+    "judgment_rules_v47": "absorb Y147 superseded_by split / Y150 criterion-backend decoupling / Y151 observed_at / Y152 dual-recognition / Y153 observation-vs-blocking / Y149-154 assertions pin value / Y132 RC=0 not ear-green",
+    "pending_probe_marks_v47": [
+      "YB_P47B_END"
+    ],
+    "design_index_v47_files": [
+      "v47_分享对账_cfg单源与判据治理.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 48,
+  "ledger_offset": 49,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -409,6 +424,8 @@
     "v45_shadow": "dd6c6cba730f LOAD3172 SHORT2705 LONG13842 SR24000",
     "v45_gate": "PASS; 800ms breaker = BLOCK; 18915 swap deliberately not executed",
     "v46_live": "3 batches ok exit=0; processes/env/guard-log/sayd/backup all stamped; gate effectiveness independently rechecked",
-    "v45_verdict": "OVERTURNED by caliber change (800ms per-request -> char gate)"
+    "v45_verdict": "OVERTURNED by caliber change (800ms per-request -> char gate)",
+    "v47_cfg": "2 batches ok exit=0; cfg single-source + zombie injection + 4-value timeline stamped",
+    "v47_share": "no overturn of v46; share max=6 and v46 max=10 both superseded by live cfg timeline"
   }
 }
