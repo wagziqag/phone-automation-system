@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J6; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_HOURBUDGET; timeout 16 grep -rnE '触及小时预算|小时预算|HOUR_BUDGET|hourBudget|MAX_PER_HOUR|hourly' $D --include=*.java 2>/dev/null | head -16 | head -c 1000; echo Z_INITCOND; timeout 12 sed -n '310,335p' $D/extension/ExtensionModule.java | head -c 900; echo Z_ISENABLED; timeout 14 grep -nE 'isEnabled\\(|setEnabled|ENABLED|enabled' $D/data/ExploreConfig.java 2>/dev/null | head -14 | head -c 600; echo Z_PAUSED; timeout 12 python3 -c 'import json; r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"PAUSED\",r.get(\"paused\"),\"RECENT\",json.dumps((r.get(\"recent\") or [])[:2],ensure_ascii=True)[:240])' 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_J6; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_HOURBUDGET; timeout 16 grep -rnE '触及小时预算|小时预算|HOUR_BUDGET|hourBudget|MAX_PER_HOUR|hourly' $D --include=*.java 2>/dev/null | head -16 | head -c 1000; echo Z_INITCOND; timeout 12 sed -n '310,335p' $D/extension/ExtensionModule.java | head -c 900; echo Z_ISENABLED; timeout 14 grep -nE 'isEnabled\\(|setEnabled|ENABLED|enabled' $D/data/ExploreConfig.java 2>/dev/null | head -14 | head -c 600; echo Z_PAUSED; timeout 12 python3 -c 'import json; r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"PAUSED\",r.get(\"paused\"),\"RECENT\",json.dumps((r.get(\"recent\") or [])[:2],ensure_ascii=True)[:240])' 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:34:37Z",
+  "request_id": "39825e9e-be4f-414e-ad08-f7dc3769c00a"
+}
