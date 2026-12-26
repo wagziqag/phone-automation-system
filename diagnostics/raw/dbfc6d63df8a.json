@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:06:09Z",
+  "schema_version": "2",
+  "cmd_id": "dbfc6d63df8a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dbfc6d63df8a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P8\nZ_REQMGR\n\nZ_OBSHOOK\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java:76:    public static void observe(String method, String response) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java:82:            n = ExploreNode.observe(method, method);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java:96:     * 与 observe() 的区别：observe 是真实调用命中 +1，这里是版本漂移推断出的潜在新入口，\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java:110:            n = ExploreNode.observe(method, method);\nZ_ADAPTER\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/AnnotationScanner.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java\n/data/data/com.termux/files/home/Sesame-END\n",
+    "stderr": "grep: : No such file or directory\n",
+    "timestamp": "2026-12-26T08:06:06Z",
+    "elapsed_ms": 91,
+    "cmd_sha256": "4300761ed8148cba",
+    "cmd_len": 642,
+    "cmd_head": "echo SES_P8; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
