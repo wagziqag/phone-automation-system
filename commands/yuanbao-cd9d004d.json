@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P5; timeout 16 python3 -c 'import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); print(\"T\",type(d).__name__,\"N\",len(d)); print(\"K\",list(d.keys())[:12] if isinstance(d,dict) else \"LIST\"); print(\"HEAD\",str(d)[:420])' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_P5; timeout 16 python3 -c 'import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); print(\"T\",type(d).__name__,\"N\",len(d)); print(\"K\",list(d.keys())[:12] if isinstance(d,dict) else \"LIST\"); print(\"HEAD\",str(d)[:420])' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T08:03:01Z",
+  "request_id": "cd9d004d-cc70-46cd-a0ef-7a42a06af731"
+}
