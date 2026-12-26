@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J11; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_FLAGS; timeout 12 grep -nE 'rpcObserve|enabled|loadFromDisk|saveToDisk|CONFIG_FILE|config_v2|DataStore' $C | head -22 | head -c 1000; echo Z_HOOKHEAD; timeout 12 sed -n '60,100p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java | head -c 1200; echo Z_SHAREJSON; timeout 14 python3 -c 'import json,glob,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; out=[]; [out.append((p,open(p,encoding=\"utf8\",errors=\"ignore\").read().lower().count(\"rpcobserve\"),open(p,encoding=\"utf8\",errors=\"ignore\").read().lower().count(\"explore\"))) for p in glob.glob(S+\"/**/*.json\",recursive=True) if os.path.isfile(p) and os.path.getsize(p)<300000]; print(\"HITS\",[x for x in out if x[1]>0 or x[2]>3][:12])' 2>&1 | head -c 600; echo END",
+  "cmd": "echo SES_J11; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_FLAGS; timeout 12 grep -nE 'rpcObserve|enabled|loadFromDisk|saveToDisk|CONFIG_FILE|config_v2|DataStore' $C | head -22 | head -c 1000; echo Z_HOOKHEAD; timeout 12 sed -n '60,100p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java | head -c 1200; echo Z_SHAREJSON; timeout 14 python3 -c 'import json,glob,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; out=[]; [out.append((p,open(p,encoding=\"utf8\",errors=\"ignore\").read().lower().count(\"rpcobserve\"),open(p,encoding=\"utf8\",errors=\"ignore\").read().lower().count(\"explore\"))) for p in glob.glob(S+\"/**/*.json\",recursive=True) if os.path.isfile(p) and os.path.getsize(p)<300000]; print(\"HITS\",[x for x in out if x[1]>0 or x[2]>3][:12])' 2>&1 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:51:13Z",
+  "request_id": "39647848-a98d-4d8a-9606-c523f12545f6"
+}
