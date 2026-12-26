@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_100x_v45",
-  "updated_at": "2026-12-26 10:0x CST (v45 real-device compare + 800ms verdict fold)",
+  "checkpoint_id": "ckpt_20261226_104x_v46",
+  "updated_at": "2026-12-26 10:4x CST (v46 Kokoro-live reconciliation fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT user choice: A (RECOMMENDED) Kokoro demoted to offline pre-synth / timbre tier (MI9 nightly batch -> 16k mono wav cache, runtime cache-hit latency), preserving timbre intent without breaking 800ms/P0; B relax budget to 3.5s (violates user <1.5s/<2.5s baseline, not recommended); C continue selection chain (provider / smaller quant / clause-streaming) after A. Then: license 3-tier + sha256 manifest re-verify, sid 3-57 audition, 800ms-priority 3-tier acceptance, 30min 18918 contention long-run. Refresh YB_P45A with NEW mark (no replay). Coordinate concurrent writers before any P3 sayd.py change.",
+    "next_action": "AWAIT user approval: (1) threshold recommend KOKORO_MAX=4 (change 99-tts.sh:20 + sync source default 999->10/4, backup + /health readback); (2) timbre report zf_001 (inferred from user preference order, NOT ear judgment) -> need zf_001<->KOKORO_SID value or fresh read-only speaker-order probe; (3) FOURTH PATH recommended for voice-consistency: Kokoro offline pre-synth 16k mono cache (uses stamped cache 74-350ms / 3-10ms), uniform timbre + <2.5s + zero new ports. Then A/B ear green, 800ms-priority 3-tier acceptance, 30min 18918 contention long-run. Coordinate concurrent writers before any config change.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -158,7 +158,11 @@
     "kokoro_assets_v45": "LANDED on MI9 (V44A 01:36 BLOCK was true-at-timestamp; P45B 01:46 found 7 assets incl voices.bin/model.int8.onnx/espeak-ng-data)",
     "18918_stack_v45": "CONFIRMED OfflineTtsVitsModelConfig (VITS, 16k out); heterogeneous vs Kokoro at model layer",
     "tts_latency_v45": "EDGE 7ms cache / VITS 569-1410ms / Kokoro 2705ms short 13842ms long +297ms resample; all live values",
-    "sayd_path_v45": "sayd.py NOT in MI9 $HOME (lives on LX04); V44A sayd.missing and P45B GATE_F are wrong-path probes"
+    "sayd_path_v45": "sayd.py NOT in MI9 $HOME (lives on LX04); V44A sayd.missing and P45B GATE_F are wrong-path probes",
+    "tts_live_v46": "MI9: ttsd_kokoro.py(18915) + sherpa_tts_server.py(18918 VITS) + 99-tts.sh guard; start-gateways.sh:71=tts-guard; /health kokoro=true sid=10 threads=4 max=10 err=None",
+    "tts_timing_v46": "MI9 /tts roundtrip: 3ch 2400ms / 8ch 4275ms / 12ch->VITS 1613ms / 23ch->VITS 3772ms; cache 3-10ms; all 1ch/16000/s16",
+    "sayd_v46": "LX04 sayd.py:148 timeout=15 (6s->15s landed); :124 18918 socket timeout=4",
+    "timbre_v46": "KOKORO_SID=10 <-> zf_008 only pair known; zf_00x<->sid full mapping [待核] (README no hit, voices.bin 53790720B)"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -355,10 +359,17 @@
     ],
     "design_index_v45_files": [
       "v45_真机比对与推进_Kokoro主路800ms判定.md"
+    ],
+    "direction_v46": "Kokoro MAIN IS LIVE (overturns v45 BLOCK): char gate <=10 Kokoro / >10 VITS; 800ms demoted to selection-phase criterion (caliber change, not reasoning error)",
+    "root_causes_v46": "lexicon 2nd path absolute (rms 0->3283); max_num_sentences=1; trailing punctuation; inner punctuation cleared; 24k->16k mono resample",
+    "guard_v46": "99-tts.sh:20 env injection KOKORO_MAX=10 SID=10 THREADS=4; :22 sleep 40; source DEFAULT KOKORO_MAX=999 => guard drift risk (all-Kokoro)",
+    "gate_priority_v46": "800ms no longer runtime admission; char-count gate + tiered downgrade is",
+    "design_index_v46_files": [
+      "v46_Kokoro主路上线对账与取舍.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 47,
+  "ledger_offset": 48,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -396,6 +407,8 @@
     "v43_direction": "registered in ledger; no real-device verification this turn (channel stall)",
     "v44_reconciliation": "paper only; no real-device verification this turn (channel still stalled)",
     "v45_shadow": "dd6c6cba730f LOAD3172 SHORT2705 LONG13842 SR24000",
-    "v45_gate": "PASS; 800ms breaker = BLOCK; 18915 swap deliberately not executed"
+    "v45_gate": "PASS; 800ms breaker = BLOCK; 18915 swap deliberately not executed",
+    "v46_live": "3 batches ok exit=0; processes/env/guard-log/sayd/backup all stamped; gate effectiveness independently rechecked",
+    "v45_verdict": "OVERTURNED by caliber change (800ms per-request -> char gate)"
   }
 }
