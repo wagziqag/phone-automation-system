@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:12:53Z",
+  "schema_version": "2",
+  "cmd_id": "3043aa8c9dd6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3043aa8c9dd6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J18\nZ_PID\n19821\n\nZ_LOG3000\n12-26 11:12:49.002  2799  2799 E LSPosed-Bridge: \tat s1.c.beforeHookedMethod(Unknown Source:41)\n12-26 11:12:49.002  2799  2799 E LSPosed-Bridge: \tat LSPHooker_.updateTime(Unknown Source:8)\n12-26 11:12:49.005  2799  2799 E LSPosed-Bridge: \tat s1.c.beforeHookedMethod(Unknown Source:41)\n12-26 11:12:49.005  2799  2799 E LSPosed-Bridge: \tat LSPHooker_.updateTime(Unknown Source:8)\n12-26 11:12:50.002  2799  2799 E LSPosed-Bridge: \tat s1.c.beforeHookedMethod(Unknown Source:41)\n12-26 11:12:50.002  2799  2799 E LSPosed-Bridge: \tat LSPHooker_.updateTime(Unknown Source:8)\n12-26 11:12:50.005  2799  2799 E LSPosed-Bridge: \tat s1.c.beforeHookedMethod(Unknown Source:41)\n12-26 11:12:50.005  2799  2799 E LSPosed-Bridge: \tat LSPHooker_.updateTime(Unknown Source:8)\n12-26 11:12:51.001  2799  2799 E LSPosed-Bridge: \tat s1.c.beforeHookedMethod(Unknown Source:41)\n12-26 11:12:51.001  2799  2799 E LSPosed-Bridge:Z_LOADFROMDISK\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:68:        if (!ExploreConfig.rpcObserveEnabled) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:71:     *   ExploreConfig.loadFromDisk() → CooldownManager.init() → ExtensionModule.onPackageLoaded()\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:80:        fansirsqi.xposed.sesame.data.state.ExploreConfig.loadFromDisk();\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:202:        if (ExploreConfig.rpcObserveEnabled) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/Z_CASE\n                    false,\n                    \"DexProbeAdapter：支付宝启动后异步扫描，低→中置信度\"\n            ));\n        }\n\n        // RPC 观察适配器\n        if (ExploreConfig.rpcObserveEnabled) {\n            registerFallback(new ExtensionMeta(\n                    \"rpc_observe\",\n                    \"RPC 观察\",\n                    Category.EXPLORE,\n                    50,\n                    true,\n                    false,\n                    false,\n                    \"RpcObserveAdapter：hook RPC 桥 after，中→高置信度\"\n            ));\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:12:52Z",
+    "elapsed_ms": 481,
+    "cmd_sha256": "8bb69d9721333994",
+    "cmd_len": 592,
+    "cmd_head": "echo SES_J18; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
