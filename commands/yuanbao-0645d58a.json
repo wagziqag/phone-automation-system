@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J30; sleep 55; cd /data/data/com.termux/files/home/Sesame-AG; echo Z_LOG; timeout 12 tail -6 ./gradle_build_mount.log | head -c 500; echo Z_APKS; timeout 12 ls -lt app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6 | head -c 500; echo Z_DEX; timeout 14 python3 -c 'import zipfile,glob,os,time; a=sorted(glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/*.apk\"),key=os.path.getmtime)[-1]; z=zipfile.ZipFile(a); d=[n for n in z.namelist() if n.endswith(\".dex\")]; s=b\"\".join(z.read(n) for n in d); print(\"APK\",os.path.basename(a),\"DEX\",len(d),\"MOUNT\",s.count(b\"mount\"),\"RPC_OBSERVE\",s.count(b\"RpcObserve\"),\"AGE\",int(time.time()-os.path.getmtime(a)))' 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_J30; sleep 55; cd /data/data/com.termux/files/home/Sesame-AG; echo Z_LOG; timeout 12 tail -6 ./gradle_build_mount.log | head -c 500; echo Z_APKS; timeout 12 ls -lt app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6 | head -c 500; echo Z_DEX; timeout 14 python3 -c 'import zipfile,glob,os,time; a=sorted(glob.glob(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/*.apk\"),key=os.path.getmtime)[-1]; z=zipfile.ZipFile(a); d=[n for n in z.namelist() if n.endswith(\".dex\")]; s=b\"\".join(z.read(n) for n in d); print(\"APK\",os.path.basename(a),\"DEX\",len(d),\"MOUNT\",s.count(b\"mount\"),\"RPC_OBSERVE\",s.count(b\"RpcObserve\"),\"AGE\",int(time.time()-os.path.getmtime(a)))' 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:46:26Z",
+  "request_id": "0645d58a-37ed-434c-8148-064b98ee73d7"
+}
