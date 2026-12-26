@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:37:58Z",
+  "schema_version": "2",
+  "cmd_id": "74910bdd3d85",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "74910bdd3d85",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J25\nZ_LOADER\n67:        cachedLoader = loader;\n171:    private static volatile ClassLoader cachedLoader = null;\n175:        if (cachedLoader != null && !mounted.get()) {\n176:            hook(cachedLoader);\n203:    public static void mount(ClassLoader loader) {\nZ_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:211:                    \"RpcObserveAdapter：hook RPC 桥 after，中→高置信度\"\nZ_EXTJSON\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:37:54Z",
+    "elapsed_ms": 167,
+    "cmd_sha256": "3d0a493d05ae65b6",
+    "cmd_len": 563,
+    "cmd_head": "echo SES_J25; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
