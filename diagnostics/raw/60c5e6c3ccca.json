@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:03:34Z",
+  "schema_version": "2",
+  "cmd_id": "60c5e6c3ccca",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60c5e6c3ccca",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P5\nT dict N 4\nK ['version', 'timestamp', 'extensions', 'enabledCount']\nHEAD {'version': 1, 'timestamp': 1798270798159, 'extensions': {'rpc_observe': {'id': 'rpc_observe', 'name': 'RPC 观察', 'category': 'EXPLORE', 'order': 50, 'enabled': True, 'defaultEnabled': True, 'reloadable': False, 'requiresRestart': False, 'description': 'RpcObserveAdapter：hook RPC 桥 after，中→高置信度'}, 'feature_adapter': {'id': 'feature_adapter', 'name': '特征翻牌', 'category': 'EXPLORE', 'order': 55, 'enabled': True, 'default\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:03:33Z",
+    "elapsed_ms": 75,
+    "cmd_sha256": "0af51ab03bd916bd",
+    "cmd_len": 341,
+    "cmd_head": "echo SES_P5; timeout 16 python3 -c 'import json; f=\"/storage"
+  }
+}
