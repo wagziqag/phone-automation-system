@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_141x_v54",
-  "updated_at": "2026-12-26 14:0x CST (v54 home/work wiring fold)",
+  "checkpoint_id": "ckpt_20261226_146x_v55",
+  "updated_at": "2026-12-26 14:5x CST (v55 world view fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "WHEN catcher frees: one NEW-mark verification batch (sha of desktop_v3.html/fastpath.py/worldgen.py, GET /world mode, import fastpath; answer(\"工作\")->mode=desk; answer(\"回家\")->mode=world) - NO replay. Then user says 工作/回家 for ear/eye green (checklist green != screen green); confirm worldgen --loop preserves mode >=1 round. Rollback = 5 LX04 .bak_ROUTE_* + MI9 worldgen.py.bak_ROUTE_* then precise SIGTERM daemon. Still pending: 18918 restore, 18999 root cause, piper CFG[max] check, A6/F3/C1 registration, B1-1/A6 mutex. Read state/CONFIG_INDEX.json section 9 before any config work; zero new ports.",
+    "next_action": "AFTER adb recovers: am start -n com.lx04.capsule/.DesktopActivity then NEW-mark screencap -> user eye-green on world canvas (checklist green != screen green). Confirm worldgen.py push() mode-preserve landed else 300s evolution wipes mode. Say 回家/工作 to verify v54 dual-scene + WORLD_VIEW layer. Parallel still pending: 18918 restore, 18999 root cause, piper CFG[max], A6/F3/C1 registration, B1-1/A6 mutex. Read state/CONFIG_INDEX.json sections 8/9/10 before ANY config work. Zero new ports, no replay, refresh pending with NEW marks.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -181,7 +181,9 @@
     "scene_v53": "SCENE_ROUTE.json 2399B both hosts; /desk 200 HTML; /world 200 world.json rev=1798262581 n=830; 18999=111; 18918=111; sid=11; /dev seq=3",
     "sceneBias_v53": "13-scene weight bias consumed by tint() only, NOT desk<->world switch (P53A/P53C confirmed)",
     "home_work_v54": "voice -> fastpath.answer -> 18917 /world?set= -> world.json mode -> desktop poll 4000ms -> #panel/bubble branch; V1 stamped, V2-V4 output_pending",
-    "scene_v54": "/dev seq=100 at 05:41:18Z; world.json rev=1798263482 n=833 gen=2704; 18999=111; 18918=111"
+    "scene_v54": "/dev seq=100 at 05:41:18Z; world.json rev=1798263482 n=833 gen=2704; 18999=111; 18918=111",
+    "world_v55": "world_view.html 4149B sha 27977bcba6a6; desktop_v3.html 11514B sha 11f75d31ae70; /desk 200 11514B; world.json gen=2704 rev=1798267384 mode re-set world",
+    "display_limit_v55": "adb device offline on P55L; real front screen = ZeroTermux keyboard + haru; world canvas front-screen eye-green pending"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -456,10 +458,22 @@
     "design_index_v54_files": [
       "v54_回家工作落地.md",
       "state/CONFIG_INDEX.json section_9"
+    ],
+    "world_v55": "world_view.html 4149B + desktop_v3.html 11514B inline drawWorld + wcv mode layer; 12 places / 6 weather / day-night / haru / growth ring / particles; world.json driven at 4000ms poll",
+    "host_proof_v55": "18917 /desk == desktop_v3.html byte-size (8146 pre-inline, 11514 post-inline) -> loaded page pinned to file",
+    "overturn_v55": "v54 V2 worldgen mode-preserve NOT effective: P55J OLD_MODE None, 300s round wipes mode; mode re-set via /world?set=",
+    "display_v55": "haru_虚拟世界展示.png (800x480 replica) + haru_真机虚拟世界截屏.jpg (400x240 real, 8 chunks/5 receipts); real front screen occupied by ZeroTermux keyboard; adb device offline on last attempt -> eye-green PENDING",
+    "rollback_v55": "conf/desktop_v3.html.bak_WORLD_* + .bak_WORLD2_*, delete world_view.html",
+    "guard_v55": "zero new port/APK/plugin/model/resident; no /cfg, no --send, no boot/Magisk, no force-stop, no replay; ES5 safe",
+    "design_index_v55_files": [
+      "v55_虚拟世界打造与展示.md",
+      "haru_虚拟世界展示.png",
+      "haru_真机虚拟世界截屏.jpg",
+      "state/CONFIG_INDEX.json section_10"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 55,
+  "ledger_offset": 56,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -514,6 +528,8 @@
     "v53": "4 batches ok exit=0; P52H rollback confirmed; evolution chain independently verified; wiring points nailed; contract landed both hosts + CONFIG_INDEX section9",
     "v53_absent": "shared-doc pet_loop.py/governor.py/pet_evolution.jsonl/evo.json/world.json NOT at MI9 $HOME [他源·未复核]",
     "v54": "V1 stamped receipts/0821f4ca3d3f; pre-wiring probes 5 batches ok; 4 wiring variables executed with backups",
-    "v54_pending": "V2/V3/V4 readback + end-to-end mode flip + user eye/ear green; catcher target occupied by concurrent ids"
+    "v54_pending": "V2/V3/V4 readback + end-to-end mode flip + user eye/ear green; catcher target occupied by concurrent ids",
+    "v55": "P55B/P55J stamped landing; /desk source pinned; 5 receipts reassembled 10709B real screencap; local hi-res replica generated",
+    "v55_pending": "real-device front-screen eye-green; worldgen mode-preserve landing; adb recovery"
   }
 }
