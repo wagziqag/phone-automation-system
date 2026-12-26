@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:14:16Z",
+  "schema_version": "2",
+  "cmd_id": "4131e1ac6888",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4131e1ac6888",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J19\nZ_EXACTLOG\nZ_EXPLORELOG\n12-26 11:10:21.194 19821 20005 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 11:10:23.195 19821 20004 I Explore : [Registry] dumpTree: 写入 350 nodes (mem 350)\n12-26 11:11:09.351 19821 20005 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 11:11:50.171 19821 20004 I Explore : 处理请求 ping -> 1798248791\n12-26 11:11:57.561 19821 20005 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 11:12:24.535 19821 20004 I Explore : [Registry] dumpTree: 写入 350 nodes (mem 350)\n12-26 11:12:45.677 19821 20005 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 11:13:33.872 19821 20005 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\nZ_FALLBACK\n71:     *   ExploreConfig.loadFromDisk() → CooldownManager.init() → ExtensionModule.onPackageLoaded()\n73:    public static synchronized void onPackageLoaded(ClassLoader loader, Context ctx) {\n108:        registerFallbacks();\n172:    private static void registerFallbacks() {\n175:            registerFallback(new ExtensionMeta(\n189:            registerFallback(new ExtensionMeta(\n203:            registerFallback(new ExtensionMeta(\n217:            registerFallback(new ExtensionMeta(\n230:        registerFallback(new ExtensionMeta(\n242:        registerFallback(new ExtensionMeta(\n255:            registerFallback(new ExtensionMeta(\n271:    private static void registerFallback(ExtensionMeta meta) {\n322:                DexProbeAdapter.init(loader);\n325:                RpcObserveAdapter.init();\n331:                CooldownManager.init();\n334:                    fansirsqi.xposed.sesame.autoresearZ_TREE2\nSEEN 2991 AGE 106\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:14:11Z",
+    "elapsed_ms": 520,
+    "cmd_sha256": "c6e17ef8db4c9833",
+    "cmd_len": 923,
+    "cmd_head": "echo SES_J19; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
