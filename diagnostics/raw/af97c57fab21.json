@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:46:56Z",
+  "schema_version": "2",
+  "cmd_id": "af97c57fab21",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "af97c57fab21",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V48F_BEGIN]\n[V48F_BEGIN]\n[V48F_JSON] {\"try0\": {\"status\": 200, \"bytes\": 33516, \"head\": \"52494646e482000057415645666d7420\", \"parsed\": {\"bytes\": 33516, \"header_bytes\": 78, \"fr\": 16000, \"ch\": 1, \"sw\": 2, \"sec\": 1.0449, \"clip_n\": 0, \"dc\": 5.8}, \"bad\": [\"head_sil\", \"tail_sil\"]}, \"try1\": {\"status\": 200, \"bytes\": 33516, \"head\": \"52494646e482000057415645666d7420\", \"parsed\": {\"bytes\": 33516, \"header_bytes\": 78, \"fr\": 16000, \"ch\": 1, \"sw\": 2, \"sec\": 1.0449, \"clip_n\": 0, \"dc\": 5.8}, \"bad\": [\"head_sil\", \"tail_sil\"]}, \"health\": \"{\\\"kokoro\\\": false, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 10, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"}\n[V48F_END]\nEND\n[V48F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:46:52Z",
+    "elapsed_ms": 422,
+    "cmd_sha256": "c984e397413fba6f",
+    "cmd_len": 905,
+    "cmd_head": "echo [V48F_BEGIN]; echo [V48F_BEGIN]; timeout 60 python3 -c "
+  }
+}
