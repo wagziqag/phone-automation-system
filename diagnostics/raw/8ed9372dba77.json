@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:05:17Z",
+  "schema_version": "2",
+  "cmd_id": "8ed9372dba77",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8ed9372dba77",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P7\nZ_RELOAD\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:23:    public final boolean reloadable;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:51:        this.reloadable = ext.reloadable();\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:60:                         boolean defaultEnabled, boolean reloadable,\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:66:        this.reloadable = reloadable;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:77:    public void setEnabled(boolean enabled) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/ExtensionMeta.java:98:        o.put(\"reloadable\", reloadable);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/AnnotationScanner.java:217:                    meta.setEnabled(extObj.getBoolean(\"enabled\"));\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/registry/Extension.java:18: *     reloadable = false,\n/data/data/com.termux/Z_RUNTIME_CFG\n      9 ExploreConfig.EXPLORE_TREE_FILE\n      5 ExploreConfig.putExtensionEnabled\n      4 ExploreConfig.saveToDisk\n      4 ExploreConfig.getExtensionEnabled\n      3 ExploreConfig.autoResearchEnabled\n      3 ExploreConfig.applyPref\n      2 ExploreConfig.SENSITIVE_KEYWORDS\n      1 ExploreConfig.setEnabled\n      1 ExploreConfig.rpcObserveEnabled\n      1 ExploreConfig.registryEnabled\n      1 ExploreConfig.railHumanAck\n      1 ExploreConfig.isEnabled\n      1 ExploreConfig.enabled\n      1 ExploreConfig.dexProbeEnabled\n      1 ExploreConfig.RESPONSES_FILE\n      1 ExploreConfig.PREF_KEY_RPC_OBSERVE\n      1 ExploreConfig.PREF_KEY_REGISTRY\n      1 ExploreConfig.PREF_KEY_DEX_PROBE\nZ_DBG_HANDLER\nZ_REQ_MGR\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/debug/DebugRpcCall.java:6:        return RequestManager.requestString(\"com.alipay.neverland.biz.rpc.queryBaseinfo\",\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/debug/DebugRpcCall.java:11:        return RequestManager.requestString(\"com.alipay.neverland.biz.rpc.walkGrid\",\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesameEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:05:09Z",
+    "elapsed_ms": 221,
+    "cmd_sha256": "0af447ffc2340f5c",
+    "cmd_len": 820,
+    "cmd_head": "echo SES_P7; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
