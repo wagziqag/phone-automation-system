@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:29:40Z",
+  "schema_version": "2",
+  "cmd_id": "cc09993a35f0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cc09993a35f0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V47B2_BEGIN]\n[V47B2_BEGIN]\n[V47B2_JSON] {\"sherpa_iface\": \"2.0.3\\n['data_dir', 'dict_dir', 'length_scale', 'lexicon', 'model', 'noise_scale', 'noise_scale_w', 'tokens', 'validate']\\npiper_phonemize False\", \"espeak_bin\": \"/data/data/com.termux/files/usr/bin/espeak-ng\\n/data/data/com.termux/files/usr/bin/ffmpeg\\neSpeak NG text-to-speech: 1.52.0  Data at: /data/data/com.termux/files/usr/share/espeak-ng-data\", \"cache\": {\"sample\": \"/data/data/com.termux/files/home/asr/tts/cache/f87f7dee95c02ed6.wav\", \"count\": \"1\", \"du\": \"72K\\t/data/data/com.termux/files/home/asr/tts/cache\"}, \"ffmpeg_resample_ms\": 87.0, \"ep\": {\"18915_health\": [200, 29.1, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"hybrid\\\", \\\"max\\\": 10, \\\"sid\\\":\"], \"18918_health\": [200, 2.9, \"ok\"], \"18911_play\": [200, 42.6, \"nofile\"], \"18912_stat\": [200, 32.7, \"{\\\"api\\\": 0, \\\"hit\\\": 0, \\\"miss\\\": 0, \\\"synth_ms\\\": 0, \\\"play_ms\\\": 0,\"]}, \"stability_grep\": \"/data/data/com.termux/files/home/j_z460300.sh\\n/data/data/com.termux/files/home/fix_gest.py\\n/data/data/com.termux/files/home/patch_s13.py\\n/data/data/com.termux/files/home/patch_v10.py\", \"guard40\": \"22:  sleep 40\", \"lx_wakelock\": \"WL=3\", \"lx_sayd_note\": \"4. \\u77ed\\u53e5\\u9759\\u9ed8\\u515c\\u5e95\\uff1a\\u8baf\\u98de\\u5bf9 1~2 \\u5b57\\u5076\\u53d1\\\"\\u5408\\u6210\\u6210\\u529f\\u4f46\\u65e0\\u58f0\\\"\\uff0c\\u77ed\\u53e5\\u81ea\\u52a8\\u8865\\u6210\\u53e3\\u8bed\\u77ed\\u8bed\\n\\n\\u64ad\\u653e\\u8def\\u5f84\\uff08\\u771f\\u673a\\u7ed3\\u8bba\\uff09\\uff1atinyplay \\u5728\\u672c\\u673a AudioTrack \\u4e0a\\u5361\\u6b7b/\\u65e0\\u58f0\\uff0c\\u5df2\\u5f03\\u7528\\uff1b\\ncapsule \\u81ea\\u5e26 127.0.0.1:18911/play?path=<\\u7edd\\u5bf9\\u8def\\u5f84> \\u6b63\\u5e38\\u51fa\\u58f0\\u3002\\n\\\"\\\"\\\"\\nimport array\\nimport hashlib\"}\n[V47B2_END]\nEND\n[V47B2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:29:35Z",
+    "elapsed_ms": 1633,
+    "cmd_sha256": "aba94f220c511e64",
+    "cmd_len": 2508,
+    "cmd_head": "echo [V47B2_BEGIN]; echo [V47B2_BEGIN]; timeout 70 python3 -"
+  }
+}
