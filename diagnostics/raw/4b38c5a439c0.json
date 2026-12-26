@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:28:39Z",
+  "schema_version": "2",
+  "cmd_id": "4b38c5a439c0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4b38c5a439c0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L8\n    /**\n     * 记录一轮结果。\n     *\n     * @param verdict accepted / rolled_back / inconclusive / deferred\n     */\n    public void recordResult(String candidate, double score, String verdict) {\n        ensureLoaded();\n        lastCandidate = candidate == null ? \"\" : candidate;\n        lastScore = score;\n        lastVerdict = verdict == null ? \"\" : verdict;\n        lastRunAt = System.currentTimeMillis();\n        try {\n            boolean ok = \"accepted\".equals(verdict);\n            boolean measured = !(\"inconclusive\".equals(verdict) || \"deferred\".equals(verdict));\n            LearningCoordinator.get().onResult(ok, measured, 0L);\n        } catch (Throwable ignored) {\n            // 协调器异常不得影响既有结果记录\n        }\n        if (\"accepted\".equals(verdict)) {\n            acceptedCount++;\n        } else if (\"inconclusive\".equals(verdict) || \"deferred\".equals(verdict)) {\n            inconclusiveCount++;\n        } else {\n            rolledBackCount++;\n        }\n        try {\n            JSONObject item = new JSONObject();\n            item.put(\"ts\", lastRunAt);\n            item.put(\"candidate\", lastCandidate);\n            item.put(\"score\", round(score));\n            item.put(\"verdict\", lastVerdict);\n            synchronized (recent) {\n                recent.addFirst(item);\n                while (recent.size() > MAX_RECENT) {\n                    recent.removeLast();\n                }\n            }\n        } catch (Throwable t) {\n            ExploreLog.w(\"ResearchState recordResult json 失败: \" + t.getMessage());\n        }\n        saveToDisk();\n    }\n\n    private static double round(double v) {\n        try {\n            return Math.round(v * 1000d) / 1000d;\n        } catch (Throwable t) {\n            return v;\n        }\n    }\n\n    public JSONObject toJson() {\n        ensureLoaded();\n        JSONObject o = new JSONObject();\n        try {\n            o.put(\"running\", running);\nZ_METHODS\n23:public final class ResearchState {\n25:    private static final ResearchState INSTANCE = new ResearchState();\n27:    private static final int MAX_RECENT = 10;\n28:    private static final String STATE_FILE = \"research_state.json\";\n30:    private volatile boolean running = false;\n31:    private volatile boolean paused = false;\n32:    private volatile int iteration = 0;\n33:    private volatile int acceptedCount = 0;\n34:    private volatile int rolledBackCount = 0;\n35:    private volatile int inconclusiveCount = 0;\n36:    private volatile String lastCandidate = \"\";\n37:    private volatile double lastScore = -1d;\n38:    private volatile String lastVerdict = \"\";\n39:    private volatile long lastRunAt = 0L;\n41:    private final ArrayDeque<JSONObject> recent = new ArrayDeque<>();\n42:    private volatile boolean loaded = false;\n44:    private ResearchState() {\n47:    public static ResearchStateEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:28:34Z",
+    "elapsed_ms": 54,
+    "cmd_sha256": "b600620132f691de",
+    "cmd_len": 272,
+    "cmd_head": "echo SES_L8; F=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
