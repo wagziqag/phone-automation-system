@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:32:07Z",
+  "schema_version": "2",
+  "cmd_id": "39013b13d212",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "39013b13d212",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L4\nZ_RANK\n    public static List<String> rank(List<HistEntry> hist, Collection<String> pool,\n                                    long now, int limit, Random rnd) {\n        List<String> out = new ArrayList<>();\n        if (pool == null || limit <= 0) {\n            return out;\n        }\n        List<String> alive = new ArrayList<>();\n        for (String c : pool) {\n            if (c != null && !c.isEmpty() && !isBlocked(hist, c, now)) {\n                alive.add(c);\n            }\n        }\n        if (alive.isEmpty()) {\n            return out;\n        }\n        int take = Math.min(limit, alive.size());\n        if (rnd != null && rnd.nextDouble() < EXPLORE_RATE) {\n            Collections.shuffle(alive, rnd);\n            for (int i = 0; i < take; i++) {\n                out.add(alive.get(i));\n            }\n            return out;\n        }\n        final java.util.Map<String, Double> scored = new java.util.HashMap<>();\n        for (int i = 0; i < alive.size(); i++) {\n            String c = alive.get(i);\n            double base = prior(hist, c);\n            if (rnd != null) {\n                base += (rnd.nextDouble() - 0.5d) * 0.1d;\n            }\n            List<HistEntry> own = historyOf(hist, c);\n            if (!own.isEmpty()) {\n                long last = own.get(own.size() - 1).ts;\n                if (now - last < RECENT_TRY_MS) {\n                    base -= RECENT_PENALTY;\n                }\n            }\n            scored.put(c, base);\n        }\n        Collections.sort(alive, new Comparator<String>() {\n            @Override\n            public int compare(String a, String b) {\n                int byScore = Double.compare(scored.get(b), scored.get(a));\n                return byScore != 0 ? byScore : a.compareTo(b);\n            }\n        });\n        for (int i = 0; i < take; i++) {\n            out.add(alive.get(i));\n        }\n        return out;\n    }\n\n}\nZ_SENS\npackage fansirsqi.xposed.sesame.autoresearch;\n\nimport java.util.Set;\n\nimport fansirsqi.xposed.sesame.data.state.ExploreConfig;\n\n/**\n * 敏感词/危险操作拦截（AutoResearch 专用，与探索层共用敏感词表）。\n * 一切资金、隐私、短信、token 类开关一律禁止自动化。\n */\npublic final class SensitiveGuard {\n\n    private SensitiveGuard() {\n    }\n\n    /** 命中敏感词则返回 true（即不允许自动操作）。 */\n    public static boolean isSensitive(String input) {\n        if (input == null || input.isEmpty()) {\n            return false;\n        }\n        String lower = input.toLowerCase();\n        for (String kw : ExploreConfig.SENSITIVE_KEYWORDS) {\n            if (lower.contains(kw.toLowerCase())) {\n                return true;\n            }\n        }\n        // 额外硬编码兜底（AutoResearch 红线，不依赖配置）\n        if (lower.contains(\"pay\") || lower.contains(\"transfer\") || lower.contains(\"withdraw\")\n                || lower.contains(\"sms\") || lower.contains(\"token\") || lower.contains(\"password\")) {\n            return true;\n        }\n        return false;\n    }\n\n    /** 过滤掉一个集合中的敏感项。 */\n    public static void filterSensitive(Set<String> candidates) {\n        java.util.Iterator<String> it = candidates.iterator();\n        while (it.hasNext()) {\n            if (isSensitive(it.next())) {\n                it.remove();\n            }\n        }\n    }\n}END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:32:04Z",
+    "elapsed_ms": 65,
+    "cmd_sha256": "aac428d35c95fd77",
+    "cmd_len": 281,
+    "cmd_head": "echo SES_L4; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
