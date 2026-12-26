@@ -1,5 +1,5 @@
 {
- "step_index": 60,
+ "step_index": 66,
  "steps": [
   {
    "id": "S1",
@@ -549,6 +549,60 @@
    "artifacts": [
     "b2b0c5281ffa"
    ]
+  },
+  {
+   "id": "V45A",
+   "status": "done",
+   "input": "真机只读核验Kokoro上线通报",
+   "output": "18915 根=ttsd kokoro-master；三进程+99-tts.sh在跑；line71=tts-guard；sayd:148 timeout=15；五根因源码在位；facts仍v29.13",
+   "artifacts": [
+    "f302320c654d"
+   ]
+  },
+  {
+   "id": "V45B",
+   "status": "done",
+   "input": "只读核阈值/模型路径/守护脚本",
+   "output": "/health={kokoro:true,sid:10,threads:4,max:10,err:None}；Y148源码默认999由守护注入10；守护日志有restart kokoro 18915",
+   "artifacts": [
+    "826facdf95ee"
+   ]
+  },
+  {
+   "id": "V45C",
+   "status": "done",
+   "input": "v29.15部署首验暴露Y150/Y151",
+   "output": "v29.15部署 KL四段全绿；TW_同句生成假FAIL暴露Y150后端漂移，KL默认health顶替暴露Y151",
+   "artifacts": [
+    "c16ac189ee7d"
+   ]
+  },
+  {
+   "id": "V45D",
+   "status": "done",
+   "input": "Y152/Y153契约修复复验",
+   "output": "v29.16复验：health结构变cfg{mode:hybrid,max:10}（Y152）；Kokoro 22648B wav被dc_small阻断（Y153）",
+   "artifacts": [
+    "76618dba26e7"
+   ]
+  },
+  {
+   "id": "V45E",
+   "status": "done",
+   "input": "v29.18完整终验",
+   "output": "v29.18 cfg_hash必回读；TX_SUITE 33/33、VF 15/15、MANIFEST 136/136、facts/redline ok；运行期max已漂到6",
+   "artifacts": [
+    "0a2d1ef2ca08"
+   ]
+  },
+  {
+   "id": "V45F",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地373/373；两决策observe-only未切；skyphone标未验证；external_chain_changed分栏与redline纠偏落地",
+   "artifacts": [
+    "0a2d1ef2ca08"
+   ]
   }
  ],
  "mqtt": {
@@ -579,5 +633,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T01:49:35Z"
+ "updated_at": "2026-12-26T02:47:18Z"
 }
