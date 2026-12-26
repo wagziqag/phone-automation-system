@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:47:00Z",
+  "schema_version": "2",
+  "cmd_id": "054b79d8c812",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "054b79d8c812",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P45B_BEGIN\n[GATE_A_MODEL_ASSETS]\n/data/data/com.termux/files/home/asr/tts_kokoro\n/data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1\n/data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1/voices.bin\n/data/data/com.termux/files/home/dl_kokoro.py\n/data/data/com.termux/files/home/dl_kokoro.progress\n/data/data/com.termux/files/home/kokoro-int8-multi-lang-v1_1.tar.bz2\n/data/data/com.termux/files/home/dl_kokoro.out\nFOUND_CNT=7\n[GATE_B_DISK]\n/dev/block/bootdevice/by-name/userdata  473339176 324424560 148619704      69% /data/user/0\n[GATE_C_18918_STACK]\n3:c=S.OfflineTtsConfig(model=S.OfflineTtsModelConfig(vits=S.OfflineTtsVitsModelConfig(model=M+'/model.onnx',lexicon=M+'/lexicon.txt',tokens=M+'/tokens.txt',dict_dir=M+'/dict',data_dir=''),num_threads=4,provider='cpu'),rule_fsts=M+'/date.fst,'+M+'/number.fst',max_num_sentences=1)\n4:t=S.OfflineTts(c);L=threading.Lock()\n[GATE_D_KOKORO_IFACE]\nVER 2.0.3 KOKORO True VITS True\n[GATE_E_EP]\n18915=200 0.004982\nok\n[GATE_F_SAYD]\nls: cannot access '/data/data/com.termux/files/home/sayd.py': No such file or directory\n[END]\nYB_P45B_END\nYB_P45B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:46:55Z",
+    "elapsed_ms": 3391,
+    "cmd_sha256": "3411e7ef93a8994d",
+    "cmd_len": 1569,
+    "cmd_head": "echo YB_P45B_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
