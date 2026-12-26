@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:49:50Z",
+  "schema_version": "2",
+  "cmd_id": "39bb1b0486d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "39bb1b0486d0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P1\nZ_ANNOT\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/version/VersionAdapter.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/throttle/TaskThrottleHook.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java\nZ_REGMETHOD\nZ_INIT\n        }\n\n        // === Fallback：手动注册（向后兼容，已有适配器不标注解也不会丢） ===\n        registerFallbacks();\n\n        // 去重（按 id），scanner 发现的优先\n        deduplicate();\n\n        // 按 sortOrder + order 排序\n        Collections.sort(extensions, Comparator\n                .comparingInt((ExtensionMeta m) -> m.category.getSortOrder())\n                .thenComparingInt(m -> m.order));\n\n        // 按顺序初始化\n        for (ExtensionMeta meta : extensions) {\n            if (!meta.isEnabled()) {\n                ExploreLog.i(TAG + \" 跳过禁用扩展: \" + meta.id + \" (\" + meta.name + \")\");\n                continue;\n            }\n            try {\n                initializeExtension(meta, loader, ctx);\n                ExploreLog.i(TAG + \" ✓ \" + meta.id + \" (\" + meta.name + \")\");\n            } catch (Throwable t) {\n                ExploreLog.e(TAG + \" ✗ \" + meta.id + \" 初始化失败: \" + t.getMessage(), t);\n            }\n        }\n\n        // 版本适配（特殊处理，不在 for 循环内，因为它需要 Context）\n        if (ExploreConfig.versionAdapterEnabled) {\n            try {\n                VersionAdapter.flushIfDirty();\n                ExploreLog.i(TAG + \" ✓ versionAdapter (VersionDiff v\" + VersionDiff.VERSION + \")\");\n            } catch (Throwable t) {\n                ExploreLog.e(TAG + \" ✗ versionAdapter 初始化失败: \" + t.getMessage(), t);\n            }\n        }\n\n        // 注入 registry 供已注册扩展查询\n        ExtensionRegistry.setInstance(registry);\n\n        ExploreLog.i(TAG + \" === 扩展编排器启动完成，共 \" + getEnabledCount() + \"/\" + extensions.size() + \" 个扩展已激活 ===\");\n\n        // 持久化注册表到磁盘\n        saveRegistryToDisk();\n\n        // === G5: ä¸»å¨æ¢ç´¢ç¶ææ¢å¤ï¼toggleExplore æ­é¾é­åï¼===\n        try {\n            if (fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled()) {\n                fansirsqi.xposed.sesame.data.state.ExploreStateService.getInstance().toggleExplore(true);\n                ExploreLog.i(TAG + \" explore enabled (toggleExplore wired)\");\n           END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:49:44Z",
+    "elapsed_ms": 195,
+    "cmd_sha256": "8bf06213e3303dd0",
+    "cmd_len": 512,
+    "cmd_head": "echo SES_P1; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
