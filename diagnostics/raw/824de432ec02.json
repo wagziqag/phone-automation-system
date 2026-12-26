@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:29:21Z",
+  "schema_version": "2",
+  "cmd_id": "824de432ec02",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "824de432ec02",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J1\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailLedger.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailWire.java\nZ_HOOKCONDS\n== /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java\n1:package fansirsqi.xposed.sesame.hook.rpc;\n12:import fansirsqi.xposed.sesame.hook.base.SafeMethodHook;\n61:     * hook 入口。\n66:    public static void hook(ClassLoader loader) {\n74:                \"fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge\",\n75:                \"fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge\",\n76:                \"fansirsqi.xposed.sesame.hook.rpc.bridge.RpcBridge\"\n81:            if (hookRequestObject(loader, clazzName)) {\n92:            ExploreLog.e(\"[RpcObserve] \" + lastError, new Exception(\"hook failed\"));\n102:     * 尝试 hook 指定 RPC 桥类的 requestObject 方法。\n105:    private static boolean hookRequestObject(ClassLoader loader, String clazzName) {\n108:            XposedHelpers.findAndHookMethod(clazzName, loader, \"requestObject\",\n112:                        protected void onAfter(MethodHookParam param) {\n118:                             == /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailLedger.java\n== /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/RpcRailWire.java\n12: * <p>由 {@code hook.rpc.RpcObserveAdapter.onAfter} 在每次 RPC 回包后调用一次，\n46:    private static final AtomicLong UNASSIGNED = new AtomicLong();\n74:    public static void observe(String method, String response) {\n87:        String family = familyOf(method);\n89:            UNASSIGNED.incrementAndGet();\n162:    static String familyOf(String method) {\n196:                + \" unassigned=\" + UNASSIGNED.get()\n210:                .append(\"，未归属 \").append(UNASSIGNED.get())\n239:        UNASSIGNED.set(0);\nZ_FEED\nHOOK_FEED False -1 0\nOBS False -1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:29:13Z",
+    "elapsed_ms": 309,
+    "cmd_sha256": "f791adfedc7ec521",
+    "cmd_len": 924,
+    "cmd_head": "echo SES_J1; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
