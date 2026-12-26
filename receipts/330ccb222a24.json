@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "330ccb222a24",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P4\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"T\",type(d).__name__,\"N\",len(d),\"E\",len(e)); print(\"IDS\",[str(x.get(\"id\"))[:30] for x in (e or [])[:12]])\n                                                                                                                                                                                                                       END\n",
+  "output_b64": "U0VTX1A0ClRyYWNlYmFjayAobW9zdCByZWNlbnQgY2FsbCBsYXN0KToKICBGaWxlICI8c3RyaW5nPiIsIGxpbmUgMSwgaW4gPG1vZHVsZT4KICAgIGltcG9ydCBqc29uOyBmPSIvc3RvcmFnZS9lbXVsYXRlZC8wL0FuZHJvaWQvbWVkaWEvY29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lL3Nlc2FtZS1USy9leHBsb3JlL2NvbmZpZy9leHRlbnNpb25zLmpzb24iOyBkPWpzb24ubG9hZChvcGVuKGYpKTsgZT1kLmdldCgiZXh0ZW5zaW9ucyIpIGlmIGlzaW5zdGFuY2UoZCxkaWN0KSBlbHNlIGQ7IHByaW50KCJUIix0eXBlKGQpLl9fbmFtZV9fLCJOIixsZW4oZCksIkUiLGxlbihlKSk7IHByaW50KCJJRFMiLFtzdHIoeC5nZXQoImlkIikpWzozMF0gZm9yIHggaW4gKGUgb3IgW10pWzoxMl1dKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-26T08:02:40Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
