@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:33:37Z",
+  "schema_version": "2",
+  "cmd_id": "1b56b653741e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b56b653741e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P51A_BEGIN\n[TS]\n2026-12-26T04:33:27Z\n[MI9_CFG]\ntts_cfg.json 53|2c6e1c6496ab|1798257917\nfallback_config.json 1733|b0562ffc3858|1797914235\n.omni_markers.json 73|587d45e94864|1797912522\nttsd_kokoro.py 11784|a49a5cfc220f|1798258961\nsherpa_tts_server.py 1522|2e0a18f46382|1798185964\n99-tts.sh 1517|04af13f4a50f|1798259549\nstart-gateways.sh 7059|644ca1d4615c|1798251018\nlx04/asrd.py 7291|05633ac82eb5|1797993750\npiper_eval.py 2501|f4d4107bf0ed|1798256212\ntts_cache DIR|12\nasr/tts_piper/piper_lex.txt 717|c9a60be5ddd4|1798255780\n[MI9_EP]\n18915 200 b'{\"kokoro\": false, \"cfg\": {\"mode\": \"piper\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}'\n18918 ConnectionRefusedError\n18914 200 b'{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\"'\n18901 200 b'{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"ti'\n[LX04_VIA_ADB]\n== LX04_SD_FILES\navatar.json 204|078767c3f4b5|1798258967\nl2d.on 2|4355a46b19d3|1798252593\nl2d.mouth 3|8aed642bf511|1798259448\nlearn.json 274|1176bb7958ef|1798253174\nevo.json 649|4909d02bbfb0|1798084036\ninteract.json 164|721def395287|1798252562\nskills.json 564|2f25e10e0410|1797688470\nmsgs.json 93|589d3c28cc2c|1798259446\nhud.state 6|fc0e2dae7533|1798251439\nintent.txt 29|5af08d659f06|1798180307\ndesktop_v3.html 7362|bd58fa748087|1798096278\nharu.html 8335|f499724fb15e|1798083080\nharu_core.js 43316|a0d4c3a815e6|1798082709\nres/avatar.html 119079|8e600bd73a43|1798183743\nres/ctl.js 60|0fb26156f3e9|1798005911\n== LX04_WWW\nlx04_verify.js 1762|b684be21f986|1797886593\nparse_intent.js 8392|2853636ac0b5|1797886591\nselftest_matrix.txt 315|d25056a6ddf3|1797886593\nworld_bridge.js 3793|2ac70fb89871|1797886592\nworld_core.js 3904|727ea135dfca|1797886592\n== LX04_HOME\neyeself.py 2745|73a04f50fedc|1798080539\nlxwatch2.py 3054|df71df796fe2|1798092437\nwake_daemon.py 39131|80f78e265f7c|1798176422\nwake_asr.py 5087|88231c43a3ab|1798010999\nsayd.py 16027|1e32e8c12165|1798251171\nlx04_guard.py 4505|81b4aa902042|1797646963\nlx_face_guard.py 1379|3cd4bc33f6a9|1798175951\n== B1_HOST_LAYER\n20 #c{display:block;width:100%;height:100%;position:relative;z-index:1}\n49 #c{touch-action:none!important;-ms-touch-action:none!important;position:absolute!important;left:0!important;top:0!import\n54 <canvas id=\"c\"></canvas>\n55 <img id=\"fb\" alt=\"\">\n73 window.L2D_LAYER = false;\n80  *       Live2D AvatarView.use('sprite' | 'live2d')\n968     if (L2D_LAYER) return; //  Live2D \n1129   var canvas=document.getElementById('c');\n1230       app=new PIXI.Application({view:canvas,width:window.innerWidth,height:window.innerHeight,\n1265     SPR.av=LX.AvatarView.use('sprite',{theme:'default'});\n1566     try{ if(!model) return; app.stage.removeChild(model); model.destroy({children:true,texture:true,baseTexture:true}); \n1586           app.stage.addChild(model);\n1588           try{ var _dup=0; app.stage.children.slice().forEach(function(c){ if(c!==model){ _dup++; try{ app.stage.removeC\n2483         if(app && app.stage && app.stage.children.length>2){\n2484           log('AV SELF_DUP n='+app.stage.children.length);\n2492         var res=app.renderer.extract.pixels(app.stage, new window.PIXI.Rectangle(fx,fy,fw,fh));\n== LX04_PORTS\n18911 0\n18912 0\n18916 0\n18917 0\n18999 111\n== DEV\n200 b'{\"ok\":true,\"seq\":77,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798259598292}'\n== END_LX\n[END]\nYB_P51A_END\nYB_P51A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:33:28Z",
+    "elapsed_ms": 1417,
+    "cmd_sha256": "66791c8ab047b5ed",
+    "cmd_len": 4981,
+    "cmd_head": "echo YB_P51A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
