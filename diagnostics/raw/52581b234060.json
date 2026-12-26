@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:15:10Z",
+  "schema_version": "2",
+  "cmd_id": "52581b234060",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "52581b234060",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J20\nZ_REG\n    private static void registerFallback(ExtensionMeta meta) {\n        for (ExtensionMeta existing : extensions) {\n            if (existing.id.equals(meta.id)) {\n                // AnnotationScanner 已发现，不重复注册\n                return;\n            }\n        }\n        extensions.add(meta);\n    }\n\n    /** 去重（按 id），保留先出现的（scanner 的优先于 fallback） */\n    private static void deduplicate() {\n        java.util.Set<String> seen = new java.util.HashSet<>();\n        List<ExtensionMeta> unique = new ArrayList<>();\n        for (ExtensionMeta meta : extensions) {\n            if (seen.add(meta.id)) {\n                unique.add(meta);\n            }\n        }\n        if (unique.size() < extensions.size()) {\n            ExploreLog.i(TAG + \" 去重：\" + exteZ_START\n    }\n\n    /** 启动完成前，ExtensionModule 已经把所有 @Extension 的 meta 放入 extensions 列表。\n     *  为避免 Extensions 注解重复收集（两个路径都 addMeta），\n     *  注册后的扫描直接调用 ExtensionRegistry.add()，不再经过 ExtensionModule。\n     *  在 initializeExtension() 之前统一 register 全部已注册 meta。 */\n    private static void registerAllToRegistry() {\n        for (ExtensionMeta meta : extensions) {\n            ExtensionRegistry.add(meta);\n        }\n    }\n\n    /**\n     * 初始化单个扩展。\n     *\n     * @param meta   扩展元数据\n     * @param loader 支付宝 ClassLoader\n     * @param ctx    支付宝 Application Context\n     */\n    private static void initializeExtension(ExtensionMeta meta, ClassLoader loader, Context ctx) {\n        // 自进化起点挂载（幂等）：版本变化 → 转候选 → 自动研究\n        VersionEvolutionBridge.install(ctx);\n        switch (meta.id) {\n            case \"explore_registry\":\n                ExploreRegistry.bootstrap();\n                break;\n            case \"dex_probe\":\n                DexProbeAdapter.init(loader);\n                break;\n            case \"rpc_observe\":\n                RpcObserveAdapter.init();\n                break;\n            case \"feature_adapter\":\n                FeatureAdapter.loadMapping();\n                break;\n            case \"cooldown\":\n                CooldownManager.init();\n                // 提议台账：加载已落盘台账 + 从探索树补合成 draft 提议（只读观测，不调宿主）\n                try {\n                    fansirsqi.xposed.sesame.autoresearch.ProposalBacklog.get().init();\n                    fansirsqi.xposed.sesame.extension.explore.ProposalSynthesizer.synthesizeFromTree();\n         Z_ONPKG\n    public static synchronized void onPackageLoaded(ClassLoader loader, Context ctx) {\n        if (initialized) {\n            ExploreLog.i(TAG + \" 已初始化，跳过\");\n            return;\n        }\n        initialized = true;\n        // === G6: 启动时加载 explore 配置（修复配置加载断链） ===\n        fansirsqi.xposed.sesame.data.state.ExploreConfig.loadFromDisk();\n        ExploreLog.i(TAG + \" ExploreConfig loaded, enabled=\" + fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled());\n\n        // === JsHook 适配层：版本漂移闭环 ===\n        try {\n            fansirsqi.xposed.sesame.extension.jshook.JsHookAdapter.install(ctx);\n        } catch (Throwable t) {\n            ExploreLog.w(TAG + \" JsHookAdapter install failed: \" + t.getMessage());\n        }\n        try {\n            fansirsqi.xposed.sesame.extension.jshook.JshookProbes.bootstrap();\n        } catch (Throwable t) {\n            ExploreLog.w(TAG + \" JshookProbes bootstrap failed: \" + t.getMessage());\n        }\n        ExploreLog.i(TAG + \" === 启动扩展编排器 ===\");\n\n        // === 新增：尝试 AnnotationScanner 自动发现 ===\n        try {\n            List<ExtensionMeta> scanned = fansirsqi.xposed.sesame.extension.registry.AnnotationScanner.scan(loader);\n            if (scanned != nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:15:00Z",
+    "elapsed_ms": 64,
+    "cmd_sha256": "9ef8afdcb83f67fc",
+    "cmd_len": 323,
+    "cmd_head": "echo SES_J20; F=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
