@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "a614735d725a",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V54B_BEGIN]\n[V54B_BEGIN]\n[V54B_END]\nEND\n[V54B_END]\nEND\n",
+  "output_b64": "W1Y1NEJfQkVHSU5dCltWNTRCX0JFR0lOXQpbVjU0Ql9FTkRdCkVORApbVjU0Ql9FTkRdCkVORAo=",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 12, in <module>\n    print(\"[V54B_JSON] \"+json.dumps(O,ensure_ascii=True)[:1400])\n                         ^^^^\nNameError: name 'json' is not defined. Did you forget to import 'json'?\n",
+  "received_at": "2026-12-26T07:52:04Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
