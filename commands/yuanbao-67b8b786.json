@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_ISENS; timeout 12 sed -n '1,49p' $D/SensitiveGuard.java | head -c 1700; echo Z_ONRESULT; timeout 12 grep -nA22 'onResult' $D/LearningCoordinator.java | head -30 | head -c 1100; echo Z_RECRES; timeout 12 grep -nA16 'recordResult' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ResearchState.java | head -22 | head -c 900; echo END",
+  "cmd": "echo SES_L4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_ISENS; timeout 12 sed -n '1,49p' $D/SensitiveGuard.java | head -c 1700; echo Z_ONRESULT; timeout 12 grep -nA22 'onResult' $D/LearningCoordinator.java | head -30 | head -c 1100; echo Z_RECRES; timeout 12 grep -nA16 'recordResult' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ResearchState.java | head -22 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:21:56Z",
+  "request_id": "67b8b786-8a9e-4142-88d4-4d947f720fd9"
+}
