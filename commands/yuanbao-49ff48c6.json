@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J16; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 100 sh $B/enable_rpc_observe.sh --confirm </dev/null 2>&1 | head -c 1200; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo Z_CFG; timeout 10 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json 2>&1 | head -c 300; echo; echo END",
+  "cmd": "echo SES_J16; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 100 sh $B/enable_rpc_observe.sh --confirm </dev/null 2>&1 | head -c 1200; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo Z_CFG; timeout 10 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json 2>&1 | head -c 300; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:03:41Z",
+  "request_id": "49ff48c6-7a78-44a9-891f-971d23c47bac"
+}
