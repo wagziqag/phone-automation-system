@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P10; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt; echo Z_DEBUG; timeout 12 sed -n '172,202p' $F | head -c 1300; echo Z_EXEC; timeout 12 sed -n '61,104p' $F | head -c 1400; echo Z_BRIDGE; timeout 14 grep -rnE 'fun requestObject|requestObject\\(' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/bridge --include=*.kt --include=*.java 2>/dev/null | head -10 | head -c 600; echo END",
+  "cmd": "echo SES_P10; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt; echo Z_DEBUG; timeout 12 sed -n '172,202p' $F | head -c 1300; echo Z_EXEC; timeout 12 sed -n '61,104p' $F | head -c 1400; echo Z_BRIDGE; timeout 14 grep -rnE 'fun requestObject|requestObject\\(' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/bridge --include=*.kt --include=*.java 2>/dev/null | head -10 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T08:07:30Z",
+  "request_id": "5bbec896-d150-4d65-a32b-a1da065ce71c"
+}
