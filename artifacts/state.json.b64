@@ -1,5 +1,5 @@
 {
- "step_index": 101,
+ "step_index": 106,
  "steps": [
   {
    "id": "S1",
@@ -918,6 +918,51 @@
    "artifacts": [
     "2f580133c99f"
    ]
+  },
+  {
+   "id": "V51A",
+   "status": "done",
+   "input": "全量盘点与沙盒243文件集中归档",
+   "output": "git tree 全量 4209 条目：commands 1373 / receipts 1275 / diagnostics 1210；沙盒 243 链路文件移到 chain_archive_20261226/（195 _cmd_ + 37 _asset_ + 落地脚本），根文件 461→237",
+   "artifacts": [
+    "5aada0a1a074"
+   ]
+  },
+  {
+   "id": "V51B",
+   "status": "done",
+   "input": "云端2657文件分批归档含并发重试",
+   "output": "云端 7 批：1377 commands + 1280 receipts → artifacts/chain_archive_20261226/，复用 blob sha 不重写、留 .gitkeep + ARCHIVE_MANIFEST.json；第4批 422 非快进按 Y188 重读 head 重试完成",
+   "artifacts": [
+    "b65484091bca"
+   ]
+  },
+  {
+   "id": "V51C",
+   "status": "done",
+   "input": "归档后链路真机验证",
+   "output": "归档后错峰单发 V51A2：run success / receipt 5947b5721572 ok；18901/18914/18915/18919 全 200；首次 cancelled 按 Y117 drain 后解决",
+   "artifacts": [
+    "5947b5721572"
+   ]
+  },
+  {
+   "id": "V51D",
+   "status": "done",
+   "input": "v29.31部署终验",
+   "output": "v29.31 双回读、TX_SUITE 55/55、VF 15/15、MANIFEST 136/136、三门禁 ok",
+   "artifacts": [
+    "b5896c9bbd12"
+   ]
+  },
+  {
+   "id": "V51E",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地 416/416；facts.chain_archive_v51 + skill 沉淀 + 归档包更新；不删除、可反向回滚",
+   "artifacts": [
+    "b5896c9bbd12"
+   ]
   }
  ],
  "mqtt": {
@@ -948,5 +993,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T05:38:03Z"
+ "updated_at": "2026-12-26T06:10:34Z"
 }
