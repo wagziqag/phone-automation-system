@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L7; S=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_RR; timeout 14 grep -rn 'recordResult' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java 2>/dev/null | head -10 | head -c 700; echo Z_RS_METHODS; timeout 12 grep -nE 'public .*(touch|saveToDisk|recordResult|beginRun|flush)' $S/ResearchState.java | head -14 | head -c 600; echo Z_LOGCAT; timeout 18 su -c 'logcat -d </dev/null | grep -iE \"AutoResearch|learn_pause|dirty|触及小时预算\" | tail -16' 2>&1 | head -c 1200; echo END",
+  "cmd": "echo SES_L7; S=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_RR; timeout 14 grep -rn 'recordResult' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java 2>/dev/null | head -10 | head -c 700; echo Z_RS_METHODS; timeout 12 grep -nE 'public .*(touch|saveToDisk|recordResult|beginRun|flush)' $S/ResearchState.java | head -14 | head -c 600; echo Z_LOGCAT; timeout 18 su -c 'logcat -d </dev/null | grep -iE \"AutoResearch|learn_pause|dirty|触及小时预算\" | tail -16' 2>&1 | head -c 1200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:26:24Z",
+  "request_id": "7f2d592c-09c3-47c1-a546-1c5ed7eaffc7"
+}
