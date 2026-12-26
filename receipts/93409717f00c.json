@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "93409717f00c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P10R1\n    fun requestStringForDebug(method: String?, data: String?): String {\n        val offlineNow = ApplicationHook.isOffline()\n        val bridge = try {\n            getRpcBridge()\n        } catch (t: Throwable) {\n            Log.record(TAG, \"调试请求获取 Bridge 异常: \" + (t.message ?: t.javaClass.simpleName))\n            null\n        } ?: return \"[[调试] RpcBridge 不可用（支付宝未 hook 或网络异常）]\"\n        return try {\n            // 调试单发：显式穿透冷却拦截，但只发 1 次、不重试，避免放大风控\n            CooldownManager.setBypass(true)\n            val r = bridge.requestString(method, data, 1, 0)\n            if (r.isNullOrBlank()) {\n                val hint = when {\n                    CooldownManager.isGlobalBlocked() -> \"，账号处于风控冷却中（本次为单发试探，未重试）\"\n                    offlineNow -> \"，模块当前处于离线熔断状态（已绕过熔断直连宿主）\"\n                    else -> \"\"\n END\n",
+  "output_b64": "U0VTX1AxMFIxCiAgICBmdW4gcmVxdWVzdFN0cmluZ0ZvckRlYnVnKG1ldGhvZDogU3RyaW5nPywgZGF0YTogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgdmFsIG9mZmxpbmVOb3cgPSBBcHBsaWNhdGlvbkhvb2suaXNPZmZsaW5lKCkKICAgICAgICB2YWwgYnJpZGdlID0gdHJ5IHsKICAgICAgICAgICAgZ2V0UnBjQnJpZGdlKCkKICAgICAgICB9IGNhdGNoICh0OiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgTG9nLnJlY29yZChUQUcsICLosIPor5Xor7fmsYLojrflj5YgQnJpZGdlIOW8guW4uDogIiArICh0Lm1lc3NhZ2UgPzogdC5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkpCiAgICAgICAgICAgIG51bGwKICAgICAgICB9ID86IHJldHVybiAiW1vosIPor5VdIFJwY0JyaWRnZSDkuI3lj6/nlKjvvIjmlK/ku5jlrp3mnKogaG9vayDmiJbnvZHnu5zlvILluLjvvIldIgogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICAvLyDosIPor5XljZXlj5HvvJrmmL7lvI/nqb/pgI/lhrfljbTmi6bmiKrvvIzkvYblj6rlj5EgMSDmrKHjgIHkuI3ph43or5XvvIzpgb/lhY3mlL7lpKfpo47mjqcKICAgICAgICAgICAgQ29vbGRvd25NYW5hZ2VyLnNldEJ5cGFzcyh0cnVlKQogICAgICAgICAgICB2YWwgciA9IGJyaWRnZS5yZXF1ZXN0U3RyaW5nKG1ldGhvZCwgZGF0YSwgMSwgMCkKICAgICAgICAgICAgaWYgKHIuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICB2YWwgaGludCA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIENvb2xkb3duTWFuYWdlci5pc0dsb2JhbEJsb2NrZWQoKSAtPiAi77yM6LSm5Y+35aSE5LqO6aOO5o6n5Ya35Y205Lit77yI5pys5qyh5Li65Y2V5Y+R6K+V5o6i77yM5pyq6YeN6K+V77yJIgogICAgICAgICAgICAgICAgICAgIG9mZmxpbmVOb3cgLT4gIu+8jOaooeWdl+W9k+WJjeWkhOS6juemu+e6v+eGlOaWreeKtuaAge+8iOW3sue7lei/h+eGlOaWreebtOi/nuWuv+S4u++8iSIKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+ICIiCiBFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-26T08:11:21Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
