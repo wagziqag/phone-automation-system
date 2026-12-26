@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I9; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo Z_P68; timeout 12 ls -l $D/p68_alipay_probe.py 2>&1 | head -c 200; echo; echo Z_P68SRC; timeout 12 cat $D/p68_alipay_probe.py 2>/dev/null | head -28 | head -c 900; echo Z_PROBEFILE; timeout 12 cat $S/state/alipay_probe.json 2>&1 | head -c 220; echo; echo Z_PROC; timeout 15 python3 -c 'import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:110]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"p68_alipay_probe\" in open(p,\"rb\").read()]; print(\"P68_PROCS\",r[:4])' 2>&1 | head -c 400; echo Z_SU_PIDOF; timeout 10 su -c 'pidof com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 200; echo; echo END",
+  "cmd": "echo SES_I9; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo Z_P68; timeout 12 ls -l $D/p68_alipay_probe.py 2>&1 | head -c 200; echo; echo Z_P68SRC; timeout 12 cat $D/p68_alipay_probe.py 2>/dev/null | head -28 | head -c 900; echo Z_PROBEFILE; timeout 12 cat $S/state/alipay_probe.json 2>&1 | head -c 220; echo; echo Z_PROC; timeout 15 python3 -c 'import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:110]) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"p68_alipay_probe\" in open(p,\"rb\").read()]; print(\"P68_PROCS\",r[:4])' 2>&1 | head -c 400; echo Z_SU_PIDOF; timeout 10 su -c 'pidof com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 200; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T01:59:33Z",
+  "request_id": "b274677a-8b09-453c-9c9e-e4e5571e3398"
+}
