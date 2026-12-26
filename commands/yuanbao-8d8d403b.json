@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L13R1; D=/data/data/com.termux/files/home/Sesame-AG; timeout 10 ls -l $D/backup/gradle_l10.log | head -c 120; echo; timeout 10 tail -8 $D/backup/gradle_l10.log 2>/dev/null | head -c 700; echo Z_SRC; timeout 10 grep -c preferObservable $D/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java | head -c 20; echo Z_LOGS; timeout 10 ls -lt $D/backup/gradle*.log 2>/dev/null | head -5 | head -c 350; echo END",
+  "cmd": "echo SES_L13R1; D=/data/data/com.termux/files/home/Sesame-AG; timeout 10 ls -l $D/backup/gradle_l10.log | head -c 120; echo; timeout 10 tail -8 $D/backup/gradle_l10.log 2>/dev/null | head -c 700; echo Z_SRC; timeout 10 grep -c preferObservable $D/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java | head -c 20; echo Z_LOGS; timeout 10 ls -lt $D/backup/gradle*.log 2>/dev/null | head -5 | head -c 350; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:45:57Z",
+  "request_id": "8d8d403b-0b72-496c-bbc2-738fe1608a8c"
+}
