@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J2; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_WIRE70_200; timeout 12 sed -n '70,200p' $D/RpcRailWire.java | head -c 4200; echo Z_ADAPTER108_130; timeout 12 sed -n '105,132p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java | head -c 900; echo END",
+  "cmd": "echo SES_J2; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_WIRE70_200; timeout 12 sed -n '70,200p' $D/RpcRailWire.java | head -c 4200; echo Z_ADAPTER108_130; timeout 12 sed -n '105,132p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:29:37Z",
+  "request_id": "7984bd11-2458-44c5-94cd-01f3d881f7d6"
+}
