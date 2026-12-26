@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:56:55Z",
+  "schema_version": "2",
+  "cmd_id": "6280ec499d3a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6280ec499d3a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I6\nZ_FOREGROUND\n    mResumedActivity: ActivityRecord{6370545 u0 com.termux/.app.TermuxActivity t95137}\n\nZ_PING_SRC\n230:def load_mapping(share):\n1799:def _alipay_running(ttl=5):\n1821:        found = _alipay_running_cached()\n1831:def _alipay_running_cached(ttl=180):\n1848:def _alipay_running_root(timeout=2.5, ttl=30):\n1850:    无 root 时 _alipay_running 会对运行中的支付宝假阴性。su 必须以 argv[0]=su 直调\n1869:def _java_ping_quick(share, timeout=2.0):\n1980:    if _alipay_running():\n1986:        out[\"java\"] = {\"ok\": False, \"skipped\": \"alipay_not_running\"}\n2591:            _jr = _alipay_runningZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 3\nGT_RESTARTED\nCANARY_FORCE_END\nZ_CS\nHIT 303 PASS 21 LAST ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nZ_CHECK\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.067\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 9 OTHER_ERR 9 FEED_AGE 917\nNORMALIZATION_ERR 0 RISK_ERR 18 ENV_DEGRADED 38 RATE_POLLUTED True\nPOST_FIX_N 196 OK 6 RATE 0.031 NORM_ERR 0 ERRS {\"offline\": 106, \"?\": 56, \"empty_result\": 26, \"risk_policy_c3_deny\": 2}\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:56:50Z",
+    "elapsed_ms": 4368,
+    "cmd_sha256": "c1e8bae06d22702d",
+    "cmd_len": 986,
+    "cmd_head": "echo SES_I6; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
