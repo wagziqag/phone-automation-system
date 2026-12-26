@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:43:55Z",
+  "schema_version": "2",
+  "cmd_id": "81796cb40c5e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "81796cb40c5e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P54A4_BEGIN\n== wake_daemon.py 39131\n5  18995KW/ECHO/FALLBACK\n171 FALLBACK = (\"\", \"\", \"\", \"\", \"\")\n413         _ports = [18915]  # v35 edge-tts main; system TTS fallback; sherpa 18918 unused\n556         # LOCAL_FALLBACK TTS 4s\n921         import fastpath\n922         _fa = fastpath.answer(txt)\n928         log(\"fastpath\", _fa)\n948     if any(w in reply for w in FALLBACK):\n949         log(\"fallback-say\", \"[%s]\" % reply)\n== world_core.js 3904\n1 /* world_rules.js + world_core.js   parseIntent \n52   function _commit(ops, cause) {\n54     for (var i=0;i<ops.length;i++){\n55       var op = ops[i];\n74       var p = root.parseIntent(text);\n76       var r = _commit(p.ops, cause || 'user');\n79     propose: function(ops, cause){ return _commit(ops, cause); },\n== world_bridge.js 3793\n42     var parsed = root.parseIntent(text);\n43     var res = {text:text, intent:parsed.intent||'UNKNOWN', ops:parsed.ops||[], ok:true, reason:'', changes:null, pl\n44     if (!res.ops.length) { res.ok = false; res.reason = res.intent === 'QUERY' ? 'query_no_side_effect' : 'no_inten\n45     var r = root.WorldCore.propose(res.ops, 'user');\n60     require('./parse_intent.js'); require('./world_core.js');\n== ctl.js 60\n1 window.__CTL && window.__CTL({\"t\":1798005911,\"act\":\"stop\"});\n== END_LX\nYB_P54A4_END\nYB_P54A4_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:43:50Z",
+    "elapsed_ms": 1151,
+    "cmd_sha256": "b57ca539956c1e46",
+    "cmd_len": 2058,
+    "cmd_head": "echo YB_P54A4_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb2"
+  }
+}
