@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:46:14Z",
+  "schema_version": "2",
+  "cmd_id": "ed6577d0666f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ed6577d0666f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L11\nZ_STATE\nITER 2054 ACC 0 VERD inconclusive LC rpc_observe:alipay.antocean.ocean.h5.cleanOcean\nRECENT [[\"rpc_observe:com.alipay.antfarm.queryLoveCabin\", \"inconclusive\", 0], [\"rpc_probe:com.alipay.antmember.biz.rpc.invite.h5.request.EntryStringSt\", \"inconclusive\", 0], [\"rpc_observe:com.alipay.insmarketingbff.onestop.planTrigger\", \"inconclusive\", 0], [\"rpc_observe:com.alipay.antfarm.queryChickenDiary\", \"inconclusive\", 0], [\"(budget)\", \"deferred\", 0], [\"(budget)\", \"deferred\", 0], [\"(budget)\", \"deferred\", 0], [\"(budget)\", \"deferred\", 0]]\nEV 200 GAIN 0 NONINCON 1 EAGE 24\nTAIL [[\"rpc_probe:com.alipay.antmember.biz.rpc.invite.h5.request.Ent\", \"inconclusive\", 0.0, \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\"], [\"rpc_observe:com.alipay.antfarm.queryLoveCabin\", \"inconclusive\", 0.0, \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\"], [\"rpc_observe:alipay.antocean.ocean.h5.queryTaskList\", \"inconclusive\", 0.0, \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\"], [\"rpc_observe:alipay.antocean.ocean.h5.cleanOcean\", \"inconclusive\", 0.0, \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\"]]\nSEEN 3241\nZ_LOG\n12-26 13:42:23.797 30627 30941 I Explore : AutoResearch 对照无显著增益: rpc_observe:com.alipay.antfarm.queryChickenDiary (base=0,treat=0,gain=0,below_ratio)\n12-26 13:43:44.259 30627 30941 I Explore : AutoResearch 对照无显著增益: rpc_observe:com.alipay.antfarm.queryLoveCabin (base=0,treat=0,gain=0,below_ratio)\n12-26 13:44:45.282 30627 30941 I Explore : AutoResearch 对照无显著增益: rpc_observe:alipay.antocean.ocean.h5.queryTaskList (base=0,treat=0,gain=0,below_ratio)\n12-26 13:45:46.189 30627 30941 I Explore : AutoResearch 对照无显著增益: rpc_observe:alipay.antocean.ocean.h5.cleanOcean (base=0,treat=0,gain=0,below_ratio)\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2054 d_iter 220\naccepted 0 nonzero_gain 0 seen_delta 250\nlastVerdict inconclusive ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:46:12Z",
+    "elapsed_ms": 1207,
+    "cmd_sha256": "039aab6eead14f05",
+    "cmd_len": 1564,
+    "cmd_head": "echo SES_L11; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
