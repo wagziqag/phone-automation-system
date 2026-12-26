@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:03:18Z",
+  "schema_version": "2",
+  "cmd_id": "0875473929ab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0875473929ab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P52D_BEGIN\n[TS]\n2026-12-26T05:02:56Z\n== BACKUP\nBAK lx_recover.sh.bak_B1B_20261226_130253 2185\nBAK lxwatch2.py.bak_B1B_20261226_130253 3054\nBAK l2d.on.bak_B1B_20261226_130253 2\n== PATCH_RECOVER\nPATCH_RECOVER_LINES 2 SIZE 2205\n== PATCH_LXWATCH2\nPATCH_LXWATCH2_LINES 1 SIZE 3051\n== L2D_OFF\nL2D_ON b'0\\n'\n== STOPSERVICE\nSTOP_RC Stopping service: Intent { cmp=com.lx04.capsule/.L2DOverlayService }\nService stopped\n\n== SLEEP_15\n== SERVICES_AFTER\n  * ServiceRecord{7446aaa u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{d527bcb u0 com.lx04.capsule/.L2DOverlayService}\n  * ServiceRecord{37d6c89 u0 com.lx04.capsule/.OverlayService}\n  * ServiceRecord{afb558f u0 com.lx04.capsule/.CapsuleAccessibilityService}\n\n== PROCS_AFTER\n  458 python3 /data/data/com.termux/files/home/sayd.py\n 2362 python3 /data/data/com.termux/files/home/lxwatch2.py\n 2396 python3 /data/data/com.termux/files/home/wake_daemon.py\n 2403 python3 /data/data/com.termux/files/home/wake_asr.py\n10615 python3 /data/local/tmp/yb52d.py\n10734 [python3]\n28999 python3 /data/data/com.termux/files/home/lx04_guard.py\n29026 python3 /data/data/com.termux/files/home/kwsd2.py --pcm-dir /sdcard/Android/data/com.lx04.capsule/files/pcm --kw /data/data/com.termux/files/home/asr/kw/kw1.txt --on-wake /data/data/com.termux/files/home/on_wake.sh --log /sdcard/LX04/kwsd.log \n== END_EXEC\n[END]\nYB_P52D_END\nYB_P52D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:03:12Z",
+    "elapsed_ms": 16879,
+    "cmd_sha256": "88c69f616ce905a8",
+    "cmd_len": 4325,
+    "cmd_head": "echo YB_P52D_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
