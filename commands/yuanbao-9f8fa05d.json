@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_M1; D=/data/data/com.termux/files/home/Sesame-AG; B=$D/backup; O=$D/app/build/outputs/apk/debug; echo Z_LOG; timeout 10 grep -cE 'BUILD SUCCESSFUL|BUILD FAILED' $B/gradle_l10b.log 2>/dev/null | head -c 20; echo; timeout 10 tail -6 $B/gradle_l10b.log 2>/dev/null | head -c 400; echo Z_APK; timeout 10 stat -c '%y %s' $O/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_DEX; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); ns=[n for n in z.namelist() if n.endswith(\".dex\")]; d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in ns); print(\"DEX\",len(ns),\"PREFER\",d.count(\"preferObservable\"),\"NODEFER\",d.count(\"deferred = no run\"))' 2>&1 | head -c 140; echo END",
+  "cmd": "echo SES_M1; D=/data/data/com.termux/files/home/Sesame-AG; B=$D/backup; O=$D/app/build/outputs/apk/debug; echo Z_LOG; timeout 10 grep -cE 'BUILD SUCCESSFUL|BUILD FAILED' $B/gradle_l10b.log 2>/dev/null | head -c 20; echo; timeout 10 tail -6 $B/gradle_l10b.log 2>/dev/null | head -c 400; echo Z_APK; timeout 10 stat -c '%y %s' $O/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_DEX; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); ns=[n for n in z.namelist() if n.endswith(\".dex\")]; d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in ns); print(\"DEX\",len(ns),\"PREFER\",d.count(\"preferObservable\"),\"NODEFER\",d.count(\"deferred = no run\"))' 2>&1 | head -c 140; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:05:58Z",
+  "request_id": "9f8fa05d-1e96-4581-8273-4c322e9cc62f"
+}
