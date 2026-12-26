@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:40:08Z",
+  "schema_version": "2",
+  "cmd_id": "141df27e560f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "141df27e560f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_N7\nZ_BUILD\n1\n\n> Task :app:createDebugApkListingFileRedirect UP-TO-DATE\n\nBUILD SUCCESSFUL in 2m 54s\n40 actionable tasks: 6 executed, 34 up-to-date\nConfiguration cache entry reused.\nZ_APK\n2026-12-26 15:38:37.248991572 +0800 41281459\nZ_DEX\nACTIVE_NODE 1\nZ_INSTALL\nSuccess\n\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798270804, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:40:04Z",
+    "elapsed_ms": 17211,
+    "cmd_sha256": "f68fa0ec410b5678",
+    "cmd_len": 1253,
+    "cmd_head": "echo SES_N7; D=/data/data/com.termux/files/home/Sesame-AG; O"
+  }
+}
