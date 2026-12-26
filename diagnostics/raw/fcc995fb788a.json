@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:40:15Z",
+  "schema_version": "2",
+  "cmd_id": "fcc995fb788a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fcc995fb788a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V47E_BEGIN]\n[V47E_BEGIN]\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=8b07747bd615e8e44bb8c9d026a321bc8e0d2cd48e302bf57d41b374cc7741af (force=0)\n/data/data/com.termux/files/home/termux-agent/scripts/deploy.sh: line 41: imeout: command not found\n[DEPLOY] 已解压并写入 cfg_hash=8b07747bd615e8e44bb8c9d026a321bc8e0d2cd48e302bf57d41b374cc7741af (force=0)\n/data/data/com.termux/files/home/termux-agent/scripts/deploy.sh: line 55: syntax error near unexpected token `fi'\n/data/data/com.termux/files/home/termux-agent/scripts/deploy.sh: line 55: `fi'\n[VER]\nv29.24\n[TX]\n[TW_同句生成] OK {\"status\": 200, \"backend_source\": \"wav_ok\", \"bytes\": 22648, \"sec\": 0.7053, \"header\": 78, \"bad\": [], \"Y150\": \"后端无关契约判定\"}\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测\n[LAN_预算与推荐] OK {\"dominant\": \"tts_kokoro / nat_first_packet_no_keepalive\", \"first\": \"MQTT 1883 长连替代 wake.req 文件轮询\", \"score\": 100.0}\n[ENG_六秒拆账] OK {\"dominant\": \"kokoro_onnx_int8_4t\", \"ceiling_ms\": 400, \"gain\": \"8-15x\", \"ffmpeg\": 87.0}\n[ENG_P0门禁] OK {\"verdict\": \"BLOCK\", \"go_case\": \"GO\", \"Y160/Y161\": \"官方预打包+sha+许可证\"}\n[ENG_四组26项] OK {\"groups\": 4, \"sum\": 26, \"rank1\": \"Piper zh_CN-huayan-medium\", \"Y162\": \"预热落点在 capsule 侧\"}\n[ENG_三决策] OK {\"d1\": \"P0 直接开跑\", \"d3\": \"暂不进，先做 P0-P3\", \"applied\": false}\n[ENG_七处纠偏] OK {\"ys\": 7, \"ip_files\": 30, \"Y158\": \"ICMP 不对称非双向防火墙\"}\n[TX_SUITE] PASS=42 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.24\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.24\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V47E_END]\nEND\n[V47E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:40:08Z",
+    "elapsed_ms": 4323,
+    "cmd_sha256": "43820e3f2173301e",
+    "cmd_len": 893,
+    "cmd_head": "echo [V47E_BEGIN]; echo [V47E_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
