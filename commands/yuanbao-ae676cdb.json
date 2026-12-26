@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J29; cd /data/data/com.termux/files/home/Sesame-AG; echo Z_LOG; timeout 12 tail -8 ./gradle_build_mount.log | head -c 600; echo Z_APKS; timeout 12 ls -lt app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6 | head -c 500; echo Z_SRC; timeout 10 ls -l app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 200; echo; echo END",
+  "cmd": "echo SES_J29; cd /data/data/com.termux/files/home/Sesame-AG; echo Z_LOG; timeout 12 tail -8 ./gradle_build_mount.log | head -c 600; echo Z_APKS; timeout 12 ls -lt app/build/outputs/apk/debug/*.apk 2>/dev/null | head -6 | head -c 500; echo Z_SRC; timeout 10 ls -l app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 200; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:45:40Z",
+  "request_id": "ae676cdb-e7e9-4cc9-bae7-f619ffd3c9d6"
+}
