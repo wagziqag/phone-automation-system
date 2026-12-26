@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K28; D=/data/data/com.termux/files/home/Sesame-AG; B=$D/backup; O=$D/app/build/outputs/apk/debug; echo Z_BUILD; timeout 12 tail -14 $B/gradle_modloader2.log | head -c 900; echo Z_APK; timeout 12 ls -l $O/Sesame-TK-universal-0.9.9-debug.apk | head -c 160; echo; echo Z_DEXCHK; timeout 30 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); ns=[n for n in z.namelist() if n.endswith(\".dex\")]; d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in ns); print(\"DEX\",len(ns),\"GETCLASSLOADER\",d.count(\"getClassLoader\"),\"RPCBRIDGE\",d.count(\"NewRpcBridge\"))' 2>&1 | head -c 200; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo END",
+  "cmd": "echo SES_K28; D=/data/data/com.termux/files/home/Sesame-AG; B=$D/backup; O=$D/app/build/outputs/apk/debug; echo Z_BUILD; timeout 12 tail -14 $B/gradle_modloader2.log | head -c 900; echo Z_APK; timeout 12 ls -l $O/Sesame-TK-universal-0.9.9-debug.apk | head -c 160; echo; echo Z_DEXCHK; timeout 30 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); ns=[n for n in z.namelist() if n.endswith(\".dex\")]; d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in ns); print(\"DEX\",len(ns),\"GETCLASSLOADER\",d.count(\"getClassLoader\"),\"RPCBRIDGE\",d.count(\"NewRpcBridge\"))' 2>&1 | head -c 200; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T05:03:24Z",
+  "request_id": "75e42d39-ee60-4b01-bb8a-6982e319ba4c"
+}
