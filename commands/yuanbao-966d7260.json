@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L13; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java; echo Z_CONSTS; timeout 12 grep -nE 'OBSERVE_WINDOW_MS|TRIAL_N|int n =|MAX_WAIT|static final' $F | head -20 | head -c 900; echo Z_HEAD; timeout 12 sed -n '95,125p' $F | head -c 1300; echo Z_JUDGE; timeout 14 grep -nE 'measurable|ACCEPT|below_ratio|MIN_|median|ratio' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentJudge.java | head -24 | head -c 1100; echo END",
+  "cmd": "echo SES_L13; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java; echo Z_CONSTS; timeout 12 grep -nE 'OBSERVE_WINDOW_MS|TRIAL_N|int n =|MAX_WAIT|static final' $F | head -20 | head -c 900; echo Z_HEAD; timeout 12 sed -n '95,125p' $F | head -c 1300; echo Z_JUDGE; timeout 14 grep -nE 'measurable|ACCEPT|below_ratio|MIN_|median|ratio' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentJudge.java | head -24 | head -c 1100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T05:47:16Z",
+  "request_id": "966d7260-9312-41ae-b286-8e997c3a6ff2"
+}
