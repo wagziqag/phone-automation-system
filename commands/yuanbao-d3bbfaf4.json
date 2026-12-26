@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I8; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; timeout 14 sed -n '1799,1870p' $D/explore_server.py | head -c 2600; echo Z_PINGROUTE; timeout 12 grep -n 'api/ping\\|_java_ping_quick' $D/explore_server.py | head -8 | head -c 300; echo END",
+  "cmd": "echo SES_I8; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; timeout 14 sed -n '1799,1870p' $D/explore_server.py | head -c 2600; echo Z_PINGROUTE; timeout 12 grep -n 'api/ping\\|_java_ping_quick' $D/explore_server.py | head -8 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T01:58:13Z",
+  "request_id": "d3bbfaf4-1581-4776-91d8-deb6094686a0"
+}
