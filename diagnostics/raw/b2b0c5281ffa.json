@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:49:07Z",
+  "schema_version": "2",
+  "cmd_id": "b2b0c5281ffa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2b0c5281ffa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V44C_BEGIN]\n[V44C_BEGIN]\n[ZIP] 295227\n[VERIFY] 包内 VERSION=v29.13 cfg_hash=07efed6c42512b1d2c4605b21796752c98eb757a61a8df79364bbe670c0eda74\n[END]\n[TX]\n[V43_方向登记] OK {\"chain\": [\"kokoro\", \"edge-tts\", \"18918-sherpa\"], \"applied\": false, \"sayd_bytes\": 0}\n[V43_两链正交] OK {\"selection\": [\"T2\", \"T6\", \"T3\"], \"runtime\": [\"kokoro\", \"edge-tts\", \"18918-sherpa\"]}\n[V43_P43A撞栈] OK {\"observed\": \"OfflineTtsVitsModelConfig ~/asr/tts\", \"verdict\": \"same_stack_no_hetero\", \"hetero_case\": \"heterogeneous_last_resort\", \"note\": \"同栈第三档失去异构意义\"}\n[V43_判据顺序] OK {\"order\": [\"800ms熔断\", \"16k契约\", \"/play返回ok\", \"guard出口复检\", \"A/B盲听\"], \"scope\": \"只作降级决策点\", \"RTF\": \"无骁龙855数据\"}\n[V43_三件套门禁] OK {\"observed\": {\"free_pct\": 31.6, \"model_dir_present\": false, \"verdict\": \"BLOCK\"}, \"gpl\": \"REVIEW(Piper分叉)\"}\n[V43_借形映射] OK {\"map\": [\"端云分工\", \"MQTT+UDP\", \"设备端MCP工具\", \"离线唤醒\", \"16k/24k音频\", \"可插拔各级\"], \"verdict\": \"借形状、不刷固件、不引入新外部云端通道\", \"channel\": \"c57152673970\"}\n[TX_SUITE] PASS=29 FAIL=0 []\n[VF]\n[VF15_零模型能量门] OK {\"rms\": 13694.7, \"vad\": 600, \"hits\": 0, \"contract\": \"构造输入0/800验证\", \"Y146\": \"瞬时rms只记录不判FAIL\"}\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.13\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"version\": \"v29.13\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"start-gateways.sh\", \"sensitive_policy\"], \"ok\": true}\n[V44C_END]\nEND\n[V44C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:49:01Z",
+    "elapsed_ms": 5768,
+    "cmd_sha256": "ef13105d056d96eb",
+    "cmd_len": 1157,
+    "cmd_head": "echo [V44C_BEGIN]; echo [V44C_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
