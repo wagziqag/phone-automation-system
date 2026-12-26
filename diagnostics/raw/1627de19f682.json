@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:10:19Z",
+  "schema_version": "2",
+  "cmd_id": "1627de19f682",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1627de19f682",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K31\nZ_LOGCAP\nZ_RPCOBS\n12-26 13:09:33.517  2002  2842 I Explore : [RpcObserve] 批量 flush: 20 条观察记录已落盘\n12-26 13:09:40.843  2002  2847 I Explore : [RpcObserve] 批量 flush: 20 条观察记录已落盘\n12-26 13:09:49.203  2002  2847 I Explore : [RpcObserve] 批量 flush: 20 条观察记录已落盘\n12-26 13:09:52.315  2002  2560 I Explore : [RpcObserve] 批量 flush: 6 条观察记录已落盘\n12-26 13:10:03.661  2002  2846 I Explore : [RpcObserve] 批量 flush: 20 条观察记录已落盘\nZ_SEEN\nSEEN 3093 BASE 2991 TAGE 0\nITER 2045 ACC 0 VERD inconclusive UID 10246\nEV 200 GAIN 0 EAGE 20\nZ_CS\nHIT 324 PASS 40 LAST ['NO_DRYRUN_CHANNEL', 'CANARY_PASS', 'CANARY_PASS']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:10:14Z",
+    "elapsed_ms": 2751,
+    "cmd_sha256": "e4db422d3806ac64",
+    "cmd_len": 1402,
+    "cmd_head": "echo SES_K31; echo Z_LOGCAP; timeout 22 su -c 'logcat -d </d"
+  }
+}
