@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:46:44Z",
+  "schema_version": "2",
+  "cmd_id": "0a2d1ef2ca08",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0a2d1ef2ca08",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V45E_BEGIN]\n[V45E_BEGIN]\n[ZIP] 303714\n[VERIFY] 包内 VERSION=v29.18 cfg_hash=7c8c9fa299670d2811bbda3e614947737c29355ae2556f4fa6909bee6ca02060\n[END]\n[TX]\n[TW_126030契约] OK {\"bytes\": 126030, \"header\": 78, \"sec\": 3.936, \"fmt\": \"16k/mono/s16le\", \"bad\": []}\n[TW_同句生成] OK {\"status\": 200, \"backend_source\": \"wav_ok\", \"bytes\": 22648, \"sec\": 0.7053, \"header\": 78, \"bad\": [], \"Y150\": \"后端无关契约判定\"}\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 6, \"sid\": 10, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测只\n[KL_两决策] OK {\"threshold\": 4, \"voice\": \"保持 zf_008 不动，先只调阈值\", \"if_insist\": \"zf_001\", \"mix\": \"混用 + MAX=4（别扭出现频率最低），A/B 盲听后按耳朵定\"}\n[KL_五根因与Y148] OK {\"roots\": 5, \"Y148\": \"守护注入是阈值唯一来源\", \"guard\": \"~/tts_guard.out 有 restart kokoro 18915（10:11:17 / 10:12:57）\"}\n[KL_skyphone未验证] OK {\"status\": \"unverified\", \"verdict\": \"只记形状，不引新上游、不实测、不发车\", \"next\": \"要深挖需给仓库链接 / 授权联网核验\"}\n[TX_SUITE] PASS=33 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.18\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.18\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V45E_END]\nEND\n[V45E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:46:42Z",
+    "elapsed_ms": 6704,
+    "cmd_sha256": "6e4ea9e899aa0af7",
+    "cmd_len": 1171,
+    "cmd_head": "echo [V45E_BEGIN]; echo [V45E_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
