@@ -1,5 +1,5 @@
 {
- "step_index": 73,
+ "step_index": 81,
  "steps": [
   {
    "id": "S1",
@@ -666,6 +666,78 @@
    "artifacts": [
     "8d88b2c31609"
    ]
+  },
+  {
+   "id": "V47A",
+   "status": "done",
+   "input": "真机核验硬件/ICMP/Piper资产/IP硬编码",
+   "output": "msmnile/SM8150 8核 1785600/2419200/2841600；LX04→MI9 ICMP 100%丢但 MI9→LX04 0%丢；TCP 34.4ms；18919/5353 port_absent；Piper 资产不在位；provider=cpu 一行在位；IP 硬编码 MI9 17+LX04 13=30",
+   "artifacts": [
+    "8e7f5148ac7a"
+   ]
+  },
+  {
+   "id": "V47B2",
+   "status": "done",
+   "input": "引擎拆账与音素前端只读核验",
+   "output": "sherpa_onnx 2.0.3 字段含 data_dir/lexicon/tokens；piper_phonemize 不在位但 espeak-ng 1.52.0 在位；ffmpeg 重采样 87.0ms；缓存仅 1 个 wav；sayd 注释证 tinyplay/AudioTrack 弃用",
+   "artifacts": [
+    "cc09993a35f0"
+   ]
+  },
+  {
+   "id": "V47C",
+   "status": "done",
+   "input": "限流首次部署失败诊断",
+   "output": "首次部署 v29.21 失败：content 缺失、deploy.sh 未中止用旧 zip SKIP、VERIFY 仍 v29.20、回执 exit=0",
+   "artifacts": [
+    "9902ac36b8b0"
+   ]
+  },
+  {
+   "id": "V47C2",
+   "status": "done",
+   "input": "Y165 rate limit根因定位",
+   "output": "定位 Y165：真机出网 IP 39.144.153.183 GitHub API rate limit，contents 无 content；换 asset 名无效",
+   "artifacts": [
+    "5e4c007cec08"
+   ]
+  },
+  {
+   "id": "V47D",
+   "status": "done",
+   "input": "v29.22部署成功但暴露Y166",
+   "output": "限流恢复，v29.22 部署成功、VER v29.22、TX 42/42 全绿；stderr 暴露 Y166 解压覆盖自身",
+   "artifacts": [
+    "0b65b524c782"
+   ]
+  },
+  {
+   "id": "V47E",
+   "status": "done",
+   "input": "Y166/Y167修复版首验",
+   "output": "v29.24 首验仍由旧 deploy.sh 自覆盖产生残留 stderr；全套验收仍绿",
+   "artifacts": [
+    "fcc995fb788a"
+   ]
+  },
+  {
+   "id": "V47F",
+   "status": "done",
+   "input": "v29.24自举干净部署终验",
+   "output": "抽出 _deploy_new.sh 自举执行：无 stderr、SYNTAX_OK、双回读 v29.24、TX 42/42、VF 15/15、MANIFEST 136/136",
+   "artifacts": [
+    "4174daf43a4a"
+   ]
+  },
+  {
+   "id": "V47G",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地 390/390；26 项引擎穷举 + P0 BLOCK 门禁 + 三决策 observe-only；facts/DEGRADE/skill 全同步",
+   "artifacts": [
+    "4174daf43a4a"
+   ]
   }
  ],
  "mqtt": {
@@ -696,5 +768,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T03:16:26Z"
+ "updated_at": "2026-12-26T03:41:49Z"
 }
