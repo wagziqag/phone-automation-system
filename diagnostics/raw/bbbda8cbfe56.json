@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:12:02Z",
+  "schema_version": "2",
+  "cmd_id": "bbbda8cbfe56",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bbbda8cbfe56",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V49E_BEGIN]\n[V49E_BEGIN]\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=a5a69c1d1511fabcecfb1de3a30440a69701067aaaffe7d08eafa7baa2c746f0 (force=0)\n[VERIFY] 包内 VERSION=v29.27 package=v29.27 cfg_hash=a5a69c1d1511fabcecfb1de3a30440a69701067aaaffe7d08eafa7baa2c746f0\n[END]\n[VER]\nv29.27\n[TX]\n[TW_同句生成] OK {\"status\": 200, \"backend_source\": \"wav_ok\", \"bytes\": 9366, \"sec\": 0.2903, \"header\": 78, \"bad\": [], \"Y150\": \"后端无关契约判定\"}\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": false, \"cfg\": {\"mode\": \"piper\", \"max\": 10, \"sid\": 11, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测\n[B1_渲染层定位] OK {\"what\": \"com.lx04.capsule 自身 WebView（/desk /face /dump）\", \"is_pet_app\": false, \"verdict\": \"宿主 WebView 多页面 + 控制面/生成面在两端 ZeroTermux；不是独立桌宠 App\"}\n[PIPER_上线翻案] OK {\"mode\": \"piper\", \"kokoro\": false, \"models\": 2, \"Y170\": \"gate superseded\"}\n[V49_产品工程分栏] OK {\"product\": \"haru\", \"engine\": \"WebView 多页宿主\", \"Y177\": \"两层互不否定\"}\n[V49_六能与进化闭环] OK {\"six\": \"5live+1partial\", \"gen\": 2704, \"snapshots\": 826, \"governor\": \"L1/L2 allow\"}\n[V49_双场景愿景态] OK {\"state\": \"vision_only\", \"kw_py\": 1, \"Y178\": \"sceneBias 不代偿路由\"}\n[V49_演进与探针定性] OK {\"Y176\": \"第三次演进\", \"Y179\": \"三态不判失效\", \"Y180\": \"探针缺陷非数据故障\", \"eps\": 9}\n[TX_SUITE] PASS=51 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.27\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.27\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V49E_END]\nEND\n[V49E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:11:59Z",
+    "elapsed_ms": 5626,
+    "cmd_sha256": "4c9f2d44a376ef6e",
+    "cmd_len": 906,
+    "cmd_head": "echo [V49E_BEGIN]; echo [V49E_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
