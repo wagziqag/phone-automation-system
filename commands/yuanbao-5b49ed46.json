@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I1R1; P=com.eg.android.AlipayGphone/.AlipayLogin; echo Z_CUR; timeout 12 am start --user current -n $P 2>&1 | head -c 160; echo; echo Z_NOU; timeout 12 am start -n $P 2>&1 | head -c 160; echo; echo Z_MONKEY; timeout 12 monkey -p com.eg.android.AlipayGphone -c android.intent.category.LAUNCHER 1 </dev/null 2>&1 | tail -2 | head -c 180; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo END",
+  "cmd": "echo SES_I1R1; P=com.eg.android.AlipayGphone/.AlipayLogin; echo Z_CUR; timeout 12 am start --user current -n $P 2>&1 | head -c 160; echo; echo Z_NOU; timeout 12 am start -n $P 2>&1 | head -c 160; echo; echo Z_MONKEY; timeout 12 monkey -p com.eg.android.AlipayGphone -c android.intent.category.LAUNCHER 1 </dev/null 2>&1 | tail -2 | head -c 180; echo; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T01:46:28Z",
+  "request_id": "5b49ed46-85b6-4003-b98d-5b2d027dfedd"
+}
