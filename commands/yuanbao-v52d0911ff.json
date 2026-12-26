@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V52D_BEGIN]; echo [V52D_BEGIN]; timeout 50 python3 -c '\nimport os,json,subprocess\nH=os.environ.get(\"HOME\",\".\");ST=os.path.join(H,\"hygiene_stage_v52\")\nO={\"stage_exists\":os.path.isdir(ST),\"manifest\":os.path.isdir(ST) and os.path.exists(os.path.join(ST,\"ARCHIVE_MANIFEST.json\")),\n \"root_files\":sum(1 for e in os.listdir(H) if os.path.isfile(os.path.join(H,e))),\n \"agt_dirs\":sum(1 for e in os.listdir(H) if e.startswith(\".agt_\") and os.path.isdir(os.path.join(H,e)))}\nif os.path.isdir(ST):\n for d in (\"agt_hist\",\"tmp_old\",\"root_old\"):O[d]=len(os.listdir(os.path.join(ST,d))) if os.path.isdir(os.path.join(ST,d)) else -1\nprint(\"[V52D_JSON] \"+json.dumps(O,ensure_ascii=True))\n' 2>&1; echo [V52D_END]; echo END; echo [V52D_END]; echo END"
+}
