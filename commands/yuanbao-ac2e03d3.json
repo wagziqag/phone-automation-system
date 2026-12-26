@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J3; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_OBSERVE_CALLS; timeout 14 grep -rnE 'ExploreRegistry\\.observe\\(|observe\\(.*getRequestMethod|rpc_observe:' $D --include=*.java 2>/dev/null | head -14 | head -c 900; echo Z_ADAPTER_ONAFTER; timeout 12 sed -n '108,130p' $D/hook/rpc/RpcObserveAdapter.java | head -c 900; echo Z_PAUSE; timeout 14 find $D -name 'LearningPauseGuard.java' -o -name 'LearningCoordinator.java' -o -name 'ExplorationBudget.java' 2>/dev/null | head -6; echo Z_PERMIT; for f in $(timeout 12 find $D -name 'LearningPauseGuard.java' -o -name 'LearningCoordinator.java' -o -name 'ExplorationBudget.java' 2>/dev/null | head -3); do echo \"== $(basename $f)\"; timeout 10 grep -nE 'reason\\(|permit\\(|DIRTY|dirty|consecutiveFail|resetDay|rollover|pauseReason|MIN_INTERVAL|notMeasured' \"$f\" | head -14 | head -c 700; done; echo END",
+  "cmd": "echo SES_J3; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_OBSERVE_CALLS; timeout 14 grep -rnE 'ExploreRegistry\\.observe\\(|observe\\(.*getRequestMethod|rpc_observe:' $D --include=*.java 2>/dev/null | head -14 | head -c 900; echo Z_ADAPTER_ONAFTER; timeout 12 sed -n '108,130p' $D/hook/rpc/RpcObserveAdapter.java | head -c 900; echo Z_PAUSE; timeout 14 find $D -name 'LearningPauseGuard.java' -o -name 'LearningCoordinator.java' -o -name 'ExplorationBudget.java' 2>/dev/null | head -6; echo Z_PERMIT; for f in $(timeout 12 find $D -name 'LearningPauseGuard.java' -o -name 'LearningCoordinator.java' -o -name 'ExplorationBudget.java' 2>/dev/null | head -3); do echo \"== $(basename $f)\"; timeout 10 grep -nE 'reason\\(|permit\\(|DIRTY|dirty|consecutiveFail|resetDay|rollover|pauseReason|MIN_INTERVAL|notMeasured' \"$f\" | head -14 | head -c 700; done; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:30:41Z",
+  "request_id": "ac2e03d3-c355-4b12-a4ca-ce1cd19af759"
+}
