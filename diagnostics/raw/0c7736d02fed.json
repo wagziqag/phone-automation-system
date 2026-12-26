@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:59:20Z",
+  "schema_version": "2",
+  "cmd_id": "0c7736d02fed",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c7736d02fed",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K26\nZ_BUILD\nGradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)\n\n* Try:\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Run with --scan to get full insights from a Build Scan (powered by Develocity).\n> Get more help at https://help.gradle.org.\n> Task :app:compileDebugKotlin\nZ_APK\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec 26 11:48 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\n\nZ_DEXSTR\nDEX_N 19 MODLOADER False\nZ_INSTALL\nSuccess\n\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_LOG\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798261159, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:59:19Z",
+    "elapsed_ms": 22066,
+    "cmd_sha256": "8bf177569fe5b804",
+    "cmd_len": 1347,
+    "cmd_head": "echo SES_K26; D=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
