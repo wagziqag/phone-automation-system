@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "0173bab52a9d",
+  "id": "e1af7d0eaae2",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V52D_BEGIN]\n[V52D_BEGIN]\n[V52D_JSON] {\"stage_exists\": true, \"manifest\": false, \"root_files\": 4739, \"agt_dirs\": 137, \"agt_hist\": 0, \"tmp_old\": 0, \"root_old\": 0}\n[V52D_END]\nEND\n[V52D_END]\nEND\n",
-  "output_b64": "W1Y1MkRfQkVHSU5dCltWNTJEX0JFR0lOXQpbVjUyRF9KU09OXSB7InN0YWdlX2V4aXN0cyI6IHRydWUsICJtYW5pZmVzdCI6IGZhbHNlLCAicm9vdF9maWxlcyI6IDQ3MzksICJhZ3RfZGlycyI6IDEzNywgImFndF9oaXN0IjogMCwgInRtcF9vbGQiOiAwLCAicm9vdF9vbGQiOiAwfQpbVjUyRF9FTkRdCkVORApbVjUyRF9FTkRdCkVORAo=",
-  "stderr": "",
-  "received_at": "2026-12-26T06:37:55Z",
+  "output": "[V52B2_BEGIN]\n[V52B2_BEGIN]\n[V52B2_STAGE1] refs=14307 txt=2000179\n[V52B2_STAGE2] moved={'agt_hist': 136, 'tmp_old': 346, 'root_old': 2364}\n[V52B2_END]\nEND\n[V52B2_END]\nEND\n",
+  "output_b64": "W1Y1MkIyX0JFR0lOXQpbVjUyQjJfQkVHSU5dCltWNTJCMl9TVEFHRTFdIHJlZnM9MTQzMDcgdHh0PTIwMDAxNzkKW1Y1MkIyX1NUQUdFMl0gbW92ZWQ9eydhZ3RfaGlzdCc6IDEzNiwgJ3RtcF9vbGQnOiAzNDYsICdyb290X29sZCc6IDIzNjR9CltWNTJCMl9FTkRdCkVORApbVjUyQjJfRU5EXQpFTkQK",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 51, in <module>\n    \"manifest\":True,\"protect\":len(P),sample:M[\"root_old\"][:6]},ensure_ascii=True)[:1200])\n                                     ^^^^^^\nNameError: name 'sample' is not defined\n",
+  "received_at": "2026-12-26T06:39:04Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
