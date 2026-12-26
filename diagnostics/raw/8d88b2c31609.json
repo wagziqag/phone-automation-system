@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:16:01Z",
+  "schema_version": "2",
+  "cmd_id": "8d88b2c31609",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8d88b2c31609",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V46F_BEGIN]\n[V46F_BEGIN]\n[ZIP] 311844\n[VERIFY] 包内 VERSION=v29.20 cfg_hash=65a2c515d7878d1e1b075f767ae5f7df584e9592231ffad1035f7e80b514bfd8\n[END]\n[TX]\n[TW_同句生成] OK {\"status\": 200, \"backend_source\": \"wav_ok\", \"bytes\": 22648, \"sec\": 0.7053, \"header\": 78, \"bad\": [], \"Y150\": \"后端无关契约判定\"}\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测\n[LAN_穷举清单] OK {\"groups\": 8, \"sum\": 43, \"observe_only\": true}\n[LAN_红线过滤] OK {\"eligible\": 6, \"blocked\": [\"udp_opus_frames\", \"websocket\"], \"verdict\": \"不引入新外部上游、不新增常驻、不动自启表\"}\n[LAN_预算与推荐] OK {\"dominant\": \"tts_kokoro / nat_first_packet_no_keepalive\", \"first\": \"MQTT 1883 长连替代 wake.req 文件轮询\", \"score\": 100.0}\n[LAN_保活与探针定性] OK {\"S13\": \"12s keepalive\", \"S12\": \"retry2/6s\", \"Y156\": \"探针缺陷非链路故障\", \"Y157\": \"锚点是数值列表，断按数值比而非找字符串\"}\n[TX_SUITE] PASS=37 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.20\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.20\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V46F_END]\nEND\n[V46F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:15:56Z",
+    "elapsed_ms": 6023,
+    "cmd_sha256": "4d68390c32b2a91a",
+    "cmd_len": 1170,
+    "cmd_head": "echo [V46F_BEGIN]; echo [V46F_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
