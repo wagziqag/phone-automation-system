@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:34:57Z",
+  "schema_version": "2",
+  "cmd_id": "e9442161ecce",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e9442161ecce",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V50C_BEGIN]\n[V50C_BEGIN]\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=1970bd1476cc5c071b9e609eb337338986cf25fc97f65e3f7f7b7f8a0d8b6ef3 (force=0)\n[VERIFY] 包内 VERSION=v29.29 package=v29.29 cfg_hash=1970bd1476cc5c071b9e609eb337338986cf25fc97f65e3f7f7b7f8a0d8b6ef3\n[END]\n[VER]\nv29.29\n[TX]\n[TW_同句生成] OK {\"status\": 200, \"backend_source\": \"wav_ok\", \"bytes\": 9366, \"sec\": 0.2903, \"header\": 78, \"bad\": [], \"Y150\": \"后端无关契约判定\"}\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": false, \"cfg\": {\"mode\": \"piper\", \"max\": 10, \"sid\": 11, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测\n[PIPER_上线翻案] OK {\"mode\": \"piper\", \"kokoro\": false, \"models\": 2, \"Y170\": \"gate superseded\"}\n[V49_产品工程分栏] OK {\"product\": \"haru\", \"engine\": \"WebView 多页宿主\", \"Y177\": \"两层互不否定\"}\n[HYG_拆账与红线] FAIL {\"hog\": \"4.31GB采音段\", \"tidy\": 4, \"dry_run\": true, \"Y181\": \"常驻守护撞红线\"}\n[HYG_保护集与分类] OK {\"seg\": \"review\", \"cmd\": \"archive\", \"B1bak\": \"keep\", \"worlddb\": \"keep\"}\n[HYG_dryrun清单] OK {\"reclaim\": 1032000, \"protected\": 1, \"candidates\": 4, \"applied\": false}\n[HYG_LX04整洁分栏] OK {\"bak\": 85, \"share\": \"29%\", \"pressure\": false, \"Y184\": \"整洁非存储\"}\n[TX_SUITE] PASS=54 FAIL=1 ['HYG_拆账与红线']\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.29\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.29\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V50C_END]\nEND\n[V50C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:34:55Z",
+    "elapsed_ms": 6267,
+    "cmd_sha256": "673ce6392ab7bdd3",
+    "cmd_len": 908,
+    "cmd_head": "echo [V50C_BEGIN]; echo [V50C_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
