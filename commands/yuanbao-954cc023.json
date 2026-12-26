@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_N1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_EXTCALLERS; timeout 14 grep -rn 'getExtensionEnabled\\|putExtensionEnabled' $D --include=*.java 2>/dev/null | head -18 | head -c 1500; echo Z_EXTIDS_CODE; timeout 12 sed -n '140,170p' $D/autoresearch/HypothesisGenerator.java | head -c 1200; echo Z_META; timeout 12 grep -nE 'String id|public .*id|getId' $D/extension/ExtensionMeta.java 2>/dev/null | head -12 | head -c 500; echo Z_HISTFILE; timeout 12 grep -nE 'HIST_FILE|FILE|save|load' $D/autoresearch/ResearchHistory.java | head -16 | head -c 800; echo Z_PREFS; timeout 20 su -c 'find /data/data/com.eg.android.AlipayGphone/shared_prefs -type f 2>/dev/null | head -20' </dev/null 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_N1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_EXTCALLERS; timeout 14 grep -rn 'getExtensionEnabled\\|putExtensionEnabled' $D --include=*.java 2>/dev/null | head -18 | head -c 1500; echo Z_EXTIDS_CODE; timeout 12 sed -n '140,170p' $D/autoresearch/HypothesisGenerator.java | head -c 1200; echo Z_META; timeout 12 grep -nE 'String id|public .*id|getId' $D/extension/ExtensionMeta.java 2>/dev/null | head -12 | head -c 500; echo Z_HISTFILE; timeout 12 grep -nE 'HIST_FILE|FILE|save|load' $D/autoresearch/ResearchHistory.java | head -16 | head -c 800; echo Z_PREFS; timeout 20 su -c 'find /data/data/com.eg.android.AlipayGphone/shared_prefs -type f 2>/dev/null | head -20' </dev/null 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:28:33Z",
+  "request_id": "954cc023-d682-4d58-8f0c-e17af4800e6d"
+}
