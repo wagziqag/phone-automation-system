@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L6; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_KW; timeout 14 grep -nA22 'SENSITIVE_KEYWORDS' $C | head -30 | head -c 1100; echo Z_NODESENS; timeout 14 grep -nA16 'static boolean isSensitive\\|boolean isSensitive(' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreNode.java 2>/dev/null | head -24 | head -c 800; echo Z_BEGINRUN; timeout 14 grep -nA30 'void beginRun' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java | head -36 | head -c 1300; echo END",
+  "cmd": "echo SES_L6; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_KW; timeout 14 grep -nA22 'SENSITIVE_KEYWORDS' $C | head -30 | head -c 1100; echo Z_NODESENS; timeout 14 grep -nA16 'static boolean isSensitive\\|boolean isSensitive(' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreNode.java 2>/dev/null | head -24 | head -c 800; echo Z_BEGINRUN; timeout 14 grep -nA30 'void beginRun' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java | head -36 | head -c 1300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T05:33:20Z",
+  "request_id": "de8631a7-2557-405f-8549-44c38ba2c4c4"
+}
