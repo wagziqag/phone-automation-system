@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:42:23Z",
+  "schema_version": "2",
+  "cmd_id": "80d8124300d6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "80d8124300d6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L10\nZ_BUILD\n> Task :app:assembleDebug\n> Task :app:createDebugApkListingFileRedirect UP-TO-DATE\n\nBUILD SUCCESSFUL in 2m 29s\n40 actionable tasks: 6 executed, 34 up-to-date\nConfiguration cache entry reused.\nZ_APK\n-rw-------. 1 u0_a264 u0_a264 41281459 Dec 26 13:40 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-d\nZ_DEXCHK\nDEX 19 SHORT_LOWER 1\nZ_INSTALL\nSuccess\n\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798263737, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798248805\"}}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:42:17Z",
+    "elapsed_ms": 15890,
+    "cmd_sha256": "9052af1b70cf8a32",
+    "cmd_len": 1182,
+    "cmd_head": "echo SES_L10; D=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
