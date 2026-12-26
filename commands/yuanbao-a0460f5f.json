@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J12; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_PATH; timeout 12 grep -nE 'CONFIG_DIR|EXPLORE_CONFIG_FILE|setRpcObserve|isRpcObserveEnabled|PREF_KEY_RPC' $C | head -12 | head -c 600; echo Z_FILE; timeout 12 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/explore_config.json 2>&1 | head -c 500; echo; echo Z_SETTER; timeout 12 grep -rn 'setRpcObserveEnabled\\|rpc_observe_enabled\\|rpcObserveEnabled' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame --include=*.java 2>/dev/null | head -12 | head -c 800; echo Z_API; timeout 12 grep -nE 'rpc_observe|explore_config|setEnabled' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -14 | head -c 700; echo END",
+  "cmd": "echo SES_J12; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_PATH; timeout 12 grep -nE 'CONFIG_DIR|EXPLORE_CONFIG_FILE|setRpcObserve|isRpcObserveEnabled|PREF_KEY_RPC' $C | head -12 | head -c 600; echo Z_FILE; timeout 12 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/explore_config.json 2>&1 | head -c 500; echo; echo Z_SETTER; timeout 12 grep -rn 'setRpcObserveEnabled\\|rpc_observe_enabled\\|rpcObserveEnabled' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame --include=*.java 2>/dev/null | head -12 | head -c 800; echo Z_API; timeout 12 grep -nE 'rpc_observe|explore_config|setEnabled' /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py | head -14 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:52:25Z",
+  "request_id": "a0460f5f-fdb2-4496-ad4a-64edc4af5f79"
+}
