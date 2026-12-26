@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:01:14Z",
+  "schema_version": "2",
+  "cmd_id": "1a19ee44a225",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1a19ee44a225",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V54D_BEGIN]\n[V54D_BEGIN]\n[V54D_JSON] {\"speaker\": [{\"f\": \".yb46c.sh\", \"l\": \"timeout 15 grep -inE 'zf_|sid|speaker|voice' $D/README.md 2>/dev/null | head -22\"}, {\"f\": \".yb_p39a.sh\", \"l\": \"timeout 12 $A \\\"ls /data/data/com.iflytek.vflynote/shared_prefs/ 2>&1; grep -iE 'voice|speaker|rate|pitch|speed|name' /da\"}, {\"f\": \"a1.sh\", \"l\": \"settings get system volume_music_speaker; settings get system volume_music_ssd; settings get system volume_alarm_speaker\"}, {\"f\": \"a2.sh\", \"l\": \"echo \\\"== tinymix (speaker related) ==\\\"\"}, {\"f\": \"koko_aud.py\", \"l\": \"\\\"\\\"\\\"Kokoro v1.1-zh \\u4e2d\\u6587 speaker \\u8bd5\\u542c\\u4e32 + \\u7ebf\\u7a0b\\u5bf9\\u6bd4\\\"\\\"\\\"\"}], \"persona\": [{\"f\": \"a20.sh\", \"l\": \"grep -n \\\"system\\\\|prompt\\\\|persona\\\\|18899\\\\|18901\\\\|gateway\\\\|base_url\\\" $H/lx04/agent.py | head -25\"}, {\"f\": \"patch_persona.py\", \"l\": \"st=os.stat(p); open(p+'.bak_persona','w',encoding='utf-8').write(s)\"}, {\"f\": \"patch_persona.py\", \"l\": \"print('persona OK', os.path.getsize(p))\"}, {\"f\": \"patch_persona.py\", \"l\": \"print('persona NOCHANGE')\"}], \"peer\": [{\"f\": \"_p2.json\", \"l\": \"\\\"content\\\": \\\"IyEvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9iYXNoCiMg\\\\nZGVwbG95Mi5zaCDigJTigJQg55So5oi35oCB77yba290bG\"}, {\"f\": \"capsule_rules.py\", \"l\": \"if any(k in e for k in (\\\"read timeout\\\", \\\"rst\\\", \\\"reset by peer\\\", \\\"broken pipe\\\",\"}, {\"f\": \"capsule_rules.py\", \"l\": \"ck(wire_phase(\\\"TLSv1.3 Client hello then Recv failure: Connection reset by peer\\\") == \\\"post_wire_unknown_outcome\\\")\"}, {\"f\": \"capsule_rules_bridge.py\", \"l\": \"ck(enrich_receipt({\\\"status\\\": \\\"error\\\", \\\"stderr\\\": \\\"Connection reset by peer\\\"})[\\\"wire_phase\\\"] == \\\"post_wire_unknown_outcome\"}], \"rooms\": [{\"f\": \".yb58a_mi.py\", \"l\": \"keys=[b\\\"world_content\\\",b\\\"rooms\\\",b\\\"minigame\\\",b\\\"preference\\\",b\\\"scene_route\\\"]\"}], \"preference\": [{\"f\": \".yb58a_mi.py\", \"l\": \"keys=[b\\\"world_content\\\",b\\\"rooms\\\",b\\\"minigame\\\",b\\\"preference\\\",b\\\"scene_route\\\"]\"}], \"world_content\": [{\"f\": \".yb58a_mi.py\", \"l\": \"keys=[b\\\"world_content\\\",b\\\"rooms\\\",b\\\"minigame\\\",b\\\"preference\\\",b\\\"scene_route\\\"]\"}, {\"f\": \".yb58a_mi.py\", \"l\": \"for f in (\\\"pet_loop.py\\\",\\\"governor.py\\\",\\\"pet_evolution.jsonl\\\",\\\"evo.json\\\",\\\"world_content.json\\\",\\\"learning_governor.py\\\"):prin\"}]}\n[V54D_END]\nEND\n[V54D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:00:59Z",
+    "elapsed_ms": 1053,
+    "cmd_sha256": "c89a119729b41971",
+    "cmd_len": 687,
+    "cmd_head": "echo [V54D_BEGIN]; echo [V54D_BEGIN]; timeout 60 python3 -c "
+  }
+}
