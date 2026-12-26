@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:09:21Z",
+  "schema_version": "2",
+  "cmd_id": "404895b58013",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "404895b58013",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V46C_BEGIN]\n[V46C_BEGIN]\n[LX2MI9] {\"lx2mi9_tcp\": {\"18901\": {\"ok\": 3, \"min\": 14.1, \"med\": 25.4, \"raw\": [59.9, 25.4, 14.1]}, \"18914\": {\"ok\": 3, \"min\": 9.7, \"med\": 12.5, \"raw\": [9.7, 14.2, 12.5]}, \"18915\": {\"ok\": 3, \"min\": 8.5, \"med\": 14.1, \"raw\": [17.2, 8.5, 14.1]}, \"18918\": {\"ok\": 3, \"min\": 8.9, \"med\": 16.0, \"raw\": [18.5, 8.9, 16.0]}, \"19050\": {\"ok\": 3, \"min\": 12.1, \"med\": 13.4, \"raw\": [12.1, 15.2, 13.4]}, \"1883\": {\"ok\": 3, \"min\": 11.1, \"med\": 12.9, \"raw\": [12.9, 13.0, 11.1]}, \"19998\": {\"ok\": 3, \"min\": 7.1, \"med\": 10.4, \"raw\": [10.4, 7.1, 16.5]}, \"18200\": {\"ok\": 0, \"min\": null, \"med\": null, \"raw\": [null, null, null]}}, \"lx2mi9_http\": {\"18915/health\": {\"ok\": 0, \"min\": null, \"med\": null, \"raw\": [null, null]}, \"18918/health\": {\"ok\": 0, \"min\": null, \"med\": null, \"raw\": [null, null]}, \"18901/health\": {\"ok\": 0, \"min\": null, \"med\": null, \"raw\": [null, null]}}, \"lx_local\": {\"18911/play\": [null, \"AttributeError\"], \"18912/stat\": [null, \"AttributeError\"], \"18917/health\": [null, \"AttributeError\"]}}\n[SAYD_PROBE] # PATCH_S13：WiFi 保活 —— LX04 空闲后首个跨机请求必超时 ~21s（射频休眠唤醒），\n#   每 12s 打一次 MI9:18918/health 让链路保持活跃，首字延迟才能稳在 1-2s\ndef _keepalive():\n    import socket as _sk\n    while True:\n        try:\n            _s = _sk.create_connection(('192.168.43.166', 18918), timeout=4)\n            _s.sendall(b'GET /health HTTP/1.0\\r\\nHost: 192.168.43.166\\r\\n\\r\\n')\n            try:\n                _s.recv(64)\n            except Exception:\n                pass\n            _s.close()\n        except Exception:\n            pass\n        time.sleep(12)\n\n\ndef synth(text, speed=1.0):\n    key = hashlib.md5((text + '|%.2f' % speed).encode('utf-8')).hexdigest()\n    path = os.path.join(CACHE, key + '.wav')\n    if os.path.exists(path) and os.path.getsize(path) > 1024:\n        _stat['hit'] += 1\n        return path, 0, 'cache'# PATCH_S7 \n    # PATCH_S12：热点 NAT 首包常丢（每个端口第一次必超时 21-31s，第二次秒回）\n    #   -> 每端口重试 2 次、单次 6s；18918(sherpa 本地) 优先，18915(edge-tts) 次之\n    for _port in (18915,):  # PATCH_S14 只连 18915，sherpa 优先已在 MI9 内部(ttsd2 PATCH_T1)\n        for _try in range(2):\n            try:\n                t1 = time.time()\n                _c = http.client.HTTPConnection('192.168.43.166', _port, timeout=15)\n                _c.request('GET', '/tts?text=' + urllib.parse.quote(text))\n                _r = _c.getresponse()\n                _d = _r.read()\n                _c.close()\n                if len(_d) > 2048:\n                    _t\n[S8] 287:def split_clauses(text, min_len=4, hard_len=16):  # PATCH_S8 28->16\n296:        elif len(buf) >= hard_len:  # PATCH_S8 无标点也硬切，避免整段长句一次合成\n322:    clauses = split_clauses(text) if split else [text]\n[V46C_END]\nEND\n[V46C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:09:18Z",
+    "elapsed_ms": 1750,
+    "cmd_sha256": "da8c5918a3486619",
+    "cmd_len": 2269,
+    "cmd_head": "echo [V46C_BEGIN]; echo [V46C_BEGIN]; timeout 70 python3 -c "
+  }
+}
