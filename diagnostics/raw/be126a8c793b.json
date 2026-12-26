@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:55:21Z",
+  "schema_version": "2",
+  "cmd_id": "be126a8c793b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be126a8c793b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J14\nZ_GETCFG\n        elif path == \"/api/config\":\n            updates = data\n            if not updates:\n                self._send(400, {\"ok\": False, \"error\": \"empty updates\"})\n                return\n            cfg = save_config(self._share(), updates)\n            self._send(200, {\"ok\": True, \"config\": cfg})\n\n        elif path == \"/api/mcp/call\":\n            st = load_mcp_status(self._share())\n            port = int(st.get(\"port\") or 19996)\n            import socket as _sock\n            _alive = False\n            _s = _sock.socket(); _s.settimeout(1.2)\nZ_POSTCFG\n        elif path == \"/api/config/save\":\n            cfg = save_config(self._share(), data)\n            self._send(200, {\"ok\": True, \"config\": cfg})\n        elif path == \"/api/cooldown/reset\":\n            key = data.get(\"key\", \"\")\n            if key:\n                # 删除指定冷却项\n                cd_path = os.path.join(self._share(), \"state\", \"cooldown_state.json\")\n                cd = load_json(cd_path, {}) or {}\n                if key in cd:\n                    del cd[key]\n                    with open(cd_path, \"w\", encoding=\"utf-8\") as f:\n                        json.dump(cd, f, ensure_ascii=False, indent=2)\n                self._send(200, {\"ok\": True, \"key\": key})\n            else:\n                self._send(400, {\"ok\": False, \"error\": \"missing key\"})\n\n        elif path == \"/api/cooldown/reset_all\":\n            cd_path = os.path.join(self._share(), \"state\", \"cooldown_state.jZ_SAVE_BODY\ndef save_config(share, updates):\n    \"\"\"合并写入探索配置 explore_config.json，保留 configVersion；按 schema 做类型转换。\n    v19：面板键(camel)写入时同步落原生键(snake)，消除\"面板保存不动原生配置\"的双轨。\"\"\"\n    path = os.path.join(share, \"config\", \"explore_config.json\")\n    cfg = load_json(path, {}) or {}\n    cfg.pop(\"config\", None)\n    cfg.setdefault(\"configVersion\", 2)\n    _rev = {_p: _n for _n, _p in NATIVE_ALIAS.items()}\n    for k, v in (updates or {}).items():\n        if k == \"configVersion\":\n            continue\n        meta = CONFIG_SCHEMA.get(k)\n        if meta and meta[\"type\"] == \"bool\":\n            v = (str(v).lower() in (\"1\", \"true\", \"yes\", \"on\"))\n        cfg[k] = v\n        if k in _rev:\n            cfg[_rev[k]] = v\n        elif k in NATIVE_ALIAS:\n            cfg[NATIVE_ALIAS[k]] = v\n    os.makedirs(os.path.dirname(path), exist_ok=True)\n    with open(path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(cfg, f, ensure_ascii=False, indent=2)\n    return cfg\n\ndef _v29_legacy_load_cooldown(share):\n    \"\"\"读取冷却状态，返END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:55:16Z",
+    "elapsed_ms": 82,
+    "cmd_sha256": "c7dca2eb7f53ea04",
+    "cmd_len": 293,
+    "cmd_head": "echo SES_J14; E=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
