@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K27; D=/data/data/com.termux/files/home/Sesame-AG; B=$D/backup; echo Z_ERRTAIL; timeout 12 tail -30 $B/gradle_modloader.log | head -c 1500; echo Z_PROCS; timeout 14 python3 -c 'import glob; r=[]; [r.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:130])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"gradle\" in open(p,\"rb\").read().lower()]; print(\"GRADLE_PROCS\",len(r)); [print(\" \",x) for x in r[:6]]' 2>&1 | head -c 700; echo Z_MEM; timeout 10 grep -E '^(MemFree|MemAvailable|SwapFree):' /proc/meminfo | head -c 200; echo Z_RESPAWN; cd $D; rm -f $B/gradle_modloader2.log; setsid ./gradlew --no-daemon :app:assembleDebug > $B/gradle_modloader2.log 2>&1 </dev/null & echo SPAWNED $!; sleep 3; timeout 10 tail -3 $B/gradle_modloader2.log | head -c 250; echo; echo END",
+  "cmd": "echo SES_K27; D=/data/data/com.termux/files/home/Sesame-AG; B=$D/backup; echo Z_ERRTAIL; timeout 12 tail -30 $B/gradle_modloader.log | head -c 1500; echo Z_PROCS; timeout 14 python3 -c 'import glob; r=[]; [r.append((p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\x00\",b\" \").decode(\"utf8\",\"ignore\")[:130])) for p in glob.glob(\"/proc/[0-9]*/cmdline\") if b\"gradle\" in open(p,\"rb\").read().lower()]; print(\"GRADLE_PROCS\",len(r)); [print(\" \",x) for x in r[:6]]' 2>&1 | head -c 700; echo Z_MEM; timeout 10 grep -E '^(MemFree|MemAvailable|SwapFree):' /proc/meminfo | head -c 200; echo Z_RESPAWN; cd $D; rm -f $B/gradle_modloader2.log; setsid ./gradlew --no-daemon :app:assembleDebug > $B/gradle_modloader2.log 2>&1 </dev/null & echo SPAWNED $!; sleep 3; timeout 10 tail -3 $B/gradle_modloader2.log | head -c 250; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:59:34Z",
+  "request_id": "68fc2fcd-a358-45d0-9d85-9e0a7c51a83b"
+}
