@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "330ccb222a24",
+  "id": "60c5e6c3ccca",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_P4\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"T\",type(d).__name__,\"N\",len(d),\"E\",len(e)); print(\"IDS\",[str(x.get(\"id\"))[:30] for x in (e or [])[:12]])\n                                                                                                                                                                                                                       END\n",
-  "output_b64": "U0VTX1A0ClRyYWNlYmFjayAobW9zdCByZWNlbnQgY2FsbCBsYXN0KToKICBGaWxlICI8c3RyaW5nPiIsIGxpbmUgMSwgaW4gPG1vZHVsZT4KICAgIGltcG9ydCBqc29uOyBmPSIvc3RvcmFnZS9lbXVsYXRlZC8wL0FuZHJvaWQvbWVkaWEvY29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lL3Nlc2FtZS1USy9leHBsb3JlL2NvbmZpZy9leHRlbnNpb25zLmpzb24iOyBkPWpzb24ubG9hZChvcGVuKGYpKTsgZT1kLmdldCgiZXh0ZW5zaW9ucyIpIGlmIGlzaW5zdGFuY2UoZCxkaWN0KSBlbHNlIGQ7IHByaW50KCJUIix0eXBlKGQpLl9fbmFtZV9fLCJOIixsZW4oZCksIkUiLGxlbihlKSk7IHByaW50KCJJRFMiLFtzdHIoeC5nZXQoImlkIikpWzozMF0gZm9yIHggaW4gKGUgb3IgW10pWzoxMl1dKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEVORAo=",
+  "output": "SES_P5\nT dict N 4\nK ['version', 'timestamp', 'extensions', 'enabledCount']\nHEAD {'version': 1, 'timestamp': 1798270798159, 'extensions': {'rpc_observe': {'id': 'rpc_observe', 'name': 'RPC 观察', 'category': 'EXPLORE', 'order': 50, 'enabled': True, 'defaultEnabled': True, 'reloadable': False, 'requiresRestart': False, 'description': 'RpcObserveAdapter：hook RPC 桥 after，中→高置信度'}, 'feature_adapter': {'id': 'feature_adapter', 'name': '特征翻牌', 'category': 'EXPLORE', 'order': 55, 'enabled': True, 'default\nEND\n",
+  "output_b64": "U0VTX1A1ClQgZGljdCBOIDQKSyBbJ3ZlcnNpb24nLCAndGltZXN0YW1wJywgJ2V4dGVuc2lvbnMnLCAnZW5hYmxlZENvdW50J10KSEVBRCB7J3ZlcnNpb24nOiAxLCAndGltZXN0YW1wJzogMTc5ODI3MDc5ODE1OSwgJ2V4dGVuc2lvbnMnOiB7J3JwY19vYnNlcnZlJzogeydpZCc6ICdycGNfb2JzZXJ2ZScsICduYW1lJzogJ1JQQyDop4Llr58nLCAnY2F0ZWdvcnknOiAnRVhQTE9SRScsICdvcmRlcic6IDUwLCAnZW5hYmxlZCc6IFRydWUsICdkZWZhdWx0RW5hYmxlZCc6IFRydWUsICdyZWxvYWRhYmxlJzogRmFsc2UsICdyZXF1aXJlc1Jlc3RhcnQnOiBGYWxzZSwgJ2Rlc2NyaXB0aW9uJzogJ1JwY09ic2VydmVBZGFwdGVy77yaaG9vayBSUEMg5qGlIGFmdGVy77yM5Lit4oaS6auY572u5L+h5bqmJ30sICdmZWF0dXJlX2FkYXB0ZXInOiB7J2lkJzogJ2ZlYXR1cmVfYWRhcHRlcicsICduYW1lJzogJ+eJueW+gee/u+eJjCcsICdjYXRlZ29yeSc6ICdFWFBMT1JFJywgJ29yZGVyJzogNTUsICdlbmFibGVkJzogVHJ1ZSwgJ2RlZmF1bHQKRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-26T08:02:40Z",
+  "received_at": "2026-12-26T08:03:33Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
