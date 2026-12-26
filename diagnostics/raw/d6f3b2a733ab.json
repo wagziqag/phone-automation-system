@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:21:40Z",
+  "schema_version": "2",
+  "cmd_id": "d6f3b2a733ab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6f3b2a733ab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V55B_BEGIN]\n[V55B_BEGIN]\n[V55B_JSON] {\"avatar\": {\"rc\": 0, \"bytes\": 113183, \"lines\": 2521, \"err\": \"\", \"kw\": {\"AvatarView.use\": 2, \"SPR.av\": 26, \"L2D_LAYER\": 2, \"drawAvatar\": 4, \"window.H\": 0, \"sprite\": 15, \"#c\": 8, \"canvas\": 27, \"world.json\": 0, \"sceneBias\": 0, \"bubble\": 1, \"HitArea\": 0, \"model3.json\": 3}, \"lines_hit\": [\"<canvas id=\\\"c\\\"></canvas>\", \"window.L2D_LAYER = false;\", \"*      \\u7cbe\\u7075\\u8fd8\\u662f Live2D\\uff1b\\u5207\\u6362\\u53ea\\u9700 AvatarView.use('sprite' | 'live2d')\\u3002\", \"if (L2D_LAYER) return; // \\u4eba\\u7269\\u7531 Live2D \\u5c42\\u8d1f\\u8d23\", \"SPR.av=LX.AvatarView.use('sprite',{theme:'default'});\", \"<canvas id=\\\"lxbootc\\\"></canvas>\"]}, \"world\": {\"rc\": 0, \"bytes\": 196, \"err\": \"\", \"keys\": [\"evo\", \"gen\", \"greet\", \"note\", \"rev\", \"sceneBias\"]}, \"conf_bak\": 9}\n[V55B_END]\nEND\n[V55B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:21:36Z",
+    "elapsed_ms": 782,
+    "cmd_sha256": "5fda95b4c9109ce2",
+    "cmd_len": 1510,
+    "cmd_head": "echo [V55B_BEGIN]; echo [V55B_BEGIN]; timeout 60 python3 -c "
+  }
+}
