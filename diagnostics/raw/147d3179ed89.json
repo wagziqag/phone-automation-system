@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:21:36Z",
+  "schema_version": "2",
+  "cmd_id": "147d3179ed89",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "147d3179ed89",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L3\nZ_GUARD\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/SensitiveGuard.java\n49:    public static void filterSensitive(Set<String> candidates) {\n50-        java.util.Iterator<String> it = candidates.iterator();\n51-        while (it.hasNext()) {\n52-            if (isSensitive(it.next())) {\n53-                it.remove();\n54-            }\n55-        }\n56-    }\n57-}\nZ_TREESENS\nRO 174 RO_SENS 129 FT 133 FT_SENS 0\nRO_CAND 132 FT_CAND 0\nZ_BUDGETWIN\n30:    private final java.util.ArrayList<Long> runWindow = new java.util.ArrayList<Long>();\n31-    private volatile long currentBackoffMs = BASE_INTERVAL_MS;\n32-    private int consecutiveInconclusive = 0;\n33-    private Thread worker;\n34-    private volatile boolean stopFlag = false;\n35-    /** 启动时快照：stopAndRestore/低分回滚的恢复依据（必须 start 时 capture，不能停止时才 capture）。 */\n36-    private volatile ConfigSnapshot startupSnapshot = null;\n37-\n38-    private AutoResearchManager() {\n39-        this.state = ResearchState.get();\n40-    }\n41-\n42-    public static synchronized AutoResearchManager get() {\n--\n154:            purgeRunWindow(now);\n155:            if (runWindow.size() >= MAX_RUNS_PER_HOUR) {\n156-                state.recordResult(\"(budget)\", 0.0d, \"deferred\");\n157-                ExploreLog.i(\"AutoResearch 触及小时预算 \" + MAX_RUNS_PEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:21:30Z",
+    "elapsed_ms": 236,
+    "cmd_sha256": "f680f673cc6a1214",
+    "cmd_len": 1110,
+    "cmd_head": "echo SES_L3; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
