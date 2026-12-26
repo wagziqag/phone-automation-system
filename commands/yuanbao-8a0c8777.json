@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P4; timeout 16 python3 -c 'import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"T\",type(d).__name__,\"N\",len(d),\"E\",len(e)); print(\"IDS\",[str(x.get(\"id\"))[:30] for x in (e or [])[:12]])' 2>&1 | head -c 600; echo END",
+  "cmd": "echo SES_P4; timeout 16 python3 -c 'import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"T\",type(d).__name__,\"N\",len(d),\"E\",len(e)); print(\"IDS\",[str(x.get(\"id\"))[:30] for x in (e or [])[:12]])' 2>&1 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T08:02:09Z",
+  "request_id": "8a0c8777-60e9-44bb-a0ba-d713b276524d"
+}
