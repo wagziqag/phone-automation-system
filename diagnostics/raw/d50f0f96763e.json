@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:50:21Z",
+  "schema_version": "2",
+  "cmd_id": "d50f0f96763e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d50f0f96763e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P45D_BEGIN\n[SHADOW_RUN]\n    return _signature_from_callable(obj, sigcls=cls,\n                                    follow_wrapper_chains=follow_wrapped,\n                                    globals=globals, locals=locals, eval_str=eval_str,\n                                    annotation_format=annotation_format)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/inspect.py\", line 2565, in _signature_from_callable\n    return _get_signature_of(init)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/inspect.py\", line 2448, in _signature_from_callable\n    sig = _get_signature_of(obj.__func__)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/inspect.py\", line 2525, in _signature_from_callable\n    return _signature_from_builtin(sigcls, obj,\n                                   skip_bound_arg=skip_bound_arg)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/inspect.py\", line 2309, in _signature_from_builtin\n    raise ValueError(\"no signature found for builtin {!r}\".format(func))\nValueError: no signature found for builtin <built-in method __init__ of pybind11_detail_function_record_v1_system_libcpp_abi1 object at 0x72eff1f5f0>\n[BASES]\nEDGE 7 200 38478\nVITS 1410 200 21708 GEN 1406\n[END]\nYB_P45D_END\nYB_P45D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:50:15Z",
+    "elapsed_ms": 1872,
+    "cmd_sha256": "1602b7f903407705",
+    "cmd_len": 4237,
+    "cmd_head": "echo YB_P45D_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
