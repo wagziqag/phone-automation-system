@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:46:09Z",
+  "schema_version": "2",
+  "cmd_id": "59c84349c532",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "59c84349c532",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K18\nPUT_OK\nZ_SESAME_MODS\n   2 io.github.lazyimmortal.sesame EN 0 PATH /data/app/~~shhHrxcJTl6CNGwIOUylLQ==/io.github.lazyimmortal.sesame-z2ghRIdIVkvI3cq_z3KBWA==/base.apk\n   795 fansirsqi.xposed.sesame EN 1 PATH /data/app/~~moxq6BfFrPyjnTt2Xcej7w==/fansirsqi.xposed.sesame-EDjKpp5DO93hfhMJE-fGug==/base.apk\nZ_SCOPE_795\n   (795, 'com.byyoung.setting', 0)\n   (795, 'com.eg.android.AlipayGphone', 0)\n   (795, 'com.eg.android.AlipayGphone', 999)\n   (795, 'fansirsqi.xposed.sesame', 0)\nZ_SCOPE_ALIPAY\n   (408, 'com.eg.android.AlipayGphone', 0)\n   (408, 'com.eg.android.AlipayGphone', 999)\n   (470, 'com.eg.android.AlipayGphone', 0)\n   (470, 'com.eg.android.AlipayGphone', 999)\n   (562, 'com.eg.android.AlipayGphone', 0)\n   (562, 'com.eg.android.AlipayGphone', 999)\n   (2, 'com.eg.android.AlipayGphone', 999)\n   (795, 'com.eg.android.AlipayGphone', 0)\n   (795, 'com.eg.android.AlipayGphone', 999)\nZ_SCOPE_COUNT_BY_MID\n   (2, 3)\n   (36, 45)\n   (65, 2)\n   (94, 3)\n   (183, 2)\n   (408, 3)\n   (470, 6)\n   (562, 5)\n   (795, 4)\nZ_CURPATH package:/data/app/~~moxq6BfFrPyjnTt2Xcej7w==/fansirsqi.xposed.sesame-EDjKpp5DO93hfhMJE-fGug==/base.apk\nZ_OLDPATH_EXISTS total 4\ndrwxrwxr-x 3 system system 4096 2026-12-26 12:23 fansirsqi.xposed.sesame-EDjKpp5DO93hfhMJE-fGug==\nZ_EXPLORE_LOG 12-26 12:41:35.608 20574 20838 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 12:42:23.761 20574 20838 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 12:42:28.951 20574 20839 I Explore : [Registry] dumpTree: 写入 350 nodes (mem 350)\n12-26 12:43:11.930 20574 20838 I Explore : AutoResearch 触及小时预算 6 轮，本轮\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:46:05Z",
+    "elapsed_ms": 1640,
+    "cmd_sha256": "b2e15b9b06240461",
+    "cmd_len": 1192,
+    "cmd_head": "echo SES_K18; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
