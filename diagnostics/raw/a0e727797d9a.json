@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:52:46Z",
+  "schema_version": "2",
+  "cmd_id": "a0e727797d9a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a0e727797d9a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K23\n    /**\n     * hook 入口。\n     * #5 增强：多 Hook 点 fallback，挂载失败记录日志。\n     *\n     * @param loader 支付宝 ClassLoader\n     */\n    public static void hook(ClassLoader loader) {\n        cachedLoader = loader;\n        if (!ExploreConfig.rpcObserveEnabled) {\n            return;\n        }\n\n        // #5 多 Hook 点 fallback：按优先级依次尝试\n        String[] candidates = {\n                \"fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge\",\n                \"fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge\",\n                \"fansirsqi.xposed.sesame.hook.rpc.bridge.RpcBridge\"\n        };\n\n        boolean anySuccess = false;\n        for (String clazzName : candidates) {\n            if (hookRequestObject(loader, clazzName)) {\n                anySuccess = true;\n                ExploreLog.i(\"[RpcObserve] 挂载成功: \" + clazzName);\n            } else {\n                ExploreLog.i(\"[RpcObserve] 挂载跳过: \" + clazzName + \" (类不存在或方法不匹配)\");\n            }\n        }\n\n        mounted.set(anySuccess);\n        if (!anySuccess) {\n            lastError = \"所有 RPC 桥类均无法挂载\";\n            ExploreLog.e(\"[RpcObserve] \" + lastError, new Exception(\"hook failed\"));\n        } else {\n            lastError = null;\n        }\n\n        // #6 启动定时 flush\n        startFlushTimer();\n    }\n\n    /**\n     * 尝试 hook 指定 RPC 桥类的 requestObject 方法。\n     * @return true = 挂载成功\n     */\n    private static boolean hookRequestObject(ClassLoader loader, String clazzName) {\n        try {\n            Class<?> clazz = loader.loadClass(clazzName);\n            XposedHelpers.findAndHookMethod(clazzName, loader, \"requestObject\",\n                    RpcEntity.class, int.class, int.class,\n                    new SafeMethodHook(\"RpcObserve\") {\n                        @Override\n                        protected void onAfter(MethodHookParam param) {\n                            try {\n                                RpcEntity e = (RpcEntity) param.args[0];\n                                if (e == null) return;\n                                String method = e.getRequestMethod();\n                                if (method == null) return;\n                                ExploreRegistry.observe(method, e.getResponseString());\n                                // D2 三路埋点：失败码 / 影子一致性 / 真机回执统一进台账\n                                RpcRailWire.observe(method, e.getResponseString());\n                                // #6 批量 flush：累加计数，达到阈值才刷盘\n                                pendingCount.incrementAndGet();\n                                maybeFlush();\n                            } catch (Throwable t) {\n                                // SafeMethodHook 已兜底，这里作为双重保险\n                            }\n                        }\n                    });\n            return true;\n        } catch (Throwable t) {\n            // 类不存在或方法签名不匹配，fallback 到下一个\n            return false;\n        }\n    }\n\n    /** #6 达到阈值时刷盘 */\n    private static void maybeFlush() {\n        if (pendingCount.get() >= FLUSH_THRESHOLD) {\n            flushIfNeeded();\n        }\n    }\n\n    /** #6 实际刷盘 */\n    private static void flushIfNeeded() {\n        int count = pendingCount.getAndSet(0END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:52:43Z",
+    "elapsed_ms": 48,
+    "cmd_sha256": "991752e369b9afda",
+    "cmd_len": 189,
+    "cmd_head": "echo SES_K23; A=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
