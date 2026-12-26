@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:47:45Z",
+  "schema_version": "2",
+  "cmd_id": "c77d7208bc7f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c77d7208bc7f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V52F_BEGIN]\n[V52F_BEGIN]\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=a366f44e76d78497efbb4d88f4d49628afd08ed3897e593287dd74c3dc662808 (force=0)\n[VERIFY] 包内 VERSION=v29.32 package=v29.32 cfg_hash=a366f44e76d78497efbb4d88f4d49628afd08ed3897e593287dd74c3dc662808\n[END]\n[VER]\nv29.32\n[BUDGET]\n{\"timeouts\": 0, \"sum_timeout_s\": 0, \"est_runtime_s\": 2.0, \"overall_deadline_s\": 90, \"per_attempt_max_s\": 0, \"attempt_exceeds_deadline\": false, \"deadline_ok\": true, \"window_s\": 90, \"safe_s\": 75, \"byte_cutters\": [], \"command_chars\": 56714, \"json_chars_est\": 57164, \"over_char_cap\": true, \"missing_env\": [], \"output_hazards\": [], \"unknown_id_fields\": [], \"secret_env_hits\": [], \"risk\": true, \"suggest_split\": 1, \"note\": \"Y191: commands *.json 超 4000 字符 → Append command to Gitee queue failure；拆条。Y50: >4 子任务或估时 >60s 错峰拆条；Y61: 禁 head -c 等字节截断；N8: 真凭据不进命令文件；用 tail -n 或 python 字符串截断；M3: 工具依赖 env 必填；实测以回执 exit/stderr 为准\"}\n[TX]\n[HYG_拆账与红线] OK {\"hog\": \"4.31GB采音段\", \"tidy\": 4, \"dry_run\": true, \"Y181\": \"常驻守护撞红线\"}\n[HYG_保护集与分类] OK {\"seg\": \"review\", \"cmd\": \"archive\", \"B1bak\": \"keep\", \"worlddb\": \"keep\"}\n[HYG_dryrun清单] OK {\"reclaim\": 1032000, \"protected\": 1, \"candidates\": 4, \"applied\": false}\n[HYG_LX04整洁分栏] OK {\"bak\": 85, \"share\": \"29%\", \"pressure\": false, \"Y184\": \"整洁非存储\"}\n[TX_SUITE] PASS=55 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.32\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.32\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V52F_END]\nEND\n[V52F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:47:41Z",
+    "elapsed_ms": 8818,
+    "cmd_sha256": "009ecd759bfd58c2",
+    "cmd_len": 978,
+    "cmd_head": "echo [V52F_BEGIN]; echo [V52F_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
