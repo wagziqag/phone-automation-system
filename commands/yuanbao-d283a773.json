@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P3R1; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\")); print(\"TYPE\",type(d).__name__,\"N\",len(d)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"EXTN\",len(e) if e else 0); [print(str(x.get(\"id\"))[:44],\"EN\",x.get(\"enabled\"),\"REL\",x.get(\"reloadable\")) for x in (e or [])[:14]]' 2>&1 | head -c 1000; echo Z2; timeout 12 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/extensions_config.json\")); print(\"TYPE\",type(d).__name__,\"N\",len(d),\"K\",list(d.keys())[:8] if isinstance(d,dict) else \"\")' 2>&1 | head -c 250; echo END",
+  "cmd": "echo SES_P3R1; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\")); print(\"TYPE\",type(d).__name__,\"N\",len(d)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"EXTN\",len(e) if e else 0); [print(str(x.get(\"id\"))[:44],\"EN\",x.get(\"enabled\"),\"REL\",x.get(\"reloadable\")) for x in (e or [])[:14]]' 2>&1 | head -c 1000; echo Z2; timeout 12 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/extensions_config.json\")); print(\"TYPE\",type(d).__name__,\"N\",len(d),\"K\",list(d.keys())[:8] if isinstance(d,dict) else \"\")' 2>&1 | head -c 250; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:55:14Z",
+  "request_id": "d283a773-8133-4d15-b3ef-f734d26c26e0"
+}
