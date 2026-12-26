@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P2; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_REGCLASS; F=$(timeout 14 find $D -name 'ExtensionRegistry.java' 2>/dev/null | head -1); echo \"$F\"; timeout 12 grep -nE 'public |static |List<|Map<' \"$F\" | head -30 | head -c 1400; echo Z_SAVE; timeout 12 grep -nA22 'saveRegistryToDisk' $D/extension/ExtensionModule.java | head -30 | head -c 1300; echo Z_SCANNER; timeout 14 grep -rnE 'class .*Scanner|scan\\(|getAllRegisteredIds|@Extension' $D/extension --include=*.java 2>/dev/null | grep -iE 'scanner|scan\\(|getAll' | head -14 | head -c 800; echo Z_DISK; timeout 20 su -c 'find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone -iname \"*registry*\" -o -iname \"*extension*\" 2>/dev/null | head -16' </dev/null 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_P2; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_REGCLASS; F=$(timeout 14 find $D -name 'ExtensionRegistry.java' 2>/dev/null | head -1); echo \"$F\"; timeout 12 grep -nE 'public |static |List<|Map<' \"$F\" | head -30 | head -c 1400; echo Z_SAVE; timeout 12 grep -nA22 'saveRegistryToDisk' $D/extension/ExtensionModule.java | head -30 | head -c 1300; echo Z_SCANNER; timeout 14 grep -rnE 'class .*Scanner|scan\\(|getAllRegisteredIds|@Extension' $D/extension --include=*.java 2>/dev/null | grep -iE 'scanner|scan\\(|getAll' | head -14 | head -c 800; echo Z_DISK; timeout 20 su -c 'find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone -iname \"*registry*\" -o -iname \"*extension*\" 2>/dev/null | head -16' </dev/null 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:50:02Z",
+  "request_id": "399f8eb7-d952-4ae1-b1d9-d2f807075e0e"
+}
