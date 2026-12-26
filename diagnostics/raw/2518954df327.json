@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:35:38Z",
+  "schema_version": "2",
+  "cmd_id": "2518954df327",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2518954df327",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L7\nPUT_OK\nOLD_ALIVE 138 NEW_ALIVE 361\nNEW_RO 167\nNEW_RO_PAY_SHORT []\nC3_TYPE list C3_N 0\nZ_LOOPTAIL             if (result.riskHit) {\n                verdict = \"rolled_back\";\n                currentBackoffMs = MAX_BACKOFF_MS;\n                consecutiveInconclusive = 0;\n                rollback(candidate, snap);\n                ExploreLog.w(\"AutoResearch 风控命中回滚: \" + candidate + \" (\" + result.reason + \")\");\n            } else if (!result.measurable) {\n                // A2：无与候选相关的可观测信号 -> 记 inconclusive，指数退避，避免空转刷轮次\n                verdict = \"inconclusive\";\n                consecutiveInconclusive++;\n                currentBackoffMs = backoff();\n                rollback(candidate, snap);\n                ExploreLog.i(\"AutoResearch 本轮不可测: \" + candidate + \" (\" + result.reason + \")\");\n            } else if (ExperimentJudge.ACCEPT.equals(result.verdict)) {\n                verdict = \"accepted\";\n                consecutiveInconclusive = 0;\n                currentBackoffMs = BASE_INTERVAL_MS;\n                // B3：实验通过的候选落成 draft 提议并自动审计（评分即审计依据）\n                try {\n                    JSONObject proposal = ProposalBacklog.get().add(\"rpc_candidate\", candidate, result.reason);\n                    if (proposal != null) {\n                        ProposalBacklog.get().transition(\n                                proposal.optString(\"id\"), ProposalBacklog.ST_AUDITED,\n                                \"auto:score=\" + result.score + \" \" + result.reason, result.score);\n                        // 学习闭环 ③：登记待观测效果，后续按实测结果收敛 improved/degraded\n                        OutcomeTracker.get().noteAccepted(candidate, proposal.optString(\"id\"));\n                    }\n                } catch (Throwable t) {\n                    ExploreLog.w(\"AutoResearch 落提议失败: \" + t.getMessage());\n                }\n                ExploreLog.i(\"AutoResearch 采用候选: \" + candidate + \" score=\" + result.score + \" (\" + result\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:35:32Z",
+    "elapsed_ms": 186,
+    "cmd_sha256": "75e20811fffff546",
+    "cmd_len": 1615,
+    "cmd_head": "echo SES_L7; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
