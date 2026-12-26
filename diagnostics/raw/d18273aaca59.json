@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:49:16Z",
+  "schema_version": "2",
+  "cmd_id": "d18273aaca59",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d18273aaca59",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L14\nPUT_OK\nZ_SCORER_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:96:    public static TrialResult runTrialPair(String candidate) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ExperimentScorer.java:213:            reason = beforeSeen < 0 ? \"no_node_for_candidate\" : \"no_signal_in_window\";\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchManager.java:176:            ExperimentScorer.TrialResult result = ExperimentScorer.runTrialPair(candidate);\nZ_LOOP170\n// 候选轮转：从上次位置继续，避免每轮都试第一个\n            int idx = cursor % candidates.size();\n            cursor++;\n            String candidate = candidates.get(idx);\n            runWindow.add(Long.valueOf(now));\n            state.beginRun(candidate);\n            // 实验前记录该扩展开关状态（幂等），供回滚恢复实验前值而非一律 false\n            ConfigSnapshot snap = startupSnapshot;\n            if (snap != null) {\n                snap.recordExtension(candidate, ExploreConfig.getExtensionEnabled(candidate));\n            }\n            ExperimentScorer.TrialResult result = ExperimentScorer.runTrialPair(candidate);\n            String verdict;\n            if (result.riskHit) {\n                verdict = \"rolled_back\";\n                currentBackoffMs = MAX_BACKOFF_MS;\nZ_JUDGEBODY\nint[] base = valid(baseSeen);\n        int[] treat = valid(treatSeen);\n        if (baseSeen == null || treatSeen == null || baseSeen.length < MIN_SAMPLES || treatSeen.length < MIN_SAMPLES) {\n            return new Verdict(INCONCLUSIVE, 0d, \"insufficient_samples\", -1, -1, false, false);\n        }\n        if (base.length < MIN_SAMPLES || treat.length < MIN_SAMPLES) {\n            return new Verdict(INCONCLUSIVE, 0d, \"unmeasurable\", -1, -1, false, false);\n        }\n        int bm = median(base);\n        int tm = median(treat);\n        int gain = tm - bm;\n        boolean improved;\n        if (bm <= 0) {\n            // 基线本就无信号：处理组必须出现正增量才算可归因，且不能只靠单轮偶发\n            int positive = 0;\n            for (int x : treat) {\n                if (x > 0) {\n                    positive++;\n                }\n            }\n            improved = tm > 0 && positive >= MIN_SAMPLES;\n        } else {\n            improved = gain >= Math.max(1, (int) Math.ceil(bm * MIN_GAIN_RATIO));\n        }\n        String reason = \"base=\" + bm + \",treat=\" + tm + \",gain=\" + gain;\n        if (!improved) {\n            return new Verdict(INCONCLUSIVE, 0d, reason + \",below_ratio\", bm, tm, true, false);\n        }\n        double score = Math.min(1.0d, ACCEPT_THRESHOLD + 0.1d * Math.min(3, gain));\n        return new Verdict(ACCEPT, score, reason, bm, tm, true, false);\n    }\n}\nRO_N 174 SEEN_SUM 3241 MAX 319 MEDIAN 7\nTOP [(64, 'queryEnergyRainHome'), (64, 'consultForSendEnergyByAction'), (67, 'GreenFinanceTick'), (90, 'query'), (91, 'listFarmTask'), (92, 'queryCoinBubbleM'), (99, 'queryBookList'), (99, 'doFarmTask'), (106, 'data'), (319, 'completeTask')]\nZERO 0 LE5 69\nZ_UPDATEDAT [('1798263', 78), ('1792342', 33), ('1792340', 32)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:49:10Z",
+    "elapsed_ms": 312,
+    "cmd_sha256": "f7d034fdf68541e5",
+    "cmd_len": 1408,
+    "cmd_head": "echo SES_L14; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
