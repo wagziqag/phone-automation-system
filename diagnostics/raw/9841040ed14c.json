@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:14:56Z",
+  "schema_version": "2",
+  "cmd_id": "9841040ed14c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9841040ed14c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_M8\nZ_EXTIDS\n165-            // ExtensionMeta 无该方法时静默降级，不阻塞编译/运行\n166:            ExploreLog.w(\"HypothesisGenerator collectExtensionIds 反射失败: \" + t.getMessage());\n167-        }\n168-        return result;\n169-    }\n170-\n171-    private static String readFile(java.io.File f) {\n172-        try {\n173-            java.io.FileInputStream fis = new java.io.FileInputStream(f);\n174-            byte[] buf = new byte[(int) Math.min(f.length(), 1 << 20)];\n175-            int n = fis.read(buf);\n176-            fis.close();\n177-            if (n <= 0) {\n178-                return \"\";\n179-            }\n180-            return new String(buf, 0, n, \"UTF-8\");\n181-        } catch (Throwable t) {\n182-            return null;\n183-        }\n184-    }\nZ_GETEXT\n331:    public static synchronized boolean getExtensionEnabled(String id) {\n332-        if (id == null) return false;\n333-        return getPrefs().getBoolean(\"ext_\" + id, false);\n334-    }\n335-\n336-\n337-\n338-\n339-    /** P0-7 修复：prefs 存储（外部设置页可注入，未注入时用内存兜底，绝不 NPE） */\n340-    private static android.content.SharedPreferences sExtPrefs = null;\n341-\n342-    /** 注入真实 SharedPreferences（可空；为空时 getPrefs 返回内存兜底） */\n343-    public static synchronized void setExtPrefs(android.content.SharedPreferences prefs) {\n344-        sExtPrefs = prefs;\n345-    }\n346-\n347-    /** getPrefs() 兼容实现：优先真实 prefs，未注入则返回内存 Map 兜底 */\n348-    private static synchronized android.content.SharedPreferences getPrefs() {\n349-        if (sExtPrefs != null) return sExtPrefs;\n350-        return MEMORY_PREFS;\n351-    }\n352-\n353-    /** 内存版 SharedPreferences 兜底（ConcurrentHashMap，进程内有效） */\nZ_INCONST\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchPolicy.java:29:    public static final long INCONCLUSIVE_COOLDOWN_MS = 60L * 60L * 1000L;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchPolicy.java:33:    public static final int INCONCLUSIVE_STREAK_COOLDOWN = 3;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchPolicy.java:38:    public static final double EXPLORE_RATE = 0.35d;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchPolicy.java:93:        return incStreak >END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:14:51Z",
+    "elapsed_ms": 79,
+    "cmd_sha256": "f837e4a6f4a244c3",
+    "cmd_len": 601,
+    "cmd_head": "echo SES_M8; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
