@@ -1,5 +1,5 @@
 {
- "step_index": 95,
+ "step_index": 101,
  "steps": [
   {
    "id": "S1",
@@ -864,6 +864,60 @@
    "artifacts": [
     "bbbda8cbfe56"
    ]
+  },
+  {
+   "id": "V50A",
+   "status": "done",
+   "input": "双端目录盘点与磁盘水位",
+   "output": "MI9 226G/剩70G/69%；$HOME 4679 文件/734.7MB/287 目录；tmp 368/16M；.agt_v27q 53 文件；云端 commands/receipts 各>=1000、artifacts 112；沙盒 461 文件/190 _cmd_/109 zip",
+   "artifacts": [
+    "5aada0a1a074"
+   ]
+  },
+  {
+   "id": "V50B",
+   "status": "done",
+   "input": "探针引号冲突失败",
+   "output": "探针 LXPY 内 os.popen 单引号与外层 python3 -c 冲突，SyntaxError + tail invalid number of lines，回执 exit=0 但无数据（Y185）",
+   "artifacts": [
+    "7728879a8462"
+   ]
+  },
+  {
+   "id": "V50B2",
+   "status": "done",
+   "input": "LX04与链路临时文件细化",
+   "output": "mic_seg_cache 134652 段/4.31GB/最旧117.6h；tmp 346/9.96MB；.agt_* 138 目录；bak 63；LX04 home 294 文件/2.32MB/bak 85 占29%/audio 1.1MB；capsule_files 58/2.52MB/desk.log 602KB",
+   "artifacts": [
+    "a9ee4a1159c7"
+   ]
+  },
+  {
+   "id": "V50C",
+   "status": "done",
+   "input": "v29.29部署暴露Y187",
+   "output": "v29.29 部署：HYG_拆账与红线 假 FAIL（Y187 连续串钉错），其余全绿；facts/redline/MANIFEST 全 ok",
+   "artifacts": [
+    "e9442161ecce"
+   ]
+  },
+  {
+   "id": "V50D",
+   "status": "done",
+   "input": "v29.30完整终验",
+   "output": "v29.30 双回读、TX_SUITE 55/55、VF 15/15、MANIFEST 136/136、三门禁 ok；HYG_* 四段全绿",
+   "artifacts": [
+    "2f580133c99f"
+   ]
+  },
+  {
+   "id": "V50E",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地 416/416；存储拆账 + 四类动作 dry-run + 保护集 + 6 处纠偏落地；skill 沉淀完成",
+   "artifacts": [
+    "2f580133c99f"
+   ]
   }
  ],
  "mqtt": {
@@ -894,5 +948,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T05:12:28Z"
+ "updated_at": "2026-12-26T05:38:03Z"
 }
