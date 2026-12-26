@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:51:41Z",
+  "schema_version": "2",
+  "cmd_id": "9507602ca4c5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9507602ca4c5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K22\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_LINES\n27642 /sdcard/boot2.txt\nZ_SEQ\n12-26 12:51:26.649 15830 15830 I Explore : [ExtensionModule] ExploreConfig loaded, enabled=true\n12-26 12:51:26.650 15830 15830 I Explore : [ExtensionModule] === 启动扩展编排器 ===\n12-26 12:51:26.651 15830 15830 W Explore : [ExtRegistry] 跳过类 fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter: Didn't find class \"fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter\" on path: DexPathList[[zip file \"/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk\"],nativeLibraryDirectories=[/data/user/0/com.eg.android.AlipayGphone/app_plugins_lib, /data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/lib/arm64, /data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk!/lib/arm64-v8a, /system/lib64, /system/system_ext/lib64]]\n12-26 12:51:26.656 15830 15830 I Explore : [ExtensionModule] Fallback 注册 6 个扩展（后续 @Extension 注解的扩展会自动补入）\n12-26 12:51:26.658 15830 15830 I Explore : [RpcObserve] 挂载跳过: fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge (类不存在或方法不匹配)\n12-26 12:51:26.658 15830 15830 I Explore : [RpcObserve] 挂载跳过: fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge (类不存在或方法不匹配)\n12-26 12:51:26.659 15830 15830 I Explore : [RpcObserve] 挂载跳过: fansirsqi.xposed.sesame.hook.rpc.bridge.RpcBridge (类不存在或方法不匹配)\n12-26 12:51:26.659 15830 15830 E Explore : [RpcObserve] 所有 RPC 桥类均无法挂载\n12-26 12:51:26.659 15830 15830 E Explore : \tat fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter.hook(RpcObserveAdapter.java:92)\n12-26 12:51:26.659 15830 15830 E Explore : \tat fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter.mount(RpcObserveAdapter.java:204)\n12-26 12:51:26.659 15830 15830 E Explore : \tat fansirsqi.xposed.sesame.extension.ExtensionModule.initializeExtension(ExtensionModule.java:325)\n12-26 12:51:26.659 15830 15830 E Explore : \tat fansirsqi.xposed.sesame.extension.ExtensionModule.onPackageLoaded(ExtensionModule.java:125)\n12-26 12:51:26.659 15830 15830 I Explore : [RpcObserve] 挂载跳过: fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge (类不存在或方法不匹配)\n12-26 12:51:26.659 15830 15830 I Explore : [RpcObserve] 挂载跳过: fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge (类不存在或方法不匹配)\n12-26 12:51:26.659 15830 15830 I Explore : [RpcObserve] 挂载跳过: fansirsqi.xposed.sesame.hook.rpc.bridge.RpcBridge (类不存在或方法不匹配)\n12-26 12:51:26.660 15830 15830 E Explore :Z_CNT\n13\nZ_THROTTLE\n12-26 12:51:26.700 15830 15830 E Explore : [Throttle] hook 挂载失败: Didn't find class \"fansirsqi.xposed.sesame.task.ModelTask\" on path: DexPathList[[zip file \"/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk\"],nativeLibraryDirectories=[/data/useEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:51:37Z",
+    "elapsed_ms": 17144,
+    "cmd_sha256": "4ddeae67b6354c11",
+    "cmd_len": 697,
+    "cmd_head": "echo SES_K22; timeout 15 su -c 'am force-stop com.eg.android"
+  }
+}
