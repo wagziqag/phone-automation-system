@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:41:24Z",
+  "schema_version": "2",
+  "cmd_id": "8aa6108e3e98",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8aa6108e3e98",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P54A3_BEGIN\n95     return world\n96 \n97 \n98 def push(world):\n99     q = urllib.parse.quote(json.dumps(world, ensure_ascii=False), safe=\"\")\n100     return post(LX + \"/world?set=\" + q)\n101 \n102 \n103 def round_once():\n== END_MI\n== EP_STATUS\n/desk 200 <!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"> <meta name=\"viewport\" \n/face 200 ok state=idle text=\n/world 200 {\"rev\": 1798263482, \"gen\": 2704, \"note\": \"  n=833\", \"sceneBias\": {\"room\": -0.06}, \"gr\n/dev 200 {\"ok\":true,\"seq\":100,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798263668011}\n/health 200 {\"ok\":true,\"vol\":11,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule\n/launch 200 bad_pkg\n== DESKTOP_IDS\n27 </style></head><body>\n28 <div id=\"bg\"></div><div id=\"hud\">--:--</div><div id=\"day\"></div><div id=\"bubble\"></div>\n29 <div id=\"gear\"></div>\n30 <div id=\"panel\" class=\"on\">\n32   <div class=\"row\"><label></label><input id=\"zs\" type=\"range\" min=\"30\" max=\"120\" value=\"55\"><sp\n33   <div class=\"row\"><label></label><input id=\"xs\" type=\"range\" min=\"-40\" max=\"40\" value=\"0\"><spa\n34   <div class=\"row\"><label></label><input id=\"ys\" type=\"range\" min=\"-40\" max=\"40\" value=\"0\"><spa\n36     <select id=\"ms\" style=\"flex:1;background:#1d1a2c;color:#fff;border-radius:8px;padding:4px\">\n41   <div class=\"row\"><label></label><button class=\"btn\" id=\"bh\">/</button><button class=\"btn\" id=\n42   <div class=\"row\"><label></label><input id=\"say\" type=\"text\" placeholder=\"\"><button class=\"btn\n43   <div id=\"st\">--</div>\n51 function pad(n){return n<10?'0'+n:''+n}\n52 function tick(){var d=new Date();hud.textContent=pad(d.getHours())+':'+pad(d.getMinutes())+'  '\n53 tick();setInterval(tick,10000);\n56 function rgb(a,b,c){return 'rgb('+a+','+b+','+c+')'}\n57 function tint(v){v=Math.max(-1,Math.min(1,v||0));\n61 function getj(u,cb){try{var x=new XMLHttpRequest();x.open('GET',u,true);\n64 function poll(){getj('world.json?t='+Date.now(),function(w){if(!w)return;\n69 poll();setInterval(poll,4000);\n71 function cmd(path){var s=document.createElement('script');s.src='http://127.0.0.1:18999'+path+(\n73 function sync(){cmd('/state.js');setTimeout(loadState,900);}\n74 function loadState(){if(!window.CTL)return;var c=window.CTL;\n80 function push(){var z=(zs.value/100).toFixed(2),x=(xs.value/100).toFixed(2),y=(ys.value/100).to\n91 setInterval(function(){if(panel.className==='on')sync();},3000);\n== END_LX\nYB_P54A3_END\nYB_P54A3_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:41:18Z",
+    "elapsed_ms": 15725,
+    "cmd_sha256": "b2108f105f2dee03",
+    "cmd_len": 2398,
+    "cmd_head": "echo YB_P54A3_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb2"
+  }
+}
