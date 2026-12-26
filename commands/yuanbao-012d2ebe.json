@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ANNOT; timeout 16 grep -rln '@Extension(' $D --include=*.java 2>/dev/null | head -20 | head -c 900; echo Z_REGMETHOD; timeout 16 grep -rnE 'static .*(getAll|registered|metas|extensions)\\(|getAllRegisteredIds|REGISTRY|sMetas|sRegistry' $D/extension --include=*.java 2>/dev/null | head -20 | head -c 1500; echo Z_INIT; timeout 12 sed -n '105,165p' $D/extension/ExtensionModule.java | head -c 2200; echo END",
+  "cmd": "echo SES_P1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ANNOT; timeout 16 grep -rln '@Extension(' $D --include=*.java 2>/dev/null | head -20 | head -c 900; echo Z_REGMETHOD; timeout 16 grep -rnE 'static .*(getAll|registered|metas|extensions)\\(|getAllRegisteredIds|REGISTRY|sMetas|sRegistry' $D/extension --include=*.java 2>/dev/null | head -20 | head -c 1500; echo Z_INIT; timeout 12 sed -n '105,165p' $D/extension/ExtensionModule.java | head -c 2200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:49:09Z",
+  "request_id": "012d2ebe-27bf-45c2-b3aa-db87a0523322"
+}
