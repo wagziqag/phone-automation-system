@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K21; echo Z_CAPTURE; timeout 20 su -c 'logcat -d </dev/null > /sdcard/boot_capture.txt' 2>&1 | head -c 80; timeout 10 su -c 'chmod 666 /sdcard/boot_capture.txt' </dev/null 2>&1 | head -c 60; echo Z_SIZE; timeout 10 wc -l /sdcard/boot_capture.txt 2>&1 | head -c 80; echo Z_RPCOBS; timeout 12 grep -i 'RpcObserve' /sdcard/boot_capture.txt | tail -16 | head -c 1400; echo Z_EXTMOD; timeout 12 grep 'ExtensionModule' /sdcard/boot_capture.txt | tail -20 | head -c 1400; echo Z_THROTTLE; timeout 12 grep -i 'Throttle' /sdcard/boot_capture.txt | tail -4 | head -c 400; echo END",
+  "cmd": "echo SES_K21; echo Z_CAPTURE; timeout 20 su -c 'logcat -d </dev/null > /sdcard/boot_capture.txt' 2>&1 | head -c 80; timeout 10 su -c 'chmod 666 /sdcard/boot_capture.txt' </dev/null 2>&1 | head -c 60; echo Z_SIZE; timeout 10 wc -l /sdcard/boot_capture.txt 2>&1 | head -c 80; echo Z_RPCOBS; timeout 12 grep -i 'RpcObserve' /sdcard/boot_capture.txt | tail -16 | head -c 1400; echo Z_EXTMOD; timeout 12 grep 'ExtensionModule' /sdcard/boot_capture.txt | tail -20 | head -c 1400; echo Z_THROTTLE; timeout 12 grep -i 'Throttle' /sdcard/boot_capture.txt | tail -4 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:49:59Z",
+  "request_id": "1c3b05b6-4c79-4e46-962e-dce2a47a1e44"
+}
