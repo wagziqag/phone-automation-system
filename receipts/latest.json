@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "dd6c6cba730f",
+  "id": "d688ef5a2729",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P45E_BEGIN\n[SHADOW_RUN_V2]\nLOAD_MS 3172 SR 24000\nSHORT GEN_MS 2705 SR 24000 N 17246 SEC 0.72\nSHORT WAV 1 24000 17246 BYTES 34536 NEEDS_RESAMPLE True\nLONG GEN_MS 13842 SR 24000 N 90014 SEC 3.75\nLONG WAV 1 24000 90014 BYTES 180072 NEEDS_RESAMPLE True\n[END]\nYB_P45E_END\nYB_P45E_SEND_END\n",
-  "output_b64": "WUJfUDQ1RV9CRUdJTgpbU0hBRE9XX1JVTl9WMl0KTE9BRF9NUyAzMTcyIFNSIDI0MDAwClNIT1JUIEdFTl9NUyAyNzA1IFNSIDI0MDAwIE4gMTcyNDYgU0VDIDAuNzIKU0hPUlQgV0FWIDEgMjQwMDAgMTcyNDYgQllURVMgMzQ1MzYgTkVFRFNfUkVTQU1QTEUgVHJ1ZQpMT05HIEdFTl9NUyAxMzg0MiBTUiAyNDAwMCBOIDkwMDE0IFNFQyAzLjc1CkxPTkcgV0FWIDEgMjQwMDAgOTAwMTQgQllURVMgMTgwMDcyIE5FRURTX1JFU0FNUExFIFRydWUKW0VORF0KWUJfUDQ1RV9FTkQKWUJfUDQ1RV9TRU5EX0VORAo=",
+  "output": "SES_I4\nZ_DRYRUN\n{\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"alipay.antmember.biz.rpc.member.h5.queryPointCert\", \"raw\": \"{\\\"error\\\":6004,\\\"errorMessage\\\":\\\"系统出错，正在排查\\\",\\\"errorNo\\\":3,\\\"errorTip\\\":\\\"6004\\\"}\", \"response\": {\"ok\": true, \"raw\": \"{\\\"error\\\":6004,\\\"errorMessage\\\":\\\"系统出错，正在\nZ_C3\n{\"ok\": false, \"error\": \"risk_policy_c3_deny\", \"method\": \"com.alipay.antfarm.exchangeBenefit\"}\nZ_8080H\n{\"ariverRpcTraceId\":\"21a262b317982500442087558ecb99\",\"certList\":[],\"hasNextPage\":false,\"resultCode\":\"SUCCESS\",\"resultDesc\":\"成功\",\"retriable\":false,\"success\":true}\nZ_HIST\nLAST12_OK 1\nTAIL [[\"com.alipay.antfarm.queryChickenDiaryList\", false, \"offline\"], [\"queryPointCert\", true, \"\"], [\"com.alipay.antfarm.exchangeBenefit\", false, \"risk_policy_c3_deny\"]]\nZ_CS\nHIT 300 PASS 18 LAST ['SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nZ_RS\nITER 2001 ACC 0 UID 10246 VERD deferred\nEND\n",
+  "output_b64": "U0VTX0k0ClpfRFJZUlVOCnsib2siOiB0cnVlLCAibW9kZSI6ICJicmlkZ2VfODA4MCIsICJtZXRob2QiOiAiYWxpcGF5LmFudG1lbWJlci5iaXoucnBjLm1lbWJlci5oNS5xdWVyeVBvaW50Q2VydCIsICJyYXciOiAie1wiZXJyb3JcIjo2MDA0LFwiZXJyb3JNZXNzYWdlXCI6XCLns7vnu5/lh7rplJnvvIzmraPlnKjmjpLmn6VcIixcImVycm9yTm9cIjozLFwiZXJyb3JUaXBcIjpcIjYwMDRcIn0iLCAicmVzcG9uc2UiOiB7Im9rIjogdHJ1ZSwgInJhdyI6ICJ7XCJlcnJvclwiOjYwMDQsXCJlcnJvck1lc3NhZ2VcIjpcIuezu+e7n+WHuumUme+8jOato+WcqApaX0MzCnsib2siOiBmYWxzZSwgImVycm9yIjogInJpc2tfcG9saWN5X2MzX2RlbnkiLCAibWV0aG9kIjogImNvbS5hbGlwYXkuYW50ZmFybS5leGNoYW5nZUJlbmVmaXQifQpaXzgwODBICnsiYXJpdmVyUnBjVHJhY2VJZCI6IjIxYTI2MmIzMTc5ODI1MDA0NDIwODc1NThlY2I5OSIsImNlcnRMaXN0IjpbXSwiaGFzTmV4dFBhZ2UiOmZhbHNlLCJyZXN1bHRDb2RlIjoiU1VDQ0VTUyIsInJlc3VsdERlc2MiOiLmiJDlip8iLCJyZXRyaWFibGUiOmZhbHNlLCJzdWNjZXNzIjp0cnVlfQpaX0hJU1QKTEFTVDEyX09LIDEKVEFJTCBbWyJjb20uYWxpcGF5LmFudGZhcm0ucXVlcnlDaGlja2VuRGlhcnlMaXN0IiwgZmFsc2UsICJvZmZsaW5lIl0sIFsicXVlcnlQb2ludENlcnQiLCB0cnVlLCAiIl0sIFsiY29tLmFsaXBheS5hbnRmYXJtLmV4Y2hhbmdlQmVuZWZpdCIsIGZhbHNlLCAicmlza19wb2xpY3lfYzNfZGVueSJdXQpaX0NTCkhJVCAzMDAgUEFTUyAxOCBMQVNUIFsnU0tJUF9IT1NUX09GRkxJTkUnLCAnU0tJUF9IT1NUX09GRkxJTkUnLCAnU0tJUF9IT1NUX09GRkxJTkUnXQpaX1JTCklURVIgMjAwMSBBQ0MgMCBVSUQgMTAyNDYgVkVSRCBkZWZlcnJlZApFTkQK",
   "stderr": "",
-  "received_at": "2026-12-26T01:53:29Z",
+  "received_at": "2026-12-26T01:54:06Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
