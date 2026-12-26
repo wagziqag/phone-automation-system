@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I13R; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; timeout 18 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/rpc_health.json\")); print(\"RPC_AGE\",int(time.time()-os.path.getmtime(S+\"/rpc_health.json\")),\"OK\",d.get(\"ok\"),\"WIN\",d.get(\"window\")); print(\"TOP\",json.dumps(d.get(\"top_err\") or d.get(\"top_fail\"),ensure_ascii=True)[:180]); print(\"FILES\",[(f,int(time.time()-os.path.getmtime(S+\"/\"+f))) for f in (\"research_state.json\",\"auto_research_evidence.jsonl\",\"exploration_tree.json\",\"canary_schedule.json\")])' 2>&1 | head -c 500; echo Z_OBS; timeout 10 ls -lt $S 2>/dev/null | head -8 | head -c 500; echo END",
+  "cmd": "echo SES_I13R; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; timeout 18 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/rpc_health.json\")); print(\"RPC_AGE\",int(time.time()-os.path.getmtime(S+\"/rpc_health.json\")),\"OK\",d.get(\"ok\"),\"WIN\",d.get(\"window\")); print(\"TOP\",json.dumps(d.get(\"top_err\") or d.get(\"top_fail\"),ensure_ascii=True)[:180]); print(\"FILES\",[(f,int(time.time()-os.path.getmtime(S+\"/\"+f))) for f in (\"research_state.json\",\"auto_research_evidence.jsonl\",\"exploration_tree.json\",\"canary_schedule.json\")])' 2>&1 | head -c 500; echo Z_OBS; timeout 10 ls -lt $S 2>/dev/null | head -8 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:08:45Z",
+  "request_id": "cf5c347f-3344-433d-bcd8-474fa3d2b04c"
+}
