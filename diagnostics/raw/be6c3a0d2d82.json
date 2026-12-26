@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:51:33Z",
+  "schema_version": "2",
+  "cmd_id": "be6c3a0d2d82",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be6c3a0d2d82",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P54A7_BEGIN\nANSWER_LINE 169 TOTAL 257\n169 def answer(txt):\n170     t = txt or \"\"\n171     tl = t.lower()\n172     to_phone = any(k in t for k in (\"\", \"MI9\", \"mi9\"))\n173 \n174     if any(k in t for k in (\"\", \"\", \"\", \"\")):\n175         c, st = _cap()\n176         if c is None:\n177             return \"\"\n178         return \"%d%%%s\" % (c, \"\" if st.lower().startswith(\"charg\") else \"\")\n179     if any(k in t for k in (\"\", \"\", \"\")):\n180         m = _mem()\n181         if m < 0:\n182             return \"\"\n183         return \"%d%s\" % (m, \"\" if m > 120 else (\"\" if m > 60 else \"\"))\n184     if any(k in t for k in (\"\", \"\", \"\", \"\")):\n185         u = _uptime()\n186         return (\"\" + u) if u else \"\"\n187     if any(k in t for k in (\"\", \"\")):\n188         v = _vol()\n189         return (\"%d\" % v) if v is not None else \"\"\n190     if any(k in t for k in (\"\", \"\", \"\", \"\")):\n191         return \"\" if _net_ok() else \"\"\n192 \n193     if any(k in t for k in (\"\", \"\", \"\")):\n194         return (\"\" if _selfview()\n195                 else \"\")\n196     if any(k in t for k in (\"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\")):\n197         if to_phone:\n198             return \"\"\n199         return _local_desc()\n200 \n201     if any(k in t for k in (\"\", \"\", \"\", \"\")):\n202         if to_phone:\n203             r = _m9(\"/what\")\n204             if isinstance(r, dict) and r.get(\"pkg\"):\n205                 pg = (r.get(\"act\") or \"\").split(\"/\")[-1].split(\".\")[-1]\n206                 msg = \"%s\" % (r.get(\"name\") or r.get(\"pkg\"))\n207                 if pg and pg != \"Launcher\":\n208                     msg += \"%s\" % pg\n209                 return msg\n210             return \"\"\n211         return _local_desc()\n212 \n213     if any(k in tl for k in PAGES) and any(w in t for w in (\"\", \"\", \"\")):\n214         for nm, (act, label) in PAGES.items():\n215             if nm in tl:\n216                 if to_phone:\n217                     spec = \"open:com.android.settings,wait:1200,act:\" + act if \"\" in t else \"act:\" + act\n218                     return (\"\" + label) if _m9(\"/chain?do=\" + spec) else \"\"\n219                 return (\"\" + label) if _local_am([\"-a\", act]) else \"\" + label\n220 \n221     if any(t.startswith(k) for k in (\"\", \"\", \"\", \"\")):\n222         for nm, pkg in APPS.items():\n223             if nm in t:\n224                 if to_phone:\n225                     return (\"\" + nm) if _m9(\"/open?pkg=\" + pkg) else \"\"\n226                 if nm == \"\":\n227                     return \"\" if _local_am([\"-a\", \"android.settings.SETTINGS\"]) else \"\"\n== END_LX\nYB_P54A7_END\nYB_P54A7_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:51:30Z",
+    "elapsed_ms": 726,
+    "cmd_sha256": "190721fc23782f57",
+    "cmd_len": 1250,
+    "cmd_head": "echo YB_P54A7_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb2"
+  }
+}
