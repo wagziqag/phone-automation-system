@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:07:09Z",
+  "schema_version": "2",
+  "cmd_id": "ce1538307aa6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ce1538307aa6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P9\nZ_KT\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/RequestManager.kt\n37:    private fun reportHookSuccess(method: String?) {\n49:    private fun reportHookFailure(method: String?) {\n61:    private inline fun executeRpc(methodLog: String?, block: (RpcBridge) -> String?): String {\n105:    private fun handleFailure(method: String, reason: String) {\n131:    private fun handleOfflineRecovery() {\n146:    private fun getRpcBridge(): RpcBridge? {\n172:    fun requestStringForDebug(method: String?, data: String?): String {\n183:            val r = bridge.requestString(method, data, 1, 0)\n203:    fun diag(): String {\n214:    fun requestString(rpcEntity: RpcEntity): String {\n216:            bridge.requestString(rpcEntity, 3, 1200)\n221:    fun requestString(rpcEntity: RpcEntity, tryCount: Int, retryInterval: Int): String {\n223:            bridge.requestString(rpcEntity, tryCount, retryInterval)\n228:    fun requestString(method: String?, data: String?): String {\n230:            bridge.requestString(method, data)\n235:    fun requestString(method: String?, data: String?, relation: String?): String {\n237:            bridge.requestString(method, data, relation)\n242:    fZ_ADAPTER\n1:package fansirsqi.xposed.sesame.hook.rpc;\n12:import fansirsqi.xposed.sesame.hook.base.SafeMethodHook;\n61:     * hook 入口。\n64:     * @param loader 支付宝 ClassLoader\n66:    public static void hook(ClassLoader loader) {\n74:                \"fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge\",\n75:                \"fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge\",\n76:                \"fansirsqi.xposed.sesame.hook.rpc.bridge.RpcBridge\"\n80:        for (String clazzName : candidates) {\n81:            // MARVIS: bridge classes are in module dex; host ClassLoader cannot load them\n82:            if (hookRequestObject(RpcObserveAdapter.class.getClassLoader(), clazzName)) {\n84:                ExploreLog.i(\"[RpcObserve] 挂载成功: \" + clazzName);\n86:                ExploreLog.i(\"[RpcObserve] 挂载跳过: \" + clazzName + \" (类不存在或方法不匹配)\");\n93:            ExploreLog.e(\"[RpcObserve] \" + lastError, new Exception(\"hook failed\"));\n103:     * 尝试 hook 指定 RPC 桥类的 requestObject 方法。\n106:    private static boolean hookRequestObject(ClassLoader loader, String clazzName) {\n108:            Class<?> clazz = loader.loadClass(clazzName);\n109:            XposedHelpers.findAndHookMethod(clazzName, loader, \"requestObject\",\n119:                                ExploreRegistry.observe(method, e.getResponseString());\n121:                                RpcRailWire.observe(method, e.getResponseString());\n172:    private static volatile ClassLoader cachedLoadZ_OBSERVE\n    public static void observe(String method, String response) {\n        if (!active()) return;\n        if (method == null) return;\n        String id = \"rpc_observe:\" + method;\n        ExploreNode n = nodes.get(id);\n        if (n == null) {\n            n = ExploreNode.observe(method, method);\n            nodes.put(id, n);\n        }\n        n.seen.incrementAndGet();\n        if (n.seen.get() >= ExploreConfig.OBS_THRESHOLD && \"PROBING\".equals(n.status)) {\n            n.status = \"CANDIDATE\";\n            n.sensitive = isSensitive(method, response);\n        }\n        n.touch();\n        dirty = true;\n    }\n\n    /**\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:07:06Z",
+    "elapsed_ms": 144,
+    "cmd_sha256": "3fe19ec6d7499e49",
+    "cmd_len": 606,
+    "cmd_head": "echo SES_P9; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
