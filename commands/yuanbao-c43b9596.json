@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L3; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_POLICY; timeout 14 grep -nE 'rank\\(|HistEntry|cooldown|score|rate|sensitive|explore|random' $D/ResearchPolicy.java | head -30 | head -c 1400; echo Z_EXTIDS; timeout 14 sed -n '118,170p' $D/HypothesisGenerator.java | head -c 1600; echo Z_TREEKINDS; timeout 20 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or t; c=collections.Counter((str(x.get(\"kind\")),str(x.get(\"sensitive\")),str(x.get(\"status\"))) for x in n if isinstance(x,dict)); print(\"KINDS\",dict(c)); ro=[x for x in n if str(x.get(\"kind\"))==\"rpc_observe\"]; print(\"RO_SENS\",collections.Counter(str(x.get(\"sensitive\")) for x in ro)); print(\"RO_SEEN_GT0\",sum(1 for x in ro if int(x.get(\"seen\") or 0)>0))' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_L3; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_POLICY; timeout 14 grep -nE 'rank\\(|HistEntry|cooldown|score|rate|sensitive|explore|random' $D/ResearchPolicy.java | head -30 | head -c 1400; echo Z_EXTIDS; timeout 14 sed -n '118,170p' $D/HypothesisGenerator.java | head -c 1600; echo Z_TREEKINDS; timeout 20 python3 -c 'import json,collections; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or t; c=collections.Counter((str(x.get(\"kind\")),str(x.get(\"sensitive\")),str(x.get(\"status\"))) for x in n if isinstance(x,dict)); print(\"KINDS\",dict(c)); ro=[x for x in n if str(x.get(\"kind\"))==\"rpc_observe\"]; print(\"RO_SENS\",collections.Counter(str(x.get(\"sensitive\")) for x in ro)); print(\"RO_SEEN_GT0\",sum(1 for x in ro if int(x.get(\"seen\") or 0)>0))' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T05:30:07Z",
+  "request_id": "c43b9596-7b37-4f68-8c9e-383047978d33"
+}
