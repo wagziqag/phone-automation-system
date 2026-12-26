@@ -1,5 +1,5 @@
 {
- "step_index": 56,
+ "step_index": 60,
  "steps": [
   {
    "id": "S1",
@@ -513,6 +513,42 @@
    "artifacts": [
     "722883af7759"
    ]
+  },
+  {
+   "id": "V44A",
+   "status": "done",
+   "input": "纯ASCII只读探针验通道恢复与P43A撞栈",
+   "output": "通道已恢复：SHA_MATCHED True/receipt c57152673970/output非空；18918=VITS 与 Kokoro 同栈 COLLISION_RISK=true；kokoro模型不在位 size_gate=BLOCK free31.6%；18915 单一契约(无engine/sid)；MI9无sayd.py",
+   "artifacts": [
+    "c57152673970"
+   ]
+  },
+  {
+   "id": "V44B",
+   "status": "done",
+   "input": "v29.12借鉴契约落地首验暴露Y146",
+   "output": "v29.12 部署 TX_SUITE 29/29 全绿；VF15 假 FAIL 暴露 Y146（瞬时 last_rms 被当固定断言）",
+   "artifacts": [
+    "c2f1aa60553d"
+   ]
+  },
+  {
+   "id": "V44C",
+   "status": "done",
+   "input": "Y146修复与v29.13完整终验",
+   "output": "v29.13 cfg_hash 必回读；TX 29/29、VF 15/15（rms=13694.7>600 证 Y146）、MANIFEST 136/136、facts/redline ok",
+   "artifacts": [
+    "b2b0c5281ffa"
+   ]
+  },
+  {
+   "id": "V44D",
+   "status": "done",
+   "input": " Convergence 对账与skill沉淀",
+   "output": "360/360 本地；方向登记 applied=false、两链正交、判据顺序、三件套门禁、借形映射全部 observe-only；state 61 步全 done",
+   "artifacts": [
+    "b2b0c5281ffa"
+   ]
   }
  ],
  "mqtt": {
@@ -543,5 +579,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-25T07:35:39Z"
+ "updated_at": "2026-12-26T01:49:35Z"
 }
