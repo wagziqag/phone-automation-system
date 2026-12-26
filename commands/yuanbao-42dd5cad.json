@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L14; D=/data/data/com.termux/files/home/Sesame-AG; cd $D; rm -f backup/gradle_l10.log; (setsid ./gradlew --no-daemon :app:assembleDebug > backup/gradle_l10.log 2>&1 </dev/null &); sleep 4; timeout 10 ls -l backup/gradle_l10.log | head -c 120; echo; timeout 10 head -4 backup/gradle_l10.log | head -c 260; echo; echo END",
+  "cmd": "echo SES_L14; D=/data/data/com.termux/files/home/Sesame-AG; cd $D; rm -f backup/gradle_l10.log; (setsid ./gradlew --no-daemon :app:assembleDebug > backup/gradle_l10.log 2>&1 </dev/null &); sleep 4; timeout 10 ls -l backup/gradle_l10.log | head -c 120; echo; timeout 10 head -4 backup/gradle_l10.log | head -c 260; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:47:10Z",
+  "request_id": "42dd5cad-597a-4e69-a5c0-6bb0cc1fdcf0"
+}
