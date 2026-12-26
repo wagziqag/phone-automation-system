@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_REG_OBSERVE; timeout 14 grep -nA28 'public static.*observe(' $D/data/state/ExploreRegistry.java | head -40 | head -c 1600; echo Z_GUARD; timeout 12 sed -n '30,60p' $D/autoresearch/LearningPauseGuard.java | head -c 900; echo Z_SNAPSHOT; timeout 12 sed -n '118,138p' $D/autoresearch/LearningCoordinator.java | head -c 700; echo Z_LOGHOOK; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; timeout 14 grep -rniE 'RpcObserve\\]|hook failed|hook ok|requestObject' $S/log $S/config 2>/dev/null | tail -10 | head -c 700; echo END",
+  "cmd": "echo SES_J4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_REG_OBSERVE; timeout 14 grep -nA28 'public static.*observe(' $D/data/state/ExploreRegistry.java | head -40 | head -c 1600; echo Z_GUARD; timeout 12 sed -n '30,60p' $D/autoresearch/LearningPauseGuard.java | head -c 900; echo Z_SNAPSHOT; timeout 12 sed -n '118,138p' $D/autoresearch/LearningCoordinator.java | head -c 700; echo Z_LOGHOOK; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK; timeout 14 grep -rniE 'RpcObserve\\]|hook failed|hook ok|requestObject' $S/log $S/config 2>/dev/null | tail -10 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:31:56Z",
+  "request_id": "d9c234cc-e365-4b31-949d-db2b9a04d04b"
+}
