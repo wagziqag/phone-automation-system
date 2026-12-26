@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:36:04Z",
+  "schema_version": "2",
+  "cmd_id": "57938833edb4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "57938833edb4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P46B_BEGIN\n[RUNTIME_ENV]\nKOKORO_MAX=10\nKOKORO_THREADS=4\nKOKORO_SID=10\n[SIDS]\n8:  KOKORO_SID      默认 10 (zf_008)\n28:KOKORO_SID = int(os.environ.get(\"KOKORO_SID\", \"10\"))\n68:        print(f\"KOKORO_READY sid={KOKORO_SID} threads={KOKORO_THREADS} spk={TTS['obj'].num_speakers}\", flush=True)\n94:        a = ttl.generate(clean_for_kokoro(text), sid=KOKORO_SID, speed=1.0)\n206:                KOKORO_SID, KOKORO_THREADS, KOKORO_MAX, TTS[\"err\"])).encode()\n[BAK]\n-rw-------. 1 u0_a264 u0_a264 4073 Dec 26 10:05 /data/data/com.termux/files/home/ttsd2.py.bak_v43\n-rw-------. 1 u0_a264 u0_a264 8301 Dec 26 10:03 /data/data/com.termux/files/home/ttsd_kokoro.py\n[TIMING]\nT3 LEN 3 RUN1 (2400, 200, 32448, 16000, 1, 16185, None, None) RUN2 (9, 200, 32448, 16000, 1, 16185, None, None)\nT8 LEN 8 RUN1 (4275, 200, 74910, 16000, 1, 37416, None, None) RUN2 (5, 200, 74910, 16000, 1, 37416, None, None)\nT13 LEN 12 RUN1 (1613, 200, 107734, 16000, 1, 53845, None, None) RUN2 (3, 200, 107734, 16000, 1, 53845, None, None)\nT18 LEN 23 RUN1 (3772, 200, 214502, 16000, 1, 107229, None, None) RUN2 (10, 200, 214502, 16000, 1, 107229, None, None)\nHEALTH 200 b'{\"kokoro\":true,\"sid\":10,\"threads\":4,\"max\":10,\"err\":None}'\n[SAYD_LX04]\n124:            _s = _sk.create_connection(('192.168.43.166', 18918), timeout=4)\n148:                _c = http.client.HTTPConnection('192.168.43.166', _port, timeout=15)\n189:        body = urllib.request.urlopen(url, timeout=90).read(64).decode('utf-8', 'ignore')\n255:            p.wait(timeout=5)\n[END]\nYB_P46B_END\nYB_P46B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:35:57Z",
+    "elapsed_ms": 12578,
+    "cmd_sha256": "9884f9462b0e6371",
+    "cmd_len": 3029,
+    "cmd_head": "echo YB_P46B_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
