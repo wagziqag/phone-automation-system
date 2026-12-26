@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P6; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\")); e=d.get(\"extensions\",{}); print(\"N\",len(e),\"ENABLED\",d.get(\"enabledCount\")); [print(k,\"|\",x.get(\"enabled\"),\"|\",x.get(\"reloadable\"),\"|\",x.get(\"requiresRestart\"),\"|\",x.get(\"category\")) for k,x in e.items()]' 2>&1 | head -c 1900; echo Z_SAVE; timeout 12 sed -n '617,648p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 1100; echo END",
+  "cmd": "echo SES_P6; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\")); e=d.get(\"extensions\",{}); print(\"N\",len(e),\"ENABLED\",d.get(\"enabledCount\")); [print(k,\"|\",x.get(\"enabled\"),\"|\",x.get(\"reloadable\"),\"|\",x.get(\"requiresRestart\"),\"|\",x.get(\"category\")) for k,x in e.items()]' 2>&1 | head -c 1900; echo Z_SAVE; timeout 12 sed -n '617,648p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 1100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T08:03:45Z",
+  "request_id": "7c79136c-fd41-4ffd-944b-1549c74b0bee"
+}
