@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:11:28Z",
+  "schema_version": "2",
+  "cmd_id": "93409717f00c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "93409717f00c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P10R1\n    fun requestStringForDebug(method: String?, data: String?): String {\n        val offlineNow = ApplicationHook.isOffline()\n        val bridge = try {\n            getRpcBridge()\n        } catch (t: Throwable) {\n            Log.record(TAG, \"调试请求获取 Bridge 异常: \" + (t.message ?: t.javaClass.simpleName))\n            null\n        } ?: return \"[[调试] RpcBridge 不可用（支付宝未 hook 或网络异常）]\"\n        return try {\n            // 调试单发：显式穿透冷却拦截，但只发 1 次、不重试，避免放大风控\n            CooldownManager.setBypass(true)\n            val r = bridge.requestString(method, data, 1, 0)\n            if (r.isNullOrBlank()) {\n                val hint = when {\n                    CooldownManager.isGlobalBlocked() -> \"，账号处于风控冷却中（本次为单发试探，未重试）\"\n                    offlineNow -> \"，模块当前处于离线熔断状态（已绕过熔断直连宿主）\"\n                    else -> \"\"\n END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:11:21Z",
+    "elapsed_ms": 43,
+    "cmd_sha256": "e4ac90a2789f2171",
+    "cmd_len": 183,
+    "cmd_head": "echo SES_P10R1; F=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
