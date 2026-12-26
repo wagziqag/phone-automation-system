@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:02:46Z",
+  "schema_version": "2",
+  "cmd_id": "330ccb222a24",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "330ccb222a24",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P4\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; f=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\"; d=json.load(open(f)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"T\",type(d).__name__,\"N\",len(d),\"E\",len(e)); print(\"IDS\",[str(x.get(\"id\"))[:30] for x in (e or [])[:12]])\n                                                                                                                                                                                                                       END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:02:40Z",
+    "elapsed_ms": 143,
+    "cmd_sha256": "ab0262a3caca2064",
+    "cmd_len": 372,
+    "cmd_head": "echo SES_P4; timeout 16 python3 -c 'import json; f=\"/storage"
+  }
+}
