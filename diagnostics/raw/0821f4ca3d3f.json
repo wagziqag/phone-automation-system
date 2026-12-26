@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:53:20Z",
+  "schema_version": "2",
+  "cmd_id": "0821f4ca3d3f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0821f4ca3d3f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P54B_BEGIN\n[TS]\n2026-12-26T05:53:10Z\n== BACKUP\nparse_intent.js 8392\nwww_parse_intent.js 8392\n== PATCH\nparse_intent.js PATCHED 1 size 8727 sha f674fda53934 GO_HOME 2 GO_WORK 2\nwww_parse_intent.js PATCHED 1 size 8727 sha f674fda53934 GO_HOME 2 GO_WORK 2\n== SYNC_CHECK True CONF_FILES 13\n== END_B\nYB_P54B_END\nYB_P54B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:53:12Z",
+    "elapsed_ms": 2339,
+    "cmd_sha256": "173b58e90a474fba",
+    "cmd_len": 3429,
+    "cmd_head": "echo YB_P54B_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
