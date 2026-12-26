@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L9; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java; timeout 12 sed -n '1,32p' $F | head -c 1200; echo Z_ENDFILE; timeout 12 tail -20 $F | head -c 700; echo Z_CONCURRENT; timeout 14 ls -lt /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/*.bak_* 2>/dev/null | head -6 | head -c 400; echo END",
+  "cmd": "echo SES_L9; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java; timeout 12 sed -n '1,32p' $F | head -c 1200; echo Z_ENDFILE; timeout 12 tail -20 $F | head -c 700; echo Z_CONCURRENT; timeout 14 ls -lt /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/*.bak_* 2>/dev/null | head -6 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:29:08Z",
+  "request_id": "0c5b18c4-8f5e-4b10-9081-74f4ac898c9c"
+}
