@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J9; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CFG_FILE; timeout 14 find $D -name 'ExploreConfig*' 2>/dev/null | head -4; echo Z_ENABLED; timeout 12 grep -rn 'boolean isEnabled()' $D --include=*.java 2>/dev/null | head -5 | head -c 400; echo Z_INIT; timeout 12 sed -n '318,330p' $D/extension/ExtensionModule.java | head -c 500; echo Z_LOGCAT; timeout 18 su -c 'logcat -d -t 1500 </dev/null | grep -iE \"RpcObserve|ExploreRegistry|ExtensionModule|hook RPC\" | tail -10' 2>&1 | head -c 800; echo Z_SHARE_CFG; timeout 12 ls -lt /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/ 2>/dev/null | head -8 | head -c 500; echo END",
+  "cmd": "echo SES_J9; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CFG_FILE; timeout 14 find $D -name 'ExploreConfig*' 2>/dev/null | head -4; echo Z_ENABLED; timeout 12 grep -rn 'boolean isEnabled()' $D --include=*.java 2>/dev/null | head -5 | head -c 400; echo Z_INIT; timeout 12 sed -n '318,330p' $D/extension/ExtensionModule.java | head -c 500; echo Z_LOGCAT; timeout 18 su -c 'logcat -d -t 1500 </dev/null | grep -iE \"RpcObserve|ExploreRegistry|ExtensionModule|hook RPC\" | tail -10' 2>&1 | head -c 800; echo Z_SHARE_CFG; timeout 12 ls -lt /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/ 2>/dev/null | head -8 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:49:27Z",
+  "request_id": "26f5d461-d298-4b82-86e0-8fefc46817f0"
+}
