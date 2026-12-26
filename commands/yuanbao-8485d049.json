@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LOADCALL; timeout 16 grep -rn 'ExploreConfig.loadFromDisk\\|loadFromDisk()' $D --include=*.java 2>/dev/null | head -10 | head -c 700; echo Z_MOUNTSEQ; timeout 12 grep -nE 'mount\\(|RpcObserveAdapter.init|case \"rpc_observe\"|bootstrap\\(' $D/extension/ExtensionModule.java | head -14 | head -c 700; echo Z_LOGALL; timeout 16 su -c 'logcat -d </dev/null | grep -iE \"RpcObserve|Explore : AutoResearch|loadFromDisk\" | tail -12' 2>&1 | head -c 900; echo Z_DBGLOG; timeout 14 grep -rniE 'RpcObserve|explore_rpc_observe|挂载成功' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/log 2>/dev/null | tail -8 | head -c 600; echo Z_MOD; timeout 12 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/ModuleStatus.json 2>/dev/null | head -c 300; echo END",
+  "cmd": "echo SES_K4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LOADCALL; timeout 16 grep -rn 'ExploreConfig.loadFromDisk\\|loadFromDisk()' $D --include=*.java 2>/dev/null | head -10 | head -c 700; echo Z_MOUNTSEQ; timeout 12 grep -nE 'mount\\(|RpcObserveAdapter.init|case \"rpc_observe\"|bootstrap\\(' $D/extension/ExtensionModule.java | head -14 | head -c 700; echo Z_LOGALL; timeout 16 su -c 'logcat -d </dev/null | grep -iE \"RpcObserve|Explore : AutoResearch|loadFromDisk\" | tail -12' 2>&1 | head -c 900; echo Z_DBGLOG; timeout 14 grep -rniE 'RpcObserve|explore_rpc_observe|挂载成功' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/log 2>/dev/null | tail -8 | head -c 600; echo Z_MOD; timeout 12 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/ModuleStatus.json 2>/dev/null | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:18:06Z",
+  "request_id": "8485d049-c3fc-4d21-8008-d4244e618fa1"
+}
