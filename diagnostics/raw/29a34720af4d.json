@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:13:00Z",
+  "schema_version": "2",
+  "cmd_id": "29a34720af4d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "29a34720af4d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K32\nZ_STATE\nSEEN 3114 TAGE 85\nITER 2048 ACC 0 VERD inconclusive LC feature:AntDodo:useProp\nEV 200 GAIN 0 NONINCON 1 EAGE 52\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 2\nCANARY_FORCE_END\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2048 d_iter 214\naccepted 0 nonzero_gain 0 seen_delta 124\nlastVerdict inconclusive ev_last inconclusive\nDOD_END\nZ_CHECK\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 12 OTHER_ERR 2 FEED_AGE 663\nNORMALIZATION_ERR 0 RISK_ERR 0 ENV_DEGRADED 35 RATE_POLLUTED True\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:12:55Z",
+    "elapsed_ms": 7157,
+    "cmd_sha256": "2898e06dfa317ec1",
+    "cmd_len": 1246,
+    "cmd_head": "echo SES_K32; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
