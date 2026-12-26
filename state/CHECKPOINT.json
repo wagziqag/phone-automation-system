@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261225_202x_v43",
-  "updated_at": "2026-12-25 20:2x CST (v43 direction overturn + channel-stall fold)",
+  "checkpoint_id": "ckpt_20261225_203x_v44",
+  "updated_at": "2026-12-25 20:3x CST (v44 two-share reconciliation fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "WAIT channel recovery. Re-fetch ALL P43A pending items with NEW marks (no replay). If Kokoro model present -> deploy tts_kokoro_edge.py on 18915 with backup+rollback (sayd.py untouched); else deliver model-landing three-piece (download channel + size_gate + sha + license) for approval. Then sid audition, 3-tier acceptance, 30min 18918 contention long-run. Coordinate concurrent writers before any P3 sayd.py change.",
+    "next_action": "WAIT channel recovery + approval. Re-fetch ALL P43A pending items with NEW marks (no replay), TOP item = 18918 model stack / COLLISION_RISK. Run tts-v43-gate BEFORE any 18915 swap (BLOCK => forbid). Then deploy tts_kokoro_edge.py on 18915 with backup+rollback (sayd.py untouched) or deliver model-landing three-piece; sid audition; 800ms-priority 3-tier acceptance; 30min 18918 contention long-run. P44 candidate: map xiaozhi MCP idempotency/confirmation semantics to m9sight 5 actions + /arm tok (semantics only, no framework). Coordinate concurrent writers before any P3 sayd.py change.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -152,7 +152,9 @@
     "kokoro_capability_v42": "GREEN: sherpa_onnx 2.0.3 OfflineTtsKokoroModelConfig=True, espeak-ng + ffmpeg present; model NOT installed",
     "sayd_drift_v42": "PATCH_S7 3-tuple synth on device (concurrent writer), differs from P40C 2-tuple -> P3 deferred",
     "tts_direction_v43": "OVERTURNED: Kokoro main, edge fallback, sherpa18918 last; NOT YET LANDED (channel stalled)",
-    "kokoro_model_assets_v43": "UNVERIFIED (P43A no receipt): kokoro-multi-lang-v1_1 / voices.bin / espeak-ng-data / 82M / disk; capability interface green since v42"
+    "kokoro_model_assets_v43": "UNVERIFIED (P43A no receipt): kokoro-multi-lang-v1_1 / voices.bin / espeak-ng-data / 82M / disk; capability interface green since v42",
+    "share_docs_v44": "两份问答分享正文随 user_doc 给出; 链接解析通道不可用; 54/54 与星数/板型数均 [他源] 未本链复核",
+    "three_calibration_splits_v44": "(a) 真人未盖章/KWS空转=他源域, 本链v8翻案+v34 kwsd2复活; (b) asrok>=1=芝麻域P0, 本域P0=喊一声→说一句→它听懂并回应; (c) T2>T6>T3=他源选型链不并入13阶段"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -330,10 +332,19 @@
     "pending_probe_note_v43": "4 batches run success but receipt empty / caught=false (catcher-target concurrent occupancy). Marked 已执行/输出待核; NEVER replay.",
     "design_index_v43_files": [
       "v43_Kokoro主路_edge兜底_方案与通道状态.md"
+    ],
+    "direction_v44": "UNCHANGED from v43 (Kokoro main / edge fallback / 18918 last)",
+    "dual_chain_v44": "selection(T2>T6>T3, other domain) ORTHOGONAL to runtime(Kokoro->edge->18918); T6 forbidden in runtime try-chain",
+    "gate_first_v44": "tts-v43-gate (size_gate/sha256/license/collision) MUST run BEFORE start-gateways.sh repoint; BLOCK => 严禁换 18915 服务",
+    "acceptance_v44": "800ms breaker -> 16k wave.open contract -> /play ok -> guard recheck -> A/B blind (A/B LAST); first-byte-vs-sentence & inference-vs-resample NEEDS_PROBE",
+    "p43a_top_v44": "18918 实际模型栈 / COLLISION_RISK (VITS-shaped but unstamped; same-stack-as-Kokoro would kill heterogeneity)",
+    "channel_jitter_v44": "run success + caught=false + output empty = RECEIPT channel (v23 catcher-target), NOT execution/MI9/RST/18915; both fallback jobs preserved; no replay",
+    "design_index_v44_files": [
+      "v44_两份分享对账与借鉴清单.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 45,
+  "ledger_offset": 46,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -368,6 +379,7 @@
     "p0_playback_v42": "ok (3cef8bc01c02) via IPv6 bind discovery",
     "p2_offline_e2e_v42": "789ms short / 2423ms long (3cef8bc01c02, 7803aad42d1c)",
     "p4_kokoro_v42": "capability green (14991f608332)",
-    "v43_direction": "registered in ledger; no real-device verification this turn (channel stall)"
+    "v43_direction": "registered in ledger; no real-device verification this turn (channel stall)",
+    "v44_reconciliation": "paper only; no real-device verification this turn (channel still stalled)"
   }
 }
