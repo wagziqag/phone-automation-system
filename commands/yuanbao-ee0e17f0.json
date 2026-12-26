@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K19; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 80; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 160; echo; sleep 12; echo Z_BOOTSEQ; timeout 20 su -c 'logcat -d </dev/null | grep -iE \"ExtensionModule|RpcObserve|ExploreConfig|Explore :\" | tail -40' 2>&1 | head -c 2600; echo Z_COUNTS; timeout 16 su -c 'logcat -d </dev/null | grep -ciE \"ExtensionModule\"; logcat -d </dev/null | grep -ci \"RpcObserve\"; logcat -d </dev/null | grep -ci \"Explore :\"' 2>&1 | head -c 100; echo Z_CODE108; timeout 12 sed -n '106,132p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 1000; echo END",
+  "cmd": "echo SES_K19; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 80; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 160; echo; sleep 12; echo Z_BOOTSEQ; timeout 20 su -c 'logcat -d </dev/null | grep -iE \"ExtensionModule|RpcObserve|ExploreConfig|Explore :\" | tail -40' 2>&1 | head -c 2600; echo Z_COUNTS; timeout 16 su -c 'logcat -d </dev/null | grep -ciE \"ExtensionModule\"; logcat -d </dev/null | grep -ci \"RpcObserve\"; logcat -d </dev/null | grep -ci \"Explore :\"' 2>&1 | head -c 100; echo Z_CODE108; timeout 12 sed -n '106,132p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java | head -c 1000; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:46:46Z",
+  "request_id": "ee0e17f0-6970-42c7-a164-87f44fa040db"
+}
