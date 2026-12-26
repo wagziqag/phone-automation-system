@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:11:11Z",
+  "schema_version": "2",
+  "cmd_id": "016681c89754",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "016681c89754",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P52G_BEGIN\n[TS]\n2026-12-26T05:10:45Z\n== RESTORE_WATCH\nWATCH \nWATCH_OUT_TAIL 'nohup: exec /data/data/com.termux/files/usr/bin/bin/python3: No such file or directory\\nnohup: exec /data/data/com.termux/files/usr/bin/bin/python3: No such file or directory\\n'\n== SERVICES_FINAL\n  * ServiceRecord{7446aaa u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{b4b248f u0 com.lx04.capsule/.L2DOverlayService}\n  * ServiceRecord{37d6c89 u0 com.lx04.capsule/.OverlayService}\n  * ServiceRecord{8c89490 u0 com.lx04.capsule/.CapsuleAccessibilityService}\n\n== WATCH_FINAL \n== CAPSULE_LOG_L2D_COUNT\nl2d_lines_last30 15 tail3 ['12-26 13:11:02 [EV] ev=seg rss_before=108 rss_after=155 switch_result=ok reason=seq=723380', '12-26 13:11:03 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full', '12-26 13:11:03 [EV] ev=seg rss_before=108 rss_after=155 switch_result=ok reason=seq=723381']\n== SELFVIEW_G\nCENTER 0.1107 LEFT 0.0194 RIGHT 0.0735 FULL 0.0562\n== EP\n18911 0\n18916 0\n18917 0\n18912 0\nDEV 200 b'{\"ok\":true,\"seq\":52,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798261865501}'\n== L2D_ON b'0\\n'\n== END_G\n[END]\nYB_P52G_END\nYB_P52G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:11:10Z",
+    "elapsed_ms": 24139,
+    "cmd_sha256": "e9fed09f0be98baf",
+    "cmd_len": 4593,
+    "cmd_head": "echo YB_P52G_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
