@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:08:03Z",
+  "schema_version": "2",
+  "cmd_id": "5947b5721572",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5947b5721572",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V51A2_BEGIN]\n[V51A_BEGIN]\n[V51A_JSON] {\"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true,\"], \"18915\": [200, \"{\\\"kokoro\\\": false, \\\"cfg\\\": {\\\"mode\\\": \\\"auto\\\", \\\"max\\\": 8, \\\"sid\\\": 11, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18914\": [200, \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\", \\\"pcm\\\": \\\"/sdcard/Android/data\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 128}\"], \"ver\": \"v29.30\", \"state_exists\": true}\n[V51A_END]\nEND\n[V51A2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:08:01Z",
+    "elapsed_ms": 301,
+    "cmd_sha256": "e5d343ed7261f38c",
+    "cmd_len": 745,
+    "cmd_head": "echo [V51A2_BEGIN]; echo [V51A_BEGIN]; timeout 60 python3 -c"
+  }
+}
