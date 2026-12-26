@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:28:20Z",
+  "schema_version": "2",
+  "cmd_id": "7104d6e70486",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7104d6e70486",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L1R\n    private static int seenOfRaw(String candidate) {\n        try {\n            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n            if (nodes == null || nodes.isEmpty()) {\n                return -1;\n            }\n            ExploreNode n = nodes.get(candidate);\n            if (n == null) {\n                n = nodes.get(\"rpc_observe:\" + candidate);\n            }\n            if (n == null) {\n                for (java.util.Map.Entry<String, ExploreNode> e : nodes.entrySet()) {\n                    String k = e.getKey();\n                    if (k != null && (k.endsWith(\":\" + candidate) || k.endsWith(candidate))) {\n                        n = e.getValue();\n                        break;\n                    }\n                }\n            }\n            return n == null ? -1 : n.seen.get();\n        } catch (Throwable t) {\n            return -1;\n        }\n    }\n\nZ_HG\n32:    public static List<String> nextCandidates(int limit) {\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:28:14Z",
+    "elapsed_ms": 69,
+    "cmd_sha256": "8a4064ce8711de63",
+    "cmd_len": 335,
+    "cmd_head": "echo SES_L1R; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
