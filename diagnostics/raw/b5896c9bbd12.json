@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:10:05Z",
+  "schema_version": "2",
+  "cmd_id": "b5896c9bbd12",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b5896c9bbd12",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V51B_BEGIN]\n[V51B_BEGIN]\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=9a2dc9e9e0bf5c6459b935da862debf5ce8e76888146a0c6234a938c9d011b07 (force=0)\n[VERIFY] 包内 VERSION=v29.31 package=v29.31 cfg_hash=9a2dc9e9e0bf5c6459b935da862debf5ce8e76888146a0c6234a938c9d011b07\n[END]\n[VER]\nv29.31\n[TX]\n[HYG_拆账与红线] OK {\"hog\": \"4.31GB采音段\", \"tidy\": 4, \"dry_run\": true, \"Y181\": \"常驻守护撞红线\"}\n[HYG_保护集与分类] OK {\"seg\": \"review\", \"cmd\": \"archive\", \"B1bak\": \"keep\", \"worlddb\": \"keep\"}\n[HYG_dryrun清单] OK {\"reclaim\": 1032000, \"protected\": 1, \"candidates\": 4, \"applied\": false}\n[HYG_LX04整洁分栏] OK {\"bak\": 85, \"share\": \"29%\", \"pressure\": false, \"Y184\": \"整洁非存储\"}\n[TX_SUITE] PASS=55 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.31\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.31\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V51B_END]\nEND\n[V51B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:09:57Z",
+    "elapsed_ms": 6355,
+    "cmd_sha256": "76dd4b859d1dc6d8",
+    "cmd_len": 858,
+    "cmd_head": "echo [V51B_BEGIN]; echo [V51B_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
