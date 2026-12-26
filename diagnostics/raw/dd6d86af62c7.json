@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:51:35Z",
+  "schema_version": "2",
+  "cmd_id": "dd6d86af62c7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dd6d86af62c7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I2\nPUT_OK\nUID uid=10264(u0_a264) gid=10264(u0_a264) groups=10264(u0_a264),1079(ext_obb_rw),3003(inet),9997(everybody),20264(u0_a264_cache),50264(all_a264),99909997 context=u:r:untrusted_app_25:s0:c512,c768\nPORT 5555 CLOSED\nPORT 5037 OPEN\nPORT 8022 CLOSED\nADB_BIN /data/data/com.termux/files/usr/bin/adb\nSU uid=0(root) gid=0(root) groups=0(root) context=u:r:magisk:s0\nRISH NONE\nSHIZUKU_DIR NONE\nPKG_999 18\nINSTALLEXIST Exception occurred while executing 'install-existing':\njava.lang.SecurityException: Neither user 10264 nor current process has android.permission.INSTALL_PACKAGES.\n\tat com.android.server.pm.PackageManagerService.installE\nUSERS Exception occurred while executing 'list':\njava.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users\n\tat com.android.server.pm.UserManagerService.checkManageOrCreateUsersPermiss\nAM_HELP_USER [--track-allocation] [--user <USER_ID> | current] <INTENT>\n      --user <USER_ID> | current: Specify which user to run as; if not\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:51:29Z",
+    "elapsed_ms": 513,
+    "cmd_sha256": "c3427857ba119fa3",
+    "cmd_len": 1179,
+    "cmd_head": "echo SES_I2; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
