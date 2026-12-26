@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:22:32Z",
+  "schema_version": "2",
+  "cmd_id": "2624215f397b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2624215f397b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L4\nZ_ISENS\npackage fansirsqi.xposed.sesame.autoresearch;\n\nimport java.util.Set;\n\nimport fansirsqi.xposed.sesame.data.state.ExploreConfig;\n\n/**\n * 敏感词/危险操作拦截（AutoResearch 专用，与探索层共用敏感词表）。\n * 一切资金、隐私、短信、token 类开关一律禁止自动化。\n */\npublic final class SensitiveGuard {\n\n    private SensitiveGuard() {\n    }\n\n    /** 命中敏感词则返回 true（即不允许自动操作）。 */\n    public static boolean isSensitive(String input) {\n        if (input == null || input.isEmpty()) {\n            return false;\n        }\n        String lower = input.toLowerCase();\n        // MARVIS: \"pay\" must be matched on the SHORT method name, not the full FQN.\n        // Package prefix \"com.alipay...\" contains \"pay\" and falsely filtered\n        // 164/169 rpc_observe candidates, leaving seenOf() with no matching nodes.\n        String shortLower = lower;\n        int cut = Math.max(lower.lastIndexOf('.'), lower.lastIndexOf(':'));\n        if (cut >= 0) {\n            shortLower = lower.substring(cut + 1);\n        }\n        for (String kw : ExploreConfig.SENSITIVE_KEYWORDS) {\n            String k = kw.toLowerCase();\n            if (\"pay\".equals(k)) {\n                if (shortLower.contains(k)) {\n                    return true;\n                }\n            } else if (lower.contains(k)) {\n                return true;\n            }\n        }\n        // 额外硬编码兜底（AutoResearch 红线，不依赖配置）\n        if (shortLower.contains(\"pay\") || lower.contains(\"transfer\") || lower.contains(\"withdraw\")\n                || lower.contains(\"sms\") || lower.contains(\"token\") || lower.contains(\"password\")) {\n            reZ_ONRESULT\n10: * {@link ResearchState#recordResult(String, double, String)} 回灌 {@link #onResult(boolean, boolean, long)}。\n11- * 这样六种学习模式与四种横切机制不改动既有判决链路即可生效。\n12- */\n13-public final class LearningCoordinator {\n14-\n15-    public static final String OK = LearningPauseGuard.OK;\n16-    private static final long DAY_MS = 24L * 60L * 60L * 1000L;\n17-\n18-    private static final LearningCoordinator INSTANCE = new LearningCoordinator();\n19-\n20-    private final ExplorationBudget budget = new ExplorationBudget();\n21-    private String stage = LearningStage.BOOTSTRAP;\n22-    private boolean manualPaused;\n23-    private boolean queueBusy;\n24-    private boolean contractDirty;\n25-    private int rollouts;\n26-    private int verified;\n27-    private int rollback;\n28-    private int dirty;\n29-    private long costSum;\n30-    private int costSamples;\n31-    private long dayStartMs = System.currentTimeMillis();\n32-\n--\n63:    public synchronized void onResult(boolean ok, boolean measured, long costMs) {\n64-        rolloverIfNeeded();\n65-        budgZ_RECRES\nEND\n",
+    "stderr": "grep: /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ResearchState.java: No such file or directory\n",
+    "timestamp": "2026-12-26T06:22:26Z",
+    "elapsed_ms": 66,
+    "cmd_sha256": "f3ce55baab4eeb88",
+    "cmd_len": 499,
+    "cmd_head": "echo SES_L4; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
