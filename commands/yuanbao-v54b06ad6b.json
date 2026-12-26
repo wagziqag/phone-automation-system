@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V54B_BEGIN]; echo [V54B_BEGIN]; timeout 60 python3 -c '\nimport subprocess,urllib.request\ndef g(u,t=3):\n try:\n  with urllib.request.urlopen(u,timeout=t) as r:return r.status,r.read(180).decode(\"utf-8\",\"ignore\")[:150]\n except Exception as e:return 0,type(e).__name__\nO={\"lx04\":{\"dev\":g(\"http://192.168.43.103:18917/dev\"),\"dump\":g(\"http://192.168.43.103:18917/dump\"),\"desk\":g(\"http://192.168.43.103:18917/desk\")}}\ntry:\n p=subprocess.run([\"adb\",\"devices\"],capture_output=True,text=True,timeout=12)\n O[\"adb_devices\"]=(p.stdout or \"\").strip()[:280]\nexcept Exception as e:O[\"adb_devices\"]=type(e).__name__\nprint(\"[V54B_JSON] \"+json.dumps(O,ensure_ascii=True)[:1400])\n' </dev/null; echo [V54B_END]; echo END; echo [V54B_END]; echo END"
+}
