@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:54:58Z",
+  "schema_version": "2",
+  "cmd_id": "b7733a6fb4ae",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b7733a6fb4ae",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I5\nPUT_OK\nRS {\"iteration\": 2001, \"accepted\": 0, \"rolledBack\": 7, \"inconclusive\": 22536, \"running\": true, \"writer_uid\": 10246, \"lastCandidate\": \"(budget)\", \"lastVerdict\": \"deferred\", \"lastRunAt\": 1798250064202}\nEV_N 200 AGE_S 1041\nEV_NONZERO_GAIN 0 NON_INCON 2\nEV_TAIL [{\"candidate\": \"feature:AntFarm:hireAnimal\", \"verdict\": \"inconclusive\", \"gain\": 0.0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"base\": 0, \"treat\": 0}, {\"candidate\": \"feature:AntCooperate:cooperateWater\", \"verdict\": \"inconclusive\", \"gain\": 0.0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"base\": 0, \"treat\": 0}, {\"candidate\": \"feature:AntFarm:paradiseCoinExchangeBenefit\", \"verdict\": \"inconclusive\", \"gain\": 0.0, \"reason\": \"\\u65e0\\u6b63\\u589e\\u76ca\\uff0c\\u4e0d\\u91c7\\u7eb3\\u5408\\u7406\", \"base\": 0, \"treat\": 0}]\nTREE 350 RO 155 SEEN_SUM 2991 AGE_S 46\nCS {\"hit_n\": 300, \"passed_n\": 18, \"done_n\": 49, \"last_tick\": 1798246944925}\nMODULE_APK versionCode=49 minSdk=26 targetSdk=36\n    versionName=0.9.9-debug\n    lastUpdateTime=2026-12-25 19:54:32\nBUDGET_FILE cooldown_state.json {}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:54:54Z",
+    "elapsed_ms": 498,
+    "cmd_sha256": "a8b4ebad2d9c6226",
+    "cmd_len": 1713,
+    "cmd_head": "echo SES_I5; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
