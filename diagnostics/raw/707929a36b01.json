@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:16:28Z",
+  "schema_version": "2",
+  "cmd_id": "707929a36b01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "707929a36b01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P53A_BEGIN\n[TS]\n2026-12-26T05:16:19Z\n[MI9]\n== EVOLUTION_SIX\nevo.json MISS\nworldgen.py 3639\nworld.db 253952\npet_loop.py MISS\npet_evolution.jsonl MISS\ngovernor.py MISS\npet_governor.py MISS\nworld.json MISS\nEVO_ERR FileNotFoundError\n== TTS\nCFG {\"mode\": \"piper\", \"max\": 10, \"sid\": 11, \"threads\": 4}\nP 18915 0\nP 18918 111\nP 18919 0\nP 18914 0\nP 18901 0\nP 18200 0\nP 19050 0\nP 1883 0\nH 18919 200 b'{\"piper\": true, \"err\": null, \"speed\": 0.85, \"gain\": 1.5, \"threads\": 4, \"lex\": \"full\", \"sr\": 16000, \"cache\": 62}'\nH 18915 200 b'{\"kokoro\": false, \"cfg\": {\"mode\": \"piper\", \"max\": 10, \"sid\": 11, \"threads\": 4}, \"err\": null}'\n== END_MI\n[LX04]\n== CONF_BAKS\nCOUNT 10\nCONFIG_MANIFEST.json\navatar.html.bak_B1_20261226_123632\navatar.json.bak_B1_20261226_123632\ndesktop_v3.html.bak_B1_20261226_123632\nharu.html.bak_B1_20261226_123632\nharu_core.js.bak_B1_20261226_123632\nl2d.on.bak_B1B_20261226_130253\nl2d.on.bak_B1_20261226_123632\nlx_recover.sh.bak_B1B_20261226_130253\nlxwatch2.py.bak_B1B_20261226_130253\n== P52H_STATE\n-- lx_recover.sh 53 1798187165\n46 echo 1 > /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\n47 am start-foreground-service -n com.lx04.capsule/.L2DOverlayService >/dev/null 2>&1\n-- lxwatch2.py 105 1798092437\n74     try:\n75         subprocess.run([\"/system/bin/am\", \"start-foreground-service\", \"-n\",\n76                         \"com.lx04.capsule/.L2DOverlayService\"],\n77                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10)\n78         log(\"[overlay] restarted\")\n-- l2d.on 1 1798252593\nVAL b'1\\n'\n== SERVICES\n  * ServiceRecord{561f9a0 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{67cce10 u0 com.lx04.capsule/.L2DOverlayService}\n  * ServiceRecord{b6c30c5 u0 com.lx04.capsule/.OverlayService}\n  * ServiceRecord{7039a37 u0 com.lx04.capsule/.CapsuleAccessibilityService}\n\n== LXWATCH_PROC\n15173 python3 /data/data/com.termux/files/home/lxwatch2.py\n15852 python3 /data/data/com.termux/files/home/lxwatch2.py\n\n== HOME_WORK_SCAN\nHIT wake_daemon.py 39131\n   52     v19import  HUD \nHIT patch_poll.py 857\n   7    var b=w.sceneBias?w.sceneBias.room:0; tint((b||0)*3);\nHIT _t19/wake_daemon_v19.py 21753\n   52     v19import  HUD \nHIT world.json 232\n   1 {\"rev\": 1798261980, \"gen\": 2704, \"note\": \"  n=828\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"g\nKW_HITS 4\n== PORTS\n18911 0\n18916 0\n18917 0\n18999 111\n18912 0\nDEV 200 b'{\"ok\":true,\"seq\":3,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798262172685}'\n== END_LX\n[END]\nYB_P53A_END\nYB_P53A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:16:23Z",
+    "elapsed_ms": 3200,
+    "cmd_sha256": "bb19e3265a302976",
+    "cmd_len": 6825,
+    "cmd_head": "echo YB_P53A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
