@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:01:07Z",
+  "schema_version": "2",
+  "cmd_id": "bc040e85e739",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bc040e85e739",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P52C_BEGIN\n[TS]\n2026-12-26T05:01:01Z\n== SELFVIEW_BASELINE\nGRAY 400 240 central_dark_ratio 0.0043 dark 131 tot 30400\n== LOGS_HOST\n-- capsule.log 522\n12-26 13:00:53 l2d outside touch\n12-26 13:00:53 l2d AV POKE | group=Idle | expr=f07 | ok=true\n12-26 13:00:53 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n12-26 13:00:55 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n12-26 13:00:56 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n-- desk.log 29403\n-- selfheal.log 1501\n-- probe.log 14\n== RECOVER_LINES_40_52\n40 else\n41   log \"lxwatch already up\"\n42 fi\n43 log \"v3 done seq=$(cat /sdcard/Android/data/com.lx04.capsule/files/pcm/seq 2>/dev/null)\"\n44 \n45 # L2D haru \n46 echo 1 > /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\n47 am start-foreground-service -n com.lx04.capsule/.L2DOverlayService >/dev/null 2>&1\n48 \n49 #  lxwatch  SIGTERM \n50 # DISABLED_S11 setsid sh /data/data/com.termux/files/home/lxwatch_sup.sh < /dev/null > /dev/null 2>&1 &\n51 \n52 # v35 four-face guard (idempotent one-shot, no new resident)\n== L2D_ON_NOW\nb'1\\n' mtime 1798252593\n== LXWATCH2_L2D\n66         return b\"L2DOverlayService\" in o\n76                         \"com.lx04.capsule/.L2DOverlayService\"],\n== DUMP\n200 b'{\"ok\":true,\"pkg\":\"com.lx04.capsule\",\"nodes\":[{\"t\":\"LX04 \\xe6\\x82\\xac\\xe6\\xb5\\xae\\xe8\\x83\\xb6\\xe5\\x9b\\x8a\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,-634]},{\"t\":\"\\xe5\\xb7\\xb2\\xe4\\xbf\\x9d\\xe5\\xad\\x98 MI9 \\xe5\\x9c\\xb0\\xe5\\x9d\\x80\\xef\\xbc\\x9a192.168.43.166 -> http://192.168.43.166:18915\",\"cls'\n== END_LX\n[END]\nYB_P52C_END\nYB_P52C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:01:05Z",
+    "elapsed_ms": 3600,
+    "cmd_sha256": "0c15c6aceaa084d2",
+    "cmd_len": 4437,
+    "cmd_head": "echo YB_P52C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
