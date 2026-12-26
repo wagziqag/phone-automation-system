@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:26:41Z",
+  "schema_version": "2",
+  "cmd_id": "4dada2cf5a52",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4dada2cf5a52",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P53D_BEGIN\n[TS]\n2026-12-26T05:26:35Z\n[MI9]\nMI_ROUTE 2399 SCENE_ROUTE_CONTRACT CONF_FILES 3\n[LX04]\n== PLACES\n42   var PLACES = {\n117       var keys = Object.keys(PLACES).sort(function (a, b) { return b.length - a.length; });\n118       var place = null;\n120         if (rest.indexOf(keys[pi]) >= 0) { place = PLACES[keys[pi]]; break; }\n124       var dest = rest.replace(/(|||||||||||)+$/, '');\n125       if (!dest) dest = rest;\n180   root.parseIntentInternals = { normalize: normalize, negated: negated, PLACES: PLACES };\n== EP_WORLD\n/world 200 b'{\"rev\": 1798262581, \"gen\": 2704, \"note\": \"\\xe5\\x8d\\x88 \\xe6\\x8e\\xa2\\xe7\\xb4\\xa2 n=830\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"gen\": 2704, \"hist\": [\"GEN2701 eat+\", \"GEN2702 r'\n/desk 200 b'<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\">\\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\\n<title>haru \\xc2\\xb7 \\xe6\\xa1\\x8c\\xe9\\x9d\\xa2</title>'\n== LAND_CONTRACT\nLX_ROUTE 2399 contract_landed / wiring_pending (NOT vision_o 2\nCONF_FILES 11\n== END_LX\n[END]\nYB_P53D_END\nYB_P53D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:26:37Z",
+    "elapsed_ms": 1438,
+    "cmd_sha256": "6247a7898e7f2e70",
+    "cmd_len": 14261,
+    "cmd_head": "echo YB_P53D_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
