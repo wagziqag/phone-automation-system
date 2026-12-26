@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:50:45Z",
+  "schema_version": "2",
+  "cmd_id": "f16ad3143059",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f16ad3143059",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L15\nPUT_OK\nANCHOR 1 '    private static final long OBSERVE_WINDOW_MS '\nANCHOR 1 '        int n = ExperimentJudge.MIN_SAMPLES;\\n   '\nANCHOR 1 '        int[] treat = new int[n];\\n        prev ='\nANCHOR 1 '    /** 证据落盘目录：与探索树同级；不可用返回 null，由 EvidenceLog 自'\nPATCH_OK ExperimentScorer.java.bak_evsample_1798264240\nZ_CHK\n33:    private static final long MAX_OBSERVE_WINDOW_MS = 15000L;\n115:        int[] base = sampleDeltas(candidate, prev, n);\n125:        int[] treat = sampleDeltas(candidate, seenOf(candidate), n);\n142:     * capped at MAX_OBSERVE_WINDOW_MS so the AutoResearch loop cannot stall.\n144:    private static int[] sampleDeltas(String candidate, int prev, int n) {\n147:            long deadline = android.osEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:50:40Z",
+    "elapsed_ms": 197,
+    "cmd_sha256": "5e4bfba0f8b92418",
+    "cmd_len": 2215,
+    "cmd_head": "echo SES_L15; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
