@@ -1,0 +1,224 @@
+{
+  "schema_ver": 1,
+  "name": "UNIFIED_CONFIG_INDEX",
+  "generated_at": "2026-12-26 12:3x CST (04:3xZ)",
+  "authority": "repo-index-only (NOT device authority)",
+  "observed_window": "04:33:27Z - 04:38:27Z P51A/B/C",
+  "purpose": "ENTRY v2 section3 item 8: single cross-session/cross-host config-discovery index; different models read here to find where each config lives, instead of re-discovering from scratch",
+  "sync_rule": "all execution results append state/EVENTS.jsonl only; single writer folds into state/CHECKPOINT.json; NEVER hand-edit CHECKPOINT; latest.json is NOT authority",
+  "unified_dirs": {
+    "LX04": "/sdcard/Android/data/com.lx04.capsule/files/conf",
+    "MI9": "/data/data/com.termux/files/home/lx_conf",
+    "repo": "state/"
+  },
+  "manifests": {
+    "LX04": {
+      "path": "/sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json",
+      "size": 3254,
+      "schema_ver": 1,
+      "entries": 14,
+      "backups": 6,
+      "backup_tag": "20261226_123632",
+      "sha_match": "14/14"
+    },
+    "MI9": {
+      "path": "/data/data/com.termux/files/home/lx_conf/CONFIG_MANIFEST.json",
+      "size": 2093,
+      "schema_ver": 1,
+      "entries": 10,
+      "sha_match": "10/10",
+      "snapshot": "tts_cfg.json.bak_UNIFY_20261226_123635"
+    }
+  },
+  "guard": "INDEX ONLY: .omni_markers.json / fallback_config.json CONTENT NOT mirrored or pushed (contains match codes / credentials); plain TOKENS never enter repo; originals untouched, no read-path change, no new port",
+  "LX04_config": [
+    {
+      "path": "avatar.json",
+      "size": 204,
+      "sha12": "078767c3f4b5",
+      "mtime": 1798258967
+    },
+    {
+      "path": "l2d.on",
+      "size": 2,
+      "sha12": "4355a46b19d3",
+      "mtime": 1798252593
+    },
+    {
+      "path": "l2d.mouth",
+      "size": 3,
+      "sha12": "8aed642bf511",
+      "mtime": 1798259448
+    },
+    {
+      "path": "learn.json",
+      "size": 274,
+      "sha12": "1176bb7958ef",
+      "mtime": 1798253174
+    },
+    {
+      "path": "evo.json",
+      "size": 649,
+      "sha12": "4909d02bbfb0",
+      "mtime": 1798084036
+    },
+    {
+      "path": "interact.json",
+      "size": 164,
+      "sha12": "721def395287",
+      "mtime": 1798252562
+    },
+    {
+      "path": "skills.json",
+      "size": 564,
+      "sha12": "2f25e10e0410",
+      "mtime": 1797688470
+    },
+    {
+      "path": "msgs.json",
+      "size": 93,
+      "sha12": "589d3c28cc2c",
+      "mtime": 1798259446
+    },
+    {
+      "path": "hud.state",
+      "size": 6,
+      "sha12": "fc0e2dae7533",
+      "mtime": 1798251439
+    },
+    {
+      "path": "intent.txt",
+      "size": 29,
+      "sha12": "5af08d659f06",
+      "mtime": 1798180307
+    }
+  ],
+  "LX04_page_assets": [
+    {
+      "path": "desktop_v3.html",
+      "size": 7362,
+      "sha12": "bd58fa748087",
+      "mtime": 1798096278
+    },
+    {
+      "path": "haru.html",
+      "size": 8335,
+      "sha12": "f499724fb15e",
+      "mtime": 1798083080
+    },
+    {
+      "path": "haru_core.js",
+      "size": 43316,
+      "sha12": "a0d4c3a815e6",
+      "mtime": 1798082709
+    },
+    {
+      "path": "res/avatar.html",
+      "size": 119079,
+      "sha12": "8e600bd73a43",
+      "mtime": 1798183743
+    }
+  ],
+  "LX04_backups_B1": [
+    "avatar.html",
+    "haru.html",
+    "haru_core.js",
+    "desktop_v3.html",
+    "avatar.json",
+    "l2d.on"
+  ],
+  "MI9_config": [
+    {
+      "path": "tts_cfg.json",
+      "size": 53,
+      "sha12": "2c6e1c6496ab",
+      "mtime": 1798257917,
+      "note": "mode=piper max=10 sid=10 threads=4"
+    },
+    {
+      "path": "fallback_config.json",
+      "size": 1733,
+      "sha12": "b0562ffc3858",
+      "mtime": 1797914235,
+      "sensitive": "content not mirrored"
+    },
+    {
+      "path": ".omni_markers.json",
+      "size": 73,
+      "sha12": "587d45e94864",
+      "mtime": 1797912522,
+      "sensitive": "content not mirrored"
+    },
+    {
+      "path": "ttsd_kokoro.py",
+      "size": 11784,
+      "sha12": "a49a5cfc220f",
+      "mtime": 1798258961
+    },
+    {
+      "path": "sherpa_tts_server.py",
+      "size": 1522,
+      "sha12": "2e0a18f46382",
+      "mtime": 1798185964
+    },
+    {
+      "path": "99-tts.sh",
+      "size": 1517,
+      "sha12": "04af13f4a50f",
+      "mtime": 1798259549
+    },
+    {
+      "path": "start-gateways.sh",
+      "size": 7059,
+      "sha12": "644ca1d4615c",
+      "mtime": 1798251018
+    },
+    {
+      "path": "lx04/asrd.py",
+      "size": 7291,
+      "sha12": "05633ac82eb5",
+      "mtime": 1797993750
+    },
+    {
+      "path": "piper_eval.py",
+      "size": 2501,
+      "sha12": "f4d4107bf0ed",
+      "mtime": 1798256212
+    },
+    {
+      "path": "asr/tts_piper/piper_lex.txt",
+      "size": 717,
+      "sha12": "c9a60be5ddd4",
+      "mtime": 1798255780
+    }
+  ],
+  "live_state_stamped": {
+    "18915_health": "{'kokoro': false, 'cfg': {'mode': 'piper', 'max': 10, 'sid': 10, 'threads': 4}, 'err': null} (kokoro field name stale, v50 was true -> concurrent writer changed)",
+    "18918": "ConnectionRefusedError / 111 in 3 independent batches -> OFFLINE LAST TIER VITS DOWN, 40s guard did not restore",
+    "18914": "200 paraformer-zh-small src=capsule-seg",
+    "18901": "200 alive_tiers 4",
+    "18917_dev": {
+      "ok": true,
+      "seq": 1,
+      "kind": "cam",
+      "state": "motion",
+      "ts": 1798259900241
+    },
+    "seq_note": "v50 seq=292 -> v51 seq=1 = per-process counter restart (5th stamp), NEVER an absolute value",
+    "18999": "111 (desktop_v3.html /set tuning face down)",
+    "LX04_ports": "18911/18916/18917 OPEN",
+    "tts_cache": "12 -> 17 entries between P51A and P51C"
+  },
+  "known_facts_not_overwritten": [
+    "dual-directory desync: www/ 5 js/txt vs sdcard files full res/ +14 .bak_*",
+    "B1 root cause = two independent HTML stacks, L2D_LAYER=false guard, res/avatar.html:1230 new PIXI.Application({view:canvas, #c}) uses SAME canvas -> PLAN A may only deform not remove black block",
+    "192.168.43.208 is CAR (three U), not sweeping robot",
+    "parse-service channel unavailable; use MI9 local curl or LX04 python3"
+  ],
+  "readback": {
+    "repo": "pull state/CONFIG_INDEX.json via GitHub Contents API content base64",
+    "LX04": "adb -s 192.168.43.103:5555 shell cat <unified_dir>/CONFIG_MANIFEST.json",
+    "MI9": "cat <unified_dir>/CONFIG_MANIFEST.json"
+  },
+  "next": "coordinate concurrent writers; B1-1 PLAN A/B choice still pending (this turn did backup + host-layer read-only confirm only); restore .bak_B1_20261226_123632 to rollback"
+}
