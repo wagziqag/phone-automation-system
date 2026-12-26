@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:56:34Z",
+  "schema_version": "2",
+  "cmd_id": "b8aaee8852b8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b8aaee8852b8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J15\nPUT_OK\nLANDED enable_rpc_observe.sh 1521\nLANDED restore_rpc_observe.sh 712\nSKILL_APPENDED\nZ_DRY\nOBS_BEGIN\nBACKUP_OK\nZ_CFG_NOW\nRPC_OBSERVE False ENABLED True\nDRY_ONLY_PASS_CONFIRM\nOBS_END\nZ_CHECK\nNORMALIZATION_ERR 0 RISK_ERR 0 ENV_DEGRADED 50 RATE_POLLUTED True\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK True\nBRIDGE_8080 404\nAGE research_state.json 36\nAGE canary_schedule.json 1773\nAGE dryrun_history.json 1773\nITER 2007 ACC 0 WRITER_UID 10246\nCS_HIT 309 PASS 27 LAST ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nLAST12_OK 10\nHOST_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:56:29Z",
+    "elapsed_ms": 1585,
+    "cmd_sha256": "f427d75e330211d8",
+    "cmd_len": 3599,
+    "cmd_head": "echo SES_J15; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
