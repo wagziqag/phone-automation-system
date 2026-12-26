@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_112x_v48",
-  "updated_at": "2026-12-26 11:2x CST (v48 LAN voice exhaustive enumeration fold)",
+  "checkpoint_id": "ckpt_20261226_113x_v49",
+  "updated_at": "2026-12-26 11:3x CST (v49 Piper reconciliation + cfg implementation fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT approval on v48 ordered 0-9 list: 0(/cfg hot write max=4 + /health readback, coordinate concurrent writers) OR 1(D2 pre-synth 16k mono cache投放 + A/B ear) - MUTEX not same batch; then 2(B3/C4/E2 VAD event on lx04/+/state, audio stays seg->18914), 3(playhead + ack adaptive), 4(WRITERS coordination + observed_at), 5(three-party 3s arbitration), 6(streaming ASR via asrd.py reusing 18914), 7(ITN/dict + 800ms route budget), 8(event-level acceptance), 9(30min 18918 contention long-run). Refresh YB_P48C with NEW mark (no replay) for /cfg /tts implementation, cache key, MQTT publish points. Coordinate concurrent writers before ANY cfg change.",
+    "next_action": "AWAIT approval on v48/v49 item 0 (/cfg?max=4 hot write + /health readback, NEVER threads) OR 1 (D2 pre-synth cache投放 + A/B ear) - MUTEX, one variable at a time; coordinate concurrent writers first. Piper branch: N1 fetch-channel + size_gate + sha + license gate (raw.githubusercontent.com blacklisted; use Contents API base64 or Gitee ferry), then N2 shadow 2-voice 3-way A/B to REFILL RTF table (no extrapolation as acceptance), NO 18915/18918 tier change. Then N3 streaming ASR via asrd.py reusing 18914, N4 AudioTrack warm (capsule APK, separate approval), N5 static MAC binding + shorter guard window (mDNS ruled unavailable), N6 lxwatch2->lx04_guard independent governance. Refresh YB_P49B/YB_P48C with NEW marks (no replay) for WiFi sleep/wakelock/keepalive, 18918 timings, MQTT publish points. Then v48 items 2-9. ZERO new ports throughout.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -168,7 +168,10 @@
     "share_selftest_v47": "373/373, TX_SUITE 33/33, VF 15/15, v29.18, state 67 done = [他源/他域] not re-verified; state 67 belongs sesame-domain, v9 G2 disambiguation",
     "lan_census_v48": "MI9 18915/18914/18918/18901/18200=200 MQTT1883=0; LX04 local 18911/18912/18916/18917/18990/8022/5555 OPEN; 192.168.43.103/24 wlan0",
     "lx04_procs_v48": "lxwatch2 2362 / wake_daemon 2396 / wake_asr 2403 / sayd 3367 / lx04_guard 28999 / kwsd2 29026 --pcm-dir; seg_716031 writing",
-    "asrd_v48": "lx04-asrd v3 paraformer-zh-small src=capsule-seg; ONLY do_GET /listen, NO do_POST/stream/chunk"
+    "asrd_v48": "lx04-asrd v3 paraformer-zh-small src=capsule-seg; ONLY do_GET /listen, NO do_POST/stream/chunk",
+    "soc_v49": "msmnile / Qualcomm Technologies, Inc SM8150 (stamped); core clocks [other] unverified",
+    "models_v49": "kokoro-int8-multi-lang-v1_1 207M; $H/asr/tts 119M VITS; NO piper/*.onnx.json/huayan/xiao_ya assets",
+    "ports_v49": "MI9 18915/18918/18914/18901/18200/1883 = 200/0; 18919=111, 5353=111; LX04 18919=111 5353=111 18911=0"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -395,10 +398,22 @@
     ],
     "design_index_v48_files": [
       "v48_局域网更稳更快语音交互穷举.md"
+    ],
+    "direction_v49": "UNCHANGED (Kokoro hybrid main / edge / 18918 VITS offline last); engine-not-protocol conclusion independently same as v48",
+    "icmp_v49": "DIRECTIONAL: MI9->LX04 0% loss 9.557ms avg; LX04->MI9 100% loss; TCP both ways; 5353=111 both ends, NO mdnsd/dnsmasq => mDNS CURRENTLY UNAVAILABLE; static MAC binding first",
+    "piper_v49": "ZERO assets; 63MB fetch channel must be audited (raw blacklisted, Contents API/Gitee ferry); RTF 0.12-0.2 is CROSS-ARCH EXTRAPOLATION not measurement; shadow-run only, no 18915/18918 change",
+    "cfg_impl_v49": "/cfg WRITE: mode|max clamp(0,999)|sid<num_speakers|threads clamp(1,8); THREADS CHANGE => need_restart=True, others hot; save_cfg + CFG_SET log. /cfg?max=4 no restart; NEVER probe threads; cache key md5(KO|text|voice|sid) -> timbre switch invalidates cache",
+    "redline_v49": "VETO 18919 dual-port hot standby (18919=111 both ends, v33/v48 zero-new-port) -> reuse 18918 fallback + shorten guard; VETO P4 LX04-local Piper (MI9-only compute, 1GB/armeabi-v7a, conflates internet-down vs LAN-down); lxwatch2->lx04_guard is INDEPENDENT governance item",
+    "pending_probe_marks_v49": [
+      "YB_P49B_END",
+      "YB_P48C_END"
+    ],
+    "design_index_v49_files": [
+      "v49_Piper方案对账与真机拆账复核.md"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 50,
+  "ledger_offset": 51,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -442,6 +457,8 @@
     "v47_cfg": "2 batches ok exit=0; cfg single-source + zombie injection + 4-value timeline stamped",
     "v47_share": "no overturn of v46; share max=6 and v46 max=10 both superseded by live cfg timeline",
     "v48_lan": "2 batches ok exit=0; 7 faces / 43 cases delivered; /cfg hot-write + playback-plane caliber + third wake path stamped",
-    "v48_channel": "catcher caught=True; YB_P48C_END pending (concurrent SES_J17)"
+    "v48_channel": "catcher caught=True; YB_P48C_END pending (concurrent SES_J17)",
+    "v49_reconcile": "2 batches ok exit=0; directional ICMP, SM8150, Piper asset absence, 18919/5353 absence, /cfg impl + cache key all stamped",
+    "v49_other": "breakdown same direction as v48; P0 Piper column extrapolation, 2 red-line collisions vetoed"
   }
 }
