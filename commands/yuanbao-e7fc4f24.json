@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K8; B=/data/data/com.termux/files/home/Sesame-AG/backup; O=/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug; N=$O/Sesame-TK-universal-0.9.9-debug.apk; T=$(date +%s); echo Z_NEW; timeout 12 sha256sum $N 2>&1 | head -c 100; echo; echo Z_OLD_PATH; P=$(timeout 14 su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>/dev/null | sed 's/^package://' | head -1); echo \"$P\" | head -c 140; echo; echo Z_BACKUP; timeout 20 su -c \"cp -a $P $B/base.apk.pre_mountfix_$T\" </dev/null 2>&1 | head -c 120; timeout 10 ls -l $B/base.apk.pre_mountfix_$T 2>/dev/null | head -c 140; echo Z_INSTALL; timeout 75 su -c \"cmd package install -r --user 0 $N\" </dev/null 2>&1 | head -c 420; echo; echo Z_VER; timeout 16 su -c 'dumpsys package fansirsqi.xposed.sesame | grep -m3 -E \"versionCode|lastUpdateTime\"' </dev/null 2>&1 | head -c 260; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo END",
+  "cmd": "echo SES_K8; B=/data/data/com.termux/files/home/Sesame-AG/backup; O=/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug; N=$O/Sesame-TK-universal-0.9.9-debug.apk; T=$(date +%s); echo Z_NEW; timeout 12 sha256sum $N 2>&1 | head -c 100; echo; echo Z_OLD_PATH; P=$(timeout 14 su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>/dev/null | sed 's/^package://' | head -1); echo \"$P\" | head -c 140; echo; echo Z_BACKUP; timeout 20 su -c \"cp -a $P $B/base.apk.pre_mountfix_$T\" </dev/null 2>&1 | head -c 120; timeout 10 ls -l $B/base.apk.pre_mountfix_$T 2>/dev/null | head -c 140; echo Z_INSTALL; timeout 75 su -c \"cmd package install -r --user 0 $N\" </dev/null 2>&1 | head -c 420; echo; echo Z_VER; timeout 16 su -c 'dumpsys package fansirsqi.xposed.sesame | grep -m3 -E \"versionCode|lastUpdateTime\"' </dev/null 2>&1 | head -c 260; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:22:40Z",
+  "request_id": "e7fc4f24-e981-4f9c-aa7c-086c6e42663f"
+}
