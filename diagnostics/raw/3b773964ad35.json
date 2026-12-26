@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:15:40Z",
+  "schema_version": "2",
+  "cmd_id": "3b773964ad35",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3b773964ad35",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V53A_BEGIN]\n[V53A_BEGIN]\n[V53A_JSON] {\"world_content.json\": null, \"rooms.json\": null, \"minigame.json\": null, \"world.json\": null, \"evo.json\": null, \"pet_evolution.jsonl\": null, \"kw\": {\"scene_route\": 0, \"haru/\": 9, \"world_content\": 0, \"minigame\": 0, \"rooms\": 0, \"preference\": 0}, \"kw_scan_bytes\": 1500221, \"eps\": {\"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_class\\\": \\\"trusted\\\", \\\"cooldown_unti\"], \"18914\": [200, \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\", \\\"pcm\\\": \\\"/sdcard/Android/data/com.lx04.capsule/files/pcm\\\", \\\"dev\\\": \\\"19\"], \"18915\": [200, \"{\\\"kokoro\\\": false, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 8, \\\"sid\\\": 11, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 27}\"], \"19050\": [200, \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 3958, \\\"hits\\\": 0, \\\"last_rms\\\": 1961.9, \\\"vad_rms\\\": 600}\"]}, \"mqtt\": \"LISTEN\", \"world_keys\": []}\n[V53A_END]\nEND\n[V53A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:15:34Z",
+    "elapsed_ms": 930,
+    "cmd_sha256": "6a378a1a7ce68e06",
+    "cmd_len": 1382,
+    "cmd_head": "echo [V53A_BEGIN]; echo [V53A_BEGIN]; timeout 60 python3 -c "
+  }
+}
