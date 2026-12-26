@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "7728879a8462",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V50B_BEGIN]\n[V50B_BEGIN]\n[V50B_END]\nEND\n[V50B_END]\nEND\n",
+  "output_b64": "W1Y1MEJfQkVHSU5dCltWNTBCX0JFR0lOXQpbVjUwQl9FTkRdCkVORApbVjUwQl9FTkRdCkVORAo=",
+  "stderr": "tail: invalid number of lines: ‘1).read().strip(),\\n desk_log_bytes:os.path.getsize(D+desk.log) if os.path.exists(D+desk.log) else -1},ensure_ascii=True))\\n\"\"\"\\np=subprocess.run([\"adb\",\"-s\",DEV,\"shell\",\"/data/data/com.termux/files/usr/bin/python3 -c \\\\x27\"+LXPY.replace(\"\\\\x27\",\"\\\\x27\\\\\\\\x27\\\\x27\")+\"\\\\x27\"],capture_output=True,text=True,timeout=45)\\nO[\"LX\"]=(p.stdout or \"\").strip()[:3800] or (\"ERR:\"+(p.stderr or \"\")[:150])\\nprint(\"[V50B_JSON] \"+json.dumps(O,ensure_ascii=True)[:4200])\\n’\n  File \"<string>\", line 39\n    LXPY=r\"\"\"\n         ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 66)\n",
+  "received_at": "2026-12-26T05:29:07Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
