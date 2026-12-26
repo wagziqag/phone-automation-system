@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:49:06Z",
+  "schema_version": "2",
+  "cmd_id": "caa2fdc3c1d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "caa2fdc3c1d0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J8\n27:    private static final int MAX_RUNS_PER_HOUR = 6;\n153:            // 实验预算：滑动一小时窗口内最多 MAX_RUNS_PER_HOUR 轮\n155:            if (runWindow.size() >= MAX_RUNS_PER_HOUR) {\n157:                ExploreLog.i(\"AutoResearch 触及小时预算 \" + MAX_RUNS_PER_HOUR + \" 轮，本轮跳过\");\nZ_BODY\n        long now = System.currentTimeMillis();\n        try {\n            // 学习闭环 ④：低频回填已采纳候选的实测效果\n            if (state.getIteration() % 5 == 0) {\n                OutcomeTracker.get().scan();\n            }\n            // A6 风控闸门：账号级冷却生效期间不产生任何新实验动作\n            if (fansirsqi.xposed.sesame.hook.CooldownManager.isGlobalBlocked()) {\n                state.recordResult(\"(risk-gate)\", 0.0d, \"deferred\");\n                currentBackoffMs = MAX_BACKOFF_MS;\n                ExploreLog.w(\"AutoResearch 跳过本轮：账号级冷却生效中\");\n                return;\n            }\n            // 实验预算：滑动一小时窗口内最多 MAX_RUNS_PER_HOUR 轮\n            purgeRunWindow(now);\n            if (runWindow.size() >= MAX_RUNS_PER_HOUR) {\n                state.recordResult(\"(budget)\", 0.0d, \"deferred\");\n                ExploreLog.i(\"AutoResearch 触及小时预算 \" + MAX_RUNS_PER_HOUR + \" 轮，本轮跳过\");\n                return;\n            }\n            java.util.List<String> candidates = HypothesisGenerator.nextCandidates(3);\n            if (candidates == null || candidates.isEmpty()) {\n                state.recordResult(\"(无候选)\", 0.0d, \"inconclusive\");\n                return;\n            }\n            // 候选轮转：从上次位置继续，避免每轮都试第一个\n            int idx = cursor % candidates.size();\n            cursor++;\n            String candidate = candidates.get(idx);\n            runWindow.add(Long.valueOf(now));\n            state.beginRun(candidate);END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:49:01Z",
+    "elapsed_ms": 77,
+    "cmd_sha256": "9f0c37d5638cbe2d",
+    "cmd_len": 327,
+    "cmd_head": "echo SES_J8; F=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
