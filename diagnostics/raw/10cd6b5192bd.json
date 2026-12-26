@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:21:56Z",
+  "schema_version": "2",
+  "cmd_id": "10cd6b5192bd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "10cd6b5192bd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P49A_BEGIN\n[TS]\n2026-12-26T03:21:47Z\n[MI9_SOC]\nmsmnile\n\n\nHardware\t: Qualcomm Technologies, Inc SM8150\n[MI9_PORTS]\n18915 0\n18918 0\n18919 111\n18914 0\n18901 0\n18200 0\n1883 0\n5353 111\n[PIPER_ASSETS]\n[TTS_MODELS]\n207M\t/data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1\n119M\t/data/data/com.termux/files/home/asr/tts\nLICENSE\nREADME.md\ndate-zh.fst\ndict\nespeak-ng-data\nlexicon-gb-en.txt\nlexicon-us-en.txt\nlexicon-zh.txt\nmodel.int8.onnx\nnumber-zh.fst\nphone-zh.fst\ntokens.txt\nvoices.bin\n[ICMP_MI9_TO_LX04]\n\n--- 192.168.43.103 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1001ms\nrtt min/avg/max/mdev = 8.925/9.557/10.190/0.640 ms\n[MDNS]\n[MI9_IP]\n[CFG_SRC]\n    def do_GET(self):\n        u = urllib.parse.urlparse(self.path)\n        q = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}\n\n        if u.path == \"/health\":\n            return self._json({\"kokoro\": TTS[\"obj\"] is not None, \"cfg\": CFG, \"err\": TTS[\"err\"]})\n\n        if u.path == \"/cfg\":\n            need_restart = False\n            if q:\n                if \"mode\" in q and q[\"mode\"] in (\"kokoro\", \"hybrid\", \"vits\"):\n                    CFG[\"mode\"] = q[\"mode\"]\n                if \"max\" in q:\n                    try:\n                        CFG[\"max\"] = max(0, min(999, int(q[\"max\"])))\n                    except Exception:\n                        pass\n                if \"sid\" in q:\n                    try:\n                        sid = int(q[\"sid\"])\n                        lim = TTS[\"obj\"].num_speakers if TTS[\"obj\"] else 103\n                        if 0 <= sid < lim:\n                            CFG[\"sid\"] = sid\n                    except Exception:\n                        pass\n                if \"threads\" in q:\n                    try:\n                        t = max(1, min(8, int(q[\"threads\"])))\n                        if t != CFG[\"threads\"]:\n                            CFG[\"threads\"] = t\n                            need_restart = True\n                    except Exception:\n                        pass\n                save_cfg()\n                print(\"CFG_SET \" + json.dumps(CFG), flush=True)\n            return self._json({\"cfg\": CFG,\n                               \"kokoro\": TTS[\"obj\"] is not None,\n[CACHEKEY_PUB]\n24:CACHE = os.path.expanduser(\"~/tts_cache\")\n25:os.makedirs(CACHE, exist_ok=True)\n188:    key = hashlib.md5((\"KO|\" + text + \"|\" + voice + \"|\" + str(CFG[\"sid\"])).encode(\"utf-8\")).hexdigest()\n189:    wav = os.path.join(CACHE, key + \".wav\")\n[END]\nYB_P49A_END\nYB_P49A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:21:48Z",
+    "elapsed_ms": 1476,
+    "cmd_sha256": "1df4a2909d05f47e",
+    "cmd_len": 1885,
+    "cmd_head": "echo YB_P49A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
