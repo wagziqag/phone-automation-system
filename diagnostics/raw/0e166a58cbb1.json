@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:05:50Z",
+  "schema_version": "2",
+  "cmd_id": "0e166a58cbb1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0e166a58cbb1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P48A_BEGIN\n[TS]\n2026-12-26T03:05:41Z\n[MI9_IP]\n[MI9_LISTEN]\nERR /proc/net/tcp PermissionError\nERR /proc/net/tcp6 PermissionError\n[MI9_EP]\n18915 200 b'{\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}'\n18914 200 b'{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\"'\n18918 200 b'ok'\n18901 200 b'{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\":'\n18200 200 b'{\"status\":\"ok\"}'\nMQTT1883 0\n[MI9_PS]\nu0_a264  12548     1  0  2022 ?        00:00:03 mosquitto -c /data/data/com.termux/files/home/mqtt.conf -d\nu0_a264  12569     1  3  2022 ?        00:03:05 python3 /data/data/com.termux/files/home/lx04/asrd.py\nu0_a264  12585     1  7  2022 ?        00:06:50 python3 /data/data/com.termux/files/home/sherpa_tts_server.py\nu0_a264  12600 12544  0  2022 ?        00:00:00 mosquitto_sub -h 127.0.0.1 -v -t cam/+/cmd -t cam/+/state -t lx04/+/cmd -t lx04/+/state -t sensor/+/state\nu0_a264  16344     1  0  2022 ?        00:00:00 sh /data/data/com.termux/files/home/99-tts.sh\nu0_a264  31680     1 14  2022 ?        00:03:59 python3 /data/data/com.termux/files/home/ttsd_kokoro.py\n[MQTT_CONF]\n[END]\nYB_P48A_END\nYB_P48A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:05:41Z",
+    "elapsed_ms": 389,
+    "cmd_sha256": "dbfbe02632658dcc",
+    "cmd_len": 2309,
+    "cmd_head": "echo YB_P48A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
