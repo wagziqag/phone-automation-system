@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:59:54Z",
+  "schema_version": "2",
+  "cmd_id": "a785f2cd8841",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a785f2cd8841",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V54B2_BEGIN]\n[V54B2_BEGIN]\n[V54B2_JSON] {\"lx04\": {\"dev\": [200, \"{\\\"ok\\\":true,\\\"seq\\\":122,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798271977292}\"], \"dump\": [200, \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.xiaomi.micolauncher\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"15:59\\\",\\\"cls\\\":\\\"TextView\\\",\\\"click\\\":false,\\\"editable\\\":false,\\\"b\\\":[0,120,800,322]},{\\\"t\\\":\\\"12\\u670826\\u65e5 \\u5468\\u516d\\\"\"], \"desk\": [200, \"<!doctype html><html lang=\\\"zh-CN\\\"><head><meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width,initial-scale=1\\\">\\n<title>haru \\u00b7 \\u684c\\u9762</t\"]}, \"adb_devices\": \"List of devices attached\\n192.168.43.103:5555\\tdevice\"}\n[V54B2_END]\nEND\n[V54B2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:59:51Z",
+    "elapsed_ms": 404,
+    "cmd_sha256": "ce3e91bf5bcbb8ac",
+    "cmd_len": 742,
+    "cmd_head": "echo [V54B2_BEGIN]; echo [V54B2_BEGIN]; timeout 60 python3 -"
+  }
+}
