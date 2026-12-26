@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:19:54Z",
+  "schema_version": "2",
+  "cmd_id": "01d5ee478966",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "01d5ee478966",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K5\nZ_RPCOBS_LOG\nZ_CNT\n0\nZ_HEALTH\nAGE 72 WIN 12 OK True ERR None FEED 441\nTOP []\nZ_EXT80\n        if (initialized) {\n            ExploreLog.i(TAG + \" 已初始化，跳过\");\n            return;\n        }\n        initialized = true;\n        // === G6: 启动时加载 explore 配置（修复配置加载断链） ===\n        fansirsqi.xposed.sesame.data.state.ExploreConfig.loadFromDisk();\n        ExploreLog.i(TAG + \" ExploreConfig loaded, enabled=\" + fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled());\n\n        // === JsHook 适配层：版本漂移闭环 ===\n        try {\n            fansirsqi.xposed.sesame.extension.jshook.JsHookAdapter.install(ctx);\n        } catch (Throwable t) {\n            ExploreLog.w(TAG + \" JsHookAdapter install failed: \" + t.getMessage());\n     Z_TREETS\nKEYS ['version', 'generatedAt', 'updatedAt', 'nodes', 'count']\nMTIME 109\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:19:51Z",
+    "elapsed_ms": 3017,
+    "cmd_sha256": "3015b760837e5c55",
+    "cmd_len": 1226,
+    "cmd_head": "echo SES_K5; echo Z_RPCOBS_LOG; timeout 18 su -c 'logcat -d "
+  }
+}
