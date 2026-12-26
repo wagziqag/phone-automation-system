@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L18; D=/data/data/com.termux/files/home/Sesame-AG; O=$D/app/build/outputs/apk/debug; echo Z_BUILD; timeout 12 tail -4 $D/backup/gradle_evsample.log | head -c 250; echo Z_INSTALL; timeout 70 su -c \"cmd package install -r --user 0 $O/Sesame-TK-universal-0.9.9-debug.apk\" </dev/null 2>&1 | head -c 180; echo; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 120; echo; sleep 12; timeout 15 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo; echo Z_STATE; timeout 20 python3 -c 'import json; r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"ITER\",r.get(\"iteration\"),\"ACC\",r.get(\"accepted\"),\"VERD\",r.get(\"lastVerdict\"),\"LC\",str(r.get(\"lastCandidate\"))[:80])' 2>&1 | head -c 220; echo END",
+  "cmd": "echo SES_L18; D=/data/data/com.termux/files/home/Sesame-AG; O=$D/app/build/outputs/apk/debug; echo Z_BUILD; timeout 12 tail -4 $D/backup/gradle_evsample.log | head -c 250; echo Z_INSTALL; timeout 70 su -c \"cmd package install -r --user 0 $O/Sesame-TK-universal-0.9.9-debug.apk\" </dev/null 2>&1 | head -c 180; echo; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 120; echo; sleep 12; timeout 15 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo; echo Z_STATE; timeout 20 python3 -c 'import json; r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"ITER\",r.get(\"iteration\"),\"ACC\",r.get(\"accepted\"),\"VERD\",r.get(\"lastVerdict\"),\"LC\",str(r.get(\"lastCandidate\"))[:80])' 2>&1 | head -c 220; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:00:45Z",
+  "request_id": "6b646d51-6169-4665-895d-3305833121f3"
+}
