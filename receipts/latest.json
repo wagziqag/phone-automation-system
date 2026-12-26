@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "61e77dfff674",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "SES_I12\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 3\nCANARY_FORCE_END\nZ_STATE\nITER 2001 ACC 0 UID 10246 VERD deferred\nSEEN 2991 TREE_AGE 46\nEV_N 200 GAIN 0 EV_AGE 1524\nCS_HIT 306 PASS 24 LAST ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nGATE {\"promotable\": 12, \"hold\": 531, \"blocked\": 0, \"reject\": 2, \"covered\": 43, \"effective\": 59}\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK True\nBRIDGE_8080 404\nAGE research_state.json 33\nAGE canary_schedule.json 2\nAGE dryrun_history.json 2\nITER 2001 ACC 0 WRITER_UID 10246\nCS_HIT 306 PASS 24 LAST ['CANARY_PASS', 'CANARY_PASS', 'CANARY_PASS']\nLAST12_OK 7\nHOST_END\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2001 d_iter 167\naccepted 0 nonzero_gain 0 seen_delta 0\nlastVerdict deferred ev_last inconclusive\nDOD_END\nEND\n",
-  "output_b64": "U0VTX0kxMgpaX0ZPUkNFCkNBTkFSWV9GT1JDRV9CRUdJTgpGT1JDRSAzIDMKQ0FOQVJZX0ZPUkNFX0VORApaX1NUQVRFCklURVIgMjAwMSBBQ0MgMCBVSUQgMTAyNDYgVkVSRCBkZWZlcnJlZApTRUVOIDI5OTEgVFJFRV9BR0UgNDYKRVZfTiAyMDAgR0FJTiAwIEVWX0FHRSAxNTI0CkNTX0hJVCAzMDYgUEFTUyAyNCBMQVNUIFsnQ0FOQVJZX1BBU1MnLCAnQ0FOQVJZX1BBU1MnLCAnQ0FOQVJZX1BBU1MnXQpHQVRFIHsicHJvbW90YWJsZSI6IDEyLCAiaG9sZCI6IDUzMSwgImJsb2NrZWQiOiAwLCAicmVqZWN0IjogMiwgImNvdmVyZWQiOiA0MywgImVmZmVjdGl2ZSI6IDU5fQpaX0hPU1QKSE9TVF9CRUdJTgpQT05HIFRydWUgQUxJUEFZX1JVTk5JTkcgVHJ1ZSBKQVZBX09LIFRydWUKQlJJREdFXzgwODAgNDA0CkFHRSByZXNlYXJjaF9zdGF0ZS5qc29uIDMzCkFHRSBjYW5hcnlfc2NoZWR1bGUuanNvbiAyCkFHRSBkcnlydW5faGlzdG9yeS5qc29uIDIKSVRFUiAyMDAxIEFDQyAwIFdSSVRFUl9VSUQgMTAyNDYKQ1NfSElUIDMwNiBQQVNTIDI0IExBU1QgWydDQU5BUllfUEFTUycsICdDQU5BUllfUEFTUycsICdDQU5BUllfUEFTUyddCkxBU1QxMl9PSyA3CkhPU1RfRU5EClpfRE9ECkRPRF9CRUdJTgp3cml0ZXJfdWlkIDEwMjQ2IGl0ZXIgMjAwMSBkX2l0ZXIgMTY3CmFjY2VwdGVkIDAgbm9uemVyb19nYWluIDAgc2Vlbl9kZWx0YSAwCmxhc3RWZXJkaWN0IGRlZmVycmVkIGV2X2xhc3QgaW5jb25jbHVzaXZlCkRPRF9FTkQKRU5ECg==",
-  "stderr": "",
-  "received_at": "2026-12-26T02:02:59Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "ce3f73a5652e",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-26T02:08:26Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
