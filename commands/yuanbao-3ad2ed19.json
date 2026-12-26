@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K12; echo Z_LSPLOG; timeout 18 su -c 'logcat -d </dev/null | grep -iE \"lsposed|Loading module|Loaded module|module loaded\" | tail -14' 2>&1 | head -c 1000; echo Z_EXTLOG; timeout 18 su -c 'logcat -d </dev/null | grep -E \"\\[ExtensionModule\\]\" | tail -14' 2>&1 | head -c 1000; echo Z_CFGLOAD; timeout 16 su -c 'logcat -d </dev/null | grep -iE \"ExploreConfig loaded|ExploreConfig: loadFromDisk\" | tail -6' 2>&1 | head -c 400; echo Z_LSPDIR; timeout 16 su -c 'ls -lt /data/adb/lsposed 2>/dev/null | head -8; ls -lt /data/misc/lsposed 2>/dev/null | head -6' 2>&1 | head -c 500; echo END",
+  "cmd": "echo SES_K12; echo Z_LSPLOG; timeout 18 su -c 'logcat -d </dev/null | grep -iE \"lsposed|Loading module|Loaded module|module loaded\" | tail -14' 2>&1 | head -c 1000; echo Z_EXTLOG; timeout 18 su -c 'logcat -d </dev/null | grep -E \"\\[ExtensionModule\\]\" | tail -14' 2>&1 | head -c 1000; echo Z_CFGLOAD; timeout 16 su -c 'logcat -d </dev/null | grep -iE \"ExploreConfig loaded|ExploreConfig: loadFromDisk\" | tail -6' 2>&1 | head -c 400; echo Z_LSPDIR; timeout 16 su -c 'ls -lt /data/adb/lsposed 2>/dev/null | head -8; ls -lt /data/misc/lsposed 2>/dev/null | head -6' 2>&1 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:30:26Z",
+  "request_id": "3ad2ed19-d4e5-4c45-91d4-c880908fca71"
+}
