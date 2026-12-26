@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I3; echo Z_SU_START; timeout 18 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 300; echo; sleep 4; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 220; echo; echo Z_SU_PKGPATH; timeout 12 su -c 'pm path com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 220; echo; echo Z_SU_VER; timeout 14 su -c 'dumpsys package com.eg.android.AlipayGphone | grep -m4 -E \"versionCode|versionName\"' </dev/null 2>&1 | head -c 260; echo; echo Z_SU_STOPPED; timeout 12 su -c 'pm dump com.eg.android.AlipayGphone | grep -m3 -iE \"stopped|suspended\"' </dev/null 2>&1 | head -c 200; echo; echo Z_SU_LSP; timeout 12 su -c 'ls /data/adb/modules 2>/dev/null | head -20' </dev/null 2>&1 | head -c 300; echo; echo Z_SU_PKGS; timeout 12 su -c 'pm list packages -3 2>/dev/null | grep -iE \"lsposed|sesame\"' </dev/null 2>&1 | head -c 240; echo; echo END",
+  "cmd": "echo SES_I3; echo Z_SU_START; timeout 18 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 300; echo; sleep 4; echo Z_8080; curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 220; echo; echo Z_SU_PKGPATH; timeout 12 su -c 'pm path com.eg.android.AlipayGphone' </dev/null 2>&1 | head -c 220; echo; echo Z_SU_VER; timeout 14 su -c 'dumpsys package com.eg.android.AlipayGphone | grep -m4 -E \"versionCode|versionName\"' </dev/null 2>&1 | head -c 260; echo; echo Z_SU_STOPPED; timeout 12 su -c 'pm dump com.eg.android.AlipayGphone | grep -m3 -iE \"stopped|suspended\"' </dev/null 2>&1 | head -c 200; echo; echo Z_SU_LSP; timeout 12 su -c 'ls /data/adb/modules 2>/dev/null | head -20' </dev/null 2>&1 | head -c 300; echo; echo Z_SU_PKGS; timeout 12 su -c 'pm list packages -3 2>/dev/null | grep -iE \"lsposed|sesame\"' </dev/null 2>&1 | head -c 240; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T01:52:00Z",
+  "request_id": "cfd6c993-5f7d-43fe-838f-e33b95a4ffc6"
+}
