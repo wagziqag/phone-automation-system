@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K14; echo Z_LSPLOG1222; timeout 16 su -c 'cat /data/adb/lspd/log/modules_2026-12-26T12:22:25.286.log' </dev/null 2>&1 | head -c 1200; echo Z_LSPLOG1153; timeout 16 su -c 'cat /data/adb/lspd/log/modules_2026-12-26T11:53:10.342.log' </dev/null 2>&1 | head -c 800; echo Z_MODCFG; timeout 16 su -c 'ls -l /data/adb/lspd/config/' </dev/null 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_K14; echo Z_LSPLOG1222; timeout 16 su -c 'cat /data/adb/lspd/log/modules_2026-12-26T12:22:25.286.log' </dev/null 2>&1 | head -c 1200; echo Z_LSPLOG1153; timeout 16 su -c 'cat /data/adb/lspd/log/modules_2026-12-26T11:53:10.342.log' </dev/null 2>&1 | head -c 800; echo Z_MODCFG; timeout 16 su -c 'ls -l /data/adb/lspd/config/' </dev/null 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:34:32Z",
+  "request_id": "cdc84060-360d-4ec0-9b40-a89bfd4ab8e2"
+}
