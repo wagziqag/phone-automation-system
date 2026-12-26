@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:57:54Z",
+  "schema_version": "2",
+  "cmd_id": "4d99ca015ddb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4d99ca015ddb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I7\nZ_SU_FRONT\nStarting: Intent { flg=0x400000 cmp=com.eg.android.AlipayGphone/.AlipayLogin }\nWarning: Activity not started, its current task has been brought to the front\n\nZ_RESUMED\n    mResumedActivity: ActivityRecord{d8892de u0 com.eg.android.AlipayGphone/.AlipayLogin t95138}\n\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798250271, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\": \"支付宝进程未运行，Java 侧握手通道不可达\"}}\nZ_RISKTAX\nFAIL_N 56\nERRS {\"offline\": 37, \"empty_result\": 18, \"risk_policy_c3_deny\": 1}\nZ_SEEN\nSEEN 2991 AGE 103\nITER 2001 ACC 0 VERD deferred\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:57:51Z",
+    "elapsed_ms": 4504,
+    "cmd_sha256": "dfdf22d41d727844",
+    "cmd_len": 1403,
+    "cmd_head": "echo SES_I7; echo Z_SU_FRONT; timeout 18 su -c 'am start --u"
+  }
+}
