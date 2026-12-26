@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P8; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_REQMGR; F=$(timeout 14 find $D -name 'RequestManager.java' 2>/dev/null | head -1); echo \"$F\"; timeout 12 grep -nE 'public static|requestStringForDebug|requestString' \"$F\" | head -24 | head -c 1300; echo Z_OBSHOOK; timeout 14 grep -nE 'findAndHookMethod|requestObject|observe\\(|hookRequestObject' $D/hook/rpc/bridge/RpcObserveAdapter.java $D/data/state/ExploreRegistry.java 2>/dev/null | head -22 | head -c 1200; echo Z_ADAPTER; timeout 14 grep -rln 'RpcObserveAdapter' $D --include=*.java 2>/dev/null | head -8 | head -c 400; echo END",
+  "cmd": "echo SES_P8; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_REQMGR; F=$(timeout 14 find $D -name 'RequestManager.java' 2>/dev/null | head -1); echo \"$F\"; timeout 12 grep -nE 'public static|requestStringForDebug|requestString' \"$F\" | head -24 | head -c 1300; echo Z_OBSHOOK; timeout 14 grep -nE 'findAndHookMethod|requestObject|observe\\(|hookRequestObject' $D/hook/rpc/bridge/RpcObserveAdapter.java $D/data/state/ExploreRegistry.java 2>/dev/null | head -22 | head -c 1200; echo Z_ADAPTER; timeout 14 grep -rln 'RpcObserveAdapter' $D --include=*.java 2>/dev/null | head -8 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T08:05:36Z",
+  "request_id": "bb53cfc4-7229-405b-b0a3-2199eb9b1e33"
+}
