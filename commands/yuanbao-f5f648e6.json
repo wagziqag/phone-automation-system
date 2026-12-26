@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K30; O=/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug; echo Z_INSTALL; timeout 70 su -c \"cmd package install -r --user 0 $O/Sesame-TK-universal-0.9.9-debug.apk\" </dev/null 2>&1 | head -c 200; echo; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 130; echo; sleep 12; timeout 15 python3 /data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo; echo END",
+  "cmd": "echo SES_K30; O=/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug; echo Z_INSTALL; timeout 70 su -c \"cmd package install -r --user 0 $O/Sesame-TK-universal-0.9.9-debug.apk\" </dev/null 2>&1 | head -c 200; echo; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 130; echo; sleep 12; timeout 15 python3 /data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T05:08:17Z",
+  "request_id": "f5f648e6-c2f0-4b99-934f-a9a60b07aa2d"
+}
