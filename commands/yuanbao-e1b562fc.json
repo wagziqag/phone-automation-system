@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J22; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; echo Z_SKIPLOG; timeout 18 su -c 'logcat -d -t 6000 </dev/null | grep -F \"跳过禁用扩展\" | tail -12' 2>&1 | head -c 600; echo Z_OKLOG; timeout 18 su -c 'logcat -d -t 6000 </dev/null | grep -F \"编排器\" | tail -6' 2>&1 | head -c 400; echo Z_543; timeout 12 sed -n '535,552p' $F | head -c 700; echo Z_LOADREG; timeout 12 grep -nE 'loadRegistry|saveRegistry|setEnabled\\(' $F | head -14 | head -c 600; echo END",
+  "cmd": "echo SES_J22; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; echo Z_SKIPLOG; timeout 18 su -c 'logcat -d -t 6000 </dev/null | grep -F \"跳过禁用扩展\" | tail -12' 2>&1 | head -c 600; echo Z_OKLOG; timeout 18 su -c 'logcat -d -t 6000 </dev/null | grep -F \"编排器\" | tail -6' 2>&1 | head -c 400; echo Z_543; timeout 12 sed -n '535,552p' $F | head -c 700; echo Z_LOADREG; timeout 12 grep -nE 'loadRegistry|saveRegistry|setEnabled\\(' $F | head -14 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:21:21Z",
+  "request_id": "e1b562fc-93f4-432b-944f-2794213dc597"
+}
