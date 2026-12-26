@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:37:33Z",
+  "schema_version": "2",
+  "cmd_id": "0140ff0f389b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0140ff0f389b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V48A_BEGIN]\n[V48A_BEGIN]\n[V48A_JSON] {\"find_mi9\": \"/data/data/com.termux/files/home/capsule/assets/avatar.html\\n/data/data/com.termux/files/home/hotpub/avatar.html\\n/data/data/com.termux/files/home/_msgtap2/lx04/avatar.html\\n/data/data/com.termux/files/home/desktop_v3.html\\n/data/data/com.termux/files/home/avatar.json\\n/data/data/com.termux/files/home/freellmapi/docs/index.html\\n/data/data/com.termux/files/home/freellmapi/client/dist/index.html\\n/data/data/com.termux/files/home/freellmapi/client/index.html\\n/data/data/com.termux/files/home/tts_cfg.json\", \"find_lx04\": \"/data/data/com.termux/files/home/lx04/face/www/index.html\", \"piper_dir\": \"total 14064\\n-rw-------. 1 u0_a264 u0_a264      767 Dec 26 11:31 lex_A_full.txt\\n-rw-------. 1 u0_a264 u0_a264      525 Dec 26 11:31 lex_B_basic.txt\\n-rw-------. 1 u0_a264 u0_a264   360983 Dec 26 11:38 lex_full.txt\\n-rw-------. 1 u0_a264 u0_a264      717 Dec 26 11:29 piper_lex.txt\\ndrwx------. 3 u0_a264 u0_a264     4096 Dec 24  2024 vits-piper-zh_CN-huayan-medium\\ndrwx------. 2 u0_a264 u0_a264     4096 Apr 27  2026 vits-piper-zh_CN-xiao_ya-medium-int8\\n-rw-------. 1 u0_a264 u0_a264 14016124 Dec 26 11:58 xiaoya_int8.tar.bz2\\n/data/data/com.termux/files/home/asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json\\n/data/data/com.termux/files/home/asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx\\n/data/data/com.termux/files/home/asr/tts_piper/vits-piper-zh_CN-xiao_ya-medium-int8/zh_CN-xiao_ya-medium.onnx\\n/data/data/com.termux/files/home/asr/tts_piper/vits-piper-zh_CN-xiao_ya-medium-int8/zh_CN-xiao_ya-medium.onnx.json\", \"tts_cfg\": {\"exists\": true, \"raw\": \"{\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 10, \\\"sid\\\": 10, \\\"threads\\\": 4}\"}, \"health\": [200, \"{\\\"kokoro\\\": false, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 10, \\\"sid\\\": 10, \\\"threads\\\": 4}, \"], \"cfg_ep\": [200, \"{\\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 10, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"kokoro\\\": false, \"], \"kokoro_src\": {\"bytes\": 11452, \"try_piper\": true, \"mode_piper\": true, \"cfg_white\": true, \"L2D\": false, \"piper_lines\": [\"PIPER = \\\"http://127.0.0.1:18919/tts\\\"\", \"\\\"mode\\\": \\\"piper\\\",       # piper | kokoro | hybrid | vits\", \"def try_piper(text, wav):\", \"r = urllib.request.urlopen(PIPER + \\\"?text=\\\" + q, timeout=15)\", \"print(\\\"PIPER_FALL \\\" + repr(e)[:100], flush=True)\", \"if CFG.get(\\\"mode\\\") in (\\\"piper\\\", \\\"auto\\\"):\", \"if try_piper(text, wav):\", \"return wav, \\\"piper\\\"\"]}, \"capsule_ep\": {\"18901_health\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"t\"], \"18999_from_mi9\": [-1, \"URLError:<urlopen error [Errno 111] Connection re\"], \"18917_health\": [200, \"{\\\"ok\\\":true,\\\"vol\\\":11,\\\"max\\\":20,\\\"hud\\\":\\\"/storage/emulated/0/Android/data/com.lx04.ca\"]}, \"facts_ver\": \"v29.24\"}\n[V48A_END]\nEND\n[V48A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:37:28Z",
+    "elapsed_ms": 6036,
+    "cmd_sha256": "0720ed3c0d0c2f93",
+    "cmd_len": 2223,
+    "cmd_head": "echo [V48A_BEGIN]; echo [V48A_BEGIN]; timeout 75 python3 -c "
+  }
+}
