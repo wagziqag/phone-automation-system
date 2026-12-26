@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V53C_BEGIN]; echo [V53C_BEGIN]; timeout 60 python3 -c '\nimport os,json\nH=os.environ.get(\"HOME\",\".\");hits=[];files=[]\nfor e in sorted(os.listdir(H)):\n p=os.path.join(H,e)\n if not os.path.isfile(p) or not e.endswith((\".py\",\".sh\",\".json\",\".jsonl\")):continue\n try:t=open(p,encoding=\"utf-8\",errors=\"replace\").read()[:20000]\n except Exception:continue\n if \"haru/\" in t:\n  files.append(e)\n  for line in t.splitlines():\n   if \"haru/\" in line and len(hits)<12:hits.append({\"f\":e,\"l\":line.strip()[:130]})\nprint(\"[V53C_JSON] \"+json.dumps({\"files\":files,\"hits\":hits},ensure_ascii=True)[:1800])\n' </dev/null; echo [V53C_END]; echo END; echo [V53C_END]; echo END"
+}
