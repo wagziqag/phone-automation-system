@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_146x_v55",
-  "updated_at": "2026-12-26 14:5x CST (v55 world view fold)",
+  "checkpoint_id": "ckpt_20261226_152x_v56",
+  "updated_at": "2026-12-26 15:0x CST (v56 feasibility plan fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AFTER adb recovers: am start -n com.lx04.capsule/.DesktopActivity then NEW-mark screencap -> user eye-green on world canvas (checklist green != screen green). Confirm worldgen.py push() mode-preserve landed else 300s evolution wipes mode. Say 回家/工作 to verify v54 dual-scene + WORLD_VIEW layer. Parallel still pending: 18918 restore, 18999 root cause, piper CFG[max], A6/F3/C1 registration, B1-1/A6 mutex. Read state/CONFIG_INDEX.json sections 8/9/10 before ANY config work. Zero new ports, no replay, refresh pending with NEW marks.",
+    "next_action": "COORDINATE concurrent writers FIRST. S0 (mutually exclusive batches): (1) worldgen.py whitelist GET-merge-set + one --loop survival acceptance, (2) 18999 root cause, (3) adb recovery + am start .DesktopActivity + NEW-mark screencap -> user eye-green on world canvas. Then S1 gate trio + schema_ver/msg_id/ttl into existing registries, S2 18901 idle world_patch, S3 room_spec (size_gate), S4 game_spec, S5 feedback/shadow/A-B, S6 product layer. Before ANY config work read state/CONFIG_INDEX.json sections 8/9/10/11. Zero new ports, no replay, refresh pending with NEW marks. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -183,7 +183,8 @@
     "home_work_v54": "voice -> fastpath.answer -> 18917 /world?set= -> world.json mode -> desktop poll 4000ms -> #panel/bubble branch; V1 stamped, V2-V4 output_pending",
     "scene_v54": "/dev seq=100 at 05:41:18Z; world.json rev=1798263482 n=833 gen=2704; 18999=111; 18918=111",
     "world_v55": "world_view.html 4149B sha 27977bcba6a6; desktop_v3.html 11514B sha 11f75d31ae70; /desk 200 11514B; world.json gen=2704 rev=1798267384 mode re-set world",
-    "display_limit_v55": "adb device offline on P55L; real front screen = ZeroTermux keyboard + haru; world canvas front-screen eye-green pending"
+    "display_limit_v55": "adb device offline on P55L; real front screen = ZeroTermux keyboard + haru; world canvas front-screen eye-green pending",
+    "pet_plan_v56": "design_only registered; no real_state change this round; 18918=111, 18999=111, worldgen mode-preserve patch not landed"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -470,10 +471,19 @@
       "haru_虚拟世界展示.png",
       "haru_真机虚拟世界截屏.jpg",
       "state/CONFIG_INDEX.json section_10"
+    ],
+    "pet_plan_v56": "FEASIBLE zero-new-port design_only; four new capabilities = MI9 JSON configs on 18901->gate->18917 /world?set=->world.json->poll(4000ms)->Canvas",
+    "blockers_v56": "worldgen 300s wipes fields (v55 OLD_MODE None); front-screen eye-green pending (adb offline); 18999=111; concurrent writers",
+    "shapes_v56": "world_patch(config not pixels) / game_spec(MI9 DSL + probe sequence, game is data) / room_spec(slots + LRU atlas) / offline evolution loop (no online weight mutation)",
+    "stages_v56": "S0 blockers -> S1 gate -> S2 world_patch -> S3 rooms -> S4 games -> S5 feedback+shadow+A/B -> S6 product layer; one variable per batch, mutex flagged",
+    "guard_v56": "no device command this round; no new port/APK/plugin/model/resident; sensitive trusted-only+503; checklist green != screen green != listening green",
+    "design_index_v56_files": [
+      "v56_自主进化桌宠可行性方案.md",
+      "state/CONFIG_INDEX.json section_11"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 56,
+  "ledger_offset": 57,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -530,6 +540,7 @@
     "v54": "V1 stamped receipts/0821f4ca3d3f; pre-wiring probes 5 batches ok; 4 wiring variables executed with backups",
     "v54_pending": "V2/V3/V4 readback + end-to-end mode flip + user eye/ear green; catcher target occupied by concurrent ids",
     "v55": "P55B/P55J stamped landing; /desk source pinned; 5 receipts reassembled 10709B real screencap; local hi-res replica generated",
-    "v55_pending": "real-device front-screen eye-green; worldgen mode-preserve landing; adb recovery"
+    "v55_pending": "real-device front-screen eye-green; worldgen mode-preserve landing; adb recovery",
+    "v56": "pure paper analysis + ledger registration; no device verification claimed; verdict FEASIBLE conditional on S0 blockers"
   }
 }
