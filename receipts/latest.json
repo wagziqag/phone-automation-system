@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "00561537923e",
+  "id": "52680f3d67fa",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_J28\nBUILD_LAUNCHED\nStarting a Gradle Daemon, 11 busy and 2 incompatible and 1 stopped Daemons could not be reused, use --status for details\n\nEND\n",
-  "output_b64": "U0VTX0oyOApCVUlMRF9MQVVOQ0hFRApTdGFydGluZyBhIEdyYWRsZSBEYWVtb24sIDExIGJ1c3kgYW5kIDIgaW5jb21wYXRpYmxlIGFuZCAxIHN0b3BwZWQgRGFlbW9ucyBjb3VsZCBub3QgYmUgcmV1c2VkLCB1c2UgLS1zdGF0dXMgZm9yIGRldGFpbHMKCkVORAo=",
+  "output": "SES_J29\nZ_LOG\n> Task :app:mergeDebugAssets UP-TO-DATE\n> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE\n> Task :app:compressDebugAssets UP-TO-DATE\n> Task :app:processDebugMainManifest UP-TO-DATE\n> Task :app:processDebugManifest UP-TO-DATE\n> Task :app:processDebugManifestForPackage UP-TO-DATE\n> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\nZ_APKS\n-rw-------. 1 u0_a264 u0_a264 36078882 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-x86-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36198216 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36177175 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-x86_64-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36002570 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec Z_SRC\n-rw-------. 1 u0_a264 u0_a264 27428 Dec 26 11:44 app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java\n\nEND\n",
+  "output_b64": "U0VTX0oyOQpaX0xPRwo+IFRhc2sgOmFwcDptZXJnZURlYnVnQXNzZXRzIFVQLVRPLURBVEUKPiBUYXNrIDphcHA6ZGF0YUJpbmRpbmdNZXJnZURlcGVuZGVuY3lBcnRpZmFjdHNEZWJ1ZyBVUC1UTy1EQVRFCj4gVGFzayA6YXBwOmNvbXByZXNzRGVidWdBc3NldHMgVVAtVE8tREFURQo+IFRhc2sgOmFwcDpwcm9jZXNzRGVidWdNYWluTWFuaWZlc3QgVVAtVE8tREFURQo+IFRhc2sgOmFwcDpwcm9jZXNzRGVidWdNYW5pZmVzdCBVUC1UTy1EQVRFCj4gVGFzayA6YXBwOnByb2Nlc3NEZWJ1Z01hbmlmZXN0Rm9yUGFja2FnZSBVUC1UTy1EQVRFCj4gVGFzayA6YXBwOmRhdGFCaW5kaW5nR2VuQmFzZUNsYXNzZXNEZWJ1ZyBVUC1UTy1EQVRFCj4gVGFzayA6YXBwOnByb2Nlc3NEZWJ1Z1Jlc291cmNlcyBVUC1UTy1EQVRFClpfQVBLUwotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAzNjA3ODg4MiBEZWMgMjUgMDk6NDkgYXBwL2J1aWxkL291dHB1dHMvYXBrL2RlYnVnL1Nlc2FtZS1USy14ODYtMC45LjktZGVidWcuYXBrCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDM2MTk4MjE2IERlYyAyNSAwOTo0OSBhcHAvYnVpbGQvb3V0cHV0cy9hcGsvZGVidWcvU2VzYW1lLVRLLWFybTY0LXY4YS0wLjkuOS1kZWJ1Zy5hcGsKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMzYxNzcxNzUgRGVjIDI1IDA5OjQ5IGFwcC9idWlsZC9vdXRwdXRzL2Fway9kZWJ1Zy9TZXNhbWUtVEsteDg2XzY0LTAuOS45LWRlYnVnLmFwawotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAzNjAwMjU3MCBEZWMgMjUgMDk6NDkgYXBwL2J1aWxkL291dHB1dHMvYXBrL2RlYnVnL1Nlc2FtZS1USy1hcm1lYWJpLXY3YS0wLjkuOS1kZWJ1Zy5hcGsKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgNDEyODE0NTggRGVjIFpfU1JDCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDI3NDI4IERlYyAyNiAxMTo0NCBhcHAvc3JjL21haW4vamF2YS9mYW5zaXJzcWkveHBvc2VkL3Nlc2FtZS9leHRlbnNpb24vRXh0ZW5zaW9uTW9kdWxlLmphdmEKCkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-26T03:45:23Z",
+  "received_at": "2026-12-26T03:46:07Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
