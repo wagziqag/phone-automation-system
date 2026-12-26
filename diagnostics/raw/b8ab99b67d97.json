@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:42:43Z",
+  "schema_version": "2",
+  "cmd_id": "b8ab99b67d97",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b8ab99b67d97",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_N8\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798270950, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798248811\"}}\nZ_LOG\n12-26 15:37:29.001 17427 18277 I Explore : ExperimentScorer 双臂判定: feature:AntFarm:harvestProduce inconclusive (base=0,treat=0,gain=0,below_ratio) 复核=supported gain=0.00 base=0 treat=0 reason=无正增益，不采纳合理\n12-26 15:37:29.001 17427 18277 I Explore : [Config] putExtensionEnabled: feature:AntFarm:harvestProduce = false\n12-26 15:38:47.598 17427 18277 I Explore : [Config] putExtensionEnabled: feature:AntFarm:hireAnimal = true\n12-26 15:38:47.706 17427 18277 I Explore : ExperimentScorer 双臂实验开启: feature:AntFarm:hireAnimal\n12-26 15:39:17.842 17427 18277 I Explore : ExperimentScorer 双臂判定: feature:AntFarm:hireAnimal inconclusive (base=0,treat=0,gain=0,below_ratio) 复核=supported gain=0.00 base=0 treat=0 reason=无正增益，不采纳合理\n12-26 15:39:17.842 17427 18277 I Explore : [Config] putExtensionEnabled: feature:AntFarm:hireAnimal = false\n12-26 15:40:28.491  3343  3685 I Explore : [Config] putExtensionEnabled: feature:AntFarm:hireAnimal = true\n12-26 15:40:28.557  3343  3685 I Explore : ExperimentScorer 双臂实验开启: feature:AntFarmZ_STATE\nITER 2077 ACC 0 VERD inconclusive LC feature:AntFarm:rewardFriend\nRECENT [\"feature:AntForest:collectEnergy\", \"feature:AntFarm:hireAnimal\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\"]\nSEEN 3685\nGAIN 0 EAGE 27\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:42:33Z",
+    "elapsed_ms": 3413,
+    "cmd_sha256": "e61593eafaa7b549",
+    "cmd_len": 1262,
+    "cmd_head": "echo SES_N8; D=/data/data/com.termux/files/home/Sesame-AG; t"
+  }
+}
