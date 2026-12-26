@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I10; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_TAIL; timeout 12 tail -22 $D/p68_alipay_probe.py | head -c 800; echo Z_RUN; timeout 25 python3 $D/p68_alipay_probe.py </dev/null 2>&1 | head -c 240; echo; echo Z_FILE; timeout 10 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/alipay_probe.json | head -c 240; echo; echo Z_PING2; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 240; echo; echo END",
+  "cmd": "echo SES_I10; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_TAIL; timeout 12 tail -22 $D/p68_alipay_probe.py | head -c 800; echo Z_RUN; timeout 25 python3 $D/p68_alipay_probe.py </dev/null 2>&1 | head -c 240; echo; echo Z_FILE; timeout 10 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/alipay_probe.json | head -c 240; echo; echo Z_PING2; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 240; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:00:19Z",
+  "request_id": "9f175356-5591-4c0a-8a70-f226e19704f4"
+}
