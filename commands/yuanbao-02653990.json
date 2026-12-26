@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L19; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 170; echo; timeout 12 python3 -c 'import json;r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"));print(\"I\",r.get(\"iteration\"),\"A\",r.get(\"accepted\"),\"V\",r.get(\"lastVerdict\"))' 2>&1 | head -c 100; echo; timeout 12 stat -c '%y' /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 40; echo; timeout 14 su -c 'dumpsys package fansirsqi.xposed.sesame | grep -m1 lastUpdateTime' </dev/null 2>&1 | head -c 60; echo END",
+  "cmd": "echo SES_L19; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 170; echo; timeout 12 python3 -c 'import json;r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\"));print(\"I\",r.get(\"iteration\"),\"A\",r.get(\"accepted\"),\"V\",r.get(\"lastVerdict\"))' 2>&1 | head -c 100; echo; timeout 12 stat -c '%y' /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 40; echo; timeout 14 su -c 'dumpsys package fansirsqi.xposed.sesame | grep -m1 lastUpdateTime' </dev/null 2>&1 | head -c 60; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:06:29Z",
+  "request_id": "02653990-8980-404d-b154-7fa001fd28b7"
+}
