@@ -210,7 +210,8 @@
     "tts_cache": "12 -> 17 entries between P51A and P51C",
     "scene_route_v53": "contract_landed; wiring NOT applied; 18999=111; 18918=111; sid=11; snapshots 829->830; /dev seq=3",
     "18917_v53": "/desk 200 HTML; /world 200 world.json (rev=1798262581 gen=2704 note n=830 sceneBias.room=-0.06)",
-    "scene_route_v54": "V1 stamped 05:53:10Z; V2-V4 executed output_pending; /desk 200 HTML; /face 200 ok state=idle; /launch 200 bad_pkg; /dev seq=100 at 05:41:18Z; world.json rev=1798263482 n=833 gen=2704"
+    "scene_route_v54": "V1 stamped 05:53:10Z; V2-V4 executed output_pending; /desk 200 HTML; /face 200 ok state=idle; /launch 200 bad_pkg; /dev seq=100 at 05:41:18Z; world.json rev=1798263482 n=833 gen=2704",
+    "world_v55": "world_view.html 4149B; desktop_v3.html 11514B; /desk 200 11514B same source; world.json gen=2704 rev=1798267384 mode re-set world; 18917 /dev seq=100 (earlier stamp)"
   },
   "known_facts_not_overwritten": [
     "dual-directory desync: www/ 5 js/txt vs sdcard files full res/ +14 .bak_*",
@@ -255,5 +256,32 @@
     "acceptance_v54": "user says '工作' -> fastpath.answer -> /world mode=desk -> desktop poll()<=4s shows '来啦 我在桌面陪你' + #panel.on; says '回家' -> mode=world -> '好嘞 那我回世界里去啦' + panel hidden; ear/eye green required, checklist green != screen green. Offline check: python3 -c 'import fastpath; print(fastpath.answer(\"工作\"))' then GET 127.0.0.1:18917/world",
     "channel_v54": "A unavailable (gitee 403) -> channel_fallback B; catcher target bound to concurrent ids throughout (e9442161ecce/8611394c0bd1/5551a62ad41b/b1264a332784/abe2d0ac537d/65634368dd4f), latest.json 404 once; P54C/D/E/F/G = run success but NO marked receipt -> 'executed, output_pending', NO replay; P54A3/A4/A5/A7/A2 probes and P54B stamped ok exit=0",
     "guard_v54": "zero new port, no APK/plugin/model, no new resident, no /cfg, no --send, no boot/Magisk change; one variable per batch; all Chinese via base64 file-param; ascii-clean stdout"
+  },
+  "section_10_virtual_world": {
+    "name": "WORLD_VIEW v1",
+    "state": "landed / rendered_locally / real-device-front-screen_pending",
+    "files": {
+      "LX04_page": "/sdcard/Android/data/com.lx04.capsule/files/world_view.html (4149B, sha 27977bcba6a6)",
+      "LX04_host": "/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html (11514B, sha 11f75d31ae70, wcv canvas + inline window.drawWorld + mode branch)",
+      "MI9_source": "worldgen.py -> world.db snapshots 833+ -> 18917 /world?set= -> world.json (gen=2704)",
+      "deliverables": "haru_虚拟世界展示.png (800x480 local hi-res replica), haru_真机虚拟世界截屏.jpg (400x240 real screencap 10709B reassembled from 5 receipts)"
+    },
+    "capabilities": [
+      "12 places",
+      "6 weather states clear/rain/snow/star/dusk",
+      "day-night sky",
+      "hills/ground",
+      "layered haru with breathing+blink+sway",
+      "growth ring",
+      "particles",
+      "greet bubble",
+      "GEN/tick HUD",
+      "4000ms world.json poll + 140ms animation"
+    ],
+    "host_proof": "18917 /desk returns 11514B == desktop_v3.html size after inline (drawWorld x4) => CtlServer /desk reads desktop_v3.html directly - first time real loaded page pinned to a file",
+    "overturn": "P55J OLD_MODE None (gen=2704 rev=1798267384) => v54 V2 worldgen.py mode-preserve patch NOT effective; 300s evolution round wipes mode; re-set mode=world via /world?set= (SET 200 len=213)",
+    "display_limit": "real screen occupied by ZeroTermux keyboard/terminal; last attempt am start .DesktopActivity returned 'adb: device offline'; user eye-green on real device front screen PENDING (checklist green != screen green)",
+    "rollback": "restore conf/desktop_v3.html.bak_WORLD_* and .bak_WORLD2_*, delete world_view.html; SCENE_ROUTE.json/CONFIG_INDEX are additive-only",
+    "guard": "zero new port, no APK/plugin/model, no new resident, no /cfg, no --send, no boot/Magisk, no force-stop, no replay; ES5 Chrome61-safe; Chinese via base64 file-param"
   }
 }
