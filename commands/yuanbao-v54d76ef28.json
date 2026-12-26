@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V54D_BEGIN]; echo [V54D_BEGIN]; timeout 60 python3 -c '\nimport os,json\nH=os.environ.get(\"HOME\",\".\");hits={\"speaker\":[],\"persona\":[],\"peer\":[],\"rooms\":[],\"preference\":[],\"world_content\":[]}\nfor e in sorted(os.listdir(H)):\n p=os.path.join(H,e)\n if not os.path.isfile(p) or not e.endswith((\".py\",\".sh\",\".json\",\".html\",\".js\")):continue\n try:t=open(p,encoding=\"utf-8\",errors=\"replace\").read()[:12000]\n except Exception:continue\n for line in t.splitlines():\n  for k in hits:\n   if k in line and len(hits[k])<5:hits[k].append({\"f\":e,\"l\":line.strip()[:120]})\nprint(\"[V54D_JSON] \"+json.dumps(hits,ensure_ascii=True)[:2400])\n' </dev/null; echo [V54D_END]; echo END; echo [V54D_END]; echo END"
+}
