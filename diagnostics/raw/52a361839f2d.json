@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:13:55Z",
+  "schema_version": "2",
+  "cmd_id": "52a361839f2d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "52a361839f2d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_M7\nZ_ISBLOCKED\n64:    public static boolean isBlocked(List<HistEntry> hist, String candidate, long now) {\n65-        List<HistEntry> es = historyOf(hist, candidate);\n66-        if (es.isEmpty()) {\n67-            return false;\n68-        }\n69-        HistEntry last = es.get(es.size() - 1);\n70-        long since = now - last.ts;\n71-        if (last.riskHit && since < RISK_BLOCK_MS) {\n72-            return true;\n73-        }\n74-        int failStreak = 0;\n75-        for (int i = es.size() - 1; i >= 0; i--) {\n76-            if (es.get(i).failed()) {\n77-                failStreak++;\n78-            } else {\n79-                break;\n80-            }\n81-        }\n82-        if (failStreak >= FAIL_STREAK_BLOCK && since < FAIL_COOLDOWN_MS) {\n83-            return true;\n84-        }\n85-        int incStreak = 0;\n86-        for (int i = es.size() - 1; i >= 0; i--) {\n87-            if (HistEntry.V_INCONCLUSIVE.equals(es.get(i).verdict)) {\n88-                incStreak++;\n89-            } else {\n90-                break;\n91-            }\n92-        }\n93-        return incStreak >= INCONCLUSIVE_STREAK_COOLDOWN && since < INCONCLUSIVE_COOLDOWN_MS;\n94-    }\nZ_CONST\npackage fansirsqi.xposed.sesame.autoresearch;\n\nimport java.util.ArrayList;\nimport java.util.Collection;\nimport java.util.Collections;\nimport java.util.Comparator;\nimport java.util.List;\nimport java.util.Random;\n\n/**\n * 研究策略：把\"实验历史\"变成\"下一轮选谁\"的决策依据。\n *\n * <p>纯逻辑、无 IO、无 Android 依赖，可在 JVM 侧离线自检（见 PureLogicCheck）。</p>\n *\n * <p>三条规则：</p>\n * <ul>\n *   <li>风控命中 → 24h 内对该候选禁行；</li>\n *   <li>连续 2 次 rolled_back → 冷却 6h；连续 3 次 inconclusive → 冷却 1h；</li>\n *   <li>其余候选按 Laplace 平滑先验排序，一半名额利用（exploit）、一半探索（explore）。</li>\n * </ul>\n */\npublic final class ResearchPolicy {\n\n    /** 风控命中后的禁行时长。 */\n    public static final long RISK_BLOCK_MS = 24L * 3600L * 1000L;\n    /** 连续失败后的冷却时长。 */\n    public static final long FAIL_COOLDOWN_MS = 6L * 3600L * 1000L;\n    /**Z_HIST\nFILES []\nZ_EXTIDS\n35:        candidates.addAll(collectExtensionIds());\n36-        SensitiveGuard.filterSensitive(candidates);\n37-        // 经验驱动：按历史成功率排序，剔除风控/连续失败仍在冷却的候选，\n38-        // 同时保留一半名额做随机探索，避免过早收敛到同一个候选。\n39-        List<HistEntry> hist = ResearchHistory.get().entries();\n40-        List<String> ranked = ResearchPolicy.rank(hist, candidates,\n41-                System.currentTimeMillis(), limit, new Random());\n42-        if (!ranked.isEmpty()) {\n43-            return preferObservable(ranked, candidates, limit);\n44-        }\n45-        // 兜底：全部候选都在冷却期时退回随机，保证循环不空转\n46-        List<String> fallback = new ArrayList<>(candidates);\n47-        CoEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:13:50Z",
+    "elapsed_ms": 245,
+    "cmd_sha256": "be58c7c0262da6dc",
+    "cmd_len": 791,
+    "cmd_head": "echo SES_M7; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
