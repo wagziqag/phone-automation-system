@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L6; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_BUDGETREC; timeout 12 sed -n '60,105p' $D/ExplorationBudget.java | head -c 1500; echo Z_RECRES; timeout 12 grep -nA26 'void recordResult\\|recordResult(' $S/ResearchState.java | head -34 | head -c 1400; echo Z_BEGINRUN_AFTER; timeout 12 sed -n '178,235p' $D/AutoResearchManager.java | head -c 2200; echo END",
+  "cmd": "echo SES_L6; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; S=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_BUDGETREC; timeout 12 sed -n '60,105p' $D/ExplorationBudget.java | head -c 1500; echo Z_RECRES; timeout 12 grep -nA26 'void recordResult\\|recordResult(' $S/ResearchState.java | head -34 | head -c 1400; echo Z_BEGINRUN_AFTER; timeout 12 sed -n '178,235p' $D/AutoResearchManager.java | head -c 2200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:24:19Z",
+  "request_id": "d719aac1-9ea6-4631-a866-e4cbe509ff44"
+}
