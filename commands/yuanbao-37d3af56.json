@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_L16; D=/data/data/com.termux/files/home/Sesame-AG; timeout 10 grep -c 'BUILD SUCCESSFUL' $D/backup/gradle_l10.log 2>/dev/null | head -c 20; echo Z_APK; timeout 10 stat -c '%y %s' $D/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_OBS; timeout 20 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"PREFER\",d.count(\"preferObservable\"))' 2>&1 | head -c 60; echo END",
+  "cmd": "echo SES_L16; D=/data/data/com.termux/files/home/Sesame-AG; timeout 10 grep -c 'BUILD SUCCESSFUL' $D/backup/gradle_l10.log 2>/dev/null | head -c 20; echo Z_APK; timeout 10 stat -c '%y %s' $D/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_OBS; timeout 20 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"PREFER\",d.count(\"preferObservable\"))' 2>&1 | head -c 60; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T06:57:03Z",
+  "request_id": "37d3af56-e281-427f-94fd-ff76ac7c9cef"
+}
