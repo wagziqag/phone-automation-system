@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:07:49Z",
+  "schema_version": "2",
+  "cmd_id": "194519b3fb0f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "194519b3fb0f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V46B_BEGIN]\n[V46B_BEGIN]\n[V46B_JSON] {\"mi9_from_lan\": {\"18901\": {\"ok\": 3, \"min\": 0.3, \"med\": 1.1, \"raw\": [3.8, 0.3, 1.1]}, \"18914\": {\"ok\": 3, \"min\": 0.3, \"med\": 0.4, \"raw\": [0.8, 0.4, 0.3]}, \"18915\": {\"ok\": 3, \"min\": 0.3, \"med\": 0.6, \"raw\": [0.7, 0.6, 0.3]}, \"18918\": {\"ok\": 3, \"min\": 0.3, \"med\": 0.3, \"raw\": [0.7, 0.3, 0.3]}, \"19050\": {\"ok\": 3, \"min\": 0.3, \"med\": 0.7, \"raw\": [0.8, 0.3, 0.7]}, \"18200\": {\"ok\": 0, \"min\": null, \"med\": null, \"raw\": [null, null, null]}, \"1883\": {\"ok\": 3, \"min\": 0.3, \"med\": 0.5, \"raw\": [0.3, 0.8, 0.5]}, \"19998\": {\"ok\": 3, \"min\": 0.3, \"med\": 0.3, \"raw\": [0.7, 0.3, 0.3]}}, \"http_from_lan\": {\"http://192.168.43.166:18915/health\": {\"ok\": 2, \"min\": 3.4, \"med\": 15.4, \"raw\": [15.4, 3.4]}, \"http://192.168.43.166:18918/health\": {\"ok\": 2, \"min\": 2.3, \"med\": 2.6, \"raw\": [2.3, 2.6]}, \"http://192.168.43.166:18901/health\": {\"ok\": 2, \"min\": 2.8, \"med\": 3.0, \"raw\": [3.0, 2.8]}}, \"keepalive\": {\"reuse\": {\"first\": 2.6, \"rest\": [2.0, 1.9, 1.6, 2.0], \"med_rest\": 2.0, \"total\": 10.2}, \"fresh\": {\"first\": 2.0, \"rest\": [1.7, 2.2, 1.7, 1.7], \"med_rest\": 1.7}}, \"raw_reuse\": [0.9, 0.1], \"lx04_sayd_cfg\": \"40:PORT = int(os.environ.get('SAYD_PORT', '18912'))\\n42:CAPSULE = 'http://127.0.0.1:18911'\\n124:            _s = _sk.create_connection(('192.168.43.166', 18918), timeout=4)\\n145:        for _try in range(2):\\n148:                _c = http.client.HTTPConnection('192.168.43.166', _port, timeout=15)\\n188:        url = CAPSULE + '/play?path=' + urllib.parse.quote(path, safe='')\\n189:        body = urllib.request.urlopen(url, timeout=90).read(64).decode('utf-8', 'ignore')\\n255:            p.wait(timeout=5)\\n287:def split_clauses(text, min_len=4, hard_len=16):  # PATCH_S8 28->16\\n322:    clauses = split_clau\"}\n[V46B_END]\nEND\n[V46B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:07:44Z",
+    "elapsed_ms": 563,
+    "cmd_sha256": "29a71f22b3a06e31",
+    "cmd_len": 2807,
+    "cmd_head": "echo [V46B_BEGIN]; echo [V46B_BEGIN]; timeout 70 python3 -c "
+  }
+}
