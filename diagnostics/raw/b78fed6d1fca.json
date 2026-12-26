@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:19:16Z",
+  "schema_version": "2",
+  "cmd_id": "b78fed6d1fca",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b78fed6d1fca",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L1R1\n    private static int awaitSeenDelta(String candidate, int prev, long maxWaitMs) {\n        long deadline = android.os.SystemClock.elapsedRealtime() + maxWaitMs;\n        while (android.os.SystemClock.elapsedRealtime() < deadline) {\n            sleepQuiet(200);\n            int cur = seenOf(candidate);\n            if (cur >= 0 && cur != prev) return cur;\n        }\n        return seenOf(candidate);\n    }\n\n    private static int seenOfRaw(String candidate) {\n        try {\n            java.util.Map<String, ExploreNode> nodes = ExploreRegistry.getNodes();\n            if (nodes == null || nodes.isEmpty()) {\n                return -1;\n            }\n            ExploreNode n = nodes.get(candidate);\n            if (n == null) {\n                n = nodes.get(\"rpc_observe:\" + candidate);\n            }\n            if (n == null) {\n                for (java.util.Map.Entry<String, ExploreNode> e : nodes.entrySet()) {\n                    String k = e.getKey();\n                    if (k != null && (k.endsWith(\":\" + candidate) || k.endsWith(candidate))) {\n                        n = e.getValue();\nZ_HG\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/HypothesisGenerator.java\n32:    public static List<String> nextCandidates(int limit) {\n33-        Set<String> candidates = new LinkedHashSet<>();\n34-        candidates.addAll(collectTreeFeatures());\n35-        candidates.addAll(collectExtensionIds());\n36-        SensitiveGuard.filterSensitive(candidates);\n37-        // 经验驱动：按历史成功率排序，剔除风控/连续失败仍在冷却的候选，\n38-        // 同时保留一半名额做随机探索，避免过早收敛到同一个候选。\n39-        List<HistEntry> hist = ResearchHistory.get().entries();\n40-        List<String> ranked = ResearchPolicy.rank(hist, candidates,\n41-                System.currentTimeMillis(), limit, new Random());\n42-        if (!ranked.isEmpty()) {\n43-            return ranked;\n44-        }\n45-        // 兜底：全部候选都在冷却期时退回随机，保证循环不空转\n46-        List<String> fallback = new ArrayList<>(candidates);\n47-        Collections.shuffle(fallback);\n48-        if (fallback.size() > limit) {\n49-            return fallback.subList(0, limit);\n50-        }\n51-        return fallback;\n52-    }\n53-\n54-    /** 从探索树 json 提取 featureId（宽松解析，任何异常都静默跳过）。 */\n55-    private static Set<String> collectTreeFeatures() {\n56-        Set<String> result = new HashSet<>();\n57-        try {\n58-            java.io.File f = new java.io.File(TREE_FILE);\n59-            if (!f.exists()) {\n60-                return result;\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:18:57Z",
+    "elapsed_ms": 110,
+    "cmd_sha256": "2271b403b47ddbed",
+    "cmd_len": 367,
+    "cmd_head": "echo SES_L1R1; D=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
