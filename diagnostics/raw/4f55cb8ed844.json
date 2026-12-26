@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:58:07Z",
+  "schema_version": "2",
+  "cmd_id": "4f55cb8ed844",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4f55cb8ed844",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P3R1\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\")); print(\"TYPE\",type(d).__name__,\"N\",len(d)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"EXTN\",len(e) if e else 0); [print(str(x.get(\"id\"))[:44],\"EN\",x.get(\"enabled\"),\"REL\",x.get(\"reloadable\")) for x in (e or [])[:14]]\n                                                                                                                                                                                                                                                                                                                                                                      ~~~~~~~~~^^^^^\nKeyError: slice(None, 14, None)\nTYPE dict N 4\nEXTN 6\nZ2\nTYPE dict N 1 K ['modelFieldsMap']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:58:02Z",
+    "elapsed_ms": 253,
+    "cmd_sha256": "20d7496cb37e23f4",
+    "cmd_len": 720,
+    "cmd_head": "echo SES_P3R1; timeout 18 python3 -c 'import json; d=json.lo"
+  }
+}
