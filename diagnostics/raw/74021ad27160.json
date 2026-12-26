@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:59:59Z",
+  "schema_version": "2",
+  "cmd_id": "74021ad27160",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "74021ad27160",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I9\nZ_P68\n-rw-------. 1 u0_a264 u0_a264 1293 Nov 27 17:47 /data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py\n\nZ_P68SRC\n# -*- coding: utf-8 -*-\n\"\"\"低频支付宝运行态探针：root pidof → state/alipay_probe.json（供 ping 零成本读取）。\"\"\"\nimport json\nimport os\nimport subprocess\nimport time\n\nSH = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\nOUT = SH + \"/state/alipay_probe.json\"\n\n\ndef probe(timeout=8):\n    exe = \"/system/bin/magisk\" if os.path.exists(\"/system/bin/magisk\") else None\n    t0 = time.time()\n    try:\n        r = subprocess.run([\"su\", \"-c\", \"pidof com.eg.android.AlipayGphone\"],\n                           executable=exe, capture_output=True, text=True, timeout=timeout)\n        pids = [x for x in (r.stdout or \"\").split() if x.isdigit()]\n        return {\"running\": bool(pids), \"pids\": pids, \"rc\": r.returncode,\n                \"via\": \"root_pidof\", \"cost_ms\": int((time.time() - t0) * 1000)}\n    except Exception as e:\n        return {\"running\": False, Z_PROBEFILE\n{\"running\": true, \"pids\": [\"3430\"], \"rc\": 0, \"via\": \"root_pidof\", \"cost_ms\": 144, \"ts\": 1795804129, \"at\": \"2026-11-28 02:28:49\"}\nZ_PROC\nP68_PROCS [('6804', '/data/data/com.termux/files/usr/bin/sh -c echo SES_I9; D=/data/data/com.termux/files/home/Sesame-AG/serve-debu'), ('6820', 'timeout 15 python3 -c import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf8\"'), ('6822', 'python3 -c import glob; r=[(p.split(\"/\")[2],open(p,\"rb\").read().replace(b\"\\\\x00\",b\" \").decode(\"utf8\",\"ignore\")[')]\nZ_SU_PIDOF\n13493\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:59:57Z",
+    "elapsed_ms": 225,
+    "cmd_sha256": "32a27bd7a46bc39c",
+    "cmd_len": 803,
+    "cmd_head": "echo SES_I9; D=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
