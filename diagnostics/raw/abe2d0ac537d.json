@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:55:36Z",
+  "schema_version": "2",
+  "cmd_id": "abe2d0ac537d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "abe2d0ac537d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P54C_BEGIN\n[TS]\n2026-12-26T05:55:29Z\n[MI9]\nBACKUP 3639\nPATCHED 3882 MODE_KEEP 1\nPY_COMPILE_OK\n== END_MI\n[LX04]\n== BACKUP_WORLD_JSON\n202\n== SET_MODE\nOLD_KEYS ['rev', 'gen', 'note', 'sceneBias', 'greet', 'evo'] rev 1798264382\nSET_STATUS 200 b'{\"ok\":true,\"len\":213}'\nNEW_MODE world KEYS ['rev', 'gen', 'note', 'sceneBias', 'greet', 'evo', 'mode'] rev 1798264382\n== END_LX\n[END]\nYB_P54C_END\nYB_P54C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:55:32Z",
+    "elapsed_ms": 2581,
+    "cmd_sha256": "63ca7841aa8a2bd1",
+    "cmd_len": 4773,
+    "cmd_head": "echo YB_P54C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
