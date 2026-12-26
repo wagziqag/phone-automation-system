@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_155x_v57",
-  "updated_at": "2026-12-26 15:5x CST (v57 share reconciliation fold)",
+  "checkpoint_id": "ckpt_20261226_160x_v58",
+  "updated_at": "2026-12-26 16:0x CST (v58 exhaust fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST. S0 (mutually exclusive batches): (1) worldgen.py whitelist GET-merge-set + one --loop survival acceptance (this is the #1 blocker the share missed), (2) 18999 root cause, (3) adb recovery + am start .DesktopActivity + NEW-mark screencap -> user eye-green on world canvas; plus v54 V2-V4 readback for home/work. Then S1 gate trio + L2/L4 split + world_content.json dual face + schema_ver/msg_id/ttl into existing registries, S2 18901 idle world_patch, S3 room_spec (size_gate), S4 game_spec descriptive DSL, S5 feedback/shadow/A-B with L4 human review, S6 product layer; MQTT 3 topics and .lxp promote need NOD. Before ANY config work read state/CONFIG_INDEX.json sections 8/9/10/11. Zero new ports, no replay, refresh pending with NEW marks. Sole P0: shout->speak->understood and replied.",
+    "next_action": "Y197 RESOLVED -> now feasible: (0) am start -n com.lx04.capsule/.DesktopActivity + NEW-mark screencap -> USER eye-green on world canvas (checklist green != screen green). (1) X1 link_state 4-way vote, then X21 REWRITE S0-1: worldgen default write + one 300s survival round + readback mode has value (patch already landed, field still absent = preserve-old != field-exists). (2) 18999 root cause + v54 V2-V4 readback. (3) X5 DATA_LINEAGE before any wiring -> X6/X7 -> X19 resolve() -> X9 egress matrix -> X11/X16 -> X22..X26 -> X27/X30 -> X28/X29. Coordinate concurrent writers FIRST; one variable per batch, mutex flagged; read state/CONFIG_INDEX.json sections 8/9/10/11/12 before ANY config work. Zero new ports, no replay, refresh pending with NEW marks. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -185,7 +185,9 @@
     "world_v55": "world_view.html 4149B sha 27977bcba6a6; desktop_v3.html 11514B sha 11f75d31ae70; /desk 200 11514B; world.json gen=2704 rev=1798267384 mode re-set world",
     "display_limit_v55": "adb device offline on P55L; real front screen = ZeroTermux keyboard + haru; world canvas front-screen eye-green pending",
     "pet_plan_v56": "design_only registered; no real_state change this round; 18918=111, 18999=111, worldgen mode-preserve patch not landed",
-    "pet_plan_v57": "design_only reconciliation; no real_state change this round; 18918=111, 18999=111, worldgen mode-preserve patch not landed"
+    "pet_plan_v57": "design_only reconciliation; no real_state change this round; 18918=111, 18999=111, worldgen mode-preserve patch not landed",
+    "v58_stamped": "LX04 link restored 07:29Z; /dev seq=58 kind=cam motion; /world rev=1798270095 gen=2704 n=849 sceneBias.room=-0.06; /dump node tree FIRST stamp; 18999=111; 18200=111; 18919 OPEN usage unknown; hb.json at D path MISS; mosquitto.conf MISS",
+    "v58_pending": "front-screen eye-green now feasible; world.json mode absent; 18999 root; V2-V4 readback; 18919 usage; hb path"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -489,10 +491,19 @@
     "design_index_v57_files": [
       "v57_分享对账与治理分栏.md",
       "state/CONFIG_INDEX.json section_11.share_reconciliation_v57"
+    ],
+    "exhaust_v58": "X1-X32 / 8 groups DESIGN_ONLY, incremental over v56 S0-S6 / v57 L2-L4 / share EX1-EX40; archaeology-before-wiring + egress matrix + link-state governance are the highest-yield new layers",
+    "stamp_v58": "Y197 RESOLVED at 07:29Z (LX04 /health /dev /dump /world /face all 200, 18911/12/16/17 OPEN, 18999=111, adb push OK); /dump node tree FIRST this-chain stamp; 18919 MI9-local OPEN usage UNKNOWN keep veto",
+    "overturn_v58": "worldgen.py 3882B old.get(mode) x1 => v54 V2 patch IS landed, BUT world.json has NO mode field => preserve-old != field-exists; S0-1 acceptance rewritten to default write + 300s survival + readback has value",
+    "data_v58": "38 files byZone 11 / suggest 11 exact mutual proof; 21MB pool 5 vacuum keywords ALL 0; six-suite + present.py MISS; REWARD_FILES 0 (emptier than share); 17 hardcoded IP; window.H 1; keywords.txt MISS",
+    "guard_v58": "1 NEW-mark READ-ONLY merged probe + pure paper; NO config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO replay; zero new port; URLs NOT fetched",
+    "design_index_v58_files": [
+      "v58_继续穷举扩展面.md",
+      "state/CONFIG_INDEX.json section_12"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 58,
+  "ledger_offset": 59,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -551,6 +562,7 @@
     "v55": "P55B/P55J stamped landing; /desk source pinned; 5 receipts reassembled 10709B real screencap; local hi-res replica generated",
     "v55_pending": "real-device front-screen eye-green; worldgen mode-preserve landing; adb recovery",
     "v56": "pure paper analysis + ledger registration; no device verification claimed; verdict FEASIBLE conditional on S0 blockers",
-    "v57": "pure paper reconciliation + ledger; no device verification claimed; share body via user_doc, link NOT fetched"
+    "v57": "pure paper reconciliation + ledger; no device verification claimed; share body via user_doc, link NOT fetched",
+    "v58": "receipts/5a5714bfad12 ok exit=0 single merged read-only probe; no device write claimed; X1-X32 design_only"
   }
 }
