@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "01d5ee478966",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_K5\nZ_RPCOBS_LOG\nZ_CNT\n0\nZ_HEALTH\nAGE 72 WIN 12 OK True ERR None FEED 441\nTOP []\nZ_EXT80\n        if (initialized) {\n            ExploreLog.i(TAG + \" 已初始化，跳过\");\n            return;\n        }\n        initialized = true;\n        // === G6: 启动时加载 explore 配置（修复配置加载断链） ===\n        fansirsqi.xposed.sesame.data.state.ExploreConfig.loadFromDisk();\n        ExploreLog.i(TAG + \" ExploreConfig loaded, enabled=\" + fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled());\n\n        // === JsHook 适配层：版本漂移闭环 ===\n        try {\n            fansirsqi.xposed.sesame.extension.jshook.JsHookAdapter.install(ctx);\n        } catch (Throwable t) {\n            ExploreLog.w(TAG + \" JsHookAdapter install failed: \" + t.getMessage());\n     Z_TREETS\nKEYS ['version', 'generatedAt', 'updatedAt', 'nodes', 'count']\nMTIME 109\nEND\n",
+  "output_b64": "U0VTX0s1ClpfUlBDT0JTX0xPRwpaX0NOVAowClpfSEVBTFRICkFHRSA3MiBXSU4gMTIgT0sgVHJ1ZSBFUlIgTm9uZSBGRUVEIDQ0MQpUT1AgW10KWl9FWFQ4MAogICAgICAgIGlmIChpbml0aWFsaXplZCkgewogICAgICAgICAgICBFeHBsb3JlTG9nLmkoVEFHICsgIiDlt7LliJ3lp4vljJbvvIzot7Pov4ciKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpbml0aWFsaXplZCA9IHRydWU7CiAgICAgICAgLy8gPT09IEc2OiDlkK/liqjml7bliqDovb0gZXhwbG9yZSDphY3nva7vvIjkv67lpI3phY3nva7liqDovb3mlq3pk77vvIkgPT09CiAgICAgICAgZmFuc2lyc3FpLnhwb3NlZC5zZXNhbWUuZGF0YS5zdGF0ZS5FeHBsb3JlQ29uZmlnLmxvYWRGcm9tRGlzaygpOwogICAgICAgIEV4cGxvcmVMb2cuaShUQUcgKyAiIEV4cGxvcmVDb25maWcgbG9hZGVkLCBlbmFibGVkPSIgKyBmYW5zaXJzcWkueHBvc2VkLnNlc2FtZS5kYXRhLnN0YXRlLkV4cGxvcmVDb25maWcuaXNFbmFibGVkKCkpOwoKICAgICAgICAvLyA9PT0gSnNIb29rIOmAgumFjeWxgu+8mueJiOacrOa8guenu+mXreeOryA9PT0KICAgICAgICB0cnkgewogICAgICAgICAgICBmYW5zaXJzcWkueHBvc2VkLnNlc2FtZS5leHRlbnNpb24uanNob29rLkpzSG9va0FkYXB0ZXIuaW5zdGFsbChjdHgpOwogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7CiAgICAgICAgICAgIEV4cGxvcmVMb2cudyhUQUcgKyAiIEpzSG9va0FkYXB0ZXIgaW5zdGFsbCBmYWlsZWQ6ICIgKyB0LmdldE1lc3NhZ2UoKSk7CiAgICAgWl9UUkVFVFMKS0VZUyBbJ3ZlcnNpb24nLCAnZ2VuZXJhdGVkQXQnLCAndXBkYXRlZEF0JywgJ25vZGVzJywgJ2NvdW50J10KTVRJTUUgMTA5CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-26T04:19:51Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
