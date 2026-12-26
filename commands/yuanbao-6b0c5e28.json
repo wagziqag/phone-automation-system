@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J14; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo Z_GETCFG; timeout 12 sed -n '3079,3092p' $E | head -c 600; echo Z_POSTCFG; timeout 12 sed -n '3113,3135p' $E | head -c 900; echo Z_SAVE_BODY; timeout 12 sed -n '309,340p' $E | head -c 1100; echo END",
+  "cmd": "echo SES_J14; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo Z_GETCFG; timeout 12 sed -n '3079,3092p' $E | head -c 600; echo Z_POSTCFG; timeout 12 sed -n '3113,3135p' $E | head -c 900; echo Z_SAVE_BODY; timeout 12 sed -n '309,340p' $E | head -c 1100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:54:32Z",
+  "request_id": "6b0c5e28-95ac-421b-80cf-73cfe6b7469d"
+}
