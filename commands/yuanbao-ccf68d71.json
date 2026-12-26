@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I1; P=com.eg.android.AlipayGphone/.AlipayLogin; echo Z_START_CURRENT; timeout 15 am start --user current -n $P 2>&1 | head -c 200; echo; echo Z_START_NOUSER; timeout 15 am start -n $P 2>&1 | head -c 200; echo; echo Z_MONKEY; timeout 15 monkey -p com.eg.android.AlipayGphone -c android.intent.category.LAUNCHER 1 </dev/null 2>&1 | tail -3 | head -c 250; echo; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo Z_INSTALLEXIST; timeout 15 cmd package install-existing --user 0 com.eg.android.AlipayGphone 2>&1 | head -c 200; echo; echo Z_USERS; timeout 10 cmd user list 2>&1 | head -c 200; echo; echo Z_SHIZUKU; timeout 10 sh -c 'command -v rish; command -v shizuku; ls -d $HOME/.shizuku* 2>/dev/null' 2>&1 | head -c 200; echo; echo END",
+  "cmd": "echo SES_I1; P=com.eg.android.AlipayGphone/.AlipayLogin; echo Z_START_CURRENT; timeout 15 am start --user current -n $P 2>&1 | head -c 200; echo; echo Z_START_NOUSER; timeout 15 am start -n $P 2>&1 | head -c 200; echo; echo Z_MONKEY; timeout 15 monkey -p com.eg.android.AlipayGphone -c android.intent.category.LAUNCHER 1 </dev/null 2>&1 | tail -3 | head -c 250; echo; echo Z_8080; timeout 8 curl -s -m 5 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/ 2>&1 | head -c 60; echo; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo Z_INSTALLEXIST; timeout 15 cmd package install-existing --user 0 com.eg.android.AlipayGphone 2>&1 | head -c 200; echo; echo Z_USERS; timeout 10 cmd user list 2>&1 | head -c 200; echo; echo Z_SHIZUKU; timeout 10 sh -c 'command -v rish; command -v shizuku; ls -d $HOME/.shizuku* 2>/dev/null' 2>&1 | head -c 200; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T01:40:46Z",
+  "request_id": "ccf68d71-fbfe-434e-9bbc-aba66cd56ec8"
+}
