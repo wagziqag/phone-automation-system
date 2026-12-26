@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:04:04Z",
+  "schema_version": "2",
+  "cmd_id": "cce4647a16e7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cce4647a16e7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K28\nZ_BUILD\n> Task :app:transformDebugClassesWithAsm\n> Task :app:dexBuilderDebug\n> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE\n> Task :app:mergeProjectDexDebug\n> Task :app:packageDebug\n> Task :app:assembleDebug\n> Task :app:createDebugApkListingFileRedirect UP-TO-DATE\nw: Detected multiple Kotlin daemon sessions at \n\n[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/Sesame-AG/build/reports/problems/problems-report.html\n\nBUILD SUCCESSFUL in 2m 20s\n40 actionable tasks: 6 executed, 34 up-to-date\nConfiguration cache entry reused.\nZ_APK\n-rw-------. 1 u0_a264 u0_a264 41281459 Dec 26 13:02 /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\n\nZ_DEXCHK\nDEX 19 GETCLASSLOADER 14 RPCBRIDGE 11\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798261440, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:04:00Z",
+    "elapsed_ms": 3249,
+    "cmd_sha256": "11e875d4514b29ca",
+    "cmd_len": 770,
+    "cmd_head": "echo SES_K28; D=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
