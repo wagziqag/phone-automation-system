@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:33:01Z",
+  "schema_version": "2",
+  "cmd_id": "35f17de60203",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "35f17de60203",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J4\nZ_REG_OBSERVE\n76:    public static void observe(String method, String response) {\n77-        if (!active()) return;\n78-        if (method == null) return;\n79-        String id = \"rpc_observe:\" + method;\n80-        ExploreNode n = nodes.get(id);\n81-        if (n == null) {\n82-            n = ExploreNode.observe(method, method);\n83-            nodes.put(id, n);\n84-        }\n85-        n.seen.incrementAndGet();\n86-        if (n.seen.get() >= ExploreConfig.OBS_THRESHOLD && \"PROBING\".equals(n.status)) {\n87-            n.status = \"CANDIDATE\";\n88-            n.sensitive = isSensitive(method, response);\n89-        }\n90-        n.touch();\n91-        dirty = true;\n92-    }\n93-\n94-    /**\n95-     * #16 版本变化发现候选：NEW_METHOD 直接登记为 rpc_observe 候选（不增加观察计数）。\n96-     * 与 observe() 的区别：observe 是真实调用命中 +1，这里是版本漂移推断出的潜在新入口，\n97-     * 直接置为 CANDIDATE 以便 HypothesisGenerator 立即收录。\n98-     */\n99-    public static void registerVersionCandidate(String method) {\n100-        if (!active()) return;\n101-        if (method == null || method.isEmpty()) return;\n102-        // L2 敏感拦截兜底：命中关键词直接不注册，防试探支付/风控链路\n103-        if (isSensitive(method, null)) {\n104-            ExploreLog.i(\"[Registry] 版本候选敏感拦截: \" + method);\nZ_GUARD\n        }\n        if (contractDirty) {\n            return R_CONTRACT;\n        }\n        if (queueBusy) {\n            return R_QUEUE;\n        }\n        if (budget != null) {\n            String reason = budget.reason();\n            if (!ExplorationBudget.OK.equals(reason)) {\n                return R_BUDGET_PREFIX + reason;\n            }\n        }\n        return OK;\n    }\n\n    public static boolean paused(ExplorationBudget budget, boolean queueBusy,\n                                 boolean manualPaused, boolean contractDirty) {\n        return !OK.equals(evaluate(budget, queueBusy, manualPaused, contractDirty));\n    }\n}\nZ_SNAPSHOT\n\n    /** 纯字符串快照，便于上层自行转 JSON，避免本类引入 Android 依赖。 */\n    public synchronized Map<String, String> snapshot() {\n        rolloverIfNeeded();\n        Map<String, String> m = new LinkedHashMap<String, String>();\n        m.put(\"stage\", stage);\n        m.put(\"pauseReason\", LearningPauseGuard.evaluate(budget, queueBusy, manualPaused, contractDirty));\n        m.put(\"rollouts\", String.valueOf(rollouts));\n        m.put(\"verified\", String.valueOf(verified));\n        m.put(\"dirty\", String.valueOf(dirty));\n        m.put(\"rollbackRate\", String.format(java.util.Locale.US, \"%.3f\", rollbackRate()));\n        m.put(\"costPerVerified\", String.format(java.util.Locale.UZ_LOGHOOK\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:32:56Z",
+    "elapsed_ms": 360,
+    "cmd_sha256": "b7c9624271c620a3",
+    "cmd_len": 654,
+    "cmd_head": "echo SES_J4; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
