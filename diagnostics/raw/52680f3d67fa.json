@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:46:11Z",
+  "schema_version": "2",
+  "cmd_id": "52680f3d67fa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "52680f3d67fa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J29\nZ_LOG\n> Task :app:mergeDebugAssets UP-TO-DATE\n> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE\n> Task :app:compressDebugAssets UP-TO-DATE\n> Task :app:processDebugMainManifest UP-TO-DATE\n> Task :app:processDebugManifest UP-TO-DATE\n> Task :app:processDebugManifestForPackage UP-TO-DATE\n> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\nZ_APKS\n-rw-------. 1 u0_a264 u0_a264 36078882 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-x86-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36198216 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-arm64-v8a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36177175 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-x86_64-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 36002570 Dec 25 09:49 app/build/outputs/apk/debug/Sesame-TK-armeabi-v7a-0.9.9-debug.apk\n-rw-------. 1 u0_a264 u0_a264 41281458 Dec Z_SRC\n-rw-------. 1 u0_a264 u0_a264 27428 Dec 26 11:44 app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:46:07Z",
+    "elapsed_ms": 143,
+    "cmd_sha256": "3b4f7cd38e166240",
+    "cmd_len": 365,
+    "cmd_head": "echo SES_J29; cd /data/data/com.termux/files/home/Sesame-AG;"
+  }
+}
