@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J27; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/j26_patch.py','wb').write(zlib.decompress(base64.b64decode('eNp9Ustu2zAQvOsrNsxFRF0Rbi+BAx8U12iMNnbqRy9BYNASFbGRSJZL+fH3XfmRpEhdHQiS4s7OzM7lhWjQi5U2Qpk1uF0orfkcXcJdOv05mvVgo72CrJKIlZW58qBNsDB12WSFyq9VmksX6BotlNY+xxwyaUBmoZFVtYPaNiYkka6d9QEsdgDLJuiqA0HXKnLQByZyGeRhyWydEFrdbEWhK4WitLUSM4WyVh/Tr0I6J9BnopZE+JdcS1FIg9rjby22zqLKBe4fC7UNiv5YI4an3Z3Nm0olbRmLkDpbp0zsOqBMZnNtnvqsCcUVowvvrcc+00/GesV44pXMYx6lLd132hNtdIj5NYucJ3dilo4Ht5PpcjBZjOeEhknWuhCnnEe6eHOEiz50exHQd6q8mUzny2P9eDJfLsajH4sh49fgpUYFsx0GVQ+31LDLo5V8JkYOPgBLaL/0LtsbvmR0hcHHLWhrdNIuMScCB/uJgtt9arVTGYEf29+kg2+Le6JsMXEylASKypCdcfuMR0Zt/u3Avmt8SAjBnbUIhHhJlqNMwTFUr+nRCGR2VspVpQ5TQnLfVTJTcdoBYtABUr7RoTzOb68+1I5osw17N00OEqHoQZFsvA4qRh7ZV8i31Y6fBnifzge3wy8t4l/KGKX/XGpOIXkB+T4aDwnhoUpoEtqRtsJ6qP4HARSPc+7ue1ePD73uI4/+AEOJNl4=')))\" && echo PUT_OK; timeout 30 python3 $B/j26_patch.py 2>&1 | head -c 500; echo Z_ENTRIES; timeout 12 ls /data/data/com.termux/files/home/Sesame-AG/ | grep -iE 'gradle|build' | head -c 300; echo END",
+  "cmd": "echo SES_J27; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/j26_patch.py','wb').write(zlib.decompress(base64.b64decode('eNp9Ustu2zAQvOsrNsxFRF0Rbi+BAx8U12iMNnbqRy9BYNASFbGRSJZL+fH3XfmRpEhdHQiS4s7OzM7lhWjQi5U2Qpk1uF0orfkcXcJdOv05mvVgo72CrJKIlZW58qBNsDB12WSFyq9VmksX6BotlNY+xxwyaUBmoZFVtYPaNiYkka6d9QEsdgDLJuiqA0HXKnLQByZyGeRhyWydEFrdbEWhK4WitLUSM4WyVh/Tr0I6J9BnopZE+JdcS1FIg9rjby22zqLKBe4fC7UNiv5YI4an3Z3Nm0olbRmLkDpbp0zsOqBMZnNtnvqsCcUVowvvrcc+00/GesV44pXMYx6lLd132hNtdIj5NYucJ3dilo4Ht5PpcjBZjOeEhknWuhCnnEe6eHOEiz50exHQd6q8mUzny2P9eDJfLsajH4sh49fgpUYFsx0GVQ+31LDLo5V8JkYOPgBLaL/0LtsbvmR0hcHHLWhrdNIuMScCB/uJgtt9arVTGYEf29+kg2+Le6JsMXEylASKypCdcfuMR0Zt/u3Avmt8SAjBnbUIhHhJlqNMwTFUr+nRCGR2VspVpQ5TQnLfVTJTcdoBYtABUr7RoTzOb68+1I5osw17N00OEqHoQZFsvA4qRh7ZV8i31Y6fBnifzge3wy8t4l/KGKX/XGpOIXkB+T4aDwnhoUpoEtqRtsJ6qP4HARSPc+7ue1ePD73uI4/+AEOJNl4=')))\" && echo PUT_OK; timeout 30 python3 $B/j26_patch.py 2>&1 | head -c 500; echo Z_ENTRIES; timeout 12 ls /data/data/com.termux/files/home/Sesame-AG/ | grep -iE 'gradle|build' | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:44:09Z",
+  "request_id": "8121dcc4-fa71-47e9-8c60-98630f3ed2f6"
+}
