@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:39:13Z",
+  "schema_version": "2",
+  "cmd_id": "76618dba26e7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "76618dba26e7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V45D_BEGIN]\n[V45D_BEGIN]\n[ZIP] 302934\n[VERIFY] 包内 VERSION=v29.16 cfg_hash=6e4b795908396578df35da85d2ea63ea9bc750e2d58ad7c56af8c8fde1e01f55\n[END]\n[TX]\n[TW_同句生成] FAIL {\"status\": 200, \"backend_source\": \"wav_bad\", \"bytes\": 22648, \"sec\": 0.7053, \"header\": 78, \"bad\": [\"dc_small\"], \"Y150\": \"后端无关契约判定\"}\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测\n[KL_两决策] OK {\"threshold\": 4, \"voice\": \"保持 zf_008 不动，先只调阈值\", \"if_insist\": \"zf_001\", \"mix\": \"混用 + MAX=4（别扭出现频率最低），A/B 盲听后按耳朵定\"}\n[KL_五根因与Y148] OK {\"roots\": 5, \"Y148\": \"守护注入是阈值唯一来源\", \"guard\": \"~/tts_guard.out 有 restart kokoro 18915（10:11:17 / 10:12:57）\"}\n[KL_skyphone未验证] OK {\"status\": \"unverified\", \"verdict\": \"只记形状，不引新上游、不实测、不发车\", \"next\": \"要深挖需给仓库链接 / 授权联网核验\"}\n[TX_SUITE] PASS=32 FAIL=1 ['TW_同句生成']\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.16\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.16\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V45D_END]\nEND\n[V45D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:39:09Z",
+    "elapsed_ms": 10083,
+    "cmd_sha256": "9cba0836cd402be4",
+    "cmd_len": 1158,
+    "cmd_head": "echo [V45D_BEGIN]; echo [V45D_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
