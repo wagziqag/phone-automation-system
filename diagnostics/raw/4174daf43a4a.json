@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:41:14Z",
+  "schema_version": "2",
+  "cmd_id": "4174daf43a4a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4174daf43a4a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V47F_BEGIN]\n[V47F_BEGIN]\n[BOOTSTRAP] new deploy.sh extracted\n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=8b07747bd615e8e44bb8c9d026a321bc8e0d2cd48e302bf57d41b374cc7741af (force=1)\n[VERIFY] 包内 VERSION=v29.24 package=v29.24 cfg_hash=8b07747bd615e8e44bb8c9d026a321bc8e0d2cd48e302bf57d41b374cc7741af\n[END]\n[VER]\nv29.24\n[SYNTAX]\nSYNTAX_OK\n[TX]\n[ENG_六秒拆账] OK {\"dominant\": \"kokoro_onnx_int8_4t\", \"ceiling_ms\": 400, \"gain\": \"8-15x\", \"ffmpeg\": 87.0}\n[ENG_P0门禁] OK {\"verdict\": \"BLOCK\", \"go_case\": \"GO\", \"Y160/Y161\": \"官方预打包+sha+许可证\"}\n[TX_SUITE] PASS=42 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.24\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.24\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V47F_END]\nEND\n[V47F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:41:12Z",
+    "elapsed_ms": 5211,
+    "cmd_sha256": "6b8d27ce57bb3c58",
+    "cmd_len": 1414,
+    "cmd_head": "echo [V47F_BEGIN]; echo [V47F_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
