@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:59:16Z",
+  "schema_version": "2",
+  "cmd_id": "4e306cee3430",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4e306cee3430",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I8\ndef _alipay_running(ttl=5):\n    \"\"\"探测支付宝进程是否存在（5s 缓存），用于快速判定 Java 侧通道可达性\"\"\"\n    now = time.time()\n    if now - _ALIPAY_CACHE[\"ts\"] < ttl:\n        return _ALIPAY_CACHE[\"v\"]\n    found = False\n    try:\n        for p in os.listdir(\"/proc\"):\n            if not p.isdigit():\n                continue\n            try:\n                with open(\"/proc/%s/cmdline\" % p, \"rb\") as f:\n                    argv0 = f.read(512).split(b\"\\x00\", 1)[0]\n                if argv0 == b\"com.eg.android.AlipayGphone\" or \\\n                        argv0.startswith(b\"com.eg.android.AlipayGphone:\"):\n                    found = True\n                    break\n            except Exception:\n                continue\n    except Exception:\n        found = False\n    if not found:\n        found = _alipay_running_cached()\n    _ALIPAY_CACHE[\"ts\"] = now\n    _ALIPAY_CACHE[\"v\"] = found\n    return found\n\n\n_ALIPAY_ROOT_CACHE = {\"ts\": 0, \"v\": False}\n_ALIPAY_PROBE_FILE = \"state/alipay_probe.json\"\n\n\ndef _alipay_running_cached(ttl=180):\n    \"\"\"读低频探针（p68_alipay_probe.py 经 root pidof 写入）的结论。\n    /proc 直读受 SELinux 跨 uid 限制会假阴性，但 su 在服务进程内单次约 2s，\n    不能放进 ping 热路径，故由外部探针定期落盘、此处零成本读取。\"\"\"\n    try:\n        share = (globals().get(\"SHARE\") or os.environ.get(\"SESAME_SHARE\")\n                 or globals().get(\"DEFAULT_SHARE\") or \"\")\n        p = os.path.join(share, _ALIPAY_PROBE_FILE)\n        d = json.load(open(p, encoding=\"utf-8\"))\n        if int(time.time()) - int(d.get(\"ts\") or 0) <= ttl:\n            return bool(d.get(\"running\"))\n    except Exception:\n        pass\n    return False\n\n\n\ndef _alipay_running_root(timeout=2.5, ttl=30):\n    \"\"\"root 侧 pidof 兜底：Android 11 SELinux 禁止跨 uid 读 /proc/<pid>/cmdline，\n    无 root 时 _alipay_running 会对运行中的支付宝假阴性。su 必须以 argv[0]=su 直调\n    magisk（/bin/su 壳脚本解析复杂命令会报 ELF 错）。\"\"\"\n    now = time.time()\n    if now - _ALIPAY_ROOT_CACHE[\"ts\"] < ttl:\n        return _ALIPAY_ROOT_CACHE[\"v\"]\n    v = False\n    try:\n        import subprocess\n        exe = \"/system/bin/magisk\" if os.path.exists(\"/system/bin/magisk\") else None\n        r = subprocess.run([\"su\", \"-c\", \"pidof com.eg.android.AlipayGphone\"],\n                           executable=exe, capture_output=True, text=True, timeout=timeout)\n        v = bool((r.stdout or \"\").strip())\n    except Exception:\n        v = False\n    _ALIPAY_ROOT_CACHE[\"ts\"] = now\n    _ALIPAY_ROOT_CACHE[\"v\"] = Z_PINGROUTE\n1869:def _java_ping_quick(share, timeout=2.0):\n2587:        elif path == \"/api/ping\":\n2593:                _j = _java_ping_quick(_sh, timeout=2.0)\n2737:                    _jp = _java_ping_quick(self._share(), timeout=2.0) if _ar else None\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:59:10Z",
+    "elapsed_ms": 72,
+    "cmd_sha256": "d2663809d5e070a9",
+    "cmd_len": 259,
+    "cmd_head": "echo SES_I8; D=/data/data/com.termux/files/home/Sesame-AG/se"
+  }
+}
