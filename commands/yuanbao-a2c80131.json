@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_M7; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_ISBLOCKED; timeout 12 grep -nA30 'static.*isBlocked' $D/ResearchPolicy.java | head -38 | head -c 1600; echo Z_CONST; timeout 12 sed -n '1,40p' $D/ResearchPolicy.java | head -c 1000; echo Z_HIST; timeout 16 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; fs=glob.glob(S+\"**/research_history*\",recursive=True)+glob.glob(S+\"**/*history*.json*\",recursive=True); print(\"FILES\",[os.path.basename(x) for x in fs[:8]]); [print(x,os.path.getsize(x)) for x in fs[:4]]' 2>&1 | head -c 400; echo Z_EXTIDS; timeout 12 grep -nA16 'collectExtensionIds' $D/HypothesisGenerator.java | head -22 | head -c 800; echo END",
+  "cmd": "echo SES_M7; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_ISBLOCKED; timeout 12 grep -nA30 'static.*isBlocked' $D/ResearchPolicy.java | head -38 | head -c 1600; echo Z_CONST; timeout 12 sed -n '1,40p' $D/ResearchPolicy.java | head -c 1000; echo Z_HIST; timeout 16 python3 -c 'import json,os,glob; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; fs=glob.glob(S+\"**/research_history*\",recursive=True)+glob.glob(S+\"**/*history*.json*\",recursive=True); print(\"FILES\",[os.path.basename(x) for x in fs[:8]]); [print(x,os.path.getsize(x)) for x in fs[:4]]' 2>&1 | head -c 400; echo Z_EXTIDS; timeout 12 grep -nA16 'collectExtensionIds' $D/HypothesisGenerator.java | head -22 | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:13:26Z",
+  "request_id": "a2c80131-53d2-41c9-b32b-634342c827cd"
+}
