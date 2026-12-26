@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:23:51Z",
+  "schema_version": "2",
+  "cmd_id": "2d2cbd5b8a9d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2d2cbd5b8a9d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_M11\nPUT_OK\nITER 2070 ACC 0 VERD inconclusive UID 10246\nSEEN 3648 TAGE 69\nEV 200 GAIN 0 EAGE 62\nRECENT [\"(\\u65e0\\u5019\\u9009)\", \"(\\u65e0\\u5019\\u9009)\", \"(\\u65e0\\u5019\\u9009)\", \"feature:AntFarm:hireAnimal\", \"feature:AntFarm:harvestProduce\", \"(budget)\", \"(budget)\", \"(budget)\"]\nCS 339 49\nZ_LOG 12-26 15:22:13.416 27441 27647 I Explore : ExperimentScorer 双臂实验开启: feature:AntFarm:harvestProduce\n12-26 15:22:43.520 27441 27647 I Explore : ExperimentScorer 双臂判定: feature:AntFarm:harvestProduce inconclusive (base=0,treat=0,gain=0,below_ratio) 复核=supported gain=0.00 base=0 treat=0 reason=无正增益，不采纳合理\n12-26 15:23:20.305 27441 27647 I Explore : ExperimentScorer 双臂实验开启: feature:AntFarm:hireAnimal\nSKILL_APPENDED 8831\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2070 d_iter 236\naccepted 0 nonzero_gain 0 seen_delta 657\nlastVerdict inconclusive ev_last inconclusive\nDOD_END\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK True\nBRIDGE_8080 404\nAGE research_state.json 4\nAGE canary_schedule.json 1539\nAGE dryrun_history.json 1539\nITER 2070 ACC 0 WRITER_UID 10246\nCS_HIT 339 PASS 49 LAST ['NO_DRYRUN_CHANNEL', 'CANARY_PASS', 'CANARY_PASS']\nLAST12_OK 7\nHOST_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:23:44Z",
+    "elapsed_ms": 3529,
+    "cmd_sha256": "90a3f6ea74aeb305",
+    "cmd_len": 3924,
+    "cmd_head": "echo SES_M11; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
