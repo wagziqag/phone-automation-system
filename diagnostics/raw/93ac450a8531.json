@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:10:27Z",
+  "schema_version": "2",
+  "cmd_id": "93ac450a8531",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "93ac450a8531",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V46D_BEGIN]\n[V46D_BEGIN]\n[NAT_PROBE] {\"18918_first\": {\"ms\": 94.3, \"rx\": \"HTTP/1.0 200 OK\\r\\nServer: BaseHTTP/0.6 Python/3.14.8\\r\\nDate: S\"}, \"18918_second\": {\"ms\": 26.2, \"rx\": \"HTTP/1.0 200 OK\\r\\nServer: BaseHTTP/0.6 Python/3.14.8\\r\\nDate: S\"}, \"18915_first\": {\"ms\": 17.2, \"rx\": \"HTTP/1.1 200 OK\\r\\nServer: BaseHTTP/0.6 Python/3.14.8\\r\\nDate: S\"}, \"18915_second\": {\"ms\": 45.4, \"rx\": \"HTTP/1.1 200 OK\\r\\nServer: BaseHTTP/0.6 Python/3.14.8\\r\\nDate: S\"}, \"sayd_procs\": [[\"3367\", 5], [\"8945\", 1], [\"8947\", 1]]}\n[SAYD_LOG] 12-26 10:36:01 keepalive started 12s\n12-26 10:36:01 listening 0.0.0.0:18912\n12-26 10:36:23 sherpa ready load=22.1s\n12-26 10:53:25 sayd v2.3 up port=18912 engine=auto\n12-26 10:53:25 warmup started\n12-26 10:53:25 keepalive started 12s\n12-26 10:53:25 listening 0.0.0.0:18912\n12-26 10:53:45 sherpa ready load=19.6s\n[V46D_END]\nEND\n[V46D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:10:21Z",
+    "elapsed_ms": 1305,
+    "cmd_sha256": "f359a957234181b1",
+    "cmd_len": 1457,
+    "cmd_head": "echo [V46D_BEGIN]; echo [V46D_BEGIN]; timeout 75 python3 -c "
+  }
+}
