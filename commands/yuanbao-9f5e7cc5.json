@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J13; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo Z_ROUTES; timeout 12 grep -nE 'api/explore|api/config|explore_config|save_explore|def.*config|/api/rpc/observe' $E | head -20 | head -c 900; echo Z_DEFAULTS; timeout 12 sed -n '286,320p' $E | head -c 1300; echo Z_KEYMAP; timeout 12 sed -n '244,258p' $E | head -c 400; echo END",
+  "cmd": "echo SES_J13; E=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo Z_ROUTES; timeout 12 grep -nE 'api/explore|api/config|explore_config|save_explore|def.*config|/api/rpc/observe' $E | head -20 | head -c 900; echo Z_DEFAULTS; timeout 12 sed -n '286,320p' $E | head -c 1300; echo Z_KEYMAP; timeout 12 sed -n '244,258p' $E | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:53:23Z",
+  "request_id": "9f5e7cc5-77a9-43de-a01b-cfc23dfb099d"
+}
