@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:54:09Z",
+  "schema_version": "2",
+  "cmd_id": "d688ef5a2729",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d688ef5a2729",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_I4\nZ_DRYRUN\n{\"ok\": true, \"mode\": \"bridge_8080\", \"method\": \"alipay.antmember.biz.rpc.member.h5.queryPointCert\", \"raw\": \"{\\\"error\\\":6004,\\\"errorMessage\\\":\\\"系统出错，正在排查\\\",\\\"errorNo\\\":3,\\\"errorTip\\\":\\\"6004\\\"}\", \"response\": {\"ok\": true, \"raw\": \"{\\\"error\\\":6004,\\\"errorMessage\\\":\\\"系统出错，正在\nZ_C3\n{\"ok\": false, \"error\": \"risk_policy_c3_deny\", \"method\": \"com.alipay.antfarm.exchangeBenefit\"}\nZ_8080H\n{\"ariverRpcTraceId\":\"21a262b317982500442087558ecb99\",\"certList\":[],\"hasNextPage\":false,\"resultCode\":\"SUCCESS\",\"resultDesc\":\"成功\",\"retriable\":false,\"success\":true}\nZ_HIST\nLAST12_OK 1\nTAIL [[\"com.alipay.antfarm.queryChickenDiaryList\", false, \"offline\"], [\"queryPointCert\", true, \"\"], [\"com.alipay.antfarm.exchangeBenefit\", false, \"risk_policy_c3_deny\"]]\nZ_CS\nHIT 300 PASS 18 LAST ['SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nZ_RS\nITER 2001 ACC 0 UID 10246 VERD deferred\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:54:06Z",
+    "elapsed_ms": 2099,
+    "cmd_sha256": "bfd39051ca11d6ee",
+    "cmd_len": 1723,
+    "cmd_head": "echo SES_I4; echo Z_DRYRUN; curl -s -m 8 -X POST -H 'Content"
+  }
+}
