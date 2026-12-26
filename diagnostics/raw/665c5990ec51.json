@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:31:17Z",
+  "schema_version": "2",
+  "cmd_id": "665c5990ec51",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "665c5990ec51",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L3\nZ_POLICY\n19: *   <li>其余候选按 Laplace 平滑先验排序，一半名额利用（exploit）、一半探索（explore）。</li>\n49:    public static List<HistEntry> historyOf(List<HistEntry> hist, String candidate) {\n50:        List<HistEntry> out = new ArrayList<>();\n55:            HistEntry e = hist.get(i);\n64:    public static boolean isBlocked(List<HistEntry> hist, String candidate, long now) {\n65:        List<HistEntry> es = historyOf(hist, candidate);\n69:        HistEntry last = es.get(es.size() - 1);\n87:            if (HistEntry.V_INCONCLUSIVE.equals(es.get(i).verdict)) {\n97:    public static double prior(List<HistEntry> hist, String candidate) {\n98:        List<HistEntry> es = historyOf(hist, candidate);\n112:    public static int countBlocked(List<HistEntry> hist, long now) {\n118:            HistEntry e = hist.get(i);\n141:    public static List<String> rank(List<HistEntry> hist, Collection<String> pool,\n164:        final java.util.Map<String, Double> scored = new java.util.HashMap<>();\n171:            List<HistEntry> own = historyOf(hist, c);\n178:            scored.put(c, base);\n183:                int byScore = Double.compare(scored.get(b), scored.get(a));\nZ_EXTIDS\n                        result.add(String.valueOf(o));\n                    }\n                }\n            }\n        } catch (Throwable t) {\n            // ExtensionMeta 无该方法时静默降级，不阻塞编译/运行\n            ExploreLog.w(\"HypothesisGenerator collectExtensionIds 反射失败: \" + t.getMessage());\n        }\n        return result;\n    }\n\n    private static String readFile(java.io.File f) {\n        try {\n            java.io.FileInputStream fis = new java.io.FileInputStream(f);\n            byte[] buf = new byte[(int) Math.min(f.length(), 1 << 20)];\n            int n = fis.read(buf);\n            fis.close();\n            if (n <= 0) {\n                return \"\";\n            }\n            return new String(buf, 0, n, \"UTF-8\");\n        } catch (Throwable t) {\n            return null;\n        }\n    }\n}Z_TREEKINDS\nKINDS {('rpc_observe', 'True', 'CANDIDATE'): 127, ('rpc_probe', 'False', 'PROBING'): 62, ('feature', 'False', 'FEATURE'): 133, ('rpc_observe', 'False', 'PROBING'): 39, ('rpc_observe', 'False', 'CANDIDATE'): 3}\nRO_SENS Counter({'True': 127, 'False': 42})\nRO_SEEN_GT0 169\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:31:13Z",
+    "elapsed_ms": 135,
+    "cmd_sha256": "4a885b0122bc6d2b",
+    "cmd_len": 954,
+    "cmd_head": "echo SES_L3; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
