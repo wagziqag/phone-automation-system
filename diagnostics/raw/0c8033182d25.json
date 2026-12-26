@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T08:04:21Z",
+  "schema_version": "2",
+  "cmd_id": "0c8033182d25",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c8033182d25",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P6\nN 6 ENABLED 6\nrpc_observe | True | False | False | EXPLORE\nfeature_adapter | True | False | False | EXPLORE\ncooldown | True | False | False | FLOW\nthrottle | True | False | False | FLOW\nexplore_registry | True | False | False | CORE\ntermux_bridge | True | False | False | UI\nZ_SAVE\n    private static void saveRegistryToDisk() {\n        java.io.File exploreDir = ExploreConfig.getExploreDir();\n        if (exploreDir == null) {\n            ExploreLog.w(TAG + \" exploreDir 无法获取，跳过注册表持久化\");\n            return;\n        }\n        java.io.File extensionsDir = new java.io.File(exploreDir, \"config\");\n        if (!extensionsDir.exists()) {\n            extensionsDir.mkdirs();\n        }\n\n        java.io.File targetFile = new java.io.File(extensionsDir, \"extensions.json\");\n        java.io.File tempFile = new java.io.File(extensionsDir, \"extensions.json.tmp\");\n\n        try {\n            JSONObject root = new JSONObject();\n            root.put(\"version\", 1);\n            root.put(\"timestamp\", System.currentTimeMillis());\n\n            JSONObject extsObj = new JSONObject();\n            for (ExtensionMeta meta : extensions) {\n                JSONObject extObj = new JSONObject();\n                extObj.put(\"id\", meta.id);\n                extObj.put(\"name\", meta.name);\n                extObj.put(\"category\", meta.category.name());\n                extObj.put(\"END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T08:04:15Z",
+    "elapsed_ms": 135,
+    "cmd_sha256": "321023aba32c15c2",
+    "cmd_len": 583,
+    "cmd_head": "echo SES_P6; timeout 18 python3 -c 'import json; d=json.load"
+  }
+}
