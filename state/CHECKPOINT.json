@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_133x_v53",
-  "updated_at": "2026-12-26 13:3x CST (v53 six-capability + scene route fold)",
+  "checkpoint_id": "ckpt_20261226_141x_v54",
+  "updated_at": "2026-12-26 14:0x CST (v54 home/work wiring fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST. Then ONE variable per batch with .bak_ROUTE_<ts>: (1) GO_HOME/GO_WORK clause in parse_intent.js parseClause, (2) mode field via 18917 /world?set=, (3) one mode branch in desktop_v3.html poll(), (4) user eye/ear green (checklist green != screen green). Also: restore 18918 offline last tier; confirm piper branch reads CFG[max] before /cfg?max=4; register A6/F3/C1 into lx_face_guard/BUDGET_ARBITER/SCHEMA_REGISTRY; 18999 root cause; dual-dir sync. Read state/CONFIG_INDEX.json (ENTRY v2 section3 item 8 + section 9) before ANY config work. Zero new ports, no replay, refresh pending with NEW marks.",
+    "next_action": "WHEN catcher frees: one NEW-mark verification batch (sha of desktop_v3.html/fastpath.py/worldgen.py, GET /world mode, import fastpath; answer(\"工作\")->mode=desk; answer(\"回家\")->mode=world) - NO replay. Then user says 工作/回家 for ear/eye green (checklist green != screen green); confirm worldgen --loop preserves mode >=1 round. Rollback = 5 LX04 .bak_ROUTE_* + MI9 worldgen.py.bak_ROUTE_* then precise SIGTERM daemon. Still pending: 18918 restore, 18999 root cause, piper CFG[max] check, A6/F3/C1 registration, B1-1/A6 mutex. Read state/CONFIG_INDEX.json section 9 before any config work; zero new ports.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -179,7 +179,9 @@
     "config_index_v51": "state/CONFIG_INDEX.json landed; LX04 conf/CONFIG_MANIFEST.json 3254B/14; MI9 lx_conf/CONFIG_MANIFEST.json 2093B/10; 6 .bak_B1_20261226_123632",
     "live_v51": "18915 piper kokoro:false; 18918 DOWN; 18914/18901 200; /dev seq=1 cam motion; LX04 18911/18916/18917 OPEN; 18999=111",
     "scene_v53": "SCENE_ROUTE.json 2399B both hosts; /desk 200 HTML; /world 200 world.json rev=1798262581 n=830; 18999=111; 18918=111; sid=11; /dev seq=3",
-    "sceneBias_v53": "13-scene weight bias consumed by tint() only, NOT desk<->world switch (P53A/P53C confirmed)"
+    "sceneBias_v53": "13-scene weight bias consumed by tint() only, NOT desk<->world switch (P53A/P53C confirmed)",
+    "home_work_v54": "voice -> fastpath.answer -> 18917 /world?set= -> world.json mode -> desktop poll 4000ms -> #panel/bubble branch; V1 stamped, V2-V4 output_pending",
+    "scene_v54": "/dev seq=100 at 05:41:18Z; world.json rev=1798263482 n=833 gen=2704; 18999=111; 18918=111"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -444,10 +446,20 @@
     "design_index_v53_files": [
       "v53_六能桌宠与双场景路由推进.md",
       "state/CONFIG_INDEX.json section_9"
+    ],
+    "home_work_v54": "V1 STAMPED (parse_intent.js res+www 8727B sha f674fda53934 GO_HOME/GO_WORK->opSet mode); V2/V3/V4 EXECUTED output_pending (world.json mode + worldgen preserve; desktop poll mode branch; fastpath _scene voice bridge + daemon SIGTERM reload)",
+    "write_face_v54": "18917 /world?set=<urlencoded full JSON> (worldgen.py:98-100) confirmed; /desk 200 HTML; /face 200; /launch 200 bad_pkg",
+    "voice_bridge_v54": "wake_daemon.py:921 import fastpath -> fastpath.answer(txt):169 rule chain; world_core.js _commit / world_bridge.js propose existing WorldOp chain",
+    "channel_v54": "catcher target bound to concurrent ids all window; 5 batches run-success-no-marked-receipt => executed/output_pending, NO replay; latest.json 404 once",
+    "rollback_v54": "5 LX04 .bak_ROUTE_* + MI9 lx_conf/worldgen.py.bak_ROUTE_*, then precise SIGTERM wake_daemon",
+    "guard_v54": "zero new port/APK/plugin/model/resident; no /cfg, no --send, no boot/Magisk; one variable per batch; user eye/ear green still required",
+    "design_index_v54_files": [
+      "v54_回家工作落地.md",
+      "state/CONFIG_INDEX.json section_9"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 54,
+  "ledger_offset": 55,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -500,6 +512,8 @@
     "v51_unify": "3 batches ok exit=0; SHA_MATCH 14/14 & 10/10; 6 BAKOK; CONFIG_INDEX.json PUT; EVENTS/CHECKPOINT synced",
     "v51_p0": "18918 offline last tier DOWN not fixed (read-only discipline)",
     "v53": "4 batches ok exit=0; P52H rollback confirmed; evolution chain independently verified; wiring points nailed; contract landed both hosts + CONFIG_INDEX section9",
-    "v53_absent": "shared-doc pet_loop.py/governor.py/pet_evolution.jsonl/evo.json/world.json NOT at MI9 $HOME [他源·未复核]"
+    "v53_absent": "shared-doc pet_loop.py/governor.py/pet_evolution.jsonl/evo.json/world.json NOT at MI9 $HOME [他源·未复核]",
+    "v54": "V1 stamped receipts/0821f4ca3d3f; pre-wiring probes 5 batches ok; 4 wiring variables executed with backups",
+    "v54_pending": "V2/V3/V4 readback + end-to-end mode flip + user eye/ear green; catcher target occupied by concurrent ids"
   }
 }
