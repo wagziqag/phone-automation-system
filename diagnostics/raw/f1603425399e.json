@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:14:03Z",
+  "schema_version": "2",
+  "cmd_id": "f1603425399e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f1603425399e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P52H_BEGIN\n[TS]\n2026-12-26T05:13:32Z\n== ROLLBACK_3\nRESTORED lx_recover.sh 2185\nRESTORED lxwatch2.py 3054\nRESTORED l2d.on 2\nL2D_ON b'1\\n'\n== RESTORE_WATCH_CORRECT_PATH\nWATCH 15173 python3 /data/data/com.termux/files/home/lxwatch2.py\nOUT 'files/usr/bin/bin/python3: No such file or directory\\nnohup: exec /data/data/com.termux/files/usr/bin/bin/python3: No such file or directory\\n'\n== FINAL_SERVICES\n  * ServiceRecord{7446aaa u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{b4b248f u0 com.lx04.capsule/.L2DOverlayService}\n  * ServiceRecord{37d6c89 u0 com.lx04.capsule/.OverlayService}\n  * ServiceRecord{8c89490 u0 com.lx04.capsule/.CapsuleAccessibilityService}\n\n== FINAL_WATCH 15173 python3 /data/data/com.termux/files/home/lxwatch2.py\n== FINAL_LOG\nl2d_last30 11 ev_last3 ['12-26 13:13:50 [EV] ev=seg rss_before=108 rss_after=140 switch_result=ok reason=', '12-26 13:13:51 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full', '12-26 13:13:51 [EV] ev=seg rss_before=108 rss_after=140 switch_result=ok reason=']\n== FINAL_EP\n18911 0\n18916 0\n18917 0\n18912 0\nDEV 200 b'{\"ok\":true,\"seq\":64,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798262025756}'\n== END_H\n[END]\nYB_P52H_END\nYB_P52H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:13:55Z",
+    "elapsed_ms": 22896,
+    "cmd_sha256": "ba94cb8f2e11a0ad",
+    "cmd_len": 3993,
+    "cmd_head": "echo YB_P52H_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
