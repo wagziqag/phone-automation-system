@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J10; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_INIT; timeout 12 grep -nA14 'static void init\\|public static void init' $A | head -20 | head -c 800; echo Z_ISEN; timeout 12 sed -n '186,205p' $A | head -c 600; echo Z_CFGEN; timeout 12 grep -nA8 'isEnabled' $C | head -14 | head -c 600; echo END",
+  "cmd": "echo SES_J10; A=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java; C=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo Z_INIT; timeout 12 grep -nA14 'static void init\\|public static void init' $A | head -20 | head -c 800; echo Z_ISEN; timeout 12 sed -n '186,205p' $A | head -c 600; echo Z_CFGEN; timeout 12 grep -nA8 'isEnabled' $C | head -14 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:50:10Z",
+  "request_id": "b531585f-8340-4489-af40-c8379830eff1"
+}
