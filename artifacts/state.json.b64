@@ -1,5 +1,5 @@
 {
- "step_index": 106,
+ "step_index": 113,
  "steps": [
   {
    "id": "S1",
@@ -963,6 +963,69 @@
    "artifacts": [
     "b5896c9bbd12"
    ]
+  },
+  {
+   "id": "V52A",
+   "status": "done",
+   "input": "双端细盘点与Y191长度门禁",
+   "output": "V52A/A2 两次 Append failure = 命令 JSON 4309>4000 (Y191)；cmd_budget 加 CMD_CHAR_CAP+JSON_WRAP；拆成 V52A3 485c3e66ba30 / V52A4 2969e78e10a0 拿到 MI9 4730 文件/2755 候选/137 agt 与 LX04 85 bak/4 旧 wav",
+   "artifacts": [
+    "485c3e66ba30"
+   ]
+  },
+  {
+   "id": "V52B",
+   "status": "done",
+   "input": "MI9分级归档2846项",
+   "output": "V52B 首跑引用扫描 90MB 被 timeout 杀 (Y192)，V52B2 限 2MB+分段标记后成功：agt_hist 136 / tmp_old 346 / root_old 2364，MANIFEST 生成；Y193 print 少引号但成果已落",
+   "artifacts": [
+    "e1af7d0eaae2"
+   ]
+  },
+  {
+   "id": "V52C",
+   "status": "done",
+   "input": "LX04归档88项",
+   "output": "LX04：85 个 bak + 3 个 592h 旧 wav 移入 hygiene_stage_v52；ack.wav 引用命中跳过；home 294→206",
+   "artifacts": [
+    "9f7b8e0d34bf"
+   ]
+  },
+  {
+   "id": "V52D",
+   "status": "done",
+   "input": "归档后保护集与端点验证",
+   "output": "归档后根目录 4730→2378、agt 137→1、tmp 346→0；保护集 11 项 true；18901/18914/18915/18919 全 200；Y194 清单口径错、Y195 诊断 python3 路径错均已定性",
+   "artifacts": [
+    "7ddc0c05bded"
+   ]
+  },
+  {
+   "id": "V52E",
+   "status": "done",
+   "input": "引用漏网自愈与18200定性",
+   "output": "二次自愈按当前顶层脚本内容移回 14 个截断漏网文件；18200 两次 URLError 但 staging 无 18200 文件且 llama 进程在 → 与归档无因果 (Y196)",
+   "artifacts": [
+    "72f7302c5ea4"
+   ]
+  },
+  {
+   "id": "V52F",
+   "status": "done",
+   "input": "v29.32部署终验",
+   "output": "v29.32 双回读、TX_SUITE 55/55、VF 15/15、MANIFEST 136/136、三门禁 ok；cmd_budget 对 56KB MANIFEST 正确报 over_char_cap",
+   "artifacts": [
+    "c77d7208bc7f"
+   ]
+  },
+  {
+   "id": "V52G",
+   "status": "done",
+   "input": "收敛对账与skill沉淀",
+   "output": "本地 418/418；facts.chain_hygiene_v52 + Y191-Y196 六处纠偏 + 矩阵/单测/skill 沉淀；归档包更新",
+   "artifacts": [
+    "c77d7208bc7f"
+   ]
   }
  ],
  "mqtt": {
@@ -993,5 +1056,5 @@
   ],
   "sensitive_policy": "trusted-only+503"
  },
- "updated_at": "2026-12-26T06:10:34Z"
+ "updated_at": "2026-12-26T06:48:22Z"
 }
