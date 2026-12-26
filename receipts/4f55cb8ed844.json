@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "4f55cb8ed844",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P3R1\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json\")); print(\"TYPE\",type(d).__name__,\"N\",len(d)); e=d.get(\"extensions\") if isinstance(d,dict) else d; print(\"EXTN\",len(e) if e else 0); [print(str(x.get(\"id\"))[:44],\"EN\",x.get(\"enabled\"),\"REL\",x.get(\"reloadable\")) for x in (e or [])[:14]]\n                                                                                                                                                                                                                                                                                                                                                                      ~~~~~~~~~^^^^^\nKeyError: slice(None, 14, None)\nTYPE dict N 4\nEXTN 6\nZ2\nTYPE dict N 1 K ['modelFieldsMap']\nEND\n",
+  "output_b64": "U0VTX1AzUjEKVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAxLCBpbiA8bW9kdWxlPgogICAgaW1wb3J0IGpzb247IGQ9anNvbi5sb2FkKG9wZW4oIi9zdG9yYWdlL2VtdWxhdGVkLzAvQW5kcm9pZC9tZWRpYS9jb20uZWcuYW5kcm9pZC5BbGlwYXlHcGhvbmUvc2VzYW1lLVRLL2V4cGxvcmUvY29uZmlnL2V4dGVuc2lvbnMuanNvbiIpKTsgcHJpbnQoIlRZUEUiLHR5cGUoZCkuX19uYW1lX18sIk4iLGxlbihkKSk7IGU9ZC5nZXQoImV4dGVuc2lvbnMiKSBpZiBpc2luc3RhbmNlKGQsZGljdCkgZWxzZSBkOyBwcmludCgiRVhUTiIsbGVuKGUpIGlmIGUgZWxzZSAwKTsgW3ByaW50KHN0cih4LmdldCgiaWQiKSlbOjQ0XSwiRU4iLHguZ2V0KCJlbmFibGVkIiksIlJFTCIseC5nZXQoInJlbG9hZGFibGUiKSkgZm9yIHggaW4gKGUgb3IgW10pWzoxNF1dCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB+fn5+fn5+fn5eXl5eXgpLZXlFcnJvcjogc2xpY2UoTm9uZSwgMTQsIE5vbmUpClRZUEUgZGljdCBOIDQKRVhUTiA2CloyClRZUEUgZGljdCBOIDEgSyBbJ21vZGVsRmllbGRzTWFwJ10KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-26T07:58:02Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
