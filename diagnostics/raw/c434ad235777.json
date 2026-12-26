@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:31:32Z",
+  "schema_version": "2",
+  "cmd_id": "c434ad235777",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c434ad235777",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K12\nZ_LSPLOG\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat k2.d.a(Unknown Source:873)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat s1.c.beforeHookedMethod(Unknown Source:41)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat de.robv.android.xposed.XposedBridge$LegacyApiSupport.handleBefore(Unknown Source:24)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat J.callback(Unknown Source:179)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat LSPHooker_.updateTime(Unknown Source:8)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat java.lang.reflect.Method.invoke(Native Method)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat r3.a.run(Unknown Source:26)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat android.os.Handler.handleCallback(Handler.java:938)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat android.os.Handler.dispatchMessage(Handler.java:99)\n12-26 12:31:23.002  2799  2799 E LSPosed-Bridge: \tat android.os.Looper.loop(Looper.java:236)\n12-26 12:31:23.002  2799 Z_EXTLOG\nZ_CFGLOAD\nZ_LSPDIR\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:31:26Z",
+    "elapsed_ms": 4544,
+    "cmd_sha256": "64b9056e48a18741",
+    "cmd_len": 590,
+    "cmd_head": "echo SES_K12; echo Z_LSPLOG; timeout 18 su -c 'logcat -d </d"
+  }
+}
