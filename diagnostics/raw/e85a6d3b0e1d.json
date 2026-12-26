@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:17:02Z",
+  "schema_version": "2",
+  "cmd_id": "e85a6d3b0e1d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e85a6d3b0e1d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K35\nPUT_OK\nRO_N 167 FIELDS ['featureId', 'fieldCode', 'kind', 'label', 'modelCode', 'seen', 'sensitive', 'status', 'updatedAt']\nSAMPLE {\"featureId\": \"rpc_observe:alipay.iblib.channel.data\", \"label\": \"alipay.iblib.channel.data\", \"kind\": \"rpc_observe\", \"status\": \"CANDIDATE\", \"modelCode\": \"\", \"fieldCode\": \"\", \"seen\": \"106\", \"sensitive\": \"True\", \"updatedAt\": \"1792342943689\"}\nSAMPLE {\"featureId\": \"rpc_observe:com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"label\": \"com.alipay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.signInCoinTask\", \"kind\": \"rpc_observe\", \"status\": \"CANDIDATE\", \"modelCode\": \"\", \"fieldCode\": \"\", \"seen\": \"30\", \"sensitive\": \"True\", \"updatedAt\": \"17923422\nSAMPLE {\"featureId\": \"rpc_observe:com.alipay.antfarm.orchardIndex\", \"label\": \"com.alipay.antfarm.orchardIndex\", \"kind\": \"rpc_observe\", \"status\": \"CANDIDATE\", \"modelCode\": \"\", \"fieldCode\": \"\", \"seen\": \"30\", \"sensitive\": \"True\", \"updatedAt\": \"1792342236129\"}\nSHORT_KEYS 149 TOP [('completetask', 319), ('data', 106), ('dofarmtask', 99), ('querybooklist', 97), ('querycoinbubblemodule', 92), ('query', 90), ('listfarmtask', 90), ('submittick', 67)]\nCAND_TAILS 5 ['useprop', 'paradisecoinexchangebenefit', 'com.antgroup.zmxy.zmmemberop.biz.rpc.pointtask.checkintaskrpcmanager.querytasklists', 'receivefarmtoolreward', 'stallthrowmanure']\nOVERLAP 0 []\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:16:59Z",
+    "elapsed_ms": 150,
+    "cmd_sha256": "9459e19bade85cd9",
+    "cmd_len": 1222,
+    "cmd_head": "echo SES_K35; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
