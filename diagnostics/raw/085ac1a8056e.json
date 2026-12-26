@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:49:36Z",
+  "schema_version": "2",
+  "cmd_id": "085ac1a8056e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "085ac1a8056e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K20\nZ_RPCOBS\nZ_EXTMOD\nZ_SEEN\nSEEN 2991 BASE 2991 TAGE 106\nITER 2034 ACC 0 VERD inconclusive\nEV 200 GAIN 0 EAGE 13\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798260564, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798248800\"}}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:49:24Z",
+    "elapsed_ms": 2976,
+    "cmd_sha256": "b85eb9ed038fff7e",
+    "cmd_len": 1139,
+    "cmd_head": "echo SES_K20; echo Z_RPCOBS; timeout 18 su -c 'logcat -d </d"
+  }
+}
