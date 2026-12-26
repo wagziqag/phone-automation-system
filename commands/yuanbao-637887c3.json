@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_M4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_RUNTRIALPAIR; timeout 14 grep -nA48 'runTrialPair' $D/ExperimentScorer.java | head -60 | head -c 2600; echo Z_JUDGE; timeout 12 grep -nA34 'ACCEPT\\|judge\\|decide' $D/ExperimentJudge.java | head -46 | head -c 2000; echo END",
+  "cmd": "echo SES_M4; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch; echo Z_RUNTRIALPAIR; timeout 14 grep -nA48 'runTrialPair' $D/ExperimentScorer.java | head -60 | head -c 2600; echo Z_JUDGE; timeout 12 grep -nA34 'ACCEPT\\|judge\\|decide' $D/ExperimentJudge.java | head -46 | head -c 2000; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:10:38Z",
+  "request_id": "637887c3-311b-496e-809b-24b87d976ba1"
+}
