@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K6; E=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; echo Z_200; timeout 12 sed -n '195,215p' $E | head -c 700; echo Z_535; timeout 12 sed -n '535,550p' $E | head -c 600; echo Z_CASE; timeout 12 sed -n '312,330p' $E | head -c 700; echo Z_DEXSTR; timeout 25 su -c 'strings /data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk 2>/dev/null | grep -c \"MARVIS: pass loader\"' </dev/null 2>&1 | head -c 100; echo Z_MODTS; timeout 12 python3 -c 'import json,time; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/ModuleStatus.json\")); print(\"TS\",d.get(\"timestamp\"),\"AGE\",int(time.time()-d.get(\"timestamp\",0)/1000))' 2>&1 | head -c 160; echo END",
+  "cmd": "echo SES_K6; E=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; echo Z_200; timeout 12 sed -n '195,215p' $E | head -c 700; echo Z_535; timeout 12 sed -n '535,550p' $E | head -c 600; echo Z_CASE; timeout 12 sed -n '312,330p' $E | head -c 700; echo Z_DEXSTR; timeout 25 su -c 'strings /data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8Xllj3i1oeHDA==/base.apk 2>/dev/null | grep -c \"MARVIS: pass loader\"' </dev/null 2>&1 | head -c 100; echo Z_MODTS; timeout 12 python3 -c 'import json,time; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/ModuleStatus.json\")); print(\"TS\",d.get(\"timestamp\"),\"AGE\",int(time.time()-d.get(\"timestamp\",0)/1000))' 2>&1 | head -c 160; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:20:15Z",
+  "request_id": "532c97ff-03d0-4c7b-a07f-50d224c13b0e"
+}
