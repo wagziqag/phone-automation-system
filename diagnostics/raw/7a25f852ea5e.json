@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:53:00Z",
+  "schema_version": "2",
+  "cmd_id": "7a25f852ea5e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7a25f852ea5e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J12\nZ_PATH\n85:    public static final String CONFIG_DIR = SHARE_DIR + \"/config\";\n94:    public static final String FEATURE_MAPPING_FILE = CONFIG_DIR + \"/feature_mapping.json\";\n95:    public static final String EXPLORE_CONFIG_FILE = CONFIG_DIR + \"/explore_config.json\";\n108:    public static final String PREF_KEY_RPC_OBSERVE = \"explore_rpc_observe\";\n134:        File file = new File(EXPLORE_CONFIG_FILE);\n154:            rpcObserveEnabled = json.optBoolean(PREF_KEY_RPC_OBSERVE, rpcObserveEnabled);\n174:            File _ext = new File(EXPLORE_CONFIG_FILE);\n184:            json.put(PREF_KEY_RPC_OBSERVE, rpcObsZ_FILE\ncat: /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/explore_config.json: No such file or directory\n\nZ_SETTER\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:68:        if (!ExploreConfig.rpcObserveEnabled) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:202:        if (ExploreConfig.rpcObserveEnabled) {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:543:                meta.setEnabled(ExploreConfig.rpcObserveEnabled);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:39:    public static volatile boolean rpcObserveEnabled = false;\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExpZ_API\n250:    \"explore_rpc_observe\": \"rpcObserve\",\n286:    \"\"\"读取探索配置 explore_config.json，缺省键补默认值。v19：单源化 snake 键 + 清理嵌套 config 副本。\"\"\"\n287:    cfg = load_json(os.path.join(share, \"config\", \"explore_config.json\"), {})\n310:    \"\"\"合并写入探索配置 explore_config.json，保留 configVersion；按 schema 做类型转换。\n312:    path = os.path.join(share, \"config\", \"explore_config.json\")\n1436:    # MARVIS_PATCH_20261108: 统计未被 feature_mapping 覆盖的树节点（rpc_observe / rpc_probe）\n1454:            if _kd == \"rpc_observe\":\n1549:            if kind in (\"rpc_observe\", \"rpc_probe\") or st in (\"RPC_OBSERVE\", \"RPC_PROBE\"):\n2623:   END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:52:57Z",
+    "elapsed_ms": 99,
+    "cmd_sha256": "98a11047315647d6",
+    "cmd_len": 844,
+    "cmd_head": "echo SES_J12; C=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
