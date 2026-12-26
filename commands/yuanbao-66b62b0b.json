@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P7; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_RELOAD; timeout 16 grep -rnE 'reload|hotReload|reinitialize|setEnabled\\(|initializeExtension\\(' $D/extension --include=*.java 2>/dev/null | head -20 | head -c 1400; echo Z_RUNTIME_CFG; timeout 16 grep -rnE 'ExploreConfig\\.[A-Za-z_]+' $D/autoresearch --include=*.java 2>/dev/null | grep -oE 'ExploreConfig\\.[A-Za-z_]+' | sort | uniq -c | sort -rn | head -18 | head -c 700; echo Z_DBG_HANDLER; timeout 14 grep -nE 'class DebugHandler|onPost|requestString|/debugHandler' $D/hook/rpc/bridge/DebugHandler.java 2>/dev/null | head -14 | head -c 600; echo Z_REQ_MGR; timeout 14 grep -rn 'requestStringForDebug\\|requestString(' $D --include=*.java 2>/dev/null | grep -iE 'debug|forDebug' | head -8 | head -c 500; echo END",
+  "cmd": "echo SES_P7; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_RELOAD; timeout 16 grep -rnE 'reload|hotReload|reinitialize|setEnabled\\(|initializeExtension\\(' $D/extension --include=*.java 2>/dev/null | head -20 | head -c 1400; echo Z_RUNTIME_CFG; timeout 16 grep -rnE 'ExploreConfig\\.[A-Za-z_]+' $D/autoresearch --include=*.java 2>/dev/null | grep -oE 'ExploreConfig\\.[A-Za-z_]+' | sort | uniq -c | sort -rn | head -18 | head -c 700; echo Z_DBG_HANDLER; timeout 14 grep -nE 'class DebugHandler|onPost|requestString|/debugHandler' $D/hook/rpc/bridge/DebugHandler.java 2>/dev/null | head -14 | head -c 600; echo Z_REQ_MGR; timeout 14 grep -rn 'requestStringForDebug\\|requestString(' $D --include=*.java 2>/dev/null | grep -iE 'debug|forDebug' | head -8 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T08:04:44Z",
+  "request_id": "66b62b0b-28e6-4fc7-ae4d-0883d5e573fe"
+}
