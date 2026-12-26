@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T06:20:39Z",
+  "schema_version": "2",
+  "cmd_id": "7673d6300cbf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7673d6300cbf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L2\nZ_TREE\n    /** 从探索树 json 提取 featureId（宽松解析，任何异常都静默跳过）。 */\n    private static Set<String> collectTreeFeatures() {\n        Set<String> result = new HashSet<>();\n        try {\n            java.io.File f = new java.io.File(TREE_FILE);\n            if (!f.exists()) {\n                return result;\n            }\n            String text = readFile(f);\n            if (text == null || text.isEmpty()) {\n                return result;\n            }\n            JSONObject root = new JSONObject(text);\n            // 实际树结构为 nodes[]，兼容旧 sections[]\n            JSONArray nodes = root.optJSONArray(\"nodes\");\n            if (nodes != null) {\n                for (int i = 0; i < nodes.length(); i++) {\n                    JSONObject node = nodes.optJSONObject(i);\n                    if (node == null) continue;\n                    String fid = node.optString(\"featureId\", \"\");\n                    if (!fid.isEmpty()) {\n                        result.add(fid);\n                    }\n                }\n            }\n            JSONArray sections = root.optJSONArray(\"sections\");\n            if (sections != null) {\n                for (int i = 0; i < sections.length(); i++) {\n                    JSONObject sec = sections.optJSONObject(i);\n                    if (sec == null) {\n                        continue;\n                    }\n                    JSONArray items = sec.optJSONArray(\"items\");\n                    if (items == null) {\n                        continue;\n                    }\n                    for (int j = 0; j < items.length(); j++) {\n                        JSONObject item = items.optJSONObject(j);\n                        if (item == null) {\n                            continue;\n                        }\n                    Z_RANK\n141:    public static List<String> rank(List<HistEntry> hist, Collection<String> pool,\n142-                                    long now, int limit, Random rnd) {\n143-        List<String> out = new ArrayList<>();\n144-        if (pool == null || limit <= 0) {\n145-            return out;\n146-        }\n147-        List<String> alive = new ArrayList<>();\n148-        for (String c : pool) {\n149-            if (c != null && !c.isEmpty() && !isBlocked(hist, c, now)) {\n150-                alive.add(c);\n151-            }\n152-        }\n153-        if (alive.isEmpty()) {\n154-            return out;\n155-        }\n156-        int take = Math.min(limit, alive.size());\n157-        if (rnd != null && rnd.nextDouble() < EXPLORE_RATE) {\n158-            Collections.shuffle(alive, rnd);\n159-            for (int i = 0; i < take; i++) {\n160-                out.add(alive.get(i));\n161-            }\n162-            return out;\n163-        }\n164-        final java.util.Map<String, Double> scored = new java.util.HashMap<>();\n165-        for (int i = 0; i < alive.size(); i++) {\n166-            String c = alive.get(i);\n167-            double base = prior(hist, c);\n168-            if (rnd != null) {\n169-                base += (rnd.nextDouble() - 0.5d) * 0.1d;\n170-            }\n171-            List<HistEntry> own = historyOf(hist, c);\n172-            if (!own.isEmpty()) {\n173-                long last = own.get(own.size() - 1).ts;\n174-                if (now - last < RECENT_TRY_MS) {\n175-                    base -= RECENT_PENALTY;\nZ_NOW\nITER 2054 ACC 0 VERD deferred\nRECENT [\"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\"]\nSEEN 3241\nGAIN 0 EAGE 790\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T06:20:36Z",
+    "elapsed_ms": 220,
+    "cmd_sha256": "fd1428dcae5cb4d4",
+    "cmd_len": 1147,
+    "cmd_head": "echo SES_L2; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
