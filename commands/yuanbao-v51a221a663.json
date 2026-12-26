@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V51A2_BEGIN]; echo [V51A_BEGIN]; timeout 60 python3 -c '\nimport json,urllib.request,os\ndef g(u,t=3):\n try:\n  with urllib.request.urlopen(u,timeout=t) as r:return r.status,r.read(160).decode(\"utf-8\",\"ignore\").strip()[:140]\n except Exception as e:return -1,type(e).__name__\nO={\"18901\":g(\"http://127.0.0.1:18901/health\"),\"18915\":g(\"http://127.0.0.1:18915/health\"),\n \"18914\":g(\"http://127.0.0.1:18914/health\"),\"18919\":g(\"http://127.0.0.1:18919/health\"),\n \"ver\":open(os.environ.get(\"HOME\",\".\")+\"/termux-agent/scripts/VERSION\").read().strip(),\n \"state_exists\":os.path.exists(os.environ.get(\"HOME\",\".\")+\"/state.json\")}\nprint(\"[V51A_JSON] \"+json.dumps(O,ensure_ascii=True)[:900])\n' </dev/null; echo [V51A_END]; echo END; echo [V51A2_END]; echo END"
+}
