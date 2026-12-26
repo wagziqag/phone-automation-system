@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:52:11Z",
+  "schema_version": "2",
+  "cmd_id": "a614735d725a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a614735d725a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V54B_BEGIN]\n[V54B_BEGIN]\n[V54B_END]\nEND\n[V54B_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 12, in <module>\n    print(\"[V54B_JSON] \"+json.dumps(O,ensure_ascii=True)[:1400])\n                         ^^^^\nNameError: name 'json' is not defined. Did you forget to import 'json'?\n",
+    "timestamp": "2026-12-26T07:52:04Z",
+    "elapsed_ms": 399,
+    "cmd_sha256": "efee1268c98b5f01",
+    "cmd_len": 732,
+    "cmd_head": "echo [V54B_BEGIN]; echo [V54B_BEGIN]; timeout 60 python3 -c "
+  }
+}
