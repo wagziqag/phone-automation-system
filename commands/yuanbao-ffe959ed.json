@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J25; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LOADER; timeout 12 grep -nE 'cachedLoader|mount\\(' $D/hook/rpc/RpcObserveAdapter.java | head -10 | head -c 400; echo Z_CALLERS; timeout 14 grep -rn 'RpcObserveAdapter.mount\\|RpcObserveAdapter.hook' $D --include=*.java 2>/dev/null | head -6 | head -c 400; echo Z_EXTJSON; timeout 10 grep -o 'rpc_observe[^}]*}' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json 2>/dev/null | head -c 220; echo; echo END",
+  "cmd": "echo SES_J25; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LOADER; timeout 12 grep -nE 'cachedLoader|mount\\(' $D/hook/rpc/RpcObserveAdapter.java | head -10 | head -c 400; echo Z_CALLERS; timeout 14 grep -rn 'RpcObserveAdapter.mount\\|RpcObserveAdapter.hook' $D --include=*.java 2>/dev/null | head -6 | head -c 400; echo Z_EXTJSON; timeout 10 grep -o 'rpc_observe[^}]*}' /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/extensions.json 2>/dev/null | head -c 220; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T03:37:29Z",
+  "request_id": "ffe959ed-8b16-4522-a79f-405d77123d61"
+}
