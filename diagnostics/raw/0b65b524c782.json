@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:37:12Z",
+  "schema_version": "2",
+  "cmd_id": "0b65b524c782",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0b65b524c782",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V47D_BEGIN]\n[V47D_BEGIN]\n[DIAG22] has_content True msg \n[DEPLOY]\n[DEPLOY] 已解压并写入 cfg_hash=98abc992de3e372ba87564657209f8746c240660f9ad6c88b1ed08914da62b0f (force=0)\n/data/data/com.termux/files/home/termux-agent/scripts/deploy.sh: line 35: syntax error near unexpected token `)'\n/data/data/com.termux/files/home/termux-agent/scripts/deploy.sh: line 35: `meout 10 sha256sum \"$ZIPF\" | cut -d' ' -f1)'\n[VER]\nv29.22\n[TX]\n[LAN_预算与推荐] OK {\"dominant\": \"tts_kokoro / nat_first_packet_no_keepalive\", \"first\": \"MQTT 1883 长连替代 wake.req 文件轮询\", \"score\": 100.0}\n[ENG_六秒拆账] OK {\"dominant\": \"kokoro_onnx_int8_4t\", \"ceiling_ms\": 400, \"gain\": \"8-15x\", \"ffmpeg\": 87.0}\n[ENG_P0门禁] OK {\"verdict\": \"BLOCK\", \"go_case\": \"GO\", \"Y160/Y161\": \"官方预打包+sha+许可证\"}\n[ENG_四组26项] OK {\"groups\": 4, \"sum\": 26, \"rank1\": \"Piper zh_CN-huayan-medium\", \"Y162\": \"预热落点在 capsule 侧\"}\n[ENG_三决策] OK {\"d1\": \"P0 直接开跑\", \"d3\": \"暂不进，先做 P0-P3\", \"applied\": false}\n[ENG_七处纠偏] OK {\"ys\": 7, \"ip_files\": 30, \"Y158\": \"ICMP 不对称非双向防火墙\"}\n[TX_SUITE] PASS=42 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.22\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.22\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V47D_END]\nEND\n[V47D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:37:06Z",
+    "elapsed_ms": 6083,
+    "cmd_sha256": "7453e7334730706e",
+    "cmd_len": 1217,
+    "cmd_head": "echo [V47D_BEGIN]; echo [V47D_BEGIN]; export STATE_FILE=$HOM"
+  }
+}
