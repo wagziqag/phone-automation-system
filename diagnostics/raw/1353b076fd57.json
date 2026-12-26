@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:54:16Z",
+  "schema_version": "2",
+  "cmd_id": "1353b076fd57",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1353b076fd57",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J13\nZ_ROUTES\n281:def default_config():\n285:def load_config(share):\n286:    \"\"\"读取探索配置 explore_config.json，缺省键补默认值。v19：单源化 snake 键 + 清理嵌套 config 副本。\"\"\"\n287:    cfg = load_json(os.path.join(share, \"config\", \"explore_config.json\"), {})\n290:    merged = default_config()\n309:def save_config(share, updates):\n310:    \"\"\"合并写入探索配置 explore_config.json，保留 configVersion；按 schema 做类型转换。\n312:    path = os.path.join(share, \"config\", \"explore_config.json\")\n315:    cfg.setdefault(\"configVersion\", 2)\n2416:            \"/api/status/config\": \"/api/config\",\n2417:            \"/api/config/all\": \"/api/config\",\n2581:        elif path == \"/api/config\":\n2986:        if path == \"/api/config/save\":\n2987:            path = \"/api/config\"\n3079:        elif path == \"/api/config\":\n3113:        elif path == \"/api/config/save\":\n6055:    {\"name\": \"Z_DEFAULTS\n    \"\"\"读取探索配置 explore_config.json，缺省键补默认值。v19：单源化 snake 键 + 清理嵌套 config 副本。\"\"\"\n    cfg = load_json(os.path.join(share, \"config\", \"explore_config.json\"), {})\n    if cfg is None:\n        cfg = {}\n    merged = default_config()\n    merged.update(cfg)\n    # v19: 清理历史坏写入留下的顶层嵌套 \"config\" 副本\n    _nested = cfg.get(\"config\")\n    if isinstance(_nested, dict):\n        for _k, _v in _nested.items():\n            cfg.setdefault(_k, _v)\n    cfg.pop(\"config\", None)\n    merged.pop(\"config\", None)\n    # v19: 键名归一，snake 为原生单源，camel 仅面板视图，双向互补\n    for _nk, _pk in NATIVE_ALIAS.items():\n        if _nk in cfg:\n            merged[_pk] = cfg[_nk]\n            merged[_nk] = cfg[_nk]\n        elif _pk in cfg:\n            merged[_nk] = cfg[_pk]\n            merged[_pk] = cfg[_pk]\n    return merged\n\ndef save_config(share, updates):\n    \"\"\"合并写入探索配置 explore_config.json，保留 configVersion；按 schema 做类型转换。\n    v19：面板键(camel)写入时同步落原生键(snake)，消除\"面板保存不动原生配置\"的双轨。\"\"\"\n    path = os.path.join(share, \"config\", \"explore_config.json\")\n    cfg = load_json(path, {}) or {}\n    cfg.pop(\"config\", None)\n    cfg.sZ_KEYMAP\n\n# v18: 原生 explore_* 键 → 面板键 归一（Java 写的是 explore_* 前缀，面板读的是短键）\nNATIVE_ALIAS = {\n    \"explore_enabled\": \"enabled\",\n    \"explore_registry\": \"exploreRegistry\",\n    \"explore_dex_probe\": \"dexProbe\",\n    \"explore_rpc_observe\": \"rpcObserve\",\n    \"explore_version_adapter\": \"versionAdapter\",\n    \"explore_telemetry\": \"telemetry\",\n    \"explore_jshook\": \"jsHook\"END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:54:12Z",
+    "elapsed_ms": 89,
+    "cmd_sha256": "a05d95e16cbc849d",
+    "cmd_len": 371,
+    "cmd_head": "echo SES_J13; E=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
