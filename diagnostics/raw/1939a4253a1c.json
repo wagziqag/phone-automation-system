@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:08:40Z",
+  "schema_version": "2",
+  "cmd_id": "1939a4253a1c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1939a4253a1c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P52F_BEGIN\n[TS]\n2026-12-26T05:08:12Z\n== LXWATCH2_SRC_60_85\n60 \n61 \n62 def _overlay_ok():\n63     try:\n64         o = subprocess.run([\"/system/bin/sh\", \"-c\", \"dumpsys activity services com.lx04.capsule\"],\n65                            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=8).stdout\n66         return b\"L2DOverlayService\" in o\n67     except Exception:\n68         return True\n69 \n70 \n71 def ensure_overlay():\n72     if _overlay_ok():\n73         return False\n74     try:\n75         subprocess.run([\"/system/bin/am\", \"start-foreground-service\", \"-n\",\n76                         \"com.lx04.capsule/.OverlayService\"],\n77                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10)\n78         log(\"[overlay] restarted\")\n79     except Exception as e:\n80         log(\"[overlay] ERR %r\" % (e,))\n81     return True\n82 \n83 \n84 log(\"=== lxwatch start pid=%d ===\" % os.getpid())\n85 last_report = 0\n== BEFORE 2362 python3 /data/data/com.termux/files/home/lxwatch2.py\nTERM_2362 sent\n== AFTER_TERM \nRESTARTED_MANUALLY\n== WATCH_NOW \n== STOP2\nStopping service: Intent { cmp=com.lx04.capsule/.L2DOverlayService }\nService stopped\n\n== SERVICES_AFTER_STOP2\n  * ServiceRecord{7446aaa u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{37d6c89 u0 com.lx04.capsule/.OverlayService}\n  * ServiceRecord{3c29c79 u0 com.lx04.capsule/.CapsuleAccessibilityService}\n\n== CAPSULE_LOG_TAIL\n12-26 13:08:26 [EV] ev=seg rss_before=108 rss_after=148 switch_result=ok reason=seq=723224_n=16000_rms=159_pea\n12-26 13:08:27 [EV] ev=seg rss_before=108 rss_after=148 switch_result=ok reason=seq=723225_n=16000_rms=266_pea\n12-26 13:08:28 [EV] ev=seg rss_before=108 rss_after=146 switch_result=ok reason=seq=723226_n=16000_rms=122_pea\n12-26 13:08:29 [EV] ev=seg rss_before=108 rss_after=146 switch_result=ok reason=seq=723227_n=16000_rms=126_pea\n== SELFVIEW_FINAL\nCENTER 0.056 LEFT 0.1996 RIGHT 0.0061 FULL 0.0739\n== L2D_ON b'0\\n'\n== END_F\n[END]\nYB_P52F_END\nYB_P52F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:08:35Z",
+    "elapsed_ms": 22783,
+    "cmd_sha256": "f6687847cebb7b9a",
+    "cmd_len": 4521,
+    "cmd_head": "echo YB_P52F_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
