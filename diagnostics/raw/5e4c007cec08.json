@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T03:34:24Z",
+  "schema_version": "2",
+  "cmd_id": "5e4c007cec08",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5e4c007cec08",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V47C2_BEGIN]\n[V47C2_BEGIN]\n[DIAG] has_content False size None msg API rate limit exceeded for 39.144.153.183. (But here's the \n[DEPLOY]\nTraceback (most recent call last):\n  File \"<stdin>\", line 2, in <module>\nKeyError: 'content'\n[SKIP] cfg_hash 相同 (65a2c515d7878d1e1b075f767ae5f7df584e9592231ffad1035f7e80b514bfd8)，未解压、未覆盖\n[VERIFY] 包内 VERSION=v29.20 cfg_hash=65a2c515d7878d1e1b075f767ae5f7df584e9592231ffad1035f7e80b514bfd8\n[END]\n[TX]\n[KL_上线对账] OK {\"observed_this_run\": true, \"probe_state\": \"observed\", \"health\": {\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}, \"verdict\": \"external_chain_live_this_chain_observe_only\", \"Y147/Y151\": \"构造输入验证，实测\n[LAN_预算与推荐] OK {\"dominant\": \"tts_kokoro / nat_first_packet_no_keepalive\", \"first\": \"MQTT 1883 长连替代 wake.req 文件轮询\", \"score\": 100.0}\n[TX_SUITE] PASS=37 FAIL=0 []\n[VF]\n[VF_SUITE] PASS=15 FAIL=0 []\n[GATES]\n{\"facts_version\": \"v29.20\", \"issues\": [], \"ok\": true, \"applied\": false}\n{\"credential_literals\": [], \"prob_gate_default_off\": true, \"prob_gate_build_lock\": true, \"prob_gate_policy\": \"never_enable (Y64 双否决)\", \"shadow4b_force_guard\": true, \"shadow4b_policy\": \"no-go until 4B gguf + 人审\", \"protocol_default\": \"json\", \"label_min_prob\": 0.55, \"bind_hint\": \"127.0.0.1 only (docs/PORTS.md)\", \"untouched\": [\"4.py\", \"Gitee 队列\", \"网关策略\", \"sensitive_policy\"], \"external_chain_changed\": [\"start-gateways.sh 第71行 tts-guard (Y147)\"], \"ok\": true}\n{\"version\": \"v29.20\", \"declared\": 136, \"verified\": 136, \"bad\": [], \"bad_n\": 0, \"result\": \"OK\"}\n[V47C2_END]\nEND\n[V47C2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T03:34:20Z",
+    "elapsed_ms": 5432,
+    "cmd_sha256": "d1ea51d82f0aae44",
+    "cmd_len": 1181,
+    "cmd_head": "echo [V47C2_BEGIN]; echo [V47C2_BEGIN]; export STATE_FILE=$H"
+  }
+}
