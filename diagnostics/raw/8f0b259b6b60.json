@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:44:30Z",
+  "schema_version": "2",
+  "cmd_id": "8f0b259b6b60",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f0b259b6b60",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K17\nPUT_OK\nDB_EXISTS True SIZE 45056\nTABLES ['android_metadata', 'modules', 'sqlite_sequence', 'configs', 'scope']\nT android_metadata COLS ['locale'] N 1\n  R [\"zh_CN\"]\nT modules COLS ['mid', 'module_pkg_name', 'apk_path', 'enabled'] N 10\n  R [\"1\", \"lspd\", \"/data/adb/modules/riru_lsposed/manager.apk\", \"0\"]\n  R [\"2\", \"io.github.lazyimmortal.sesame\", \"/data/app/~~shhHrxcJTl6CNGwIOUylLQ==/io.github.lazyimmortal.sesame-z2ghRIdIVkvI3cq_z3KBWA=\", \"0\"]\n  R [\"36\", \"com.sevtinge.cemiuiler\", \"/data/app/~~yZio4fJkdC3l8dUqF-cLiQ==/com.sevtinge.cemiuiler-qqx4xiajvilC1Rp63p0Odw==/base.\", \"1\"]\n  R [\"65\", \"cn.myflv.noactive\", \"/data/app/~~JTLWEljfFqw61_Y0lV5KvQ==/cn.myflv.noactive-pHTqc9VBdS0f9XGGsiLTCA==/base.apk\", \"1\"]\n  R [\"94\", \"com.jozein.xedgepro\", \"/data/app/~~D__dydCiigNq44qbVMv7qw==/com.jozein.xedgepro-7P0PaIF0NjeEzv3XIH9CAA==/base.apk\", \"1\"]\n  R [\"183\", \"com.mx.accessibilitycontroller\", \"/data/app/~~wmTShmDyhFbO-iPdZBIq1w==/com.mx.accessibilitycontroller-MOm2H5NlUN4YDojI_pPPOg\", \"1\"]\n  R [\"408\", \"dialog.box\", \"/data/app/~~WD0BI-Sdh_mVR7AtNd83Hw==/dialog.box-It5aZgbkMVl2WAY7j4zi8g==/base.apk\", \"0\"]\n  R [\"470\", \"cn.geektang.privacyspace\", \"/data/app/~~_apU2cju9eqs3xfEEheglQ==/cn.geektang.privacyspace-LzSnQPTf5cfd6iYcI3oVfA==/bas\", \"0\"]\n  R [\"562\", \"com.install.appinstall.xl\", \"/data/app/~~RAV9tMtJRxi_TyS2Gi6DPA==/com.install.appinstall.xl-12M_o5ELrZjSxyJL_dXuEg==/ba\", \"0\"]\n  R [\"795\", \"fansirsqi.xposed.sesame\", \"/data/app/~~moxq6BfFrPyjnTt2Xcej7w==/fansirsqi.xposed.sesame-EDjKpp5DO93hfhMJE-fGug==/base\", \"1\"]\nT sqlite_sequence COLS ['name', 'seq'] N 1\n  R [\"modules\", \"1408\"]\nT configs COLS ['module_pkg_name', 'user_id', 'group', 'key', 'data'] N 3\n  R [\"lspd\", \"0\", \"config\", \"misc_path\", \"b'\\\\xac\\\\xed\\\\x00\\\\x05t\\\\x00//data/misc/13fea29e-d17e-4226-bd3a-8a3aefd11fb3'\"]\n  R [\"lspd\", \"0\", \"config\", \"enable_dex_obfuscate\", \"b'\\\\xac\\\\xed\\\\x00\\\\x05sr\\\\x00\\\\x11java.lang.Boolean\\\\xcd r\\\\x80\\\\xd5\\\\x9c\\\\xfa\\\\xee\\\\x02\\\\x00\\\\x01Z\\\\x00\\\\x\"]\n  R [\"lspd\", \"0\", \"config\", \"scope_request_blocked\", \"b'\\\\xac\\\\xed\\\\x00\\\\x05sr\\\\x00\\\\x11java.util.HashSet\\\\xbaD\\\\x85\\\\x95\\\\x96\\\\xb8\\\\xb74\\\\x03\\\\x00\\\\x00xpw\\\\x0c\"]\nT scope COLS ['mid', 'app_pkg_name', 'user_id'] N 20\n  R [\"36\", \"com.miui.tsmclient\", \"0\"]\n  R [\"36\", \"com.miui.screenrecorder\", \"0\"]\n  R [\"36\", \"com.android.updater\", \"0\"]\n  R [\"36\", \"com.miui.aod\", \"0\"]\n  R [\"36\", \"com.xiaomi.market\", \"0\"]\n  R [\"36\", \"com.xiaomi.scanner\", \"0\"]\n  R [\"36\", \"com.miui.securitycenter\", \"0\"]\n  R [\"36\", \"com.android.phone\", \"0\"]\n  R [\"36\", \"com.android.incallui\", \"0\"]\n  R [\"36\", \"com.miui.guardprovider\", \"0\"]\n  R [\"36\", \"com.android.mms\", \"0\"]\n  R [\"36\", \"com.xiaomi.misettings\", \"0\"]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:44:22Z",
+    "elapsed_ms": 222,
+    "cmd_sha256": "4b6d5a8e3e4ba4f3",
+    "cmd_len": 914,
+    "cmd_head": "echo SES_K17; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
