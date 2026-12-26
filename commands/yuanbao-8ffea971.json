@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_J5; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ACTIVE; timeout 14 grep -nE 'active\\(|setActive|ACTIVE|static.*boolean active|init\\(' $D/data/state/ExploreRegistry.java | head -16 | head -c 700; echo Z_ACTIVE_BODY; timeout 12 grep -nA10 'boolean active()' $D/data/state/ExploreRegistry.java | head -14 | head -c 600; echo Z_HOOK_CALLERS; timeout 14 grep -rn 'RpcObserveAdapter.hook\\|RpcObserveAdapter\\.' $D --include=*.java 2>/dev/null | head -8 | head -c 600; echo Z_RS_PAUSE; timeout 12 python3 -c 'import json; r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"KEYS\",sorted(r.keys())[:40]); print(\"PAUSE\",r.get(\"pauseReason\"),\"STAGE\",r.get(\"stage\"),\"DIRTY\",r.get(\"dirty\"),\"NOTM\",r.get(\"notMeasuredRatio\"))' 2>&1 | head -c 600; echo Z_LOGCAT_OBS; timeout 14 su -c 'logcat -d -t 600 </dev/null | grep -iE \"RpcObserve|ExploreRegistry|autoResearch\" | tail -8' 2>&1 | head -c 600; echo END",
+  "cmd": "echo SES_J5; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ACTIVE; timeout 14 grep -nE 'active\\(|setActive|ACTIVE|static.*boolean active|init\\(' $D/data/state/ExploreRegistry.java | head -16 | head -c 700; echo Z_ACTIVE_BODY; timeout 12 grep -nA10 'boolean active()' $D/data/state/ExploreRegistry.java | head -14 | head -c 600; echo Z_HOOK_CALLERS; timeout 14 grep -rn 'RpcObserveAdapter.hook\\|RpcObserveAdapter\\.' $D --include=*.java 2>/dev/null | head -8 | head -c 600; echo Z_RS_PAUSE; timeout 12 python3 -c 'import json; r=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_state.json\")); print(\"KEYS\",sorted(r.keys())[:40]); print(\"PAUSE\",r.get(\"pauseReason\"),\"STAGE\",r.get(\"stage\"),\"DIRTY\",r.get(\"dirty\"),\"NOTM\",r.get(\"notMeasuredRatio\"))' 2>&1 | head -c 600; echo Z_LOGCAT_OBS; timeout 14 su -c 'logcat -d -t 600 </dev/null | grep -iE \"RpcObserve|ExploreRegistry|autoResearch\" | tail -8' 2>&1 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T02:33:16Z",
+  "request_id": "8ffea971-b1a2-4110-97dc-6644c7b754ec"
+}
