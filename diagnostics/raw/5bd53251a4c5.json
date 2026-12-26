@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:10:14Z",
+  "schema_version": "2",
+  "cmd_id": "5bd53251a4c5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5bd53251a4c5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_M3\nZ_STATE\nITER 2065 ACC 0 VERD inconclusive LC feature:AntOcean:exchangeProp UID 10246\nRECENT [\"feature:AntFarm:hireAnimal\", \"feature:AntFarm:harvestProduce\", \"(\\u65e0\\u5019\\u9009)\", \"(\\u65e0\\u5019\\u9009)\", \"rpc_observe:com.alipay.antstall.task.list\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\", \"(budget)\"]\nSEEN 3399 TAGE 48\nEV 200 GAIN 0 EAGE 41\nZ_LOG\n12-26 15:01:43.446 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:02:31.664 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:03:19.856 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:04:08.038 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:04:56.127 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:05:44.316 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:06:32.458 30627 30941 I Explore : AutoResearch 触及小时预算 6 轮，本轮跳过\n12-26 15:08:22.195 10462 10698 I Explore : AutoResearch 对照无显著增益: feature:AntFarm:harvestProduce (base=0,treat=0,gaZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2065 d_iter 231\naccepted 0 nonzero_gain 0 seen_delta 408\nlastVerdict inconclusive ev_last inconclusive\nDOD_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:10:13Z",
+    "elapsed_ms": 3053,
+    "cmd_sha256": "15c6b274bc7e2f95",
+    "cmd_len": 1289,
+    "cmd_head": "echo SES_M3; echo Z_STATE; timeout 25 python3 -c 'import jso"
+  }
+}
