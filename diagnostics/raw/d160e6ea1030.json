@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T07:43:53Z",
+  "schema_version": "2",
+  "cmd_id": "d160e6ea1030",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d160e6ea1030",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_N9\nPUT_OK\nSKILL_APPENDED 10678\nFINAL ITER 2078 ACC 0 VERD inconclusive UID 10246 CS 342 51\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK True\nBRIDGE_8080 404\nAGE research_state.json 2\nAGE canary_schedule.json 935\nAGE dryrun_history.json 935\nITER 2078 ACC 0 WRITER_UID 10246\nCS_HIT 342 PASS 51 LAST ['NO_DRYRUN_CHANNEL', 'CANARY_PASS', 'CANARY_PASS']\nLAST12_OK 6\nHOST_END\nZ_CHECK\nCOOLDOWN_ENTRIES 1 HEALTH_OK True WIN 12 OTHER_ERR 6 FEED_AGE 237\nNORMALIZATION_ERR 0 RISK_ERR 0 ENV_DEGRADED 26 RATE_POLLUTED True\nVERDICT SLOW_DOWN NOTE UNKNOWN on stale bucket; normalization errors are NOT risk events\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T07:43:46Z",
+    "elapsed_ms": 2881,
+    "cmd_sha256": "529e3477758584b4",
+    "cmd_len": 3497,
+    "cmd_head": "echo SES_N9; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
