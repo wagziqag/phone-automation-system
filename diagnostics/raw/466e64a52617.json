@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:57:09Z",
+  "schema_version": "2",
+  "cmd_id": "466e64a52617",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "466e64a52617",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P47C_BEGIN\n[H2]\n{\"kokoro\": true, \"cfg\": {\"mode\": \"hybrid\", \"max\": 10, \"sid\": 10, \"threads\": 4}, \"err\": null}\n[SRC25_42]\nos.makedirs(CACHE, exist_ok=True)\nVOICE = \"zh-CN-XiaoxiaoNeural\"\nALT = \"zh-CN-XiaoyiNeural\"\nLOCK = threading.Lock()\nKD = os.path.expanduser(\"~/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1\")\nVITS = \"http://127.0.0.1:18918/tts\"\nPORT = int(os.environ.get(\"PORT\", \"18915\"))\nCFG_PATH = os.path.expanduser(\"~/tts_cfg.json\")\n\nDEFAULTS = {\n    \"mode\": \"hybrid\",      # kokoro | hybrid | vits\n    \"max\": 10,             # hybrid 模式下的字数阈值\n    \"sid\": 10,             # 中文女声，10 = zf_008\n    \"threads\": 4,          # 实测 4 最优，7 更慢\n}\n\n\ndef load_cfg():\n[SRC_LINES]\n313 /data/data/com.termux/files/home/ttsd_kokoro.py\n[INJ20]\n    ( cd $HOME && PORT=18915 KOKORO_SID=10 KOKORO_THREADS=4 KOKORO_MAX=10 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_kokoro.py >> $HOME/ko15.out 2>&1 < /dev/null & )\n[END]\nYB_P47C_END\nYB_P47C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:57:07Z",
+    "elapsed_ms": 114,
+    "cmd_sha256": "b26a3609744fa7d7",
+    "cmd_len": 556,
+    "cmd_head": "echo YB_P47C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
