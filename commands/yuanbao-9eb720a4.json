@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_N3; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_META; timeout 14 cat $D/extension/registry/ExtensionMeta.java 2>/dev/null | head -90 | head -c 2600; echo Z_REGISTRY; timeout 14 grep -nE 'public |register|id|enabled' $D/extension/registry/ExtRegistry.java 2>/dev/null | head -30 | head -c 1300; echo Z_ISENABLED; timeout 14 grep -rn 'meta.isEnabled\\|isEnabled()' $D/extension --include=*.java 2>/dev/null | head -12 | head -c 700; echo END",
+  "cmd": "echo SES_N3; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_META; timeout 14 cat $D/extension/registry/ExtensionMeta.java 2>/dev/null | head -90 | head -c 2600; echo Z_REGISTRY; timeout 14 grep -nE 'public |register|id|enabled' $D/extension/registry/ExtRegistry.java 2>/dev/null | head -30 | head -c 1300; echo Z_ISENABLED; timeout 14 grep -rn 'meta.isEnabled\\|isEnabled()' $D/extension --include=*.java 2>/dev/null | head -12 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T07:31:01Z",
+  "request_id": "9eb720a4-0527-42b1-b280-b6d8acc15e2e"
+}
