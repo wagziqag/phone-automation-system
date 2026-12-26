@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_I6; B=/data/data/com.termux/files/home/Sesame-AG/backup; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_FOREGROUND; timeout 14 su -c 'dumpsys activity activities </dev/null | grep -m3 -E \"mResumedActivity|topResumedActivity\"' 2>&1 | head -c 300; echo; echo Z_PING_SRC; timeout 12 grep -n 'alipay_running\\|alipay_not_running\\|def.*ping\\|_ping' $D/explore_server.py | head -10 | head -c 500; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 260; echo Z_CS; timeout 15 python3 -c 'import json; c=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/canary_schedule.json\")); print(\"HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\"),\"LAST\",[str(x.get(\"level\"))[:26] for x in (c.get(\"last_results\") or [])])' 2>&1 | head -c 240; echo Z_CHECK; timeout 30 python3 $B/rpc_risk_check.py 2>&1 | grep -E 'NOW_RATE|COOLDOWN_ENTRIES|NORMALIZATION_ERR|RISK_ERR|ENV_DEGRADED|POST_FIX|VERDICT' | head -c 600; echo END",
+  "cmd": "echo SES_I6; B=/data/data/com.termux/files/home/Sesame-AG/backup; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo Z_FOREGROUND; timeout 14 su -c 'dumpsys activity activities </dev/null | grep -m3 -E \"mResumedActivity|topResumedActivity\"' 2>&1 | head -c 300; echo; echo Z_PING_SRC; timeout 12 grep -n 'alipay_running\\|alipay_not_running\\|def.*ping\\|_ping' $D/explore_server.py | head -10 | head -c 500; echo Z_FORCE; timeout 60 bash $B/canary_force.sh 2>&1 | head -c 260; echo Z_CS; timeout 15 python3 -c 'import json; c=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/canary_schedule.json\")); print(\"HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\"),\"LAST\",[str(x.get(\"level\"))[:26] for x in (c.get(\"last_results\") or [])])' 2>&1 | head -c 240; echo Z_CHECK; timeout 30 python3 $B/rpc_risk_check.py 2>&1 | grep -E 'NOW_RATE|COOLDOWN_ENTRIES|NORMALIZATION_ERR|RISK_ERR|ENV_DEGRADED|POST_FIX|VERDICT' | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T01:55:19Z",
+  "request_id": "bf345e90-dac0-41b5-9370-6e075a5d0891"
+}
