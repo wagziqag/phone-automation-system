@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T05:33:02Z",
+  "schema_version": "2",
+  "cmd_id": "80dd3f51e75a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "80dd3f51e75a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_L5\nPUT_OK\nPOOL 364\nBARE_HITS {'pay': 226}\nRO_IN_POOL 169 RO_BARE_KILLED 164\nRO_ALIVE ['rpc_observe:com.antgroup.zmxy.zmcustprod.biz.rpc.home.api.HomeV7RpcManager.queryHome', 'rpc_observe:com.antgroup.zmxy.zmcustprod.biz.rpc.home.creditaccumulate.api.CreditAccumulat', 'rpc_observe:com.antgroup.zmxy.zmmemberop.biz.rpc.AlchemyRpcManager.queryHome', 'rpc_observe:com.antgroup.zmxy.zmcustprod.biz.rpc.home.creditaccumulate.api.CreditAccumulat', 'rpc_observe:com.antgroup.zmxy.zmmemberop.biz.rpc.pointtask.CheckInTaskRpcManager.queryTask']\nFEATURE_N 133 FE_KILLED 0\nRO_SHORT_KEYS 149\nFEATURE N 133 SEENOF_HIT 9 SAMPLE ['ancienttreeonlyweek', 'youthprivilege', 'roadmap', 'diarytietie', 'useneweggcard', 'consumeanimalprop', 'enable', 'newrpc']\nRO_ALIVE N 5 SEENOF_HIT 5 SAMPLE ['queryhome', 'collectcreditfeedback', 'queryhome', 'querycreditfeedback', 'querytasklists']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T05:32:56Z",
+    "elapsed_ms": 198,
+    "cmd_sha256": "36055e6ba0f6c62a",
+    "cmd_len": 1387,
+    "cmd_head": "echo SES_L5; B=/data/data/com.termux/files/home/Sesame-AG/ba"
+  }
+}
