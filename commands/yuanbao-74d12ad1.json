@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_K1; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 90 sh $B/enable_rpc_observe.sh --confirm 2>&1 | head -c 1100; echo Z_CFG; curl -s -m 5 http://127.0.0.1:9527/api/config | python3 -c 'import sys,json; d=json.loads(sys.stdin.read() or \"{}\"); c=d.get(\"config\") or d; print(\"RPC_OBSERVE\",c.get(\"rpcObserve\"),\"NATIVE\",c.get(\"explore_rpc_observe\"),\"ENABLED\",c.get(\"enabled\"))' 2>&1 | head -c 200; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo END",
+  "cmd": "echo SES_K1; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 90 sh $B/enable_rpc_observe.sh --confirm 2>&1 | head -c 1100; echo Z_CFG; curl -s -m 5 http://127.0.0.1:9527/api/config | python3 -c 'import sys,json; d=json.loads(sys.stdin.read() or \"{}\"); c=d.get(\"config\") or d; print(\"RPC_OBSERVE\",c.get(\"rpcObserve\"),\"NATIVE\",c.get(\"explore_rpc_observe\"),\"ENABLED\",c.get(\"enabled\"))' 2>&1 | head -c 200; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-26T04:09:28Z",
+  "request_id": "74d12ad1-7676-4888-8dc4-0413d1260847"
+}
