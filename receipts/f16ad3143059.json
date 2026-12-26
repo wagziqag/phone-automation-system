@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f16ad3143059",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_L15\nPUT_OK\nANCHOR 1 '    private static final long OBSERVE_WINDOW_MS '\nANCHOR 1 '        int n = ExperimentJudge.MIN_SAMPLES;\\n   '\nANCHOR 1 '        int[] treat = new int[n];\\n        prev ='\nANCHOR 1 '    /** 证据落盘目录：与探索树同级；不可用返回 null，由 EvidenceLog 自'\nPATCH_OK ExperimentScorer.java.bak_evsample_1798264240\nZ_CHK\n33:    private static final long MAX_OBSERVE_WINDOW_MS = 15000L;\n115:        int[] base = sampleDeltas(candidate, prev, n);\n125:        int[] treat = sampleDeltas(candidate, seenOf(candidate), n);\n142:     * capped at MAX_OBSERVE_WINDOW_MS so the AutoResearch loop cannot stall.\n144:    private static int[] sampleDeltas(String candidate, int prev, int n) {\n147:            long deadline = android.osEND\n",
+  "output_b64": "U0VTX0wxNQpQVVRfT0sKQU5DSE9SIDEgJyAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIE9CU0VSVkVfV0lORE9XX01TICcKQU5DSE9SIDEgJyAgICAgICAgaW50IG4gPSBFeHBlcmltZW50SnVkZ2UuTUlOX1NBTVBMRVM7XG4gICAnCkFOQ0hPUiAxICcgICAgICAgIGludFtdIHRyZWF0ID0gbmV3IGludFtuXTtcbiAgICAgICAgcHJldiA9JwpBTkNIT1IgMSAnICAgIC8qKiDor4Hmja7okL3nm5jnm67lvZXvvJrkuI7mjqLntKLmoJHlkIznuqfvvJvkuI3lj6/nlKjov5Tlm54gbnVsbO+8jOeUsSBFdmlkZW5jZUxvZyDoh6onClBBVENIX09LIEV4cGVyaW1lbnRTY29yZXIuamF2YS5iYWtfZXZzYW1wbGVfMTc5ODI2NDI0MApaX0NISwozMzogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBNQVhfT0JTRVJWRV9XSU5ET1dfTVMgPSAxNTAwMEw7CjExNTogICAgICAgIGludFtdIGJhc2UgPSBzYW1wbGVEZWx0YXMoY2FuZGlkYXRlLCBwcmV2LCBuKTsKMTI1OiAgICAgICAgaW50W10gdHJlYXQgPSBzYW1wbGVEZWx0YXMoY2FuZGlkYXRlLCBzZWVuT2YoY2FuZGlkYXRlKSwgbik7CjE0MjogICAgICogY2FwcGVkIGF0IE1BWF9PQlNFUlZFX1dJTkRPV19NUyBzbyB0aGUgQXV0b1Jlc2VhcmNoIGxvb3AgY2Fubm90IHN0YWxsLgoxNDQ6ICAgIHByaXZhdGUgc3RhdGljIGludFtdIHNhbXBsZURlbHRhcyhTdHJpbmcgY2FuZGlkYXRlLCBpbnQgcHJldiwgaW50IG4pIHsKMTQ3OiAgICAgICAgICAgIGxvbmcgZGVhZGxpbmUgPSBhbmRyb2lkLm9zRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-26T05:50:40Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
