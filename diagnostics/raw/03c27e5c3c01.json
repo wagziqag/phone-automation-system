@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T01:56:13Z",
+  "schema_version": "2",
+  "cmd_id": "03c27e5c3c01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "03c27e5c3c01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P45F_BEGIN\n[SELECTION_CHAIN]\nTHREADS 2 LOAD 3160 GEN1 3331 GEN2 3022 SR 24000\nTHREADS 4 LOAD 3434 GEN1 3748 GEN2 3367 SR 24000\nTHREADS 8 LOAD 3369 GEN1 5653 GEN2 9884 SR 24000\n[RESAMPLE_COST]\nsh: 1: time: not found\n    f = builtins.open(f, 'rb')\nFileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/v45_kokoro_short16k.wav'\n[END]\nYB_P45F_END\nYB_P45F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T01:56:08Z",
+    "elapsed_ms": 39608,
+    "cmd_sha256": "bd71b5ebab10021f",
+    "cmd_len": 2545,
+    "cmd_head": "echo YB_P45F_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
