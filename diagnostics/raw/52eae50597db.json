@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T02:52:10Z",
+  "schema_version": "2",
+  "cmd_id": "52eae50597db",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "52eae50597db",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_J11\nZ_FLAGS\n15: *   - 三个核心源默认关闭：explore_enabled=false、dex_probe=false、rpc_observe=false\n19: * B3 增强：enabled 支持从磁盘 explore_config.json 回填，\n30:    public static volatile boolean enabled = true;\n39:    public static volatile boolean rpcObserveEnabled = false;\n95:    public static final String EXPLORE_CONFIG_FILE = CONFIG_DIR + \"/explore_config.json\";\n106:    public static final String PREF_KEY_ENABLED = \"explore_enabled\";\n133:    public static synchronized void loadFromDisk() {\n134:        File file = new File(EXPLORE_CONFIG_FILE);\n136:            saveToDisk(); // 首次生成默认配置\n152:            enabled = json.optBoolean(PREF_KEY_ENABLED, enabled);\n154:            rpcObserveEnabled = json.optBoolean(PREF_KEY_RPC_OBSERVE, rpcObserveEnabled);\n165:            ExploreLog.i(\"ExploreConfig: loadFromDisk failed: \" + e.getMessage());\n172:    public static synchronized void saveToDisk() {\n174:            File _ext = new File(EXPLORE_CONFIG_FILE);\n176:    Z_HOOKHEAD\n    /**\n     * hook 入口。\n     * #5 增强：多 Hook 点 fallback，挂载失败记录日志。\n     *\n     * @param loader 支付宝 ClassLoader\n     */\n    public static void hook(ClassLoader loader) {\n        cachedLoader = loader;\n        if (!ExploreConfig.rpcObserveEnabled) {\n            return;\n        }\n\n        // #5 多 Hook 点 fallback：按优先级依次尝试\n        String[] candidates = {\n                \"fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge\",\n                \"fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge\",\n                \"fansirsqi.xposed.sesame.hook.rpc.bridge.RpcBridge\"\n        };\n\n        boolean anySuccess = false;\n        for (String clazzName : candidates) {\n            if (hookRequestObject(loader, clazzName)) {\n                anySuccess = true;\n                ExploreLog.i(\"[RpcObserve] 挂载成功: \" + clazzName);\n            } else {\n                ExploreLog.i(\"[RpcObserve] 挂载跳过: \" + clazzName + \" (类不存在或方法不匹配)\");\n            }\n        }\n\n        mounted.set(anySuccess);\n        if (!anySuccess) {\n            lastError = \"所有 RPC 桥类均无法挂载\";\n            ExploreLog.e(\"[RpcObserve] Z_SHAREJSON\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T02:52:09Z",
+    "elapsed_ms": 14081,
+    "cmd_sha256": "99f2ef7cd9f25271",
+    "cmd_len": 950,
+    "cmd_head": "echo SES_J11; C=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
