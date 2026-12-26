@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-26T04:19:03Z",
+  "schema_version": "2",
+  "cmd_id": "039f96e573ab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "039f96e573ab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_K4\nZ_LOADCALL\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:71:     *   ExploreConfig.loadFromDisk() → CooldownManager.init() → ExtensionModule.onPackageLoaded()\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:80:        fansirsqi.xposed.sesame.data.state.ExploreConfig.loadFromDisk();\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/throttle/TaskThrottleHook.java:46:     * 必须在 ExploreConfig.loadFromDisk() 之后、Model.bootAllModel() 之前调用，\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansZ_MOUNTSEQ\n90:            fansirsqi.xposed.sesame.extension.jshook.JshookProbes.bootstrap();\n319:                ExploreRegistry.bootstrap();\n324:            case \"rpc_observe\":\n325:                RpcObserveAdapter.mount(loader); RpcObserveAdapter.init(); // MARVIS: pass loader so hook() is reachable\n418:                case \"rpc_observe\":\n542:            case \"rpc_observe\":\nZ_LOGALL\n12-26 12:10:11.644 31683 31888 I Explore : AutoResearch 对照无显著增益: feature:AntMember:collectInsuredGold (base=0,treat=0,gain=0,below_ratio)\n12-26 12:10:30.529 31683 31888 I Explore : AutoResearch 对照无显著增益: feature:AntFarm:receiveFarmTaskAward (base=0,treat=0,gain=0,below_ratio)\n12-26 12:10:55.137 31683 31888 I Explore : AutoResearch 对照无显著增益: feature:AntForest:balanceNetworkDelay (base=0,treat=0,gain=0,below_ratio)\n12-26 12:11:31.914 31683 31888 W Explore : AutoResearch 风控命中回滚: feature:AntMember:collectSesame (risk:cooldown+1)\nZ_DBGLOG\nZ_MOD\n{\"framework\":\"Unknown Activated\",\"timestamp\":1798258197900,\"packageName\":\"com.eg.android.AlipayGphone\"}END\n",
+    "stderr": "",
+    "timestamp": "2026-12-26T04:18:58Z",
+    "elapsed_ms": 2046,
+    "cmd_sha256": "49f91a21798c06e6",
+    "cmd_len": 888,
+    "cmd_head": "echo SES_K4; D=/data/data/com.termux/files/home/Sesame-AG/ap"
+  }
+}
