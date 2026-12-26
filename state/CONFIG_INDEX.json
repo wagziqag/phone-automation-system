@@ -283,5 +283,73 @@
     "display_limit": "real screen occupied by ZeroTermux keyboard/terminal; last attempt am start .DesktopActivity returned 'adb: device offline'; user eye-green on real device front screen PENDING (checklist green != screen green)",
     "rollback": "restore conf/desktop_v3.html.bak_WORLD_* and .bak_WORLD2_*, delete world_view.html; SCENE_ROUTE.json/CONFIG_INDEX are additive-only",
     "guard": "zero new port, no APK/plugin/model, no new resident, no /cfg, no --send, no boot/Magisk, no force-stop, no replay; ES5 Chrome61-safe; Chinese via base64 file-param"
+  },
+  "section_11_evolution_pet_plan": {
+    "name": "AUTONOMOUS_PET_FEASIBILITY_v56",
+    "state": "design_only / registered (NOT executed, NO device commands this round)",
+    "verdict": "FEASIBLE on existing two-ZeroTermux stack with ZERO new port / no APK / no plugin / no model / no on-device LLM; all four new capabilities reduce to MI9-generated JSON configs on the already-stamped chain 18901 -> gate -> 18917 /world?set= -> world.json -> desktop_v3.html poll(4000ms) -> Canvas",
+    "seven_layers": {
+      "live": [
+        "listen 18914",
+        "speak 18919 piper",
+        "think 18901",
+        "interact worldgen/world.json/poll",
+        "see-own-screen eyeself.py"
+      ],
+      "partial": [
+        "operate 18999=111"
+      ],
+      "wired_partial_verified": [
+        "home/work GO_HOME/GO_WORK (v54 V1 stamped, V2-V4 output_pending)"
+      ],
+      "landed_eye_pending": [
+        "world_view.html 4149B + desktop_v3.html 11514B inline drawWorld"
+      ],
+      "expandable_new": [
+        "AI-built world (world_patch.json)",
+        "generated mini-games (game_spec DSL + probe sequence)",
+        "room building (room_spec slots + LRU atlas)",
+        "autonomous upgrade loop (offline evolution + gate + shadow + A/B)"
+      ]
+    },
+    "three_blockers": [
+      "worldgen.py 300s round wipes fields - v55 P55J OLD_MODE None counter-evidence; fix whitelist GET-merge-set before ANY new field",
+      "real-device front-screen eye-green pending (adb device offline on P55L; screen was ZeroTermux keyboard + haru)",
+      "18999=111 operate partial root cause"
+    ],
+    "four_shapes": {
+      "world_patch": "MI9 18901 idle/night -> {schema_ver,weather_rule,place_unlock,event_lib,greet_pool,bias_delta,room_spec,game_spec,ttl,cfg_hash} -> gate -> worldgen merge -> /world?set= -> world.json",
+      "game_spec": "MI9-side DSL {id,rules,state_slots,action_set,reward_fn,max_steps,schema_ver}; exploration = observable action->feedback->reward->utility weight delta->sqlite; LX04 only renders action frames + reports events; NOT an on-device game engine",
+      "room_spec": "preference from HitArea/voice/world events -> MI9 sqlite -> utility picks layout -> {place,slots:[{id,asset,x,y,z}],palette,owner_bias,ver} -> Canvas draws by id via local LRU atlas",
+      "loop": "observe->MI9 sqlite->offline evolution->sha/size_gate/schema_ver/sensitive-503/shadow->grayscale publish->render->feedback; NEVER online weight mutation (v31 constitution); UNKNOWN windows excluded from scoring but retained in records"
+    },
+    "constraints": [
+      "zero new port; reuse 18901/18914/18915/18917/18918/18911/18912/18919/18200/1883",
+      "ES5 Chrome61 Canvas; 1GB LRU; MI9 only api.github.com; raw.githubusercontent.com blacklisted",
+      "one variable per batch; .bak_<purpose>_<ts>; precise SIGTERM + lxwatch2 self-heal; no force-stop",
+      "sensitive trusted-only+503; sha256+cfg_hash readback; size_gate; schema_ver compat branch; ttl; msg_id idempotence",
+      "run-success-no-marked-receipt = executed/output_pending, NO replay; 4000-char stdout; Chinese via base64 file-param",
+      "coordinate concurrent writers BEFORE any landing"
+    ],
+    "stages": [
+      "S0 worldgen whitelist preserve + 18999 root cause + front-screen eye-green (mutually exclusive batches)",
+      "S1 gate trio + schema_ver/msg_id/ttl into existing SCHEMA_REGISTRY/BUDGET_ARBITER/lx_face_guard.py",
+      "S2 18901 idle world_patch",
+      "S3 room_spec slots + LRU atlas + Canvas (size_gate)",
+      "S4 game_spec DSL + probe sequence + utility sqlite",
+      "S5 feedback + shadow + A/B eye-ear + upgrade loop",
+      "S6 six capabilities + home/work + world front-screen = product layer"
+    ],
+    "acceptance": "checklist green != screen green != listening green; auto-verifiable = field readback/sha/ports/timing/CER/P-R/P95-P99/18-scene matrix; tone/picture/fun must be user eye-ear judged",
+    "redlines_out": [
+      "on-device LLM/game engine",
+      "online weight mutation",
+      "UDP/multicast discovery (ICMP one-way)",
+      "18919 dual-port hot standby",
+      "LX04 local Piper fallback",
+      "on-device permanent history",
+      "192.168.43.208 as sweeper (it is the CAR)"
+    ],
+    "honest": "pet_loop.py/governor.py/pet_evolution.jsonl/evo.json MISS at MI9 $HOME [他源·未复核]; 18918 still 111; 18915 /health kokoro:false stale field; sceneBias consumed by tint() only not a scene switch; 208 is GOOOUU-Car; resource-parse service channel unavailable entire round, no URL used as evidence"
   }
 }
