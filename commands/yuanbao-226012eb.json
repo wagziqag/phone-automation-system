@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P37; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_BUILD; timeout 10 tail -3 $D/backup/gradle_shape2.log | head -c 200; echo Z_APK; timeout 10 stat -c '%y %s' $D/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_INST; timeout 20 su -c 'cmd package dump com.eg.android.AlipayGphone' </dev/null 2>/dev/null | grep -m1 lastUpdateTime | head -c 80; echo; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -E \"RpcObserve. 挂载成功|ExploreConfig loaded\" | tail -3' 2>&1 | head -c 330; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo Z_RUNS; echo END",
+  "cmd": "echo SES_P37; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_BUILD; timeout 10 tail -3 $D/backup/gradle_shape2.log | head -c 200; echo Z_APK; timeout 10 stat -c '%y %s' $D/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_INST; timeout 20 su -c 'cmd package dump com.eg.android.AlipayGphone' </dev/null 2>/dev/null | grep -m1 lastUpdateTime | head -c 80; echo; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -E \"RpcObserve. 挂载成功|ExploreConfig loaded\" | tail -3' 2>&1 | head -c 330; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 180; echo Z_RUNS; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:32:57Z",
+  "request_id": "226012eb-47ec-4171-874c-15f7b9e20c0d"
+}
