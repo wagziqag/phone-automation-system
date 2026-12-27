@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P17; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_AUDITFULL; timeout 14 cat $D/ProposalAuditor.java | head -70 | head -c 2300; echo Z_ESS; timeout 14 sed -n '185,215p' $D/ExploreStateService.java | head -c 1100; echo Z_MAP; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); print(\"T\",type(d).__name__,\"N\",len(d)); print(\"K\",list(d.keys())[:8] if isinstance(d,dict) else \"\"); print(\"HEAD\",str(d)[:380])' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_P17; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_AUDITFULL; timeout 14 cat $D/ProposalAuditor.java | head -70 | head -c 2300; echo Z_ESS; timeout 14 sed -n '185,215p' $D/ExploreStateService.java | head -c 1100; echo Z_MAP; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); print(\"T\",type(d).__name__,\"N\",len(d)); print(\"K\",list(d.keys())[:8] if isinstance(d,dict) else \"\"); print(\"HEAD\",str(d)[:380])' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:28:15Z",
+  "request_id": "cb3000fb-989f-4395-9d0c-e9a5916dc2fe"
+}
