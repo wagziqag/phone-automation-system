@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P45R1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ER; timeout 10 sed -n '170,180p' $D/data/state/ExploreRegistry.java | head -c 420; echo; echo Z_EV; timeout 10 sed -n '51,66p' $D/autoresearch/EvidenceLog.java | head -c 500; echo; echo Z_ROA; timeout 10 grep -nE 'maybeFlush|flushIfNeeded|FileOutputStream' $D/hook/rpc/RpcObserveAdapter.java | head -10 | head -c 300; echo END",
+  "cmd": "echo SES_P45R1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ER; timeout 10 sed -n '170,180p' $D/data/state/ExploreRegistry.java | head -c 420; echo; echo Z_EV; timeout 10 sed -n '51,66p' $D/autoresearch/EvidenceLog.java | head -c 500; echo; echo Z_ROA; timeout 10 grep -nE 'maybeFlush|flushIfNeeded|FileOutputStream' $D/hook/rpc/RpcObserveAdapter.java | head -10 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:17:29Z",
+  "request_id": "e16d29ff-0874-4263-a25d-f77f70a6427c"
+}
