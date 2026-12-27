@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261227_090x_v59",
-  "updated_at": "2026-12-27 09:0x CST (v59 alive-pet exhaust fold)",
+  "checkpoint_id": "ckpt_20261227_100x_v60",
+  "updated_at": "2026-12-27 10:0x CST (v60 WebRTC reference fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST. S0: (1) worldgen default-write + one 300s survival round + readback mode has value (v58 X21 rewritten), (2) 18999 root cause, (3) am start DesktopActivity + NEW-mark screencap -> USER eye-green. THEN MV12 AVATAR_REGISTRY (explicit chars[haru,doll] registration, fixes v50 implicit double-draw) -> MV7..11 passthrough with two-rect bounds -> MV3/4 dialog_mute + bubble_only -> MV13/14 dual timbre via 18919 Piper + 18915 edge/kokoro (ZERO new port) + DIALOG_TURN 3s mutex -> MV16 bubble-only-with-actions -> MV19/20 ACTION_TRACK reusing intent/ops/_commit -> MV26/27 build animation from gen increments -> MV30/31/32 game_spec + offline probe + game_lease takeover -> MV25 AI world_patch -> MV35/36 eye-ear. Refresh SCENE_ROUTE.json stale state and register 18919 in CONFIG_INDEX (MV34). One variable per batch, mutex flagged; read state/CONFIG_INDEX.json sections 8/9/10/11/12/13 before ANY config work. Zero new ports, no replay, refresh pending with NEW marks. Sole P0: shout->speak->understood and replied.",
+    "next_action": "COORDINATE concurrent writers FIRST, refresh P60A/P60B pending outputs with NEW marks (NO replay). S0 three blockers unchanged: worldgen default-write + 300s survival + readback mode has value (v58 X21), 18999 root, front-screen eye-green. THEN v59 MV12 AVATAR_REGISTRY -> MV7..11 passthrough -> MV3/4 mute bubble -> MV13/14 dual timbre (18919 Piper + 18915 edge/kokoro, ZERO new port) -> MV16 -> MV19/20 ACTION_TRACK -> MV26/27 build animation -> MV30/31/32 game_spec+lease -> MV25 AI world_patch -> MV35/36 eye-ear. WebRTC workstream NOT opened: only R1-R3 pseudo-streaming semantics folded into existing MV sequence; 18914 chunk POST needs nod; no UDP/ICE/STUN/OpenAI endpoint. Read state/CONFIG_INDEX.json sections 8..14 before ANY config work. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -189,7 +189,8 @@
     "v58_stamped": "LX04 link restored 07:29Z; /dev seq=58 kind=cam motion; /world rev=1798270095 gen=2704 n=849 sceneBias.room=-0.06; /dump node tree FIRST stamp; 18999=111; 18200=111; 18919 OPEN usage unknown; hb.json at D path MISS; mosquitto.conf MISS",
     "v58_pending": "front-screen eye-green now feasible; world.json mode absent; 18999 root; V2-V4 readback; 18919 usage; hb path",
     "v59_stamped": "18919 real Piper (cache397/sr16000); 18915 cfg edge/max6/sid10; world.json PAIR_WORLD:1 home haru+doll intent lamp, objects floor/shelf/lamp by haru/doll gen0; worldgen 5733B; SNAP 984; avatar.json haru_greeter_t03 + world_home.png; l2d.on=0; /dev seq 2->9 cam motion; /dump no_root; 18916/18999/19050/18200=111",
-    "v59_pending": "CapsuleView flags / overlay gate cfg_hash; /dump no_root permission; 18919 owner+guard; sid<->zf_ mapping; hb.json path; V2-V4 readback; front-screen eye-green; world.json tail fields; 18999 root"
+    "v59_pending": "CapsuleView flags / overlay gate cfg_hash; /dump no_root permission; 18919 owner+guard; sid<->zf_ mapping; hb.json path; V2-V4 readback; front-screen eye-green; world.json tail fields; 18999 root",
+    "v60_pending": "P60A/P60B output; asrd.py current do_POST state; both /proc/net/udp; 18919 owner+guard; 18999 root; V2-V4 readback; front-screen eye-green; SCENE_ROUTE stale state"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -511,10 +512,19 @@
     "design_index_v59_files": [
       "v59_人物活起来动起来穷举方案.md",
       "state/CONFIG_INDEX.json section_13"
+    ],
+    "webrtc_v60": "ONLY real-time event semantics referenceable, NOT WebRTC protocol stack; domain already runs ears/mouth-on-device + brain-in-cloud (LAN MI9, no fee, creds local); R1-R8 all land on existing numbering",
+    "hard_limit_v60": "v49 ICMP one-way + TCP-only firewall + 5353 no mDNS => UDP DTLS-SRTP/ICE/STUN no landing; api.openai.com/v1/live/sessions out of whitelist/fallback_config; trusted-only+503; no new framework",
+    "latency_v60": "v49 6s teardown: engine 90.5%, transport <1%, 18911 6.3%; v48 asrd.py do_GET only => first-byte gap = waiting for user to finish, not network; borrow streaming/duplex/VAD-event/cancel/barge-in SEMANTICS",
+    "pseudo_stream_v60": "existing TCP faces only: 18914 chunk POST (needs nod), /dev speech_started|speech_ended, wake_daemon generation as cancel, 18912 /stop barge-in, sayd clause-by-clause; audio NEVER into MQTT; no new port/process/framework",
+    "guard_v60": "2 NEW-mark READ-ONLY probes SENT but no receipt landed (catcher-target blind spot), output pending; pure paper + repo sync, no device write, no replay, zero new port; news not web-verified",
+    "design_index_v60_files": [
+      "v60_WebRTC低延迟借鉴对账.md",
+      "state/CONFIG_INDEX.json section_14"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 60,
+  "ledger_offset": 61,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -575,6 +585,7 @@
     "v56": "pure paper analysis + ledger registration; no device verification claimed; verdict FEASIBLE conditional on S0 blockers",
     "v57": "pure paper reconciliation + ledger; no device verification claimed; share body via user_doc, link NOT fetched",
     "v58": "receipts/5a5714bfad12 ok exit=0 single merged read-only probe; no device write claimed; X1-X32 design_only",
-    "v59": "receipts/4e50e3826816 + 0182c92f267e both ok exit=0 single-purpose read-only; P59A truncated at 4000 chars, P59B covered core; no device write claimed"
+    "v59": "receipts/4e50e3826816 + 0182c92f267e both ok exit=0 single-purpose read-only; P59A truncated at 4000 chars, P59B covered core; no device write claimed",
+    "v60": "no new device verification claimed this round; 2 read-only probes sent, receipts missing, tagged executed/output-pending; conclusions based on previously stamped facts"
   }
 }
