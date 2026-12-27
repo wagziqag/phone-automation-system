@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:37:51Z",
+  "schema_version": "2",
+  "cmd_id": "dd991efb89f1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dd991efb89f1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V57A_BEGIN]\n[V57A_BEGIN]\n[V57A_JSON] {\"pairstep.py\": {\"bytes\": 3659, \"lines\": [\"\\u8bfb LX04 /world -> \\u4e24\\u4e2a\\u89d2\\u8272\\u5404\\u8d70\\u4e00\\u6b65\\uff08\\u5546\\u91cf\\u5efa\\u9020\\uff09-> \\u5199\\u56de /world?set=\", \"LX = \\\"http://192.168.43.103:18917\\\"\", \"def get(url, t=8):\", \"with urllib.request.urlopen(url, timeout=t) as r:\", \"def post(url, t=8):\", \"with urllib.request.urlopen(urllib.request.Request(url), timeout=t) as r:\", \"def log(msg):\", \"def clamp(v, lo=0.12, hi=0.78):\", \"def step_once():\", \"w = json.loads(get(LX + \\\"/world\\\"))\", \"w[\\\"PAIR_WORLD\\\"] = 1\", \"w[\\\"objects\\\"] = []\", \"if not isinstance(w.get(\\\"objects\\\"), list):\", \"w[\\\"objects\\\"] = []\", \"objs = w.get(\\\"objects\\\") or []\", \"w[\\\"PAIR_WORLD\\\"] = 1\", \"w[\\\"rev\\\"] = int(time.time())\", \"w[\\\"objects\\\"] = objs\", \"w[\\\"pairNote\\\"] = \\\"%s / %s\\\" % (haru[\\\"intent\\\"], (doll or {}).get(\\\"intent\\\", \\\"\\\"))\", \"r = post(LX + \\\"/world?set=\\\" + q)\"]}, \"worldgen.py\": {\"bytes\": 5159, \"lines\": [\"4. \\u4e0b\\u53d1\\u5230 LX04 \\u7684 /world \\u7aef\\u70b9\\uff0c\\u7531\\u684c\\u9762\\u9875 worldPoll \\u5e94\\u7528\", \"LX = \\\"http://192.168.43.103:18917\\\"\", \"DB = os.path.expanduser(\\\"~/world.db\\\")\", \"def get(url, timeout=8):\", \"with urllib.request.urlopen(url, timeout=timeout) as r:\", \"def post(url, timeout=8):\", \"req = urllib.request.Request(url)\", \"with urllib.request.urlopen(req, timeout=timeout) as r:\", \"def db_init():\", \"def fetch_evo():\", \"def build_world(evo, con):\", \"# PAIR_WORLD v1\\uff1a\\u53cc\\u89d2\\u8272\\u540c\\u4e16\\u754c + \\u5efa\\u9020\\u7269\\uff08\\u5411\\u540e\\u517c\\u5bb9\\uff0c\\u65e7\\u5b57\\u6bb5\\u4fdd\\u7559\\uff09\", \"\\\"rev\\\": int(time.time()),\", \"\\\"PAIR_WORLD\\\": 1,\", \"\\\"objects\\\": _objs,\", \"def push(world):\", \"old = json.loads(get(LX + \\\"/world\\\"))\", \"if isinstance(old, dict) and isinstance(old.get(\\\"objects\\\"), list) and len(old[\\\"objects\\\"]) > len(world.get(\\\"objects\\\") or []):\", \"world[\\\"objects\\\"] = old[\\\"objects\\\"]\", \"return post(LX + \\\"/world?set=\\\" + q)\", \"def round_once():\"]}, \"chat\": [200, \"{\\\"id\\\":\\\"chatcmpl-336b44641e47152e\\\",\\\"object\\\":\\\"chat.completion\\\",\\\"created\\\":1798342645,\\\"model\\\":\\\"big-pickle\\\",\\\"choices\\\":[{\\\"index\\\":0,\\\"message\\\":{\\\"role\\\":\\\"assistant\\\",\\\"content\\\":\\\"\\u6211\\u4eec\\u628a\\u4e66\\u67b6\\u642d\\u597d\\u4e86\\u3002\\\"},\\\"finish_reason\\\":\\\"stop\\\"}],\\\"usage\\\":{\\\"prompt_tokens\\\":561,\\\"complet\"]}\n[V57A_END]\nEND\n[V57A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:37:33Z",
+    "elapsed_ms": 8969,
+    "cmd_sha256": "55f48e197842fc9e",
+    "cmd_len": 1178,
+    "cmd_head": "echo [V57A_BEGIN]; echo [V57A_BEGIN]; timeout 60 python3 -c "
+  }
+}
