@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P24; timeout 18 python3 -c 'import json,collections; m=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\"))[\"modelFieldsMap\"]; types=collections.Counter(); ex={}\nfor k,v in m.items():\n    for fn,val in (v.items() if isinstance(v,dict) else []):\n        t=type(val).__name__ if not isinstance(val,dict) else \"dict:\"+str(list(val.keys())[:3]); types[t]+=1; ex.setdefault(t,(k,fn,str(val)[:60]))\nprint(\"TYPES\",types.most_common()); print(\"EX\",ex); print(\"BOOLS\",sum(1 for v in m.values() for x in (v.values() if isinstance(v,dict) else []) if isinstance(x,bool)))' 2>&1 | head -c 800; echo Z_MAPSECS; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); [print(k,v.get(\"modelClass\"),len(v.get(\"fields\",{}))) for k,v in d.get(\"sections\",{}).items()]' 2>&1 | head -c 800; echo END",
+  "cmd": "echo SES_P24; timeout 18 python3 -c 'import json,collections; m=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\"))[\"modelFieldsMap\"]; types=collections.Counter(); ex={}\nfor k,v in m.items():\n    for fn,val in (v.items() if isinstance(v,dict) else []):\n        t=type(val).__name__ if not isinstance(val,dict) else \"dict:\"+str(list(val.keys())[:3]); types[t]+=1; ex.setdefault(t,(k,fn,str(val)[:60]))\nprint(\"TYPES\",types.most_common()); print(\"EX\",ex); print(\"BOOLS\",sum(1 for v in m.values() for x in (v.values() if isinstance(v,dict) else []) if isinstance(x,bool)))' 2>&1 | head -c 800; echo Z_MAPSECS; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); [print(k,v.get(\"modelClass\"),len(v.get(\"fields\",{}))) for k,v in d.get(\"sections\",{}).items()]' 2>&1 | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:45:27Z",
+  "request_id": "4db61c1a-0746-4546-be8c-0a9c9d183cc3"
+}
