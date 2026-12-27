@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:19:25Z",
+  "schema_version": "2",
+  "cmd_id": "a133f60ba0f8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a133f60ba0f8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V62D_BEGIN]\n[V62D_BEGIN]\n[V62D_JSON] {\"gait_antiphase\": 0.0, \"contralateral\": 0.0, \"face_mutual\": {\"sp\": -1, \"li\": 1, \"locked\": true}, \"speech_calms_leg\": true, \"speech_arm_gesture\": true, \"mute_still_mouth\": true, \"cases\": {\"\\u8d70\\u8def\": {\"frames\": 100, \"mouth_cover\": 1.0, \"gait_coherence\": 1.0, \"face_lock_ratio\": 1.0, \"sync_score\": 1.0, \"reward_hint\": 0.3, \"suggestions\": [], \"weights_mutated\": false}, \"\\u8bf4\\u8bdd\": {\"frames\": 50, \"mouth_cover\": 1.0, \"gait_coherence\": 1.0, \"face_lock_ratio\": 1.0, \"sync_score\": 1.0, \"reward_hint\": 0.3, \"suggestions\": [], \"weights_mutated\": false}, \"\\u9759\\u97f3\\u53ea\\u6c14\\u6ce1\": {\"frames\": 50, \"mouth_cover\": 1.0, \"gait_coherence\": 1.0, \"face_lock_ratio\": 1.0, \"sync_score\": 1.0, \"reward_hint\": 0.3, \"suggestions\": [], \"weights_mutated\": false}}, \"turns\": [{\"turn\": 0, \"speaker\": \"haru\", \"listener\": \"doll\", \"msg_id\": \"m1\", \"mutex_ms\": 3000}, {\"turn\": 1, \"speaker\": \"doll\", \"listener\": \"haru\", \"msg_id\": \"m1\", \"mutex_ms\": 3000}], \"proposal\": {\"proposer\": \"haru\", \"acceptor\": \"doll\", \"object\": \"shelf\", \"steps\": [{\"i\": 1, \"step\": \"say\", \"objects_delta\": 0}, {\"i\": 2, \"step\": \"walk\", \"objects_delta\": 0}, {\"i\": 3, \"step\": \"hand\", \"objects_delta\": 0}, {\"i\": 4, \"step\": \"place\", \"objects_delta\": 1}]}, \"assert\": {\"coherence_ok\": true, \"face_ok\": true, \"mute_areq_zero\": true, \"frozen\": true, \"build_delta_1\": true}}\n[V62D_END]\nEND\n[V62D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:19:12Z",
+    "elapsed_ms": 124,
+    "cmd_sha256": "5baf3fa69db3d8c4",
+    "cmd_len": 2681,
+    "cmd_head": "echo [V62D_BEGIN]; echo [V62D_BEGIN]; timeout 60 python3 -c "
+  }
+}
