@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:20:22Z",
+  "schema_version": "2",
+  "cmd_id": "7d2e91e42671",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7d2e91e42671",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V62E_BEGIN]\n[V62E_BEGIN]\n[V62E_JSON] {\"real_rms\": 5259.1, \"cases\": {\"\\u534f\\u8c03\\u597d\": {\"frames\": 100, \"mouth_cover\": 1.0, \"gait_coherence\": 1.0, \"face_lock_ratio\": 1.0, \"sync_score\": 1.0, \"reward_hint\": 0.3, \"suggestions\": [], \"weights_mutated\": false}, \"\\u53e3\\u578b\\u65ad\\u6863\": {\"frames\": 100, \"mouth_cover\": 0.5, \"gait_coherence\": 1.0, \"face_lock_ratio\": 1.0, \"sync_score\": 0.775, \"reward_hint\": 0.075, \"suggestions\": [], \"weights_mutated\": false}, \"\\u6b65\\u6001\\u9519\\u76f8\": {\"frames\": 100, \"mouth_cover\": 1.0, \"gait_coherence\": 0.0, \"face_lock_ratio\": 1.0, \"sync_score\": 0.7, \"reward_hint\": 0.0, \"suggestions\": [], \"weights_mutated\": false}, \"\\u672a\\u5bf9\\u89c6\": {\"frames\": 100, \"mouth_cover\": 1.0, \"gait_coherence\": 1.0, \"face_lock_ratio\": 0.0, \"sync_score\": 0.75, \"reward_hint\": 0.05, \"suggestions\": [], \"weights_mutated\": false}, \"\\u5168\\u9759\\u97f3\": {\"frames\": 100, \"mouth_cover\": 0.0, \"gait_coherence\": 1.0, \"face_lock_ratio\": 1.0, \"sync_score\": 0.55, \"reward_hint\": -0.15, \"suggestions\": [\"\\u68c0\\u67e5\\u6b65\\u6001\\u76f8\\u4f4d\\u4e0e\\u5bf9\\u89c6\\u9501\\u5b9a\"], \"weights_mutated\": false}}, \"assert\": {\"differentiated\": true, \"reward_exists\": true, \"low_suggests\": true, \"frozen\": true, \"evo_loop\": [\"sync_score\\u2192reward_hint\\u2192suggestions\\u2192\\u4eba\\u5ba1\\u2192.lxp \\u589e\\u91cf\", \"weights_mutated=False \\u5168\\u7a0b\"]}}\n[V62E_END]\nEND\n[V62E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:20:19Z",
+    "elapsed_ms": 202,
+    "cmd_sha256": "3ad05bde97612995",
+    "cmd_len": 1460,
+    "cmd_head": "echo [V62E_BEGIN]; echo [V62E_BEGIN]; timeout 60 python3 -c "
+  }
+}
