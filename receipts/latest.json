@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "04b5b5ae71a9",
+  "id": "24b80aa9a822",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_P26\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK False\nBRIDGE_8080 404\nAGE research_state.json 41\nAGE canary_schedule.json 609\nAGE dryrun_history.json 578\nITER 2194 ACC 0 WRITER_UID 10246\nCS_HIT 462 PASS 67 LAST ['NO_DRYRUN_CHANNEL', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nLAST12_OK 0\nHOST_END\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2194 d_iter 360\naccepted 0 nonzero_gain 0 seen_delta 710\nlastVerdict deferred ev_last inconclusive\nDOD_END\nZ_TREE\nSEEN 3701 TAGE 6193\nUTS [('1798270807', 4), ('1792342330', 3), ('1798270818', 3), ('1798270823', 3)]\nZ_LOG\n0\nEND\n",
-  "output_b64": "U0VTX1AyNgpaX0hPU1QKSE9TVF9CRUdJTgpQT05HIFRydWUgQUxJUEFZX1JVTk5JTkcgVHJ1ZSBKQVZBX09LIEZhbHNlCkJSSURHRV84MDgwIDQwNApBR0UgcmVzZWFyY2hfc3RhdGUuanNvbiA0MQpBR0UgY2FuYXJ5X3NjaGVkdWxlLmpzb24gNjA5CkFHRSBkcnlydW5faGlzdG9yeS5qc29uIDU3OApJVEVSIDIxOTQgQUNDIDAgV1JJVEVSX1VJRCAxMDI0NgpDU19ISVQgNDYyIFBBU1MgNjcgTEFTVCBbJ05PX0RSWVJVTl9DSEFOTkVMJywgJ1NLSVBfSE9TVF9PRkZMSU5FJywgJ1NLSVBfSE9TVF9PRkZMSU5FJ10KTEFTVDEyX09LIDAKSE9TVF9FTkQKWl9ET0QKRE9EX0JFR0lOCndyaXRlcl91aWQgMTAyNDYgaXRlciAyMTk0IGRfaXRlciAzNjAKYWNjZXB0ZWQgMCBub256ZXJvX2dhaW4gMCBzZWVuX2RlbHRhIDcxMApsYXN0VmVyZGljdCBkZWZlcnJlZCBldl9sYXN0IGluY29uY2x1c2l2ZQpET0RfRU5EClpfVFJFRQpTRUVOIDM3MDEgVEFHRSA2MTkzClVUUyBbKCcxNzk4MjcwODA3JywgNCksICgnMTc5MjM0MjMzMCcsIDMpLCAoJzE3OTgyNzA4MTgnLCAzKSwgKCcxNzk4MjcwODIzJywgMyldClpfTE9HCjAKRU5ECg==",
+  "output": "SES_P27\nZ_TICK\n3\n\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798343423, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}Z_LOG\n12-27 11:50:15.409 15857 15857 I Explore : [ExtensionModule] ExploreConfig loaded, enabled=true\n12-27 11:50:15.421 15857 15857 I Explore : [RpcObserve] 挂载成功: fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge\n12-27 11:50:15.421 15857 15857 I Explore : [RpcObserve] 挂载成功: fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge\nEND\n",
+  "output_b64": "U0VTX1AyNwpaX1RJQ0sKMwoKQ0FOQVJZX0ZPUkNFX0JFR0lOCkZPUkNFIDMgMApDQU5BUllfRk9SQ0VfRU5EClpfUkVTVEFSVApTdGFydGluZzogSW50ZW50IHsgY21wPWNvbS5lZy5hbmRyb2lkLkFsaXBheUdwaG9uZS8uQWxpcGF5TG9naW4gfQoKWl9QSU5HCnsib2siOiB0cnVlLCAicG9uZyI6IHRydWUsICJzZXJ2aWNlIjogImV4cGxvcmVfc2VydmVyIiwgInRzIjogMTc5ODM0MzQyMywgImFsaXBheV9ydW5uaW5nIjogdHJ1ZSwgImphdmEiOiB7Im9rIjogZmFsc2UsICJlcnJvciI6ICJ0aW1lb3V0OiBKYXZhIOS+p+acquWcqCAycyDlhoXlk43lupQifX1aX0xPRwoxMi0yNyAxMTo1MDoxNS40MDkgMTU4NTcgMTU4NTcgSSBFeHBsb3JlIDogW0V4dGVuc2lvbk1vZHVsZV0gRXhwbG9yZUNvbmZpZyBsb2FkZWQsIGVuYWJsZWQ9dHJ1ZQoxMi0yNyAxMTo1MDoxNS40MjEgMTU4NTcgMTU4NTcgSSBFeHBsb3JlIDogW1JwY09ic2VydmVdIOaMgui9veaIkOWKnzogZmFuc2lyc3FpLnhwb3NlZC5zZXNhbWUuaG9vay5ycGMuYnJpZGdlLk5ld1JwY0JyaWRnZQoxMi0yNyAxMTo1MDoxNS40MjEgMTU4NTcgMTU4NTcgSSBFeHBsb3JlIDogW1JwY09ic2VydmVdIOaMgui9veaIkOWKnzogZmFuc2lyc3FpLnhwb3NlZC5zZXNhbWUuaG9vay5ycGMuYnJpZGdlLk9sZFJwY0JyaWRnZQpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-27T03:48:56Z",
+  "received_at": "2026-12-27T03:50:26Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
