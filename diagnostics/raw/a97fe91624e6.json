@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:07:08Z",
+  "schema_version": "2",
+  "cmd_id": "a97fe91624e6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a97fe91624e6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P41\nDB_BAK /data/data/com.termux/files/home/Sesame-AG/backup/modules_config.db.bak_solo_1798365976-shm\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sqlite3,sys; c=sqlite3.connect(\"file:\"+sys.argv[1]+\"?mode=ro\",uri=True); print(\"M795\",list(c.execute(\"select * from modules where mid=795\"))); print(\"S795\",list(c.execute(\"select * from scope where mid=795\"))); print(\"ALL_UID999\",list(c.execute(\"select * from scope where user_id=999\"))); print(\"UID_DIST\",list(c.execute(\"select user_id,count(*) from scope group by user_id\")))\n                                                                                                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.DatabaseError: file is not a database\nZ_999PROC\nu0_a246      com.eg.android.AlipayGphone\nu0_a246      com.eg.android.AlipayGphone:push\nu0_a246      com.eg.android.AlipayGphone:sandboxed_privilege_process0\nu0_a264      sh -c echo SES_P41; B=/data/data/com.termux/files/home/Sesame-AG/backup; F=$(timeout 12 ls -t $B/modules_config.db.bak_solo_* 2>/dEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:07:04Z",
+    "elapsed_ms": 319,
+    "cmd_sha256": "75ed8b5b333ccce9",
+    "cmd_len": 731,
+    "cmd_head": "echo SES_P41; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
