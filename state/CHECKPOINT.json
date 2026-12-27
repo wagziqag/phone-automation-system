@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261227_100x_v60",
-  "updated_at": "2026-12-27 10:0x CST (v60 WebRTC reference fold)",
+  "checkpoint_id": "ckpt_20261227_210x_v60",
+  "updated_at": "2026-12-27 21:0x CST (v60 LAN realtime + WebRTC boundary fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST, refresh P60A/P60B pending outputs with NEW marks (NO replay). S0 three blockers unchanged: worldgen default-write + 300s survival + readback mode has value (v58 X21), 18999 root, front-screen eye-green. THEN v59 MV12 AVATAR_REGISTRY -> MV7..11 passthrough -> MV3/4 mute bubble -> MV13/14 dual timbre (18919 Piper + 18915 edge/kokoro, ZERO new port) -> MV16 -> MV19/20 ACTION_TRACK -> MV26/27 build animation -> MV30/31/32 game_spec+lease -> MV25 AI world_patch -> MV35/36 eye-ear. WebRTC workstream NOT opened: only R1-R3 pseudo-streaming semantics folded into existing MV sequence; 18914 chunk POST needs nod; no UDP/ICE/STUN/OpenAI endpoint. Read state/CONFIG_INDEX.json sections 8..14 before ANY config work. Sole P0: shout->speak->understood and replied.",
+    "next_action": "COORDINATE concurrent writers FIRST, then S0 three blockers (worldgen default-write+300s survival+readback / 18999 root / front-screen eye-green). HIGHEST YIELD NEXT = E3 pre-synth cache (nightly 16k mono wav for high-freq + long lines, zero new port) then P1 AudioTrack prewarm (capsule APK change, human review), then S2 explicit playback mute gate + S1 /dev kind=vad envelope, then S4 streaming ASR (18914 do_GET-only change needs nod), then E4 clause concurrency / W6 raw PCM MUTEX different batches, then O5 writer lease + catcher-target priority queue (this round 3 no-receipt probes are exactly this). W1/W2 WebRTC NEVER enter the list. Refresh api.openai.com/UDP/18919-timing pending with NEW marks, NO replay. Read state/CONFIG_INDEX.json sections 8/9/10/11/12/13/14 before ANY config work. Zero new ports, no model/resident/framework/online-weight change. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -190,7 +190,7 @@
     "v58_pending": "front-screen eye-green now feasible; world.json mode absent; 18999 root; V2-V4 readback; 18919 usage; hb path",
     "v59_stamped": "18919 real Piper (cache397/sr16000); 18915 cfg edge/max6/sid10; world.json PAIR_WORLD:1 home haru+doll intent lamp, objects floor/shelf/lamp by haru/doll gen0; worldgen 5733B; SNAP 984; avatar.json haru_greeter_t03 + world_home.png; l2d.on=0; /dev seq 2->9 cam motion; /dump no_root; 18916/18999/19050/18200=111",
     "v59_pending": "CapsuleView flags / overlay gate cfg_hash; /dump no_root permission; 18919 owner+guard; sid<->zf_ mapping; hb.json path; V2-V4 readback; front-screen eye-green; world.json tail fields; 18999 root",
-    "v60_pending": "P60A/P60B output; asrd.py current do_POST state; both /proc/net/udp; 18919 owner+guard; 18999 root; V2-V4 readback; front-screen eye-green; SCENE_ROUTE stale state"
+    "v60_pending": "api.openai.com reachability / UDP face / 18919 generation timing / P60A e2e /play timing / 18999 root / worldgen default-write survival / front-screen eye-green; refresh with NEW marks"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -517,14 +517,18 @@
     "hard_limit_v60": "v49 ICMP one-way + TCP-only firewall + 5353 no mDNS => UDP DTLS-SRTP/ICE/STUN no landing; api.openai.com/v1/live/sessions out of whitelist/fallback_config; trusted-only+503; no new framework",
     "latency_v60": "v49 6s teardown: engine 90.5%, transport <1%, 18911 6.3%; v48 asrd.py do_GET only => first-byte gap = waiting for user to finish, not network; borrow streaming/duplex/VAD-event/cancel/barge-in SEMANTICS",
     "pseudo_stream_v60": "existing TCP faces only: 18914 chunk POST (needs nod), /dev speech_started|speech_ended, wake_daemon generation as cancel, 18912 /stop barge-in, sayd clause-by-clause; audio NEVER into MQTT; no new port/process/framework",
-    "guard_v60": "2 NEW-mark READ-ONLY probes SENT but no receipt landed (catcher-target blind spot), output pending; pure paper + repo sync, no device write, no replay, zero new port; news not web-verified",
+    "guard_v60": "pure paper + repo sync; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO replay; zero new port; link NOT fetched",
     "design_index_v60_files": [
-      "v60_WebRTC低延迟借鉴对账.md",
+      "v60_局域网实时语音交互穷举.md",
       "state/CONFIG_INDEX.json section_14"
-    ]
+    ],
+    "lan_realtime_v60": "WebRTC transport REJECTED (UDP one-way ICMP / 5353 / api.openai.com off whitelist / paid Key / sensitive 503 / Chrome61); ONLY event-signaling semantics borrowable, mostly already equivalent; 30 items W/S/E/P/O design_only",
+    "mi9synth_lx04play_v60": "CURRENT OPTIMAL: 6070ms e2e segment <500ms ~8%, engine 90.5%; transport ceiling ~400ms net negative; E3 pre-synth cache >> E4 > P1 > S4 > W6 > W5",
+    "openai_live_esp32_v60": "non-official experimental SDK; Live API != Realtime API; ears/mouth+cloud brain isomorphism to LX04/MI9; borrow six semantics; reject WebRTC stack / camera / head-turn / paid API",
+    "channel_v60": "3 NEW-mark read-only probes run-success NO marked receipts (catcher-target blind spot); latest=concurrent timeout; one 401 jitter TOKENCHK=200; marked 已执行/输出待核 NO replay NO invented numbers"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 61,
+  "ledger_offset": 62,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -586,6 +590,6 @@
     "v57": "pure paper reconciliation + ledger; no device verification claimed; share body via user_doc, link NOT fetched",
     "v58": "receipts/5a5714bfad12 ok exit=0 single merged read-only probe; no device write claimed; X1-X32 design_only",
     "v59": "receipts/4e50e3826816 + 0182c92f267e both ok exit=0 single-purpose read-only; P59A truncated at 4000 chars, P59B covered core; no device write claimed",
-    "v60": "no new device verification claimed this round; 2 read-only probes sent, receipts missing, tagged executed/output-pending; conclusions based on previously stamped facts"
+    "v60": "3 probes sent NO marked receipts => 已执行/输出待核; quantitative answer built ONLY on prior stamped receipts (P40D/v42/v46/v49/v59); no device verification claimed"
   }
 }
