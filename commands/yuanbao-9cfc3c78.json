@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P40; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_BUILD; timeout 10 tail -6 $D/backup/gradle_shape2.log | head -c 350; echo Z_SRC; timeout 10 grep -c SHAPE2 $D/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo Z_DEX; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"SHAPE2\",d.count(\"SHAPE2\"),\"FLAT\",d.count(\"flat mapping built\"),\"MFS\",d.count(\"mfs\"))' 2>&1 | head -c 120; echo Z_RESTART; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 110; echo; sleep 10; timeout 14 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 170; echo END",
+  "cmd": "echo SES_P40; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_BUILD; timeout 10 tail -6 $D/backup/gradle_shape2.log | head -c 350; echo Z_SRC; timeout 10 grep -c SHAPE2 $D/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo Z_DEX; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"SHAPE2\",d.count(\"SHAPE2\"),\"FLAT\",d.count(\"flat mapping built\"),\"MFS\",d.count(\"mfs\"))' 2>&1 | head -c 120; echo Z_RESTART; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 110; echo; sleep 10; timeout 14 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 170; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:45:48Z",
+  "request_id": "9cfc3c78-ea49-4b2b-8da8-e735edb68d76"
+}
