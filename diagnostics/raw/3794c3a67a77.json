@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:47:57Z",
+  "schema_version": "2",
+  "cmd_id": "3794c3a67a77",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3794c3a67a77",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 2,
+    "stdout": "[V58B_BEGIN]\n[V58B_BEGIN]\n[V58B_JSON] {\"world\": \"parse:JSONDecodeError\", \"evo.json\": \"FileNotFoundError\", \"pet_evolution.jsonl\": \"FileNotFoundError\", \"world_db_snapshots\": 983, \"lx04_route_files\": \"TimeoutExpired\"}\n[V58B_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 28: Syntax error: \";\" unexpected\n",
+    "timestamp": "2026-12-27T08:47:51Z",
+    "elapsed_ms": 20354,
+    "cmd_sha256": "45bf5a3f0a526458",
+    "cmd_len": 1769,
+    "cmd_head": "echo [V58B_BEGIN]; echo [V58B_BEGIN]; timeout 60 python3 -c "
+  }
+}
