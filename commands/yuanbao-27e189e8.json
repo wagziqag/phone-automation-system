@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P27; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_TICK; timeout 12 ps -A -o pid,args 2>/dev/null | grep -c 'gate_tick.sh' | head -c 10; echo; timeout 30 sh $D/backup/canary_force.sh </dev/null 2>&1 | head -c 200; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 120; echo; sleep 12; timeout 15 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -E \"RpcObserve. 挂载成功|ExploreConfig loaded|双臂实验开启\" | tail -5' 2>&1 | head -c 450; echo END",
+  "cmd": "echo SES_P27; D=/data/data/com.termux/files/home/Sesame-AG; echo Z_TICK; timeout 12 ps -A -o pid,args 2>/dev/null | grep -c 'gate_tick.sh' | head -c 10; echo; timeout 30 sh $D/backup/canary_force.sh </dev/null 2>&1 | head -c 200; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 120; echo; sleep 12; timeout 15 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 190; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -E \"RpcObserve. 挂载成功|ExploreConfig loaded|双臂实验开启\" | tail -5' 2>&1 | head -c 450; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:49:16Z",
+  "request_id": "27e189e8-30b2-4d12-8e00-b58c8728fa3c"
+}
