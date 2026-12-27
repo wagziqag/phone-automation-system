@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P38R1; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_VSELF; timeout 48 python3 -c 'import json,time,collections; S=\"'$S'\"; u=collections.Counter(); it=set()\nfor i in range(6):\n try:\n  d=json.load(open(S+\"/research_state.json\")); u[d.get(\"writer_uid\")]+=1; it.add(d.get(\"iteration\"))\n except Exception: pass\n time.sleep(5)\nprint(\"UID_DIST\",dict(u),\"ITER_DISTINCT\",len(it),\"WINDOW_ONLY\",list(u))' 2>&1 | head -c 200; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 330; echo END",
+  "cmd": "echo SES_P38R1; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_VSELF; timeout 48 python3 -c 'import json,time,collections; S=\"'$S'\"; u=collections.Counter(); it=set()\nfor i in range(6):\n try:\n  d=json.load(open(S+\"/research_state.json\")); u[d.get(\"writer_uid\")]+=1; it.add(d.get(\"iteration\"))\n except Exception: pass\n time.sleep(5)\nprint(\"UID_DIST\",dict(u),\"ITER_DISTINCT\",len(it),\"WINDOW_ONLY\",list(u))' 2>&1 | head -c 200; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 330; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T09:21:29Z",
+  "request_id": "9dba84b9-c3d9-45cd-ac44-4478b9d08f8f"
+}
