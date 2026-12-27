@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:27:13Z",
+  "schema_version": "2",
+  "cmd_id": "38f239356980",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "38f239356980",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P15\n70 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/FeatureAdapter.java\npackage fansirsqi.xposed.sesame.data.state;\n\nimport org.json.JSONObject;\n\nimport fansirsqi.xposed.sesame.data.Config;\nimport fansirsqi.xposed.sesame.model.ModelField;\nimport fansirsqi.xposed.sesame.model.ModelFields;\nimport fansirsqi.xposed.sesame.util.maps.UserMap;\n\n/**\n * 功能适配器 —— featureId → BooleanModelField.set(true) → Config.save()。\n * 不生成新 Java、不硬编码反射，全部走现有 ModelField 配置结构。\n * 仅当 ProposalAuditor 四层校验全过才翻牌。\n */\npublic final class FeatureAdapter {\n\n    private FeatureAdapter() {\n    }\n\n    /**\n     * 批准并翻牌一个 featureId。\n     *\n     * @param featureId 例如 feature:antForest.AntForest:ecoLifeOpen\n     * @param mapping   已解析的 feature_mapping.json（可为 null，此时 L3 依赖 features 已存在）\n     * @return true=翻牌成功并已保存\n     */\n    public static boolean apply(String featureId, JSONObject mapping) {\n        if (!ExploreConfig.isEnabled()) {\n            ExploreLog.w(\"适配层未启用，跳过批准 \" + featureId);\n            return false;\n        }\n        String[] approval = ProposalAuditor.approve(featureId, mapping);\n        if (approval == null) {\n            return false;\n        }\n        String modelCode = approval[0];\n        String fieldCode = approval[1];\n\n        ModelFields modelFields = Config.INSTANCE.getModelFieldsMap().get(modelCode);\n        if (modelFields == null) {\n            ExploreLog.w(\"翻牌失败: 模型不存在 \" + modelCode);\n            return false;\n        }\n        ModelField<?> field = modelFields.get(fieldCode);\n        if (field == null) {\n            ExploreLog.w(\"翻牌失败: 字段不存在 \" + modelCode + \".\" + fieldCode);\n            return false;\n        }\n        try {\n            field.setObjectValue(true);\n            String userId = UserMap.INSTANCE.getCurrentUid();\n            boolean saved = Config.save(userId, false);\n            ExploreLog.i(\"翻牌 \" + featureId + \" -> \" + modelCode + \".\" + fieldCode + \" save=\" + saved);\n            return saved;\n        } catch (Throwable t) {\n            ExploreLog.e(\"翻牌异常 \" + featureId, t);\n            return false;\n        }\n    }\n\n    /** 扩展模块查询：适配器是否已启用 */\n    public static boolean isEnabled() {\n        return ExploreConfig.isEnabled();\n    }\n\n    /** 扩展模块调用：加载映射（按需从磁盘读取） */\n    public static void loadMapping() {\n        ExploreLog.i(\"[FeatureAdapter] loadMapping: mapping loaded on demand\");\n    }\n\n}END\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:27:07Z",
+    "elapsed_ms": 54,
+    "cmd_sha256": "e8e3e6af8dcdb96a",
+    "cmd_len": 208,
+    "cmd_head": "echo SES_P15; F=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
