@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:02:07Z",
+  "schema_version": "2",
+  "cmd_id": "ec7ef7442180",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ec7ef7442180",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P31\nPUT_OK\nBOOL0 93 TRUE0 39 BOOL9 89 TRUE9 7\nONLY0 ['AntFarm.donationCompetition', 'AntFarm.dressUpMall', 'AntFarm.dressUpOrnaments', 'AntFarm.farmGameCenter', 'AntForestV2.forestGameCenter', 'AntForestV2.forestTeam', 'AntMember.memberPoint', 'AntOrchard.orchardGameCenter']\nONLY9 ['AntFarm.farmGame', 'AntFarm.ornamentsDressUp', 'AntMember.memberPointExchangeBenefit', 'AntOrchard.batchHireAnimal']\nDIFF_N 32\nDIFF_0TRUE_9FALSE ['AntDodo.enable', 'AntFarm.acceptGift', 'AntFarm.chickenDiary', 'AntFarm.enable', 'AntFarm.feedAnimal', 'AntFarm.harvestProduce', 'AntFarm.kitchen', 'AntFarm.receiveFarmTaskAward', 'AntFarm.receiveFarmToolReward', 'AntFarm.rewardFriend', 'AntFarm.useSpecialFood', 'AntForestV2.collectGiftBox', 'AntForestV2.collectProp', 'AntForestV2.collectWateringBubble', 'AntForestV2.enable', 'AntMember.enable', 'AntMember.memberSignIn', 'AntOcean.enable', 'AntOrchard.enable', 'AntOrchard.orchardListTask', 'AntOrchard.orchardSpreadManure', 'AntStall.enable', 'BaseModel.debugMode', 'BaseModel.enable', 'BaseModel.sendNotification', 'GreenFinance.enable', 'GreenFinance.stealFriend', 'GreenFinance.tick', 'SportsHealth.club', 'SportsHealth.enable', 'SportsHealth.sportsCoinCenter', 'SportsHealth.walk']\nDIFF_9TRUE_0FALSE []\nSIGN_FIELDS [('AntMember.antInsurance', False, False), ('AntMember.enable', True, False), ('AntMember.gameCenter', False, False), ('AntMember.goldBill', False, False), ('AntMember.memberPoint', False, None), ('AntMember.memberPointExchangeBenefit', None, False), ('AntMember.memberSignIn', True, False), ('AntMember.merchantService', False, False), ('AntMember.welfarePlus', False, False), ('AntMember.zhiMaCredit', False, False), ('SportsHealth.sportsCoinCenter', True, False)]\nWRITER_SAMPLES\n  0 10246 2211 feature:AntOcean:cleanOcean 1798362039910\n  1 10246 2211 feature:AntOcean:cleanOcean 1798362039910\n  2 10246 2211 feature:AntOcean:cleanOcean 1798362039910\n  3 10246 2211 feature:AntOcean:cleanOcean 1798362100398\n  4 10246 2211 feature:AntOcean:cleanOcean 1798362100398\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:02:00Z",
+    "elapsed_ms": 45217,
+    "cmd_sha256": "032d815d4a8b69e7",
+    "cmd_len": 1342,
+    "cmd_head": "echo SES_P31; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
