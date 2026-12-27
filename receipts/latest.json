@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "1d1f0b15474f",
+  "id": "229bbab7314c",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_P49\n        } catch (Throwable t) {\n            ExploreLog.e(\"[Registry] dumpTree failed\", t);\n        }\n    }\n\n    /** 检查 dirty 标记并刷新到磁盘（供 TermuxExporter 轮询调用） */\n    public static void flushIfDirty() {\n\n        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE        if (dirty && !nodes.isEmpty()) {\n            dumpTree();\n        }\n    }\n\n\n    /** 扩展模块调用：立即刷盘（不管 dirty 标记） */\n    public static void flushNow() {\n        dumpTree();\n    }\n\n\n    /** 兼容旧调用点（ExtensionModule 等）的入口 */\n    public static void bootstrap() {\n        loadFromDisk();\n        bootstrapSelfReport();\n    }\n}Z_HEAD\n302:        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE        if (dirty && !nodes.isEmpty()) {\nEND\n",
-  "output_b64": "U0VTX1A0OQogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7CiAgICAgICAgICAgIEV4cGxvcmVMb2cuZSgiW1JlZ2lzdHJ5XSBkdW1wVHJlZSBmYWlsZWQiLCB0KTsKICAgICAgICB9CiAgICB9CgogICAgLyoqIOajgOafpSBkaXJ0eSDmoIforrDlubbliLfmlrDliLDno4Hnm5jvvIjkvpsgVGVybXV4RXhwb3J0ZXIg6L2u6K+i6LCD55So77yJICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgZmx1c2hJZkRpcnR5KCkgewoKICAgICAgICBpZiAoIWZhbnNpcnNxaS54cG9zZWQuc2VzYW1lLmRhdGEuc3RhdGUuRXhwbG9yZUNvbmZpZy5pc1ByaW1hcnlXcml0ZXIoKSkgcmV0dXJuOyAvLyBTT0xPV1JJVEVSLUdBVEUgICAgICAgIGlmIChkaXJ0eSAmJiAhbm9kZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIGR1bXBUcmVlKCk7CiAgICAgICAgfQogICAgfQoKCiAgICAvKiog5omp5bGV5qih5Z2X6LCD55So77ya56uL5Y2z5Yi355uY77yI5LiN566hIGRpcnR5IOagh+iusO+8iSAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIGZsdXNoTm93KCkgewogICAgICAgIGR1bXBUcmVlKCk7CiAgICB9CgoKICAgIC8qKiDlhbzlrrnml6fosIPnlKjngrnvvIhFeHRlbnNpb25Nb2R1bGUg562J77yJ55qE5YWl5Y+jICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgYm9vdHN0cmFwKCkgewogICAgICAgIGxvYWRGcm9tRGlzaygpOwogICAgICAgIGJvb3RzdHJhcFNlbGZSZXBvcnQoKTsKICAgIH0KfVpfSEVBRAozMDI6ICAgICAgICBpZiAoIWZhbnNpcnNxaS54cG9zZWQuc2VzYW1lLmRhdGEuc3RhdGUuRXhwbG9yZUNvbmZpZy5pc1ByaW1hcnlXcml0ZXIoKSkgcmV0dXJuOyAvLyBTT0xPV1JJVEVSLUdBVEUgICAgICAgIGlmIChkaXJ0eSAmJiAhbm9kZXMuaXNFbXB0eSgpKSB7CkVORAo=",
+  "output": "SES_P50\nPUT_OK\nSTARTED 10611\nEND\n",
+  "output_b64": "U0VTX1A1MApQVVRfT0sKU1RBUlRFRCAxMDYxMQpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-27T10:29:12Z",
+  "received_at": "2026-12-27T10:30:30Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
