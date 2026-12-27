@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:08:46Z",
+  "schema_version": "2",
+  "cmd_id": "2da45b07b40e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2da45b07b40e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P42\nPUT_OK\nROOT_RC 0 BEFORE [(795, 'com.eg.android.AlipayGphone', 999)]\nAFTER [] OTHER_999_KEPT 4\n \nVERIFY_S795 [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'com.eg.android.AlipayGphone', 999), (795, 'fansirsqi.xposed.sesame', 0)]\nVERIFY_UID999 [(408, 'com.eg.android.AlipayGphone', 999), (470, 'com.eg.android.AlipayGphone', 999), (562, 'com.eg.android.AlipayGphone', 999), (2, 'com.eg.android.AlipayGphone', 999), (795, 'com.eg.android.AlipayGphone', 999)]\nVERIFY_UIDDIST [(0, 68), (999, 5)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:08:40Z",
+    "elapsed_ms": 411,
+    "cmd_sha256": "df89a73fef746cbf",
+    "cmd_len": 1231,
+    "cmd_head": "echo SES_P42; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
