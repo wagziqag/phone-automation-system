@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:02:38Z",
+  "schema_version": "2",
+  "cmd_id": "e08067e59ff5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e08067e59ff5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V61B_BEGIN]\n[V61B_BEGIN]\n[V61B_JSON] {\"eps\": {\"18915\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"kokoro\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18918\": [200, \"ok\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 446}\"], \"19050\": [200, \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 4298, \\\"hits\\\": 0, \\\"last_rms\\\": 1506.4, \\\"vad_rms\\\": 600}\"], \"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_class\\\": \\\"trusted\\\", \\\"coo\"]}, \"snap\": 998, \"stage_dirs\": [\"L2DStage.java\", \"agent_world_stage\", \"deploy_stage.sh\", \"hygiene_stage_v52\", \"lx04_stage_pack\", \"lx04_stage_probe\", \"stage_deploy_audit.jsonl\", \"stage_v1.tgz\"], \"hits\": {\"AV_SYNC\": [], \"mouth_cover\": [], \"sync_score\": [], \"speak_align\": [], \"dialog_mute\": [], \"ACTION_TRACK\": [], \"AVATAR_REGISTRY\": [], \"game_spec\": [\".yb59a_mi.py\"], \"preference\": [\".yb58a_mi.py\"]}, \"scanned\": 1210, \"tts_cfg.json\": \"{\\\"mode\\\": \\\"kokoro\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\", \"99-tts.sh\": \"#!/system/bin/sh\\n# 99-tts.sh \\u2014 MI9 TTS \\u5b88\\u62a4\\uff1a18919 Piper \\u4e3b\\u8def + 18915 \\u7edf\\u4e00\\u5165\\u53e3\\uff1b18918 VITS \\u4ec5\\u5728\\u975e piper \\u6a21\\u5f0f\\u515c\\u5e95\\nexport PREFIX=/data/data/com.termux/files/usr\\nexport PATH=$PREFI\"}\n[V61B_END]\nEND\n[V61B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:02:30Z",
+    "elapsed_ms": 1059,
+    "cmd_sha256": "a398663818f88cfb",
+    "cmd_len": 1471,
+    "cmd_head": "echo [V61B_BEGIN]; echo [V61B_BEGIN]; timeout 60 python3 -c "
+  }
+}
