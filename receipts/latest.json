@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "c46707d0433b",
-  "status": "ok",
+  "id": "7720512daf8c",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "SES_P41\nZ_LOG\n2026-12-27 16:26:37.164990708 +0800 2115\n\n0\nZ_TAIL\n> Task :app:mergeExtDexDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\n> Task :app:compileDebugKotlin\nEND\n",
-  "output_b64": "U0VTX1A0MQpaX0xPRwoyMDI2LTEyLTI3IDE2OjI2OjM3LjE2NDk5MDcwOCArMDgwMCAyMTE1CgowClpfVEFJTAo+IFRhc2sgOmFwcDptZXJnZUV4dERleERlYnVnIFVQLVRPLURBVEUKPiBUYXNrIDphcHA6cHJvY2Vzc0RlYnVnUmVzb3VyY2VzIFVQLVRPLURBVEUKPiBUYXNrIDphcHA6Y29tcGlsZURlYnVnS290bGluCkVORAo=",
-  "stderr": "",
-  "received_at": "2026-12-27T08:48:27Z",
+  "exit_code": "2",
+  "output": "[V58C_BEGIN]\n[V58C_BEGIN]\n[V58C_JSON] {\"kw_files\": {\"DUAL_DIALOG_MUTE\": [], \"mute\": [\"a1.sh\", \"bubfeed.py\", \"capsule_rules.py\", \"vol2.py\", \"xfyun_incremental_rules.json\", \"zprobe_p1.sh\"], \"speaker\": [\".yb46c.sh\", \".yb_p39a.sh\", \"a1.sh\", \"a2.sh\", \"koko_aud.py\", \"koko_diag.py\"], \"voice_map\": [], \"minigame\": [\".yb58a_mi.py\"], \"games\": [], \"pointer-events:none\": [\".yb55b_lx.py\", \"av17.html\", \"av18.html\", \"avatar.html\", \"avatar_fixed.html\", \"desk3.html\"], \"tap\": [\"desktop_dual.html\", \"diag.py\", \"estop_patch.py\", \"fix_gest.py\", \"ifly2.py\", \"l0.json\"]}, \"desk\": [200, 895, 0, 0, 0], \"tap\": [200, \"bad_xy -1,-1\"], \"face\": [200, \"ok state=idle text=\"], \"tts_cfg.json\": \"{\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\", \"koko_aud.py\": \"#!/usr/bin/env python3\\n# -*- coding: utf-8 -*-\\n\\\"\\\"\\\"Kokoro v1.1-zh \\u4e2d\\u6587 speaker \\u8bd5\\u542c\\u4e32 + \\u7ebf\\u7a0b\\u5bf9\\u6bd4\\\"\\\"\\\"\\nimport os, sys, time, wave, array\\nimport sherpa_onnx\\n\\nD = os.path.expanduser(\\\"~/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1\\\")\\nOUT = os.path.expanduser(\\\"~/koko_audition.wav\\\")\\nTXT = \\\"\\u4f60\\u597d\\uff0c\\u6211\\u662f\\u54c8\\u9c81\\uff0c\\u5f88\\u9ad8\\u5174\\u8ba4\\u8bc6\\u4f60\\u3002\\\"\\n\\n# speaker_na\"}\n[V58C_END]\nEND\n",
+  "output_b64": "W1Y1OENfQkVHSU5dCltWNThDX0JFR0lOXQpbVjU4Q19KU09OXSB7Imt3X2ZpbGVzIjogeyJEVUFMX0RJQUxPR19NVVRFIjogW10sICJtdXRlIjogWyJhMS5zaCIsICJidWJmZWVkLnB5IiwgImNhcHN1bGVfcnVsZXMucHkiLCAidm9sMi5weSIsICJ4Znl1bl9pbmNyZW1lbnRhbF9ydWxlcy5qc29uIiwgInpwcm9iZV9wMS5zaCJdLCAic3BlYWtlciI6IFsiLnliNDZjLnNoIiwgIi55Yl9wMzlhLnNoIiwgImExLnNoIiwgImEyLnNoIiwgImtva29fYXVkLnB5IiwgImtva29fZGlhZy5weSJdLCAidm9pY2VfbWFwIjogW10sICJtaW5pZ2FtZSI6IFsiLnliNThhX21pLnB5Il0sICJnYW1lcyI6IFtdLCAicG9pbnRlci1ldmVudHM6bm9uZSI6IFsiLnliNTViX2x4LnB5IiwgImF2MTcuaHRtbCIsICJhdjE4Lmh0bWwiLCAiYXZhdGFyLmh0bWwiLCAiYXZhdGFyX2ZpeGVkLmh0bWwiLCAiZGVzazMuaHRtbCJdLCAidGFwIjogWyJkZXNrdG9wX2R1YWwuaHRtbCIsICJkaWFnLnB5IiwgImVzdG9wX3BhdGNoLnB5IiwgImZpeF9nZXN0LnB5IiwgImlmbHkyLnB5IiwgImwwLmpzb24iXX0sICJkZXNrIjogWzIwMCwgODk1LCAwLCAwLCAwXSwgInRhcCI6IFsyMDAsICJiYWRfeHkgLTEsLTEiXSwgImZhY2UiOiBbMjAwLCAib2sgc3RhdGU9aWRsZSB0ZXh0PSJdLCAidHRzX2NmZy5qc29uIjogIntcIm1vZGVcIjogXCJlZGdlXCIsIFwibWF4XCI6IDYsIFwic2lkXCI6IDEwLCBcInRocmVhZHNcIjogNH0iLCAia29rb19hdWQucHkiOiAiIyEvdXNyL2Jpbi9lbnYgcHl0aG9uM1xuIyAtKi0gY29kaW5nOiB1dGYtOCAtKi1cblwiXCJcIktva29ybyB2MS4xLXpoIFx1NGUyZFx1NjU4NyBzcGVha2VyIFx1OGJkNVx1NTQyY1x1NGUzMiArIFx1N2ViZlx1N2EwYlx1NWJmOVx1NmJkNFwiXCJcIlxuaW1wb3J0IG9zLCBzeXMsIHRpbWUsIHdhdmUsIGFycmF5XG5pbXBvcnQgc2hlcnBhX29ubnhcblxuRCA9IG9zLnBhdGguZXhwYW5kdXNlcihcIn4vYXNyL3R0c19rb2tvcm8va29rb3JvLWludDgtbXVsdGktbGFuZy12MV8xXCIpXG5PVVQgPSBvcy5wYXRoLmV4cGFuZHVzZXIoXCJ+L2tva29fYXVkaXRpb24ud2F2XCIpXG5UWFQgPSBcIlx1NGY2MFx1NTk3ZFx1ZmYwY1x1NjIxMVx1NjYyZlx1NTRjOFx1OWM4MVx1ZmYwY1x1NWY4OFx1OWFkOFx1NTE3NFx1OGJhNFx1OGJjNlx1NGY2MFx1MzAwMlwiXG5cbiMgc3BlYWtlcl9uYSJ9CltWNThDX0VORF0KRU5ECg==",
+  "stderr": "/data/data/com.termux/files/usr/bin/sh: 25: Syntax error: \";\" unexpected\n",
+  "received_at": "2026-12-27T08:49:02Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
