@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:12:39Z",
+  "schema_version": "2",
+  "cmd_id": "837a27709578",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "837a27709578",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P30\nZ_CUR\nT dict N 4\nK ['version', 'sections', 'sensitiveKeywords', 'sensitiveFields']\nHEAD {'version': 1, 'sections': {'AntForest': {'modelClass': 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'fields': {'ant_forest.expiredEnergy': {'fieldName': 'expiredEnergy', 'label': '收取过期能量', 'sensitive': False}, 'ant_forest.collectEnergy': {'fieldName': 'collectEnergy', 'label': '收集能量', 'sensitive': False}, 'ant_forest.energyRain': \nZ_BAKFLAT\nT dict N 125\nK ['walk', 'walkCustomPath', 'openTreasureBox']\n  walk app.src.main.fansirsqi.xposed.sesame.task.antSports.AntSports\n  walkCustomPath app.src.main.fansirsqi.xposed.sesame.task.antSports.AntSports\n  openTreasureBox app.src.main.fansirsqi.xposed.sesame.task.antSports.AntSports\nZ_AUDIT\n7: * L1 结构（feature:model:field）→ L2 mapping 一致性（无登记拒绝）→\n8: * L3 字段安全（正则白名单）→ L4 返回 [modelCode, fieldCode] 供 FeatureAdapter 翻牌。\n23:        String modelCode = parts[1];\n24:        String fieldCode = parts[2];\n25:        if (modelCode.isEmpty() || fieldCode.isEmpty()) {\n30:            JSONObject entry = mapping.optJSONObject(featureId);\n35:            modelCode = entry.optString(\"model\", modelCode);\n36:            fieldCode = entry.optString(\"field\", fieldCode);\n39:        if (!fieldCode.matches(\"[A-Za-z0-9_]+\")) {\n40:            ExploreLog.w(\"[ProposalAuditor] unsafe field \" + fieldCode);\n43:        if (!modelCode.matches(\"[A-Za-z0-9_.]+\")) {\n44:            ExploreLog.w(\"[ProposalAuditor] unsafe model \" + modelCode);\n48:        ExploreLog.i(\"[ProposalAuditor] approved \" + featureId + \" -> \" + modelCode + \".\" + fieldCode);\nZ_MTIME\n2026-10-12 19:33:05.652900959 +0800 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\n2026-10-12 19:33:05.622900959 +0800 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json.bak.flat\n2026-12-01 22:00:08.816992789 +0800 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:12:31Z",
+    "elapsed_ms": 266,
+    "cmd_sha256": "a8bf58d0a83193ed",
+    "cmd_len": 1238,
+    "cmd_head": "echo SES_P30; C=/storage/emulated/0/Android/media/com.eg.and"
+  }
+}
