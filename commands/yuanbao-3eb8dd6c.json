@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P16; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CALLERS; timeout 16 grep -rn 'FeatureAdapter.apply\\|FeatureAdapter\\.' $D --include=*.java --include=*.kt 2>/dev/null | head -20 | head -c 1400; echo Z_AUDITOR; F=$(timeout 14 find /data/data/com.termux/files/home/Sesame-AG/app/src/main -name 'ProposalAuditor.java' 2>/dev/null | head -1); echo \"$F\"; timeout 14 grep -nE 'public |approve|return|LAYER|层|check|filter|mapping' \"$F\" 2>/dev/null | head -34 | head -c 1700; echo Z_MAPFILES; timeout 20 find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone /data/data/com.termux/files/home/Sesame-AG -iname 'feature_mapping.json' 2>/dev/null | head -6 | head -c 400; echo END",
+  "cmd": "echo SES_P16; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CALLERS; timeout 16 grep -rn 'FeatureAdapter.apply\\|FeatureAdapter\\.' $D --include=*.java --include=*.kt 2>/dev/null | head -20 | head -c 1400; echo Z_AUDITOR; F=$(timeout 14 find /data/data/com.termux/files/home/Sesame-AG/app/src/main -name 'ProposalAuditor.java' 2>/dev/null | head -1); echo \"$F\"; timeout 14 grep -nE 'public |approve|return|LAYER|层|check|filter|mapping' \"$F\" 2>/dev/null | head -34 | head -c 1700; echo Z_MAPFILES; timeout 20 find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone /data/data/com.termux/files/home/Sesame-AG -iname 'feature_mapping.json' 2>/dev/null | head -6 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:27:30Z",
+  "request_id": "3eb8dd6c-37cf-4e8c-b9fe-c18404caa4cc"
+}
