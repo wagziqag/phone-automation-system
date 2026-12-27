@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "406256ff1d35",
-  "status": "error",
+  "id": "815c94873974",
+  "status": "ok",
   "reason": "",
-  "exit_code": "-99",
-  "output": "",
-  "output_b64": "",
-  "stderr": "'utf-8' codec can't decode byte 0xe7 in position 1578: invalid continuation byte",
-  "received_at": "2026-12-27T08:13:42Z",
+  "exit_code": "0",
+  "output": "SES_P31R1\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java\n\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:34:public class Config {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:37:    public static final Config INSTANCE = new Config();\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:131:            String formatted = JsonUtil.formatJson(INSTANCE);\n/data/data/com.termux/files/home/Sesame-AG/aZ_HEAD\npackage fansirsqi.xposed.sesame.data.state;\n\nimport android.content.Context;\n\nimport org.json.JSONObject;\n\nimport java.io.File;\nimport java.io.FileInputStream;\nimport java.io.FileOutputStream;\nimport java.nio.channels.FileLock;\nimport java.nio.charset.StandardCharsets;\nimport java.util.concurrent.Executors;\nimport java.util.concurrent.ScheduledExecutorService;\nimport java.util.concurrent.TimeUnit;\n\n/**\n * Termux 通联出口 —— 文件握手双通道（无 hidden API，worker 进程内即可）。\n * Termux 写 requests.json（{\"action\":\"tree\"|\"approve\",\"featureId\":...}），\n * Java 轮询END\n",
+  "output_b64": "U0VTX1AzMVIxCi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRy9hcHAvc3JjL21haW4vamF2YS9mYW5zaXJzcWkveHBvc2VkL3Nlc2FtZS9kYXRhL0NvbmZpZy5qYXZhCgovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYXBwL3NyYy9tYWluL2phdmEvZmFuc2lyc3FpL3hwb3NlZC9zZXNhbWUvZGF0YS9Db25maWcuamF2YTozNDpwdWJsaWMgY2xhc3MgQ29uZmlnIHsKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvU2VzYW1lLUFHL2FwcC9zcmMvbWFpbi9qYXZhL2ZhbnNpcnNxaS94cG9zZWQvc2VzYW1lL2RhdGEvQ29uZmlnLmphdmE6Mzc6ICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgQ29uZmlnIElOU1RBTkNFID0gbmV3IENvbmZpZygpOwovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYXBwL3NyYy9tYWluL2phdmEvZmFuc2lyc3FpL3hwb3NlZC9zZXNhbWUvZGF0YS9Db25maWcuamF2YToxMzE6ICAgICAgICAgICAgU3RyaW5nIGZvcm1hdHRlZCA9IEpzb25VdGlsLmZvcm1hdEpzb24oSU5TVEFOQ0UpOwovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYVpfSEVBRApwYWNrYWdlIGZhbnNpcnNxaS54cG9zZWQuc2VzYW1lLmRhdGEuc3RhdGU7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdDsKCmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbTsKaW1wb3J0IGphdmEubmlvLmNoYW5uZWxzLkZpbGVMb2NrOwppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0b3JzOwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuU2NoZWR1bGVkRXhlY3V0b3JTZXJ2aWNlOwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQ7CgovKioKICogVGVybXV4IOmAmuiBlOWHuuWPoyDigJTigJQg5paH5Lu25o+h5omL5Y+M6YCa6YGT77yI5pegIGhpZGRlbiBBUEnvvIx3b3JrZXIg6L+b56iL5YaF5Y2z5Y+v77yJ44CCCiAqIFRlcm11eCDlhpkgcmVxdWVzdHMuanNvbu+8iHsiYWN0aW9uIjoidHJlZSJ8ImFwcHJvdmUiLCJmZWF0dXJlSWQiOi4uLn3vvInvvIwKICogSmF2YSDova7or6JFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-27T08:16:37Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
