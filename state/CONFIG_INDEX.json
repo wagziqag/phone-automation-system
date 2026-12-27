@@ -575,5 +575,109 @@
     "minimal_zero_risk_alternative": "PSEUDO-STREAMING over EXISTING TCP faces: seg_*.pcm chunk POST -> 18914 (needs nod, v48 listed as server change); /dev kind=speech_started|speech_ended as server VAD events; wake_daemon generation+BUSY/breaker as cancel semantics; 18912 /stop as barge-in; sayd clause-by-clause play for first-byte budget. Transport layer UNCHANGED: audio NEVER into MQTT (v48), no new port/process/framework, no 4.py/boot/Magisk. Acceptance: first-byte P95, barge-in tail latency, UNKNOWN ratio, eye/ear green (checklist != screen != listening). This is the landing form of R1-R3 merged into v59 MV sequence, NOT a new workstream.",
     "channel_honest": "A unavailable (gitee 403) -> channel_fallback B; 2 NEW-mark READ-ONLY probes P60A (commands/yuanbao-44ed5b3f) and P60B (commands/yuanbao-f37f05ed) SENT to recheck UDP table / webrtc dependency keywords / asrd.py streaming gap / ports / ICMP one-way; BOTH run-success but NO marked receipt when scanning receipts full (v23 catcher-target concurrent-occupancy blind spot), plus 2 token-bearing rescan still MISS => tagged 'EXECUTED / OUTPUT PENDING', NO replay, NO invented new numbers; all conclusions here rest on PREVIOUSLY STAMPED facts (v44/v48/v49/v59...) + paper reconciliation of the news text; pure paper + repo sync, NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO voice, ZERO new port; news text supplied inline, official repo/billing/demo NOT web-verified; share links NOT fetched; resource-parse channel unavailable; .208 = GOOOUU-Car THREE U, .132 = ESP32-S3-CAM; two tokens plaintext",
     "pending": "P60A/P60B output, asrd.py current do_POST state, both /proc/net/udp tables, 18919 owner+guard, CapsuleView/overlay flags, 18999 root, V2-V4 readback, front-screen world eye-green, SCENE_ROUTE stale state field"
+  },
+  "section_14_lan_realtime_webrtc_v60": {
+    "name": "LAN_REALTIME_VOICE_EXHAUST_W1_W11_S1_S7_E1_E7_P1_P4_O1_O5",
+    "state": "design_only / 3 NEW-mark READ-ONLY probes SENT but NO marked receipts (catcher-target blind spot) / ledger registered; NO device change",
+    "channel": "A unavailable gitee 403 -> channel_fallback B; P60A yuanbao-55331057 / P60C yuanbao-a56c327b / P60D yuanbao-b069ef0e all run-success NO marked receipt; latest.json = concurrent 239952ba4435 status=timeout receipt_missing_or_trimmed 20:53:59Z; one scan_receipts 401 jitter, TOKENCHK=200 after re-take => GitHub API instant not PAT rotation; marked '已执行/输出待核', NO replay, NO invented numbers",
+    "core_verdict": "WebRTC TRANSPORT STACK NOT IMPORTABLE (UDP denied by one-way ICMP + TCP-only firewall, 5353=111 no mdnsd, api.openai.com not in MI9 whitelist, Bearer Key paid-per-minute, sensitive->503, Chrome61/API27/1GB); ONLY event/signaling SEMANTICS borrowable (server VAD, barge-in, turn/generation, incremental delta, function/tool events, session lease), and most already have this-chain equivalents. 'MI9 synthesize -> LX04 play' is NOT a candidate, it IS the current optimal form: in 6070ms e2e this segment is only ~8%, 90.5% is engine generation; transport swap ceiling ~400ms and UDP unavailable => net NEGATIVE.",
+    "openai_live_esp32": {
+      "carry_from_v44": "'official' -> self-declared NON-official experimental SDK; Live API != Realtime API (signaling/event contracts differ); api.openai.com/v1/live/sessions = Bearer Key paid per minute, NOT in fallback_config Tier0-3, MI9 whitelist only api.github.com, sensitive_policy trusted-only+503, anonymous endpoints log prompt => config-layer new upstream needs NOD and currently unreachable",
+      "isomorphism": "ESP32 as ears/mouth with AI brain in cloud (NOT offline LLM) == LX04 capture/play/render-only + MI9 sole brain/factory/ASR/permanent storage; difference: our 'cloud' is same-LAN MI9, which is exactly where low latency and data-locality come from",
+      "borrowable_six": [
+        [
+          "server VAD speech_started/stopped -> /dev kind=vad envelope (msg_id/ttl/schema_ver) via MQTT 1883; existing wake.req + wake_daemon VAD v23 (max_start5s/tail1.4s/max_speak8s/min0.8s)"
+        ],
+        [
+          "barge-in -> 18912 /stop + sayd v2.3 clause-play interruptible + BYE 4-layer; PLAYBACK MUTE GATE must be EXPLICIT (v40 echo: ack.wav playback odd 3788 self-wake; v36/v37 four proofs system-TTS does NOT set hb.paused)"
+        ],
+        [
+          "turn/generation/response_id -> wake_daemon single-worker+generation+breaker, cmd_id through-chain, msg_id 60s dedup, schema_ver compat"
+        ],
+        [
+          "incremental audio/text delta -> clause-play + pre-synth pipeline (v49 P2); STREAMING ASR needs 18914 change (asrd v3 ONLY do_GET, no do_POST/stream/chunk per v48); audio stays seg->18914 NEVER into MQTT"
+        ],
+        [
+          "function/tool events -> parse_intent {intent,ops[]} -> world_core _commit/propose -> 18917 /world?set= -> ACTION_TRACK (v59 MV19); v44 ruled 'borrow idempotency/confirm semantics ONLY, do NOT import MCP framework'; /gate = action confirm NOT audio gate"
+        ],
+        [
+          "session lease/TTL -> cmd_queue TTL=300s QUEUE_BUSY + game_lease (v59 MV32)"
+        ]
+      ],
+      "not_borrow": [
+        "WebRTC full stack / STUN / TURN / DTLS-SRTP / SDP",
+        "camera recognition (this domain eyes-only-self: eyeself.py screencap->ffmpeg 400 q8->base64 blocks->vision/lx/, /see fixed '我的眼睛不看手机屏幕'; v44 anti-example 'raw image stays $HOME, anonymous endpoint receives redacted text only'; .132 = ESP32-S3-CAM MQTT client not voice terminal)",
+        "robot head-turn (no gimbal; MQTT 1883 device link; .208 = GOOOUU-Car three U)",
+        "paid-per-minute API / external Key / new upstream tier / 'few-dozen-yuan board' analogy"
+      ]
+    },
+    "exhaust": {
+      "G_W_transport": {
+        "W1": "WebRTC full + cloud Realtime/Live API => FIVE vetoes: one-way ICMP (v49 MI9->LX04 2/2 0% loss, LX04->MI9 2 sent 0 recv 100% loss, TCP both OK => TCP-only firewall); 5353 both 111 no mdnsd/dnsmasq/avahi; api.openai.com off whitelist + paid Bearer + sensitive 503; Chrome61/API27/armeabi-v7a/1GB; brain leaves LAN",
+        "W2": "LAN-only WebRTC (no STUN/TURN, manual SDP) => still UDP, DTLS/SRTP/JitterBuffer become overhead, transport already ~50ms => NEGATIVE",
+        "W3": "WebRTC DataChannel for events with audio over HTTP => semantics borrowable but channel unnecessary: MQTT 1883 (listener 0.0.0.0 / allow_anonymous true / mosquitto_sub running) already does event/audio split",
+        "W4": "Opus/ADPCM => v49 excluded: bandwidth not bottleneck (80KB~50ms), adds decode latency",
+        "W5": "HTTP/1.1 keep-alive => saves 0.4ms handshake, basically meaningless",
+        "W6": "raw PCM direct push (no wav header / no disk write) => ~50ms back but needs 18911 play-side change, non-zero-compile",
+        "W7": "single-hop direct push (MI9 socket to player) => 60-100ms, saves disk->18911 two hops, same play-side change",
+        "W8": "MQTT audio frames => v48 hard rule: events on MQTT, audio on seg->18914",
+        "W9": "adb as realtime main path => rollback/debug only",
+        "W10": "UDP discovery / mDNS / multicast => denied (ICMP one-way + 5353=111); static MAC binding is #1 for IP-drift risk (hardcoded 192.168.43.166)",
+        "W11": "18919 dual-port hot standby => v33/v48/v49 veto; v59 OVERTURN: 18919 is a REAL Piper service not a standby port"
+      },
+      "G_S_signaling": [
+        "S1 kind=vad envelope (msg_id/ttl/schema_ver) reuse /dev",
+        "S2 barge-in explicit gate: 18912 /stop + playback mute wake_asr (v40 echo) + BYE 4-layer, degrade after current TTS",
+        "S3 3-way wake 3s mutex kwsd2:18990 / wake_asr / MI9 sherpa KWS (v48); 19050 tinycap D3c dead source fire() never landed",
+        "S4 incremental delta -> clause-play + pipeline; streaming ASR needs 18914 change (only do_GET)",
+        "S5 game_lease / cmd_queue TTL=300s lease auto-return",
+        "S6 tool events -> ACTION_TRACK really mutates objects[].by/gen; NO MCP",
+        "S7 link_state 4-way vote adb/18917//dump/MQTT (v58 X1), decouple jitter from catcher-target occupancy (X3)"
+      ],
+      "G_E_engine": [
+        "E1 cloud Realtime/Live synthesis REJECTED",
+        "E2 MI9 local trio 18915(mode=edge,max=6,sid=10) / 18918 VITS last / 18919 REAL Piper(speed0.85 gain1.5 lex full sr16000 cache397) KEEP",
+        "E3 PRE-SYNTH CACHE top yield: replay 3-10ms local / 74-350ms LX04 e2e; key=md5(KO|text|voice|sid) so voice switch goes cold -> A/B first-byte accounting; nightly 16k mono wav for high-freq + long lines unifies timbre under 2.5s",
+        "E4 clause concurrency 2-3 VITS instances: MI9 8 cores now only 4 threads, long text 1.8-2.5x, cost 258MB/instance",
+        "E5 streaming synth chunk partial sherpa-onnx support",
+        "E6 word gate KOKORO_MAX/mode/max landed v46/v47, current max=6; /cfg hot-write: ONLY threads triggers restart, max does not",
+        "E7 software AGC on MI9 already-recorded pcm, NEVER touch ALSA / thr / floor / LX_VAD_TAIL (B1 frozen)"
+      ],
+      "G_P_play": [
+        "P1 AudioTrack resident prewarm 382->~50ms: 18911 creates+parses wav each time, 2nd largest optimizable block, needs capsule APK change",
+        "P2 18911 /play returns STRING 'ok'; comparing code==200 mislabels say-play-err (v4)",
+        "P3 playback hb.paused=true both channels zero (AEC/route), fix_mux() before every asr; system-TTS does NOT trigger paused (v36/v37 x4) => mute gate explicit",
+        "P4 18912 has /stat but NO /health; using /health HTTPError to judge dead is wrong"
+      ],
+      "G_O_observe": [
+        "O1 green-light evidence pack screenshot chunk sha + wav sha + instant + verdict id",
+        "O2 L2 auto (content/preference/bubble/levels) vs L4 human review (13-dim weights/core criteria/whitelist/.lxp promote/schema_ver) per v57",
+        "O3 egress double gate + sha256/cfg_hash/size_gate + trusted-only+503",
+        "O4 event-level evolution acceptance gen->gen+1 P/R tail P95/P99 UNKNOWN ratio; UNKNOWN excluded from scoring NOT from records",
+        "O5 writer lease + catcher target priority queue (v58 X29) - this round's 3 no-receipt probes are exactly this blind spot"
+      ],
+      "yield_order": "E3 >> E4 > P1 > S4 > W6 > W5(~0) > W1/W2(negative)"
+    },
+    "mi9_synth_lx04_play": {
+      "verdict": "current optimal form, verified by 82.6x contrast; generation MUST stay MI9, LX04 only fetch+play",
+      "table": {
+        "LX04_local_sherpa": "70.93s first sentence (load 23.5s + synth 47.4s)",
+        "LX04_to_MI9_18918": "789ms short (GEN 594) / 2423ms long (GEN 2311)",
+        "MI9_local_18918": "641ms / 2546ms",
+        "LX04_to_MI9_18915": "103-157ms (v42) / 145ms 126030B"
+      },
+      "wav": "1ch/16000Hz/s16 fits /play contract exactly",
+      "breakdown_6070ms": "Kokoro ONNX int8/4t 5500-5750ms 90.5% | ffmpeg 24k->16k 54-82ms 1.5% | MI9->LX04 ~50ms 0.8% | LX04 disk ~20ms 0.3% | 18911 request->真开播 382ms 6.3% (AudioTrack cold) | total 6070ms",
+      "segment_share": "MI9-synth->LX04-play <500ms ~8%; transport swap ceiling ~400ms; with UDP denial + paid API + DTLS/SRTP => net negative",
+      "scenarios": {
+        "cache_hit": "3-10ms local / 74-350ms LX04 e2e",
+        "short_new": "Kokoro 3 chars 2577ms / 8 chars 3984ms; 12 chars downgraded VITS 1613ms (2.65x faster than 8-char Kokoro); 18919 Piper speed0.85 sr16000 cache397",
+        "long_new": "13 chars all-Kokoro 6070ms; current mode=edge,max=6 downgrades >6 chars so not in 6s region",
+        "target": "online<1.5s / offline<2.5s / P95<2.5s needs E3+P1+E6 combined, NOT a protocol swap"
+      },
+      "side_effects": "playback hb.paused=true + fix_mux() before asr; ack.wav odd 3788 self-wake; system TTS no paused => explicit playback mute gate; 18911 OPEN, 18916/18999/19050/18200=111 (v59), 18999 root pending"
+    },
+    "order": "S0 three blockers (worldgen default-write+300s survival+readback / 18999 root / front-screen eye-green) -> E3 pre-synth cache (top yield zero new port) -> P1 AudioTrack prewarm (capsule change, human review) -> S2 mute gate + S1 vad envelope -> S4 streaming ASR (18914 change needs nod) -> E4 clause concurrency / W6 raw PCM MUTEX different batches -> O5 catcher-target/writer lease; W1/W2 WebRTC NEVER in list; no new port/resident/framework/model/online-weight-mutation/UDP/su/replay",
+    "honest": "3 NEW-mark READ-ONLY probes (NO marked receipts => 已执行/输出待核) + pure paper exhaust + REPO SYNC ONLY; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice triggered (P60A designed e2e /play timing but receipt not landed -> NOT claimed executed), NO replay; api.openai.com reachability / UDP face / 18919 current generation timing PENDING refresh with NEW marks; share link NOT fetched; .208 = GOOOUU-Car three U, .132 = ESP32-S3-CAM; two tokens plaintext"
   }
 }
