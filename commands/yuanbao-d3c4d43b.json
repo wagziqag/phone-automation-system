@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P19; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LM; timeout 14 grep -nA20 'JSONObject loadMapping\\|private.*loadMapping' $D/data/state/TermuxExporter.java | head -26 | head -c 1100; echo Z_MAPKEYS; timeout 16 grep -rnE 'getModelFieldsMap\\(\\)\\.put|modelFieldsMap.put|put\\(.*ModelFields' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java --include=*.kt 2>/dev/null | head -14 | head -c 1100; echo Z_MF; timeout 14 grep -rnE 'class ModelFields|fun .*modelFields|val modelFieldsMap' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.kt 2>/dev/null | head -12 | head -c 600; echo Z_SENSE; timeout 14 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); print(\"KW\",d.get(\"sensitiveKeywords\")); print(\"SF\",d.get(\"sensitiveFields\"))' 2>&1 | head -c 500; echo END",
+  "cmd": "echo SES_P19; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LM; timeout 14 grep -nA20 'JSONObject loadMapping\\|private.*loadMapping' $D/data/state/TermuxExporter.java | head -26 | head -c 1100; echo Z_MAPKEYS; timeout 16 grep -rnE 'getModelFieldsMap\\(\\)\\.put|modelFieldsMap.put|put\\(.*ModelFields' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java --include=*.java --include=*.kt 2>/dev/null | head -14 | head -c 1100; echo Z_MF; timeout 14 grep -rnE 'class ModelFields|fun .*modelFields|val modelFieldsMap' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.kt 2>/dev/null | head -12 | head -c 600; echo Z_SENSE; timeout 14 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); print(\"KW\",d.get(\"sensitiveKeywords\")); print(\"SF\",d.get(\"sensitiveFields\"))' 2>&1 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:30:24Z",
+  "request_id": "d3c4d43b-cc8e-4036-b677-1cce74bd7649"
+}
