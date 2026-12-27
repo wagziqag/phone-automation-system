@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:57:25Z",
+  "schema_version": "2",
+  "cmd_id": "0ca458896cf0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0ca458896cf0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V58B_BEGIN]\n[V58B_BEGIN]\n[V58B_JSON] {\"mi9_hits\": {\"speaker\": [\".yb46c.sh\", \".yb59b_mi.py\", \".yb_p39a.sh\", \"a1.sh\", \"a2.sh\"], \"voice\": [\".yb39b.sh\", \".yb45b.sh\", \".yb46a.sh\", \".yb46c.sh\", \".yb53a_lx.py\"], \"sid\": [\".sbench_mi9.py\", \".yb40e.sh\", \".yb42e.sh\", \".yb42m.sh\", \".yb46a.sh\"], \"zf_\": [\".yb46a.sh\", \".yb46b.sh\", \".yb46c.sh\", \".yb47b.sh\", \".yb59b_mi.py\"], \"mute\": [\".yb59a_lx.py\", \".yb59a_mi.py\", \".yb59b_lx.py\", \"a1.sh\", \"bubfeed.py\"], \"bubble_only\": [], \"quiet\": [\".yb52c_lx.py\", \".yb52e_lx.py\", \".yb52f_lx.py\", \".yb52g_lx.py\", \".yb55b_lx.py\"], \"voice_off\": [\"bubfeed.py\"], \"bubble\": [\".yb54d_lx.py\", \".yb59a_lx.py\", \".yb59a_mi.py\", \".yb59b_lx.py\", \"estop_patch.py\"], \"piper\": [\".yb49a.sh\", \".yb50c.sh\", \".yb51b_mi.py\", \".yb52b_mi.py\", \".yb59a_mi.py\"], \"kokoro\": [\".yb45b.sh\", \".yb45c.sh\", \".yb45f.sh\", \".yb45g.sh\", \".yb46a.sh\"], \"tts_cfg\": [\".yb50c.sh\", \".yb51b_mi.py\", \".yb53a_mi.py\", \".yb54a_mi.py\", \".yb59a_mi.py\"], \"CFG[\": [\"ttsd_kokoro.py\"]}, \"tts_cfg.json\": {\"bytes\": 51, \"lines\": [\"{\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\"]}, \"99-tts.sh\": {\"bytes\": 1451, \"lines\": [\"# 99-tts.sh \\u2014 MI9 TTS \\u5b88\\u62a4\\uff1a18919 Piper \\u4e3b\\u8def + 18915 \\u7edf\\u4e00\\u5165\\u53e3\\uff1b18918 VITS \\u4ec5\\u5728\\u975e piper \\u6a21\\u5f0f\\u515c\\u5e95\", \"LOG=$HOME/tts_guard.out\", \"echo \\\"[$(date)] guard start (piper-primary)\\\" >> $LOG\", \"if ! grep -q '\\\"mode\\\": *\\\"piper\\\"' $HOME/tts_cfg.json 2>/dev/null && ! grep -q '\\\"mode\\\": *\\\"vits\\\"' $HOME/tts_cfg.json 2>/dev/null; then\", \"echo \\\"[$(date)] restart vits 18918\\\" >> $LOG\", \"if ! $PREFIX/bin/pgrep -f 'python3 .*ttsd_kokoro\\\\.py' > /dev/null 2>&1; then\", \"echo \\\"[$(date)] restart entry 18915\\\" >> $LOG\", \"( cd $HOME && PORT=18915 KOKORO_SID=10 KOKORO_THREADS=4 KOKORO_MAX=10 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_kokoro.py >> $HO\", \"if ! $PREFIX/bin/pgrep -f 'python3 .*ttsd_piper\\\\.py' > /dev/null 2>&1; then\", \"echo \\\"[$(date)] restart piper 18919\\\" >> $LOG\", \"( cd $HOME && PORT=18919 PIPER_THREADS=4 PIPER_SPEED=0.85 PIPER_GAIN=1.5 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_piper.py >> $\", \"sleep 40\"]}, \"sayd\": {\"bytes\": 11154, \"kw\": {\"speaker\": 0, \"mute\": 0, \"bubble\": 0, \"/play\": 2, \"18911\": 2, \"18918\": 0, \"18915\": 2, \"voice\": 0, \"sid\": 1, \"timeout\": 3}, \"lines\": [\"capsule \\u81ea\\u5e26 127.0.0.1:18911/play?path=<\\u7edd\\u5bf9\\u8def\\u5f84> \\u6b63\\u5e38\\u51fa\\u58f0\\u3002\", \"CAPSULE = 'http://127.0.0.1:18911'\", \"_c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\", \"url = CAPSULE + '/play?path=' + urllib.parse.quote(path, safe='')\", \"body = urllib.request.urlopen(url, timeout=90).read(64).decode('utf-8', 'ignore')\", \"p.wait(timeout=5)\"]}}\n[V58B_END]\nEND\n[V58B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:57:20Z",
+    "elapsed_ms": 3872,
+    "cmd_sha256": "408f12101de8e0b0",
+    "cmd_len": 1622,
+    "cmd_head": "echo [V58B_BEGIN]; echo [V58B_BEGIN]; timeout 60 python3 -c "
+  }
+}
