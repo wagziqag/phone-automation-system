@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P26; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 400; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 260; echo Z_TREE; timeout 20 python3 -c 'import json,time,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or t; ro=[x for x in n if str(x.get(\"kind\"))==\"rpc_observe\"]; print(\"SEEN\",sum(int(x.get(\"seen\") or 0) for x in ro),\"TAGE\",int(time.time()-os.path.getmtime(S+\"/exploration_tree.json\"))); import collections; us=collections.Counter(str(x.get(\"updatedAt\"))[:10] for x in ro); print(\"UTS\",us.most_common(4))' 2>&1 | head -c 400; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -cE \"RpcObserve. 批量 flush|ExperimentScorer 双臂\" ' 2>&1 | head -c 60; echo END",
+  "cmd": "echo SES_P26; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 400; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 260; echo Z_TREE; timeout 20 python3 -c 'import json,time,os; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; t=json.load(open(S+\"/exploration_tree.json\")); n=t.get(\"nodes\") or t; ro=[x for x in n if str(x.get(\"kind\"))==\"rpc_observe\"]; print(\"SEEN\",sum(int(x.get(\"seen\") or 0) for x in ro),\"TAGE\",int(time.time()-os.path.getmtime(S+\"/exploration_tree.json\"))); import collections; us=collections.Counter(str(x.get(\"updatedAt\"))[:10] for x in ro); print(\"UTS\",us.most_common(4))' 2>&1 | head -c 400; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -cE \"RpcObserve. 批量 flush|ExperimentScorer 双臂\" ' 2>&1 | head -c 60; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:48:20Z",
+  "request_id": "59238ce7-bbe7-4e77-a0e9-3f3deb326a26"
+}
