@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:49:02Z",
+  "schema_version": "2",
+  "cmd_id": "04b5b5ae71a9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "04b5b5ae71a9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P26\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK False\nBRIDGE_8080 404\nAGE research_state.json 41\nAGE canary_schedule.json 609\nAGE dryrun_history.json 578\nITER 2194 ACC 0 WRITER_UID 10246\nCS_HIT 462 PASS 67 LAST ['NO_DRYRUN_CHANNEL', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nLAST12_OK 0\nHOST_END\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2194 d_iter 360\naccepted 0 nonzero_gain 0 seen_delta 710\nlastVerdict deferred ev_last inconclusive\nDOD_END\nZ_TREE\nSEEN 3701 TAGE 6193\nUTS [('1798270807', 4), ('1792342330', 3), ('1798270818', 3), ('1798270823', 3)]\nZ_LOG\n0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:48:56Z",
+    "elapsed_ms": 4762,
+    "cmd_sha256": "f935492a3b58659a",
+    "cmd_len": 874,
+    "cmd_head": "echo SES_P26; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
