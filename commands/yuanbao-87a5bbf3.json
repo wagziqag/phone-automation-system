@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P22; echo Z_MODELCODES; timeout 16 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\")); m=d[\"modelFieldsMap\"]; print(\"N\",len(m)); print(\"K\",list(m.keys())[:20]); k=list(m.keys())[0] if m else \"\"; print(\"FIRST\",k,list((m.get(k) or {}).keys())[:8] if isinstance(m.get(k),dict) else str(m.get(k))[:120])' 2>&1 | head -c 800; echo Z_REQFILE; timeout 14 grep -nE 'REQUESTS_FILE|RESPONSES_FILE|FEATURE_MAPPING_FILE|STATE_DIR' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java | head -12 | head -c 650; echo Z_REQDISK; timeout 18 python3 -c 'import os,json; d=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; import glob; fs=[f for f in glob.glob(d+\"**/*\",recursive=True) if os.path.isfile(f) and (\"request\" in f.lower() or \"response\" in f.lower())]; print(\"N\",len(fs)); [print(os.path.basename(f),os.path.getsize(f)) for f in fs[:8]]' 2>&1 | head -c 500; echo END",
+  "cmd": "echo SES_P22; echo Z_MODELCODES; timeout 16 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\")); m=d[\"modelFieldsMap\"]; print(\"N\",len(m)); print(\"K\",list(m.keys())[:20]); k=list(m.keys())[0] if m else \"\"; print(\"FIRST\",k,list((m.get(k) or {}).keys())[:8] if isinstance(m.get(k),dict) else str(m.get(k))[:120])' 2>&1 | head -c 800; echo Z_REQFILE; timeout 14 grep -nE 'REQUESTS_FILE|RESPONSES_FILE|FEATURE_MAPPING_FILE|STATE_DIR' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java | head -12 | head -c 650; echo Z_REQDISK; timeout 18 python3 -c 'import os,json; d=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK\"; import glob; fs=[f for f in glob.glob(d+\"**/*\",recursive=True) if os.path.isfile(f) and (\"request\" in f.lower() or \"response\" in f.lower())]; print(\"N\",len(fs)); [print(os.path.basename(f),os.path.getsize(f)) for f in fs[:8]]' 2>&1 | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:34:58Z",
+  "request_id": "87a5bbf3-64e0-4a65-b696-079dcfcd3f11"
+}
