@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P44; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; P='python3 -c '\"'\"'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode())'\"'\"''; echo Z_ER; timeout 14 grep -nE 'flushNow|flushIfDirty|FileOutputStream|write\\(|renameTo|EXPLORE_TREE_FILE' $D/data/state/ExploreRegistry.java | head -26 | head -c 1400; echo; echo Z_EV; timeout 14 grep -nE 'public |FileWriter|FileOutputStream|append|write|EVIDENCE' $D/autoresearch/EvidenceLog.java | head -26 | head -c 1400; echo; echo Z_ROA; timeout 12 sed -n '186,215p' $D/hook/rpc/RpcObserveAdapter.java | head -c 1100; echo; echo Z_RSBODY; timeout 12 sed -n '160,168p' $D/autoresearch/ResearchState.java | head -c 300; echo; echo Z_CFGBODY; timeout 12 sed -n '170,176p' $D/data/state/ExploreConfig.java | head -c 300; echo END",
+  "cmd": "echo SES_P44; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; P='python3 -c '\"'\"'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode())'\"'\"''; echo Z_ER; timeout 14 grep -nE 'flushNow|flushIfDirty|FileOutputStream|write\\(|renameTo|EXPLORE_TREE_FILE' $D/data/state/ExploreRegistry.java | head -26 | head -c 1400; echo; echo Z_EV; timeout 14 grep -nE 'public |FileWriter|FileOutputStream|append|write|EVIDENCE' $D/autoresearch/EvidenceLog.java | head -26 | head -c 1400; echo; echo Z_ROA; timeout 12 sed -n '186,215p' $D/hook/rpc/RpcObserveAdapter.java | head -c 1100; echo; echo Z_RSBODY; timeout 12 sed -n '160,168p' $D/autoresearch/ResearchState.java | head -c 300; echo; echo Z_CFGBODY; timeout 12 sed -n '170,176p' $D/data/state/ExploreConfig.java | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:10:24Z",
+  "request_id": "7ef9dc9f-0884-491d-88fd-c0c6ac66cacf"
+}
