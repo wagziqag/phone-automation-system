@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V59A_BEGIN]; echo [V59A_BEGIN]; timeout 60 python3 -c '\nimport json,urllib.request\ndef g(u,t=3):\n try:\n  with urllib.request.urlopen(u,timeout=t) as r:return r.status,r.read(300).decode(\"utf-8\",\"ignore\")[:230]\n except Exception as e:return 0,type(e).__name__\nO={\"eps\":{}}\nfor k,u in ((\"18918\",\"http://127.0.0.1:18918/health\"),(\"18915\",\"http://127.0.0.1:18915/health\"),(\"18919\",\"http://127.0.0.1:18919/health\"),(\"18901\",\"http://127.0.0.1:18901/health\"),(\"19050\",\"http://127.0.0.1:19050/health\"),(\"18917_dev\",\"http://192.168.43.103:18917/dev\"),(\"18917_dump\",\"http://192.168.43.103:18917/dump\"),(\"18917_world\",\"http://192.168.43.103:18917/world\")):\n O[\"eps\"][k]=g(u)\nprint(\"[V59A_JSON] \"+json.dumps(O,ensure_ascii=True)[:2600])\n' </dev/null; echo [V59A_END]; echo END; echo [V59A_END]; echo END"
+}
