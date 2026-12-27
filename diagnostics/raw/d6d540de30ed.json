@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:20:23Z",
+  "schema_version": "2",
+  "cmd_id": "d6d540de30ed",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6d540de30ed",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V60C_BEGIN]\n[V60C_BEGIN]\n[V60C_JSON] {\"avatar\": {\"bytes\": 128678, \"lines\": 2847, \"kw\": {\"AVATAR_REGISTRY\": 0, \"SPR.avs\": 0, \"build_steps\": 0, \"game_spec\": 0, \"act_track\": 0, \"ACTION_TRACK\": 0, \"DIALOG_TURN\": 0, \"bubble_only\": 0, \"dialog_mute\": 0, \"L2D_LAYER\": 2, \"THEME\": 7, \"aqua\": 1, \"motion(\": 12, \"speakStart\": 6, \"animation\": 0, \"PIXI.Application\": 1, \"game(\": 0}, \"pixi\": [{\"i\": 1231, \"s\": \"app=new PIXI.Application({view:canvas,width:window.innerWidth,height:window.innerHeight,\"}]}, \"world_bytes\": 1103, \"world\": {\"rev\": 1798363151, \"gen\": 2704, \"objects\": 8, \"chars\": [\"haru\", \"doll\"], \"scene\": \"home\", \"note\": \"\\u5348 \\u63a2\\u7d22 n=990\"}, \"snap\": 990, \"hits\": {\"AVATAR_REGISTRY\": [], \"ACTION_TRACK\": [], \"DIALOG_TURN\": [], \"dialog_mute\": [], \"bubble_only\": [], \"game_lease\": [], \"build_steps\": [], \"suggestions\": [], \"CONFIG_INDEX\": [], \"SCENE_ROUTE\": [\".yb53d_lx.py\", \".yb53d_mi.py\", \".yb54a_lx.py\"]}, \"scanned\": 1203}\n[V60C_END]\nEND\n[V60C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:20:14Z",
+    "elapsed_ms": 1134,
+    "cmd_sha256": "cda88aa0f6801a5f",
+    "cmd_len": 1987,
+    "cmd_head": "echo [V60C_BEGIN]; echo [V60C_BEGIN]; timeout 60 python3 -c "
+  }
+}
