@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:25:11Z",
+  "schema_version": "2",
+  "cmd_id": "70e8aa4a81f3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "70e8aa4a81f3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V60D_BEGIN]\n[V60D_BEGIN]\n[V60D_JSON] {\"health\": {\"18915\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18918\": [200, \"ok\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 397}\"], \"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_cla\"]}, \"mqtt\": \"LISTEN\", \"procs\": [\"12873 python3 /data/data/com.termux/files/home/sherpa_tts_server.py\", \"12883 sh /data/data/com.termux/files/home/99-tts.sh\", \"12903 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_kokoro.py\", \"12907 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_piper.py\"], \"ledger_files\": [], \"guard_vits_rows\": 3, \"tts_cfg.json\": \"{\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\", \"state.json\": 25}\n[V60D_END]\nEND\n[V60D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:25:06Z",
+    "elapsed_ms": 265,
+    "cmd_sha256": "cfbea5aed24c42ae",
+    "cmd_len": 1496,
+    "cmd_head": "echo [V60D_BEGIN]; echo [V60D_BEGIN]; timeout 60 python3 -c "
+  }
+}
