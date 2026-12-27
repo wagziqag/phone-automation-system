@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:12:00Z",
+  "schema_version": "2",
+  "cmd_id": "29cdc7d6a951",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "29cdc7d6a951",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P34\nZ_WRITER\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java:170:            w.write(toJson().put(\"writer_uid\", android.os.Process.myUid()).toString()); // SOLOWRITER-OBS\\n\nZ_SAVE\n\nZ_UID\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/jshook/JshookProbes.java:128:            p.put(\"pid\", android.os.Process.myPid());\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchState.java:170:            w.write(toJson().put(\"writer_uid\", android.os.Process.myUid()).toString()); // SOLOWRITER-OBS\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/service/ShellManager.kt:91:            Log.d(TAG, \"ShizukuCheck: isBinderAlive: $isBinderAlive, hasPermission: $hasPermission, PID: ${android.os.Process.myPid()}\")\\n\nZ_CFGKEYS\n68:    public static final String SHARE_DIR = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\";\\n75:        return new java.io.File(SHARE_DIR);\\n80:        return new java.io.File(SHARE_DIR);\\n84:    public static final String STATE_DIR = SHARE_DIR + \"/state\";\\n85:    public static final String CONFIG_DIR = SHARE_DIR + \"/config\";\\n86:    public static final String LOG_DIR = SHARE_DIR + \"/log\";\\n87:    public static final String RPC_DIR = SHARE_DIR + \"/rpc\";\\n90:    public static final String EXPLORE_TREE_FILE = STATE_DIR + \"/exploration_tree.json\";\\n91:    public static final String PROPOSALS_FILE = STATE_DIR + \"/proposals.json\";\\n92:    public static final String COOLDOWN_STATE_FILE = STATE_DIR + \"/cooldown_state.json\";\\n93:    public static final String THROTTLE_STATE_FILE = STATE_DIR + \"/throttle_state.json\";\\n99:    public static final String REQUESTS_FILE = STATE_DIR + \"/requests.json\";\\n100:    public static final String RESPONSES_FILE = STATE_DIR + \"/responses.json\";\\n106:    public static final String PREF_KEY_ENABLED = \"explore_enabled\";\\n107\nEND\n",
+    "stderr": "grep: /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ResearchState.java: No such file or directory\n",
+    "timestamp": "2026-12-27T09:11:56Z",
+    "elapsed_ms": 354,
+    "cmd_sha256": "ad597f33adc179b4",
+    "cmd_len": 1099,
+    "cmd_head": "echo SES_P34; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
