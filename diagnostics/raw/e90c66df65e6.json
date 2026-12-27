@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:06:57Z",
+  "schema_version": "2",
+  "cmd_id": "e90c66df65e6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e90c66df65e6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V59C_BEGIN]\n[V59C_BEGIN]\n[V59C_JSON] {\"eps\": {\"18915\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 397}\"], \"18918\": [200, \"ok\"], \"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_class\\\": \\\"trusted\\\", \\\"coo\"]}, \"tts_cfg.json\": {\"bytes\": 51, \"tail\": [\"{\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\"]}, \"99-tts.sh\": {\"bytes\": 1451, \"tail\": [\"# 99-tts.sh \\u2014 MI9 TTS \\u5b88\\u62a4\\uff1a18919 Piper \\u4e3b\\u8def + 18915 \\u7edf\\u4e00\\u5165\\u53e3\\uff1b18918 VITS \\u4ec5\\u5728\\u975e piper \\u6a21\\u5f0f\\u515c\\u5e95\", \"echo \\\"[$(date)] guard start (piper-primary)\\\" >> $LOG\", \"if ! grep -q '\\\"mode\\\": *\\\"piper\\\"' $HOME/tts_cfg.json 2>/dev/null && ! grep -q '\\\"mode\\\": *\\\"vits\\\"' $HOME/tts_cfg.json 2>/dev/null; then\", \"echo \\\"[$(date)] restart vits 18918\\\" >> $LOG\", \"echo \\\"[$(date)] restart entry 18915\\\" >> $LOG\", \"echo \\\"[$(date)] restart piper 18919\\\" >> $LOG\"]}, \"tts_guard.out\": {\"bytes\": 1019, \"tail\": [\"[Sat Dec 26 13:39:54 CST 2026] restart entry 18915\", \"[Sat Dec 26 13:40:34 CST 2026] restart entry 18915\", \"[Sat Dec 26 14:58:45 CST 2026] restart entry 18915\", \"[Sat Dec 26 15:18:47 CST 2026] restart piper 18919\", \"[Sun Dec 27 11:13:23 CST 2026] restart entry 18915\", \"[Sun Dec 27 16:44:09 CST 2026] guard start (piper-primary)\", \"[Sun Dec 27 16:44:09 CST 2026] restart entry 18915\", \"[Sun Dec 27 16:44:09 CST 2026] restart piper 18919\"]}, \"sid_zf_files\": [\".yb46a.sh\", \".yb46b.sh\", \".yb46c.sh\", \".yb47b.sh\", \".yb59b_mi.py\", \"koko_aud.py\", \"koko_bench.py\", \"ttsd_kokoro.py\"], \"procs\": [\"8983 /data/data/com.termux/files/usr/bin/sh -c echo [V59C_BEGIN]; echo [V59C_BEGIN]; timeout 60 python3 -c ' import os,j\", \"8984 timeout 60 python3 -c  import os,json,urllib.request,subprocess H=os.environ.get(\\\"HOME\\\",\\\".\\\");O={} def g(u,t=3):  tr\", \"8985 python3 -c  import os,json,urllib.request,subprocess H=os.environ.get(\\\"HOME\\\",\\\".\\\");O={} def g(u,t=3):  try:   with u\", \"12873 python3 /data/data/com.termux/files/home/sherpa_tts_server.py\", \"12903 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_kokoro.py\", \"12907 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_piper.py\"]}\n[V59C_END]\nEND\n[V59C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:06:50Z",
+    "elapsed_ms": 1074,
+    "cmd_sha256": "4fc418910a7fec3b",
+    "cmd_len": 1547,
+    "cmd_head": "echo [V59C_BEGIN]; echo [V59C_BEGIN]; timeout 60 python3 -c "
+  }
+}
