@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:00:38Z",
+  "schema_version": "2",
+  "cmd_id": "4c982c55635b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4c982c55635b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V58D_BEGIN]\n[V58D_BEGIN]\n[V58D_JSON] {\"CONFIG_INDEX.json\": {\"exists\": false, \"bytes\": 0}, \"state/CONFIG_INDEX.json\": {\"exists\": false, \"bytes\": 0}, \"lx_conf/CONFIG_MANIFEST.json\": {\"exists\": true, \"bytes\": 2093}, \"agent_world_stage/pair_view_patch.json\": {\"exists\": true, \"bytes\": 1531}, \"gaps_hits\": {\"games\": 0, \"minigame\": 1, \"scene_route\": 2, \"mute\": 9, \"bubble_only\": 0, \"duo\": 3, \"PAIR_WORLD\": 8, \"CONFIG_INDEX\": 0}, \"scanned\": 1194, \"brain\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"]\"], \"models\": [200, \"{\\\"object\\\":\\\"list\\\",\\\"data\\\":[{\\\"id\\\":\\\"big-pickle\\\",\\\"object\\\":\\\"model\\\",\\\"created\\\":1798362033,\\\"owned_b\"], \"mqtt\": \"LISTEN\", \"state\": 25}\n[V58D_END]\nEND\n[V58D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:00:33Z",
+    "elapsed_ms": 966,
+    "cmd_sha256": "e18694e4ad2f19c1",
+    "cmd_len": 1467,
+    "cmd_head": "echo [V58D_BEGIN]; echo [V58D_BEGIN]; timeout 60 python3 -c "
+  }
+}
