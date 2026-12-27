@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P38; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_VERIFY_SELFTEST; timeout 130 sh $B/single_writer_verify.sh </dev/null 2>&1 | head -c 220; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 330; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 250; echo END",
+  "cmd": "echo SES_P38; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_VERIFY_SELFTEST; timeout 130 sh $B/single_writer_verify.sh </dev/null 2>&1 | head -c 220; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 330; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 250; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 160,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T09:15:41Z",
+  "request_id": "86b9bc6a-211a-4168-85a1-d5f151985a5e"
+}
