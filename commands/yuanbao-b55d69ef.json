@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P38; timeout 10 stat -c '%y' /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 30; echo Z_UPD; timeout 18 su -c 'cmd package dump com.eg.android.AlipayGphone' </dev/null 2>/dev/null | grep -m1 lastUpdateTime | head -c 70; echo Z_LOG; timeout 14 su -c 'logcat -d </dev/null | grep \"RpcObserve. 挂载成功\" | tail -2' 2>&1 | head -c 260; echo Z_PING; curl -s -m 3 http://127.0.0.1:9527/api/ping | head -c 170; echo END",
+  "cmd": "echo SES_P38; timeout 10 stat -c '%y' /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 30; echo Z_UPD; timeout 18 su -c 'cmd package dump com.eg.android.AlipayGphone' </dev/null 2>/dev/null | grep -m1 lastUpdateTime | head -c 70; echo Z_LOG; timeout 14 su -c 'logcat -d </dev/null | grep \"RpcObserve. 挂载成功\" | tail -2' 2>&1 | head -c 260; echo Z_PING; curl -s -m 3 http://127.0.0.1:9527/api/ping | head -c 170; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:37:05Z",
+  "request_id": "b55d69ef-ed56-4503-8b5b-14df6df0516e"
+}
