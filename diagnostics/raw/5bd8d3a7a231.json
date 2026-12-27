@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:56:00Z",
+  "schema_version": "2",
+  "cmd_id": "5bd8d3a7a231",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5bd8d3a7a231",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V58A_BEGIN]\n[V58A_BEGIN]\n[V58A_JSON] {\"manifest\": {\"entries\": 9, \"keys\": [\"backup_tag\", \"backups\", \"entries\", \"entry_count\", \"host\", \"note\", \"schema_ver\", \"ts\", \"unified_dir\"]}, \"l2d_on\": \"0\", \"bak_B1\": 9, \"eps\": {\"18917_dev\": [200, \"{\\\"ok\\\":true,\\\"seq\\\":6,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798361738626}\"], \"18918_health\": [0, \"URLError\"], \"18919_health\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 397}\"], \"18915_health\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18917_world\": [200, \"{\\\"rev\\\": 1798361649, \\\"PAIR_WORLD\\\": 1, \\\"scene\\\": \\\"home\\\", \\\"chars\\\": [{\\\"id\\\": \\\"haru\\\", \\\"name\\\": \\\"Haru\\\", \\\"x\\\": 0.78, \\\"y\\\": 1.0, \\\"zoom\\\": 1.0, \\\"mood\\\": 0.8, \\\"intent\\\": \\\"\\u6211\\u60f3\\u628a\\u300clam\"]}}\n[V58A_END]\nEND\n[V58A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:55:54Z",
+    "elapsed_ms": 981,
+    "cmd_sha256": "6b575231b8fab5bd",
+    "cmd_len": 1369,
+    "cmd_head": "echo [V58A_BEGIN]; echo [V58A_BEGIN]; timeout 60 python3 -c "
+  }
+}
