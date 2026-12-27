@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:03:20Z",
+  "schema_version": "2",
+  "cmd_id": "8b5f80b16420",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8b5f80b16420",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V61C_BEGIN]\n[V61C_BEGIN]\n[V61C_JSON] {\"eps\": {\"dump\": [200, \"{\\\"ok\\\":false,\\\"err\\\":\\\"no_root\\\"}\"], \"face\": [200, \"ok state=idle text=\"], \"dev\": [200, \"{\\\"ok\\\":true,\\\"seq\\\":12,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798365792514}\"], \"world\": [200, \"{\\\"rev\\\": 1798365554, \\\"PAIR_WORLD\\\": 1, \\\"scene\\\": \\\"garden\\\", \\\"chars\\\": [{\\\"id\\\": \\\"haru\\\", \\\"name\\\": \\\"Haru\\\", \\\"x\\\": 0.77, \\\"y\\\": 1.0, \\\"zoom\\\":\"]}, \"manifest\": {\"entry_count\": 14, \"schema_ver\": 1, \"note\": \"INDEX ONLY - no content copied out; originals untouched\"}, \"l2d_on\": \"0\", \"mqtt\": \"LISTEN\", \"procs\": [\"12873 python3 /data/data/com.termux/files/home/sherpa_tts_server.py\", \"12883 sh /data/data/com.termux/files/home/99-tts.sh\", \"12907 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_piper.py\", \"18512 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_kokoro.py\"]}\n[V61C_END]\nEND\n[V61C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:03:14Z",
+    "elapsed_ms": 769,
+    "cmd_sha256": "9919f62b6926eb96",
+    "cmd_len": 1496,
+    "cmd_head": "echo [V61C_BEGIN]; echo [V61C_BEGIN]; timeout 60 python3 -c "
+  }
+}
