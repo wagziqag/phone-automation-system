@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:50:31Z",
+  "schema_version": "2",
+  "cmd_id": "9f9dafed8e35",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9f9dafed8e35",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 2,
+    "stdout": "[V58D_BEGIN]\n[V58D_BEGIN]\n[V58D_JSON] {\"ttsd_kokoro.py\": {\"bytes\": 11578, \"lines\": [\"ttsd_kokoro.py \\u2014 18915\\uff1aKokoro \\u4e3b\\u8def \\u2192 VITS \\u515c\\u5e95 \\u2192 edge-tts \\u672b\\u6863\", \"GET  /cfg?mode=hybrid&max=8&sid=10       \\u5199\\u5165\\uff08\\u70ed\\u751f\\u6548\\uff0c\\u6301\\u4e45\\u5316\\u5230 ~/tts_cfg.json\\uff09\", \"GET  /cfg?threads=6                     \\u5199\\u5165\\u4f46\\u9700\\u91cd\\u542f\\uff08\\u8fd4\\u56de need_restart:true\\uff09\", \"GET  /restart                           \\u8fdb\\u7a0b\\u9000\\u51fa\\uff0c\\u7531 99-tts.sh \\u5b88\\u62a4 40s \\u5185\\u62c9\\u8d77\", \"VITS = \\\"http://127.0.0.1:18918/tts\\\"\", \"PORT = int(os.environ.get(\\\"PORT\\\", \\\"18915\\\"))\", \"\\\"mode\\\": \\\"piper\\\",       # piper | kokoro | hybrid | vits | edge | auto\", \"\\\"max\\\": 10,             # hybrid \\u6a21\\u5f0f\\u4e0b\\u7684\\u5b57\\u6570\\u9608\\u503c\", \"d[\\\"max\\\"] = int(os.environ.get(\\\"KOKORO_MAX\\\", d[\\\"max\\\"]))\", \"kokoro=k, num_threads=CFG[\\\"threads\\\"], debug=False, provider=\\\"cpu\\\")\", \"max_num_sentences=1,   # \\u5fc5\\u987b 1\\uff0c-1 \\u4f1a ValueError: vector\", \"print(f\\\"KOKORO_READY sid={CFG['sid']} threads={CFG['threads']} mode={CFG['mode']} max={CFG['max']}\\\", flush=True)\", \"m = CFG[\\\"mode\\\"]\", \"return len(text) <= CFG[\\\"max\\\"]\", \"a = ttl.generate(clean_for_kokoro(text), sid=CFG[\\\"sid\\\"], speed=1.0)\", \"a2 = array.array(\\\"h\\\", [max(-32768, min(32767, int(x * 32767))) for x in pcm])\", \"def try_piper(text, wav):\", \"key = hashlib.md5((\\\"KO|\\\" + CFG.get(\\\"mode\\\",\\\"?\\\") + \\\"|\\\" + text + \\\"|\\\" + voice + \\\"|\\\" + str(CFG[\\\"sid\\\"])).encode(\\\"utf-8\\\")).hexdigest()\", \"if (not EDGE_ONLY) and CFG.get(\\\"mode\\\") in (\\\"piper\\\", \\\"auto\\\"):\", \"if try_piper(text, wav):\"]}, \"99-tts.sh\": {\"bytes\": 1451, \"lines\": [\"# 99-tts.sh \\u2014 MI9 TTS \\u5b88\\u62a4\\uff1a18919 Piper \\u4e3b\\u8def + 18915 \\u7edf\\u4e00\\u5165\\u53e3\\uff1b18918 VITS \\u4ec5\\u5728\\u975e piper \\u6a21\\u5f0f\\u515c\\u5e95\", \"LOG=$HOME/tts_guard.out\", \"echo \\\"[$(date)] guard start (piper-primary)\\\" >> $LOG\", \"if ! grep -q '\\\"mode\\\": *\\\"piper\\\"' $HOME/tts_cfg.json 2>/dev/null && ! grep -q '\\\"mode\\\": *\\\"vits\\\"' $HOME/tts_cfg.json 2>/dev/null; then\", \"echo \\\"[$(date)] restart vits 18918\\\" >> $LOG\", \"echo \\\"[$(date)] restart entry 18915\\\" >> $LOG\", \"( cd $HOME && PORT=18915 KOKORO_SID=10 KOKORO_THREADS=4 KOKORO_MAX=10 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_kokoro.py >> $HOME/ko15.ou\", \"if ! $PREFIX/bin/pgrep -f 'python3 .*ttsd_piper\\\\.py' > /dev/null 2>&1; then\", \"echo \\\"[$(date)] restart piper 18919\\\" >> $LOG\", \"( cd $HOME && PORT=18919 PIPER_THREADS=4 PIPER_SPEED=0.85 PIPER_GAIN=1.5 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_piper.py >> $HOME/piper\", \"sleep 40\"]}, \"state/CONFIG_INDEX.json\": \"FileNotFoundError\", \"lx_conf/CONFIG_MANIFEST.json\": {\"bytes\": 2093, \"lines\": [\"\\\"path\\\": \\\"/data/data/com.termux/files/home/piper_eval.py\\\",\", \"\\\"path\\\": \\\"/data/data/com.termux/files/home/a\n[V58D_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 15: Syntax error: \";\" unexpected\n",
+    "timestamp": "2026-12-27T08:50:22Z",
+    "elapsed_ms": 117,
+    "cmd_sha256": "7d077956782507bc",
+    "cmd_len": 834,
+    "cmd_head": "echo [V58D_BEGIN]; echo [V58D_BEGIN]; timeout 60 python3 -c "
+  }
+}
