@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:36:44Z",
+  "schema_version": "2",
+  "cmd_id": "18387b3b166d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "18387b3b166d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P22\nZ_MODELCODES\nN 12\nK ['BaseModel', 'AntForestV2', 'AntFarm', 'AntStall', 'AntOrchard', 'ProtectEcology', 'AntDodo', 'AntOcean', 'SportsHealth', 'AntMember', 'GreenFinance', 'AnswerAI']\nFIRST BaseModel ['enable', 'stayAwake', 'checkInterval', 'execAtTimeList', 'wakenAtTimeList', 'energyTime', 'timedTaskMode', 'timeoutRestart']\nZ_REQFILE\n84:    public static final String STATE_DIR = SHARE_DIR + \"/state\";\n90:    public static final String EXPLORE_TREE_FILE = STATE_DIR + \"/exploration_tree.json\";\n91:    public static final String PROPOSALS_FILE = STATE_DIR + \"/proposals.json\";\n92:    public static final String COOLDOWN_STATE_FILE = STATE_DIR + \"/cooldown_state.json\";\n93:    public static final String THROTTLE_STATE_FILE = STATE_DIR + \"/throttle_state.json\";\n94:    public static final String FEATURE_MAPPING_FILE = CONFIG_DIR + \"/feature_mapping.json\";\n99:    public static final String REQUESTS_FILE = STATE_DIR + \"/requests.json\";\n100:    public static final String RESPONSES_FILEZ_REQDISK\nN 1\nrequests.json 135\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:36:41Z",
+    "elapsed_ms": 292,
+    "cmd_sha256": "d6c1171654e270d1",
+    "cmd_len": 1042,
+    "cmd_head": "echo SES_P22; echo Z_MODELCODES; timeout 16 python3 -c 'impo"
+  }
+}
