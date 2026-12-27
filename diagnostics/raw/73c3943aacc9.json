@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:04:27Z",
+  "schema_version": "2",
+  "cmd_id": "73c3943aacc9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "73c3943aacc9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V59A_BEGIN]\n[V59A_BEGIN]\n[V59A_JSON] {\"eps\": {\"18918\": [200, \"ok\"], \"18915\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 397}\"], \"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_class\\\": \\\"trusted\\\", \\\"cooldown_until\\\": null, \\\"last_error\\\": \\\"\\\"}, {\\\"name\\\": \\\"tier1-freel\"], \"19050\": [200, \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 1137, \\\"hits\\\": 0, \\\"last_rms\\\": 14211.1, \\\"vad_rms\\\": 600}\"], \"18917_dev\": [200, \"{\\\"ok\\\":true,\\\"seq\\\":42,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798362260303}\"], \"18917_dump\": [200, \"{\\\"ok\\\":false,\\\"err\\\":\\\"no_root\\\"}\"], \"18917_world\": [200, \"{\\\"rev\\\": 1798362250, \\\"PAIR_WORLD\\\": 1, \\\"scene\\\": \\\"home\\\", \\\"chars\\\": [{\\\"id\\\": \\\"haru\\\", \\\"name\\\": \\\"Haru\\\", \\\"x\\\": 0.78, \\\"y\\\": 1.0, \\\"zoom\\\": 1.0, \\\"mood\\\": 0.8, \\\"intent\\\": \\\"\\u6211\\u60f3\\u628a\\u300crug\\u300d\\u5f04\\u8d77\\u6765\\uff0c\\u4f60\\u53bb\\u642c\\u6599\\\"}, {\\\"id\\\": \\\"doll\\\", \\\"name\\\": \\\"Koharu\\\", \\\"x\\\": 0.12, \\\"y\\\": 1.0, \\\"zo\"]}}\n[V59A_END]\nEND\n[V59A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:04:21Z",
+    "elapsed_ms": 392,
+    "cmd_sha256": "6d5d502b5e22037b",
+    "cmd_len": 797,
+    "cmd_head": "echo [V59A_BEGIN]; echo [V59A_BEGIN]; timeout 60 python3 -c "
+  }
+}
