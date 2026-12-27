@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P31R1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; timeout 14 find /data/data/com.termux/files/home/Sesame-AG/app/src/main -name 'Config.*' 2>/dev/null | head -5 | head -c 260; echo; timeout 12 grep -nE 'object Config|class Config|INSTANCE|getModelFieldsMap' $D/data/Config.java $D/data/Config.kt 2>/dev/null | head -10 | head -c 500; echo Z_HEAD; timeout 12 head -22 $D/data/state/TermuxExporter.java | head -c 600; echo END",
+  "cmd": "echo SES_P31R1; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; timeout 14 find /data/data/com.termux/files/home/Sesame-AG/app/src/main -name 'Config.*' 2>/dev/null | head -5 | head -c 260; echo; timeout 12 grep -nE 'object Config|class Config|INSTANCE|getModelFieldsMap' $D/data/Config.java $D/data/Config.kt 2>/dev/null | head -10 | head -c 500; echo Z_HEAD; timeout 12 head -22 $D/data/state/TermuxExporter.java | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:16:11Z",
+  "request_id": "670351be-b7b7-49ce-a93e-45da89a5dad4"
+}
