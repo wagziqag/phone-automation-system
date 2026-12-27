@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:08:21Z",
+  "schema_version": "2",
+  "cmd_id": "9258c195a0ba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9258c195a0ba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V59D_BEGIN]\n[V59D_BEGIN]\n[V59D_JSON] {\"desk\": [200, \"<!doctype html><html lang=\\\"zh-CN\\\"><head><meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width,initial-scale=1\\\">\"], \"dev\": [200, \"{\\\"ok\\\":true,\\\"seq\\\":11,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798362490168}\"], \"dump\": [200, \"{\\\"ok\\\":false,\\\"err\\\":\\\"no_root\\\"}\"], \"face\": [200, \"ok state=idle text=\"], \"world_twice\": [200, 200], \"manifest\": {\"entry_count\": 14, \"schema_ver\": 1, \"note\": \"INDEX ONLY - no content copied out; originals untouched\"}, \"l2d_on\": \"0\", \"mqtt\": \"LISTEN\"}\n[V59D_END]\nEND\n[V59D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:08:13Z",
+    "elapsed_ms": 852,
+    "cmd_sha256": "9047a46cc3017ae5",
+    "cmd_len": 1417,
+    "cmd_head": "echo [V59D_BEGIN]; echo [V59D_BEGIN]; timeout 60 python3 -c "
+  }
+}
