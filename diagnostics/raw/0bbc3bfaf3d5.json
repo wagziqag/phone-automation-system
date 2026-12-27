@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:44:27Z",
+  "schema_version": "2",
+  "cmd_id": "0bbc3bfaf3d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0bbc3bfaf3d5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V57B_BEGIN]\n[V57B_BEGIN]\n[V57B_JSON] {\"tag\": \"AGENT_LINK_V57B\", \"old_rev\": 1798342968, \"old_objects\": 9, \"old_pairNote\": \"\\u6211\\u60f3\\u628a\\u300cboard\\u300d\\u5f04\\u8d77\\u6765\\uff0c\\u4f60\\u53bb\\u642c\\u6599 / \\u597d\\uff0c\\u6211\\u53bb\\u642c\\u300cboard\\u300d\\u7684\\u6599\\uff0c\\u4f60\\u5728\\u539f\\u4f4d\\u7b49\\u6211\", \"backup_len\": 1228, \"cur_rev_at_commit\": 1798342968, \"set_http\": [200, \"{\\\"ok\\\":true,\\\"len\\\":1131}\"], \"readback\": {\"rev\": 1798343053, \"objects\": 10, \"pairNote\": \"\\u6211\\u4eec\\u628a\\u4e66\\u67b6\\u642d\\u597d\\u4e86\\u3002 / \\u6599\\u5df2\\u642c\\u5230\\uff0c\\u4f60\\u5728\\u539f\\u4f4d\\u7b49\\u6211\", \"has_link\": true}, \"verdict\": \"applied_verified\", \"rollback_cmd\": \"GET /world?set=<urlencoded backup_json> (backup_len shown)\"}\n[V57B_END]\nEND\n[V57B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:44:13Z",
+    "elapsed_ms": 481,
+    "cmd_sha256": "1e7576a87f7d3fca",
+    "cmd_len": 2004,
+    "cmd_head": "echo [V57B_BEGIN]; echo [V57B_BEGIN]; timeout 60 python3 -c "
+  }
+}
