@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:34:39Z",
+  "schema_version": "2",
+  "cmd_id": "a83625f55f09",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a83625f55f09",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P21\nZ_CFGHEAD\n     */\n    public void setModelFieldsMap(Map<String, ModelFields> newModels) {\n        modelFieldsMap.clear();\n        Map<String, ModelConfig> modelConfigMap = ModelTask.getModelConfigMap();\n        // 如果传入的 newModels 为 null，初始化为空\n        if (newModels == null) {\n            newModels = new HashMap<>();\n        }\n        // 遍历所有模型配置，合并字段配置\n        for (ModelConfig modelConfig : modelConfigMap.values()) {\n            String modelCode = modelConfig.getCode();\n            ModelFields newModelFields = new ModelFields();\n            ModelFields configModelFields = modelConfig.getFields();\n            ModelFields modelFields = newModels.get(modelCode);\n            if (modelFields != null) {\n                // 如果已有模型字段，则按值覆盖配置\n                for (ModelField<?> configModelField : configModelFields.values()) {\n                    ModelField<?> modelField = modelFields.get(configModelField.getCode());\n                    try {\n                        if (modelField != null) {\n                            ObZ_POLLONCE\n40:        scheduler.scheduleWithFixedDelay(TermuxExporter::pollOnce, 5, POLL_MS, TimeUnit.MILLISECONDS);\n41-        ExploreLog.i(\"文件握手启动: poll=\" + POLL_MS + \"ms\");\n42-    }\n43-\n44-    /** force flush every N ticks: node status/seen changes never set dirty, so tree freezes */\n45-    private static final int FORCE_FLUSH_EVERY = 60;\n46-    private static long tick = 0L;\n47-\n48:    private static void pollOnce() {\n49-        try {\n50-            tick++;\n51-            if (tick % FORCE_FLUSH_EVERY == 0) {\n52-                ExploreRegistry.flushNow();\n53-            } else {\n54-                ExploreRegistry.flushIfDirty();\n55-            }\n56-        } catch (Throwable t) {\n57-            // escaping exception would permanently cancel the scheduled task\n58-            ExploreLog.e(\"periodic flush error\", t);\n59-        }\n60-        try {\n61-            File req = new File(ExploreConfig.REQUESTS_FILE);\n62-            if (!req.exists() || !req.isFile()) return;\n63-\n64-            String content = readFile(req);\n65-            // 先删请求文件，防止重复处理（原子性在此不做强保证，双写场景除外）\n66-            boolean deleted = req.delete();\n67-\n68-            JSONObject request;\n69-            try {\n70-                request = new JSONObject(content);\n71-            } catch (Exception e) {\n72-                ExploreLog.w(\"请求 JSON 解析失败: \" + e.getMessage());\n73-                return;\n74-            }\n75-\n76-            String action = request.optString(\"action\");\n77-            String rid = request.optString(\"id\");\n78-      Z_CFGKEYS\nT dict N 1\nK ['modelFieldsMap']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:34:31Z",
+    "elapsed_ms": 163,
+    "cmd_sha256": "000c5f6081acbb28",
+    "cmd_len": 587,
+    "cmd_head": "echo SES_P21; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
