@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:30:10Z",
+  "schema_version": "2",
+  "cmd_id": "842bf1070d14",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "842bf1070d14",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P18\nZ_LOADMAP\n84-                    resp.put(\"data\", readTreeJson());\n85-                    break;\n86-                case \"approve\": {\n87-                    String featureId = request.optString(\"featureId\");\n88:                    boolean applied = FeatureAdapter.apply(featureId, loadMapping());\n89-                    resp.put(\"ok\", applied);\n90-                    resp.put(\"applied\", applied);\n91-                    break;\n92-                }\n93-                case \"ping\":\n94-                    resp.put(\"ok\", true);\n95-                    resp.put(\"pong\", true);\n96-                    break;\n97-                case \"shizuku_status\": {\n98-                    JSONObject st = null;\n99-                    try {\n100-                        String raw = readFile(new File(ExploreConfig.STATE_DIR, \"shizuku_status.json\"));\n101-                        if (raw != null && raw.trim().length() > 0) st = new JSONObject(raw);\n102-                    } catch (Throwable ignored) {\n103-                    }\n104-                    resp.put(\"ok\", true);\n105-                    resp.put(\"ready\", st != null && st.optBoolean(\"ready\", false));\n106-                    resp.put(\"authorized\", st != null && st.optBoolean(\"authorized\", false));\n107-                    resp.put(\"ts\", st == null ? 0 : st.optLong(\"ts\", 0));\n108-                    break;\n109-                }\n110-                case \"state_dirs\":\n--\n247-        return readFile(new File(ExploreConfig.EXPLORE_TREE_FILE));\n248-    }\n249-\n250-    /*Z_SNAPSHOT\n16: *    restore() 一并恢复；restoreExtension(id) 支持单候选低分回滚。\n17: *  - 快照应由 AutoResearchManager.start() 时 capture() 生成并保持到 stopAndRestore()，\n18: *    不能停止时才 capture（那等于恢复当前状态，无回滚意义）。\n20:public class ConfigSnapshot {\n29:    public ConfigSnapshot(boolean exploreEnabled, boolean dexProbe,\n37:    /** 从当前 ExploreConfig 状态取快照（直接读 public 字段）。 */\n38:    public static ConfigSnapshot capture() {\n48:    public void recordExtension(String id, boolean before) {\n55:    public void restoreExtension(String id) {\n57:            ExploreConfig.putExtensionEnabled(id, extensionBefore.get(id));\n63:    public void restore() {\n70:                ExploreConfig.putExtensionEnabled(e.getKeZ_SENS\nSECTIONS ['AntForest', 'AntFarm', 'AntMember', 'AntOrchard', 'AntOcean', 'AntStall', 'AntSports', 'AncientTree', 'AntDodo', 'ConsumeGold', 'GreenFinance']\nFIELDS 111 SENS 0 EX [('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'expiredEnergy'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'collectEnergy'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'energyRain'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'collectWateringBubble'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'batchRobEnergy'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'balanceNetworkDelay'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'closeWhackMole'), ('AntForest', 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'collectProp')]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:30:06Z",
+    "elapsed_ms": 152,
+    "cmd_sha256": "839be6db934b9c49",
+    "cmd_len": 902,
+    "cmd_head": "echo SES_P18; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
