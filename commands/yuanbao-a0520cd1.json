@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P52; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 15 python3 /data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; timeout 10 curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -E \"RpcObserve. 挂载成功|ExploreConfig loaded|SOLOWRITER\" | tail -5' 2>&1 | head -c 420; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 250; echo Z_SCOPE; timeout 20 python3 -c 'import sqlite3,glob,os; f=max([x for x in glob.glob(\"'$B'/modules_config.db.after_solo_*\") if x[-1].isdigit()],key=os.path.getmtime); c=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True); print(\"S795\",list(c.execute(\"select * from scope where mid=795\")))' 2>&1 | head -c 260; echo END",
+  "cmd": "echo SES_P52; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 15 python3 /data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo Z_PING; timeout 10 curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo; echo Z_LOG; timeout 16 su -c 'logcat -d </dev/null | grep -E \"RpcObserve. 挂载成功|ExploreConfig loaded|SOLOWRITER\" | tail -5' 2>&1 | head -c 420; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 250; echo Z_SCOPE; timeout 20 python3 -c 'import sqlite3,glob,os; f=max([x for x in glob.glob(\"'$B'/modules_config.db.after_solo_*\") if x[-1].isdigit()],key=os.path.getmtime); c=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True); print(\"S795\",list(c.execute(\"select * from scope where mid=795\")))' 2>&1 | head -c 260; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:34:44Z",
+  "request_id": "a0520cd1-216e-4cb8-9194-63e9b557e073"
+}
