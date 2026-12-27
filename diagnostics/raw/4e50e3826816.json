@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:53:42Z",
+  "schema_version": "2",
+  "cmd_id": "4e50e3826816",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4e50e3826816",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P59A_BEGIN\n[MI9]\nTS 08:53:31Z\nPORTS \nP 18901 0\nP 18914 0\nP 18915 0\nP 18918 0\nP 1883 0\nP 18919 0\nP 18200 111\nCFG {\"mode\": \"edge\", \"max\": 6, \"sid\": 10, \"threads\": 4}\nTTS 11910 VOICE 1 ALT 1 SID 15 PIPER 2 CACHE 2\nWG 5733 oldmode 1 set 1\nSNAP 984\nMISS [('pet_loop.py', -1), ('governor.py', -1), ('pet_evolution.jsonl', -1), ('evo.json', -1), ('world_content.json', -1), ('present.py', -1), ('learning_governor.py', -1)]\nLXCONF ['CONFIG_MANIFEST.json', 'SCENE_ROUTE.json', 'tts_cfg.json.bak_UNIFY_20261226_123635', 'worldgen.py.bak_ROUTE_20261226_135529']\nPOOL 12804754\nK world_content 0\nK game_spec 0\nK room_spec 0\nK slots 0\nK haru/scene 1\nK haru/device 0\nK haru/present 0\nK bubble 8\nK mute 6\nK act_track 0\nMOSQ []\nEND_MI\n[LX04]\nLXTS 08:53:32Z\nE /health 200 {\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.cap\nE /dev 200 {\"ok\":true,\"seq\":2,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798361609008}\nE /world 200 {\"rev\": 1798359989, \"PAIR_WORLD\": 1, \"scene\": \"home\", \"chars\": [{\"id\": \"haru\", \"\nE /face 200 ok state=idle text=\nE /ear 200 {\"rms\":0,\"ts\":0,\"age\":1798361613064}\nE /dump 200 {\"ok\":false,\"err\":\"no_root\"}\nE /params 200 {\"ok\":true,\"file\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/capsu\nP 18911 0\nP 18912 0\nP 18916 111\nP 18917 0\nP 18999 111\nP 18990 0\nP 19050 111\nFILES [('desktop_v3.html', 11514), ('world_view.html', 4149), ('haru.html', 8335), ('haru_core.js', 43316), ('res/avatar.html', 125638), ('res/parse_intent.js', 8727), ('res/world_core.js', 3904), ('avatar.json', 225), ('l2d.on', 1), ('world.json', 495)]\nDESK 11514 H 1 drawWorld 4 mode 15 bubble 11 poll 3 cmd 7\nAVATAR 125638 L2D_LAYER 2 PIXI 16 drawAvatar 4 avatar2 0 #000 2\nHARU 51651 drawAvatar 5 LXVoice 0 AUTO_MUTE 0 mouth 51 scale 17\nWORLDCORE 3904 _commit 3 propose 1 ops 6\nCONF ['CONFIG_MANIFEST.json', 'SCENE_ROUTE.json', 'avatar.html.bak_B1_20261226_123632', 'avatar.json.bak_B1_20261226_123632', 'desktop_v3.html.bak_B1_20261226_123632', 'desktop_v3.html.bak_ROUTE_20261226_140511', 'desktop_v3.html.bak_WORLD2_20261226_144559', 'desktop_v3.html.bak_WORLD_20261226_142746', 'haru.html.bak_B1_20261226_123632', 'haru_core.js.bak_B1_20261226_123632', 'l2d.on.bak_B1B_20261226_130253', 'l2d.on.bak_B1_20261226_123632', 'lx_recover.sh.bak_B1B_20261226_130253', 'lxwatch2.py.bak_B1B_20261226_130253', 'parse_intent.js.bak_ROUTE_20261226_135309', 'world.json.bak_ROUTE_20261226_135528', 'www_parse_intent.js.bak_ROUTE_20261226_135309']\nBAKS 0 ROUTE 2399\nFLAGS 3254 l2don 0\nDK game 0\nDK build 0\nDK slots 0\nDK mute 0\nDK bubble 11\nDK scene_route 0\nHB [('/sdcard/Android/data/com.lx04.capsule/files/hb.json', -1), ('/sdcard/LX04/hb.json', -1), ('/sdcard/Android/data/com.lx04.capsule/files/conf/hb.json', -1)]\nPY 260\nEND_LX\n[END]\nYB_P59A_END\nYB_P59A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:53:34Z",
+    "elapsed_ms": 3757,
+    "cmd_sha256": "81173be0189c9a2d",
+    "cmd_len": 8245,
+    "cmd_head": "echo YB_P59A_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
