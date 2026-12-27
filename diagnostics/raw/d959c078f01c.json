@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:35:19Z",
+  "schema_version": "2",
+  "cmd_id": "d959c078f01c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d959c078f01c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P52\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798367712, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798361061\"}}\nZ_LOG\npZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2220 d_iter 386\naccepted 0 nonzero_gain 0 seen_delta 779\nlastVerdict inconclusive ev_last inconclusive\nDOD_END\nZ_SCOPE\nS795 [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'com.eg.android.AlipayGphone', 999), (795, 'fansirsqi.xposed.sesame', 0)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:35:14Z",
+    "elapsed_ms": 3704,
+    "cmd_sha256": "5bfc944378c5534a",
+    "cmd_len": 803,
+    "cmd_head": "echo SES_P52; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
