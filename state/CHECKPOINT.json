@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261227_210x_v60",
-  "updated_at": "2026-12-27 21:0x CST (v60 LAN realtime + WebRTC boundary fold)",
+  "checkpoint_id": "ckpt_20261227_220x_v61",
+  "updated_at": "2026-12-27 22:0x CST (v61 minigame encoding fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST, then S0 three blockers (worldgen default-write+300s survival+readback / 18999 root / front-screen eye-green). HIGHEST YIELD NEXT = E3 pre-synth cache (nightly 16k mono wav for high-freq + long lines, zero new port) then P1 AudioTrack prewarm (capsule APK change, human review), then S2 explicit playback mute gate + S1 /dev kind=vad envelope, then S4 streaming ASR (18914 do_GET-only change needs nod), then E4 clause concurrency / W6 raw PCM MUTEX different batches, then O5 writer lease + catcher-target priority queue (this round 3 no-receipt probes are exactly this). W1/W2 WebRTC NEVER enter the list. Refresh api.openai.com/UDP/18919-timing pending with NEW marks, NO replay. Read state/CONFIG_INDEX.json sections 8/9/10/11/12/13/14 before ANY config work. Zero new ports, no model/resident/framework/online-weight change. Sole P0: shout->speak->understood and replied.",
+    "next_action": "COORDINATE concurrent writers FIRST, then S0 three blockers (worldgen default-write+300s survival+readback has value / 18999 root / front-screen eye-green). HIGHEST YIELD still E3 pre-synth cache (v60). FOR MINIGAMES: (1) refresh P61A pending with NEW marks, (2) run game_spec through gate sha256+size_gate+schema_ver+L4 review, (3) publish to world_content.json 2nd data face (NOT world.json until X21 fixed), (4) inject inline ES5 engine into desktop_v3.html via patch_poll.py with backup+rollback, (5) user eye/ear green + /dev kind=game|build|takeover observation, (6) then MV12 AVATAR_REGISTRY / MV19 ACTION_TRACK / MV26-27 build animation / MV30-33 game_lease. Read state/CONFIG_INDEX.json sections 8/9/10/11/12/13/14/15 before ANY config work. One variable per batch, mutex flagged, zero new ports, no replay, no new framework/runtime/model/resident. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -190,7 +190,8 @@
     "v58_pending": "front-screen eye-green now feasible; world.json mode absent; 18999 root; V2-V4 readback; 18919 usage; hb path",
     "v59_stamped": "18919 real Piper (cache397/sr16000); 18915 cfg edge/max6/sid10; world.json PAIR_WORLD:1 home haru+doll intent lamp, objects floor/shelf/lamp by haru/doll gen0; worldgen 5733B; SNAP 984; avatar.json haru_greeter_t03 + world_home.png; l2d.on=0; /dev seq 2->9 cam motion; /dump no_root; 18916/18999/19050/18200=111",
     "v59_pending": "CapsuleView flags / overlay gate cfg_hash; /dump no_root permission; 18919 owner+guard; sid<->zf_ mapping; hb.json path; V2-V4 readback; front-screen eye-green; world.json tail fields; 18999 root",
-    "v60_pending": "api.openai.com reachability / UDP face / 18919 generation timing / P60A e2e /play timing / 18999 root / worldgen default-write survival / front-screen eye-green; refresh with NEW marks"
+    "v60_pending": "api.openai.com reachability / UDP face / 18919 generation timing / P60A e2e /play timing / 18999 root / worldgen default-write survival / front-screen eye-green; refresh with NEW marks",
+    "v61_pending": "WebView versionName / desktop_v3.html game field / world.json game|slots / conf/*game* / worldgen default-write survival / 18999 root / front-screen eye-green; refresh with NEW marks"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -525,10 +526,19 @@
     "lan_realtime_v60": "WebRTC transport REJECTED (UDP one-way ICMP / 5353 / api.openai.com off whitelist / paid Key / sensitive 503 / Chrome61); ONLY event-signaling semantics borrowable, mostly already equivalent; 30 items W/S/E/P/O design_only",
     "mi9synth_lx04play_v60": "CURRENT OPTIMAL: 6070ms e2e segment <500ms ~8%, engine 90.5%; transport ceiling ~400ms net negative; E3 pre-synth cache >> E4 > P1 > S4 > W6 > W5",
     "openai_live_esp32_v60": "non-official experimental SDK; Live API != Realtime API; ears/mouth+cloud brain isomorphism to LX04/MI9; borrow six semantics; reject WebRTC stack / camera / head-turn / paid API",
-    "channel_v60": "3 NEW-mark read-only probes run-success NO marked receipts (catcher-target blind spot); latest=concurrent timeout; one 401 jitter TOKENCHK=200; marked 已执行/输出待核 NO replay NO invented numbers"
+    "channel_v60": "3 NEW-mark read-only probes run-success NO marked receipts (catcher-target blind spot); latest=concurrent timeout; one 401 jitter TOKENCHK=200; marked 已执行/输出待核 NO replay NO invented numbers",
+    "minigame_v61": "Flash runtime ABSENT (NPAPI never on Android WebView / PPAPI EOL / AIR discontinued / Ruffle needs WASM); borrow SWF DATA semantics only; WINNER C5 game_spec JSON + C1 ES5 Canvas2D micro-engine (+C4 atlas +C2 UI +C12 events +C13 timeline); C6/C7/C8/C9/C10 rejected",
+    "ai_pipeline_v61": "18901 pinned prompt -> game_spec -> gate sha/size_gate/schema_ver/L4 -> world_content.json or /world?set= -> poll(4000ms) -> inline ES5 engine -> /dev kind=game|build|takeover + MQTT 1883 -> offline counterfactual -> world.db delta",
+    "artifacts_v61": [
+      "haru_minigame_demo.html",
+      "haru_game_spec_v1.json",
+      "v61_Chrome61小游戏编码穷举.md",
+      "state/CONFIG_INDEX.json section_15"
+    ],
+    "guard_v61": "AI made 2 LOCAL files + 1 NEW-mark read-only probe (NO marked receipt) + paper + REPO SYNC; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO replay; zero new port; URLs NOT fetched"
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 62,
+  "ledger_offset": 63,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -590,6 +600,7 @@
     "v57": "pure paper reconciliation + ledger; no device verification claimed; share body via user_doc, link NOT fetched",
     "v58": "receipts/5a5714bfad12 ok exit=0 single merged read-only probe; no device write claimed; X1-X32 design_only",
     "v59": "receipts/4e50e3826816 + 0182c92f267e both ok exit=0 single-purpose read-only; P59A truncated at 4000 chars, P59B covered core; no device write claimed",
-    "v60": "3 probes sent NO marked receipts => 已执行/输出待核; quantitative answer built ONLY on prior stamped receipts (P40D/v42/v46/v49/v59); no device verification claimed"
+    "v60": "3 probes sent NO marked receipts => 已执行/输出待核; quantitative answer built ONLY on prior stamped receipts (P40D/v42/v46/v49/v59); no device verification claimed",
+    "v61": "node --check OK + json.load OK + banned-token scan clean locally; P61A run-success NO marked receipt => 已执行/输出待核; no device verification claimed"
   }
 }
