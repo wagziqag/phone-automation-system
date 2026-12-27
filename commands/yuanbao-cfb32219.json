@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P14; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_FA; timeout 16 grep -rlni 'feature_adapter\\|FeatureAdapter\\|特征翻牌' $D --include=*.java --include=*.kt 2>/dev/null | head -12 | head -c 600; echo Z_FALLBACK; timeout 12 sed -n '161,235p' $D/extension/ExtensionModule.java | head -c 2600; echo Z_APPLYPREF; timeout 14 grep -nA22 'applyPref' $D/data/state/ExploreConfig.java | head -30 | head -c 1200; echo END",
+  "cmd": "echo SES_P14; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_FA; timeout 16 grep -rlni 'feature_adapter\\|FeatureAdapter\\|特征翻牌' $D --include=*.java --include=*.kt 2>/dev/null | head -12 | head -c 600; echo Z_FALLBACK; timeout 12 sed -n '161,235p' $D/extension/ExtensionModule.java | head -c 2600; echo Z_APPLYPREF; timeout 14 grep -nA22 'applyPref' $D/data/state/ExploreConfig.java | head -30 | head -c 1200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:25:34Z",
+  "request_id": "cfb32219-81da-4206-bcc9-e7d17272a1ff"
+}
