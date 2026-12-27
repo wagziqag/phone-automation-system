@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:03:35Z",
+  "schema_version": "2",
+  "cmd_id": "bc9bad10924c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bc9bad10924c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P32\nPUT_OK\n==== USER 0\nLOGFILES 75\nHITS {'queryPointCert': 2163, 'receivePointByUser': 2132, 'batchReceivePointBall': 2136, 'signInCoinTask': 80, 'queryMemberSigninCalendar': 2163, 'claimAll': 41, 'RpcPointClaim': 108, '离线状态': 2283, '拦截请求': 2283}\nCLAIM_LOGS [('evolve_watchdog.log', 13966660, 5008049), ('fam_seed_miss.log', 36502761, 1053), ('capture-2026-12-25.0.log', 2265176, 180979), ('capture-2026-12-26.0.log', 101739, 96979), ('error-2026-12-25.0.log', 863254, 201789), ('error-2026-12-26.0.log', 1366463, 115239), ('record-2026-12-25.0.log', 616705, 201800), ('record-2026-12-26.0.log', 1019229, 113730)]\n  cooldown_state.json 2 90060\n  cooldown_events.log 7568 93732\n  rpc_health.json 969 150\n==== USER 999\nLOGFILES 35\nHITS {'queryPointCert': 11, 'signInCoinTask': 7, 'queryMemberSigninCalendar': 7, 'claimAll': 1, '离线状态': 487, '拦截请求': 487}\nCLAIM_LOGS [('capture-2026-12-25.0.log', 7342359, 200508), ('capture-2026-12-25.1.log', 3319508, 185371), ('record-2026-12-25.0.log', 578793, 183626), ('capture.log', 117035, 93589)]\n  cooldown_state.json MISSING \n  cooldown_events.log MISSING \n  rpc_health.json MISSING \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:03:28Z",
+    "elapsed_ms": 16980,
+    "cmd_sha256": "41895ca36897f861",
+    "cmd_len": 1260,
+    "cmd_head": "echo SES_P32; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
