@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:06:12Z",
+  "schema_version": "2",
+  "cmd_id": "54af233a8ceb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "54af233a8ceb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V59B_BEGIN]\n[V59B_BEGIN]\n[V59B_JSON] {\"world_bytes\": 858, \"world\": {\"keys\": [\"PAIR_WORLD\", \"chars\", \"evo\", \"gen\", \"greet\", \"note\", \"objects\", \"rev\", \"scene\", \"sceneBias\"], \"rev\": 1798362250, \"PAIR_WORLD\": 1, \"scene\": \"home\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.78, \"zoom\": 1.0, \"mood\": 0.8, \"intent\": \"\\u6211\\u60f3\\u628a\\u300crug\\u300d\\u5f04\\u8d77\\u6765\\uff0c\\u4f60\\u53bb\\u642c\\u6599\"}, {\"id\": \"doll\", \"name\": \"Koharu\", \"x\": 0.12, \"zoom\": 0.82, \"mood\": 0.72, \"intent\": \"\\u597d\\uff0c\\u6211\\u53bb\\u642c\\u300crug\\u300d\\u7684\\u6599\\uff0c\\u4f60\\u5728\\u539f\\u4f4d\\u7b49\\u6211\"}], \"objects\": [{\"id\": \"o0\", \"kind\": \"floor\", \"by\": \"haru\", \"gen\": null, \"x\": 0.12}, {\"id\": \"o1\", \"kind\": \"shelf\", \"by\": \"doll\", \"gen\": null, \"x\": 0.28}, {\"id\": \"o2\", \"kind\": \"lamp\", \"by\": \"haru\", \"gen\": 0, \"x\": 0.32}, {\"id\": \"o3\", \"kind\": \"board\", \"by\": \"doll\", \"gen\": 2704, \"x\": 0.41}, {\"id\": \"o4\", \"kind\": \"rug\", \"by\": \"haru\", \"gen\": 2704, \"x\": 0.5}], \"pairNote\": \"\", \"gen\": 2704, \"games\": null, \"scene_route\": null}, \"mi9_worldgen.py\": 5733, \"mi9_pairstep.py\": 3965, \"mi9_ttsd_kokoro.py\": 11910, \"mi9_ttsd_piper.py\": 6026, \"mi9_99-tts.sh\": 1487, \"mi9_tts_cfg.json\": 51, \"mi9_bubfeed.py\": 3871, \"mi9_present.py\": \"MISS\", \"mi9_SCENE_ROUTE.json\": \"MISS\", \"mi9_world.db\": 315392, \"mi9_state.json\": 6299, \"mi9_pair_view_patch.json\": 1531, \"mi9_CONFIG_MANIFEST.json\": 2093, \"snap\": 987}\n[V59B_END]\nEND\n[V59B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:06:04Z",
+    "elapsed_ms": 316,
+    "cmd_sha256": "db251773b85aa322",
+    "cmd_len": 1872,
+    "cmd_head": "echo [V59B_BEGIN]; echo [V59B_BEGIN]; timeout 60 python3 -c "
+  }
+}
