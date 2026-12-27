@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P39; stat -c '%y' /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 30; echo Z; curl -s -m 3 http://127.0.0.1:9527/api/ping | head -c 150; echo Z2; grep -c flattenMapping /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo END",
+  "cmd": "echo SES_P39; stat -c '%y' /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 30; echo Z; curl -s -m 3 http://127.0.0.1:9527/api/ping | head -c 150; echo Z2; grep -c flattenMapping /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 45,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:44:17Z",
+  "request_id": "d3bb0d8b-0a25-4043-afe0-9521e7ae9cdc"
+}
