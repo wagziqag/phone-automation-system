@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P23R1; echo Z_REQ; timeout 10 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/requests.json | head -c 200; echo; echo Z_FIELDS; timeout 15 python3 -c 'import json; m=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\"))[\"modelFieldsMap\"]; print(\"N\",{k:len(v) for k,v in m.items()}); print(\"AntFarm\",list(m.get(\"AntFarm\",{}).keys())[:26])' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_P23R1; echo Z_REQ; timeout 10 cat /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/requests.json | head -c 200; echo; echo Z_FIELDS; timeout 15 python3 -c 'import json; m=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\"))[\"modelFieldsMap\"]; print(\"N\",{k:len(v) for k,v in m.items()}); print(\"AntFarm\",list(m.get(\"AntFarm\",{}).keys())[:26])' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:40:20Z",
+  "request_id": "c875c2c5-0ecd-4cda-88e0-9b981b7fa0e1"
+}
