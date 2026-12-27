@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P49; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java; timeout 12 sed -n '294,320p' $F | head -c 1100; echo Z_HEAD; timeout 10 grep -n 'SOLOWRITER-GATE' $F | head -5 | head -c 200; echo END",
+  "cmd": "echo SES_P49; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java; timeout 12 sed -n '294,320p' $F | head -c 1100; echo Z_HEAD; timeout 10 grep -n 'SOLOWRITER-GATE' $F | head -5 | head -c 200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:28:39Z",
+  "request_id": "3144c35c-f663-48e7-b7e2-e12c506b13da"
+}
