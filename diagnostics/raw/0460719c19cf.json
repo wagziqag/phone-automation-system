@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:15:23Z",
+  "schema_version": "2",
+  "cmd_id": "0460719c19cf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0460719c19cf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P37\nPUT_OK\nWROTE single_writer_policy.json 1426\nWROTE single_writer_options.md 1627\nWROTE single_writer_dry.sh 860\nWROTE single_writer_verify.sh 576\nVERDICT_OK 3929\nSKILL_OK 12134\nFINAL 2212 0 deferred 10246\nZ_DRY\nSW_DRY_BEGIN\nCUR_WRITER 10246 ITER 2212 ACC 0\nPOLICY_MODE dry\nWRITE_POINTS 5 PRIMARY_UID 10246 READONLY_UID 99910246\nDRY_ONLY_PASS_CONFIRM\nSW_DRY_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:15:20Z",
+    "elapsed_ms": 307,
+    "cmd_sha256": "5a927dd6973fe0b2",
+    "cmd_len": 6492,
+    "cmd_head": "echo SES_P37; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
