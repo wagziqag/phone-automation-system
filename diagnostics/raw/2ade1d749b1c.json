@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:31:03Z",
+  "schema_version": "2",
+  "cmd_id": "2ade1d749b1c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2ade1d749b1c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V56B_BEGIN]\n[V56B_BEGIN]\n[V56B_JSON] {\"world_bytes\": 1228, \"world_sha12\": \"cc203ff12738\", \"world\": {\"rev\": 1798342067, \"PAIR_WORLD\": 1, \"scene\": \"home\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.78, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.8, \"intent\": \"\\u6211\\u60f3\\u628a\\u300cboard\\u300d\\u5f04\\u8d77\\u6765\\uff0c\\u4f60\\u53bb\\u642c\\u6599\"}, {\"id\": \"doll\", \"name\": \"Koharu\", \"x\": 0.12, \"y\": 1.0, \"zoom\": 0.82, \"mood\": 0.72, \"intent\": \"\\u597d\\uff0c\\u6211\\u53bb\\u642c\\u300cboard\\u300d\\u7684\\u6599\\uff0c\\u4f60\\u5728\\u539f\\u4f4d\\u7b49\\u6211\"}], \"objects\": [{\"id\": \"o0\", \"kind\": \"floor\", \"x\": 0.12, \"y\": 0.92, \"by\": \"haru\"}, {\"id\": \"o1\", \"kind\": \"shelf\", \"x\": 0.28, \"y\": 0.92, \"by\": \"doll\"}, {\"id\": \"o2\", \"kind\": \"lamp\", \"x\": 0.32, \"y\": 0.92, \"by\": \"haru\", \"gen\": 2704}, {\"id\": \"o3\", \"kind\": \"board\", \"x\": 0.41, \"y\": 0.92, \"by\": \"doll\", \"gen\": 2704}, {\"id\": \"o4\", \"kind\": \"rug\", \"x\": 0.5, \"y\": 0.92, \"by\": \"haru\", \"gen\": 2704}, {\"id\": \"o5\", \"kind\": \"rug\", \"x\": 0.59, \"y\": 0.92, \"by\": \"doll\", \"gen\": 2704}, {\"id\": \"o6\", \"kind\": \"floor\", \"x\": 0.68, \"y\": 0.92, \"by\": \"haru\", \"gen\": 2704}, {\"id\": \"o7\", \"kind\": \"shelf\", \"x\": 0.77, \"y\": 0.92, \"by\": \"doll\", \"gen\": 2704}, {\"id\": \"o8\", \"kind\": \"lamp\", \"x\": 0.78, \"y\": 0.92, \"by\": \"haru\", \"gen\": 2704}], \"gen\": 2704, \"note\": \"\\u5348 \\u63a2\\u7d22 n=923\", \"sceneBias\": {\"room\": -0.06}, \"greet\": \"\", \"evo\": {\"gen\": 2704, \"hist\": [\"GEN2701 eat+\", \"GEN2702 room+\", \"GEN2703 want+\", \"GEN2704 want+\"]}, \"pairNote\": \"\\u6211\\u60f3\\u628a\\u300cboard\\u300d\\u5f04\\u8d77\\u6765\\uff0c\\u4f60\\u53bb\\u642c\\u6599 / \\u597d\\uff0c\\u6211\\u53bb\\u642c\\u300cboard\\u300d\\u7684\\u6599\\uff0c\\u4f60\\u5728\\u539f\\u4f4d\\u7b49\\u6211\"}, \"desk_local_bytes\": 32, \"desk_kw\": {\"world.json?t=\": 0, \"setInterval\": 0, \"sceneBias\": 0, \"tint(\": 0, \"lastGreet\": 0, \"window.bubble\": 0, \"gen\": 0, \"greet\": 0, \"pointer-events:none\": 0}, \"lines\": [], \"dev\": \"/system/bin/sh: curl: not found\\n\"}\n[V56B_END]\nEND\n[V56B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:30:56Z",
+    "elapsed_ms": 723,
+    "cmd_sha256": "7029a264510306ba",
+    "cmd_len": 1208,
+    "cmd_head": "echo [V56B_BEGIN]; echo [V56B_BEGIN]; timeout 60 python3 -c "
+  }
+}
