@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:21:38Z",
+  "schema_version": "2",
+  "cmd_id": "8ba062177f71",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8ba062177f71",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V62B2_BEGIN]\n[V62B_BEGIN]\n[V62B_JSON] {\"eps\": {\"18915\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18918\": [200, \"ok\"], \"18919\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 446}\"], \"19050\": [200, \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 27, \\\"hits\\\": 0, \\\"last_rms\\\": 5259.1, \\\"vad_rms\\\": 600}\"], \"18901\": [200, \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_class\\\": \\\"trusted\\\",\"]}, \"snap\": 1002, \"hits\": {\"GAIT_CYCLE\": [], \"limb_phases\": [], \"face_lock\": [], \"DIALOG_TURN\": [], \"BUILD_PROPOSAL\": [], \"sync_score\": [], \"AV_SYNC\": [], \"AVATAR_REGISTRY\": [], \"ACTION_TRACK\": [], \"dialog_mute\": [], \"game_spec\": [\".yb59a_mi.py\"], \"preference\": [\".yb58a_mi.py\"]}, \"scanned\": 1210, \"tts_cfg.json\": \"{\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\", \"99-tts.sh\": \"#!/system/bin/sh\\n# 99-tts.sh \\u2014 MI9 TTS \\u5b88\\u62a4\\uff1a18919 Piper \\u4e3b\\u8def + 18915 \\u7edf\\u4e00\\u5165\\u53e3\\uff1b18918 VITS \\u4ec5\\u5728\\u975e piper \\u6a21\\u5f0f\\u515c\\u5e95\\nexport PREFIX=/data/data/com.termu\"}\n[V62B_END]\nEND\n[V62B2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:21:34Z",
+    "elapsed_ms": 909,
+    "cmd_sha256": "c4a16fdd0ffed9a9",
+    "cmd_len": 1410,
+    "cmd_head": "echo [V62B2_BEGIN]; echo [V62B_BEGIN]; timeout 60 python3 -c"
+  }
+}
