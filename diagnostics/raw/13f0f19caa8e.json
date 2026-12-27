@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:31:31Z",
+  "schema_version": "2",
+  "cmd_id": "13f0f19caa8e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "13f0f19caa8e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P19\nZ_LM\n251:    private static JSONObject loadMapping() {\n252-        try {\n253-            Context ctx = fansirsqi.xposed.sesame.hook.ApplicationHook.getContext();\n254-            if (ctx == null) return null;\n255-            java.io.InputStream is = ctx.getAssets().open(\"explore/feature_mapping.json\");\n256-            java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();\n257-            byte[] buf = new byte[4096];\n258-            int n;\n259-            while ((n = is.read(buf)) != -1) {\n260-                bos.write(buf, 0, n);\n261-            }\n262-            is.close();\n263-            return new JSONObject(bos.toString(\"UTF-8\"));\n264-        } catch (Throwable t) {\n265-            ExploreLog.e(\"读取 feature_mapping.json 失败\", t);\n266-            return null;\n267-        }\n268-    }\n269-\n270-    /** 停止握手轮询（别名，供 ExtensionModule 调用） */\n271-    public static synchronized void shutdown() {\nZ_MAPKEYS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:84:            modelFieldsMap.put(modelCode, newModelFields);\nZ_MF\nZ_SENSE\nKW ['pay', 'transfer', 'sms', 'token', 'password', 'bank', 'withdraw', 'refund', 'wallet', 'balance']\nSF ['expiredEnergy', 'receiveCoinAsset', 'donateCharityCoin', 'coinExchangeDoubleCard']\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:31:27Z",
+    "elapsed_ms": 274,
+    "cmd_sha256": "ba7bb296729d6c3f",
+    "cmd_len": 992,
+    "cmd_head": "echo SES_P19; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
