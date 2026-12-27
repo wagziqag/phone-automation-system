@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:50:31Z",
+  "schema_version": "2",
+  "cmd_id": "24b80aa9a822",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "24b80aa9a822",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P27\nZ_TICK\n3\n\nCANARY_FORCE_BEGIN\nFORCE 3 0\nCANARY_FORCE_END\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798343423, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}Z_LOG\n12-27 11:50:15.409 15857 15857 I Explore : [ExtensionModule] ExploreConfig loaded, enabled=true\n12-27 11:50:15.421 15857 15857 I Explore : [RpcObserve] 挂载成功: fansirsqi.xposed.sesame.hook.rpc.bridge.NewRpcBridge\n12-27 11:50:15.421 15857 15857 I Explore : [RpcObserve] 挂载成功: fansirsqi.xposed.sesame.hook.rpc.bridge.OldRpcBridge\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:50:26Z",
+    "elapsed_ms": 34709,
+    "cmd_sha256": "272ece2ab6aca9f5",
+    "cmd_len": 764,
+    "cmd_head": "echo SES_P27; D=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
