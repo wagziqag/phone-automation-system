@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:58:02Z",
+  "schema_version": "2",
+  "cmd_id": "99ef0658049c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "99ef0658049c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P29\nZ_DIRS\nUSER 0\nu0_a246 everybody 4096 Sep 6 21:08 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone\nu0_a246 everybody 319488 Dec 27 16:57 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config\nu0_a246 everybody 499712 Dec 27 16:57 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\nu0_a246 everybody 4096 Aug 9 2021 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config\n\nUSER 999\nu999_a246 99909997 4096 Jun 12 2026 /storage/emulated/999/Android/media/com.eg.android.AlipayGphone\nu999_a246 99909997 4096 Oct 14 11:16 /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\nu999_a246 99909997 4096 Oct 15 2025 /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame/config\n\nZ_FILES\nUSER 0\n  research_state.json 1288 21 ago_s\n  exploration_tree.json 136617 6 ago_s\n  canary_schedule.json 4229 2780 ago_s\n  auto_research_evidence.jsonl 59908 43 ago_s\n  feature_mapping.json 55134 6557088 ago_s\n  extensions.json 2167 171 ago_s\n  config_v2.json 14829 17119549 ago_s\n  extensions_config.json 3027 17119420 ago_s\n  feature_field_alignment.json MISSING\n  feature_field_alignment.json 7011 18605 ago_s\nUSER 999\n  research_state.json MISSING\n  exploration_tree.json MISSING\n  canary_schedule.json MISSING\n  auto_research_evidence.jsonl MISSING\n  feature_mapping.json MISSING\n  extensions.json MISSING\n  config_v2.json 15023 37832871 ago_s\n  extensions_config.json 28 37832858 ago_s\n  feature_field_alignment.json MISSING\n  feature_field_alignment.json MISSING\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:57:54Z",
+    "elapsed_ms": 477,
+    "cmd_sha256": "0c591583bfb2c79d",
+    "cmd_len": 1202,
+    "cmd_head": "echo SES_P29; echo Z_DIRS; for U in 0 999; do echo \"USER $U\""
+  }
+}
