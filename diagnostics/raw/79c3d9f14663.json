@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:46:55Z",
+  "schema_version": "2",
+  "cmd_id": "79c3d9f14663",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "79c3d9f14663",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P40\nZ_BUILD\n> Task :app:checkDebugDuplicateClasses UP-TO-DATE\n> Task :app:mergeLibDexDebug UP-TO-DATE\n> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE\n> Task :app:mergeExtDexDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\n> Task :app:compileDebugKotlin\nZ_SRC\n1\nZ_DEX\nSHAPE2 0 FLAT 1 MFS 1\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\nWarning: Activity not started, its current t\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798361211, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}END\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:46:51Z",
+    "elapsed_ms": 14205,
+    "cmd_sha256": "29c0d7862be241e5",
+    "cmd_len": 940,
+    "cmd_head": "echo SES_P40; D=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
