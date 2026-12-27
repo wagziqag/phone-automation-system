@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P48; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 12 grep -nE 'error:|\\.java:[0-9]+' $B/soloB_build.log | head -18 | head -c 1400; echo Z_CTX; timeout 12 grep -nA3 -B1 'error:' $B/soloB_build.log | head -60 | head -c 1600; echo END",
+  "cmd": "echo SES_P48; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 12 grep -nE 'error:|\\.java:[0-9]+' $B/soloB_build.log | head -18 | head -c 1400; echo Z_CTX; timeout 12 grep -nA3 -B1 'error:' $B/soloB_build.log | head -60 | head -c 1600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:27:52Z",
+  "request_id": "a9df4311-9f95-45b3-80b2-a466f0352119"
+}
