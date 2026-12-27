@@ -535,5 +535,45 @@
       ".208 = GOOOUU-Car three U; .132 = ESP32-S3-CAM"
     ],
     "honest": "2 NEW-mark READ-ONLY probes + pure paper exhaust + REPO SYNC ONLY; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO voice, NO replay; A unavailable gitee 403 -> channel_fallback B; P59A truncated at 4000 chars (HB/PY pending), P59B covered core; share bodies via user_doc, URLs NOT fetched; MV1-MV36 & AVATAR_REGISTRY/ACTION_TRACK/game_lease all [设计态]; two tokens plaintext"
+  },
+  "section_14_webrtc_reference_v60": {
+    "name": "WEBRTC_LOW_LATENCY_REFERENCE_RECONCILIATION",
+    "state": "design_only / paper reconciliation + ledger; 2 NEW-mark READ-ONLY probes SENT but NO receipt landed (catcher-target blind spot), output pending",
+    "verdict": "Of 'WebRTC low-latency conversation', ONLY the REAL-TIME EVENT SEMANTICS are referenceable; the WebRTC protocol stack is NOT. Most counterintuitive: the advertised 'ESP32 as ears/mouth, AI brain in cloud' topology ALREADY RUNS in this domain (v4/v56) and is better: LX04 frontend + LAN-internal MI9 brain, no per-minute fee, no external cloud, creds never leave the domain.",
+    "source_downgrade": {
+      "official": "v44 stamped -> 'self-declared unofficial experimental SDK'; OpenAI open-source / official demo / tens-of-Yuan board / per-minute billing all [他源·资讯未复核], no web verification this round",
+      "LiveAPI": "v44: Live API != Realtime API (signaling/event contract differs) => SDK event names MUST NOT be copied verbatim into this domain's contract",
+      "domain_counterparts": "camera -> eyeself.py (only looks at own screen) + .132 ESP32-S3-CAM; robot turn -> .208 GOOOUU-Car THREE U + MQTT 1883; ears/mouth -> LX04 seg_*.pcm / 18911 /play / 18912 sayd; brain -> 18901 gateway"
+    },
+    "hard_limit_stamped": {
+      "v49_network": "MI9->LX04 ICMP 2/2 recv 0% loss; LX04->MI9 100% loss; TCP bidirectional OK; 5353 both 111, no mdnsd/dnsmasq/avahi => TCP-only firewall, direction-specific, UDP/multicast/mDNS discovery NOT viable",
+      "webrtc_media": "UDP DTLS-SRTP + ICE/STUN has no landing point; v4 meta-rule 'no new framework' + v56-v59 redlines",
+      "whitelist": "MI9 only api.github.com; api.openai.com/v1/live/sessions NOT in Tier0-3/fallback_config; creds/match-codes/LAN IP -> trusted only, all-down 503 (v6 s6 / v44)",
+      "conclusion": "importing WebRTC stack = new framework + paid external cloud + credential egress + redline violation, benefit ceiling ~0"
+    },
+    "latency_accounting": {
+      "v49_6s": "ONNX 5500-5750ms 90.5% / ffmpeg 54-82ms 1.5% / TCP handshake 0.4ms + 80KB~50ms 0.8% / disk 20ms / 18911 wav+AudioTrack 382ms 6.3% => changing transport caps at ~400ms, changing engine 8-15x",
+      "v48_real_gap": "asrd.py ONLY do_GET, no do_POST/stream/chunk => first-byte cost is WAITING FOR USER TO FINISH, not network; v33/v58 streaming ASR / VAD front-shift ~2s->~0.2s is same family",
+      "borrow": "incremental upload + full duplex + server VAD events + in-flight response cancel + playback barge-in = SEMANTICS, not UDP stack"
+    },
+    "reference_list_R1_R8": {
+      "R1": "streaming + response.cancel -> v48 streaming ASR/VAD front-shift; v59 MV5/MV14/MV23 five preemptions + last_good frame rollback; 18914 chunk entry needs nod",
+      "R2": "session/delta/commit event contract -> v50 C1-C3 envelope (msg_id idempotent / ttl / schema_ver), v58 X11; event names NOT copied (Live!=Realtime)",
+      "R3": "barge-in full duplex -> v33 wake arbitration, v59 MV14 DIALOG_TURN 3s mutex + real-wake preemption, MV3 dialog_mute only AI-dialog TTS not real-person turn; 18912 /stop existing",
+      "R4": "latency accounting METHOD -> v49 6s teardown, v45 three-way timing (LX04 sherpa 70.9s / MI9 2.0s / cross 789ms): account first, optimize second, do NOT swap protocol first",
+      "R5": "action receipt <-> character performance -> v59 MV19-MV24 ACTION_TRACK (objects[].by/gen visible delta), v57 haru/device low-freq topic (needs nod), MQTT 1883 running",
+      "R6": "camera recognition SHAPE borrowed PRIVACY REVERSED -> eyeself.py only own screen; v44 counter-example: original image stays $HOME, anonymous endpoints receive redacted text only; FORBID copying 'POST raw image to server for understanding'",
+      "R7": "ears/mouth on device + brain in cloud -> v4/v56 ALREADY implemented and better (LAN MI9 brain, no per-minute fee, sensitive trusted-only+503)",
+      "R8": "session timeout/cancel -> v42 800ms hard budget + breaker, v45 cfg.max char gate, size_gate, UNKNOWN excluded from scoring not records (v31)"
+    },
+    "not_borrowed": [
+      "api.openai.com/v1/live/sessions + Bearer per-minute billing (whitelist only api.github.com, config-layer new upstream needs nod, sensitive 503)",
+      "WebRTC stack itself DTLS/SRTP/ICE/STUN/UDP/5353 (ICMP one-way, TCP-only, no new framework)",
+      "ESP32 as a NEW voice frontend (v49 excluded; domain already has LX04 + .132 + .208)",
+      "event names verbatim, 'official' wording, raw-image egress, 'open source' == directly connectable"
+    ],
+    "minimal_zero_risk_alternative": "PSEUDO-STREAMING over EXISTING TCP faces: seg_*.pcm chunk POST -> 18914 (needs nod, v48 listed as server change); /dev kind=speech_started|speech_ended as server VAD events; wake_daemon generation+BUSY/breaker as cancel semantics; 18912 /stop as barge-in; sayd clause-by-clause play for first-byte budget. Transport layer UNCHANGED: audio NEVER into MQTT (v48), no new port/process/framework, no 4.py/boot/Magisk. Acceptance: first-byte P95, barge-in tail latency, UNKNOWN ratio, eye/ear green (checklist != screen != listening). This is the landing form of R1-R3 merged into v59 MV sequence, NOT a new workstream.",
+    "channel_honest": "A unavailable (gitee 403) -> channel_fallback B; 2 NEW-mark READ-ONLY probes P60A (commands/yuanbao-44ed5b3f) and P60B (commands/yuanbao-f37f05ed) SENT to recheck UDP table / webrtc dependency keywords / asrd.py streaming gap / ports / ICMP one-way; BOTH run-success but NO marked receipt when scanning receipts full (v23 catcher-target concurrent-occupancy blind spot), plus 2 token-bearing rescan still MISS => tagged 'EXECUTED / OUTPUT PENDING', NO replay, NO invented new numbers; all conclusions here rest on PREVIOUSLY STAMPED facts (v44/v48/v49/v59...) + paper reconciliation of the news text; pure paper + repo sync, NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO voice, ZERO new port; news text supplied inline, official repo/billing/demo NOT web-verified; share links NOT fetched; resource-parse channel unavailable; .208 = GOOOUU-Car THREE U, .132 = ESP32-S3-CAM; two tokens plaintext",
+    "pending": "P60A/P60B output, asrd.py current do_POST state, both /proc/net/udp tables, 18919 owner+guard, CapsuleView/overlay flags, 18999 root, V2-V4 readback, front-screen world eye-green, SCENE_ROUTE stale state field"
   }
 }
