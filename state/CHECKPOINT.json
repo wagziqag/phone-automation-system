@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261226_160x_v58",
-  "updated_at": "2026-12-26 16:0x CST (v58 exhaust fold)",
+  "checkpoint_id": "ckpt_20261227_090x_v59",
+  "updated_at": "2026-12-27 09:0x CST (v59 alive-pet exhaust fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "Y197 RESOLVED -> now feasible: (0) am start -n com.lx04.capsule/.DesktopActivity + NEW-mark screencap -> USER eye-green on world canvas (checklist green != screen green). (1) X1 link_state 4-way vote, then X21 REWRITE S0-1: worldgen default write + one 300s survival round + readback mode has value (patch already landed, field still absent = preserve-old != field-exists). (2) 18999 root cause + v54 V2-V4 readback. (3) X5 DATA_LINEAGE before any wiring -> X6/X7 -> X19 resolve() -> X9 egress matrix -> X11/X16 -> X22..X26 -> X27/X30 -> X28/X29. Coordinate concurrent writers FIRST; one variable per batch, mutex flagged; read state/CONFIG_INDEX.json sections 8/9/10/11/12 before ANY config work. Zero new ports, no replay, refresh pending with NEW marks. Sole P0: shout->speak->understood and replied.",
+    "next_action": "COORDINATE concurrent writers FIRST. S0: (1) worldgen default-write + one 300s survival round + readback mode has value (v58 X21 rewritten), (2) 18999 root cause, (3) am start DesktopActivity + NEW-mark screencap -> USER eye-green. THEN MV12 AVATAR_REGISTRY (explicit chars[haru,doll] registration, fixes v50 implicit double-draw) -> MV7..11 passthrough with two-rect bounds -> MV3/4 dialog_mute + bubble_only -> MV13/14 dual timbre via 18919 Piper + 18915 edge/kokoro (ZERO new port) + DIALOG_TURN 3s mutex -> MV16 bubble-only-with-actions -> MV19/20 ACTION_TRACK reusing intent/ops/_commit -> MV26/27 build animation from gen increments -> MV30/31/32 game_spec + offline probe + game_lease takeover -> MV25 AI world_patch -> MV35/36 eye-ear. Refresh SCENE_ROUTE.json stale state and register 18919 in CONFIG_INDEX (MV34). One variable per batch, mutex flagged; read state/CONFIG_INDEX.json sections 8/9/10/11/12/13 before ANY config work. Zero new ports, no replay, refresh pending with NEW marks. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -187,7 +187,9 @@
     "pet_plan_v56": "design_only registered; no real_state change this round; 18918=111, 18999=111, worldgen mode-preserve patch not landed",
     "pet_plan_v57": "design_only reconciliation; no real_state change this round; 18918=111, 18999=111, worldgen mode-preserve patch not landed",
     "v58_stamped": "LX04 link restored 07:29Z; /dev seq=58 kind=cam motion; /world rev=1798270095 gen=2704 n=849 sceneBias.room=-0.06; /dump node tree FIRST stamp; 18999=111; 18200=111; 18919 OPEN usage unknown; hb.json at D path MISS; mosquitto.conf MISS",
-    "v58_pending": "front-screen eye-green now feasible; world.json mode absent; 18999 root; V2-V4 readback; 18919 usage; hb path"
+    "v58_pending": "front-screen eye-green now feasible; world.json mode absent; 18999 root; V2-V4 readback; 18919 usage; hb path",
+    "v59_stamped": "18919 real Piper (cache397/sr16000); 18915 cfg edge/max6/sid10; world.json PAIR_WORLD:1 home haru+doll intent lamp, objects floor/shelf/lamp by haru/doll gen0; worldgen 5733B; SNAP 984; avatar.json haru_greeter_t03 + world_home.png; l2d.on=0; /dev seq 2->9 cam motion; /dump no_root; 18916/18999/19050/18200=111",
+    "v59_pending": "CapsuleView flags / overlay gate cfg_hash; /dump no_root permission; 18919 owner+guard; sid<->zf_ mapping; hb.json path; V2-V4 readback; front-screen eye-green; world.json tail fields; 18999 root"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -500,10 +502,19 @@
     "design_index_v58_files": [
       "v58_继续穷举扩展面.md",
       "state/CONFIG_INDEX.json section_12"
+    ],
+    "alive_pet_v59": "MV1-MV36 / 8 groups DESIGN_ONLY; core = PROMOTE existing half-landed data plane into registries/state-machines/switches, no new engine/port/process",
+    "overturn_v59": "18919 = REAL Piper service (piper:true speed.85 gain1.5 lex:full sr16000 cache397) -> remove from veto list, NOT a new port; world.json = PAIR_WORLD:1 scene:home chars[haru,doll] objects[by=...,gen] -> TWO PERSONS + CO-BUILT OBJECTS + INTENT live; v50 B1 dark-block bug -> AVATAR_REGISTRY feature",
+    "stamp_v59": "tts_cfg edge/max6/sid10/threads4 (concurrent tuning instant); 18915 /health kokoro:true STALE field; ttsd_kokoro num_speakers 2; desktop bubble 11 / mute 0 / game 0 / build 0; avatar.json on:true model haru_greeter_t03 bg world_home.png vs l2d.on=0 two switches; /params no longer empty shell; /dump no_root; SNAP 984; conf/ 17 files, CONFIG_MANIFEST dict 9 keys; SCENE_ROUTE stale state",
+    "ports_v59": "OPEN LX04 18911/18912/18917/18990, MI9 18901/18914/18915/18918/1883/18919; 111 = 18916/18999/19050/18200",
+    "guard_v59": "2 NEW-mark READ-ONLY probes + pure paper + REPO SYNC; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO voice, NO replay; zero new port; URLs NOT fetched",
+    "design_index_v59_files": [
+      "v59_人物活起来动起来穷举方案.md",
+      "state/CONFIG_INDEX.json section_13"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 59,
+  "ledger_offset": 60,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -563,6 +574,7 @@
     "v55_pending": "real-device front-screen eye-green; worldgen mode-preserve landing; adb recovery",
     "v56": "pure paper analysis + ledger registration; no device verification claimed; verdict FEASIBLE conditional on S0 blockers",
     "v57": "pure paper reconciliation + ledger; no device verification claimed; share body via user_doc, link NOT fetched",
-    "v58": "receipts/5a5714bfad12 ok exit=0 single merged read-only probe; no device write claimed; X1-X32 design_only"
+    "v58": "receipts/5a5714bfad12 ok exit=0 single merged read-only probe; no device write claimed; X1-X32 design_only",
+    "v59": "receipts/4e50e3826816 + 0182c92f267e both ok exit=0 single-purpose read-only; P59A truncated at 4000 chars, P59B covered core; no device write claimed"
   }
 }
