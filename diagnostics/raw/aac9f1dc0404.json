@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:10:44Z",
+  "schema_version": "2",
+  "cmd_id": "aac9f1dc0404",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aac9f1dc0404",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V62A_BEGIN]\n[V62A_BEGIN]\n[V62A_JSON] {\"avatar\": {\"bytes\": 130765, \"lines\": 2903, \"kw\": {\"walk\": 18, \"step\": 3, \"arm\": 24, \"leg\": 8, \"face\": 5, \"gaze\": 15, \"phase\": 0, \"bob\": 2, \"mouth\": 66, \"speakStart\": 6, \"speakEnd\": 8, \"motion(\": 12, \"mood(\": 3, \"AVATAR_REGISTRY\": 0, \"SPR.avs\": 0, \"L2D_LAYER\": 2, \"PIXI.Application\": 1, \"THEME\": 7, \"aqua\": 1, \"world.json\": 0, \"drawAvatar\": 4}}, \"iface\": [{\"i\": 141, \"s\": \"breath: 0.5, blink: 0, gazeX: 0, gazeY: 0,\"}, {\"i\": 143, \"s\": \"armF: 0.16, armB: -0.10, legF: 0, legB: 0, walkPhase: 0,\"}, {\"i\": 372, \"s\": \"var gx = (P.gazeX || 0) * 2.9, gy = (P.gazeY || 0) * 2.4;\"}, {\"i\": 740, \"s\": \"var bob = -Math.abs(Math.sin(P.walkPhase)) * 2.2 - P.breath * 1.1;\"}, {\"i\": 769, \"s\": \"P.gazeY = -0.4 * q;\"}, {\"i\": 797, \"s\": \"P.gazeX = -0.9 * q; P.gazeY = 0.5 * q;\"}, {\"i\": 871, \"s\": \"this.gazeTX = 0; this.gazeTY = 0;\"}, {\"i\": 941, \"s\": \"P.gazeX += (this.gazeTX - P.gazeX) * k;\"}, {\"i\": 942, \"s\": \"P.gazeY += (this.gazeTY - P.gazeY) * k;\"}, {\"i\": 964, \"s\": \"if (P.legF !== 0 || P.legB !== 0) P.walkPhase += dt * 9;\"}], \"desk\": {\"bytes\": 11253, \"kw\": {\"bubble\": 11, \"world.json\": 1, \"onclick\": 4, \"pointer-events:none\": 2, \"setInterval\": 4, \"poll\": 3}}, \"world_bytes\": 920, \"world\": {\"rev\": 1798366154, \"gen\": 2704, \"scene\": \"garden\", \"objects\": 6, \"pairNote\": \"\", \"chars\": [{\"id\": \"haru\", \"x\": 0.6, \"zoom\": 1.0, \"mood\": 0.95, \"intent\": \"\\u62ff\\u5230\\u300crug\\u300d\\u4e86\\uff01\\uff08\\u5df2\\u5b66\\u4f1a 122 \\u6b21\\uff09\"}, {\"id\": \"doll\", \"x\": 0.12, \"zoom\": 0.82, \"mood\": 0.87, \"intent\": \"\\u597d\\u5389\\u5bb3\\uff0c\\u6211\\u5e2e\\u4f60\\u653e\\u5230\\u8fd9\\u8fb9\\u8fb9\"}]}}\n[V62A_END]\nEND\n[V62A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:10:39Z",
+    "elapsed_ms": 892,
+    "cmd_sha256": "134d121a80a2acda",
+    "cmd_len": 1562,
+    "cmd_head": "echo [V62A_BEGIN]; echo [V62A_BEGIN]; timeout 60 python3 -c "
+  }
+}
