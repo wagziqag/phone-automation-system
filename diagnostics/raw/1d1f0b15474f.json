@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:29:18Z",
+  "schema_version": "2",
+  "cmd_id": "1d1f0b15474f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d1f0b15474f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P49\n        } catch (Throwable t) {\n            ExploreLog.e(\"[Registry] dumpTree failed\", t);\n        }\n    }\n\n    /** 检查 dirty 标记并刷新到磁盘（供 TermuxExporter 轮询调用） */\n    public static void flushIfDirty() {\n\n        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE        if (dirty && !nodes.isEmpty()) {\n            dumpTree();\n        }\n    }\n\n\n    /** 扩展模块调用：立即刷盘（不管 dirty 标记） */\n    public static void flushNow() {\n        dumpTree();\n    }\n\n\n    /** 兼容旧调用点（ExtensionModule 等）的入口 */\n    public static void bootstrap() {\n        loadFromDisk();\n        bootstrapSelfReport();\n    }\n}Z_HEAD\n302:        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE        if (dirty && !nodes.isEmpty()) {\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:29:12Z",
+    "elapsed_ms": 79,
+    "cmd_sha256": "69fc29fbc728f3d9",
+    "cmd_len": 268,
+    "cmd_head": "echo SES_P49; F=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
