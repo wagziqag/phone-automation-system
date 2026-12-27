@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P31; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CONFIG; timeout 14 find /data/data/com.termux/files/home/Sesame-AG/app/src/main -name 'Config.*' 2>/dev/null | head -6 | head -c 300; echo; timeout 14 grep -nE 'object Config|class Config|public class Config|INSTANCE|getModelFieldsMap' $D/data/Config.java $D/data/Config.kt 2>/dev/null | head -14 | head -c 700; echo Z_LMHEAD; timeout 14 sed -n '1,26p' $D/data/state/TermuxExporter.java | head -c 750; echo Z_LMBODY; timeout 14 sed -n '249,269p' $D/data/state/TermuxExporter.java | head -c 800; echo Z_ASSET; timeout 16 python3 -c 'import zipfile,json; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); n=[x for x in z.namelist() if \"feature_mapping\" in x]; print(\"N\",n); d=json.loads(z.read(n[0])) if n else {}; print(\"K\",list(d.keys())[:6])' 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_P31; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CONFIG; timeout 14 find /data/data/com.termux/files/home/Sesame-AG/app/src/main -name 'Config.*' 2>/dev/null | head -6 | head -c 300; echo; timeout 14 grep -nE 'object Config|class Config|public class Config|INSTANCE|getModelFieldsMap' $D/data/Config.java $D/data/Config.kt 2>/dev/null | head -14 | head -c 700; echo Z_LMHEAD; timeout 14 sed -n '1,26p' $D/data/state/TermuxExporter.java | head -c 750; echo Z_LMBODY; timeout 14 sed -n '249,269p' $D/data/state/TermuxExporter.java | head -c 800; echo Z_ASSET; timeout 16 python3 -c 'import zipfile,json; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); n=[x for x in z.namelist() if \"feature_mapping\" in x]; print(\"N\",n); d=json.loads(z.read(n[0])) if n else {}; print(\"K\",list(d.keys())[:6])' 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:13:09Z",
+  "request_id": "3e02a840-76f9-4ba8-8708-a8ce7b8f6dda"
+}
