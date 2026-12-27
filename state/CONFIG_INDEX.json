@@ -679,5 +679,43 @@
     },
     "order": "S0 three blockers (worldgen default-write+300s survival+readback / 18999 root / front-screen eye-green) -> E3 pre-synth cache (top yield zero new port) -> P1 AudioTrack prewarm (capsule change, human review) -> S2 mute gate + S1 vad envelope -> S4 streaming ASR (18914 change needs nod) -> E4 clause concurrency / W6 raw PCM MUTEX different batches -> O5 catcher-target/writer lease; W1/W2 WebRTC NEVER in list; no new port/resident/framework/model/online-weight-mutation/UDP/su/replay",
     "honest": "3 NEW-mark READ-ONLY probes (NO marked receipts => 已执行/输出待核) + pure paper exhaust + REPO SYNC ONLY; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice triggered (P60A designed e2e /play timing but receipt not landed -> NOT claimed executed), NO replay; api.openai.com reachability / UDP face / 18919 current generation timing PENDING refresh with NEW marks; share link NOT fetched; .208 = GOOOUU-Car three U, .132 = ESP32-S3-CAM; two tokens plaintext"
+  },
+  "section_15_minigame_encoding_v61": {
+    "name": "CHROME61_MINIGAME_ENCODING_EXHAUST_C1_C14",
+    "state": "design_only + 2 REAL local deliverables (AI-made) + 1 NEW-mark READ-ONLY probe with NO marked receipt / ledger registered; NO device change",
+    "core": "Flash is NOT 'worse encoding' but RUNTIME ABSENT: Android WebView never had NPAPI, Chrome61 desktop PPAPI EOL 2020, Adobe AIR discontinued + armeabi-v7a/1GB cannot carry, Ruffle needs WASM+modern browser. Borrow ONLY SWF's DATAp semantics (timeline/frame-labels/vector primitives/AS events) as JSON. WINNER = MI9 produces game_spec JSON (pure-text DSL, config not pixels) -> LX04 interprets with ES5 + Canvas2D micro-engine; zero new port / zero APK / zero new resident, fits v59 MV30-MV33 + v57 L2/L4.",
+    "constraints": "Chrome61 (no Cubism4/5, optional chaining, top-level await, ES modules, OffscreenCanvas, WebGL2); API27 armeabi-v7a 32bit 1GB (HighFree 7512K/9312K/59568K fluctuation); 800x480 dpr=1; desktop_v3.html 11514B poll(4000ms) drawWorld4 bubble11 with game/build/slots/mute ALL 0 (v59); world.json PAIR_WORLD:1 chars[haru,doll] objects[by,gen]; v44 P1 texture-memory-overflow precedent; redlines no new port/resident/APK/plugin/model/online-weight-mutation/UDP/su/replay",
+    "flash": [
+      "SWF+NPAPI: Android WebView NEVER had NPAPI, Adobe stopped mobile Flash since Android 4.1",
+      "SWF+PPAPI: Chrome desktop only, removed 2020; device is WebView",
+      "Adobe AIR APK: discontinued, no armeabi-v7a maintenance, 1GB + 40MB Native Heap, equals APK compile + new runtime",
+      "SWF via swf2js/Ruffle: needs WASM + modern browser, Chrome61 MVP only, big runtime",
+      "BORROWABLE: timeline[]/frames/labels/vector primitives/AS events as PURE DATA; same shape as v59 MV27 build_steps(gen increments) and MV19 ACTION_TRACK"
+    ],
+    "families": {
+      "C1_ES5_Canvas2D": "WINNER main: UTF-8 ES5 text JS (var/function/setTimeout 15fps) + game_spec JSON, dpr=1, fillRect/arc/fillText, NO eval; features slots/接物/翻牌/节奏/寻路/气泡/双人物轮动/搭建动画/可中断动作; Chrome61 native zero-dep inline into desktop_v3.html, sha256/size_gate friendly, AI-friendly, L2/L4 natural, worldgen-300s manageable; cost no GPU/physics => budget max_nodes48/max_fps15/max_tick_ms16 (v57 F3)",
+      "C2_DOM_CSS": "AUX layer: HTML+CSS transform/transition ES5 touch; 翻牌/按钮/气泡/菜单/替身图标; cheapest render, pairs with NOT_TOUCH_MODAL+bounds; too many nodes => 1GB reflow",
+      "C3_SVG_SMIL": "ALT static primitives only; Chrome61 SMIL inconsistent, many DOM nodes => 1GB risk",
+      "C4_spritesheet": "COMBINE with C1: PNG/WebP atlas + frames[] JSON; lip 3-tier / walk / blink / build animation; MI9 factory pre-renders so AI need not produce pixels; size_gate before pull (v17/v48), HighFree veto; volume >> JSON",
+      "C5_game_spec_JSON_DSL": "THE AI PRODUCT: schema_ver + slots[]/actions[]/primitives/budget/reward_fn/char_probe/lease/gate; game is DATA not on-device engine; slots align existing objects[](id/kind/x/y/by/gen), ops reuse world_core.js _commit/propose; static-gateable (primitive whitelist, no eval, node/byte/frame budget); game_lease/char_probe/gen-difficulty in one file",
+      "C6_WASM": "REJECT: Chrome61 MVP only, no SIMD/threads, 32bit 1GB compile+load chain, raw.githubusercontent.com blacklisted so fetch channel needs review, new runtime asset; only L4-reviewed shadow experiment",
+      "C7_WebGL1": "REJECT: MT8167A driver unstable, v44 P1 texture overflow precedent, no WebGL2, 1GB context-loss; same reason v27 excluded Cubism/PIXI",
+      "C8_3rd_party_engines": "Phaser2/CreateJS/EaselJS = ES5-era but 300KB-1MB + new runtime => v4 meta-rule 'no new framework'; PixiJS/LayaAir/Egret/Cocos2d-JS need WebGL/build chain; GodotHTML5/UnityWebGL need WASM+modern; WeChat-minigame/QuickApp need own runtime+signature, NOT WebView; Construct/GDevelop exports ES6+ big JS. UNIFIED: use existing desktop_v3.html + res/world_core.js + haru_core.js only",
+      "C9_embedded_interpreter": "REJECT Lua/QuickJS/mruby: new native lib/resident, armeabi-v7a size, violates no-new-resident/no-APK",
+      "C10_APNG_GIF_WebP": "REJECT: playback only, cannot carry takeover/char-probe",
+      "C11_TUI_ANSI": "v26 shim same origin; OK for ZeroTermux ops/debug console, NOT the desktop render face",
+      "C12_MQTT_dev_state_machine": "PARALLEL: kind=game envelope (msg_id/ttl/schema_ver) over 1883 + /dev; 猜数/作息/偏好投票/异步长线养成; zero render cost, offline-cacheable report; audio NEVER into MQTT (v48)",
+      "C13_SWF_timeline_semantics": "ADOPT into C5 build_steps/ACTION_TRACK",
+      "C14_world_patch_container": "ADOPT as upper container (AI creates scenes/rooms/events), but worldgen 300s overwrite must first be fixed per v58 X21"
+    },
+    "winner_stack": "C5(game_spec JSON) + C1(ES5 Canvas2D micro-engine) + C4(optional atlas) + C2(UI/bubble) + C12(event long-line) + C13(timeline semantics); all others excluded or auxiliary",
+    "ai_pipeline": "MI9 18901 (prompt pinned Chrome61/ES5/API27/1GB/800x480/15fps/no-eval) -> game_spec JSON -> gate(schema_ver+sha256+cfg_hash+size_gate+primitive-whitelist+sensitive trusted-only+503+no eval/module/WASM/WebGL2) -> L2 auto (levels/text/difficulty/rooms) vs L4 human review (13-dim weights/core criteria/whitelist/.lxp promote) -> publish world_content.json 2nd face OR 18917 /world?set= (no new port) -> LX04 desktop_v3.html poll(4000ms) -> inline ES5 engine -> Canvas+bubble+ACTION_TRACK+build_steps -> /dev kind=game|game_probe|build|takeover + MQTT 1883 -> MI9 aggregate -> offline counterfactual eval -> utility delta into world.db -> next spec; char_probe=replayable sequence evaluated OFFLINE at MI9 (v58 X22), LX04 never mutates weights; game_lease takeover with action_set whitelist + ttl auto-return, UNKNOWN excluded from scoring not records (v31); difficulty band bound to gen/evo.hist (X23)",
+    "features": "房间摆放/接物/翻牌/节奏点击/寻路/文字气泡棋/长线养成/双人对战, each mapped to spec field + primitive + pet-domain linkage; 'alive' metric = objects[] delta + /dev kind=action|build|game count + frame displacement, NOT fps (v59 MV24)",
+    "deliverables": [
+      "haru_minigame_demo.html 8990B self-contained ES5 Canvas2D, node --check OK, var x24, 15fps setTimeout, max_nodes48, 800x480 dpr1, no let/const/arrow/template/class/import/eval/fetch/WASM/WebGL2; 6-slot room-building game, haru+doll auto-probe emits game_probe+build, takeover/return button switches game_lease ttl60s auto-return, HG.emit only pushes window.HG_EVENTS NO network/NO /play/NO device touch",
+      "haru_game_spec_v1.json same SPEC: schema_ver1 budget slots actions reward_fn.weights_ref=L4_human_review_only char_probe.no_online_weight_mutation=true gate 9 bans wiring 6 hops"
+    ],
+    "local_checks": "node --check OK; json.load OK; banned-token scan clean (WebGL2 appears ONLY in the disable-declaration comment); NO device verification claimed",
+    "honest": "AI made 2 REAL local files + 1 NEW-mark READ-ONLY probe (yuanbao-30e8add9 run-success NO marked receipt => 已执行/输出待核, same v23 catcher-target blind spot) + pure paper exhaust + REPO SYNC ONLY; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO replay; A unavailable gitee 403 -> channel_fallback B; WebView versionName / desktop_v3.html game field / world.json game|slots / conf/*game* PENDING refresh with NEW marks; URLs NOT fetched; .208 GOOOUU-Car three U, .132 ESP32-S3-CAM; two tokens plaintext"
   }
 }
