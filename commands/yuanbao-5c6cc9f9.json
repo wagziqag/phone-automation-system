@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P34; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_WRITER; timeout 14 grep -rn 'writer_uid' $D --include=*.java --include=*.kt 2>/dev/null | head -20 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:900])'; echo Z_SAVE; timeout 14 grep -nE 'saveToDisk|void write|static .*save' $D/data/state/ResearchState.java | head -18 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:700])'; echo Z_UID; timeout 14 grep -rnE 'myUid|UserHandle|myUserId|Process\\.my|getCallingUid' $D --include=*.java --include=*.kt 2>/dev/null | head -18 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:900])'; echo Z_CFGKEYS; timeout 14 grep -nE 'PREF_KEY_|public static boolean|SHARE_DIR|STATE_DIR' $D/data/state/ExploreConfig.java | head -32 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:1100])'; echo END",
+  "cmd": "echo SES_P34; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_WRITER; timeout 14 grep -rn 'writer_uid' $D --include=*.java --include=*.kt 2>/dev/null | head -20 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:900])'; echo Z_SAVE; timeout 14 grep -nE 'saveToDisk|void write|static .*save' $D/data/state/ResearchState.java | head -18 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:700])'; echo Z_UID; timeout 14 grep -rnE 'myUid|UserHandle|myUserId|Process\\.my|getCallingUid' $D --include=*.java --include=*.kt 2>/dev/null | head -18 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:900])'; echo Z_CFGKEYS; timeout 14 grep -nE 'PREF_KEY_|public static boolean|SHARE_DIR|STATE_DIR' $D/data/state/ExploreConfig.java | head -32 | python3 -c 'import sys;print(sys.stdin.buffer.read().decode(\"utf8\",\"ignore\").encode(\"unicode_escape\").decode()[:1100])'; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T09:11:25Z",
+  "request_id": "5c6cc9f9-65aa-43cc-a712-29ac102765a1"
+}
