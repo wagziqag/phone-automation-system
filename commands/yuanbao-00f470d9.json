@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P42; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/p42_spawn.py','wb').write(zlib.decompress(base64.b64decode('eNp1kMtOwzAQRff5CmM2iciDqiChSFlUSgSLqlR9wKKqKieZJhaJbdlO0/49k1LRLsAL2zOee+d47u+izugo5yICcSDqZGspxg5vldSWSOMT0+VKywIM3i1vwUlJQmhUMst+tkK2oQXddsdozxswUS1biJZgWAvB5JU6jaxQkpIHlOWs+OpUVGlWNrAzNVMwDrGAOnyP7ULFbB3CkRtrXEx78ZDU0MoDnGNHodUVKZxLBcLd0PBi2VOf0CAQMigZqsQQxkypmBkDbd5ACnlX0a1Pir5MUt8hfy1jSy6SmzZp9jFbT6f+8CI7m5y7Ig+69zn1/rcBrW99lqv0fb0abJi2OwH9zmCaS5GsdAf4O82FdelyPvmcZSnCq1Dx0nOGwYemAVDuE0b6FJNL6Vs2GequQCAKifRVQju7f8EnRJDaJJRXQmqgHo6Tla63iUejx63nwLEAZUl2PpCEMEPg1z5bLOiAq11AxfMg+AbVDbIx')))\" && echo PUT_OK; timeout 40 python3 $B/p42_spawn.py 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_P42; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/p42_spawn.py','wb').write(zlib.decompress(base64.b64decode('eNp1kMtOwzAQRff5CmM2iciDqiChSFlUSgSLqlR9wKKqKieZJhaJbdlO0/49k1LRLsAL2zOee+d47u+izugo5yICcSDqZGspxg5vldSWSOMT0+VKywIM3i1vwUlJQmhUMst+tkK2oQXddsdozxswUS1biJZgWAvB5JU6jaxQkpIHlOWs+OpUVGlWNrAzNVMwDrGAOnyP7ULFbB3CkRtrXEx78ZDU0MoDnGNHodUVKZxLBcLd0PBi2VOf0CAQMigZqsQQxkypmBkDbd5ACnlX0a1Pir5MUt8hfy1jSy6SmzZp9jFbT6f+8CI7m5y7Ig+69zn1/rcBrW99lqv0fb0abJi2OwH9zmCaS5GsdAf4O82FdelyPvmcZSnCq1Dx0nOGwYemAVDuE0b6FJNL6Vs2GequQCAKifRVQju7f8EnRJDaJJRXQmqgHo6Tla63iUejx63nwLEAZUl2PpCEMEPg1z5bLOiAq11AxfMg+AbVDbIx')))\" && echo PUT_OK; timeout 40 python3 $B/p42_spawn.py 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:48:49Z",
+  "request_id": "00f470d9-0e55-4ffc-bba1-8e280f7114ae"
+}
