@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:13:54Z",
+  "schema_version": "2",
+  "cmd_id": "379a38db48df",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "379a38db48df",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P36\nZ_RSCALL\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchScheduler.java:5:import fansirsqi.xposed.sesame.data.state.ExploreConfig;\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/ResearchScheduler.java:6:import fansirsqi.xposed.sesame.data.state.ExploreLog;\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/AutoResearchStatus.java:7:import fansirsqi.xposed.sesame.data.state.ExploreConfig;\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java:7:import fansirsqi.xposed.sesame.data.state.ExploreConfig;\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java:8:import fansirsqi.xposed.sesame.data.state.ExploreLog;\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/VersionEvolutionBridge.java:9:import fansirsqi.xposed.sesame.data.state.ExploreRegistry;\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/autoresearch/Less\nZ_CFGSAVE\n    public static synchronized void saveToDisk() {\\n        try {\\n            File _ext = new File(EXPLORE_CONFIG_FILE);\\n            if (_ext.exists() && lastLocalWriteMs > 0L && _ext.lastModified() > lastLocalWriteMs + 300L) {\\n                loadFromDisk();\\n            }\\n        } catch (Throwable ignored) {}\\n        try {\\n            JSONObject json = new JSONObject();\\n            json.put(\"configVersion\", CURRENT_CONFIG_VERSION);\\n            json.put(PREF_KEY_ENABLED, enabled);\\n            json.put(PREF_KEY_DEX_PROBE, dexProbeEnabled);\\n            json.put(PREF_KEY_RPC_OBSERVE, rpcObserveEnabled);\\n            json.put(PREF_KEY_RAIL_ACK, railHumanAck);\\n            json.put(PREF_KEY_REGISTRY, registryEnabled);\\n            json.put(PREF_KEY_VERSION_ADAPTER, versionAdapterEnabled);\\n            json.put(PREF_KEY_TELEMETRY, telemetryEnabled);\\n            json.put(PREF_KEY_JSHOOK, jshookEnabled);\\n            json.put(PREF_KEY_REWARD, rewardEnabled);\\n            json.put(PREF_KEY_SNAPSHOT, snapshotEnabled);\\n            json.put(PREF_KEY_AUTO_RESEARCH, autoResearchEnabl\nZ_TREEFLUSH\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:184:        flushIfDirty();\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:189:    public static void flushIfDirty() {\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:198:    public static void flushNow() {\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/explore/ProposalSynthesizer.java:135:            File f = new File(ExploreConfig.EXPLORE_TREE_FILE);\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/version/VersionAdapter.java:258:    public static void flushIfDirty() {\\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:135:                VersionAdapter.flushIfDirty();\\n/\nZ_PYWRITE\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:13:44Z",
+    "elapsed_ms": 225,
+    "cmd_sha256": "d623acb858098b33",
+    "cmd_len": 1216,
+    "cmd_head": "echo SES_P36; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
