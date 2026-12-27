@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:59:27Z",
+  "schema_version": "2",
+  "cmd_id": "2931b7ba9a7d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2931b7ba9a7d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P30\nPUT_OK\n==== USER 0\nCFG_N 12 KEYS ['AnswerAI', 'AntDodo', 'AntFarm', 'AntForestV2', 'AntMember', 'AntOcean', 'AntOrchard', 'AntStall', 'BaseModel', 'GreenFinance', 'ProtectEcology', 'SportsHealth']\nBOOL_FIELDS 93 TRUE 39\nEXT_CFG {'modelFieldsMap': {'AlipayLog': {'enable': {'value': False}, 'forestLogViewer': {}, 'farmLogViewer': {}, 'recordLogViewer': {}, 'otherLogViewer': {}, 'captureL\nRS {'iteration': 2211, 'accepted': 0, 'inconclusive': 24396, 'running': True, 'lastVerdict': 'inconclusive', 'lastCandidate': 'feature:AntForest:collectEnergy', 'writer_uid': 99910246}\nAUTORES {'iteration': 666, 'accepted': None, 'running': True}\nMODSTATUS {'framework': 'Unknown Activated', 'timestamp': 1798361702302, 'packageName': 'com.eg.android.AlipayGphone'}\n==== USER 999\nCFG_N 12 KEYS ['AnswerAI', 'AntDodo', 'AntFarm', 'AntForestV2', 'AntMember', 'AntOcean', 'AntOrchard', 'AntStall', 'BaseModel', 'GreenFinance', 'ProtectEcology', 'SportsHealth']\nBOOL_FIELDS 89 TRUE 7\nMODEL_SET_DIFF []\nEXT_CFG {'modelFieldsMap': {}}\nRS {'iteration': None, 'accepted': None, 'inconclusive': None, 'running': None, 'lastVerdict': None, 'lastCandidate': None, 'writer_uid': None}\nAUTORES {'iteration': 76, 'accepted': None, 'running': True}\nMODSTATUS {'framework': 'Unknown Activated', 'timestamp': 1798361950852, 'packageName': 'com.eg.android.AlipayGphone'}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:59:22Z",
+    "elapsed_ms": 329,
+    "cmd_sha256": "30d58acfc5d2169b",
+    "cmd_len": 1276,
+    "cmd_head": "echo SES_P30; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
