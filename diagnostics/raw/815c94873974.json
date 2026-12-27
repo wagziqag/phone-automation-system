@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:16:41Z",
+  "schema_version": "2",
+  "cmd_id": "815c94873974",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "815c94873974",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P31R1\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java\n\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:34:public class Config {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:37:    public static final Config INSTANCE = new Config();\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/Config.java:131:            String formatted = JsonUtil.formatJson(INSTANCE);\n/data/data/com.termux/files/home/Sesame-AG/aZ_HEAD\npackage fansirsqi.xposed.sesame.data.state;\n\nimport android.content.Context;\n\nimport org.json.JSONObject;\n\nimport java.io.File;\nimport java.io.FileInputStream;\nimport java.io.FileOutputStream;\nimport java.nio.channels.FileLock;\nimport java.nio.charset.StandardCharsets;\nimport java.util.concurrent.Executors;\nimport java.util.concurrent.ScheduledExecutorService;\nimport java.util.concurrent.TimeUnit;\n\n/**\n * Termux 通联出口 —— 文件握手双通道（无 hidden API，worker 进程内即可）。\n * Termux 写 requests.json（{\"action\":\"tree\"|\"approve\",\"featureId\":...}），\n * Java 轮询END\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T08:16:37Z",
+    "elapsed_ms": 94,
+    "cmd_sha256": "9c57e7be9fc09aec",
+    "cmd_len": 478,
+    "cmd_head": "echo SES_P31R1; D=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
