@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:28:04Z",
+  "schema_version": "2",
+  "cmd_id": "a73538da93f8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a73538da93f8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P16\nZ_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java:328:                FeatureAdapter.loadMapping();\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java:88:                    boolean applied = FeatureAdapter.apply(featureId, loadMapping());\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreStateService.java:198:        boolean ok = FeatureAdapter.apply(featureId, mapping);\nZ_AUDITOR\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ProposalAuditor.java\n6: * 提案审计器（四层校验）：\n7: * L1 结构（feature:model:field）→ L2 mapping 一致性（无登记拒绝）→\n10:public final class ProposalAuditor {\n14:    public static String[] approve(String featureId, JSONObject mapping) {\n16:            return reject(featureId, \"reject\");\n21:            return reject(featureId, \"reject\");\n26:            return reject(featureId, \"reject\");\n29:        if (mapping != null) {\n30:            JSONObject entry = mapping.optJSONObject(featureId);\n32:                ExploreLog.w(\"[ProposalAuditor] no mapping entry \" + featureId);\n33:                return reject(featureId, \"reject\");\n41:            return reject(featureId, \"reject\");\n45:            return reject(featureId, \"reject\");\n48:        ExploreLog.i(\"[ProposalAuditor] approved \" + featureId + \" -> \" + modelCode + \".\" + fieldCode);\n49:        fansirsqi.xposed.sesame.extension.jshook.JshookProbes.proposalAudit(featureId, \"approve\", modelCode + \".\" + fieldCode);\n50:        return new String[]{modelCode, fieldCode};\n56:        return null;\nZ_MAPFILES\n/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/explore/feature_mapping.json\n/data/data/com.termux/files/home/Sesame-AG/app/build/intermediates/assets/debug/mergeDebugAssets/explore/feature_mapping.json\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:27:58Z",
+    "elapsed_ms": 5301,
+    "cmd_sha256": "f23a900e9394ec67",
+    "cmd_len": 740,
+    "cmd_head": "echo SES_P16; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
