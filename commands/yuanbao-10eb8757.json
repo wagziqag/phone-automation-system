@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P47; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 12 cat $B/soloB_result.txt 2>/dev/null | head -c 1200; echo Z_ALIVE; timeout 10 ps -A -o pid,args 2>/dev/null | grep -c 'p46_soloB.py' | head -c 10; echo; echo Z_BUILDTAIL; timeout 10 tail -3 $B/soloB_build.log 2>/dev/null | head -c 260; echo END",
+  "cmd": "echo SES_P47; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 12 cat $B/soloB_result.txt 2>/dev/null | head -c 1200; echo Z_ALIVE; timeout 10 ps -A -o pid,args 2>/dev/null | grep -c 'p46_soloB.py' | head -c 10; echo; echo Z_BUILDTAIL; timeout 10 tail -3 $B/soloB_build.log 2>/dev/null | head -c 260; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:27:06Z",
+  "request_id": "10eb8757-d333-4d77-a354-e5e1d9b2faca"
+}
