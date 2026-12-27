@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:46:11Z",
+  "schema_version": "2",
+  "cmd_id": "f2693ecfd313",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f2693ecfd313",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 2,
+    "stdout": "[V58A_BEGIN]\n[V58A_BEGIN]\n[V58A_JSON] {\"lx04_manifest\": {\"type\": \"dict\", \"n\": 9, \"top\": [\"schema_ver\", \"host\", \"unified_dir\", \"ts\", \"backup_tag\", \"backups\", \"entry_count\", \"entries\"]}, \"baks\": [\"-rw-rw---- 1 u0_a56 sdcard_rw 119079 2026-12-25 15:29 avatar.html.bak_B1_20261226_123632\", \"-rw-rw---- 1 u0_a56 sdcard_rw    203 2026-12-26 12:33 avatar.json.bak_B1_20261226_123632\", \"-rw-rw---- 1 u0_a56 sdcard_rw   7362 2026-12-24 15:11 desktop_v3.html.bak_B1_20261226_1236\", \"-rw-rw---- 1 u0_a56 sdcard_rw   8335 2026-12-24 11:31 haru.html.bak_B1_20261226_123632\", \"-rw-rw---- 1 u0_a56 sdcard_rw  43316 2026-12-24 11:25 haru_core.js.bak_B1_20261226_123632\", \"-rw-rw---- 1 u0_a56 sdcard_rw      2 2026-12-26 10:36 l2d.on.bak_B1B_20261226_130253\", \"-rw-rw---- 1 u0_a56 sdcard_rw      2 2026-12-26 10:36 l2d.on.bak_B1_20261226_123632\", \"-rw-rw---- 1 u0_a56 sdcard_rw   2185 2026-12-25 16:26 lx_recover.sh.bak_B1B_20261226_13025\", \"-rw-rw---- 1 u0_a56 sdcard_rw   3054 2026-12-24 14:07 lxwatch2.py.bak_B1B_20261226_130253\"], \"18918_0\": \"LISTEN\", \"18918_1\": \"LISTEN\", \"18918_2\": \"LISTEN\", \"18915_health\": [200, \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\"], \"18919_health\": [200, \"{\\\"piper\\\": true, \\\"err\\\": null, \\\"speed\\\": 0.85, \\\"gain\\\": 1.5, \\\"threads\\\": 4, \\\"lex\\\": \\\"full\\\", \\\"sr\\\": 16000, \\\"cache\\\": 397}\"], \"dev\": [200, \"{\\\"ok\\\":true,\\\"seq\\\":40,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798361165093}\"], \"avatar\": {\"bytes\": 119353, \"lines\": 2644, \"PIXI_view\": 1, \"use_sprite\": 2, \"SPR_avs\": 0, \"L2D_LAYER\": 1}}\n[V58A_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 30: Syntax error: \";\" unexpected\n",
+    "timestamp": "2026-12-27T08:46:06Z",
+    "elapsed_ms": 2248,
+    "cmd_sha256": "210fa3b19284005f",
+    "cmd_len": 1773,
+    "cmd_head": "echo [V58A_BEGIN]; echo [V58A_BEGIN]; timeout 60 python3 -c "
+  }
+}
