@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:21:12Z",
+  "schema_version": "2",
+  "cmd_id": "cb0f261df16e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cb0f261df16e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V60A_BEGIN]\n[V60A_BEGIN]\n[V60A_JSON] {\"ttsd_kokoro\": {\"bytes\": 11578, \"CFG_max_hits\": [\"kokoro=k, num_threads=CFG[\\\"threads\\\"], debug=False, provider=\\\"cpu\\\")\", \"print(f\\\"KOKORO_READY sid={CFG['sid']} threads={CFG['threads']} mode={CFG['mode']} max={CFG['max']}\\\", flush=True)\", \"m = CFG[\\\"mode\\\"]\", \"return len(text) <= CFG[\\\"max\\\"]\", \"a = ttl.generate(clean_for_kokoro(text), sid=CFG[\\\"sid\\\"], speed=1.0)\", \"key = hashlib.md5((\\\"KO|\\\" + CFG.get(\\\"mode\\\",\\\"?\\\") + \\\"|\\\" + text + \\\"|\\\" + voice + \\\"|\\\" + str(CFG[\\\"sid\\\"])).encode(\\\"utf-8\\\")).hexdigest()\", \"CFG[\\\"mode\\\"] = q[\\\"mode\\\"]\", \"CFG[\\\"max\\\"] = max(0, min(999, int(q[\\\"max\\\"])))\", \"CFG[\\\"sid\\\"] = sid\", \"if t != CFG[\\\"threads\\\"]:\", \"CFG[\\\"threads\\\"] = t\"], \"try_piper\": 2, \"zf\": 1, \"sid\": 15}, \"guard\": {\"bytes\": 1451, \"vits_branch\": [\"# 99-tts.sh \\u2014 MI9 TTS \\u5b88\\u62a4\\uff1a18919 Piper \\u4e3b\\u8def + 18915 \\u7edf\\u4e00\\u5165\\u53e3\\uff1b18918 VITS \\u4ec5\\u5728\\u975e piper \\u6a21\\u5f0f\\u515c\\u5e95\", \"if ! grep -q '\\\"mode\\\": *\\\"piper\\\"' $HOME/tts_cfg.json 2>/dev/null && ! grep -q '\\\"mode\\\": *\\\"vits\\\"' $HOME/tts_cfg.json 2>/dev/null; then\", \"if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\\\.py' > /dev/null 2>&1; then\", \"echo \\\"[$(date)] restart vits 18918\\\" >> $LOG\", \"( cd $HOME && setsid nohup $PREFIX/bin/python3 $HOME/sherpa_tts_server.py >> $HOME/tts18.out 2>&1 < /dev/null & )\", \"if ! $PREFIX/bin/pgrep -f 'python3 .*ttsd_kokoro\\\\.py' > /dev/null 2>&1; then\", \"( cd $HOME && PORT=18915 KOKORO_SID=10 KOKORO_THREADS=4 KOKORO_MAX=10 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_kokoro.py >> $HOME/ko15.out 2>&1 < /\", \"if ! $PREFIX/bin/pgrep -f 'python3 .*ttsd_piper\\\\.py' > /dev/null 2>&1; then\", \"( cd $HOME && PORT=18919 PIPER_THREADS=4 PIPER_SPEED=0.85 PIPER_GAIN=1.5 setsid nohup $PREFIX/bin/python3 $HOME/ttsd_piper.py >> $HOME/piper19.out 2>&\"]}, \"guard_log\": {\"bytes\": 1019, \"restart_vits\": 3, \"restart_piper\": 3, \"restart_entry\": 6, \"tail\": [\"[Sat Dec 26 13:39:54 CST 2026] restart entry 18915\", \"[Sat Dec 26 13:40:34 CST 2026] restart entry 18915\", \"[Sat Dec 26 14:58:45 CST 2026] restart entry 18915\", \"[Sat Dec 26 15:18:47 CST 2026] restart piper 18919\", \"[Sun Dec 27 11:13:23 CST 2026] restart entry 18915\", \"[Sun Dec 27 16:44:09 CST 2026] guard start (piper-primary)\", \"[Sun Dec 27 16:44:09 CST 2026] restart entry 18915\", \"[Sun Dec 27 16:44:09 CST 2026] restart piper 18919\"]}, \".yb46a.sh\": {\"bytes\": 1054, \"zf_lines\": [\"timeout 15 grep -nE 'KOKORO_MAX|max_num_sentences|lexicon|sid|zf_|resample|16000|24000|num_threads|threads|punct|replace\"]}, \".yb59b_mi.py\": {\"bytes\": 764, \"zf_lines\": [\"for k in (b\\\"zf_\\\",b\\\"sid\\\",b\\\"num_speakers\\\",b\\\"piper\\\",b\\\"edge\\\",b\\\"voice\\\",b\\\"max\\\"):print(\\\"TK\\\",k.decode(),t.count(k))\"]}, \"koko_aud.py\": {\"bytes\": 3003, \"zf_lines\": [\"# speaker_names: 0=af_maple 1=af_sol 2=bf_vale 3=zf_001 4=zf_002 ...\", \"NAMES = [\\\"zf_001\\\", \\\"zf_002\\\", \\\"zf_003\\\", \\\"zf_004\\\", \\\"zf_005\\\", \\\"zf_008\\\",\", \"\\\"zf_018\\\", \\\"zf_023\\\", \\\"zf_043\\\", \\\"zf_059\\\"]\", \"for sid, name in zip(SIDS, NAMES):\", \"a = tts.generate(TXT, sid=sid, speed=1.0)\", \"print(f\\\"SID {sid:3d} {name:8s} {kind} {len(TXT)}\\u5b57 {ms:5d}ms sr={sr} rms={r:5d} dur={dur:.2f}s rtf={ms/(dur*1000):.2f}\\\", \", \"print(f\\\"SID {sid} {name} {kind} FAIL {type(e).__name__} {st\n[V60A_END]\nEND\n[V60A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:20:58Z",
+    "elapsed_ms": 119,
+    "cmd_sha256": "138f1a7c62029650",
+    "cmd_len": 1254,
+    "cmd_head": "echo [V60A_BEGIN]; echo [V60A_BEGIN]; timeout 60 python3 -c "
+  }
+}
