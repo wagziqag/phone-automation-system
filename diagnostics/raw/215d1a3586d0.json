@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:27:35Z",
+  "schema_version": "2",
+  "cmd_id": "215d1a3586d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "215d1a3586d0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P47\nDEF_ADDED=isPrimaryWriter\nPATCHED=ResearchState.java :: public void saveToDisk() {\nALREADY_GATED=ExploreConfig.java\nPATCHED=ExploreRegistry.java :: public static void flushIfDirty() {\nALREADY_GATED=ExploreRegistry.java\nPATCHED=RpcObserveAdapter.java :: public static void flushIfDirty() {\nALREADY_GATED=RpcObserveAdapter.java\nGATES_TOTAL=3\nBUILD_PID=5328\nBUILD=FAILED\nBUILD_NOT_OK=d expected\n      }\n      ^\n  5 errors\n\n* Try:\n> Check your code and dependencies to fix the compilation error(s)\n> Run with --scan to get full insights from a Build Scan (powered by Develocity).\n\nBUILD FAILED in 2m 10s\n32 actionable tasks: 2 executed, 30 up-to-date\nConfiguration cache entry reused.\n\nZ_ALIVE\n2\n\nZ_BUILDTAIL\nBUILD FAILED in 2m 10s\n32 actionable tasks: 2 executed, 30 up-to-date\nConfiguration cache entry reused.\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:27:27Z",
+    "elapsed_ms": 99,
+    "cmd_sha256": "012e78dd7fcccdd0",
+    "cmd_len": 321,
+    "cmd_head": "echo SES_P47; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
