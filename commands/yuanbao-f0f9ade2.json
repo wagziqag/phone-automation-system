@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P45; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ER160; timeout 12 sed -n '166,186p' $D/data/state/ExploreRegistry.java | head -c 800; echo; echo Z_ER300; timeout 12 sed -n '296,316p' $D/data/state/ExploreRegistry.java | head -c 700; echo; echo Z_EV51; timeout 12 sed -n '48,70p' $D/autoresearch/EvidenceLog.java | head -c 800; echo; echo Z_EVWRITE; timeout 12 sed -n '95,120p' $D/autoresearch/EvidenceLog.java | head -c 900; echo; echo Z_ROAMF; timeout 14 grep -nE 'maybeFlush|flushIfNeeded|FileOutputStream|EXPLORE_TREE' $D/hook/rpc/RpcObserveAdapter.java | head -16 | head -c 600; echo END",
+  "cmd": "echo SES_P45; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_ER160; timeout 12 sed -n '166,186p' $D/data/state/ExploreRegistry.java | head -c 800; echo; echo Z_ER300; timeout 12 sed -n '296,316p' $D/data/state/ExploreRegistry.java | head -c 700; echo; echo Z_EV51; timeout 12 sed -n '48,70p' $D/autoresearch/EvidenceLog.java | head -c 800; echo; echo Z_EVWRITE; timeout 12 sed -n '95,120p' $D/autoresearch/EvidenceLog.java | head -c 900; echo; echo Z_ROAMF; timeout 14 grep -nE 'maybeFlush|flushIfNeeded|FileOutputStream|EXPLORE_TREE' $D/hook/rpc/RpcObserveAdapter.java | head -16 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:11:37Z",
+  "request_id": "f0f9ade2-8193-4faa-b1f7-1aeb4e0ba74c"
+}
