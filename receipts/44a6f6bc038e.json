@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "44a6f6bc038e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P34\nPUT_OK\nFLAT_N 95 MODELS 8\nSAMPLE [('feature:AntForest:expiredEnergy', {'model': 'AntForestV2', 'field': 'expiredEnergy'}), ('feature:AntForest:collectEnergy', {'model': 'AntForestV2', 'field': 'collectEnergy'}), ('feature:AntForest:energyRain', {'model': 'AntForestV2', 'field': 'energyRain'})]\nALIGN_INTERSECT 25 OF 36\nMISMATCH 11 ['feature:AntForest:vitalityExchange', 'feature:AntFarm:donation', 'feature:AntFarm:enableChouchoule', 'feature:AntFarm:enableDdrawGameCenterAward']\nSENS_LEAK ['feature:AntForest:expiredEnergy']\nTRUE_BOOL_FIELDS 39 CFG_MTIME_AGE 17117546\nREQUEST_ACTION ping\nZ_LOG\nD0\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING True JAVA_OK False\nBRIDGE_8080 404\nAGE research_state.json 6\nAGE canary_schedule.json 781\nAGE dryrun_history.json 775\nITER 2202 ACC 0 WRITER_UID 10246\nCS_HIT 492 PASS 67 LAST ['NO_DRYRUN_CHANNEL', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nLAST12_OK 0\nHOST_END\nEND\n",
+  "output_b64": "U0VTX1AzNApQVVRfT0sKRkxBVF9OIDk1IE1PREVMUyA4ClNBTVBMRSBbKCdmZWF0dXJlOkFudEZvcmVzdDpleHBpcmVkRW5lcmd5Jywgeydtb2RlbCc6ICdBbnRGb3Jlc3RWMicsICdmaWVsZCc6ICdleHBpcmVkRW5lcmd5J30pLCAoJ2ZlYXR1cmU6QW50Rm9yZXN0OmNvbGxlY3RFbmVyZ3knLCB7J21vZGVsJzogJ0FudEZvcmVzdFYyJywgJ2ZpZWxkJzogJ2NvbGxlY3RFbmVyZ3knfSksICgnZmVhdHVyZTpBbnRGb3Jlc3Q6ZW5lcmd5UmFpbicsIHsnbW9kZWwnOiAnQW50Rm9yZXN0VjInLCAnZmllbGQnOiAnZW5lcmd5UmFpbid9KV0KQUxJR05fSU5URVJTRUNUIDI1IE9GIDM2Ck1JU01BVENIIDExIFsnZmVhdHVyZTpBbnRGb3Jlc3Q6dml0YWxpdHlFeGNoYW5nZScsICdmZWF0dXJlOkFudEZhcm06ZG9uYXRpb24nLCAnZmVhdHVyZTpBbnRGYXJtOmVuYWJsZUNob3VjaG91bGUnLCAnZmVhdHVyZTpBbnRGYXJtOmVuYWJsZURkcmF3R2FtZUNlbnRlckF3YXJkJ10KU0VOU19MRUFLIFsnZmVhdHVyZTpBbnRGb3Jlc3Q6ZXhwaXJlZEVuZXJneSddClRSVUVfQk9PTF9GSUVMRFMgMzkgQ0ZHX01USU1FX0FHRSAxNzExNzU0NgpSRVFVRVNUX0FDVElPTiBwaW5nClpfTE9HCkQwClpfSE9TVApIT1NUX0JFR0lOClBPTkcgVHJ1ZSBBTElQQVlfUlVOTklORyBUcnVlIEpBVkFfT0sgRmFsc2UKQlJJREdFXzgwODAgNDA0CkFHRSByZXNlYXJjaF9zdGF0ZS5qc29uIDYKQUdFIGNhbmFyeV9zY2hlZHVsZS5qc29uIDc4MQpBR0UgZHJ5cnVuX2hpc3RvcnkuanNvbiA3NzUKSVRFUiAyMjAyIEFDQyAwIFdSSVRFUl9VSUQgMTAyNDYKQ1NfSElUIDQ5MiBQQVNTIDY3IExBU1QgWydOT19EUllSVU5fQ0hBTk5FTCcsICdTS0lQX0hPU1RfT0ZGTElORScsICdTS0lQX0hPU1RfT0ZGTElORSddCkxBU1QxMl9PSyAwCkhPU1RfRU5ECkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-27T08:24:35Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
