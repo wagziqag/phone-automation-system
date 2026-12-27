@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "79c3d9f14663",
-  "status": "ok",
+  "id": "3794c3a67a77",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "SES_P40\nZ_BUILD\n> Task :app:checkDebugDuplicateClasses UP-TO-DATE\n> Task :app:mergeLibDexDebug UP-TO-DATE\n> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE\n> Task :app:mergeExtDexDebug UP-TO-DATE\n> Task :app:processDebugResources UP-TO-DATE\n> Task :app:compileDebugKotlin\nZ_SRC\n1\nZ_DEX\nSHAPE2 0 FLAT 1 MFS 1\nZ_RESTART\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\nWarning: Activity not started, its current t\nZ_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798361211, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}END\n",
-  "output_b64": "U0VTX1A0MApaX0JVSUxECj4gVGFzayA6YXBwOmNoZWNrRGVidWdEdXBsaWNhdGVDbGFzc2VzIFVQLVRPLURBVEUKPiBUYXNrIDphcHA6bWVyZ2VMaWJEZXhEZWJ1ZyBVUC1UTy1EQVRFCj4gVGFzayA6YXBwOmRhdGFCaW5kaW5nR2VuQmFzZUNsYXNzZXNEZWJ1ZyBVUC1UTy1EQVRFCj4gVGFzayA6YXBwOm1lcmdlRXh0RGV4RGVidWcgVVAtVE8tREFURQo+IFRhc2sgOmFwcDpwcm9jZXNzRGVidWdSZXNvdXJjZXMgVVAtVE8tREFURQo+IFRhc2sgOmFwcDpjb21waWxlRGVidWdLb3RsaW4KWl9TUkMKMQpaX0RFWApTSEFQRTIgMCBGTEFUIDEgTUZTIDEKWl9SRVNUQVJUClN0YXJ0aW5nOiBJbnRlbnQgeyBjbXA9Y29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lLy5BbGlwYXlMb2dpbiB9Cldhcm5pbmc6IEFjdGl2aXR5IG5vdCBzdGFydGVkLCBpdHMgY3VycmVudCB0ClpfUElORwp7Im9rIjogdHJ1ZSwgInBvbmciOiB0cnVlLCAic2VydmljZSI6ICJleHBsb3JlX3NlcnZlciIsICJ0cyI6IDE3OTgzNjEyMTEsICJhbGlwYXlfcnVubmluZyI6IHRydWUsICJqYXZhIjogeyJvayI6IGZhbHNlLCAiZXJyb3IiOiAidGltZW91dDogSmF2YSDkvqfmnKrlnKggMnMg5YaF5ZON5bqUIn19RU5ECg==",
-  "stderr": "",
-  "received_at": "2026-12-27T08:46:51Z",
+  "exit_code": "2",
+  "output": "[V58B_BEGIN]\n[V58B_BEGIN]\n[V58B_JSON] {\"world\": \"parse:JSONDecodeError\", \"evo.json\": \"FileNotFoundError\", \"pet_evolution.jsonl\": \"FileNotFoundError\", \"world_db_snapshots\": 983, \"lx04_route_files\": \"TimeoutExpired\"}\n[V58B_END]\nEND\n",
+  "output_b64": "W1Y1OEJfQkVHSU5dCltWNThCX0JFR0lOXQpbVjU4Ql9KU09OXSB7IndvcmxkIjogInBhcnNlOkpTT05EZWNvZGVFcnJvciIsICJldm8uanNvbiI6ICJGaWxlTm90Rm91bmRFcnJvciIsICJwZXRfZXZvbHV0aW9uLmpzb25sIjogIkZpbGVOb3RGb3VuZEVycm9yIiwgIndvcmxkX2RiX3NuYXBzaG90cyI6IDk4MywgImx4MDRfcm91dGVfZmlsZXMiOiAiVGltZW91dEV4cGlyZWQifQpbVjU4Ql9FTkRdCkVORAo=",
+  "stderr": "/data/data/com.termux/files/usr/bin/sh: 28: Syntax error: \";\" unexpected\n",
+  "received_at": "2026-12-27T08:47:51Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
