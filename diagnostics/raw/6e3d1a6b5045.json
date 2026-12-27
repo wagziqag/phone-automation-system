@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:46:02Z",
+  "schema_version": "2",
+  "cmd_id": "6e3d1a6b5045",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6e3d1a6b5045",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P24\nTYPES [(\"dict:['value']\", 232), ('dict:[]', 6)]\nEX {\"dict:['value']\": ('BaseModel', 'enable', \"{'value': True}\"), 'dict:[]': ('BaseModel', 'blockCaptchaDialogOptions', '{}')}\nBOOLS 0\nZ_MAPSECS\nAntForest fansirsqi.xposed.sesame.task.antForest.AntForest 25\nAntFarm fansirsqi.xposed.sesame.task.antFarm.AntFarm 26\nAntMember fansirsqi.xposed.sesame.task.antMember.AntMember 14\nAntOrchard fansirsqi.xposed.sesame.task.antOrchard.AntOrchard 2\nAntOcean fansirsqi.xposed.sesame.task.antOcean.AntOcean 5\nAntStall fansirsqi.xposed.sesame.task.antStall.AntStall 11\nAntSports fansirsqi.xposed.sesame.task.antSports.AntSports 9\nAncientTree fansirsqi.xposed.sesame.task.ancientTree.AncientTree 1\nAntDodo fansirsqi.xposed.sesame.task.antDodo.AntDodo 6\nConsumeGold fansirsqi.xposed.sesame.task.consumeGold.ConsumeGold 5\nGreenFinance fansirsqi.xposed.sesame.task.greenFinance.GreenFinance 7\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:45:59Z",
+    "elapsed_ms": 169,
+    "cmd_sha256": "e845722e68c5b597",
+    "cmd_len": 954,
+    "cmd_head": "echo SES_P24; timeout 18 python3 -c 'import json,collections"
+  }
+}
