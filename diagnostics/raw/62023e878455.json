@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T10:04:03Z",
+  "schema_version": "2",
+  "cmd_id": "62023e878455",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62023e878455",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V61D_BEGIN]\n[V61D_BEGIN]\n[V61D_JSON] {\"sr\": 16000, \"cases\": {\"3\\u5b57 Kokoro\": {\"frames\": 47, \"mouth_cover\": 1.0, \"areq\": 47, \"win\": [200, 2069], \"weights_mutated\": false, \"suggestions\": []}, \"8\\u5b57 Kokoro\": {\"frames\": 94, \"mouth_cover\": 1.0, \"areq\": 94, \"win\": [200, 3946], \"weights_mutated\": false, \"suggestions\": []}, \"18\\u5b57 VITS\": {\"frames\": 52, \"mouth_cover\": 1.0, \"areq\": 52, \"win\": [200, 2248], \"weights_mutated\": false, \"suggestions\": []}, \"\\u9759\\u97f3\\u53ea\\u6c14\\u6ce1\": {\"frames\": 47, \"mouth_cover\": 1.0, \"areq\": 0, \"win\": [200, 2069], \"weights_mutated\": false, \"suggestions\": []}}, \"assert\": {\"mute_areq_zero\": true, \"mute_mouth_alive\": true, \"all_frozen\": true, \"speaker_isolated\": true}}\n[V61D_END]\nEND\n[V61D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T10:04:00Z",
+    "elapsed_ms": 204,
+    "cmd_sha256": "84ec26e7db8a9e63",
+    "cmd_len": 1574,
+    "cmd_head": "echo [V61D_BEGIN]; echo [V61D_BEGIN]; timeout 60 python3 -c "
+  }
+}
