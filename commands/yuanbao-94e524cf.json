@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P41; B=/data/data/com.termux/files/home/Sesame-AG/backup; F=$(timeout 12 ls -t $B/modules_config.db.bak_solo_* 2>/dev/null | head -1); echo \"DB_BAK $F\"; timeout 25 python3 -c 'import sqlite3,sys; c=sqlite3.connect(\"file:\"+sys.argv[1]+\"?mode=ro\",uri=True); print(\"M795\",list(c.execute(\"select * from modules where mid=795\"))); print(\"S795\",list(c.execute(\"select * from scope where mid=795\"))); print(\"ALL_UID999\",list(c.execute(\"select * from scope where user_id=999\"))); print(\"UID_DIST\",list(c.execute(\"select user_id,count(*) from scope group by user_id\")))' \"$F\" 2>&1 | head -c 900; echo Z_999PROC; timeout 16 su -c 'ps -A -o user,args 2>/dev/null | grep AlipayGphone | head -6' </dev/null 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_P41; B=/data/data/com.termux/files/home/Sesame-AG/backup; F=$(timeout 12 ls -t $B/modules_config.db.bak_solo_* 2>/dev/null | head -1); echo \"DB_BAK $F\"; timeout 25 python3 -c 'import sqlite3,sys; c=sqlite3.connect(\"file:\"+sys.argv[1]+\"?mode=ro\",uri=True); print(\"M795\",list(c.execute(\"select * from modules where mid=795\"))); print(\"S795\",list(c.execute(\"select * from scope where mid=795\"))); print(\"ALL_UID999\",list(c.execute(\"select * from scope where user_id=999\"))); print(\"UID_DIST\",list(c.execute(\"select user_id,count(*) from scope group by user_id\")))' \"$F\" 2>&1 | head -c 900; echo Z_999PROC; timeout 16 su -c 'ps -A -o user,args 2>/dev/null | grep AlipayGphone | head -6' </dev/null 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:06:37Z",
+  "request_id": "94e524cf-cf2f-499a-bff0-ba398c3d9fdc"
+}
