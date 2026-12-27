@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:48:03Z",
+  "schema_version": "2",
+  "cmd_id": "e1b08dbc3fc8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1b08dbc3fc8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P25\nPUT_OK\nBOOL_FIELDS 93 MODELS 12\nSEC2MODEL {'AntForest': 'AntForestV2', 'AntFarm': 'AntFarm', 'AntMember': 'AntMember', 'AntOrchard': 'AntOrchard', 'AntOcean': 'AntOcean', 'AntStall': 'AntStall', 'AntDodo': 'AntDodo', 'GreenFinance': 'GreenFinance'}\nFIDS 133 ALIGNED 36 EXACT 24 PREFIX 12 NONE 97\nLIVE_OBS 0 TOP []\nALIGN_OBS_HIT 4 [('feature:AntFarm:receiveFarmTaskAward', {'model': 'AntFarm', 'field': 'receiveFarmTaskAward', 'current': True, 'match': 'exact', 'sensitive': False}, (22, 74360)), ('feature:AntFarm:feedAnimal', {'model': 'AntFarm', 'field': 'feedAnimal', 'current': True, 'match': 'exact', 'sensitive': False}, (3, 6003002)), ('feature:AntFarm:rewardFriend', {'model': 'AntFarm', 'field': 'rewardFriend', 'current': True, 'match': 'exact', 'sensitive': False}, (1, 73543)), ('feature:AntFarm:harvestProduce', {'model': 'AntFarm', 'field': 'harvestProduce', 'current': True, 'match': 'exact', 'sensitive': False}, (1, 6013373))]\nWROTE 7011\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:47:49Z",
+    "elapsed_ms": 357,
+    "cmd_sha256": "23c87b6e3495a6a2",
+    "cmd_len": 2408,
+    "cmd_head": "echo SES_P25; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
