@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P43; D=/data/data/com.termux/files/home/Sesame-AG; O=$D/app/build/outputs/apk/debug; echo Z_BUILD; timeout 10 tail -4 $D/backup/gradle_shape3.log | head -c 240; echo Z_APK; timeout 10 stat -c '%y %s' $O/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_DEX; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"SHAPE2\",d.count(\"SHAPE2\"),\"FLAT\",d.count(\"flat mapping built\"),\"MFS\",d.count(\"ModelFields\"))' 2>&1 | head -c 120; echo END",
+  "cmd": "echo SES_P43; D=/data/data/com.termux/files/home/Sesame-AG; O=$D/app/build/outputs/apk/debug; echo Z_BUILD; timeout 10 tail -4 $D/backup/gradle_shape3.log | head -c 240; echo Z_APK; timeout 10 stat -c '%y %s' $O/Sesame-TK-universal-0.9.9-debug.apk | head -c 60; echo Z_DEX; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"SHAPE2\",d.count(\"SHAPE2\"),\"FLAT\",d.count(\"flat mapping built\"),\"MFS\",d.count(\"ModelFields\"))' 2>&1 | head -c 120; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:53:13Z",
+  "request_id": "9c1eb204-91ee-40c8-81d6-32087ed497de"
+}
