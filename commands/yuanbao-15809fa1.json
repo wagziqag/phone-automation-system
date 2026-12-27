@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P40; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/p40_db.py','wb').write(zlib.decompress(base64.b64decode('eNp1kW9v0zAQxt/nUxxG2mLoEsYKLypVqO0EQkysYkW8qKooca+NtcQ2/sM2Pj13aWFIg7xw7PPd7557/PxZmYIvG21KND/APcTWmotM9876COF7pyNejMCGEUTd4whCm6Lu6J8a563CELLLOUxBlNs61mW9bcouuG2prNnpfdnbbeowVIdjsW1E9lf2sCjbFxF9n+7LnabcsrU9ljcY6h7PZh/Kpla3yYlsRXUh+lybmLOWgpdcSpktlnQ1h5eEfdKvaOrbKtjOVoISVtmj7sInk69FSGIE4kzxqhxw1uXAGraE5u3JCaiW2PB2PD7GNwdHbIrT129k5jzrEvPZ4tPXJbEWS3atcHVsiz3GoH9ivlhK0Ls/YbzXIYYhil1AEO9nH6+EzBQPenC+oDkMKgKzNZNHRe9IDE69pU7J6+nKJ5RZrJtAtWu/frWBnfXgQRtQ1AhVipiLgB3BwJCzsPO2P7ap+jrQC8Bdix4hPjicnhKrw1MhN78nW83mN9SNe8iM4ZHhxFTWIZt3tF7ISQb00aDUyQ5ZXDQBmiVqk3C4VrY7aj3/t1bn631fw6Cj0mZnc54+8vCSZTHkIC0WyTn0ueS7anF9xTqZL4ckb++4U0dm50+9eHEwYmBL+V/ql+tvTGXWenI+pscXn+ncock5RpW/AD1uBFI=')))\" && echo PUT_OK; timeout 45 python3 $B/p40_db.py </dev/null 2>&1 | head -c 1800; echo END",
+  "cmd": "echo SES_P40; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c \"import zlib,base64;open('$B/p40_db.py','wb').write(zlib.decompress(base64.b64decode('eNp1kW9v0zAQxt/nUxxG2mLoEsYKLypVqO0EQkysYkW8qKooca+NtcQ2/sM2Pj13aWFIg7xw7PPd7557/PxZmYIvG21KND/APcTWmotM9876COF7pyNejMCGEUTd4whCm6Lu6J8a563CELLLOUxBlNs61mW9bcouuG2prNnpfdnbbeowVIdjsW1E9lf2sCjbFxF9n+7LnabcsrU9ljcY6h7PZh/Kpla3yYlsRXUh+lybmLOWgpdcSpktlnQ1h5eEfdKvaOrbKtjOVoISVtmj7sInk69FSGIE4kzxqhxw1uXAGraE5u3JCaiW2PB2PD7GNwdHbIrT129k5jzrEvPZ4tPXJbEWS3atcHVsiz3GoH9ivlhK0Ls/YbzXIYYhil1AEO9nH6+EzBQPenC+oDkMKgKzNZNHRe9IDE69pU7J6+nKJ5RZrJtAtWu/frWBnfXgQRtQ1AhVipiLgB3BwJCzsPO2P7ap+jrQC8Bdix4hPjicnhKrw1MhN78nW83mN9SNe8iM4ZHhxFTWIZt3tF7ISQb00aDUyQ5ZXDQBmiVqk3C4VrY7aj3/t1bn631fw6Cj0mZnc54+8vCSZTHkIC0WyTn0ueS7anF9xTqZL4ckb++4U0dm50+9eHEwYmBL+V/ql+tvTGXWenI+pscXn+ncock5RpW/AD1uBFI=')))\" && echo PUT_OK; timeout 45 python3 $B/p40_db.py </dev/null 2>&1 | head -c 1800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:05:17Z",
+  "request_id": "15809fa1-4c3c-435b-8830-da632e2fb783"
+}
