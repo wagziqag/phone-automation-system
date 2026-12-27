@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P21; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CFGHEAD; timeout 14 sed -n '48,74p' $D/data/Config.java | head -c 1100; echo Z_POLLONCE; timeout 14 grep -nA30 'pollOnce' $D/data/state/TermuxExporter.java | head -40 | head -c 1600; echo Z_CFGKEYS; timeout 16 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\")); print(\"T\",type(d).__name__,\"N\",len(d)); print(\"K\",list(d.keys())[:14] if isinstance(d,dict) else \"\")' 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_P21; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CFGHEAD; timeout 14 sed -n '48,74p' $D/data/Config.java | head -c 1100; echo Z_POLLONCE; timeout 14 grep -nA30 'pollOnce' $D/data/state/TermuxExporter.java | head -40 | head -c 1600; echo Z_CFGKEYS; timeout 16 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame/config/config_v2.json\")); print(\"T\",type(d).__name__,\"N\",len(d)); print(\"K\",list(d.keys())[:14] if isinstance(d,dict) else \"\")' 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:33:29Z",
+  "request_id": "e9242a3f-3e86-4944-88ae-1e10acbd5ebb"
+}
