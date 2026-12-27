@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P44; D=/data/data/com.termux/files/home/Sesame-AG; O=$D/app/build/outputs/apk/debug; echo Z_DEXSTR; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"SF\",d.count(\"sensitiveFields\"),\"KW\",d.count(\"sensitiveKeywords\"),\"FLAT\",d.count(\"flat mapping built\"))' 2>&1 | head -c 110; echo Z_INSTALL; timeout 70 su -c \"cmd package install -r --user 0 $O/Sesame-TK-universal-0.9.9-debug.apk\" </dev/null 2>&1 | head -c 140; echo; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 110; echo; sleep 10; timeout 14 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo END",
+  "cmd": "echo SES_P44; D=/data/data/com.termux/files/home/Sesame-AG; O=$D/app/build/outputs/apk/debug; echo Z_DEXSTR; timeout 25 python3 -c 'import zipfile; z=zipfile.ZipFile(\"/data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"); d=\"\".join(z.read(n).decode(\"utf8\",\"ignore\") for n in z.namelist() if n.endswith(\".dex\")); print(\"SF\",d.count(\"sensitiveFields\"),\"KW\",d.count(\"sensitiveKeywords\"),\"FLAT\",d.count(\"flat mapping built\"))' 2>&1 | head -c 110; echo Z_INSTALL; timeout 70 su -c \"cmd package install -r --user 0 $O/Sesame-TK-universal-0.9.9-debug.apk\" </dev/null 2>&1 | head -c 140; echo; echo Z_RESTART; timeout 15 su -c 'am force-stop com.eg.android.AlipayGphone' </dev/null >/dev/null 2>&1; timeout 15 su -c 'am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin' </dev/null 2>&1 | head -c 110; echo; sleep 10; timeout 14 python3 $D/serve-debug/p68_alipay_probe.py </dev/null >/dev/null 2>&1; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T08:54:31Z",
+  "request_id": "d7dd3d58-203e-4169-a18e-22e258ea7798"
+}
