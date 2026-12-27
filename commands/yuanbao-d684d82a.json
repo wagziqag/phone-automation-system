@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P20; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CONFIG; timeout 14 sed -n '74,92p' $D/data/Config.java | head -c 900; echo Z_TE; timeout 14 grep -nE 'PORT|port|ServerSocket|handle|19997|accept|start|STATE_DIR' $D/data/state/TermuxExporter.java | head -24 | head -c 1000; echo Z_FLATTRY; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); sf=set(d.get(\"sensitiveFields\",[])); kw=d.get(\"sensitiveKeywords\",[]); s=d.get(\"sections\",{}); flat={}\nfor sec,v in s.items():\n    mc=v.get(\"modelClass\",\"\")\n    for k,f in (v.get(\"fields\") or {}).items():\n        fn=f.get(\"fieldName\") or k.split(\".\")[-1]\n        if fn in sf or any(x in (mc+\".\"+fn).lower() for x in kw): continue\n        fid=\"feature:\"+sec+\":\"+fn\n        flat[fid]={\"model\":mc,\"field\":fn}\nprint(\"FLAT\",len(flat),\"EX\",list(flat.items())[:3]); print(\"HIT_COLLECT\",flat.get(\"feature:AntForest:collectEnergy\"))' 2>&1 | head -c 700; echo END",
+  "cmd": "echo SES_P20; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_CONFIG; timeout 14 sed -n '74,92p' $D/data/Config.java | head -c 900; echo Z_TE; timeout 14 grep -nE 'PORT|port|ServerSocket|handle|19997|accept|start|STATE_DIR' $D/data/state/TermuxExporter.java | head -24 | head -c 1000; echo Z_FLATTRY; timeout 18 python3 -c 'import json; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); sf=set(d.get(\"sensitiveFields\",[])); kw=d.get(\"sensitiveKeywords\",[]); s=d.get(\"sections\",{}); flat={}\nfor sec,v in s.items():\n    mc=v.get(\"modelClass\",\"\")\n    for k,f in (v.get(\"fields\") or {}).items():\n        fn=f.get(\"fieldName\") or k.split(\".\")[-1]\n        if fn in sf or any(x in (mc+\".\"+fn).lower() for x in kw): continue\n        fid=\"feature:\"+sec+\":\"+fn\n        flat[fid]={\"model\":mc,\"field\":fn}\nprint(\"FLAT\",len(flat),\"EX\",list(flat.items())[:3]); print(\"HIT_COLLECT\",flat.get(\"feature:AntForest:collectEnergy\"))' 2>&1 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:31:51Z",
+  "request_id": "d684d82a-3231-4372-b9a1-08794facb45f"
+}
