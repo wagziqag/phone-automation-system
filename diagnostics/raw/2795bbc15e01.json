@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T09:10:49Z",
+  "schema_version": "2",
+  "cmd_id": "2795bbc15e01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2795bbc15e01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V59E_BEGIN]\n[V59E_BEGIN]\n[V59E_JSON] {\"desk\": {\"status\": 200, \"bytes\": 11253, \"kw\": {\"world.json?t=\": 1, \"setInterval\": 4, \"bubble\": 11, \"pointer-events:none\": 2, \"onclick\": 4, \"game\": 0, \"build\": 0, \"slots\": 0, \"mute\": 0, \"AVATAR_REGISTRY\": 0, \"ACTION_TRACK\": 0, \"addEventListener\": 0}}, \"dump\": {\"status\": 200, \"pkg\": null, \"no_root\": null, \"clickable\": 0, \"keys\": [\"err\", \"ok\"]}, \"lx_proc\": [], \"mi9_proc\": [\"11523 /data/data/com.termux/files/usr/bin/sh -c echo [V59E_BEGIN]; echo [V59E_BEGIN]; timeout 60 python3 -c ' import json,urllib.request,subprocess def g(u,n=12000,t=4):  try:   with urllib.request.urlopen(u,timeout=t) as r:return r.status,r.read(n).decode(\\\"utf-8\\\",\\\"ignore\\\")  except Exception as e:return 0,type(e).__name__ O={} s,d=g(\\\"http://192.168.43.103:18917/desk\\\");O[\\\"desk\\\"]={\\\"status\\\":s,\\\"bytes\\\":len(d) if isinstance(d,str) else 0} if isinstance(d,str) and d:O[\\\"desk\\\"][\\\"kw\\\"]={k:d.count(k) for k in (\\\"world.json?t=\\\",\\\"setInterval\\\",\\\"bubble\\\",\\\"pointer-events:none\\\",\\\"onclick\\\",\\\"game\\\",\\\"build\\\",\\\"slots\\\",\\\"mute\\\",\\\"AVATAR_REGISTRY\\\",\\\"ACTION_TRACK\\\",\\\"addEventListener\\\")} s2,dm=g(\\\"http://192.168.43.103:18917/dump\\\");O[\\\"dump\\\"]={\\\"status\\\":s2} if isinstance(dm,str) and dm.startswith(\\\"{\\\"):  try:j=json.loads(dm);O[\\\"dump\\\"].update({\\\"pkg\\\":j.get(\\\"pkg\\\"),\\\"no_root\\\":j.get(\\\"no_root\\\"),\\\"clickable\\\":sum(1 for x in (j.get(\\\"nodes\\\") or []) if x.get(\\\"click\\\")),\\\"keys\\\":sorted(j.keys())[:12]})  except Exception as e:O[\\\"dump\\\"][\\\"parse\\\"]=type(e).__name__ A=[\\\"adb\\\",\\\"-s\\\",\\\"192.168.43.103:5555\\\",\\\"exec-out\\\"] try:  r=subprocess.run(A+[\\\"ps -A | grep -E \\\\\\\"18919|18918|ttsd_piper|sherpa_tts\\\\\\\"\\\"],capture_output=True,text=True,timeout=20)  O[\\\"lx_proc\\\"]=(r.stdout or \\\"\\\").splitlines()[:12] except Exception as e:O[\\\"lx_proc\\\"]=type(e).__name__ try:  r=subprocess.run([\\\"pgrep\\\",\\\"-af\\\",\\\"ttsd_piper|ttsd_kokoro|sherpa_tts\\\"],capture_output=True,text=True,timeout=15)  O[\\\"mi9_proc\\\"]=(r.stdout or \\\"\\\").splitlines()[:12] except Exception as e:O[\\\"mi9_proc\\\"]=type(e).__name__ print(\\\"[V59E_JSON] \\\"+json.dumps(O,ensure_ascii=True)[:2600]) ' </dev/null; echo [V59E_END]; echo END; echo [V59E_END]; echo END\", \"11524 timeout 60 python3 -c  import json,urllib.request,subprocess def g(u,n=12000,t=4):  try:   with urllib.request.urlopen(u,timeout=t) as r:return r.status,r.read(n).decode(\\\"utf-8\\\",\\\"ignore\\\")  except Exception as e:return 0,type(e).__name__ O={} s,d=g(\\\"http://192.168.43.103:18917/desk\\\");O[\\\"desk\\\"]={\\\"status\\\":s,\\\"bytes\\\":len(d) if isinstance(d,str) else 0} if isinstance(d,str) and d:O[\\\"desk\\\"][\\\"kw\\\"]={k:d.count(k) for k in (\\\"world.json?t=\\\",\\\"setInterval\\\",\\\"bub\n[V59E_END]\nEND\n[V59E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T09:10:44Z",
+    "elapsed_ms": 1060,
+    "cmd_sha256": "70e4366446c4bc16",
+    "cmd_len": 1591,
+    "cmd_head": "echo [V59E_BEGIN]; echo [V59E_BEGIN]; timeout 60 python3 -c "
+  }
+}
