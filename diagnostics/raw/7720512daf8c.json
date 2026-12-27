@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T08:49:09Z",
+  "schema_version": "2",
+  "cmd_id": "7720512daf8c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7720512daf8c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 2,
+    "stdout": "[V58C_BEGIN]\n[V58C_BEGIN]\n[V58C_JSON] {\"kw_files\": {\"DUAL_DIALOG_MUTE\": [], \"mute\": [\"a1.sh\", \"bubfeed.py\", \"capsule_rules.py\", \"vol2.py\", \"xfyun_incremental_rules.json\", \"zprobe_p1.sh\"], \"speaker\": [\".yb46c.sh\", \".yb_p39a.sh\", \"a1.sh\", \"a2.sh\", \"koko_aud.py\", \"koko_diag.py\"], \"voice_map\": [], \"minigame\": [\".yb58a_mi.py\"], \"games\": [], \"pointer-events:none\": [\".yb55b_lx.py\", \"av17.html\", \"av18.html\", \"avatar.html\", \"avatar_fixed.html\", \"desk3.html\"], \"tap\": [\"desktop_dual.html\", \"diag.py\", \"estop_patch.py\", \"fix_gest.py\", \"ifly2.py\", \"l0.json\"]}, \"desk\": [200, 895, 0, 0, 0], \"tap\": [200, \"bad_xy -1,-1\"], \"face\": [200, \"ok state=idle text=\"], \"tts_cfg.json\": \"{\\\"mode\\\": \\\"edge\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}\", \"koko_aud.py\": \"#!/usr/bin/env python3\\n# -*- coding: utf-8 -*-\\n\\\"\\\"\\\"Kokoro v1.1-zh \\u4e2d\\u6587 speaker \\u8bd5\\u542c\\u4e32 + \\u7ebf\\u7a0b\\u5bf9\\u6bd4\\\"\\\"\\\"\\nimport os, sys, time, wave, array\\nimport sherpa_onnx\\n\\nD = os.path.expanduser(\\\"~/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1\\\")\\nOUT = os.path.expanduser(\\\"~/koko_audition.wav\\\")\\nTXT = \\\"\\u4f60\\u597d\\uff0c\\u6211\\u662f\\u54c8\\u9c81\\uff0c\\u5f88\\u9ad8\\u5174\\u8ba4\\u8bc6\\u4f60\\u3002\\\"\\n\\n# speaker_na\"}\n[V58C_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 25: Syntax error: \";\" unexpected\n",
+    "timestamp": "2026-12-27T08:49:02Z",
+    "elapsed_ms": 1313,
+    "cmd_sha256": "1f8c77623e5647c3",
+    "cmd_len": 1287,
+    "cmd_head": "echo [V58C_BEGIN]; echo [V58C_BEGIN]; timeout 60 python3 -c "
+  }
+}
