@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P18; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LOADMAP; timeout 14 grep -nB4 -A22 'loadMapping' $D/data/state/TermuxExporter.java | head -36 | head -c 1500; echo Z_SNAPSHOT; timeout 14 grep -nE 'public |capture|restore|putExtensionEnabled' $D/autoresearch/ConfigSnapshot.java | head -20 | head -c 800; echo Z_SENS; timeout 18 python3 -c 'import json,collections; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); s=d.get(\"sections\",{}); print(\"SECTIONS\",list(s.keys())); tot=sens=0; ex=[]\nfor sec,v in s.items():\n    for k,f in (v.get(\"fields\") or {}).items():\n        tot+=1\n        if f.get(\"sensitive\"): sens+=1\n        elif tot<9: ex.append((sec,v.get(\"modelClass\"),f.get(\"fieldName\")))\nprint(\"FIELDS\",tot,\"SENS\",sens,\"EX\",ex)' 2>&1 | head -c 900; echo END",
+  "cmd": "echo SES_P18; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_LOADMAP; timeout 14 grep -nB4 -A22 'loadMapping' $D/data/state/TermuxExporter.java | head -36 | head -c 1500; echo Z_SNAPSHOT; timeout 14 grep -nE 'public |capture|restore|putExtensionEnabled' $D/autoresearch/ConfigSnapshot.java | head -20 | head -c 800; echo Z_SENS; timeout 18 python3 -c 'import json,collections; d=json.load(open(\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/feature_mapping.json\")); s=d.get(\"sections\",{}); print(\"SECTIONS\",list(s.keys())); tot=sens=0; ex=[]\nfor sec,v in s.items():\n    for k,f in (v.get(\"fields\") or {}).items():\n        tot+=1\n        if f.get(\"sensitive\"): sens+=1\n        elif tot<9: ex.append((sec,v.get(\"modelClass\"),f.get(\"fieldName\")))\nprint(\"FIELDS\",tot,\"SENS\",sens,\"EX\",ex)' 2>&1 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T03:29:17Z",
+  "request_id": "94ac52bf-d8ab-47d1-9d23-10eb6283a9d0"
+}
