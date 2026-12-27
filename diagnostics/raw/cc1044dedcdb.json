@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-27T03:33:12Z",
+  "schema_version": "2",
+  "cmd_id": "cc1044dedcdb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cc1044dedcdb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P20\nZ_CONFIG\n                        Log.printStackTrace(e);\n                    }\n                    newModelFields.addField(configModelField);\n                }\n            } else {\n                // 如果没有找到对应的模型字段，则直接添加配置字段\n                for (ModelField<?> configModelField : configModelFields.values()) {\n                    newModelFields.addField(configModelField);\n                }\n            }\n            modelFieldsMap.put(modelCode, newModelFields);\n        }\n    }\n\n    /**\n     * 检查是否存在指定的模型字段\n     *\n     * @param modelCode 模型代码\n     * @return 是否存在该模型字段\nZ_TE\n3:import android.content.Context;\n5:import org.json.JSONObject;\n7:import java.io.File;\n8:import java.io.FileInputStream;\n9:import java.io.FileOutputStream;\n10:import java.nio.channels.FileLock;\n11:import java.nio.charset.StandardCharsets;\n12:import java.util.concurrent.Executors;\n13:import java.util.concurrent.ScheduledExecutorService;\n14:import java.util.concurrent.TimeUnit;\n22:public final class TermuxExporter {\n27:    private TermuxExporter() {\n31:    public static synchronized void start() {\n36:            Thread t = new Thread(r, \"TermuxExporter\");\n40:        scheduler.scheduleWithFixedDelay(TermuxExporter::pollOnce, 5, POLL_MS, TimeUnit.MILLISECONDS);\n100:                        String raw = readFile(new File(ExploreConfig.STATE_DIR, \"shizuku_status.json\"));\n113:                    resp.put(\"state_dir\", ExploreConfig.STATE_DIR);\n128:                        fansirsqi.xposed.sesame.extension.jshook.JsHookAdapter.report(\n285:        start();\nZ_FLATTRY\nFLAT 106 EX [('feature:AntForest:collectEnergy', {'model': 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'field': 'collectEnergy'}), ('feature:AntForest:energyRain', {'model': 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'field': 'energyRain'}), ('feature:AntForest:collectWateringBubble', {'model': 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'field': 'collectWateringBubble'})]\nHIT_COLLECT {'model': 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'field': 'collectEnergy'}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-27T03:33:08Z",
+    "elapsed_ms": 134,
+    "cmd_sha256": "d55cbfbf695a5d0e",
+    "cmd_len": 1067,
+    "cmd_head": "echo SES_P20; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
