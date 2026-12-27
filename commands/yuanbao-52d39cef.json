@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P41R1; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c 'import sqlite3,glob,os\nfs=[f for f in glob.glob(\"'$B'/modules_config.db.bak_solo_*\") if f[-1].isdigit()]\nf=max(fs,key=os.path.getmtime); print(\"DB\",os.path.basename(f),os.path.getsize(f))\nc=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True)\nprint(\"M795\",list(c.execute(\"select * from modules where mid=795\")))\nprint(\"S795\",list(c.execute(\"select * from scope where mid=795\")))\nprint(\"UID999\",list(c.execute(\"select * from scope where user_id=999\")))\nprint(\"UIDDIST\",list(c.execute(\"select user_id,count(*) from scope group by user_id\")))' 2>&1 | head -c 900; echo END",
+  "cmd": "echo SES_P41R1; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 python3 -c 'import sqlite3,glob,os\nfs=[f for f in glob.glob(\"'$B'/modules_config.db.bak_solo_*\") if f[-1].isdigit()]\nf=max(fs,key=os.path.getmtime); print(\"DB\",os.path.basename(f),os.path.getsize(f))\nc=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True)\nprint(\"M795\",list(c.execute(\"select * from modules where mid=795\")))\nprint(\"S795\",list(c.execute(\"select * from scope where mid=795\")))\nprint(\"UID999\",list(c.execute(\"select * from scope where user_id=999\")))\nprint(\"UIDDIST\",list(c.execute(\"select user_id,count(*) from scope group by user_id\")))' 2>&1 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-27T10:07:21Z",
+  "request_id": "52d39cef-d2e1-4098-ab1e-9c966b7c7182"
+}
