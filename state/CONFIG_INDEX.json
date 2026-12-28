@@ -822,5 +822,47 @@
     },
     "order": "0 fetch daemon.out traceback full + hb real path + tinymix read-only to locate PermissionError (same origin as v19 B3.1 nine probes but NO replay; nod before 4-tier reversible gradient) -> 1 fix capture write path / restore sayd 18912 so P0 returns -> 2 probe /world real read-write face (GET source + ?set= landing + sync point with world.json) -> 3 worldgen default write + 300s survival + readback (X21) -> 4 plan gate + register CONFIG_MANIFEST/CAPABILITY_CATALOG/CONFIG_INDEX (Asset Registry shape) -> 5 publish world_content.json 2nd face + inline desktop_v3.html wiring (.bak + lx_recover rollback) -> 6 THEN STAT before/after + /dev kind distribution + user eye-green = effect green. Step 5 MUTEX with A6 black-block self-check / v61 minigame injection / install grayscale; coordinate concurrent writers (res/avatar.html still being modified) first.",
     "honest": "3 NEW-mark READ-ONLY probes ALL ok exit=0 + REPO SYNC ONLY; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO takeover play, NO replay; only non-pure-read actions = 'am start -a VIEW' Intent test (screen metrics unchanged) + temp yb63.png (deleted), both NOT touching existing config/process; zero new port. P63A stdout 4000-cap truncation -> P63B NEW mark NOT replay. Demo files NOT pushed to device (single command <=4000 chars, 13.5KB base64 infeasible), their effect is LOCAL node --check only NOT real-screen verification; share body via user_doc URLs NOT fetched; .208 GOOOUU-Car three U .132 ESP32-S3-CAM; two tokens plaintext"
+  },
+  "section_18_fix_and_polish_v64": {
+    "name": "FIX_AND_POLISH_TWO_REAL_DEVICE_PATCHES",
+    "state": "6 NEW-mark batches / 5 ok exit=0; 2 REAL reversible device-side .py patches with backups+compile+rollback + long-run verified; 3rd thread source-explained; ledger registered; visual wiring STILL NOT done",
+    "channel": "A unavailable gitee 403 -> channel_fallback; B-probe receipts/9cfc1daa99af ok exit=0 02:53:13Z; P64A NO marked receipt (run success / output pending, catcher-target blind spot) -> NEW mark P64B receipts/ec9088fff9b4 ok exit=0 02:57:21Z (NOT replay); P64C receipts/0ef73ae9ca3f ok exit=0 03:00:37Z FIX1; P64D receipts/c25bb0b4862c ok exit=0 03:02:51Z recover+verify; P64E receipts/9a6782b747a6 ok exit=0 03:05:40Z long-run+worldgen source; P64F receipts/e4072b675ef7 ok exit=0 03:08:23Z FIX2",
+    "overturn": "v63 B1 guessed 'write path denied' WRONG. P64B got daemon.out traceback FULL: wake_daemon.py:616 main() -> :564 _lock=_single_instance() -> :548 s=_st.socket(_st.AF_INET,_st.SOCK_STREAM) -> socket.py:236 __init__ -> PermissionError [Errno 13]. It is SINGLE-INSTANCE-LOCK SOCKET CREATION denied in restricted Termux net context, exception escapes to main() top => process exits => capture/hb/pcm chain halts. ALSO probe-path error corrected: real hb.json = /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json (wake_daemon.py:88,106 LX_HB), NOT files/hb.json => v63 'HB -1' was WRONG PATH, not file disappearance",
+    "fix1": {
+      "file": "/data/data/com.termux/files/home/wake_daemon.py",
+      "patch": "line564 '_lock = _single_instance()' -> 'try:\\n        _lock = _single_instance()\\n    except (OSError, PermissionError):\\n        _lock = None'",
+      "backup": "wake_daemon.py.bak_YB64_20261228_110023 (39131B)",
+      "checks": "OLD_COUNT 1, ALREADY False, compile() OK, 39131->39204B (+73B ASCII), atomic os.replace, copymode",
+      "restart": "precise TERM old pid 2683 -> rely on v35-stamped lxwatch2 self-heal; P64C 12s window AFTER [] N=0 was just too short, P64D confirmed lxwatch2 pulled back pid 15251",
+      "rollback": "cp /data/data/com.termux/files/home/wake_daemon.py.bak_YB64_20261228_110023 /data/data/com.termux/files/home/wake_daemon.py",
+      "long_run": "P64D HBF ts 1798426964 quiet26 -> 1798426969 quiet36 CHANGED True, PCM 13->14 AGE0, state zero->gated; P64E T0 (03:05:17Z) HB ts1798427115 rms9 peak1048 quiet317 PCM AGE2 DAEMON15251 N1; T22 HB ts1798427139 rms1 peak16 quiet337 PCM AGE0 DAEMON15251 N1; daemon.out 7908B CONSTANT (no new PermissionError); hb.ts +24s matches sample interval, rms/peak ambient fluctuation, state zero/gated normal migration => CAPTURE CHAIN RESTORED + daemon single-instance stable; /dev seq=141->14 per-process counter reset re-stamped; quiet reset from 299 consistent with 'silent but always sampling'",
+      "causal_limit": "fix1 + capture recovery are SAME-BATCH strong correlation, >5min long run and causal isolation still pending; NOT claimed as proven sole cause"
+    },
+    "fix2": {
+      "file": "/data/data/com.termux/files/home/worldgen.py",
+      "source_stamped": "164 lines: G115 def push(world):, G119 if isinstance(old,dict) and old.get('mode'):, G120 world['mode']=old['mode'], G136 return post(LX + '/world?set=' + q)",
+      "why": "G119 only retains mode when OLD face already has it => v55 OLD_MODE None / v63 default0 root cause = 'retain old value != field exists'; G136 writes the /world?set= ENDPOINT face => EXPLAINS v63 B2 (endpoint home/895~1138B != world.json file garden/963B) because worldgen pushes CtlServer dynamic endpoint, while the file is another face; cannot generalize from v53 '/desk byte-equal desktop_v3.html'",
+      "patch": "def push(world): -> 'def push(world):\\n    world.setdefault(\"mode\", \"world\")  # X21 YB64F: default write, retain-old != field exists'",
+      "backup": "worldgen.py.bak_YB64F_20261228_110823 (5733B)",
+      "checks": "OLD count1 HASDEF False, compile() OK, 5733->5827B, VERIFY True, 18901 /health 200 unaffected",
+      "rollback": "cp /data/data/com.termux/files/home/worldgen.py.bak_YB64F_20261228_110823 /data/data/com.termux/files/home/worldgen.py",
+      "pending": "NO evolution round actively triggered, so '300s survival + readback mode has value' NOT yet verified, declared pending next natural round"
+    },
+    "convergence": {
+      "B1": "FIXED + long-run stamped (root cause re-judged as socket-lock crash)",
+      "B2": "SOURCE-EXPLAINED via G136 endpoint face; endpoint read-write face itself still pending",
+      "B3": "default FIXED (300s survival pending); /dump no_root = permission fluctuation, untouched",
+      "v63_effect_negative": "UNCHANGED - local demos still not wired"
+    },
+    "not_done": [
+      "desktop_v3.html 11514B wiring still 0",
+      "haru_pair_walk_demo.html / av_evo_v3_pair_plan.json / haru_minigame_demo.html / haru_game_spec_v1.json STILL LOCAL files: not gated, not registered in CONFIG_MANIFEST, not published to world_content.json 2nd face => walk/gaze/deliberation/minigame still NO real-machine effect",
+      "concurrent writer still modifying res/avatar.html (v63 138809B/2953 lines) => coordinate before wiring",
+      "sayd STILL absent from process table, 18912=111; 18999=111",
+      "/world endpoint GET source + ?set= landing + sync point with world.json unresolved",
+      "worldgen 300s survival readback, /dump no_root root, fix1 >5min stability"
+    ],
+    "order": "0 observe one 300s round: readback /world endpoint mode has value and not overwritten (close X21) -> 1 probe /world real read-write face -> 2 restore sayd/18912 (DIFFERENT batch from this daemon fix) -> 3 plan gate + register CONFIG_MANIFEST/CAPABILITY_CATALOG/CONFIG_INDEX (Asset Registry shape) -> 4 publish world_content.json 2nd face + inline desktop_v3.html wiring (.bak+lx_recover rollback) -> 5 THEN STAT before/after + /dev kind distribution + user eye-green; step4 MUTEX with A6/v61 injection/install grayscale",
+    "honest": "REAL FIX ROUND: changed 2 device-side .py each with backup+compile+rollback, precise TERM once relying on existing self-heal; NO autostart/Magisk/boot/APK/config-dir/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO takeover play, NO replay, zero new port. P64A no marked receipt -> P64B NEW mark; P64C 12s AFTER [] = observation window too short NOT failed retry (P64D/E confirm stable). Sole P0 physical input face RESTORED but real-wake/reply chain NOT accepted this round; checklist green != screen green != listening green; .208 GOOOUU-Car three U .132 ESP32-S3-CAM; two tokens plaintext"
   }
 }
