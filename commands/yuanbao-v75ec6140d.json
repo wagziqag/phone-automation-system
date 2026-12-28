@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75E_BEGIN]; echo [V75E_BEGIN]; timeout 60 sh -c 'A=$(adb shell pm path com.lx04.capsule | tr -d \"\\r\"); P=${A#package:}; echo [APK] $P; adb shell \"grep -a -o -E assets/[A-Za-z0-9_./-]+ $P | sort -u | head -n 30\"'; echo [V75E_DESK]; timeout 50 python3 -c '\nimport urllib.request as U,hashlib\ntry:\n r=U.urlopen(\"http://192.168.43.103:18917/desk\",timeout=5);d=r.read().decode(\"utf-8\",\"ignore\")\n print(\"[DESK]\",r.status,len(d),hashlib.sha256(d.encode()).hexdigest()[:12])\nexcept Exception as e:print(\"[ERR]\",type(e).__name__)\n' </dev/null; echo [V75E_BOOTREF]; timeout 50 sh -c 'adb shell \"grep -l boot.json /sdcard/Android/data/com.lx04.capsule/files/res/*.js /data/data/com.termux/files/home/*.py 2>/dev/null | head -n 15\"'; echo [V75E_END]; echo END; echo [V75E_END]; echo END"
+}
