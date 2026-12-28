@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74G_BEGIN; L=http://192.168.43.103:18917; echo DESKLEN; curl -s --max-time 5 $L/desk|wc -c; echo DESKHEAD; curl -s --max-time 5 $L/desk|head -c 160; echo; echo REFS; curl -s --max-time 5 $L/desk|grep -oE \"android_asset|file:///|http://[0-9.:]+|getj|poll|world.json\"|sort|uniq -c|head -14; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo YB_P74G_END; echo YB_P74G_SEND_END",
+  "cmd": "echo YB_P74G_BEGIN; L=http://192.168.43.103:18917; echo DESKLEN; curl -s --max-time 5 $L/desk|wc -c; echo DESKHEAD; curl -s --max-time 5 $L/desk|head -c 160; echo; echo REFS; curl -s --max-time 5 $L/desk|grep -oE \"android_asset|file:///|http://[0-9.:]+|getj|poll|world.json\"|sort|uniq -c|head -14; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo YB_P74G_END; echo YB_P74G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:50:38Z",
+  "request_id": "ab81074f-3900-47f9-88c0-b0dd3771a4bb"
+}
