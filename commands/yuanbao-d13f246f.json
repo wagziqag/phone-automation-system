@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P76; B9=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone; echo Z_TOP; timeout 16 python3 -c 'import os,time\nB=\"'$B9'\"\nfor d in (\"\", \"sesame\", \"sesame/config\", \"sesame/log\", \"sesame-TK\", \"sesame-TK/explore\", \"sesame-TK/explore/state\", \"sesame-TK/explore/config\"):\n p=os.path.join(B,d); n=len([x for x in os.listdir(p) if os.path.isfile(os.path.join(p,x))]) if os.path.isdir(p) else -1\n print(\"DIR\",d or \"ROOT\",n,\"MTIME\",int(os.path.getmtime(p)) if os.path.isdir(p) else -1)' 2>&1 | head -c 700; echo Z_FILES; timeout 16 python3 -c 'import os,glob,time\nB=\"'$B9'\"; fs=[f for f in glob.glob(B+\"/**/*\",recursive=True) if os.path.isfile(f)]\nprint(\"TOTAL\",len(fs))\nfor f in sorted(fs,key=os.path.getmtime,reverse=True)[:14]: print(\"F\",os.path.relpath(f,B),os.path.getsize(f),int(time.time()-os.path.getmtime(f)))' 2>&1 | head -c 900; echo END",
+  "cmd": "echo SES_P76; B9=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone; echo Z_TOP; timeout 16 python3 -c 'import os,time\nB=\"'$B9'\"\nfor d in (\"\", \"sesame\", \"sesame/config\", \"sesame/log\", \"sesame-TK\", \"sesame-TK/explore\", \"sesame-TK/explore/state\", \"sesame-TK/explore/config\"):\n p=os.path.join(B,d); n=len([x for x in os.listdir(p) if os.path.isfile(os.path.join(p,x))]) if os.path.isdir(p) else -1\n print(\"DIR\",d or \"ROOT\",n,\"MTIME\",int(os.path.getmtime(p)) if os.path.isdir(p) else -1)' 2>&1 | head -c 700; echo Z_FILES; timeout 16 python3 -c 'import os,glob,time\nB=\"'$B9'\"; fs=[f for f in glob.glob(B+\"/**/*\",recursive=True) if os.path.isfile(f)]\nprint(\"TOTAL\",len(fs))\nfor f in sorted(fs,key=os.path.getmtime,reverse=True)[:14]: print(\"F\",os.path.relpath(f,B),os.path.getsize(f),int(time.time()-os.path.getmtime(f)))' 2>&1 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:49:28Z",
+  "request_id": "d13f246f-1292-49d5-8065-e597aad45a09"
+}
