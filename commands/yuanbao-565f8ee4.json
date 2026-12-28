@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P69B_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18919/health | head -c 240; echo; echo PIPER; grep -n \"sp=\\|sid\\|num_speakers\\|speaker\\|def tts\\|/tts\" $H/ttsd_piper.py | head -20; echo XIAO; grep -o \"num_speakers[^,}]*\\|sample_rate[^,}]*\\|phoneme_type[^,}]*\" $H/asr/tts_piper/vits-piper-zh_CN-xiao_ya-medium-int8/*.onnx.json | head -5; echo YB_P69B_END; echo YB_P69B_SEND_END",
+  "cmd": "echo YB_P69B_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18919/health | head -c 240; echo; echo PIPER; grep -n \"sp=\\|sid\\|num_speakers\\|speaker\\|def tts\\|/tts\" $H/ttsd_piper.py | head -20; echo XIAO; grep -o \"num_speakers[^,}]*\\|sample_rate[^,}]*\\|phoneme_type[^,}]*\" $H/asr/tts_piper/vits-piper-zh_CN-xiao_ya-medium-int8/*.onnx.json | head -5; echo YB_P69B_END; echo YB_P69B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:25:52Z",
+  "request_id": "565f8ee4-88d1-4030-bd77-fec23fa683fe"
+}
