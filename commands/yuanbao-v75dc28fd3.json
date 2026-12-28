@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75D_BEGIN]; echo [V75D_BEGIN]; timeout 60 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/models.json /sdcard/Android/data/com.lx04.capsule/files/res/scene.json\"'; echo [V75D_CTL]; timeout 50 sh -c 'adb shell \"head -n 18 /sdcard/Android/data/com.lx04.capsule/files/res/ctl.js\"'; echo [V75D_MANIFEST]; timeout 50 sh -c 'adb shell \"head -n 22 /sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json\"'; echo [V75D_END]; echo END; echo [V75D_END]; echo END"
+}
