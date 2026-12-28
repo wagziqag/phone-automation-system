@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:54:50Z",
+  "schema_version": "2",
+  "cmd_id": "c2d393f9756f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c2d393f9756f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P61\nPUT_OK\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/Sesame-AG/backup/p61_dex.py\", line 21, in <module>\n    r = subprocess.run([\"su\", \"-c\", \"/data/data/com.termux/files/usr/bin/python3 \" + S],\n                       capture_output=True, text=True, timeout=60)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 557, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1221, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 2152, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n    ~~~~~~~~~END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:54:44Z",
+    "elapsed_ms": 60308,
+    "cmd_sha256": "81c715ac2e12396c",
+    "cmd_len": 1206,
+    "cmd_head": "echo SES_P61; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
