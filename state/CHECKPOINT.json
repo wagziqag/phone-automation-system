@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_103x_v62",
-  "updated_at": "2026-12-28 10:3x CST (v62 AV_EVO v3 + Omni-IO fold)",
+  "checkpoint_id": "ckpt_20261228_110x_v63",
+  "updated_at": "2026-12-28 10:4x CST (v63 real-machine probe + effect analysis fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST (avatar.html 138174B still being modified). S0 refresh P62 pending with NEW marks -> S1 plan through gate (sha256+size_gate+schema_ver+L4 review) -> S2 register game_spec/AV_EVO into CONFIG_MANIFEST/CAPABILITY_CATALOG/CONFIG_INDEX (Asset Registry shape, registration NOT framework) -> S3 publish world_content.json 2nd face (fix worldgen default-write+300s survival+readback per v58 X21 FIRST) -> S4 inline desktop_v3.html wiring via patch with .bak + lx_recover rollback, DIFFERENT batch from A6 -> S5 user eye-green for walk/gaze/deliberation/dialog_mute + /dev kind=dialog_turn|build|dialog_mute. S4 MUTEX with A6 black-block self-check / v61 minigame injection / install grayscale. Highest yield elsewhere still E3 pre-synth cache (v60). Read state/CONFIG_INDEX.json sections 8/9/10/11/12/13/14/15/16 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "COORDINATE concurrent writers FIRST (res/avatar.html still being modified). 0 fetch daemon.out traceback + hb real path + tinymix read-only to locate PermissionError (same origin as v19 B3.1 nine probes, NO replay; nod before 4-tier reversible gradient) -> 1 fix capture write path / restore sayd 18912 so sole P0 returns -> 2 probe /world real read-write face (GET source + ?set= landing + sync with world.json) -> 3 worldgen default write + 300s survival + readback per v58 X21 -> 4 plan gate + register into CONFIG_MANIFEST/CAPABILITY_CATALOG/CONFIG_INDEX (Asset Registry shape) -> 5 publish world_content.json 2nd face + inline desktop_v3.html wiring (.bak + lx_recover rollback) -> 6 THEN STAT before/after + /dev kind distribution + user eye-green = effect green. Step 5 MUTEX with A6 black-block self-check / v61 minigame injection / install grayscale. Highest yield elsewhere still E3 pre-synth cache (v60). Read state/CONFIG_INDEX.json sections 8-17 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -193,7 +193,9 @@
     "v60_pending": "api.openai.com reachability / UDP face / 18919 generation timing / P60A e2e /play timing / 18999 root / worldgen default-write survival / front-screen eye-green; refresh with NEW marks",
     "v61_pending": "WebView versionName / desktop_v3.html game field / world.json game|slots / conf/*game* / worldgen default-write survival / 18999 root / front-screen eye-green; refresh with NEW marks",
     "v62_stamped": "res/avatar.html 138174B/2938 lines 7 params present; desktop_v3.html 11514B bubble11/drawWorld4/mode15/poll3 but mouthOpen/walkPhase/pairNote/proposal/game/build ALL 0; MI9 pool AV_EVO/limb_phases/sync_score/reward_hint/build_proposal/world_content/game_spec ALL 0; 18915 piper/max6/sid10, 18919 piper cache450 lex full sr16000, 18918 ok, SNAP1022; world.json garden 559B",
-    "v62_pending": "19050 MI9 ownership + chunks; MI9 pool MCP 161 files; DEG 48 substring false hits; 18912/18990 ->111 root; world.json tail; sync_score page-level reproduction; S5 wiring eye-green"
+    "v62_pending": "19050 MI9 ownership + chunks; MI9 pool MCP 161 files; DEG 48 substring false hits; 18912/18990 ->111 root; world.json tail; sync_score page-level reproduction; S5 wiring eye-green",
+    "v63_stamped": "res/avatar.html 138809B/2953 lines 7 params present (concurrent writer +635B/+15 lines since v62); desktop_v3.html 11514B byte-unchanged all wiring 0; /dev seq=40->51 cam motion only; STAT PRE138.6/POST138.1; MI9 pool 818 files AV_EVO 0; conf/17 MANIFEST 3254B",
+    "v63_pending": "daemon.out traceback full / hb real path / tinymix / /world real read-write face / worldgen X21 default / /dump no_root root / sayd restore / S5 wiring eye-green"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -548,10 +550,19 @@
       "haru_pair_walk_demo.html",
       "av_evo_v3_pair_plan.json",
       "state/CONFIG_INDEX.json section_16"
+    ],
+    "effect_v63": "NEGATIVE: demos local-only; desktop_v3.html 11514B 14 wiring keys 0; /dev only cam/motion; STAT PRE 138.6 == POST 138.1; AV_EVO v3 has NO real-machine visual/event effect yet",
+    "bug_v63_1": "HIGHEST: pcm AGE 773s + daemon.out PermissionError [Errno 13] + hb.json path -1 + /ear rms0; wake_daemon alive => new type process-alive-but-write-denied; co-occurrence only, no causal claim",
+    "bug_v63_2": "/world endpoint (home/895B) != world.json file (garden/963B); /desk IS byte-equal to desktop_v3.html => endpoints differ, probe read-write face before publishing",
+    "bug_v63_3": "/dump no_root (v58 once 200 node tree); WG old.get(mode)=1 default=0 => X21 default write still missing",
+    "guard_v63": "3 NEW-mark read-only receipts ALL ok exit=0 + REPO SYNC; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO replay; P63A 4000-cap truncation -> P63B NEW mark; only am-start VIEW Intent test + temp png deleted; zero new port",
+    "design_index_v63_files": [
+      "v63_真机排查与效果分析.md",
+      "state/CONFIG_INDEX.json section_17"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 64,
+  "ledger_offset": 65,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -615,6 +626,7 @@
     "v59": "receipts/4e50e3826816 + 0182c92f267e both ok exit=0 single-purpose read-only; P59A truncated at 4000 chars, P59B covered core; no device write claimed",
     "v60": "3 probes sent NO marked receipts => 已执行/输出待核; quantitative answer built ONLY on prior stamped receipts (P40D/v42/v46/v49/v59); no device verification claimed",
     "v61": "node --check OK + json.load OK + banned-token scan clean locally; P61A run-success NO marked receipt => 已执行/输出待核; no device verification claimed",
-    "v62": "receipts/17766bdc2063 + 3cf01fc9a689 + 560249c13ab6 all ok exit=0; P62A LX04 adb error:closed -> P62B NEW mark (NOT replay); node --check + json.load + banned-scan clean locally; NO device verification claimed"
+    "v62": "receipts/17766bdc2063 + 3cf01fc9a689 + 560249c13ab6 all ok exit=0; P62A LX04 adb error:closed -> P62B NEW mark (NOT replay); node --check + json.load + banned-scan clean locally; NO device verification claimed",
+    "v63": "receipts/e41420d37f32 + fd5c6c2fe8b2 + ae001e6a55f3 all ok exit=0; P63A truncated -> P63B NEW mark NOT replay; screen/event effect NEGATIVE => no device verification of AV_EVO v3 claimed"
   }
 }
