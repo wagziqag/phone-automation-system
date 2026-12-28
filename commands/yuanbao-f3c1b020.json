@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P67; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 340; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 240; echo Z_FILES; timeout 12 ls -l $B/solo_gate_final.json $B/solo_longwindow_report.json $B/feature_shape_shadow.json $B/namespace_bridge_shadow.json $B/namespace_bridge_options.md $B/p4_readonly_check.sh 2>&1 | awk '{print $5,$9}' | head -c 420; echo END",
+  "cmd": "echo SES_P67; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 340; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 240; echo Z_FILES; timeout 12 ls -l $B/solo_gate_final.json $B/solo_longwindow_report.json $B/feature_shape_shadow.json $B/namespace_bridge_shadow.json $B/namespace_bridge_options.md $B/p4_readonly_check.sh 2>&1 | awk '{print $5,$9}' | head -c 420; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:07:12Z",
+  "request_id": "f3c1b020-10c5-487b-a50e-cfae932d0813"
+}
