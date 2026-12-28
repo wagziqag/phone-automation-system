@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:24:20Z",
+  "schema_version": "2",
+  "cmd_id": "dbeae383f23b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dbeae383f23b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V69A2_BEGIN]\n[V69A_BEGIN]\n[V69A_JSON] {\"desk\": {\"bytes\": 8739, \"poll\": 3, \"status\": 200, \"world_json\": 1}, \"dev\": {\"body\": \"{\\\"ok\\\":true,\\\"seq\\\":105,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798428245837}\", \"status\": 200}, \"world_samples\": [{\"bytes\": 1152, \"chars\": [\"haru\", \"doll\"], \"games\": 0, \"keys\": [\"PAIR_WORLD\", \"chars\", \"evo\", \"gen\", \"greet\", \"note\", \"objects\", \"rev\", \"scene\", \"sceneBias\"], \"note\": \"\\u5348 \\u63a2\\u7d22 n=1033\", \"objects\": 9, \"pair\": 1, \"rev\": 1798427961, \"scene\": \"home\", \"status\": 200}, {\"bytes\": 1152, \"chars\": [\"haru\", \"doll\"], \"games\": 0, \"keys\": [\"PAIR_WORLD\", \"chars\", \"evo\", \"gen\", \"greet\", \"note\", \"objects\", \"rev\", \"scene\", \"sceneBias\"], \"note\": \"\\u5348 \\u63a2\\u7d22 n=1033\", \"objects\": 9, \"pair\": 1, \"rev\": 1798427961, \"scene\": \"home\", \"status\": 200}]}\n[V69A_END]\nEND\n[V69A2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:24:13Z",
+    "elapsed_ms": 4804,
+    "cmd_sha256": "c421cdea510ece9e",
+    "cmd_len": 1143,
+    "cmd_head": "echo [V69A2_BEGIN]; echo [V69A_BEGIN]; timeout 70 python3 -c"
+  }
+}
