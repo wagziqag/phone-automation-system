@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:58:25Z",
+  "schema_version": "2",
+  "cmd_id": "98354ac1c047",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "98354ac1c047",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V75F_BEGIN]\n[V75F_BEGIN]\n[V75F_BOOTHTML]\n<!DOCTYPE html><html><head><meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,user-scalable=no\">\n<title>LX04 hot page</title>\n<style>\nhtml,body{margin:0;height:100%;background:#0f1418;color:#dfeaf2;font:13px/1.7 sans-serif;overflow:hidden}\n.wrap{padding:20px 22px}\nh2{color:#ffb74d;font-size:17px;margin:0 0 10px}\ncode{background:#1b2530;padding:1px 5px;border-radius:3px;color:#8fd6ff;word-break:break-all}\n.btn{display:inline-block;margin-top:14px;padding:9px 16px;background:#2a6bd6;color:#fff;border-radius:7px;text-decoration:none;font-weight:bold}\n.tip{color:#7d8b98;margin-top:10px}\n</style></head><body><div class=\"wrap\">\n<h2>热更新页未加载</h2>\n<p>APK 内不内置页面，只做载体。请从 MI9 把页面推到热目录：</p>\n<p><code>/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html</code></p>\n<p>并在 <code>res/boot.json</code> 写 <code>{\"page\":\"avatar.html\"}</code></p>\n<p class=\"tip\">page 字段可指向任意文件名，改它即可切换页面或主题。</p>\n<a class=\"btn\" href=\"#\" onclick=\"location.reload();return false\">重新加载</a>\n</div></body></html>\n[V75F_END]\nEND\n[V75F_END]\nEND\n",
+    "stderr": "/system/bin/sh: syntax error: unexpected '('\n",
+    "timestamp": "2026-12-28T10:58:17Z",
+    "elapsed_ms": 3196,
+    "cmd_sha256": "c2c5ceb8dca7a118",
+    "cmd_len": 576,
+    "cmd_head": "echo [V75F_BEGIN]; echo [V75F_BEGIN]; timeout 60 sh -c 'A=$("
+  }
+}
