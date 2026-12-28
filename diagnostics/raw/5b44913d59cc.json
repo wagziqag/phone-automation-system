@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:56:44Z",
+  "schema_version": "2",
+  "cmd_id": "5b44913d59cc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5b44913d59cc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P80\nZ_SW\nSW AntMember.CollectStickers True False DIFF\nSW AntMember.beanExchangeBubbleBoost True True SAME\nSW AntMember.beanSignIn True True SAME\nSW AntMember.collectInsuredGold True True SAME\nSW AntMember.collectSesame True True SAME\nSW AntMember.collectSesameWithOneClick True True SAME\nSW AntMember.enable True True SAME\nSW AntMember.enableGameCenter True True SAME\nSW AntMember.enableGoldTicket True True SAME\nSW AntMember.enableGoldTicketConsume False True DIFF\nSW AntMember.enableZhimaTree True False DIFF\nSW AntMember.memberPointExchangeBenefit True False DIFF\nSW AntMember.memberSign True True SAME\nSW AntMember.memberTask True True SAME\nSW AntMember.merchantKmdk True True SAME\nSW AntMember.merchantMoreTask True True SAME\nSW AntMember.merchantSign True True SAME\nSW AntMember.rpcSignInClaim True True SAME\nSW AntMember.sesameAlchemy True False DIFF\nSW AntMember.sesameGrainExchange False False SAME\nSW AntMember.sesameTask False False SAME\nSW BaseModel.newRpc True True SAME\nSW GreenFinance.greenFinancePointFriend True True SAME\nZ_PROC\nZ_SCOPE\nBAK modules_config.db.live_1798367778\nS795 [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'fansirsqi.xposed.sesame', 0)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:56:37Z",
+    "elapsed_ms": 16166,
+    "cmd_sha256": "29f8d43f1453c5bb",
+    "cmd_len": 1279,
+    "cmd_head": "echo SES_P80; echo Z_SW; timeout 24 python3 -c 'import json\n"
+  }
+}
