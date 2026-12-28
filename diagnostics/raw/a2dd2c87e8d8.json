@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:13:19Z",
+  "schema_version": "2",
+  "cmd_id": "a2dd2c87e8d8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a2dd2c87e8d8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V71A_BEGIN]\n[V71A_BEGIN]\n[V71A_JSON] {\"adb\": {\"dev\": \"List of devices attached|192.168.43.103:5555\\tdevice\", \"rc\": 0}, \"cfg_index_http\": \"no route\", \"desk\": {\"HG.emit\": 0, \"bytes\": 5903, \"game\": 0, \"onclick\": 0, \"status\": 200}, \"ep/\": {\"body\": \"no route\", \"status\": 200}, \"ep/CONFIG_INDEX.json\": {\"body\": \"no route\", \"status\": 200}, \"ep/cfg\": {\"body\": \"{\\\"on\\\":true,\\\"model\\\":\\\"haru\\\\/haru_greeter_t03.model3.json\\\",\\\"zoom\\\":0.85,\\\"zoomMin\\\":0.\", \"status\": 200}, \"ep/config\": {\"body\": \"no route\", \"status\": 200}, \"ep/index\": {\"body\": \"no route\", \"status\": 200}, \"ep/set\": {\"body\": \"no route\", \"status\": 200}, \"ep/state\": {\"body\": \"no route\", \"status\": 200}, \"ep/state.js\": {\"body\": \"no route\", \"status\": 200}, \"lx_cfg_index\": {\"body\": \"\", \"rc\": 1}, \"lx_state\": {\"body\": \"\", \"rc\": 1}, \"world\": {\"bytes\": 1113, \"chars\": [\"haru\"], \"games\": 0, \"keys\": [\"chars\", \"game\", \"greet\", \"note\", \"objects\", \"rev\", \"scene\", \"v\"], \"objects\": 9, \"rev\": 1798431184, \"scene\": \"home\", \"status\": 200, \"v\": 2}}\n[V71A_END]\nEND\n[V71A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:13:09Z",
+    "elapsed_ms": 1161,
+    "cmd_sha256": "747fe9fddfc6e0cc",
+    "cmd_len": 1723,
+    "cmd_head": "echo [V71A_BEGIN]; echo [V71A_BEGIN]; timeout 70 python3 -c "
+  }
+}
