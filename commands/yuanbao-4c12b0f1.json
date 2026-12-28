@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P75B_BEGIN; python3 -c \"import urllib.request,subprocess,hashlib;d=urllib.request.urlopen(\\\"http://192.168.43.103:18917/desk\\\",timeout=6).read();print(\\\"DESK\\\",len(d),hashlib.sha1(d).hexdigest()[:12]);f=subprocess.check_output([\\\"adb\\\",\\\"exec-out\\\",\\\"cat\\\",\\\"/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\\\"]);print(\\\"FILE\\\",len(f),hashlib.sha1(f).hexdigest()[:12]);print(\\\"EQUAL\\\",d==f)\" 2>&1|head -5; echo YB_P75B_END; echo YB_P75B_SEND_END",
+  "cmd": "echo YB_P75B_BEGIN; python3 -c \"import urllib.request,subprocess,hashlib;d=urllib.request.urlopen(\\\"http://192.168.43.103:18917/desk\\\",timeout=6).read();print(\\\"DESK\\\",len(d),hashlib.sha1(d).hexdigest()[:12]);f=subprocess.check_output([\\\"adb\\\",\\\"exec-out\\\",\\\"cat\\\",\\\"/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\\\"]);print(\\\"FILE\\\",len(f),hashlib.sha1(f).hexdigest()[:12]);print(\\\"EQUAL\\\",d==f)\" 2>&1|head -5; echo YB_P75B_END; echo YB_P75B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T11:34:28Z",
+  "request_id": "4c12b0f1-043c-449c-bc47-f5981d6411fa"
+}
