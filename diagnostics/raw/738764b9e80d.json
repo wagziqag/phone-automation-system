@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:14:30Z",
+  "schema_version": "2",
+  "cmd_id": "738764b9e80d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "738764b9e80d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P109\nPUT_OK\nWROTE dual_root_watch.sh 712\nWATCH_ALIVE_BEFORE []\nWATCH_SPAWNED\nWATCH_ALIVE_AFTER ['16971', '16982']\nWATCH_LOG WATCH_START 1798452860 PID 16971 | \nWROTE 999_chain_shadow.py 1872\nSHADOW_RC 1\n999_SHADOW_BEGIN | CFG_FILES 6 ['explore_config.json', 'feature_mapping.json', 'rpc_fqn_map.json', 'rpc_param_contracts.json', 'rpc_risk_policy.json', 'rpc_whitelist_extra.json'] | POLICY rpc-native FAIL_CLOSED True C3_DENY 12 | MAPPING_SECTIONS 11 | CAL rpc_fqn_map.json 464 | CAL rpc_param_contracts.json 137 | \nREADY_UPDATED 2321\nVERDICT_OK 11136\nSKILL_OK 17532\nFINAL 2368 0 10246 inconclusive CS 534 67\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:14:23Z",
+    "elapsed_ms": 3520,
+    "cmd_sha256": "f84bb292d48104b3",
+    "cmd_len": 5319,
+    "cmd_head": "echo SES_P109; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
