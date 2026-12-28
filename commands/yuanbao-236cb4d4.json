@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P69C_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18918/health | head -c 180; echo; echo SG; grep -n \"18915\\|18918\\|18919\\|tts\\|guard\" $H/start-gateways.sh | head -16; echo GUARD; grep -n \"18915\\|18918\\|18919\\|restart\\|ttsd\\|curl\" $H/99-tts.sh | head -20; echo YB_P69C_END; echo YB_P69C_SEND_END",
+  "cmd": "echo YB_P69C_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18918/health | head -c 180; echo; echo SG; grep -n \"18915\\|18918\\|18919\\|tts\\|guard\" $H/start-gateways.sh | head -16; echo GUARD; grep -n \"18915\\|18918\\|18919\\|restart\\|ttsd\\|curl\" $H/99-tts.sh | head -20; echo YB_P69C_END; echo YB_P69C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:28:54Z",
+  "request_id": "236cb4d4-91fb-4049-9809-a48e483f4c6c"
+}
