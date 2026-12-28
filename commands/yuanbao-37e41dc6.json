@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P71; B=/data/data/com.termux/files/home/Sesame-AG/backup; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo Z_BRIDGE; timeout 25 python3 -c 'import json; d=json.load(open(\"'$B'/namespace_bridge_map.json\")); print(\"N\",d[\"bridge_total\"]); [print(e[\"ap_id\"],\"->\",e[\"feature_id\"],e[\"via\"]) for e in d[\"entries\"]]; print(\"GATE\",d[\"gate_shadow\"]); print(\"WEAK\",d[\"module_section_only_no_1to1\"])' 2>&1 | head -c 1300; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 340; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 240; echo Z_PROC; timeout 12 ps -A -o pid,args 2>/dev/null | grep -E 'explore_server|gate_tick|p68_keep|p68_alipay' | grep -v grep | head -6 | head -c 300; echo END",
+  "cmd": "echo SES_P71; B=/data/data/com.termux/files/home/Sesame-AG/backup; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo Z_BRIDGE; timeout 25 python3 -c 'import json; d=json.load(open(\"'$B'/namespace_bridge_map.json\")); print(\"N\",d[\"bridge_total\"]); [print(e[\"ap_id\"],\"->\",e[\"feature_id\"],e[\"via\"]) for e in d[\"entries\"]]; print(\"GATE\",d[\"gate_shadow\"]); print(\"WEAK\",d[\"module_section_only_no_1to1\"])' 2>&1 | head -c 1300; echo Z_HOST; timeout 40 sh $B/host_online_check.sh 2>&1 | head -c 340; echo Z_DOD; timeout 40 bash $B/dod_verify.sh 2>&1 | head -c 240; echo Z_PROC; timeout 12 ps -A -o pid,args 2>/dev/null | grep -E 'explore_server|gate_tick|p68_keep|p68_alipay' | grep -v grep | head -6 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:25:14Z",
+  "request_id": "37e41dc6-b038-40dc-b34a-b9b35b497d82"
+}
