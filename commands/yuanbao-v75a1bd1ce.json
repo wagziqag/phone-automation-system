@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75A_BEGIN]; echo [V75A_BEGIN]; timeout 60 sh -c 'adb shell \"pm path com.lx04.capsule\"'; echo [V75A_ASSETS]; timeout 60 sh -c 'adb shell \"grep -n -E \\\"getj|world.json|poll\\(|WORLD_VIEW|SCENE_ROUTE|file://|loadUrl|desktop_v3|res/\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html | head -n 35\"'; echo [V75A_DIRS]; timeout 50 sh -c 'adb shell \"ls -1 /sdcard/Android/data/com.lx04.capsule/files/res/ /sdcard/Android/data/com.lx04.capsule/files/conf/\"'; echo [V75A_END]; echo END; echo [V75A_END]; echo END"
+}
