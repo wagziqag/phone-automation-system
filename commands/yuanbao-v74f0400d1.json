@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V74F_BEGIN]; echo [V74F_BEGIN]; timeout 50 sh -c 'adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/world.json\"'; echo [V74F_JSON]; timeout 50 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/world.json\"'; echo [V74F_EP]; timeout 50 python3 -c '\nimport json,urllib.request as U\ntry:\n r=U.urlopen(\"http://192.168.43.103:18917/world\",timeout=5);w=r.read().decode(\"utf-8\",\"ignore\")\n j=json.loads(w);print(\"[EP]\",j.get(\"rev\"),j.get(\"mode\"),j.get(\"v\"),sorted(j.keys()))\nexcept Exception as e:print(\"[EP_ERR]\",type(e).__name__)\n' </dev/null; echo [V74F_END]; echo END; echo [V74F_END]; echo END"
+}
