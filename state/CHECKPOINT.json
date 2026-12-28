@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_115x_v66",
-  "updated_at": "2026-12-28 11:4x CST (v66 defix discovery reconcile fold)",
+  "checkpoint_id": "ckpt_20261228_120x_v67",
+  "updated_at": "2026-12-28 12:0x CST (v67 phrase-lex + LEX_MODE correction fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "CHANNEL RECOVERY FIRST: catcher-target occupied -> fetch P66A/B/C outputs with NEW marks (NOT replay): defix() full + call site, LEX_MODE occurrences, phrase-level script list + word-table format, product format (.onnx.json phoneme_type/sample_rate/num_speakers, lexicon-zh.txt head, cache wav header), real source of 18919 /health lex=full => decides overturn stamping, piper vs cfg.max. STILL AWAIT NOD on v65 P1 (worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" with .bak_YB65P1_*+compile+rollback) to close X21; after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline wiring (.bak+lx_recover rollback, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912 + 18999 + real-person P0 acceptance. Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-20 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "STILL EVIDENCE-FIRST-NOD-LATER. P1 fetch P67F outputs with NEW ULTRA-SHORT marks (lex_phrase_full.txt head base64, .onnx.json phoneme_type/sample_rate/num_speakers, /world mode/_wg_ver => X21 not refreshed). P2 AWAIT NOD on v65 P1: worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" (.bak_YB65P1_* + compile + rollback) to close X21; after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline (.bak+lx_recover rollback, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912 + 18999 + real-person P0 acceptance. P3 phrase-lex governance (cmp_phrase.py coverage + OOV 台/灯/吧 entries) is PRODUCT change => separate human review + size_gate/sha, MUTEX with A6/v61/install; NEVER change lex table AND ttsd_piper.py same batch (OOV attribution). P4 ops card: LEX_MODE is COLD param requiring RESTART, not a hot switch. Keep future probes ULTRA-SHORT pure-shell (catcher one-target-at-a-time). Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-21 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -201,7 +201,9 @@
     "v65_stamped": "fix1 AGE1340s daemon15251 hb ts1798428163 PCM13 AGE0 log7908B constant; DUMP 200 node tree; /world rev1798428262 mode None scene home gen2704 objs9 len1216; world.json rev1798427961 mode None scene garden len1276; SNAP1034; WG5827 DEF1; AV138809 DESK11514 PATCH True; DEV seq98->113 cam/motion only",
     "v65_pending": "/proc starttime route BLOCKED by permission; worldgen old-code-vs-whitelist binary; /world GET source + ?set= landing; start-gateways full startup lines; sayd/18912 + 18999; S5 wiring eye-green",
     "v66_stamped": "NO new measured number this round (3 batches no receipts). Historical baseline: 18919 /tts 1ch/16000/s16, cache:450 LIVE (v63), v62 GEN 6ms/12710B, v45 edge 126030B 44B+34B chunk, 18911 /play returns string ok, v46 two absolute lexicon paths rms 0->3283",
-    "v66_pending": "P66A/B/C outputs (defix full, LEX_MODE, phrase scripts, product format); /health lex=full real source; v65 P1 _wg_ver self-report awaiting nod; X21 300s mode=None; /world read-write face; sayd/18912 + 18999; S5 wiring eye-green"
+    "v66_pending": "P66A/B/C outputs (defix full, LEX_MODE, phrase scripts, product format); /health lex=full real source; v65 P1 _wg_ver self-report awaiting nod; X21 300s mode=None; /world read-write face; sayd/18912 + 18999; S5 wiring eye-green",
+    "v67_stamped": "ttsd_piper.py 6726B Dec28 11:26 (LEX_MODE=env PIPER_LEX mixed / cfg piper_lex / LEX_MAP / lexicon=LEX / md5 PY5|text|sp|GAIN|LEX_MODE / health lex+lex_file+lex_count); 12 lex_* tables; mk_phrase_lex.py + gen_lex_phrase_full.py format; piper_phrase.log OOV 台/灯/吧; catcher target cd1546aed436",
+    "v67_pending": "P67F outputs (lex_phrase_full head / onnx.json fields / world mode+_wg_ver); 5 script internals; LEX_MAP full + LEX_COUNT; 12 table sizes; piper_lex cfg value; v65 P1 awaiting nod; X21 300s mode=None; /world face; sayd/18912+18999; S5 wiring eye-green"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -594,10 +596,20 @@
     "design_index_v66_files": [
       "v66_defix发现分栏与待核清单.md",
       "state/CONFIG_INDEX.json section_20"
+    ],
+    "correction_v67": "LEX_MODE NOT cache-marker-only: LEX_MAP->LEX abs path->lexicon=LEX into sherpa VITS (:24/:71), but STARTUP-FROZEN; runtime change only alters :88 md5 cache key => all cache invalidated NOT lexicon switch, RESTART required; /health lex=LEX_MODE with lex_file/lex_count cross-check. v66 sec2.2 lex:full stale-field overturn candidate WITHDRAWN",
+    "defix_v67": "ttsd_piper.py :32 comment matches user verbatim (jieba+pypinyin word-level disambiguation + homophone substitution); :85 text=defix(text) BEFORE :88 cache key => correct design; FRONT ring coexists with v45/v46 chain",
+    "phrase_lex_v67": "12 lex_* tables + 8 scripts + piper_phrase.log; mk_phrase_lex.py SRC lex_toned2.txt OUT lex_phrase.txt Style.TONE3 UTF-8 per-line (entries+char lines) WROTE lines/size; gen_lex_phrase_full.py OUT=sys.argv[1] => variants; huayan/xiao_ya .onnx.json + kokoro lexicon-zh/gb-en/us-en",
+    "failure_v67": "piper_phrase.log OOV 台/灯/吧 -> Failed to convert 我们一起去看看那个台灯吧。 to token IDs => phrase-lex COVERAGE gap (NOT path); switching lexicon tier decides WHETHER IT SPEAKS not voice quality",
+    "channel_v67": "catcher.json target_id cd1546aed436 targets single => one target at a time (v23 confirmed); ultra-short pure-shell probes hit 3/3, longer batches 0/4 => future probes keep ultra-short",
+    "guard_v67": "7 NEW-mark READ-ONLY batches + REPO SYNC only; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO service restart, NO replay, zero new port; evidence-first-nod-later still active",
+    "design_index_v67_files": [
+      "v67_词组级脚本产物格式与LEX_MODE修正.md",
+      "state/CONFIG_INDEX.json section_21"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 68,
+  "ledger_offset": 69,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -665,6 +677,7 @@
     "v63": "receipts/e41420d37f32 + fd5c6c2fe8b2 + ae001e6a55f3 all ok exit=0; P63A truncated -> P63B NEW mark NOT replay; screen/event effect NEGATIVE => no device verification of AV_EVO v3 claimed",
     "v64": "receipts 9cfc1daa99af + ec9088fff9b4 + 0ef73ae9ca3f + c25bb0b4862c + 9a6782b747a6 + e4072b675ef7 all ok exit=0 (P64A no marked receipt -> P64B NEW mark NOT replay); compile() OK x2; long-run T0/T22 hb.ts +24s with PCM AGE0 and no new PermissionError => capture chain RESTORED; worldgen 300s survival NOT yet verified",
     "v65": "receipts e078d866ea39 + 21225cf63f96 + 2aa545a18cc6 all ok exit=0; B-probe/P65A/P65D NO marked receipt (NOT replay); READ-ONLY evidence only, NO device patch per user boundary",
-    "v66": "B-probe receipts/06ee7d3f158f ok exit=0 only; P66A/P66B/P66C NO marked receipt (NOT replay); user finding adopted on trust NOT independently verified; READ-ONLY reconcile + repo sync only"
+    "v66": "B-probe receipts/06ee7d3f158f ok exit=0 only; P66A/P66B/P66C NO marked receipt (NOT replay); user finding adopted on trust NOT independently verified; READ-ONLY reconcile + repo sync only",
+    "v67": "B-probe 11668d8f71e1 + P67C 98f0ec6bae70 + P67D 7714c21512b4 + P67G e862fd551a8f all ok exit=0; P67A/B/E/F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart"
   }
 }
