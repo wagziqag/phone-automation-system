@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:57:24Z",
+  "schema_version": "2",
+  "cmd_id": "daf6dadc24c6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "daf6dadc24c6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V70B_BEGIN]\n[V70B_BEGIN]\n[V70B_JSON] {\"asr\": {\"dev\": \"192.168.43.103:5555\", \"model\": \"paraformer-zh-small\", \"ok\": true, \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"port\": 18914, \"src\": \"capsule-seg\", \"svc\": \"lx04-asrd\", \"ver\": 3}, \"cfg\": {\"cfg\": {\"max\": 6, \"mode\": \"piper\", \"sid\": 10, \"threads\": 4}, \"err\": null, \"kokoro\": true}, \"kws\": {\"chunks\": 2909, \"hits\": 0, \"last_rms\": 84.5, \"mode\": \"kws\", \"ok\": true, \"svc\": \"lx04-kws\", \"vad_rms\": 600}, \"mi9\": {\"18200\": 0, \"18901\": 200, \"18914\": 200, \"18915\": 200, \"18918\": 200, \"18919\": 200, \"19050\": 200}, \"models\": {\"bytes\": 5233, \"first\": \"big-pickle\", \"n\": 26}, \"mqtt\": \"LISTEN\", \"piper\": {\"cache\": 580, \"err\": null, \"gain\": 1.5, \"lex\": \"mixed\", \"lex_count\": 40806, \"lex_file\": \"/data/data/com.termux/files/home/asr/tts_piper/lex_phrase_mixed.txt\", \"piper\": true, \"speed\": 0.85, \"sr\": 16000, \"threads\": 4}}\n[V70B_END]\nEND\n[V70B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:57:21Z",
+    "elapsed_ms": 439,
+    "cmd_sha256": "5983dd8b31ebc382",
+    "cmd_len": 1142,
+    "cmd_head": "echo [V70B_BEGIN]; echo [V70B_BEGIN]; timeout 70 python3 -c "
+  }
+}
