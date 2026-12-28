@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "4e79017cf1ef",
+  "id": "1d54d937b56d",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P74C_BEGIN\nDESKLEN=0\nDUMP\n\nSP\nLOG\nYB_P74C_END\nYB_P74C_SEND_END\n",
-  "output_b64": "WUJfUDc0Q19CRUdJTgpERVNLTEVOPTAKRFVNUAoKU1AKTE9HCllCX1A3NENfRU5ECllCX1A3NENfU0VORF9FTkQK",
+  "output": "SES_P122\nZ_SRC\n#!/bin/sh\n# dual_root_watch.sh : wait for su=0, then run dual_chain_go.sh --confirm ONCE.\n# Stop: touch backup/STOP_ROOT_WATCH. All output -> dual_root_watch.log\nB=/data/data/com.termux/files/home/Sesame-AG/backup\nL=$B/dual_root_watch.log\nSTOP=$B/STOP_ROOT_WATCH\necho WATCH_START $(date +%s) PID $$ >> $L\nn=0\nwhile true; do\n  [ -f \"$STOP\" ] && { echo STOPPED $(date +%s) >> $L; exit 0; }\n  D=$(timeout 20 python3 -c 'import glob;print(len([1 for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"/system/bin/su\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]))' 2>/dev/null | tr -d ' \\n')\n  if [ -n \"$D\" ] && [ \"$D\" -gt 50 ] 2>/dev/null; then\n    [ $((n % 10)) -eq 1 ] && echo QUEUE_BLOCKED $(date +%s) DEPTH=$D >> $L\n    n=$((n+1)); sleep 30; continue\n  fi\n  U=$(timeout 8 su -c 'id -u' </dev/null 2>/dev/null | tr -d ' \\n')\n  if [ \"$U\" = \"0\" ]; then\n    echo SU_RESTORED $(date +%s) >> $L\n    sh $B/dual_Z_EXPR\nD_VAL=616\nEND\n",
+  "output_b64": "U0VTX1AxMjIKWl9TUkMKIyEvYmluL3NoCiMgZHVhbF9yb290X3dhdGNoLnNoIDogd2FpdCBmb3Igc3U9MCwgdGhlbiBydW4gZHVhbF9jaGFpbl9nby5zaCAtLWNvbmZpcm0gT05DRS4KIyBTdG9wOiB0b3VjaCBiYWNrdXAvU1RPUF9ST09UX1dBVENILiBBbGwgb3V0cHV0IC0+IGR1YWxfcm9vdF93YXRjaC5sb2cKQj0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYmFja3VwCkw9JEIvZHVhbF9yb290X3dhdGNoLmxvZwpTVE9QPSRCL1NUT1BfUk9PVF9XQVRDSAplY2hvIFdBVENIX1NUQVJUICQoZGF0ZSArJXMpIFBJRCAkJCA+PiAkTApuPTAKd2hpbGUgdHJ1ZTsgZG8KICBbIC1mICIkU1RPUCIgXSAmJiB7IGVjaG8gU1RPUFBFRCAkKGRhdGUgKyVzKSA+PiAkTDsgZXhpdCAwOyB9CiAgRD0kKHRpbWVvdXQgMjAgcHl0aG9uMyAtYyAnaW1wb3J0IGdsb2I7cHJpbnQobGVuKFsxIGZvciBmIGluIGdsb2IuZ2xvYigiL3Byb2MvWzAtOV0qL2NtZGxpbmUiKSBpZiAiL3N5c3RlbS9iaW4vc3UiIGluIG9wZW4oZiwicmIiKS5yZWFkKCkuZGVjb2RlKCJ1dGY4IiwiaWdub3JlIildKSknIDI+L2Rldi9udWxsIHwgdHIgLWQgJyBcbicpCiAgaWYgWyAtbiAiJEQiIF0gJiYgWyAiJEQiIC1ndCA1MCBdIDI+L2Rldi9udWxsOyB0aGVuCiAgICBbICQoKG4gJSAxMCkpIC1lcSAxIF0gJiYgZWNobyBRVUVVRV9CTE9DS0VEICQoZGF0ZSArJXMpIERFUFRIPSREID4+ICRMCiAgICBuPSQoKG4rMSkpOyBzbGVlcCAzMDsgY29udGludWUKICBmaQogIFU9JCh0aW1lb3V0IDggc3UgLWMgJ2lkIC11JyA8L2Rldi9udWxsIDI+L2Rldi9udWxsIHwgdHIgLWQgJyBcbicpCiAgaWYgWyAiJFUiID0gIjAiIF07IHRoZW4KICAgIGVjaG8gU1VfUkVTVE9SRUQgJChkYXRlICslcykgPj4gJEwKICAgIHNoICRCL2R1YWxfWl9FWFBSCkRfVkFMPTYxNgpFTkQK",
   "stderr": "",
-  "received_at": "2026-12-28T10:35:48Z",
+  "received_at": "2026-12-28T10:36:23Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
