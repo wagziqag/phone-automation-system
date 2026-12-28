@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P122; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_SRC; timeout 12 cat $B/dual_root_watch.sh | head -c 900; echo Z_EXPR; timeout 30 sh -c 'D=$(timeout 20 python3 -c '\"'\"'import glob;print(len([1 for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"/system/bin/su\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]))'\"'\"' 2>/dev/null | tr -d \" \\n\"); echo D_VAL=$D' | head -c 120; echo END",
+  "cmd": "echo SES_P122; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_SRC; timeout 12 cat $B/dual_root_watch.sh | head -c 900; echo Z_EXPR; timeout 30 sh -c 'D=$(timeout 20 python3 -c '\"'\"'import glob;print(len([1 for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"/system/bin/su\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]))'\"'\"' 2>/dev/null | tr -d \" \\n\"); echo D_VAL=$D' | head -c 120; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:35:28Z",
+  "request_id": "7461f85b-78fe-4a8b-8ec0-c29e91bffce7"
+}
