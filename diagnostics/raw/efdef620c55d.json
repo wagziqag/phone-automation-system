@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:19:24Z",
+  "schema_version": "2",
+  "cmd_id": "efdef620c55d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "efdef620c55d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P113\nPUT_OK\nPY_COMPILE 0\nSHADOW_RC 0\n999_SHADOW_BEGIN | CFG_FILES 6 ['explore_config.json', 'feature_mapping.json', 'rpc_fqn_map.json', 'rpc_param_contracts.json', 'rpc_risk_policy.json', 'rpc_whitelist_extra.json'] | POLICY rpc-native FAIL_CLOSED True C3_DENY 12 | MAPPING_SECTIONS 11 | CAL rpc_fqn_map.json 464 dict | CAL rpc_param_contracts.json 137 dict | CAL rpc_whitelist_extra.json 163 list | RPC_OBS True ENABLED True | RUNTIME_CFG 154 TRUE 111 AGE 91231 | OFFLINE_INTERCEPT 487 RECOVER 567 | STATE_FILES 1 | DOD_GAPS root_install,scope_restore,host_warm,writer_uid_99910246_writes_999_tree | 999_SHADOW_END | \nVERDICT_OK 11949\nSKILL_OK 18064\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:19:18Z",
+    "elapsed_ms": 731,
+    "cmd_sha256": "11071851273393bf",
+    "cmd_len": 2766,
+    "cmd_head": "echo SES_P113; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
