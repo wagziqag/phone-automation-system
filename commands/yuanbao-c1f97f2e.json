@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P70V_BEGIN; H=/data/data/com.termux/files/home; T=\"%E4%BD%A0%E5%A5%BD\"; curl -s --max-time 25 \"http://127.0.0.1:18915/tts?text=$T&voice=zh-CN-XiaoxiaoNeural\" -o $H/.yb70a.wav; curl -s --max-time 25 \"http://127.0.0.1:18915/tts?text=$T&voice=zh-CN-XiaoyiNeural\" -o $H/.yb70b.wav; for f in $H/.yb70a.wav $H/.yb70b.wav; do echo $(basename $f) $(wc -c < $f) $(md5sum $f | cut -c1-16); done; python3 -c 'import wave;w=wave.open(\"/data/data/com.termux/files/home/.yb70a.wav\");print(\"WAV\",w.getnchannels(),w.getframerate(),w.getsampwidth()*8,w.getnframes())'; echo YB_P70V_END; echo YB_P70V_SEND_END",
+  "cmd": "echo YB_P70V_BEGIN; H=/data/data/com.termux/files/home; T=\"%E4%BD%A0%E5%A5%BD\"; curl -s --max-time 25 \"http://127.0.0.1:18915/tts?text=$T&voice=zh-CN-XiaoxiaoNeural\" -o $H/.yb70a.wav; curl -s --max-time 25 \"http://127.0.0.1:18915/tts?text=$T&voice=zh-CN-XiaoyiNeural\" -o $H/.yb70b.wav; for f in $H/.yb70a.wav $H/.yb70b.wav; do echo $(basename $f) $(wc -c < $f) $(md5sum $f | cut -c1-16); done; python3 -c 'import wave;w=wave.open(\"/data/data/com.termux/files/home/.yb70a.wav\");print(\"WAV\",w.getnchannels(),w.getframerate(),w.getsampwidth()*8,w.getnframes())'; echo YB_P70V_END; echo YB_P70V_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:39:11Z",
+  "request_id": "c1f97f2e-8fda-43da-a09b-4bab695c877a"
+}
