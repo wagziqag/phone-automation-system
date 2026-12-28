@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P72B_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"rev\\\":[^,}]*\\|\\\"mode\\\":[^,}]*\\|\\\"scene\\\":[^,}]*\" | head -5; echo SRC; grep -n \"mode\\|merge\\|setdefault\\|whitelist\\|FIELD\\|/world\\|?set=\\|chars\\|objects\" $H/worldd.py 2>/dev/null | head -28; echo YB_P72B_END; echo YB_P72B_SEND_END",
+  "cmd": "echo YB_P72B_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"rev\\\":[^,}]*\\|\\\"mode\\\":[^,}]*\\|\\\"scene\\\":[^,}]*\" | head -5; echo SRC; grep -n \"mode\\|merge\\|setdefault\\|whitelist\\|FIELD\\|/world\\|?set=\\|chars\\|objects\" $H/worldd.py 2>/dev/null | head -28; echo YB_P72B_END; echo YB_P72B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T09:53:57Z",
+  "request_id": "5474c51c-55f4-4b6e-8ecb-93a76e8f6e9d"
+}
