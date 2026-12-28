@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:51:05Z",
+  "schema_version": "2",
+  "cmd_id": "03e9a7e01d20",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "03e9a7e01d20",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P59R1\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import zipfile,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/live_module.apk\"; print(\"APK_BYTES\",os.path.getsize(p),\"AGE\",int(time.time()-os.path.getmtime(p))); z=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; tEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:50:49Z",
+    "elapsed_ms": 25217,
+    "cmd_sha256": "5ff8a7e079967259",
+    "cmd_len": 640,
+    "cmd_head": "echo SES_P59R1; B=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
