@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P71E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18915/health | head -c 190; echo; echo WG; grep -n \"setdefault\\|_wg_ver\\|?set=\" $H/worldgen.py | head -8; echo WORLD; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"rev\\\":[^,}]*\\|\\\"mode\\\":[^,}]*\\|\\\"_wg_ver\\\":[^,}]*\" | head -4; echo SY; ls -l $H/sy2char2.json 2>/dev/null; timeout 15 python3 -c 'import jieba,pypinyin;print(\"IMPORTS_OK\")' 2>&1 | head -2; echo YB_P71E_END; echo YB_P71E_SEND_END",
+  "cmd": "echo YB_P71E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18915/health | head -c 190; echo; echo WG; grep -n \"setdefault\\|_wg_ver\\|?set=\" $H/worldgen.py | head -8; echo WORLD; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"rev\\\":[^,}]*\\|\\\"mode\\\":[^,}]*\\|\\\"_wg_ver\\\":[^,}]*\" | head -4; echo SY; ls -l $H/sy2char2.json 2>/dev/null; timeout 15 python3 -c 'import jieba,pypinyin;print(\"IMPORTS_OK\")' 2>&1 | head -2; echo YB_P71E_END; echo YB_P71E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:16:36Z",
+  "request_id": "bba86e77-d708-4b4b-b266-d57ac29ceb33"
+}
