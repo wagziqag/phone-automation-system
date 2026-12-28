@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P58R1; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; timeout 10 sed -n '330,362p' $F | head -c 1400; echo Z_MTIME; timeout 8 stat -c '%y %s' $F | head -c 100; echo END",
+  "cmd": "echo SES_P58R1; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; timeout 10 sed -n '330,362p' $F | head -c 1400; echo Z_MTIME; timeout 8 stat -c '%y %s' $F | head -c 100; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:44:51Z",
+  "request_id": "c31ab5ee-7e54-42da-a31f-64927082e470"
+}
