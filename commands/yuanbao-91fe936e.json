@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P72E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18931/ | head -c 200; echo; echo WORLD18931; curl -s --max-time 4 http://127.0.0.1:18931/world | grep -o \"\\\"rev\\\":[^,}]*\\|\\\"mode\\\":[^,}]*\\|\\\"chars\\\":\" | head -5; echo CFG; cat $H/tts_cfg.json | head -c 150; echo; echo WDLOG; cat $H/worldd.log | head -c 120; echo; echo YB_P72E_END; echo YB_P72E_SEND_END",
+  "cmd": "echo YB_P72E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18931/ | head -c 200; echo; echo WORLD18931; curl -s --max-time 4 http://127.0.0.1:18931/world | grep -o \"\\\"rev\\\":[^,}]*\\|\\\"mode\\\":[^,}]*\\|\\\"chars\\\":\" | head -5; echo CFG; cat $H/tts_cfg.json | head -c 150; echo; echo WDLOG; cat $H/worldd.log | head -c 120; echo; echo YB_P72E_END; echo YB_P72E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T09:58:38Z",
+  "request_id": "91fe936e-a608-4ec1-80d0-f696bfa916b2"
+}
