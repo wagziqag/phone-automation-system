@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P106; B=/data/data/com.termux/files/home/Sesame-AG/backup; R=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone; echo Z_NEW; timeout 20 python3 -c 'import os,glob,time; R=\"'$R'\"; fs=[f for f in glob.glob(R+\"/**/*\",recursive=True) if os.path.isfile(f)]; [print(\"F\",os.path.relpath(f,R),os.path.getsize(f),int(time.time()-os.path.getmtime(f))) for f in sorted(fs,key=os.path.getmtime,reverse=True)[:8]]' 2>&1 | head -c 700; echo Z_CHAIN; timeout 35 python3 $B/newrpc_chain_check.py </dev/null 2>&1 | head -c 420; echo Z_RISK; timeout 35 python3 $B/rpc_risk_check.py </dev/null 2>&1 | grep -E 'POLICY|NORMALIZATION_ERR|ENV_OR_POLICY_ERR|SHADOW_COUNTS|BASELINE' | head -c 500; echo END",
+  "cmd": "echo SES_P106; B=/data/data/com.termux/files/home/Sesame-AG/backup; R=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone; echo Z_NEW; timeout 20 python3 -c 'import os,glob,time; R=\"'$R'\"; fs=[f for f in glob.glob(R+\"/**/*\",recursive=True) if os.path.isfile(f)]; [print(\"F\",os.path.relpath(f,R),os.path.getsize(f),int(time.time()-os.path.getmtime(f))) for f in sorted(fs,key=os.path.getmtime,reverse=True)[:8]]' 2>&1 | head -c 700; echo Z_CHAIN; timeout 35 python3 $B/newrpc_chain_check.py </dev/null 2>&1 | head -c 420; echo Z_RISK; timeout 35 python3 $B/rpc_risk_check.py </dev/null 2>&1 | grep -E 'POLICY|NORMALIZATION_ERR|ENV_OR_POLICY_ERR|SHADOW_COUNTS|BASELINE' | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:23:47Z",
+  "request_id": "8b0aa82c-09d9-4b16-a6c4-679b16cb1cf9"
+}
