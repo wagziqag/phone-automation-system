@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:38:50Z",
+  "schema_version": "2",
+  "cmd_id": "03dae19485c0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "03dae19485c0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P74E_BEGIN\nPS\nDIR\ndrwxrwx--x. 3 u0_a357 sdcard_rw 4096 Nov 30 06:44 /sdcard/Android/data/com.lx04.capsule\ndrwxrwx--x. 2 u0_a357 sdcard_rw 4096 Dec  3 14:31 /sdcard/Android/data/com.lx04.capsule/files\nWORLDD\n{\"ok\": true, \"svc\": \"worldd\", \"v\": 2, \"rev\": 1798454321, \"chars\": 1, \"objs\": 11}\nYB_P74E_END\nYB_P74E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:38:44Z",
+    "elapsed_ms": 78,
+    "cmd_sha256": "917d3bd547fd9a38",
+    "cmd_len": 350,
+    "cmd_head": "echo YB_P74E_BEGIN; echo PS; ps -A -o PID,ARGS 2>/dev/null|g"
+  }
+}
