@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74A_BEGIN; P=$(pm path com.lx04.capsule 2>/dev/null|head -1|cut -d: -f2); echo APK=$P; unzip -l \"$P\" 2>/dev/null|grep -iE \"assets/|\\.html|\\.js|avatar|haru\"|head -26; echo ASSETCNT=$(unzip -l \"$P\" 2>/dev/null|grep -ci \"assets/\"); echo YB_P74A_END; echo YB_P74A_SEND_END",
+  "cmd": "echo YB_P74A_BEGIN; P=$(pm path com.lx04.capsule 2>/dev/null|head -1|cut -d: -f2); echo APK=$P; unzip -l \"$P\" 2>/dev/null|grep -iE \"assets/|\\.html|\\.js|avatar|haru\"|head -26; echo ASSETCNT=$(unzip -l \"$P\" 2>/dev/null|grep -ci \"assets/\"); echo YB_P74A_END; echo YB_P74A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:32:08Z",
+  "request_id": "32421cbc-1e02-41d2-a558-6c4cc19e9412"
+}
