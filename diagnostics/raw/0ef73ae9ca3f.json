@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:00:42Z",
+  "schema_version": "2",
+  "cmd_id": "0ef73ae9ca3f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0ef73ae9ca3f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P64C_BEGIN\n/data/data/com.termux/files/home/.yb64c.py: 1 file pushed, 0 skipped. 15.7 MB/s (2853 bytes in 0.000s)\nTS 03:00:23Z\nSRC 34849 LINES 1088\n  L538                 _prev = _p0\n  L539                 try:\n  L540                     _d = os.path.getsize(_prev) / 32000.0\n  L541                 except Exception:\n  L542                     _d = 1.5\n  L543                 _p = _fut.result()\n  L544                 time.sleep(max(0.25, _d * 0.96))\n  L545                 _play_file(_p)\n  L546                 if _i + 1 < len(_parts):\n  L547                     _fut = _ex.submit(_tts_fetch, _parts[_i + 1])\n  L548                 _p0 = _p\n  L549             _ex.shutdown(wait=False)\n  L550         if code == 200 or \"ok\" in (str(code) + str(body)):\n  L551             log(tag, text)\n  L552             return True\n  L553         log(tag + \"-play-err\", \"code=%s %s\" % (code, body[:60]))\n  L554     except Exception as e:\n  L555         log(tag + \"-tts-err\", repr(e))\n  L556         # LOCAL_FALLBACK TTS 4s\n  L557         try:\n  L558             _r = subprocess.run([\"/data/data/com.termux/files/usr/bin/termux-tts-speak\",\n  L559                                  \"-r\", \"1.1\", text], capture_output=True, timeout=30)\n  L560             if _r.returncode == 0:\n  L561                 log(tag + \"-local\", text)\n  L562                 return True\n  L563         except Exception as _e2:\n  L564             log(tag + \"-local-err\", repr(_e2)[:80])\n  L565     now = time.time()\n  L566     if now < SAY_DEAD[0]:\n  L567         if now - SAY_TRIED[0] < SAY_HALFOPEN:\n  L568             log(tag + \"-breaker\", \"skip, hud-only\")\n  L569             return False\n  L570         log(tag + \"-halfopen\", \"probe\")\n  L571     SAY_TRIED[0] = time.time()\nOLD_COUNT 1 ALREADY False\nBACKUP /data/data/com.termux/files/home/wake_daemon.py.bak_YB64_20261228_110023 39131\nCOMPILE_OK True\nPATCHED 39204 DIFF 73\nPIDS [2683]\nTERM 2683\nAFTER [] N 0\nDAEMON_TAIL 7908 om.termux/files/home/wake_daemon.py\", line 548, in _single_instance |     s = _st.socket(_st.AF_INET, _st.SOCK_STREAM) |   File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 236, in __init__ |     _socket.socket.__init__(self, family, type, proto, fileno) |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | PermissionError: [Errno 13] Permission denied | \nHBF 123 {\"ts\":1798424955,\"rms\":1,\"peak\":18,\"quiet\":299,\"thr\":200,\"floor\":60,\"ring\":\"1,1,2,3,3,3,3,3\",\"state\":\"zero\",\"paused\":false}\nPCM 13 AGE 1881\nDEV 200 {\"ok\":true,\"seq\":141,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798426834718}\nROLLBACK cp /data/data/com.termux/files/home/wake_daemon.py.bak_YB64_20261228_110023 /data/data/com.termux/files/home/wake_daemon.py\nEND_FIX\nYB_P64C_END\nYB_P64C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:00:37Z",
+    "elapsed_ms": 14207,
+    "cmd_sha256": "725b30af15804ed1",
+    "cmd_len": 5597,
+    "cmd_head": "echo YB_P64C_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
