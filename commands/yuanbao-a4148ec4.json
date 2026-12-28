@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P108R; timeout 8 su -c 'echo SU_OK' </dev/null 2>&1 | head -c 40; echo Z; timeout 12 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\")); c=json.load(open(S+\"/canary_schedule.json\")); print(\"ITER\",d.get(\"iteration\"),\"UID\",d.get(\"writer_uid\"),\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"))' 2>&1 | head -c 160; echo END",
+  "cmd": "echo SES_P108R; timeout 8 su -c 'echo SU_OK' </dev/null 2>&1 | head -c 40; echo Z; timeout 12 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\")); c=json.load(open(S+\"/canary_schedule.json\")); print(\"ITER\",d.get(\"iteration\"),\"UID\",d.get(\"writer_uid\"),\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"))' 2>&1 | head -c 160; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:12:26Z",
+  "request_id": "a4148ec4-13fe-42ec-9811-1db45ce5a214"
+}
