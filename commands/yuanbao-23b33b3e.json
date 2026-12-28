@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P59R1; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 su -c 'cp $(pm path fansirsqi.xposed.sesame | sed s/package://) '$B'/live_module.apk && chmod 644 '$B'/live_module.apk' </dev/null 2>&1 | head -c 150; timeout 35 python3 -c 'import zipfile,os,time; p=\"'$B'/live_module.apk\"; print(\"APK_BYTES\",os.path.getsize(p),\"AGE\",int(time.time()-os.path.getmtime(p))); z=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; t=b\"\".join(z.read(n) for n in dx); print(\"DEX_N\",len(dx)); [print(k,t.count(k)) for k in (b\"flattenMapping\",b\"isPrimaryWriter\",b\"flat mapping built\")]' 2>&1 | head -c 330; echo END",
+  "cmd": "echo SES_P59R1; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 25 su -c 'cp $(pm path fansirsqi.xposed.sesame | sed s/package://) '$B'/live_module.apk && chmod 644 '$B'/live_module.apk' </dev/null 2>&1 | head -c 150; timeout 35 python3 -c 'import zipfile,os,time; p=\"'$B'/live_module.apk\"; print(\"APK_BYTES\",os.path.getsize(p),\"AGE\",int(time.time()-os.path.getmtime(p))); z=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; t=b\"\".join(z.read(n) for n in dx); print(\"DEX_N\",len(dx)); [print(k,t.count(k)) for k in (b\"flattenMapping\",b\"isPrimaryWriter\",b\"flat mapping built\")]' 2>&1 | head -c 330; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:49:55Z",
+  "request_id": "23b33b3e-2804-4eed-9403-529e7d5f5ec1"
+}
