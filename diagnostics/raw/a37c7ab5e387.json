@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:09:50Z",
+  "schema_version": "2",
+  "cmd_id": "a37c7ab5e387",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a37c7ab5e387",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V73D_BEGIN]\n[V73D_BEGIN]\n[V73D_JSON] {\"debug\": {\"code_unlock\": true, \"nocode_lock\": true}, \"desk\": {\"anchors\": {\"HG.emit\": 0, \"SCENE_ROUTE\": 1, \"WORLD_VIEW\": 2, \"bubble\": 11, \"onclick\": 4, \"pointer-events:none\": 2, \"poll\": 3, \"world.json\": 1}, \"bytes\": 11253, \"status\": 200}, \"dev\": \"{\\\"ok\\\":true,\\\"seq\\\":718,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"motion\\\",\\\"ts\\\":1798441771981}\", \"face_get\": {\"raw\": \"'ok state=idle text='\", \"status\": 200}, \"gate_files\": {\"scripts/present_gate.py\": false, \"scripts/present_sender.py\": false, \"state.json\": true}, \"world\": {\"keys\": [\"chars\", \"game\", \"greet\", \"note\", \"objects\", \"rev\", \"scene\", \"v\"], \"mode\": null, \"objects\": 11, \"plan\": {\"id\": \"o_v73_plan\", \"tgt\": 0}, \"rev\": 1798441779, \"shelf\": {\"id\": \"o_v72_shelf\", \"tgt\": 0}, \"v\": 2, \"wins\": 3191}, \"world_json\": {\"raw\": \"'no route'\", \"status\": 200}, \"worldmap\": {\"head\": \"\\\"\\\"\\\"worldmap \\u2014 \\u5c4f\\u5e55 \\u2192 \\u4e16\\u754c\\u8bed\\u4e49\\u6620\\u5c04\\uff08App \\u7c7b\\u522b \\u2192 \\u5730\\u70b9/\\u5fc3\\u60c5\\uff09\\uff0c\\u5e76\\u5199\\u8fdb\\u80f6\\u56ca\\u6d88\\u606f\\u6d41\\\"\\\"\\\"\\nimport http.client\\nimport json\\n\\nPLACES = [\\n    ((\\\"com.tencent.mm\\\", \\\"com.tencent.mobileqq\\\", \\\"com.eg.android\\\"), (\\\"\\u8857\\u89d2\\\", \\\"\\u70ed\\u95f9\\\")),\\n    ((\\\"com.ss.android.ugc.aweme\\\", \\\"com.tencent.qqlive\\\", \\\"com.netease.cloudmusic\\\"), (\\\"\\u5267\\u573a\\\", \\\"\\u653e\\u677e\\\")),\\n    ((\\\"game\\\", \\\"com.miHoYo\\\", \\\"com.tencent.tmgp\\\"), (\\\"\\u6e38\\u4e50\\u573a\\\", \\\"\\u5174\\u594b\\\")),\\n    ((\\\"com.android.settings\\\", \\\"com.termux\\\", \\\"com.android.documentsui\\\"), (\\\"\\u4e66\\u623f\\\", \\\"\\u4e13\\u6ce8\\\")),\\n    ((\\\"com.xiaomi.micolauncher\\\", \\\"com.lx04.capsule\\\", \\\"com.miui.home\\\"), (\\\"\\u5ba2\\u5385\\\", \\\"\\u653e\\u677e\\\")),\\n    ((\\\"com.android.camera\\\", \\\"com.miui.gallery\\\"), (\\\"\\u82b1\\u56ed\\\", \\\"\\u60a0\\u95f2\\\")),\\n    ((\\\"com.taobao\\\", \\\"com.jingdong\\\", \\\"com.xunmeng\\\"), (\\\"\\u96c6\\u5e02\\\", \\\"\\u6311\\u62e3\\\")),\\n]\\n\\n\\ndef where(pkg):\\n    p = (pkg or \\\"\\\").lower()\\n    for keys, (place, mood) in PLACES:\\n        if any(k in p for k in keys):\\n            return place, mood\\n    return \\\"\\u5ba2\\u5385\\\", \\\"\\u653e\\u677e\\\"\\n\\n\\ndef push(place, mood, text=None):\\n    try:\\n        c = http.client.HTTPCon\", \"rc\": 0}}\n[V73D_END]\nEND\n[V73D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:09:41Z",
+    "elapsed_ms": 843,
+    "cmd_sha256": "347418531a426206",
+    "cmd_len": 2052,
+    "cmd_head": "echo [V73D_BEGIN]; echo [V73D_BEGIN]; timeout 70 python3 -c "
+  }
+}
