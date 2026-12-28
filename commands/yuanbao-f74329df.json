@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P58; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo Z_TAIL; timeout 12 sed -n '330,370p' $F | head -c 1700; echo; echo Z_SRC_MTIME; timeout 10 stat -c '%y %s' $F | head -c 100; echo; echo Z_DEX; timeout 30 python3 -c 'import glob,zipfile,os\np=\"/data/app/~~djscjqSj8eaQx3atlUnqsg==/fansirsqi.xposed.sesame-wNdhu58qSQPo6sBemZgpJA==/base.apk\"\nprint(\"APK\",os.path.getsize(p),int(__import__(\"time\").time()-os.path.getmtime(p)))\nz=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; print(\"DEX\",len(dx))\nt=b\"\".join(z.read(n) for n in dx)\nfor k in (b\"flattenMapping\",b\"isPrimaryWriter\",b\"SOLOWRITER-GATE\",b\"MARVIS SHAPE\",b\"sensitiveFields\"): print(k.decode(),t.count(k))' 2>&1 | head -c 420; echo END",
+  "cmd": "echo SES_P58; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo Z_TAIL; timeout 12 sed -n '330,370p' $F | head -c 1700; echo; echo Z_SRC_MTIME; timeout 10 stat -c '%y %s' $F | head -c 100; echo; echo Z_DEX; timeout 30 python3 -c 'import glob,zipfile,os\np=\"/data/app/~~djscjqSj8eaQx3atlUnqsg==/fansirsqi.xposed.sesame-wNdhu58qSQPo6sBemZgpJA==/base.apk\"\nprint(\"APK\",os.path.getsize(p),int(__import__(\"time\").time()-os.path.getmtime(p)))\nz=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; print(\"DEX\",len(dx))\nt=b\"\".join(z.read(n) for n in dx)\nfor k in (b\"flattenMapping\",b\"isPrimaryWriter\",b\"SOLOWRITER-GATE\",b\"MARVIS SHAPE\",b\"sensitiveFields\"): print(k.decode(),t.count(k))' 2>&1 | head -c 420; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:41:11Z",
+  "request_id": "f74329df-2b70-45c7-b844-d842d1b01a36"
+}
