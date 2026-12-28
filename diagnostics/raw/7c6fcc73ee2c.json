@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:24:55Z",
+  "schema_version": "2",
+  "cmd_id": "7c6fcc73ee2c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7c6fcc73ee2c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P70R3\nWROTE namespace_bridge_map.json 2779\nBRIDGE 14 681 10 {'scope.method': 10} GATE_SHADOW 8\nWROTE namespace_bridge_check.sh 644\nVERDICT_OK 6003\nSKILL_OK 13767\nFINAL 2320 0 10246 deferred CS 495 67\nZ_CHECK\nBRIDGE_CHECK_BEGIN\nMODE readonly-bridge NO_APPROVE True NO_RUNTIME_WRITE True\nFLAT 14 POOL 681 BRIDGE 10 VIA {'scope.method': 10}\nGATE_SHADOW 8 AGE 0 s\nSAMPLE ['AP-cand-antFarm-acceptGift', 'AP-cand-antFarm-feedAnimal', 'AP-cand-antFarm-harvestProduce', 'AP-cand-antFarm-receiveFarmTaskAward', 'AP-cand-antFarm-rewardFriend']\nBRIDGE_CHECK_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:24:49Z",
+    "elapsed_ms": 331,
+    "cmd_sha256": "d450af2c4e603840",
+    "cmd_len": 238,
+    "cmd_head": "echo SES_P70R3; B=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
