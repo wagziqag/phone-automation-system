@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P67G_BEGIN; H=/data/data/com.termux/files/home; grep -n \"lex_\\|write\\|open(\\|json\\|phrase\\|pinyin\\|OUT\" $H/mk_phrase_lex.py | head -18; echo GEN; grep -n \"def \\|lex_\\|OUT\\|write\\|open(\" $H/gen_lex_phrase_full.py | head -14; echo LOG; tail -4 $H/piper_phrase.log; echo YB_P67G_END; echo YB_P67G_SEND_END",
+  "cmd": "echo YB_P67G_BEGIN; H=/data/data/com.termux/files/home; grep -n \"lex_\\|write\\|open(\\|json\\|phrase\\|pinyin\\|OUT\" $H/mk_phrase_lex.py | head -18; echo GEN; grep -n \"def \\|lex_\\|OUT\\|write\\|open(\" $H/gen_lex_phrase_full.py | head -14; echo LOG; tail -4 $H/piper_phrase.log; echo YB_P67G_END; echo YB_P67G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:58:30Z",
+  "request_id": "aa17d4a2-dd4a-4b18-9be0-f2774d520d4b"
+}
