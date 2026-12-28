@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:21:26Z",
+  "schema_version": "2",
+  "cmd_id": "7946d6609357",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7946d6609357",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P104\nZ_SHIZUKU\npackage:moe.shizuku.privileged.api\nZ_MAGISK\ncmd: Failure calling service package: Failed transaction (2147483646)\nZ_999\nDUAL999_BEGIN\nFILES 96 NEWEST_AGE 11050\nCFG sesame-TK/config/2088802955539259/config_v2.json BOOL 154 TRUE 111 AGE 80549\nSW {'AntMember.memberSign': True, 'AntMember.rpcSignInClaim': True, 'AntMember.beanSignIn': True, 'BaseModel.newRpc': True}\nSTATE_FILES 1\nEXPLORE_CONFIG_DIR True\nLOGKW {'RpcPointClaim': 0, 'claimAll': 1, 'receivePointByUser': 0, 'queryPointCert': 11, '当前处于离线状态': 487, '离线恢复': 567, 'signInCoinTask': 7}\nMODULE Unknown Activated TS_AGE 80525\nDUAL999_END\nZ_0\nITER 2344 UID 10246 ACC 0 VERD deferred\nCS 519 67 AGE 434\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:21:16Z",
+    "elapsed_ms": 681,
+    "cmd_sha256": "07f19bef1533f624",
+    "cmd_len": 812,
+    "cmd_head": "echo SES_P104; echo Z_SHIZUKU; timeout 14 cmd package list p"
+  }
+}
