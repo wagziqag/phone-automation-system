@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P56; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_PA; timeout 14 grep -nE 'optJSONObject|loadMapping|mapping|L2|sections|modelClass|modelCode|approve' $D/ProposalAuditor.java 2>/dev/null | head -34 | head -c 1700; echo; echo Z_FA; timeout 14 grep -nE 'public |apply\\(|setObjectValue|Config\\.save|mapping|approval' $D/FeatureAdapter.java 2>/dev/null | head -26 | head -c 1300; echo; echo Z_TE86; timeout 12 sed -n '80,112p' $D/TermuxExporter.java | head -c 1200; echo; echo Z_TE275; timeout 12 sed -n '268,290p' $D/TermuxExporter.java | head -c 900; echo END",
+  "cmd": "echo SES_P56; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state; echo Z_PA; timeout 14 grep -nE 'optJSONObject|loadMapping|mapping|L2|sections|modelClass|modelCode|approve' $D/ProposalAuditor.java 2>/dev/null | head -34 | head -c 1700; echo; echo Z_FA; timeout 14 grep -nE 'public |apply\\(|setObjectValue|Config\\.save|mapping|approval' $D/FeatureAdapter.java 2>/dev/null | head -26 | head -c 1300; echo; echo Z_TE86; timeout 12 sed -n '80,112p' $D/TermuxExporter.java | head -c 1200; echo; echo Z_TE275; timeout 12 sed -n '268,290p' $D/TermuxExporter.java | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:38:21Z",
+  "request_id": "e83bf7a6-9465-4bf9-bda4-04c876bc9bef"
+}
