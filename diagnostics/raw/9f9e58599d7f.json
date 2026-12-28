@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:03:42Z",
+  "schema_version": "2",
+  "cmd_id": "9f9e58599d7f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9f9e58599d7f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V68C_BEGIN]\n[V68C_BEGIN]\n[V68C_JSON] {\"cfg\": \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\", \"kws\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 135, \\\"hits\\\": 0, \\\"last_rms\\\": 59.0, \\\"vad_rms\\\": 600}\", \"mi9\": {\"18200\": 0, \"18901\": 200, \"18914\": 200, \"18915\": 200, \"18918\": 200, \"18919\": 200, \"19050\": 200}, \"models\": {\"bytes\": 5233, \"first\": \"big-pickle\", \"n\": 26}, \"mqtt\": \"LISTEN\"}\n[V68C_END]\nEND\n[V68C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:03:36Z",
+    "elapsed_ms": 284,
+    "cmd_sha256": "4ba5ad2cd12fa26e",
+    "cmd_len": 992,
+    "cmd_head": "echo [V68C_BEGIN]; echo [V68C_BEGIN]; timeout 60 python3 -c "
+  }
+}
