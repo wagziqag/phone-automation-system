@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:55:56Z",
+  "schema_version": "2",
+  "cmd_id": "7714c21512b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7714c21512b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P67D_BEGIN\n-rw-------. 1 u0_a264 u0_a264 6726 Dec 28 11:26 /data/data/com.termux/files/home/ttsd_piper.py\n18:LEX_MODE = os.environ.get('PIPER_LEX', 'mixed')\n21:    if _cfg.get('piper_lex'): LEX_MODE = _cfg['piper_lex']\n24:LEX = os.environ.get('PIPER_LEXF') or (LEX_DIR + '/' + LEX_MAP.get(LEX_MODE, 'lex_phrase_mixed.txt'))\n26:    LEX = LEX_DIR + '/lex_toned2.txt'; LEX_MODE = LEX_MODE + '_fallback'\n32:# DEFIX: 词级多音字读音纠正（jieba 分词 + pypinyin 词级消歧 + 同音字替换）\n34:def defix(text):\n37:        import json,re,jieba\n38:        from pypinyin import pinyin,Style\n41:            jieba.setLogLevel(30)\n43:        for w in jieba.lcut(text):\n71:            model=D + '/zh_CN-huayan-medium.onnx', lexicon=LEX, tokens=D + '/tokens.txt', data_dir=D + '/espeak-ng-data', dict_dir=DICT_DIR)\n85:    text = defix(text)\n88:    key = hashlib.md5(('PY5|' + text + '|' + str(sp) + '|' + str(GAIN) + '|' + LEX_MODE).encode()).hexdigest()\n125:                            'threads': THREADS, 'lex': LEX_MODE, 'lex_file': LEX, 'lex_count': LEX_COUNT, 'sr': 16000,\n142:    sys.stderr.write('loading piper lex=%s threads=%d speed=%.2f gain=%.2f\\n' % (LEX_MODE, THREADS, SPEED, GAIN))\nYB_P67D_END\nYB_P67D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:55:53Z",
+    "elapsed_ms": 42,
+    "cmd_sha256": "63888e969e287965",
+    "cmd_len": 198,
+    "cmd_head": "echo YB_P67D_BEGIN; F=/data/data/com.termux/files/home/ttsd_"
+  }
+}
