@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:26:34Z",
+  "schema_version": "2",
+  "cmd_id": "c603acaccbe4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c603acaccbe4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P117\nZ_SUQ\nSU_PENDING 602\n  537 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  655 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  672 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  683 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  898 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  1231 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  1257 /system/bin/su -c dumpsys package com.eg.android.AlipayGphone\n  1393 /system/bin/su -c dumpsys package com.eg.android.AlipayGphonZ_P68SRC\n# -*- coding: utf-8 -*-\n\"\"\"低频支付宝运行态探针：root pidof → state/alipay_probe.json（供 ping 零成本读取）。\"\"\"\nimport json\nimport os\nimport subprocess\nimport time\n\nSH = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\nOUT = SH + \"/state/alipay_probe.json\"\n\n\ndef probe(timeout=8):\n    exe = \"/system/bin/magisk\" if os.path.exists(\"/system/bin/magisk\") else None\n    t0 = time.time()\n    try:\n        r = subprocess.run([\"su\", \"-c\", \"pidof com.eg.android.AlipayGphone\"],\n                           executable=exe, capture_output=True, text=True, timeout=timeout)\n        pids = [x for x in (r.stdout or \"\").split() if x.isdigit()]\n        return {\"running\": bool(pids), \"pids\": pids, \"rc\": r.returncode,\n                \"via\": \"root_pidof\", \"cosZ_KEEP\n#!/data/data/com.termux/files/usr/bin/bash\n# MARVIS: keep state/alipay_probe.json fresh (ttl=180) for /api/ping java handshake\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug\nwhile true; do\n  timeout 12 python3 $D/p68_alipay_probe.py </dev/null >/dev/null 2>&1\n  sleep 60\ndone\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:26:28Z",
+    "elapsed_ms": 163,
+    "cmd_sha256": "2e23490cb5ae9064",
+    "cmd_len": 663,
+    "cmd_head": "echo SES_P117; H=/data/data/com.termux/files/home/Sesame-AG;"
+  }
+}
