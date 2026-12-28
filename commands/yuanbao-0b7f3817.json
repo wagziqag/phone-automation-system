@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P54; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo Z_LONG; timeout 78 python3 -c 'import json,time,collections; S=\"'$S'\"; u=collections.Counter(); it=set(); last=set()\nfor i in range(9):\n try:\n  d=json.load(open(S+\"/research_state.json\")); u[d.get(\"writer_uid\")]+=1; it.add(d.get(\"iteration\")); last.add((d.get(\"lastVerdict\"),d.get(\"lastCandidate\")))\n except Exception: pass\n time.sleep(8)\nprint(\"UID_DIST\",dict(u),\"ITER_DISTINCT\",len(it),\"SOLO_OK\",list(u)==[10246],\"VERDICT_N\",len(last))' 2>&1 | head -c 220; echo Z_999FILES; timeout 12 python3 -c 'import os,glob,time; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; fs=[f for f in glob.glob(B+\"/**/*\",recursive=True) if os.path.isfile(f)]; print(\"N\",len(fs),\"FRESH\",[(os.path.basename(f),int(time.time()-os.path.getmtime(f))) for f in fs if time.time()-os.path.getmtime(f)<7200][:6])' 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_P54; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state; echo Z_LONG; timeout 78 python3 -c 'import json,time,collections; S=\"'$S'\"; u=collections.Counter(); it=set(); last=set()\nfor i in range(9):\n try:\n  d=json.load(open(S+\"/research_state.json\")); u[d.get(\"writer_uid\")]+=1; it.add(d.get(\"iteration\")); last.add((d.get(\"lastVerdict\"),d.get(\"lastCandidate\")))\n except Exception: pass\n time.sleep(8)\nprint(\"UID_DIST\",dict(u),\"ITER_DISTINCT\",len(it),\"SOLO_OK\",list(u)==[10246],\"VERDICT_N\",len(last))' 2>&1 | head -c 220; echo Z_999FILES; timeout 12 python3 -c 'import os,glob,time; B=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"; fs=[f for f in glob.glob(B+\"/**/*\",recursive=True) if os.path.isfile(f)]; print(\"N\",len(fs),\"FRESH\",[(os.path.basename(f),int(time.time()-os.path.getmtime(f))) for f in fs if time.time()-os.path.getmtime(f)<7200][:6])' 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 100,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:35:01Z",
+  "request_id": "0b7f3817-6751-47be-95d8-7d3b145c6c52"
+}
