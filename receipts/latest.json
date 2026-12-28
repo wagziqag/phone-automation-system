@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "c661208a2e04",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "YB_P69A_BEGIN\n{\"kokoro\": true, \"cfg\": {\"mode\": \"piper\", \"max\": 6, \"sid\": 10, \"threads\": 4}, \"err\": null}\nCFG\n{\"mode\": \"piper\", \"max\": 6, \"sid\": 10, \"threads\": 4}\nKOK\n9:  GET  /cfg                               读当前配置\n10:  GET  /cfg?mode=hybrid&max=8&sid=10       写入（热生效，持久化到 ~/tts_cfg.json）\n11:  GET  /cfg?threads=6                     写入但需重启（返回 need_restart:true）\n15:mode: kokoro=全 Kokoro | hybrid=按字数 | vits=全 VITS\n32:CFG_PATH = os.path.expanduser(\"~/tts_cfg.json\")\n36:DEFAULTS = {\n37:    \"mode\": \"piper\",       # piper | kokoro | hybrid | vits | edge | auto\n39:    \"sid\": 10,             # 中文女声，10 = zf_008\n45:    d = dict(DEFAULTS)\n46:    d[\"sid\"] = int(os.environ.get(\"KOKORO_SID\", d[\"sid\"]))\n50:        with open(CFG_PATH) as f:\n52:        for k in DEFAULTS:\n54:                d[k] = type(DEFAULTS[k])(j[k]) if not isinstance(DEFAULTS[k], str) else str(j[k])\n67:        tmp = CFG_PATH + \".tmp\"\n70:        os.replace(tmp, CFG_PATH)\n86:            model=f\"{KD}/model.int8.onnx\",\n98:            model=m,\n103:        print(f\"KOKORO_READY sid={CFG['sid']} threads={CFG['threads']} mode={CFG['mode']} max={CFG['max']}\", flush=True)\n124:    m = CFG[\"mode\"]\n137:        a = ttl.generate(clean_for_kokoro(text), sid=CFG[\"sid\"], speed=1.0)\n204:    key = hashlib.md5((\"KO|\" + CFG.get(\"mode\",\"?\") + \"|\" + text + \"|\" + voice + \"|\" + str(CFG[\"sid\"])).encode(\"utf-8\")).hexdigest()\n209:    EDGE_ONLY = (CFG.get(\"mode\") == \"edge\")\nYB_P69A_END\nYB_P69A_SEND_END\n",
-  "output_b64": "WUJfUDY5QV9CRUdJTgp7Imtva29ybyI6IHRydWUsICJjZmciOiB7Im1vZGUiOiAicGlwZXIiLCAibWF4IjogNiwgInNpZCI6IDEwLCAidGhyZWFkcyI6IDR9LCAiZXJyIjogbnVsbH0KQ0ZHCnsibW9kZSI6ICJwaXBlciIsICJtYXgiOiA2LCAic2lkIjogMTAsICJ0aHJlYWRzIjogNH0KS09LCjk6ICBHRVQgIC9jZmcgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg6K+75b2T5YmN6YWN572uCjEwOiAgR0VUICAvY2ZnP21vZGU9aHlicmlkJm1heD04JnNpZD0xMCAgICAgICDlhpnlhaXvvIjng63nlJ/mlYjvvIzmjIHkuYXljJbliLAgfi90dHNfY2ZnLmpzb27vvIkKMTE6ICBHRVQgIC9jZmc/dGhyZWFkcz02ICAgICAgICAgICAgICAgICAgICAg5YaZ5YWl5L2G6ZyA6YeN5ZCv77yI6L+U5ZueIG5lZWRfcmVzdGFydDp0cnVl77yJCjE1Om1vZGU6IGtva29ybz3lhaggS29rb3JvIHwgaHlicmlkPeaMieWtl+aVsCB8IHZpdHM95YWoIFZJVFMKMzI6Q0ZHX1BBVEggPSBvcy5wYXRoLmV4cGFuZHVzZXIoIn4vdHRzX2NmZy5qc29uIikKMzY6REVGQVVMVFMgPSB7CjM3OiAgICAibW9kZSI6ICJwaXBlciIsICAgICAgICMgcGlwZXIgfCBrb2tvcm8gfCBoeWJyaWQgfCB2aXRzIHwgZWRnZSB8IGF1dG8KMzk6ICAgICJzaWQiOiAxMCwgICAgICAgICAgICAgIyDkuK3mloflpbPlo7DvvIwxMCA9IHpmXzAwOAo0NTogICAgZCA9IGRpY3QoREVGQVVMVFMpCjQ2OiAgICBkWyJzaWQiXSA9IGludChvcy5lbnZpcm9uLmdldCgiS09LT1JPX1NJRCIsIGRbInNpZCJdKSkKNTA6ICAgICAgICB3aXRoIG9wZW4oQ0ZHX1BBVEgpIGFzIGY6CjUyOiAgICAgICAgZm9yIGsgaW4gREVGQVVMVFM6CjU0OiAgICAgICAgICAgICAgICBkW2tdID0gdHlwZShERUZBVUxUU1trXSkoaltrXSkgaWYgbm90IGlzaW5zdGFuY2UoREVGQVVMVFNba10sIHN0cikgZWxzZSBzdHIoaltrXSkKNjc6ICAgICAgICB0bXAgPSBDRkdfUEFUSCArICIudG1wIgo3MDogICAgICAgIG9zLnJlcGxhY2UodG1wLCBDRkdfUEFUSCkKODY6ICAgICAgICAgICAgbW9kZWw9ZiJ7S0R9L21vZGVsLmludDgub25ueCIsCjk4OiAgICAgICAgICAgIG1vZGVsPW0sCjEwMzogICAgICAgIHByaW50KGYiS09LT1JPX1JFQURZIHNpZD17Q0ZHWydzaWQnXX0gdGhyZWFkcz17Q0ZHWyd0aHJlYWRzJ119IG1vZGU9e0NGR1snbW9kZSddfSBtYXg9e0NGR1snbWF4J119IiwgZmx1c2g9VHJ1ZSkKMTI0OiAgICBtID0gQ0ZHWyJtb2RlIl0KMTM3OiAgICAgICAgYSA9IHR0bC5nZW5lcmF0ZShjbGVhbl9mb3Jfa29rb3JvKHRleHQpLCBzaWQ9Q0ZHWyJzaWQiXSwgc3BlZWQ9MS4wKQoyMDQ6ICAgIGtleSA9IGhhc2hsaWIubWQ1KCgiS098IiArIENGRy5nZXQoIm1vZGUiLCI/IikgKyAifCIgKyB0ZXh0ICsgInwiICsgdm9pY2UgKyAifCIgKyBzdHIoQ0ZHWyJzaWQiXSkpLmVuY29kZSgidXRmLTgiKSkuaGV4ZGlnZXN0KCkKMjA5OiAgICBFREdFX09OTFkgPSAoQ0ZHLmdldCgibW9kZSIpID09ICJlZGdlIikKWUJfUDY5QV9FTkQKWUJfUDY5QV9TRU5EX0VORAo=",
-  "stderr": "",
-  "received_at": "2026-12-28T04:24:52Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "8e1966affd69",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-28T04:30:46Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
