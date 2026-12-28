@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74D_BEGIN; H=/data/data/com.termux/files/home; echo LXCONF; ls -l $H/lx_conf/ 2>/dev/null|head -12; echo PATCHPOLL; ls -l $H/patch_poll.py $H/*world_content* $H/*game_spec* $H/*room_spec* $H/*AVATAR* 2>/dev/null|head -10; echo GW; grep -n \"worldd\\|pairstep\\|wguard\\|18931\\|18915\" $H/start-gateways.sh|head -10; echo PUSHMARK; grep -c \"adb push\\|/world?set=\\|/patch\" $H/worldgen.py $H/worldd.py 2>/dev/null; echo YB_P74D_END; echo YB_P74D_SEND_END",
+  "cmd": "echo YB_P74D_BEGIN; H=/data/data/com.termux/files/home; echo LXCONF; ls -l $H/lx_conf/ 2>/dev/null|head -12; echo PATCHPOLL; ls -l $H/patch_poll.py $H/*world_content* $H/*game_spec* $H/*room_spec* $H/*AVATAR* 2>/dev/null|head -10; echo GW; grep -n \"worldd\\|pairstep\\|wguard\\|18931\\|18915\" $H/start-gateways.sh|head -10; echo PUSHMARK; grep -c \"adb push\\|/world?set=\\|/patch\" $H/worldgen.py $H/worldd.py 2>/dev/null; echo YB_P74D_END; echo YB_P74D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:45:41Z",
+  "request_id": "1271beea-113b-46a2-ae26-f0ea005d3c0f"
+}
