@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P110; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_PROC; timeout 14 python3 -c 'import glob; [print(f.split(\"/\")[2],open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(\"\\x00\",\" \")[:150]) for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"dual_root_watch\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]' 2>&1 | head -c 420; echo Z_SHADOW_ERR; timeout 30 python3 $B/999_chain_shadow.py </dev/null 2>&1 | tail -8 | head -c 600; echo Z_EXTRA; timeout 12 python3 -c 'import json; d=json.load(open(\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_whitelist_extra.json\")); print(type(d).__name__,list(d.keys())[:8] if isinstance(d,dict) else len(d)); [print(k,type(v).__name__,len(v) if hasattr(v,\"__len__\") else \"\") for k,v in d.items()]' 2>&1 | head -c 300; echo Z_WLOG; timeout 10 tail -3 $B/dual_root_watch.log | head -c 160; echo END",
+  "cmd": "echo SES_P110; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_PROC; timeout 14 python3 -c 'import glob; [print(f.split(\"/\")[2],open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(\"\\x00\",\" \")[:150]) for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"dual_root_watch\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]' 2>&1 | head -c 420; echo Z_SHADOW_ERR; timeout 30 python3 $B/999_chain_shadow.py </dev/null 2>&1 | tail -8 | head -c 600; echo Z_EXTRA; timeout 12 python3 -c 'import json; d=json.load(open(\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_whitelist_extra.json\")); print(type(d).__name__,list(d.keys())[:8] if isinstance(d,dict) else len(d)); [print(k,type(v).__name__,len(v) if hasattr(v,\"__len__\") else \"\") for k,v in d.items()]' 2>&1 | head -c 300; echo Z_WLOG; timeout 10 tail -3 $B/dual_root_watch.log | head -c 160; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:14:52Z",
+  "request_id": "31c841a7-0257-4660-85f7-04330ba9610f"
+}
