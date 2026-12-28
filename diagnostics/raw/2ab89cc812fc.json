@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:28:49Z",
+  "schema_version": "2",
+  "cmd_id": "2ab89cc812fc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2ab89cc812fc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V69C_BEGIN]\n[V69C_BEGIN]\n[V69C_JSON] {\"cfg\": \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\", \"debug\": 0, \"mi9\": {\"18200\": 0, \"18901\": 200, \"18914\": 200, \"18915\": 200, \"18918\": 200, \"18919\": 200, \"19050\": 200}, \"models\": {\"bytes\": 5233, \"n\": 26}, \"mqtt\": \"LISTEN\"}\n[V69C_END]\nEND\n[V69C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:28:44Z",
+    "elapsed_ms": 2257,
+    "cmd_sha256": "2ae5bf34ed6b1b3e",
+    "cmd_len": 938,
+    "cmd_head": "echo [V69C_BEGIN]; echo [V69C_BEGIN]; timeout 60 python3 -c "
+  }
+}
