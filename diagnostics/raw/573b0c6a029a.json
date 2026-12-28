@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:22:53Z",
+  "schema_version": "2",
+  "cmd_id": "573b0c6a029a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "573b0c6a029a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P114\nZ_SU\nZ_WATCH\nWATCH_CHECK_BEGIN\nINSTANCES 1\n  PID 16971 sh /data/data/com.termux/files/home/Sesame-AG/backup/dual_root_watch.sh\nWATCH_LOG\nWATCH_START 1798452860 PID 16971\nWAIT_SU 1798452868 N=1\nWAIT_SU 1798453249 N=11\nWATCH_CHECK_END\nZ_GOLOG\nGO_BEGIN 1798442771 MODE dry\nSU=[]\nNEED_MAGISK_AUTH: tap Allow on device, then rerun --confirm\nZ_MD5\nINST ec5e81c293 BUILD 993d3fcd08 SAME False\nZ_ST\nITER 2368 UID 10246 ACC 0 VERD deferred CS 537 67 CSAGE 325\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:22:48Z",
+    "elapsed_ms": 8718,
+    "cmd_sha256": "96c46bab6d406cd5",
+    "cmd_len": 1335,
+    "cmd_head": "echo SES_P114; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
