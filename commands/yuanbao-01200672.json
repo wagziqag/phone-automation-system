@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P121; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 10 tail -4 $B/dual_root_watch.log | head -c 260; echo Z_GO; timeout 10 tail -3 $B/dual_chain_go.log 2>/dev/null | head -c 180; echo END",
+  "cmd": "echo SES_P121; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 10 tail -4 $B/dual_root_watch.log | head -c 260; echo Z_GO; timeout 10 tail -3 $B/dual_chain_go.log 2>/dev/null | head -c 180; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 50,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:34:32Z",
+  "request_id": "01200672-a8ed-45ea-8a07-c121d32230d1"
+}
