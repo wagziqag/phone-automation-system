@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "03e9a7e01d20",
+  "id": "4677695c3abe",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_P59R1\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import zipfile,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/backup/live_module.apk\"; print(\"APK_BYTES\",os.path.getsize(p),\"AGE\",int(time.time()-os.path.getmtime(p))); z=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; tEND\n",
-  "output_b64": "U0VTX1A1OVIxClRyYWNlYmFjayAobW9zdCByZWNlbnQgY2FsbCBsYXN0KToKICBGaWxlICI8c3RyaW5nPiIsIGxpbmUgMSwgaW4gPG1vZHVsZT4KICAgIGltcG9ydCB6aXBmaWxlLG9zLHRpbWU7IHA9Ii9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRy9iYWNrdXAvbGl2ZV9tb2R1bGUuYXBrIjsgcHJpbnQoIkFQS19CWVRFUyIsb3MucGF0aC5nZXRzaXplKHApLCJBR0UiLGludCh0aW1lLnRpbWUoKS1vcy5wYXRoLmdldG10aW1lKHApKSk7IHo9emlwZmlsZS5aaXBGaWxlKHApOyBkeD1bbiBmb3IgbiBpbiB6Lm5hbWVsaXN0KCkgaWYgbi5lbmRzd2l0aCgiLmRleCIpXTsgdEVORAo=",
+  "output": "SES_P60\nZ_LOGCAT\nZ_APKSTAT\nZ_LIVEAPK\nls: cannot access '/data/data/com.termux/files/home/Sesame-AG/backup/live_module.apk': No such file or directory\nEND\n",
+  "output_b64": "U0VTX1A2MApaX0xPR0NBVApaX0FQS1NUQVQKWl9MSVZFQVBLCmxzOiBjYW5ub3QgYWNjZXNzICcvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYmFja3VwL2xpdmVfbW9kdWxlLmFwayc6IE5vIHN1Y2ggZmlsZSBvciBkaXJlY3RvcnkKRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-28T02:50:49Z",
+  "received_at": "2026-12-28T02:52:31Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
