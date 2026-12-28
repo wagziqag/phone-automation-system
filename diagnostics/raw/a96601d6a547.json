@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:45:34Z",
+  "schema_version": "2",
+  "cmd_id": "a96601d6a547",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a96601d6a547",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P58R1\n                        String k = kw.optString(i, \"\");\n                        if (!k.isEmpty() && hay.contains(k.toLowerCase())) { risky = true; break; }\n                    }\n                }\n                if (risky) continue;\n                try {\n                    JSONObject entry = new JSONObject();\n                    entry.put(\"model\", modelCode);\n                    entry.put(\"field\", field);\n                    flat.put(\"feature:\" + sec + \":\" + field, entry);\n                } catch (Throwable ignored) {}\n            }\n        }\n        ExploreLog.i(\"[FeatureAdapter] flat mapping built: \" + flat.length() + \" entries\");\n        return flat;\n    }\n\n    /** 停止握手轮询（别名，供 ExtensionModule 调用） */\n    public static synchronized void shutdown() {\n        stop();\n    }\n\n    /** 停止握手轮询 */\n    public static synchronized void stop() {\n        if (scheduler != null) {\n            scheduler.shutdownNow();\n            scheduler = null;\n        }\n    }\n\n    /** 兼容旧调用名（ExtensionModule 等） */\n    public static void ensureRunning() {\n        start();\nZ_MTIME\n2026-12-27 16:25:47.744990727 +0800 16656\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:45:25Z",
+    "elapsed_ms": 52,
+    "cmd_sha256": "e106e5f99e02bd7d",
+    "cmd_len": 249,
+    "cmd_head": "echo SES_P58R1; F=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
