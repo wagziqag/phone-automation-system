@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74C_BEGIN; L=http://192.168.43.103:18917; echo DESK; curl -s --max-time 5 $L/desk|head -c 260; echo; echo DESKLEN; curl -s --max-time 5 $L/desk|wc -c; echo HEALTH; curl -s --max-time 4 http://192.168.43.103:18916/health|head -c 150; echo; echo DEV; curl -s --max-time 4 $L/dev|head -c 140; echo; echo DUMP; curl -s --max-time 4 $L/dump|head -c 140; echo; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s \" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; echo; done; echo YB_P74C_END; echo YB_P74C_SEND_END",
+  "cmd": "echo YB_P74C_BEGIN; L=http://192.168.43.103:18917; echo DESK; curl -s --max-time 5 $L/desk|head -c 260; echo; echo DESKLEN; curl -s --max-time 5 $L/desk|wc -c; echo HEALTH; curl -s --max-time 4 http://192.168.43.103:18916/health|head -c 150; echo; echo DEV; curl -s --max-time 4 $L/dev|head -c 140; echo; echo DUMP; curl -s --max-time 4 $L/dump|head -c 140; echo; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s \" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; echo; done; echo YB_P74C_END; echo YB_P74C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:44:12Z",
+  "request_id": "6121a2a8-20c9-44f6-8d40-fff7e3ae5293"
+}
