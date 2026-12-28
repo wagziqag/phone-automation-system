@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V67D_BEGIN]; echo [V67D_BEGIN]; timeout 40 python3 -c '\nimport json,urllib.request\ntry:\n with urllib.request.urlopen(\"http://127.0.0.1:18901/v1/models\",timeout=3) as r:\n  b=r.read(200000).decode(\"utf-8\",\"ignore\");j=json.loads(b)\n print(\"[V67D_JSON] \"+json.dumps({\"bytes\":len(b),\"models\":len(j.get(\"data\",[])),\"first\":str(j.get(\"data\",[{}])[0].get(\"id\"))[:30]},ensure_ascii=True))\nexcept Exception as e:print(\"[V67D_JSON] \"+json.dumps({\"err\":type(e).__name__},ensure_ascii=True))\n' </dev/null; echo [V67D_END]; echo END; echo [V67D_END]; echo END"
+}
