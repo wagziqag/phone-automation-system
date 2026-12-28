@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74E_BEGIN; echo PS; ps -A -o PID,ARGS 2>/dev/null|grep -iE \"capsule|worldd|lxwatch\"|grep -v grep|head -10; echo DIR; ls -ld /sdcard/Android/data/com.lx04.capsule /sdcard/Android/data/com.lx04.capsule/files 2>/dev/null; echo WORLDD; curl -s --max-time 4 http://127.0.0.1:18931/health|head -c 170; echo; echo YB_P74E_END; echo YB_P74E_SEND_END",
+  "cmd": "echo YB_P74E_BEGIN; echo PS; ps -A -o PID,ARGS 2>/dev/null|grep -iE \"capsule|worldd|lxwatch\"|grep -v grep|head -10; echo DIR; ls -ld /sdcard/Android/data/com.lx04.capsule /sdcard/Android/data/com.lx04.capsule/files 2>/dev/null; echo WORLDD; curl -s --max-time 4 http://127.0.0.1:18931/health|head -c 170; echo; echo YB_P74E_END; echo YB_P74E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:38:23Z",
+  "request_id": "caf5f8e3-8791-4952-b959-9aa2eba352bd"
+}
