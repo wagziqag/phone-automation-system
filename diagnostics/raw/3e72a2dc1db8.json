@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:17:18Z",
+  "schema_version": "2",
+  "cmd_id": "3e72a2dc1db8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3e72a2dc1db8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P88\nPUT_OK\nPUT sesame-TK/explore/config/explore_config.json 471\nCFG_KEYS 14 RPC_OBS True\nPUT sesame-TK/explore/config/feature_mapping.json 47564\nMAPPING_SECTIONS 11\nPUT sesame-TK/explore/config/rpc_risk_policy.json 9509\nPOLICY_MODE rpc-native FAIL_CLOSED True\nCOPY rpc_fqn_map.json 48949\nCOPY rpc_param_contracts.json 46291\nCOPY rpc_whitelist_extra.json 3681\nPUT ../../../../../../data/data/com.termux/files/home/Sesame-AG/backup/dual_chain_readiness.json 1161\nREADY_OK\nPLAN_OK 3466\nVERIFY_OK\nSKILL_OK 15775\nZ_VERIFY\nDUAL_VERIFY_BEGIN\nACCT 0 CFG_FILES 3941 STATE_FILES 6480\n  RPC_OBS False\n  ITER 2326 UID 10246 ACC 0\nACCT 999 CFG_FILES 6 STATE_FILES 1\n  RPC_OBS True\nPOLICY live\nDUAL_VERIFY_END\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:17:12Z",
+    "elapsed_ms": 7754,
+    "cmd_sha256": "fb992c0d43cd339a",
+    "cmd_len": 6818,
+    "cmd_head": "echo SES_P88; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
