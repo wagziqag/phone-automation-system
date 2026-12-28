@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P118; timeout 30 python3 -c '\nimport glob,os,time,collections\nr={}\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")\n    except Exception: continue\n    r[p]=c\nq=[p for p,c in r.items() if \"/system/bin/su\" in c]\nprint(\"SU_PENDING\",len(q))\npp=collections.Counter()\nfor p in q:\n    try:\n        st=open(\"/proc/\"+p+\"/stat\").read().split(); pp[st[3]]+=1\n    except Exception: pass\nprint(\"PPID_TOP\",pp.most_common(8))\nfor x,n in pp.most_common(6):\n    print(\"  PP\",x,\"CNT\",n,\"CMD\",r.get(x,\"?\")[:120])\nages=[]\nfor p in q[:200]:\n    try: ages.append(int(time.time()-os.path.getmtime(\"/proc/\"+p)))\n    except Exception: pass\nprint(\"AGE_MIN_MAX\",min(ages) if ages else -1,max(ages) if ages else -1)\n' 2>&1 | head -c 800; echo END",
+  "cmd": "echo SES_P118; timeout 30 python3 -c '\nimport glob,os,time,collections\nr={}\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")\n    except Exception: continue\n    r[p]=c\nq=[p for p,c in r.items() if \"/system/bin/su\" in c]\nprint(\"SU_PENDING\",len(q))\npp=collections.Counter()\nfor p in q:\n    try:\n        st=open(\"/proc/\"+p+\"/stat\").read().split(); pp[st[3]]+=1\n    except Exception: pass\nprint(\"PPID_TOP\",pp.most_common(8))\nfor x,n in pp.most_common(6):\n    print(\"  PP\",x,\"CNT\",n,\"CMD\",r.get(x,\"?\")[:120])\nages=[]\nfor p in q[:200]:\n    try: ages.append(int(time.time()-os.path.getmtime(\"/proc/\"+p)))\n    except Exception: pass\nprint(\"AGE_MIN_MAX\",min(ages) if ages else -1,max(ages) if ages else -1)\n' 2>&1 | head -c 800; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:26:57Z",
+  "request_id": "2aafdea5-87ea-4d93-b43b-8f6a2f3f5391"
+}
