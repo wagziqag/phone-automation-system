@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P101; H=/data/data/com.termux/files/home/Sesame-AG; B=$H/backup; P=/data/app/~~PbJXWzwgtv3Nyp_bQQpA5w==/fansirsqi.xposed.sesame-mJFOyPdQqcgoBGWw-HzXkQ==/base.apk; echo Z_NEWAPK; timeout 16 stat -c '%y %s' \"$P\" | head -c 120; echo Z_MD5; timeout 40 python3 -c 'import hashlib; p=\"'$P'\"; a=hashlib.md5(open(p,\"rb\").read()).hexdigest(); q=\"'$H'/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; b=hashlib.md5(open(q,\"rb\").read()).hexdigest(); print(\"INSTALLED\",a,\"BUILD\",b,\"SAME\",a==b)' 2>&1 | head -c 220; echo Z_DB; timeout 20 python3 -c 'import glob,os,sqlite3; g=glob.glob(\"/data/adb/lspd/config/modules_config.db\")+glob.glob(\"/data/misc/**/modules_config.db\",recursive=True); print(\"DB_CANDIDATES\",g[:4]); import shutil; print(\"TERMUX_W\",os.access(\"'$B'\",os.W_OK))' 2>&1 | head -c 320; echo END",
+  "cmd": "echo SES_P101; H=/data/data/com.termux/files/home/Sesame-AG; B=$H/backup; P=/data/app/~~PbJXWzwgtv3Nyp_bQQpA5w==/fansirsqi.xposed.sesame-mJFOyPdQqcgoBGWw-HzXkQ==/base.apk; echo Z_NEWAPK; timeout 16 stat -c '%y %s' \"$P\" | head -c 120; echo Z_MD5; timeout 40 python3 -c 'import hashlib; p=\"'$P'\"; a=hashlib.md5(open(p,\"rb\").read()).hexdigest(); q=\"'$H'/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; b=hashlib.md5(open(q,\"rb\").read()).hexdigest(); print(\"INSTALLED\",a,\"BUILD\",b,\"SAME\",a==b)' 2>&1 | head -c 220; echo Z_DB; timeout 20 python3 -c 'import glob,os,sqlite3; g=glob.glob(\"/data/adb/lspd/config/modules_config.db\")+glob.glob(\"/data/misc/**/modules_config.db\",recursive=True); print(\"DB_CANDIDATES\",g[:4]); import shutil; print(\"TERMUX_W\",os.access(\"'$B'\",os.W_OK))' 2>&1 | head -c 320; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:52:57Z",
+  "request_id": "bb6dc8ee-bd09-4e65-a5c0-da075cda1f3f"
+}
