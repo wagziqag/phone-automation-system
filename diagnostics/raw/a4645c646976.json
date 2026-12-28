@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:32:23Z",
+  "schema_version": "2",
+  "cmd_id": "a4645c646976",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a4645c646976",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P119\nPUT_OK\nSUQ_CHECK SUQ_BEGIN | DEPTH 606 | PPID_TOP [('1', 602), ('13174', 1), ('596', 1), ('2289', 1), ('2290', 1)] | AGE_MIN 0 AGE_MAX 1254 | VERDICT QUEUE_BLOCKED_needs_reboot_or_permanent_grant | SUQ_END | \nWATCH_UPGRADED 1076\nSTOP_TOUCHED\nOLD_ALIVE []\nNEW_ALIVE ['4726']\nWATCH_LOG_TAIL ['WAIT_SU 1798453629 N=21', 'STOPPED 1798453926', 'WATCH_START 1798453931 PID 4726']\nREADY_UPDATED 2725\nVERDICT_OK 12873\nSKILL_OK 18437\nFINAL 2368 0 10246 deferred CS 537 67\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:32:15Z",
+    "elapsed_ms": 37501,
+    "cmd_sha256": "672f394fe3ae1d38",
+    "cmd_len": 5299,
+    "cmd_head": "echo SES_P119; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
