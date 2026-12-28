@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75G_BEGIN]; echo [V75G_BEGIN]; timeout 60 sh -c 'A=$(adb shell pm path com.lx04.capsule | tr -d \"\\r\"); P=${A#package:}; adb shell \"grep -a -o -E assets/[A-Za-z0-9_./-]+ $P | sort -u | grep -E \\\"avatar|desktop|boot|index|hot\\\"\"'; echo [V75G_FILES]; timeout 50 sh -c 'adb shell \"wc -c /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\"'; echo [V75G_HEAD]; timeout 50 sh -c 'adb shell \"head -n 14 /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\"'; echo [V75G_END]; echo END; echo [V75G_END]; echo END"
+}
