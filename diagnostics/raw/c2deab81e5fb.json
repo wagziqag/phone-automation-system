@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T09:54:33Z",
+  "schema_version": "2",
+  "cmd_id": "c2deab81e5fb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c2deab81e5fb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P72B_BEGIN\n\"scene\": \"home\"\n\"rev\": 1798451665\nSRC\n13: \"chars\":[{\"id\":\"haru\",\"name\":\"Haru\",\"x\":0.62,\"y\":1.0,\"zoom\":1.0,\"mood\":0.6,\"intent\":\"\"}],\n14: \"objects\":[],\"game\":{\"wins\":0,\"target\":None},\"note\":\"\",\"greet\":\"\"}\n18:        r=urllib.request.urlopen(LX+'/world',timeout=8).read().decode('utf-8','replace')\n28:    for c in (d.get('chars') or []):\n40:    if not chs: chs=[dict(DEFAULT['chars'][0])]\n41:    o['chars']=chs\n43:    for i,ob in enumerate(d.get('objects') or []):\n53:    o['objects']=objs\n62:def merge(cur,patch):\n65:        if k=='chars' and patch.get('_replace_chars'):\n66:            out['chars']=[dict(it) for it in v if isinstance(it,dict)]\n68:        if k=='objects' and patch.get('_replace_objects'):\n69:            out['objects']=[dict(it) for it in v if isinstance(it,dict)]\n71:        if k in ('chars','objects'):\n91:    return urllib.request.urlopen(LX+'/world?set='+q,timeout=10).read().decode('utf-8','replace')\n102:        if u.path=='/health': return self._j({'ok':True,'svc':'worldd','v':2,'rev':GEN.get('rev'),'chars':len(GEN.get('chars') or []),'objs':len(GEN.get('objects') or [])})\n103:        if u.path in ('/state','/world'): return self._j(GEN or DEFAULT)\n124:                w=merge(GEN,patch); GEN.clear(); GEN.update(w)\n136:            if (not isinstance(d,dict)) or (not d.get('chars')):\n147:        print('worldd init rev=%s chars=%d objs=%d'%(GEN.get('rev'),len(GEN.get('chars') or []),len(GEN.get('objects') or [])))\nYB_P72B_END\nYB_P72B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T09:54:27Z",
+    "elapsed_ms": 111,
+    "cmd_sha256": "585a7880b6f652ed",
+    "cmd_len": 353,
+    "cmd_head": "echo YB_P72B_BEGIN; H=/data/data/com.termux/files/home; curl"
+  }
+}
