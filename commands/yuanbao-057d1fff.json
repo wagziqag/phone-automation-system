@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P89; H=/data/data/com.termux/files/home/Sesame-AG; C=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config; echo Z_KEYS; timeout 16 python3 -c 'import json,os,time; p=\"'$C'/explore_config.json\"; d=json.load(open(p)); print(\"N\",len(d)); [print(\" \",k,v) for k,v in d.items() if \"observe\" in k.lower() or \"enabled\" in k.lower() or \"research\" in k.lower()]; print(\"AGE\",int(time.time()-os.path.getmtime(p)))' 2>&1 | head -c 550; echo Z_SRC; timeout 16 stat -c '%y %n' $H/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java | head -c 130; echo Z_APK; timeout 16 stat -c '%y %s' $H/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 130; echo Z_RISKRULE; timeout 16 grep -nE 'RISK_ERR|ENV_DEGRADED|risk_err|env_degraded|timeout|111' $H/backup/rpc_risk_check.py | head -20 | head -c 700; echo END",
+  "cmd": "echo SES_P89; H=/data/data/com.termux/files/home/Sesame-AG; C=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config; echo Z_KEYS; timeout 16 python3 -c 'import json,os,time; p=\"'$C'/explore_config.json\"; d=json.load(open(p)); print(\"N\",len(d)); [print(\" \",k,v) for k,v in d.items() if \"observe\" in k.lower() or \"enabled\" in k.lower() or \"research\" in k.lower()]; print(\"AGE\",int(time.time()-os.path.getmtime(p)))' 2>&1 | head -c 550; echo Z_SRC; timeout 16 stat -c '%y %n' $H/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java | head -c 130; echo Z_APK; timeout 16 stat -c '%y %s' $H/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk | head -c 130; echo Z_RISKRULE; timeout 16 grep -nE 'RISK_ERR|ENV_DEGRADED|risk_err|env_degraded|timeout|111' $H/backup/rpc_risk_check.py | head -20 | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:17:40Z",
+  "request_id": "057d1fff-fbb2-427a-b7e6-4610d6446e71"
+}
