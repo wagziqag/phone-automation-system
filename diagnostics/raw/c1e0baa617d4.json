@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:55:28Z",
+  "schema_version": "2",
+  "cmd_id": "c1e0baa617d4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c1e0baa617d4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P79\nKEYS 154 A_TRUE 116 B_TRUE 111\nONLY_A_TRUE_N 8\n  A> AnswerAI.enable\n  A> AntMember.CollectStickers\n  A> AntMember.enableZhimaTree\n  A> AntMember.memberPointExchangeBenefit\n  A> AntMember.sesameAlchemy\n  A> AntSports.neverlandGrid\n  A> AntSports.neverlandTask\n  A> OtherTask.enable\nONLY_B_TRUE_N 3\n  B> AntFarm.sendBackAnimal\n  B> AntMember.enableGoldTicketConsume\n  B> EcoProtection.ancientTreeOnlyWeek\nONLY_A_KEYS 0 []\nONLY_B_KEYS 0 []\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:55:18Z",
+    "elapsed_ms": 90,
+    "cmd_sha256": "def2b72420bc7008",
+    "cmd_len": 1048,
+    "cmd_head": "echo SES_P79; timeout 30 python3 -c 'import json,os,time\nA=\""
+  }
+}
