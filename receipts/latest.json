@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "2aa545a18cc6",
-  "status": "ok",
+  "id": "4f8f6be5fc36",
+  "status": "error",
   "reason": "",
-  "exit_code": "0",
-  "output": "YB_P65E_BEGIN\nTS 03:30:01Z WGAGE 1298\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/.yb65e.py\", line 9, in <module>\n    up=float(open(\"/proc/uptime\").read().split()[0]);hz=os.sysconf(\"SC_CLK_TCK\");f=[]\n             ~~~~^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied: '/proc/uptime'\nYB_P65E_END\nYB_P65E_SEND_END\n",
-  "output_b64": "WUJfUDY1RV9CRUdJTgpUUyAwMzozMDowMVogV0dBR0UgMTI5OApUcmFjZWJhY2sgKG1vc3QgcmVjZW50IGNhbGwgbGFzdCk6CiAgRmlsZSAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLnliNjVlLnB5IiwgbGluZSA5LCBpbiA8bW9kdWxlPgogICAgdXA9ZmxvYXQob3BlbigiL3Byb2MvdXB0aW1lIikucmVhZCgpLnNwbGl0KClbMF0pO2h6PW9zLnN5c2NvbmYoIlNDX0NMS19UQ0siKTtmPVtdCiAgICAgICAgICAgICB+fn5+Xl5eXl5eXl5eXl5eXl5eXgpQZXJtaXNzaW9uRXJyb3I6IFtFcnJubyAxM10gUGVybWlzc2lvbiBkZW5pZWQ6ICcvcHJvYy91cHRpbWUnCllCX1A2NUVfRU5ECllCX1A2NUVfU0VORF9FTkQK",
-  "stderr": "",
-  "received_at": "2026-12-28T03:30:01Z",
+  "exit_code": "-99",
+  "output": "",
+  "output_b64": "",
+  "stderr": "'utf-8' codec can't decode byte 0xe6 in position 383: invalid continuation byte",
+  "received_at": "2026-12-28T03:31:16Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
