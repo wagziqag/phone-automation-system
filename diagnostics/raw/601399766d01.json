@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:57:56Z",
+  "schema_version": "2",
+  "cmd_id": "601399766d01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "601399766d01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P81\nFILES 28 NEWEST_AGE 68305\nOFFLINE_N 487 TOP [('alipay.antforest.forest.h5.queryHomePage', 29), ('com.alipay.antmember.forest.h5.queryCooperatePlant', 22), ('com.alipay.antmember.forest.h5.cooperateWater', 20), ('alipay.antforest.forest.h5.queryFriendHomePage', 19), ('ay.sportshealth.biz.rpc.SportsHealthCoinTaskRpc.completeTask', 18), ('com.alipay.greenmatrix.rpc.h5.ancienttree.protect', 17)]\nQPC_LINES ['\"Method\": \"com.alipay.alipaymember.biz.rpc.pointcert.h5.queryPointCertV2\",', '\":[],\"dbExpireDt\":0,\"dbId\":0,\"pageNum\":1,\"pageSize\":20,\"sourcePassMap\":{\"innerSource\":\"\",\"source\":\"mytab\",\"unid\":\"\"}}]},', '\"Method\": \"com.alipay.alipaymember.biz.rpc.pointcert.h5.queryPointCertV2\",', '\":[],\"dbExpireDt\":0,\"dbId\":0,\"pageNum\":1,\"pageSize\":20,\"sourcePassMap\":{\"innerSource\":\"\",\"source\":\"mytab\",\"unid\":\"\"}}]},']\nCLAIM_LINES ['oints\",\"signResult\":\"SUCCESS\",\"signin\":true,\"points\":1,\"tasks\":0,\"scanned\":0,\"ok\":true,\"errors\":[]}],\"ts\":1798169279642}']\nLOG record.log N 325 FIRST 27日 16:57:19.41 [SesameApplication]: ✅ CommandService 已启动 LAST 27日 16:59:24.40 [EnergyWaitingManager]: 持久化存储中无任务需要恢复\nLOG error.log N 5 FIRST 27日 16:59:22.29 [NewRpcBridge]: new rpc response1 | id: 221910751 | method: com.alipay.antfarm.enterFarm LAST 27日 16:59:22.39 [RequestManager]: RPC 失败 (1/8) | Method: com.alipay.antfarm.enterFarm | Reason: 返回数据为空\nLOG debug.log N 8 FIRST 27日 16:57:20.44 [CommandService]: CommandService onCreate LAST 27日 16:59:22.40 任务[END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:57:50Z",
+    "elapsed_ms": 315,
+    "cmd_sha256": "3c21adc5d6c061f9",
+    "cmd_len": 1087,
+    "cmd_head": "echo SES_P81; timeout 30 python3 -c 'import os,glob,re,colle"
+  }
+}
