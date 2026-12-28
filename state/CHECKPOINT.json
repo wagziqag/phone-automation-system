@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_185x_v73",
-  "updated_at": "2026-12-28 18:4x CST (v73 capsule refactor selection fold)",
+  "checkpoint_id": "ckpt_20261228_194x_v74",
+  "updated_at": "2026-12-28 19:4x CST (v74 capsule recheck fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "CAPSULE REFACTOR SELECTION DONE (see contract.capsule_v73): use EXISTING 18917 /desk as dynamic-framework host + ONE authoritative external dir + manifest-driven + atomic swap + last_good = zero compile; case1 full assets delete is LAST optional step, NOT the fix. S0-S8 in contract.S_v73 await nod, one variable per batch, MUTEX rules apply. Hard constraint from v72: any config/manifest loader MUST preserve unknown keys (else out[k]=v style) + schema_ver + cfg_hash + observed_at, never normalize()-style o={} whitelist wash. Pending read-only: APK assets list via adb pull + python zipfile (P74F), 18917 cross-machine bind face, Chrome61 file:// defaults, catcher cross-talk. From earlier: N3 locate endpoint 2nd-char writer (chars=1); N4 coordinate writers then GET 18915/cfg?mode=edge re-apply (v69 default still piper, needs nod); B3 fastpath._scene() redirect to POST 18931/patch (different batch); >=1 full 300s round mode persists (v72 only +97s); worldd long-term survival; P0 real-wake/reply NEVER stamped. Probes ULTRA-SHORT + SERIAL. Read state/CONFIG_INDEX.json sections 8-27 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "CAPSULE REFACTOR FINAL (v74 byte-level restamp, see contract.capsule_final_v74): use EXISTING 18917 /desk as dynamic host + external unified_dir + CONFIG_MANIFEST + atomic dual-slot/last_good/sha = ZERO compile; big Cubism assets (105) stay in APK; case1 full-delete is LAST optional step NOT the fix. S0-S6 in contract.S_v74 await nod, one variable per batch. Loader MUST preserve unknown keys (else out[k]=v) + schema_ver/cfg_hash/observed_at, never normalize()-style wash. APK path must be obtained by pm path dynamically. Pending read-only: full 105 asset list, assets-HTML/JS duplication, Chrome61 file:// defaults. From earlier: N3 endpoint 2nd-char writer (chars=1); N4 coordinate writers then GET 18915/cfg?mode=edge re-apply (v69 default still piper, needs nod); B3 fastpath._scene() redirect to POST 18931/patch (different batch); >=1 full 300s round mode persists (v72 +97s only); worldd long-term survival (boot-entry, manual spawn); P0 real-wake/reply NEVER stamped. Probes ULTRA-SHORT + SERIAL. Read state/CONFIG_INDEX.json sections 8-28 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -215,7 +215,9 @@
     "v72_stamped": "10:16-10:23Z: worldd.py 6426->6480B mode:world in DEFAULT:12 and normalize:59; health rev=1798453209 then 1798453411 chars=1 objs=11; endpoint /world mode:world (desk A/B reversible, /sync persistent); push len 1386/1387; tts_cfg.json mode=piper; backup 6426B at 18:18",
     "v72_pending": "worldd long-term survival; >=1 full 300s round; N3 endpoint 2nd-char writer; N4 /cfg?mode=edge re-apply after coordination; N5 B3 fastpath redirect; N6 P0 real-wake/reply; sayd/18912+18999; S5 eye-green",
     "v73_stamped": "10:35-10:45Z: APK path T-aG0nunCCP_Ma5n8n71Hg==; adb root; no unzip on LX04; files/ external resource pool present & active (capsule.log 18:43); conf/ CONFIG_MANIFEST 3254B + SCENE_ROUTE 2399B; avatar.json 18:22; worldd rev=1798454321 (concurrent-domain cross-talk receipt, side evidence only)",
-    "v73_pending": "APK actual assets list via zipfile; 18917 cross-machine bind face; Chrome61 file:// defaults; S0-S8 all awaiting nod; N3 endpoint 2nd-char writer; N4 /cfg?mode=edge re-apply; B3 fastpath redirect; >=1 full 300s round; P0 real-wake/reply"
+    "v73_pending": "APK actual assets list via zipfile; 18917 cross-machine bind face; Chrome61 file:// defaults; S0-S8 all awaiting nod; N3 endpoint 2nd-char writer; N4 /cfg?mode=edge re-apply; B3 fastpath redirect; >=1 full 300s round; P0 real-wake/reply",
+    "v74_stamped": "11:33-11:38Z: /desk 11514B sha12 0ef980b30303 == files/desktop_v3.html; CONFIG_MANIFEST dict with unified_dir/schema_ver/entries; www+res 26 lines; APK 7586748B 105 assets (Cubism native); APK path Z2uYSTe-RQ0q2RvEHfsqNg== version 58-scan; /desk external file effective without reinstall",
+    "v74_pending": "FULL 105 asset list; which HTML/JS inside assets (duplicate vs files/); Chrome61 file:// defaults; S0-S6 nod; N3 endpoint 2nd-char writer; N4 /cfg?mode=edge re-apply; fastpath redirect; >=1 full 300s round; worldd long-term; P0 real-wake/reply"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -675,10 +677,18 @@
     "design_index_v73_files": [
       "v73_capsule资源外置与动态框架穷举选型.md",
       "state/CONFIG_INDEX.json section_27"
+    ],
+    "capsule_final_v74": "BYTE-LEVEL RESTAMP: 18917 /desk (11514B sha12 0ef980b30303) == files/desktop_v3.html (11514B sha12 0ef980b30303) EQUAL True => capsule ALREADY framework-fetching-external. CONFIG_MANIFEST keys schema_ver|host|unified_dir|ts|backup_tag|backups|entry_count|entries|note => ONE authoritative dir + version gate + entries exist. APK assets 105 / 7586748B incl Cubism moc3/model3/texture/exp3/motion3 => case1 full-delete HIGHEST cost LEAST direct benefit. FINAL: case2 architecture wins but phrasing = EXISTING dynamic host loads external dir config (NOT new built-in framework); LAYERED EXTERNAL: hot config via unified_dir+manifest+/desk realtime loader, big Cubism assets stay APK, MI9 pushes dir+manifest atomic dual-slot+last_good+sha, no reinstall",
+    "apk_path_v74": "pm path MUST be dynamic: old com.lx04.capsule-T-aG0nunCCP_Ma5n8n71Hg== EXPIRED (stat No such file); current com.lx04.capsule-Z2uYSTe-RQ0q2RvEHfsqNg==/base.apk; versionCode=58 versionName=58-scan minSdk=26 targetSdk=27; same version reinstalled by concurrent domain => counterexample: reinstall changes path, /desk external file hot-updates without reinstall",
+    "S_v74": "S0 coordinate writers (APK just reinstalled); S1 unified_dir ONE authoritative www/res fork zero; S2 manifest add sha12/authority/resource-type (hot vs APK-builtin); S3 /desk manifest loader ZERO compile .bak+/reload; S4 atomic dual-slot push; S5 eye-green + watchdog round; S6 only if /desk insufficient then APK thin loader. MUTEX S1!=S3, S3!=/cfg/A6/F3/C1/grayscale; never touch audio/wake/play",
+    "guard_v74": "4 NEW-mark READ-ONLY batches 4/4 ok + repo sync only; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO /world?set=, NO POST /patch, NO /play voice, NO restart, NO replay, zero new port; evidence-first-nod-later active",
+    "design_index_v74_files": [
+      "v74_capsule重构复核补证_二选一定案.md",
+      "state/CONFIG_INDEX.json section_28"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 75,
+  "ledger_offset": 76,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -753,6 +763,7 @@
     "v70": "B-probe 9d18f6a1a1e3 + P71E/F/G/H/I 5/5 ok exit=0; P71A-D NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
     "v71": "6 ok receipts P72A/B/D/E/F/H; P72C/G NO marked receipt (G fetched by NEW mark H NOT replay); READ-ONLY + repo sync only, no service restart",
     "v72": "5 NEW-mark batches 5/5 ok exit=0 (36d34a476508,05cb347355a4,e0500dc25804,3e2a111bbeb7,093dd45a7d60); REAL source change + precise restart + 4 acceptance writes; no replay; no service-wide restart of other chains",
-    "v73": "P74A/B ok exit=0; P74C/D/E cross-talk (NOT evidence); P74F/G/H no marked receipt (output-pending, NO replay); READ-ONLY + repo sync only"
+    "v73": "P74A/B ok exit=0; P74C/D/E cross-talk (NOT evidence); P74F/G/H no marked receipt (output-pending, NO replay); READ-ONLY + repo sync only",
+    "v74": "4 NEW-mark batches 4/4 ok exit=0 (137a70c7440a,b133ea76daf8,20f52237fba9,74659b2e8ae2); READ-ONLY + repo sync only; no replay"
   }
 }
