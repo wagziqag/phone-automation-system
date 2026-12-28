@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:18:45Z",
+  "schema_version": "2",
+  "cmd_id": "5cfb729f2fa0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5cfb729f2fa0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P71F_BEGIN\nFILE\n{\"rev\": 1798358882, \"PAIR_WORLD\": 1, \"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.78, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.8, \"intent\": \"我想把「rug」弄起来，你去搬料\"}, {\"id\": \"doll\", \"name\": \"Koharu\", \"x\": 0.12, \"y\": 1.0, \"zoom\": 0.82, \"mood\": 0.72, \"intent\": \"好，\nDEV\n{\"ok\":true,\"seq\":4,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798442305014}\nCMP\n3:def load(p):\n6:def diff(a,b):\n17:    if not (os.path.exists(pa) and os.path.exists(pb)): print(tag,'MISSING'); continue\n20:    print('%-3s lenA=%d lenB=%d maxdiff=%d meandiff=%.1f corr=%.3f'%(tag,len(a),len(b),r[0],r[1],r[2]))\nYB_P71F_END\nYB_P71F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:18:41Z",
+    "elapsed_ms": 133,
+    "cmd_sha256": "44fe7337df60bacf",
+    "cmd_len": 313,
+    "cmd_head": "echo YB_P71F_BEGIN; H=/data/data/com.termux/files/home; echo"
+  }
+}
