@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:08:30Z",
+  "schema_version": "2",
+  "cmd_id": "d88a6b365fe7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d88a6b365fe7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V73C_BEGIN]\n[V73C_BEGIN]\n[V73C_JSON] {\"bak\": [\"wb_1798441696.json\", 1234, \"c1874a02f411\"], \"cur_rev_at_commit\": 1798441696, \"egress\": 1, \"exists_before\": false, \"old_rev\": 1798441696, \"rollback_cmd\": \"GET /world?set=<urlencoded wb_1798441696.json>\", \"set_http\": [200, \"{\\\"ok\\\":true,\\\"len\\\":1171}\"], \"t0\": {\"dialog\": \"\\u54c8\\u9c81\\uff1a\\u628a\\u7a97\\u6237\\u632a\\u5230\\u4e1c\\u8fb9\\u5427\\u3002\\uff0f\\u53ef\\u54c8\\u9c81\\uff1a\\u597d\\uff0c\\u6211\\u6765\\u642c\\u3002\", \"objects\": 11, \"plan\": true, \"rev\": 1798441697, \"wins\": 3171}, \"t8\": {\"dialog\": \"\", \"objects\": 11, \"plan\": true, \"rev\": 1798441704, \"wins\": 3173}, \"tag\": \"A_PERSIST_V73C\", \"verdict\": \"applied_but_reclaimed\"}\n[V73C_END]\nEND\n[V73C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:08:25Z",
+    "elapsed_ms": 8433,
+    "cmd_sha256": "7d3375b6ea9b8940",
+    "cmd_len": 2676,
+    "cmd_head": "echo [V73C_BEGIN]; echo [V73C_BEGIN]; timeout 70 python3 -c "
+  }
+}
