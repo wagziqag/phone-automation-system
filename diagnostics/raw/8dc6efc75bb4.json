@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:37:54Z",
+  "schema_version": "2",
+  "cmd_id": "8dc6efc75bb4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8dc6efc75bb4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P74D_BEGIN\nID=uid=10264(u0_a264) gid=10264(u0_a264) groups=10264(u0_a264),1079(ext_obb_rw),3003(inet),99\nUPTIME=\nHEALTH17\n\nHEALTH16\n\nAPP\nYB_P74D_END\nYB_P74D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:37:47Z",
+    "elapsed_ms": 73,
+    "cmd_sha256": "38659218a7739684",
+    "cmd_len": 408,
+    "cmd_head": "echo YB_P74D_BEGIN; echo ID=$(id 2>/dev/null|head -c 90); ec"
+  }
+}
