@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:59:55Z",
+  "schema_version": "2",
+  "cmd_id": "154d7cdc07d3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "154d7cdc07d3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P64\nZ_MAP\nTYPE dict KEYS ['version', 'sections', 'sensitiveKeywords', 'sensitiveFields']\nSECT dict 11 ['AntForest', 'AntFarm', 'AntMember', 'AntOrchard', 'AntOcean', 'AntStall', 'AntSports', 'AncientTree']\nSAMPLE {'version': 1, 'sections': {'AntForest': {'modelClass': 'fansirsqi.xposed.sesame.task.antForest.AntForest', 'fields': {'ant_forest.expiredEnergy': {'fieldName': 'expiredEnergy', 'label': '收取过期能量', 'sensitive': False}, 'ant_forest.collectEnergy': {'fieldName': 'collectEnergy', 'label': '收集能量', 'sensitive': False}, 'ant_forest.energyRain': {'fieldNam\nZ_PA\nTYPE dict\nKEYS ['items', 'schema', 'updated', 'revision']\nSAMPLE {'items': [{'id': 'AP-cand-ancientTree-districtDetail', 'type': 'adapter', 'title': '适配 ancientTree.districtDetail（district详情）', 'scope': {'module': 'ancientTree', 'method': 'districtDetail', 'module_cn': '古树', 'param_names': ['districtCode'], 'risk_level': 'LOW', 'dryrunable': True, 'adapt_status': 'unparameterized', 'dryrun_plan': {'mutating': Fa\nZ_ASSETS\nASSETS ['assets/explore/feature_mapping.json']\nb'{\\n  \"version\": 1,\\n  \"sections\": {\\n    \"AntForest\": {\\n      \"modelClass\": \"fansirsqi.xposed.sesame.task.antForest.AntForest\",\\n      \"fields\": {\\n        \"ant_forest.expiredEnergy\": {\\n          \"fieldName\": \"expiredEnergy\",\\n          \"label\": \"\\xe6\\x94\\xb6\\xe5\\x8f\\x96\\xe8\\xbf\\x87\\xe6\\x9c\\x9f\\xe8\\x83\\xbd\\xe9\\x87\\x8f\",\\n          \"sensiti'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:59:48Z",
+    "elapsed_ms": 284,
+    "cmd_sha256": "6f89dda88e34b8c9",
+    "cmd_len": 1154,
+    "cmd_head": "echo SES_P64; C=/storage/emulated/0/Android/media/com.eg.and"
+  }
+}
