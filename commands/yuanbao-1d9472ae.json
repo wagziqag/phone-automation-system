@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P73E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18931/health|head -c 200; echo; echo EP; curl -s --max-time 4 http://192.168.43.103:18917/world|grep -o \"\\\"mode\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\"|head -3; echo CFG; cat $H/tts_cfg.json|head -c 130; echo; echo BAK; ls -l $H/worldd.py.bak_V72_* 2>/dev/null|head -2; echo SRC; grep -n \"mode\" $H/worldd.py|head -4; echo YB_P73E_END; echo YB_P73E_SEND_END",
+  "cmd": "echo YB_P73E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18931/health|head -c 200; echo; echo EP; curl -s --max-time 4 http://192.168.43.103:18917/world|grep -o \"\\\"mode\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\"|head -3; echo CFG; cat $H/tts_cfg.json|head -c 130; echo; echo BAK; ls -l $H/worldd.py.bak_V72_* 2>/dev/null|head -2; echo SRC; grep -n \"mode\" $H/worldd.py|head -4; echo YB_P73E_END; echo YB_P73E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:22:59Z",
+  "request_id": "1d9472ae-f4ce-4bb8-81b1-5c1ae29a8a1a"
+}
