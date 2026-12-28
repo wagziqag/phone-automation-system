@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:05:43Z",
+  "schema_version": "2",
+  "cmd_id": "79b33db7544b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "79b33db7544b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V73A_BEGIN]\n[V73A_BEGIN]\n[V73A_JSON] {\"cfg\": {\"bgHide\": false, \"fps\": 15, \"on\": true, \"ts\": 1798441451180}, \"conf\": {\"items\": [], \"rc\": 1}, \"debug\": {\"code_unlock\": true, \"nocode_lock\": true}, \"desk\": {\"anchors\": {\"HG.emit\": 0, \"bubble\": 11, \"onclick\": 4, \"pointer-events:none\": 2, \"poll\": 3, \"world.json\": 1}, \"base_tag\": false, \"bytes\": 11253, \"getj_ctx\": \"h.round(84+v*-10),Math.round(118+v*-8))+' 100%)';}\\nfunction getj(u,cb){try{var x=new XMLHttpRequest();x.open('GET',u,true);\\n x.onreadystatechange=function(){if(x.readyState===4&&(x.status===0||x.status===200)){try{cb(JSON.parse(x.responseText||'{}'))}catch(e){}}};\\n x.send();}catc\", \"status\": 200, \"world_ctx\": \"cb){try{var x=new XMLHttpRequest();x.open('GET',u,true);\\n x.onreadystatechange=function(){if(x.readyState===4&&(x.status===0||x.status===200)){try{cb(JSON.parse(x.responseText||'{}'))}catch(e){}}};\\n x.send();}catch(e){}}\\nvar lastMode='';\\nfunction poll(){getj('world.json?t='+Date.now(),function(w){if(!w)return;\\n\\n   // WORLD_VIEW v1  mode=world -> canvas world layer\\n   if(w.mode==='world'){var cv=document.getElementById('wcv');if(cv){cv.s\"}, \"dump\": \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.gkid.gkidshow\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"\\\",\\\"cls\\\":\\\"LinearLayout\\\",\\\"click\\\":true,\\\"e\", \"face_get\": {\"raw\": \"'ok state=idle text='\", \"status\": 200}, \"world\": {\"bytes\": 1180, \"greet\": \"\\u6211\\u521a\\u60f3\\u5230\\u70b9\\u4e8b\\uff0c\\u8bf4\\u7ed9\\u4f60\\u542c\\uff1f\", \"note\": \"\\u5348 \\u63a2\\u7d22 n=1077\", \"objects\": 10, \"rev\": 1798441534, \"scene\": \"home\", \"shelf\": true, \"spec\": null, \"v\": 2, \"wins\": 3131}, \"world_json\": {\"bytes\": 8, \"is_no_route\": true, \"raw\": \"'no route'\", \"status\": 200}, \"writers\": {\"items\": [], \"rc\": 2}}\n[V73A_END]\nEND\n[V73A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:05:36Z",
+    "elapsed_ms": 1679,
+    "cmd_sha256": "183edd7e31210f9d",
+    "cmd_len": 2434,
+    "cmd_head": "echo [V73A_BEGIN]; echo [V73A_BEGIN]; timeout 70 python3 -c "
+  }
+}
