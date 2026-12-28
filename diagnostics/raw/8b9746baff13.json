@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:24:45Z",
+  "schema_version": "2",
+  "cmd_id": "8b9746baff13",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8b9746baff13",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P106\nZ_NEW\nF sesame-TK/explore/config/rpc_risk_policy.json 9509 11253\nF sesame-TK/explore/config/feature_mapping.json 47564 11253\nF sesame-TK/explore/config/explore_config.json 471 11253\nF sesame-TK/log/record.log 24181 80714\nF sesame-TK/log/error.log 939 80716\nF sesame-TK/log/debug.log 522 80716\nF sesame-TK/config/2088802955539259/status.json 1129 80719\nF sesame-TK/config/2088802955539259/friend.json 5819 80720\nZ_CHAIN\nREG 63 K_REG 5\nEXTRA 163 K_EXTRA 4\nFQNMAP 464 K_FQN ['querycallappschema']\nENTRIES 5\nTREE 410 RO_SEEN 3770 TREE_AGE 73\nCS 519 67 RS 2344 0 10246\nZ_RISK\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nNORMALIZATION_ERR 0 RISK_ERR 0 ENV_DEGRADED 60 RATE_POLLUTED True\nENV_OR_POLICY_ERR 60 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 0\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:24:39Z",
+    "elapsed_ms": 514,
+    "cmd_sha256": "b80c278a14bbc433",
+    "cmd_len": 703,
+    "cmd_head": "echo SES_P106; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
