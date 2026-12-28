@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:31:21Z",
+  "schema_version": "2",
+  "cmd_id": "58558e64a469",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "58558e64a469",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P69D_BEGIN\n5:HTTP 契约：GET /tts?text=&voice= → audio/wav(16k mono s16)\n10:  GET  /cfg?mode=hybrid&max=8&sid=10       写入（热生效，持久化到 ~/tts_cfg.json）\n26:VOICE = \"zh-CN-XiaoxiaoNeural\"\n27:ALT = \"zh-CN-XiaoyiNeural\"\n39:    \"sid\": 10,             # 中文女声，10 = zf_008\n46:    d[\"sid\"] = int(os.environ.get(\"KOKORO_SID\", d[\"sid\"]))\n87:            voices=f\"{KD}/voices.bin\",\n103:        print(f\"KOKORO_READY sid={CFG['sid']} threads={CFG['threads']} mode={CFG['mode']} max={CFG['max']}\", flush=True)\n137:        a = ttl.generate(clean_for_kokoro(text), sid=CFG[\"sid\"], speed=1.0)\n161:def synth_mp3(text, voice, speed=1.0):\n166:        c = edge_tts.Communicate(text, voice, rate=rate)\n203:def build(text, voice):\n204:    key = hashlib.md5((\"KO|\" + CFG.get(\"mode\",\"?\") + \"|\" + text + \"|\" + voice + \"|\" + str(CFG[\"sid\"])).encode(\"utf-8\")).hexdigest()\n228:            v = voice if i < 2 else ALT\n280:                if \"sid\" in q:\n282:                        sid = int(q[\"sid\"])\n283:                        lim = TTS[\"obj\"].num_speakers if TTS[\"obj\"] else 103\n284:                        if 0 <= sid < lim:\nPROC\nYB_P69D_END\nYB_P69D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:31:15Z",
+    "elapsed_ms": 46,
+    "cmd_sha256": "bad1a295779ebf2f",
+    "cmd_len": 296,
+    "cmd_head": "echo YB_P69D_BEGIN; H=/data/data/com.termux/files/home; grep"
+  }
+}
