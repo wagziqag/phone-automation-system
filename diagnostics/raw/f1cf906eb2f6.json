@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:06:42Z",
+  "schema_version": "2",
+  "cmd_id": "f1cf906eb2f6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f1cf906eb2f6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P84\nZ_SCOPE\nBAK modules_config.db.live_1798367778\nS795 [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'fansirsqi.xposed.sesame', 0)]\nMOD [(795, 1, '/data/app/~~Y29M9JH4aXQoOf_4gXozJw==/fansirsqi.xposed.sesame-iWLa2WiHNSHMT_9NCCJxQg==/base.apk')]\nZ_GATE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:190:        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/hook/rpc/RpcObserveAdapter.java:200:        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java:301:        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // SOLOWRITER-GATE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreRegistry.java:310:        if (!fansirsqi.xposed.sesame.data.state.ExploreConfig.isPrimaryWriter()) return; // Z_SHARE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:68:    public static final String SHARE_DIR = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\";\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:75:        return new java.io.File(SHARE_DIR);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:80:        return new java.io.File(SHARE_DIR);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java:84:    public staZ_PY\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_bridge.py:6:SHARE = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_d1.py:2:ST='/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_d2.py:2:SH='/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_db.py:3:SK='/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/skills/auto'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_dc.py:3:ROOT='/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/skills'\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_dd.py:3:ROOT='/storage/emulated/0/Android/media/com.eg.android.END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:06:37Z",
+    "elapsed_ms": 202,
+    "cmd_sha256": "552054e201f5e514",
+    "cmd_len": 991,
+    "cmd_head": "echo SES_P84; H=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
