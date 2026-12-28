@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P70W_BEGIN; H=/data/data/com.termux/files/home; cp $H/tts_cfg.json $H/tts_cfg.json.bak_YB70_20261228; echo BAK; curl -s --max-time 6 \"http://127.0.0.1:18915/cfg?mode=edge\" | head -c 260; echo; echo HEALTH; curl -s --max-time 5 http://127.0.0.1:18915/health | head -c 240; echo; echo CFGFILE; cat $H/tts_cfg.json | head -c 180; echo; echo YB_P70W_END; echo YB_P70W_SEND_END",
+  "cmd": "echo YB_P70W_BEGIN; H=/data/data/com.termux/files/home; cp $H/tts_cfg.json $H/tts_cfg.json.bak_YB70_20261228; echo BAK; curl -s --max-time 6 \"http://127.0.0.1:18915/cfg?mode=edge\" | head -c 260; echo; echo HEALTH; curl -s --max-time 5 http://127.0.0.1:18915/health | head -c 240; echo; echo CFGFILE; cat $H/tts_cfg.json | head -c 180; echo; echo YB_P70W_END; echo YB_P70W_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:37:41Z",
+  "request_id": "e8f4421b-1d6a-495f-93f6-05a06030265e"
+}
