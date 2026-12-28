@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V74E_BEGIN]; echo [V74E_BEGIN]; timeout 60 sh -c 'adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/\"'; echo [V74E_WORLDJSON]; timeout 50 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/world.json\"'; echo [V74E_WRITERS]; timeout 50 sh -c 'adb shell \"grep -l sdcard/Android/data/com.lx04.capsule/files /data/data/com.termux/files/home/*.py | head -n 20\"'; echo [V74E_END]; echo END; echo [V74E_END]; echo END"
+}
