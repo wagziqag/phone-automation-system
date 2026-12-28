@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_112x_v64",
-  "updated_at": "2026-12-28 11:0x CST (v64 fix and polish fold)",
+  "checkpoint_id": "ckpt_20261228_113x_v65",
+  "updated_at": "2026-12-28 11:3x CST (v65 read-only probe evidence fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "COORDINATE concurrent writers FIRST (res/avatar.html still being modified). 0 observe one 300s evolution round: readback /world endpoint mode has value and not overwritten (close X21) -> 1 probe /world real read-write face (GET source + ?set= landing + sync point with world.json) -> 2 restore sayd/18912 DIFFERENT batch from the daemon fix -> 3 plan gate + register CONFIG_MANIFEST/CAPABILITY_CATALOG/CONFIG_INDEX (Asset Registry shape) -> 4 publish world_content.json 2nd face + inline desktop_v3.html wiring (.bak + lx_recover rollback) -> 5 THEN STAT before/after + /dev kind distribution + user eye-green; step4 MUTEX with A6 black-block self-check / v61 minigame injection / install grayscale. Highest yield elsewhere still E3 pre-synth cache (v60). Read state/CONFIG_INDEX.json sections 8-18 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "AWAIT USER NOD on P1: add self-report world[\"_wg_ver\"]=\"YB64F\" to MI9 worldgen.py push() (backup .bak_YB65P1_* + compile + rollback), then observe next 300s round readback /world -> has _wg_ver = new code running, absent = old code OR endpoint whitelist drop. After P1 judgement -> P2 (precise restart via existing start-gateways way OR ?set= consumer field retention, separate human review) -> P3 probe /world GET source + ?set= landing (DIFFERENT batch) -> then world_content.json 2nd face + desktop_v3.html inline wiring (.bak + lx_recover rollback, MUTEX with A6/v61 injection/install grayscale) -> P4 restore sayd/18912 + 18999 root and real-person P0 acceptance (ANOTHER batch). Coordinate concurrent writers before ANY config/页面 work (AV 138809 window idle but res/avatar.html still being modified historically). Read state/CONFIG_INDEX.json sections 8-19 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -197,7 +197,9 @@
     "v63_stamped": "res/avatar.html 138809B/2953 lines 7 params present (concurrent writer +635B/+15 lines since v62); desktop_v3.html 11514B byte-unchanged all wiring 0; /dev seq=40->51 cam motion only; STAT PRE138.6/POST138.1; MI9 pool 818 files AV_EVO 0; conf/17 MANIFEST 3254B",
     "v63_pending": "daemon.out traceback full / hb real path / tinymix / /world real read-write face / worldgen X21 default / /dump no_root root / sayd restore / S5 wiring eye-green",
     "v64_fixed": "wake_daemon.py 39204B patched, daemon pid15251 single, hb.json pcm/ path 123B live, PCM AGE 0~2, daemon.out 7908B constant; worldgen.py 5827B setdefault mode world, 18901 /health 200; SNAP 1030",
-    "v64_pending": "worldgen 300s survival readback / /world GET source + ?set= landing + file sync / sayd 18912 restore / 18999 root / /dump no_root / fix1 >5min / concurrent writer on res/avatar.html / S5 wiring eye-green"
+    "v64_pending": "worldgen 300s survival readback / /world GET source + ?set= landing + file sync / sayd 18912 restore / 18999 root / /dump no_root / fix1 >5min / concurrent writer on res/avatar.html / S5 wiring eye-green",
+    "v65_stamped": "fix1 AGE1340s daemon15251 hb ts1798428163 PCM13 AGE0 log7908B constant; DUMP 200 node tree; /world rev1798428262 mode None scene home gen2704 objs9 len1216; world.json rev1798427961 mode None scene garden len1276; SNAP1034; WG5827 DEF1; AV138809 DESK11514 PATCH True; DEV seq98->113 cam/motion only",
+    "v65_pending": "/proc starttime route BLOCKED by permission; worldgen old-code-vs-whitelist binary; /world GET source + ?set= landing; start-gateways full startup lines; sayd/18912 + 18999; S5 wiring eye-green"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -570,10 +572,20 @@
     "design_index_v64_files": [
       "v64_修复并完善.md",
       "state/CONFIG_INDEX.json section_18"
+    ],
+    "scope_v65": "user clarified: 真机排查+台账 / 闭合 v64 待核 / 先证据后点头 READ-ONLY / 照常推进 concurrent writers (bounded by evidence-first, no file change)",
+    "closed_v65": "fix1 >5min CLOSED (AGE1340s daemon15251 hb live PCM AGE0 log constant); /dump no_root CLOSED transient (200 node tree pkg com.gkid.gkidshow)",
+    "overturn_v65": "X21: 300s round IS running (rev 1798427961->1798428262 =301s, SNAP 1030->1034) BUT mode None on endpoint AND file; source 5827B DEF1 correct untouched => file right runtime not effective; candidates old-code resident OR ?set= whitelist drop; NOT judged",
+    "new_v65": "/proc/uptime PermissionError = 2nd permission-contraction fact (same as v64 socket denial); explains PROC 0 NOT absent; kills /proc starttime route; world endpoint vs file rev synced scene diverged (home vs garden)",
+    "plan_v65": "P1 self-report _wg_ver in push() (await nod); P2 restart or whitelist after P1; P3 /world face probe; P4 sayd/18912 + 18999 + real-person P0; one variable per batch MUTEX",
+    "guard_v65": "4 NEW-mark READ-ONLY batches / 3 ok exit=0 / 3 NO-marked (executed output pending NOT replay) + REPO SYNC; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO replay, zero new port",
+    "design_index_v65_files": [
+      "v65_排查证据与待点头方案.md",
+      "state/CONFIG_INDEX.json section_19"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 66,
+  "ledger_offset": 67,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -639,6 +651,7 @@
     "v61": "node --check OK + json.load OK + banned-token scan clean locally; P61A run-success NO marked receipt => 已执行/输出待核; no device verification claimed",
     "v62": "receipts/17766bdc2063 + 3cf01fc9a689 + 560249c13ab6 all ok exit=0; P62A LX04 adb error:closed -> P62B NEW mark (NOT replay); node --check + json.load + banned-scan clean locally; NO device verification claimed",
     "v63": "receipts/e41420d37f32 + fd5c6c2fe8b2 + ae001e6a55f3 all ok exit=0; P63A truncated -> P63B NEW mark NOT replay; screen/event effect NEGATIVE => no device verification of AV_EVO v3 claimed",
-    "v64": "receipts 9cfc1daa99af + ec9088fff9b4 + 0ef73ae9ca3f + c25bb0b4862c + 9a6782b747a6 + e4072b675ef7 all ok exit=0 (P64A no marked receipt -> P64B NEW mark NOT replay); compile() OK x2; long-run T0/T22 hb.ts +24s with PCM AGE0 and no new PermissionError => capture chain RESTORED; worldgen 300s survival NOT yet verified"
+    "v64": "receipts 9cfc1daa99af + ec9088fff9b4 + 0ef73ae9ca3f + c25bb0b4862c + 9a6782b747a6 + e4072b675ef7 all ok exit=0 (P64A no marked receipt -> P64B NEW mark NOT replay); compile() OK x2; long-run T0/T22 hb.ts +24s with PCM AGE0 and no new PermissionError => capture chain RESTORED; worldgen 300s survival NOT yet verified",
+    "v65": "receipts e078d866ea39 + 21225cf63f96 + 2aa545a18cc6 all ok exit=0; B-probe/P65A/P65D NO marked receipt (NOT replay); READ-ONLY evidence only, NO device patch per user boundary"
   }
 }
