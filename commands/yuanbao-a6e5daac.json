@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P69; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; echo Z_P68; timeout 20 python3 -c 'import subprocess,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py\"; r=subprocess.run([\"python3\",p],capture_output=True,text=True,timeout=15); print(\"PROBE_RC\",r.returncode,(r.stdout or \"\")[:120])' 2>&1 | head -c 220; echo Z_PING; timeout 10 curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo Z_KEEP; timeout 12 ps -A -o pid,args 2>/dev/null | grep -E 'p68_keep|gate_tick' | grep -v grep | head -5 | head -c 220; echo END",
+  "cmd": "echo SES_P69; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; echo Z_P68; timeout 20 python3 -c 'import subprocess,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py\"; r=subprocess.run([\"python3\",p],capture_output=True,text=True,timeout=15); print(\"PROBE_RC\",r.returncode,(r.stdout or \"\")[:120])' 2>&1 | head -c 220; echo Z_PING; timeout 10 curl -s -m 4 http://127.0.0.1:9527/api/ping | head -c 200; echo Z_KEEP; timeout 12 ps -A -o pid,args 2>/dev/null | grep -E 'p68_keep|gate_tick' | grep -v grep | head -5 | head -c 220; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:09:30Z",
+  "request_id": "a6e5daac-8ee4-429a-9011-c75e71c1ab1e"
+}
