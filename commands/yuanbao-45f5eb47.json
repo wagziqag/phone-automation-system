@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P112; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 14 cat $B/dual_999_probe.sh | head -c 1300; echo Z_LOGPATH; timeout 14 python3 -c 'import glob,os; R=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone\"; [print(os.path.relpath(f,R),os.path.getsize(f)) for f in glob.glob(R+\"/**/*record*\",recursive=True)[:8]]' 2>&1 | head -c 300; echo END",
+  "cmd": "echo SES_P112; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 14 cat $B/dual_999_probe.sh | head -c 1300; echo Z_LOGPATH; timeout 14 python3 -c 'import glob,os; R=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone\"; [print(os.path.relpath(f,R),os.path.getsize(f)) for f in glob.glob(R+\"/**/*record*\",recursive=True)[:8]]' 2>&1 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:17:35Z",
+  "request_id": "45f5eb47-667a-49b5-b3f6-ae9a73f8804b"
+}
