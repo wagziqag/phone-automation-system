@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "e4072b675ef7",
+  "id": "f6d51b13eaf5",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P64F_BEGIN\nTS 03:08:23Z\nSRC 5159 OLD 1 HASDEF False\n  G113 \n  G114 \n  G115 def push(world):\n  G116     # SCENE_ROUTE v1: preserve mode across evolution rounds\n  G117     try:\n  G118         old = json.loads(get(LX + \"/world\"))\n  G119         if isinstance(old, dict) and old.get(\"mode\"):\n  G120             world[\"mode\"] = old[\"mode\"]\n  G121         # KEEP_OBJpairstep worldgen \n  G122         try:\nBACKUP worldgen.py.bak_YB64F_20261228_110823 5733\nCOMPILE_OK True\nPATCHED 5827 DIFF 94\nVERIFY True BAK ['worldgen.py.bak_YB64F_20261228_110823']\nGW 200 {\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"t\nROLLBACK cp /data/data/com.termux/files/home/worldgen.py.bak_YB64F_20261228_110823 /data/data/com.termux/files/home/worldgen.py\nEND_F\nYB_P64F_END\nYB_P64F_SEND_END\n",
-  "output_b64": "WUJfUDY0Rl9CRUdJTgpUUyAwMzowODoyM1oKU1JDIDUxNTkgT0xEIDEgSEFTREVGIEZhbHNlCiAgRzExMyAKICBHMTE0IAogIEcxMTUgZGVmIHB1c2god29ybGQpOgogIEcxMTYgICAgICMgU0NFTkVfUk9VVEUgdjE6IHByZXNlcnZlIG1vZGUgYWNyb3NzIGV2b2x1dGlvbiByb3VuZHMKICBHMTE3ICAgICB0cnk6CiAgRzExOCAgICAgICAgIG9sZCA9IGpzb24ubG9hZHMoZ2V0KExYICsgIi93b3JsZCIpKQogIEcxMTkgICAgICAgICBpZiBpc2luc3RhbmNlKG9sZCwgZGljdCkgYW5kIG9sZC5nZXQoIm1vZGUiKToKICBHMTIwICAgICAgICAgICAgIHdvcmxkWyJtb2RlIl0gPSBvbGRbIm1vZGUiXQogIEcxMjEgICAgICAgICAjIEtFRVBfT0JKcGFpcnN0ZXAgd29ybGRnZW4gCiAgRzEyMiAgICAgICAgIHRyeToKQkFDS1VQIHdvcmxkZ2VuLnB5LmJha19ZQjY0Rl8yMDI2MTIyOF8xMTA4MjMgNTczMwpDT01QSUxFX09LIFRydWUKUEFUQ0hFRCA1ODI3IERJRkYgOTQKVkVSSUZZIFRydWUgQkFLIFsnd29ybGRnZW4ucHkuYmFrX1lCNjRGXzIwMjYxMjI4XzExMDgyMyddCkdXIDIwMCB7Im9rIjogdHJ1ZSwgImFsaXZlX3RpZXJzIjogWyJ0aWVyMC1kc2giLCAidGllcjMtbGxtNyIsICJ0aWVyMy1wb2xsaW5hdGlvbnMiLCAidApST0xMQkFDSyBjcCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS93b3JsZGdlbi5weS5iYWtfWUI2NEZfMjAyNjEyMjhfMTEwODIzIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3dvcmxkZ2VuLnB5CkVORF9GCllCX1A2NEZfRU5ECllCX1A2NEZfU0VORF9FTkQK",
+  "output": "SES_P68\nZ_PROC\n13174 python3 -u explore_server.py\nZ_FORCE\nCANARY_FORCE_BEGIN\nFORCE 3 0\nGT_RESTARTED\nCANARY_FORCE_END\nZ_AFTER\nCS_AGE 0 HIT 495 PASS 67 LAST [{'id': 'AP-cand-antOcean-oceanExchangeTree', 'fqn': 'alipay.antocean.ocean.h5.exchangeTree', 'level': 'NO_DRYRUN_CHANNEL', 'endpoint': None, 'note': '未找到可用 dryrun 通道'}, {'id': 'AP-cand-antOrchard-triggerSuEND\n",
+  "output_b64": "U0VTX1A2OApaX1BST0MKMTMxNzQgcHl0aG9uMyAtdSBleHBsb3JlX3NlcnZlci5weQpaX0ZPUkNFCkNBTkFSWV9GT1JDRV9CRUdJTgpGT1JDRSAzIDAKR1RfUkVTVEFSVEVECkNBTkFSWV9GT1JDRV9FTkQKWl9BRlRFUgpDU19BR0UgMCBISVQgNDk1IFBBU1MgNjcgTEFTVCBbeydpZCc6ICdBUC1jYW5kLWFudE9jZWFuLW9jZWFuRXhjaGFuZ2VUcmVlJywgJ2Zxbic6ICdhbGlwYXkuYW50b2NlYW4ub2NlYW4uaDUuZXhjaGFuZ2VUcmVlJywgJ2xldmVsJzogJ05PX0RSWVJVTl9DSEFOTkVMJywgJ2VuZHBvaW50JzogTm9uZSwgJ25vdGUnOiAn5pyq5om+5Yiw5Y+v55SoIGRyeXJ1biDpgJrpgZMnfSwgeydpZCc6ICdBUC1jYW5kLWFudE9yY2hhcmQtdHJpZ2dlclN1RU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-28T03:08:23Z",
+  "received_at": "2026-12-28T03:09:13Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
