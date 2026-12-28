@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "1e355032fa26",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P91\nprint(\"TOP_ERR\",json.dumps(dict(errs.most_common(3)),ensure_ascii=True)[:200],\"C3_HIT\",len(hit),\"SHADOW_N\",shn)\nnorm=sum(1 for x in W if not x.get(\"ok\") and (\"whitelist\" in str(x.get(\"error\") or x.get(\"err\") or \"\") or \"ambiguous\" in str(x.get(\"error\") or x.get(\"err\") or \"\")))\nenv=sum(1 for x in W if not x.get(\"ok\") and any(q in str(x.get(\"error\") or x.get(\"err\") or \"\") for q in (\"offline\",\"Connection refused\",\"timed out\",\"risk_policy\",\"empty_result\")))\nprint(\"NORMALIZATION_ERR\",norm,\"RISK_ERR\",sum(1 for x in W if not x.get(\"ok\"))-norm-env,\"ENV_DEGRADED\",env,\"RATE_POLLUTED\",env>0)\ngblock=sum(1 for k,v in (C.get(\"entries\") or C).items() if isinstance(v,dict) and (v.get(\"scope\")==\"global\" or \"global\" in str(k))) if isinstance(C,dict) else 0\nprint(\"ENV_OR_POLICY_ERR\",env,\"GLOBAL_COOLDOWN\",gblock,\"METHOD_COOLDOWN\",max(0,cd-gblock))\nverdict=\"FREEZE\" if gblock>0 else (\"SLOW_DOWN\" if rate<band[0END\n",
+  "output_b64": "U0VTX1A5MQpwcmludCgiVE9QX0VSUiIsanNvbi5kdW1wcyhkaWN0KGVycnMubW9zdF9jb21tb24oMykpLGVuc3VyZV9hc2NpaT1UcnVlKVs6MjAwXSwiQzNfSElUIixsZW4oaGl0KSwiU0hBRE9XX04iLHNobikKbm9ybT1zdW0oMSBmb3IgeCBpbiBXIGlmIG5vdCB4LmdldCgib2siKSBhbmQgKCJ3aGl0ZWxpc3QiIGluIHN0cih4LmdldCgiZXJyb3IiKSBvciB4LmdldCgiZXJyIikgb3IgIiIpIG9yICJhbWJpZ3VvdXMiIGluIHN0cih4LmdldCgiZXJyb3IiKSBvciB4LmdldCgiZXJyIikgb3IgIiIpKSkKZW52PXN1bSgxIGZvciB4IGluIFcgaWYgbm90IHguZ2V0KCJvayIpIGFuZCBhbnkocSBpbiBzdHIoeC5nZXQoImVycm9yIikgb3IgeC5nZXQoImVyciIpIG9yICIiKSBmb3IgcSBpbiAoIm9mZmxpbmUiLCJDb25uZWN0aW9uIHJlZnVzZWQiLCJ0aW1lZCBvdXQiLCJyaXNrX3BvbGljeSIsImVtcHR5X3Jlc3VsdCIpKSkKcHJpbnQoIk5PUk1BTElaQVRJT05fRVJSIixub3JtLCJSSVNLX0VSUiIsc3VtKDEgZm9yIHggaW4gVyBpZiBub3QgeC5nZXQoIm9rIikpLW5vcm0tZW52LCJFTlZfREVHUkFERUQiLGVudiwiUkFURV9QT0xMVVRFRCIsZW52PjApCmdibG9jaz1zdW0oMSBmb3Igayx2IGluIChDLmdldCgiZW50cmllcyIpIG9yIEMpLml0ZW1zKCkgaWYgaXNpbnN0YW5jZSh2LGRpY3QpIGFuZCAodi5nZXQoInNjb3BlIik9PSJnbG9iYWwiIG9yICJnbG9iYWwiIGluIHN0cihrKSkpIGlmIGlzaW5zdGFuY2UoQyxkaWN0KSBlbHNlIDAKcHJpbnQoIkVOVl9PUl9QT0xJQ1lfRVJSIixlbnYsIkdMT0JBTF9DT09MRE9XTiIsZ2Jsb2NrLCJNRVRIT0RfQ09PTERPV04iLG1heCgwLGNkLWdibG9jaykpCnZlcmRpY3Q9IkZSRUVaRSIgaWYgZ2Jsb2NrPjAgZWxzZSAoIlNMT1dfRE9XTiIgaWYgcmF0ZTxiYW5kWzBFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-28T04:20:41Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
