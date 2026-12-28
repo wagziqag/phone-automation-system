@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_113x_v65",
-  "updated_at": "2026-12-28 11:3x CST (v65 read-only probe evidence fold)",
+  "checkpoint_id": "ckpt_20261228_115x_v66",
+  "updated_at": "2026-12-28 11:4x CST (v66 defix discovery reconcile fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "AWAIT USER NOD on P1: add self-report world[\"_wg_ver\"]=\"YB64F\" to MI9 worldgen.py push() (backup .bak_YB65P1_* + compile + rollback), then observe next 300s round readback /world -> has _wg_ver = new code running, absent = old code OR endpoint whitelist drop. After P1 judgement -> P2 (precise restart via existing start-gateways way OR ?set= consumer field retention, separate human review) -> P3 probe /world GET source + ?set= landing (DIFFERENT batch) -> then world_content.json 2nd face + desktop_v3.html inline wiring (.bak + lx_recover rollback, MUTEX with A6/v61 injection/install grayscale) -> P4 restore sayd/18912 + 18999 root and real-person P0 acceptance (ANOTHER batch). Coordinate concurrent writers before ANY config/页面 work (AV 138809 window idle but res/avatar.html still being modified historically). Read state/CONFIG_INDEX.json sections 8-19 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "CHANNEL RECOVERY FIRST: catcher-target occupied -> fetch P66A/B/C outputs with NEW marks (NOT replay): defix() full + call site, LEX_MODE occurrences, phrase-level script list + word-table format, product format (.onnx.json phoneme_type/sample_rate/num_speakers, lexicon-zh.txt head, cache wav header), real source of 18919 /health lex=full => decides overturn stamping, piper vs cfg.max. STILL AWAIT NOD on v65 P1 (worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" with .bak_YB65P1_*+compile+rollback) to close X21; after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline wiring (.bak+lx_recover rollback, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912 + 18999 + real-person P0 acceptance. Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-20 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -199,7 +199,9 @@
     "v64_fixed": "wake_daemon.py 39204B patched, daemon pid15251 single, hb.json pcm/ path 123B live, PCM AGE 0~2, daemon.out 7908B constant; worldgen.py 5827B setdefault mode world, 18901 /health 200; SNAP 1030",
     "v64_pending": "worldgen 300s survival readback / /world GET source + ?set= landing + file sync / sayd 18912 restore / 18999 root / /dump no_root / fix1 >5min / concurrent writer on res/avatar.html / S5 wiring eye-green",
     "v65_stamped": "fix1 AGE1340s daemon15251 hb ts1798428163 PCM13 AGE0 log7908B constant; DUMP 200 node tree; /world rev1798428262 mode None scene home gen2704 objs9 len1216; world.json rev1798427961 mode None scene garden len1276; SNAP1034; WG5827 DEF1; AV138809 DESK11514 PATCH True; DEV seq98->113 cam/motion only",
-    "v65_pending": "/proc starttime route BLOCKED by permission; worldgen old-code-vs-whitelist binary; /world GET source + ?set= landing; start-gateways full startup lines; sayd/18912 + 18999; S5 wiring eye-green"
+    "v65_pending": "/proc starttime route BLOCKED by permission; worldgen old-code-vs-whitelist binary; /world GET source + ?set= landing; start-gateways full startup lines; sayd/18912 + 18999; S5 wiring eye-green",
+    "v66_stamped": "NO new measured number this round (3 batches no receipts). Historical baseline: 18919 /tts 1ch/16000/s16, cache:450 LIVE (v63), v62 GEN 6ms/12710B, v45 edge 126030B 44B+34B chunk, 18911 /play returns string ok, v46 two absolute lexicon paths rms 0->3283",
+    "v66_pending": "P66A/B/C outputs (defix full, LEX_MODE, phrase scripts, product format); /health lex=full real source; v65 P1 _wg_ver self-report awaiting nod; X21 300s mode=None; /world read-write face; sayd/18912 + 18999; S5 wiring eye-green"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -582,10 +584,20 @@
     "design_index_v65_files": [
       "v65_排查证据与待点头方案.md",
       "state/CONFIG_INDEX.json section_19"
+    ],
+    "discovery_v66": "[user/other-source NOT independently verified] ttsd_piper.py has defix() jieba+pypinyin word-level disambiguation+homophone substitution; LEX_MODE only cache marker NOT real lexicon switch",
+    "overturn_candidate_v66": "if LEX_MODE only cache marker => 18919 /health lex:full NOT evidence of Chinese lexicon loaded; v59 read it as v46 lexicon-fix outcome => downgrade pending/field-name-drift; same family as kokoro:true stale / cfg threads restart / proc uptime contraction",
+    "landing_v66": "switch lexicon tier is FAKE SWITCH; real Chinese utterance = defix() + two absolute lexicon paths; debug OOV via text-side product + absolute paths NOT lex field; defix is FRONT ring before phonemizer, coexists with v45/v46 chain",
+    "receipts_v66": "B-probe 06ee7d3f158f ok exit=0 proves channel; P66A/P66B/P66C 3 NEW-mark READ-ONLY batches run success NO marked receipts => executed/output pending NOT replay, NO new measured number",
+    "await_v66": "defix() full + call site; LEX_MODE occurrences; phrase-level script list + word-table format; product format (.onnx.json / lexicon-zh.txt / cache wav); real source of lex=full; piper vs cfg.max => fetch with NEW marks after channel recovers",
+    "guard_v66": "3 NEW-mark READ-ONLY batches + REPO SYNC only; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO replay, zero new port; evidence-first-nod-later still active; P1 NOT executed",
+    "design_index_v66_files": [
+      "v66_defix发现分栏与待核清单.md",
+      "state/CONFIG_INDEX.json section_20"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 67,
+  "ledger_offset": 68,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -652,6 +664,7 @@
     "v62": "receipts/17766bdc2063 + 3cf01fc9a689 + 560249c13ab6 all ok exit=0; P62A LX04 adb error:closed -> P62B NEW mark (NOT replay); node --check + json.load + banned-scan clean locally; NO device verification claimed",
     "v63": "receipts/e41420d37f32 + fd5c6c2fe8b2 + ae001e6a55f3 all ok exit=0; P63A truncated -> P63B NEW mark NOT replay; screen/event effect NEGATIVE => no device verification of AV_EVO v3 claimed",
     "v64": "receipts 9cfc1daa99af + ec9088fff9b4 + 0ef73ae9ca3f + c25bb0b4862c + 9a6782b747a6 + e4072b675ef7 all ok exit=0 (P64A no marked receipt -> P64B NEW mark NOT replay); compile() OK x2; long-run T0/T22 hb.ts +24s with PCM AGE0 and no new PermissionError => capture chain RESTORED; worldgen 300s survival NOT yet verified",
-    "v65": "receipts e078d866ea39 + 21225cf63f96 + 2aa545a18cc6 all ok exit=0; B-probe/P65A/P65D NO marked receipt (NOT replay); READ-ONLY evidence only, NO device patch per user boundary"
+    "v65": "receipts e078d866ea39 + 21225cf63f96 + 2aa545a18cc6 all ok exit=0; B-probe/P65A/P65D NO marked receipt (NOT replay); READ-ONLY evidence only, NO device patch per user boundary",
+    "v66": "B-probe receipts/06ee7d3f158f ok exit=0 only; P66A/P66B/P66C NO marked receipt (NOT replay); user finding adopted on trust NOT independently verified; READ-ONLY reconcile + repo sync only"
   }
 }
