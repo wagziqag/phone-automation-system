@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P70R_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 5 http://127.0.0.1:18915/health | head -c 230; echo; echo CFG; cat $H/tts_cfg.json | head -c 160; echo; echo BAK; ls -l $H/tts_cfg.json.bak_YB70_* 2>/dev/null | head -2; echo LOG; tail -3 $H/ko15.out | cut -c1-110; echo WORLD; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"mode\\\":[^,}]*\\|\\\"_wg_ver\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\" | head -4; echo YB_P70R_END; echo YB_P70R_SEND_END",
+  "cmd": "echo YB_P70R_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 5 http://127.0.0.1:18915/health | head -c 230; echo; echo CFG; cat $H/tts_cfg.json | head -c 160; echo; echo BAK; ls -l $H/tts_cfg.json.bak_YB70_* 2>/dev/null | head -2; echo LOG; tail -3 $H/ko15.out | cut -c1-110; echo WORLD; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"mode\\\":[^,}]*\\|\\\"_wg_ver\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\" | head -4; echo YB_P70R_END; echo YB_P70R_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:40:53Z",
+  "request_id": "731db9e9-767c-4ffc-b7cb-53d1b7c6d6d7"
+}
