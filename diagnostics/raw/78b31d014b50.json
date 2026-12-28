@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:46:53Z",
+  "schema_version": "2",
+  "cmd_id": "78b31d014b50",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "78b31d014b50",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V75A_BEGIN]\n[V75A_BEGIN]\npackage:/data/app/com.lx04.capsule-T-aG0nunCCP_Ma5n8n71Hg==/base.apk\n[V75A_ASSETS]\n62:function getj(u,cb){try{var x=new XMLHttpRequest();x.open('GET',u,true);\n66:function poll(){getj('world.json?t='+Date.now(),function(w){if(!w)return;\n68:   // WORLD_VIEW v1  mode=world -> canvas world layer\n71:   // SCENE_ROUTE v1  mode branch (desk <-> world)\n82:poll();setInterval(poll,4000);\n106:// WORLD_VIEW v1 inline renderer (ES5 / Chrome61)\n[V75A_DIRS]\n/sdcard/Android/data/com.lx04.capsule/files/conf/:\nCONFIG_MANIFEST.json\nSCENE_ROUTE.json\navatar.html.bak_B1_20261226_123632\navatar.json.bak_B1_20261226_123632\ndesktop_v3.html.bak_B1_20261226_123632\ndesktop_v3.html.bak_ROUTE_20261226_140511\ndesktop_v3.html.bak_WORLD2_20261226_144559\ndesktop_v3.html.bak_WORLD_20261226_142746\nharu.html.bak_B1_20261226_123632\nharu_core.js.bak_B1_20261226_123632\nl2d.on.bak_B1B_20261226_130253\nl2d.on.bak_B1_20261226_123632\nlx_recover.sh.bak_B1B_20261226_130253\nlxwatch2.py.bak_B1B_20261226_130253\nparse_intent.js.bak_ROUTE_20261226_135309\nworld.json.bak_ROUTE_20261226_135528\nwww_parse_intent.js.bak_ROUTE_20261226_135309\n\n/sdcard/Android/data/com.lx04.capsule/files/res/:\navatar.html\navatar.html.bak_1222\navatar.html.bak_HOT\navatar.html.bak_v43\nboot.json\nctl.js\nharu\nkoharu\nl2d.min.js\nlive2d.min.js\nlive2dcubismcore.min.js\nlx04_verify.js\nmodels.json\nout.js\nout.json\nout.json.bak_STEP3\noutbox.js\npair.json\nparse_intent.js\npixi.min.js\nscene.json\nworld_bridge.js\nworld_core.js\nworld_desk.png\nworld_garden.png\nworld_home.png\n[V75A_END]\nEND\n[V75A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:46:50Z",
+    "elapsed_ms": 2110,
+    "cmd_sha256": "d064968e08d1d003",
+    "cmd_len": 520,
+    "cmd_head": "echo [V75A_BEGIN]; echo [V75A_BEGIN]; timeout 60 sh -c 'adb "
+  }
+}
