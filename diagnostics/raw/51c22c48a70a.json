@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:22:01Z",
+  "schema_version": "2",
+  "cmd_id": "51c22c48a70a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "51c22c48a70a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P92\nPUT_OK\nRISK_PATCH PY_COMPILE 0\nPOLICY rpc-native FAIL_CLOSED True\nNORMALIZATION_ERR 0 RISK_ERR 0 ENV_DEGRADED 60 RATE_POLLUTED True\nENV_OR_POLICY_ERR 60 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 0\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nWROTE dual_uid_patch.sh 2375\nWROTE dual_scope_restore.sh 778\nDRY dual_uid_patch.sh RC 0 DUAL_UID_BEGIN | ANCHOR_A 1 ANCHOR_B 1 | PRIMARY_UID_LT_100000 True | MODE dry | BACKUP /data/data/com.termux/files/home/Sesame-AG/backup/ExploreConfig.java.bak_dualuid_1798431713 | DUAL_UID_END | \nDRY dual_scope_restore.sh RC 0 DUAL_SCOPE_BEGIN | SNAPSHOT modules_config.db.live_1798367778 | S795 [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'fansirsqi.xposed.sesame', 0)] | MODE dry | DUAL_SCOPE_END | \nVERDICT_OK 8743\nSKILL_OK 16191\nFINAL 2326 0 10246 deferred CS 501 67\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:21:54Z",
+    "elapsed_ms": 514,
+    "cmd_sha256": "3d9228663c6bcd29",
+    "cmd_len": 5315,
+    "cmd_head": "echo SES_P92; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
