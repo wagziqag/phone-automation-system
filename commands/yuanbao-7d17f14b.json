@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P103; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_SU; timeout 14 su -c 'echo SU_OK; id -u' </dev/null 2>&1 | head -c 140; echo Z_PATH; timeout 14 cmd package path fansirsqi.xposed.sesame 2>&1 | head -c 180; echo Z_STATE; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\")); print(\"ITER\",d.get(\"iteration\"),\"UID\",d.get(\"writer_uid\"),\"ACC\",d.get(\"accepted\"),\"AGE\",int(time.time()-os.path.getmtime(S+\"/research_state.json\")))' 2>&1 | head -c 200; echo END",
+  "cmd": "echo SES_P103; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_SU; timeout 14 su -c 'echo SU_OK; id -u' </dev/null 2>&1 | head -c 140; echo Z_PATH; timeout 14 cmd package path fansirsqi.xposed.sesame 2>&1 | head -c 180; echo Z_STATE; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\")); print(\"ITER\",d.get(\"iteration\"),\"UID\",d.get(\"writer_uid\"),\"ACC\",d.get(\"accepted\"),\"AGE\",int(time.time()-os.path.getmtime(S+\"/research_state.json\")))' 2>&1 | head -c 200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:14:15Z",
+  "request_id": "7d17f14b-9f8d-4c25-b832-3fc67a78c94a"
+}
