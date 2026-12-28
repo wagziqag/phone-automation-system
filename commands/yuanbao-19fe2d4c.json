@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P72A_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18931/health | head -c 300; echo; echo FILES; ls -l $H/*worldd* $H/*wd*.py 2>/dev/null | head -10; echo PROC; ps -A -o PID,ARGS 2>/dev/null | grep -i \"worldd\\|pairstep\\|wguard\" | grep -v grep | head -8; echo YB_P72A_END; echo YB_P72A_SEND_END",
+  "cmd": "echo YB_P72A_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18931/health | head -c 300; echo; echo FILES; ls -l $H/*worldd* $H/*wd*.py 2>/dev/null | head -10; echo PROC; ps -A -o PID,ARGS 2>/dev/null | grep -i \"worldd\\|pairstep\\|wguard\" | grep -v grep | head -8; echo YB_P72A_END; echo YB_P72A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T09:52:28Z",
+  "request_id": "19fe2d4c-a5e6-4c6a-a41b-fa941f1c36d1"
+}
