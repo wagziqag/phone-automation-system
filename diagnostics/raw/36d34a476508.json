@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:16:30Z",
+  "schema_version": "2",
+  "cmd_id": "36d34a476508",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "36d34a476508",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P73A_BEGIN\n-rw-------. 1 u0_a264 u0_a264 6426 Dec 28 11:46 /data/data/com.termux/files/home/worldd.py\nGREP\n12:DEFAULT={\"rev\":0,\"v\":2,\"scene\":\"home\",\n24:def normalize(d):\n59:    o['v']=2\nPROC\nPROC2\n/proc/18805/cmdline\n/proc/18817/cmdline\n/proc/7198/cmdline\nGUARD\n/data/data/com.termux/files/home/start-gateways.sh:70:  \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\nEP\n\"rev\": 1798452983\nCFG\n{\"mode\": \"piper\", \"max\": 6, \"sid\": 10, \"threads\": 4}\nYB_P73A_END\nYB_P73A_SEND_END\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/18340/cmdline: No such file\n/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/18669/cmdline: No such file\n",
+    "timestamp": "2026-12-28T10:16:25Z",
+    "elapsed_ms": 11734,
+    "cmd_sha256": "6aee251c7da089d8",
+    "cmd_len": 701,
+    "cmd_head": "echo YB_P73A_BEGIN; H=/data/data/com.termux/files/home; ls -"
+  }
+}
