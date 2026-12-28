@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74D_BEGIN; echo ID=$(id 2>/dev/null|head -c 90); echo UPTIME=$(cat /proc/uptime 2>/dev/null|head -c 30); echo HEALTH17; curl -s --max-time 4 http://127.0.0.1:18917/health|head -c 180; echo; echo HEALTH16; curl -s --max-time 4 http://127.0.0.1:18916/health|head -c 180; echo; echo APP; ls -d /data/app/com.lx04.capsule* /data/app/*capsule* 2>/dev/null|head -5; echo YB_P74D_END; echo YB_P74D_SEND_END",
+  "cmd": "echo YB_P74D_BEGIN; echo ID=$(id 2>/dev/null|head -c 90); echo UPTIME=$(cat /proc/uptime 2>/dev/null|head -c 30); echo HEALTH17; curl -s --max-time 4 http://127.0.0.1:18917/health|head -c 180; echo; echo HEALTH16; curl -s --max-time 4 http://127.0.0.1:18916/health|head -c 180; echo; echo APP; ls -d /data/app/com.lx04.capsule* /data/app/*capsule* 2>/dev/null|head -5; echo YB_P74D_END; echo YB_P74D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:36:51Z",
+  "request_id": "2447c9b2-004b-401d-9cbe-1ffc57e5d901"
+}
