@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P104; echo Z_SHIZUKU; timeout 14 cmd package list packages 2>/dev/null | grep -i shizuku | head -4 | head -c 160; echo Z_MAGISK; timeout 14 pm path com.topjohnwu.magisk 2>&1 | head -c 160; echo Z_999; timeout 30 sh /data/data/com.termux/files/home/Sesame-AG/backup/dual_999_probe.sh </dev/null 2>&1 | head -c 700; echo Z_0; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\")); c=json.load(open(S+\"/canary_schedule.json\")); print(\"ITER\",d.get(\"iteration\"),\"UID\",d.get(\"writer_uid\"),\"ACC\",d.get(\"accepted\"),\"VERD\",d.get(\"lastVerdict\")); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),\"AGE\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\")))' 2>&1 | head -c 240; echo END",
+  "cmd": "echo SES_P104; echo Z_SHIZUKU; timeout 14 cmd package list packages 2>/dev/null | grep -i shizuku | head -4 | head -c 160; echo Z_MAGISK; timeout 14 pm path com.topjohnwu.magisk 2>&1 | head -c 160; echo Z_999; timeout 30 sh /data/data/com.termux/files/home/Sesame-AG/backup/dual_999_probe.sh </dev/null 2>&1 | head -c 700; echo Z_0; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; d=json.load(open(S+\"/research_state.json\")); c=json.load(open(S+\"/canary_schedule.json\")); print(\"ITER\",d.get(\"iteration\"),\"UID\",d.get(\"writer_uid\"),\"ACC\",d.get(\"accepted\"),\"VERD\",d.get(\"lastVerdict\")); print(\"CS\",c.get(\"hit_n\"),c.get(\"passed_n\"),\"AGE\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\")))' 2>&1 | head -c 240; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:20:13Z",
+  "request_id": "44e1709f-bb29-49c7-ab81-cfd1704b3ace"
+}
