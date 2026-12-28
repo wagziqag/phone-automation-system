@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P68E_BEGIN; H=/data/data/com.termux/files/home; for f in gen_lex_phrase_big.py mklex_phrase.py cmp_phrase.py kwset.py ttsd_piper2.py; do echo ===$f; grep -n \"SRC\\|OUT\\|DICT\\|def \\|lex_\\|print(\" $H/$f | head -7; done; echo YB_P68E_END; echo YB_P68E_SEND_END",
+  "cmd": "echo YB_P68E_BEGIN; H=/data/data/com.termux/files/home; for f in gen_lex_phrase_big.py mklex_phrase.py cmp_phrase.py kwset.py ttsd_piper2.py; do echo ===$f; grep -n \"SRC\\|OUT\\|DICT\\|def \\|lex_\\|print(\" $H/$f | head -7; done; echo YB_P68E_END; echo YB_P68E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:06:36Z",
+  "request_id": "628c263c-d6f1-4570-9c7c-6b8294c68f55"
+}
