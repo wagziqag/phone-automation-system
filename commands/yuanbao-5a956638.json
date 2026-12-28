@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P84; H=/data/data/com.termux/files/home/Sesame-AG; D=$H/app/src/main/java/fansirsqi/xposed/sesame; B=$H/backup; echo Z_SCOPE; timeout 20 python3 -c 'import sqlite3,glob,os; B=\"'$B'\"; f=max([x for x in glob.glob(B+\"/modules_config.db.*\") if x[-1].isdigit()],key=os.path.getmtime); c=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True); print(\"BAK\",os.path.basename(f)); print(\"S795\",list(c.execute(\"select * from scope where mid=795\"))); print(\"MOD\",list(c.execute(\"select mid,enabled,apk_path from modules where mid=795\")))' 2>&1 | head -c 450; echo Z_GATE; timeout 20 grep -rnE 'isPrimaryWriter|SOLOWRITER-GATE' $D --include=*.java 2>/dev/null | head -12 | head -c 900; echo Z_SHARE; timeout 20 grep -rnE 'SHARE_DIR|STATE_DIR|emulated/0' $D/extension/explore/ExploreConfig.java $D/data/state/ExploreConfig.java 2>/dev/null | head -12 | head -c 700; echo Z_PY; timeout 20 grep -rnE 'emulated/0|DEFAULT_SHARE|^SH ?=|SH =' $H/serve-debug/*.py 2>/dev/null | head -14 | head -c 900; echo END",
+  "cmd": "echo SES_P84; H=/data/data/com.termux/files/home/Sesame-AG; D=$H/app/src/main/java/fansirsqi/xposed/sesame; B=$H/backup; echo Z_SCOPE; timeout 20 python3 -c 'import sqlite3,glob,os; B=\"'$B'\"; f=max([x for x in glob.glob(B+\"/modules_config.db.*\") if x[-1].isdigit()],key=os.path.getmtime); c=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True); print(\"BAK\",os.path.basename(f)); print(\"S795\",list(c.execute(\"select * from scope where mid=795\"))); print(\"MOD\",list(c.execute(\"select mid,enabled,apk_path from modules where mid=795\")))' 2>&1 | head -c 450; echo Z_GATE; timeout 20 grep -rnE 'isPrimaryWriter|SOLOWRITER-GATE' $D --include=*.java 2>/dev/null | head -12 | head -c 900; echo Z_SHARE; timeout 20 grep -rnE 'SHARE_DIR|STATE_DIR|emulated/0' $D/extension/explore/ExploreConfig.java $D/data/state/ExploreConfig.java 2>/dev/null | head -12 | head -c 700; echo Z_PY; timeout 20 grep -rnE 'emulated/0|DEFAULT_SHARE|^SH ?=|SH =' $H/serve-debug/*.py 2>/dev/null | head -14 | head -c 900; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:06:12Z",
+  "request_id": "5a956638-7702-4c75-bfc3-cbb310749173"
+}
