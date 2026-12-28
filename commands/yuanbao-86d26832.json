@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74H_BEGIN; H=/data/data/com.termux/files/home; echo LXCONF; ls $H/lx_conf/ 2>/dev/null|head -14; echo GW; grep -oE \"worldd|pairstep|wguard|18931|18915|tts-guard\" $H/start-gateways.sh|sort|uniq -c|head -10; echo ASSETS; ls $H/*world_content* $H/*game_spec* $H/*room_spec* $H/*AVATAR* $H/patch_poll.py 2>/dev/null|head -8; echo WDLOG; tail -3 $H/worldd_boot.log 2>/dev/null|cut -c1-100; echo YB_P74H_END; echo YB_P74H_SEND_END",
+  "cmd": "echo YB_P74H_BEGIN; H=/data/data/com.termux/files/home; echo LXCONF; ls $H/lx_conf/ 2>/dev/null|head -14; echo GW; grep -oE \"worldd|pairstep|wguard|18931|18915|tts-guard\" $H/start-gateways.sh|sort|uniq -c|head -10; echo ASSETS; ls $H/*world_content* $H/*game_spec* $H/*room_spec* $H/*AVATAR* $H/patch_poll.py 2>/dev/null|head -8; echo WDLOG; tail -3 $H/worldd_boot.log 2>/dev/null|cut -c1-100; echo YB_P74H_END; echo YB_P74H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:52:09Z",
+  "request_id": "86d26832-8c71-4f19-961e-fce7d4cd7f6f"
+}
