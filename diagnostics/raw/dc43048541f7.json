@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:15:32Z",
+  "schema_version": "2",
+  "cmd_id": "dc43048541f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dc43048541f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P110\nZ_PROC\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import glob; [print(f.split(\"/\")[2],open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(\"\\x00\",\" \")[:150]) for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"dual_root_watch\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]\n                                                                                                                           Z_SHADOW_ERR\nMAPPING_SECTIONS 11\nCAL rpc_fqn_map.json 464\nCAL rpc_param_contracts.json 137\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/Sesame-AG/backup/999_chain_shadow.py\", line 20, in <module>\n    d=J(C+\"/\"+n); print(\"CAL\",n,len(d.get(\"map\") or d.get(\"contracts\") or d.get(\"methods\") or d))\n                                    ^^^^^\nAttributeError: 'list' object has no attribute 'get'\nZ_EXTRA\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json; d=json.load(open(\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_whitelist_extra.json\")); print(type(d).__name__,list(d.keys())[:8] if isinstance(d,dict) else len(Z_WLOG\nWATCH_START 1798452860 PID 16971\nWAIT_SU 1798452868 N=1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:15:29Z",
+    "elapsed_ms": 415,
+    "cmd_sha256": "4745dcaf08ae5448",
+    "cmd_len": 897,
+    "cmd_head": "echo SES_P110; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
