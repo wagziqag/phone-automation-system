@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:16:03Z",
+  "schema_version": "2",
+  "cmd_id": "1b0956ef5d1d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b0956ef5d1d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V66A_BEGIN]\n[V66A_BEGIN]\n[V66A_JSON] {\"count_by_ext\": {\"*.bak\": 4, \"*.db\": 1, \"*.gguf\": 2, \"*.html\": 4, \"*.json\": 65, \"*.jsonl\": 0, \"*.log\": 25, \"*.md\": 35, \"*.onnx\": 11, \"*.pcm\": 183935, \"*.py\": 112, \"*.wav\": 3077, \"*.zip\": 3, \"dir:.agt_\": 2, \"dir:artifacts\": 0, \"dir:asr\": 12, \"dir:conf\": 16, \"dir:mic_seg_cache\": 1, \"dir:pcm\": 33, \"dir:receipts\": 0}, \"f:GLOSSARY.md\": -1, \"f:NEVER.md\": -1, \"f:VERSION\": -1, \"f:avatar.json\": 250, \"f:facts.json\": -1, \"f:skill.md\": -1, \"f:state.json\": 6299, \"f:tts_cfg.json\": 52, \"f:world.json\": 1436, \"home\": \"ata/data/com.termux/files/home\", \"root_files\": 2677, \"seg_count\": 183903, \"seg_latest\": 1798424157.8, \"sum_matches\": 187274}\n[V66A_END]\nEND\n[V66A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:15:59Z",
+    "elapsed_ms": 8414,
+    "cmd_sha256": "6300a68b93c55fdf",
+    "cmd_len": 1305,
+    "cmd_head": "echo [V66A_BEGIN]; echo [V66A_BEGIN]; timeout 60 python3 -c "
+  }
+}
