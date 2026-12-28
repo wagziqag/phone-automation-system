@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P68; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_PROC; timeout 12 ps -A -o pid,args 2>/dev/null | grep -E 'p68_alipay|gate_tick|canary_force|p68_keep|explore_server' | grep -v grep | head -8 | head -c 500; echo Z_FORCE; timeout 45 sh $B/canary_force.sh </dev/null 2>&1 | head -c 300; echo Z_AFTER; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_AGE\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\")),\"HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\"),\"LAST\",c.get(\"last_results\"))' 2>&1 | head -c 250; echo END",
+  "cmd": "echo SES_P68; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_PROC; timeout 12 ps -A -o pid,args 2>/dev/null | grep -E 'p68_alipay|gate_tick|canary_force|p68_keep|explore_server' | grep -v grep | head -8 | head -c 500; echo Z_FORCE; timeout 45 sh $B/canary_force.sh </dev/null 2>&1 | head -c 300; echo Z_AFTER; timeout 20 python3 -c 'import json,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; c=json.load(open(S+\"/canary_schedule.json\")); print(\"CS_AGE\",int(time.time()-os.path.getmtime(S+\"/canary_schedule.json\")),\"HIT\",c.get(\"hit_n\"),\"PASS\",c.get(\"passed_n\"),\"LAST\",c.get(\"last_results\"))' 2>&1 | head -c 250; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:08:17Z",
+  "request_id": "f960c5a8-a305-466c-9ac8-25f5f43fe38b"
+}
