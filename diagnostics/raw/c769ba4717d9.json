@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:34:38Z",
+  "schema_version": "2",
+  "cmd_id": "c769ba4717d9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c769ba4717d9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P75\nPUT_OK\nPING {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798428871, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\": \"支付宝进程未运行，Java 侧握手通道\nSTATE 2320 0 10246 deferred\nCS 495 67 AGE 1518\nTREE 215 FRESH45 0 AGE 43\nBRIDGE 10 CLASS {'cand': 5, 'err': 4, 'lib': 1} ACTIVE 0 MATCH 0 TREAT []\nSUMMARY_OK 948\nVERDICT_OK 7050\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:34:31Z",
+    "elapsed_ms": 301,
+    "cmd_sha256": "45037f9d5e64197a",
+    "cmd_len": 3214,
+    "cmd_head": "echo SES_P75; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
