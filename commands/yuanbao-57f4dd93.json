@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P115; echo Z_18901; timeout 8 curl -s --max-time 5 http://127.0.0.1:18901/health </dev/null 2>&1 | head -c 200; echo Z_18901V1; timeout 8 curl -s --max-time 5 http://127.0.0.1:18901/v1 </dev/null 2>&1 | head -c 200; echo Z_9527; timeout 8 curl -s --max-time 5 http://127.0.0.1:9527/api/ping </dev/null 2>&1 | head -c 240; echo Z_8080; timeout 8 curl -s --max-time 5 -o /dev/null -w 'CODE=%{http_code}' http://127.0.0.1:8080/ </dev/null 2>&1 | head -c 40; echo Z_PROCS; timeout 14 python3 -c 'import glob; r=[]; [r.append((f.split(\"/\")[2],open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")[:110])) for f in glob.glob(\"/proc/[0-9]*/cmdline\")]; print(\"TOTAL\",len(r)); [print(\"P\",p,c) for p,c in r if any(k in c for k in (\"explore_server\",\"gate_tick\",\"p68_keep\",\"dual_root_watch\",\"18901\",\"relay\",\"4.py\"))]' 2>&1 | head -c 600; echo END",
+  "cmd": "echo SES_P115; echo Z_18901; timeout 8 curl -s --max-time 5 http://127.0.0.1:18901/health </dev/null 2>&1 | head -c 200; echo Z_18901V1; timeout 8 curl -s --max-time 5 http://127.0.0.1:18901/v1 </dev/null 2>&1 | head -c 200; echo Z_9527; timeout 8 curl -s --max-time 5 http://127.0.0.1:9527/api/ping </dev/null 2>&1 | head -c 240; echo Z_8080; timeout 8 curl -s --max-time 5 -o /dev/null -w 'CODE=%{http_code}' http://127.0.0.1:8080/ </dev/null 2>&1 | head -c 40; echo Z_PROCS; timeout 14 python3 -c 'import glob; r=[]; [r.append((f.split(\"/\")[2],open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")[:110])) for f in glob.glob(\"/proc/[0-9]*/cmdline\")]; print(\"TOTAL\",len(r)); [print(\"P\",p,c) for p,c in r if any(k in c for k in (\"explore_server\",\"gate_tick\",\"p68_keep\",\"dual_root_watch\",\"18901\",\"relay\",\"4.py\"))]' 2>&1 | head -c 600; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:23:16Z",
+  "request_id": "57f4dd93-7e30-4bdb-8402-19a264142811"
+}
