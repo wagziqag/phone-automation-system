@@ -894,5 +894,29 @@
       "MUTEX: one variable per batch; user chose 照常推进 for concurrent writers but evidence-first boundary means NO device file change this round"
     ],
     "honest": "FULLY READ-ONLY: 4 NEW-mark batches / 3 ok exit=0 / 3 NO-marked (executed output pending NOT replay); NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO takeover play, zero new port; all rev/SNAP/AGE/seq/ts/len are LIVE counters stamped with observation time; sole P0 physical input face (restored v64) stayed healthy but real-wake/reply chain NOT accepted; checklist green != screen green != listening green; .208 GOOOUU-Car three U .132 ESP32-S3-CAM; two tokens plaintext"
+  },
+  "section_20_defix_discovery_v66": {
+    "name": "DEFIX_LEXMODE_USER_DISCOVERY_SPLIT_AND_AWAIT_RECEIPTS",
+    "state": "3 NEW-mark READ-ONLY batches ALL run success but NO marked receipts (catcher-target occupied, v23-type) -> executed/output pending NOT replay; user finding registered as [user/other-source NOT independently verified]; paper reconcile against historical stamped facts; NO device change per evidence-first boundary",
+    "channel": "A unavailable gitee 403 -> channel_fallback; B-probe receipts/06ee7d3f158f ok exit=0 03:35:04Z proves B channel itself OK (missing part is catcher consolidation); P66A (MI9 full) / P66B (slim NEW mark) / P66C (minimal + heredoc NEW mark) all NO marked receipt, run success output pending, NOT replay",
+    "user_finding": "ttsd_piper.py already has defix() = jieba + pypinyin WORD-LEVEL disambiguation + homophone substitution; LEX_MODE is ONLY a CACHE MARKER, does NOT really switch lexicon. Next: look at existing phrase-level scripts and product format. [user/other-source, this chain NOT independently verified this round]",
+    "paper_reconcile": {
+      "two_layers": "TEXT side defix() decides 'what characters to feed' vs PHONEME side lexicon path decides 'can characters convert to phonemes'; can coexist. v46 stamped: 2nd lexicon path written relative 'lexicon-zh.txt' => Chinese table not loaded => OOV character skipped '你' '好' => empty audio; two ABSOLUTE paths => rms 0->3283",
+      "OVERTURN_CANDIDATE": "if LEX_MODE is only cache marker, then 18919 /health lex:'full' CANNOT be evidence of 'Chinese lexicon loaded'; v59 read lex=full as v46 lexicon-fix outcome => downgrade to [pending / field-name drift]. Same family as v47/v48 '/health kokoro:true stale field while mode=piper', v48 '/cfg?threads triggers restart', v65 '/proc/uptime permission contraction explains PROC 0'",
+      "landing_meaning": "'switch lexicon tier' is a FAKE SWITCH; real Chinese utterance depends on defix() + two absolute lexicon paths. Future OOV/voice debugging should watch text-side product + absolute lexicon paths, NOT lex field",
+      "v45_v46_chain": "max_num_sentences=1 (-1 -> ValueError: vector); clean_for_kokoro clears inner punctuation else only first clause; sentence-final punctuation required; Kokoro 24k -> ffmpeg -ac1 -ar16000 -sample_fmt s16; model.int8.onnx + voices.bin + espeak-ng-data + Chinese lexicon/FST; defix() if present is the FRONT ring (correct Hanzi string before phonemizer), NOT mutually exclusive",
+      "stamped_product_format_baseline": "18919 /tts?text= -> wav 1ch/16000Hz/s16 fits 18911 /play; v62 GEN 6ms/12710B cache hit, 18919 cache:450 LIVE value; v45 edge 126030B = 44B header + 34B extra chunk => verify with wave.open() not 44B hard math; 18911 /play eats 16k mono wav returns STRING 'ok' (code==200 compare causes say-play-err); Piper assets zh_CN-huayan-medium / xiao_ya-medium-int8 .onnx+.onnx.json (v50 concurrent-domain stamped)",
+      "NO_new_numbers": "all values in this card from HISTORICAL stamped receipts v45/v46/v47/v48/v59/v60/v62/v63/v64/v65; this round produced NO new measured number"
+    },
+    "await_list": [
+      "1 ttsd_piper.py defix() FULL: jieba/pypinyin imports, word-table path, homophone map source, CALL SITE (before /tts entry or before cache key)",
+      "2 LEX_MODE all occurrences: only into cache filename/md5 key? relation to /health lex assignment",
+      "3 PHRASE-LEVEL SCRIPT LIST: filenames, word-table format (columns/delimiter/pinyin-tone), product absolute path, whether registered in CONFIG_MANIFEST",
+      "4 PRODUCT FORMAT: .onnx.json phoneme_type/sample_rate/num_speakers; lexicon-zh.txt head lines; cache wav header (ch/rate/bits/len); is defix() output a replaced string or a word-table file",
+      "5 real source of 18919 /health lex='full' (defix switch vs cache marker) => decides whether overturn candidate can be stamped",
+      "6 piper main route relationship to ttsd_kokoro.py / tts_cfg.json: does it also consume cfg.max"
+    ],
+    "boundary": "v65 P1 (_wg_ver self-report in push()) NOT executed; ttsd_piper.py NOT touched; 'evidence first nod later' still active, this discovery is NOT immediate change authorization; X21 still open (v65 proved 300s round runs but mode=None), all 3 P66 batches carried read-only /world observation also output-pending; concurrent writers 照常推进 means no probe avoidance but any file change still needs evidence+nod",
+    "honest": "3 NEW-mark READ-ONLY batches + REPO SYNC only; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO takeover, NO replay, zero new port; user finding adopted on trust NOT independently verified; sole P0 physical input face (v64 fix) NOT re-verified this round and real-wake/reply chain NOT accepted; checklist green != screen green != listening green; .208 GOOOUU-Car three U .132 ESP32-S3-CAM; two tokens plaintext"
   }
 }
