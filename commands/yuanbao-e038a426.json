@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P57; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo Z_LOADMAP; timeout 14 grep -nE 'loadMapping|flattenMapping|feature_mapping|MAPPING' $F | head -20 | head -c 800; echo; echo Z_FLAT; timeout 12 sed -n '275,330p' $F | head -c 2100; echo; echo Z_FA67; timeout 12 sed -n '62,76p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/FeatureAdapter.java | head -c 500; echo END",
+  "cmd": "echo SES_P57; F=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java; echo Z_LOADMAP; timeout 14 grep -nE 'loadMapping|flattenMapping|feature_mapping|MAPPING' $F | head -20 | head -c 800; echo; echo Z_FLAT; timeout 12 sed -n '275,330p' $F | head -c 2100; echo; echo Z_FA67; timeout 12 sed -n '62,76p' /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/FeatureAdapter.java | head -c 500; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:39:49Z",
+  "request_id": "e038a426-4ac9-4c64-8b3a-24f7cc209cbb"
+}
