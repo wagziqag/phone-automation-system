@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P70R1; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_SCRIPT; timeout 10 ls -l $B/p70_bridge_apply.py 2>&1 | head -c 130; echo Z_RUN; timeout 75 python3 $B/p70_bridge_apply.py </dev/null 2>&1 | head -c 900; echo Z_CHECK; timeout 30 sh $B/namespace_bridge_check.sh </dev/null 2>&1 | head -c 400; echo END",
+  "cmd": "echo SES_P70R1; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_SCRIPT; timeout 10 ls -l $B/p70_bridge_apply.py 2>&1 | head -c 130; echo Z_RUN; timeout 75 python3 $B/p70_bridge_apply.py </dev/null 2>&1 | head -c 900; echo Z_CHECK; timeout 30 sh $B/namespace_bridge_check.sh </dev/null 2>&1 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 110,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:21:36Z",
+  "request_id": "2d622784-2544-415b-8e75-6f9aa9a11073"
+}
