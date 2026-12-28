@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_120x_v67",
-  "updated_at": "2026-12-28 12:0x CST (v67 phrase-lex + LEX_MODE correction fold)",
+  "checkpoint_id": "ckpt_20261228_122x_v68",
+  "updated_at": "2026-12-28 12:2x CST (v68 full lexmap/defix/onxxjson fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "STILL EVIDENCE-FIRST-NOD-LATER. P1 fetch P67F outputs with NEW ULTRA-SHORT marks (lex_phrase_full.txt head base64, .onnx.json phoneme_type/sample_rate/num_speakers, /world mode/_wg_ver => X21 not refreshed). P2 AWAIT NOD on v65 P1: worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" (.bak_YB65P1_* + compile + rollback) to close X21; after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline (.bak+lx_recover rollback, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912 + 18999 + real-person P0 acceptance. P3 phrase-lex governance (cmp_phrase.py coverage + OOV 台/灯/吧 entries) is PRODUCT change => separate human review + size_gate/sha, MUTEX with A6/v61/install; NEVER change lex table AND ttsd_piper.py same batch (OOV attribution). P4 ops card: LEX_MODE is COLD param requiring RESTART, not a hot switch. Keep future probes ULTRA-SHORT pure-shell (catcher one-target-at-a-time). Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-21 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "STILL EVIDENCE-FIRST-NOD-LATER, and probes must be ULTRA-SHORT + SERIAL (parallel burst = 0 receipts). S1 fetch P68A-F outputs serially (5 script internals / lex_phrase_full head / table line counts) + probe sy2char2.json existence and jieba/pypinyin import to judge defix silent-degrade. S2 AWAIT NOD on v65 P1: worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" (.bak_YB65P1_*+compile+rollback) to close X21 (04:15:53Z rev=1798431347 still no mode/_wg_ver); after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline (.bak+lx_recover, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912+18999+real-person P0 acceptance. S3 IF lex governance: cmp_phrase.py coverage + explicit target tier + startup-ENV change + RESTART (LEX_MODE is COLD), PRODUCT change => separate human review + size_gate/sha; FORBID adding 台/灯/吧 from 11:25 experiment log; switching tier / editing ttsd_piper.py / editing lex table CANNOT same batch (OOV attribution). Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-22 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -203,7 +203,9 @@
     "v66_stamped": "NO new measured number this round (3 batches no receipts). Historical baseline: 18919 /tts 1ch/16000/s16, cache:450 LIVE (v63), v62 GEN 6ms/12710B, v45 edge 126030B 44B+34B chunk, 18911 /play returns string ok, v46 two absolute lexicon paths rms 0->3283",
     "v66_pending": "P66A/B/C outputs (defix full, LEX_MODE, phrase scripts, product format); /health lex=full real source; v65 P1 _wg_ver self-report awaiting nod; X21 300s mode=None; /world read-write face; sayd/18912 + 18999; S5 wiring eye-green",
     "v67_stamped": "ttsd_piper.py 6726B Dec28 11:26 (LEX_MODE=env PIPER_LEX mixed / cfg piper_lex / LEX_MAP / lexicon=LEX / md5 PY5|text|sp|GAIN|LEX_MODE / health lex+lex_file+lex_count); 12 lex_* tables; mk_phrase_lex.py + gen_lex_phrase_full.py format; piper_phrase.log OOV 台/灯/吧; catcher target cd1546aed436",
-    "v67_pending": "P67F outputs (lex_phrase_full head / onnx.json fields / world mode+_wg_ver); 5 script internals; LEX_MAP full + LEX_COUNT; 12 table sizes; piper_lex cfg value; v65 P1 awaiting nod; X21 300s mode=None; /world face; sayd/18912+18999; S5 wiring eye-green"
+    "v67_pending": "P67F outputs (lex_phrase_full head / onnx.json fields / world mode+_wg_ver); 5 script internals; LEX_MAP full + LEX_COUNT; 12 table sizes; piper_lex cfg value; v65 P1 awaiting nod; X21 300s mode=None; /world face; sayd/18912+18999; S5 wiring eye-green",
+    "v68_stamped": "04:14-04:19Z: health lex=mixed lex_file lex_phrase_mixed.txt lex_count=40806 sr=16000 err=null; cfg mode=edge max=6 sid=10 threads=4; 13 lex tables bytes (mixed 1137328 largest); sy2char2.json path; onnx.json 22050/espeak/1; /world rev=1798431347 no mode/_wg_ver",
+    "v68_pending": "P68A-F outputs (5 script internals, lex_phrase_full head, table line counts); sy2char2.json existence + jieba/pypinyin import (silent-degrade judge); v65 P1 awaiting nod; X21 300s mode absent; sayd/18912+18999; S5 wiring eye-green"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -606,10 +608,20 @@
     "design_index_v67_files": [
       "v67_词组级脚本产物格式与LEX_MODE修正.md",
       "state/CONFIG_INDEX.json section_21"
+    ],
+    "discipline_v68": "6 probes SENT IN PARALLEL => 0 receipts (catcher one-target crowded out); 4 SENT SERIALLY each waited 55s => 4/4 ok exit=0. NEW: ultra-short + SERIAL, never parallel burst",
+    "lexmap_v68": "7 tiers {mixed,phone_big,phrase_big,phrase,full,toned,flat} -> lex_phrase_mixed / lex_phrase_big / lex_phrase_full / lex_full / lex_toned2 / lex_flat; LEX_DIR abs; LEX_MODE=env PIPER_LEX default mixed; health 04:14:42Z lex=mixed lex_file=lex_phrase_mixed.txt lex_count=40806 err=null; cfg {mode:edge,max:6,sid:10,threads:4} NO piper_lex",
+    "defix_v68": "FULL source stamped: sy2char2.json ABS path homophone map; jieba.lcut -> pinyin(w,TONE3) word reading -> heteronym=True polyphone check -> _S2C.get(py,c) substitution; EXCEPT Exception return text SILENT DEGRADE (hidden failure); PUNCT regex; :85 before :88 md5 => text chain fully closed",
+    "onnx_v68": "huayan onnx.json sample_rate=22050 phoneme_type=espeak num_speakers=1 => /health sr=16000 is SERVER RESAMPLED output (22.05k->16k); single speaker => sp param no 2nd voice, dual-voice needs another model/service",
+    "correction_v68": "v67 sec4.4 OOV 台/灯/吧 DOWNGRADED to 11:25 tier-experiment log (piper_phrase.log 1461B 11:25, service 11:26, current mixed lex_count=40806 err=null). DO NOT patch lex from this log; tier switch needs cmp_phrase.py coverage + COLD-param RESTART + startup ENV not tts_cfg.json",
+    "guard_v68": "10 NEW-mark READ-ONLY batches + REPO SYNC only; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set= write, NO /play voice, NO service restart, NO replay, zero new port; evidence-first-nod-later active",
+    "design_index_v68_files": [
+      "v68_词表全量_defix全文与OOV日志定性修正.md",
+      "state/CONFIG_INDEX.json section_22"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 69,
+  "ledger_offset": 70,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -678,6 +690,7 @@
     "v64": "receipts 9cfc1daa99af + ec9088fff9b4 + 0ef73ae9ca3f + c25bb0b4862c + 9a6782b747a6 + e4072b675ef7 all ok exit=0 (P64A no marked receipt -> P64B NEW mark NOT replay); compile() OK x2; long-run T0/T22 hb.ts +24s with PCM AGE0 and no new PermissionError => capture chain RESTORED; worldgen 300s survival NOT yet verified",
     "v65": "receipts e078d866ea39 + 21225cf63f96 + 2aa545a18cc6 all ok exit=0; B-probe/P65A/P65D NO marked receipt (NOT replay); READ-ONLY evidence only, NO device patch per user boundary",
     "v66": "B-probe receipts/06ee7d3f158f ok exit=0 only; P66A/P66B/P66C NO marked receipt (NOT replay); user finding adopted on trust NOT independently verified; READ-ONLY reconcile + repo sync only",
-    "v67": "B-probe 11668d8f71e1 + P67C 98f0ec6bae70 + P67D 7714c21512b4 + P67G e862fd551a8f all ok exit=0; P67A/B/E/F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart"
+    "v67": "B-probe 11668d8f71e1 + P67C 98f0ec6bae70 + P67D 7714c21512b4 + P67G e862fd551a8f all ok exit=0; P67A/B/E/F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
+    "v68": "P68G 099940bbd335 + P68H 89f722792e36 + P68I 0c8b4734b057 + P68J 4a4e36eb109b all ok exit=0 (SERIAL); P68A-F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart"
   }
 }
