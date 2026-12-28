@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74B_BEGIN; D=/sdcard/Android/data/com.lx04.capsule/files; echo TOP; timeout 10 adb shell \"ls -l $D | head -25\" 2>&1|head -25; echo CONF; timeout 10 adb shell \"ls -l $D/conf | head -14\" 2>&1|head -14; echo RES; timeout 10 adb shell \"ls -l $D/res | head -10\" 2>&1|head -10; echo WWW; timeout 10 adb shell \"ls -l $D/www | head -10\" 2>&1|head -10; echo YB_P74B_END; echo YB_P74B_SEND_END",
+  "cmd": "echo YB_P74B_BEGIN; D=/sdcard/Android/data/com.lx04.capsule/files; echo TOP; timeout 10 adb shell \"ls -l $D | head -25\" 2>&1|head -25; echo CONF; timeout 10 adb shell \"ls -l $D/conf | head -14\" 2>&1|head -14; echo RES; timeout 10 adb shell \"ls -l $D/res | head -10\" 2>&1|head -10; echo WWW; timeout 10 adb shell \"ls -l $D/www | head -10\" 2>&1|head -10; echo YB_P74B_END; echo YB_P74B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:42:41Z",
+  "request_id": "a21dc26e-1058-4a39-8caa-c2423aeb3816"
+}
