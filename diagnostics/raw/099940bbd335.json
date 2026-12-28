@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:14:49Z",
+  "schema_version": "2",
+  "cmd_id": "099940bbd335",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "099940bbd335",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P68G_BEGIN\n15:LEX_MAP = {'mixed': 'lex_phrase_mixed.txt', 'phone_big': 'lex_phrase_big.txt', 'phrase_big': 'lex_phrase_big.txt', 'phrase': 'lex_phrase_full.txt',\n24:LEX = os.environ.get('PIPER_LEXF') or (LEX_DIR + '/' + LEX_MAP.get(LEX_MODE, 'lex_phrase_mixed.txt'))\n28:    LEX_COUNT = sum(1 for _ in open(LEX, encoding='utf-8', errors='ignore'))\n30:    LEX_COUNT = -1\n125:                            'threads': THREADS, 'lex': LEX_MODE, 'lex_file': LEX, 'lex_count': LEX_COUNT, 'sr': 16000,\nH\n{\"piper\": true, \"err\": null, \"speed\": 0.85, \"gain\": 1.5, \"threads\": 4, \"lex\": \"mixed\", \"lex_file\": \"/data/data/com.termux/files/home/asr/tts_piper/lex_phrase_mixed.txt\", \"lex_count\": 40806, \"sr\": 1600\nYB_P68G_END\nYB_P68G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:14:42Z",
+    "elapsed_ms": 34,
+    "cmd_sha256": "9e16e90fd0678b11",
+    "cmd_len": 233,
+    "cmd_head": "echo YB_P68G_BEGIN; F=/data/data/com.termux/files/home/ttsd_"
+  }
+}
