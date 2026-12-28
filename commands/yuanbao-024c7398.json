@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P73A_BEGIN; H=/data/data/com.termux/files/home; ls -l $H/worldd.py $H/worldd.py.bak_V72_* 2>/dev/null|head -5; echo GREP; grep -n \"DEFAULT=\\|def normalize\\|o\\[.mode.\\]\\|o\\[.v.\\]\" $H/worldd.py|head -10; echo PROC; ps -A -o PID,ARGS 2>/dev/null|grep -i worldd|grep -v grep|head -5; echo PROC2; for p in /proc/[0-9]*/cmdline; do tr \"\\0\" \" \" < $p 2>/dev/null|grep -q worldd.py && echo $p; done|head -5; echo GUARD; grep -n \"18931\\|worldd\" $H/start-gateways.sh $H/99-tts.sh 2>/dev/null|head -8; echo EP; curl -s --max-time 4 http://192.168.43.103:18917/world|grep -o \"\\\"mode\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\"|head -3; echo CFG; cat $H/tts_cfg.json|head -c 130; echo; echo YB_P73A_END; echo YB_P73A_SEND_END",
+  "cmd": "echo YB_P73A_BEGIN; H=/data/data/com.termux/files/home; ls -l $H/worldd.py $H/worldd.py.bak_V72_* 2>/dev/null|head -5; echo GREP; grep -n \"DEFAULT=\\|def normalize\\|o\\[.mode.\\]\\|o\\[.v.\\]\" $H/worldd.py|head -10; echo PROC; ps -A -o PID,ARGS 2>/dev/null|grep -i worldd|grep -v grep|head -5; echo PROC2; for p in /proc/[0-9]*/cmdline; do tr \"\\0\" \" \" < $p 2>/dev/null|grep -q worldd.py && echo $p; done|head -5; echo GUARD; grep -n \"18931\\|worldd\" $H/start-gateways.sh $H/99-tts.sh 2>/dev/null|head -8; echo EP; curl -s --max-time 4 http://192.168.43.103:18917/world|grep -o \"\\\"mode\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\"|head -3; echo CFG; cat $H/tts_cfg.json|head -c 130; echo; echo YB_P73A_END; echo YB_P73A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:15:48Z",
+  "request_id": "024c7398-7601-4b26-a52a-b4fa4b0d56b1"
+}
