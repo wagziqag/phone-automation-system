@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P71A_BEGIN; H=/data/data/com.termux/files/home; grep -n \"def push\\|?set=\\|setdefault\\|mode\\|_wg_ver\\|rev\\|gen\" $H/worldgen.py | head -24; echo PROC; ps -A -o PID,ARGS 2>/dev/null | grep -i \"worldgen\\|ttsd\" | grep -v grep | head -8; echo YB_P71A_END; echo YB_P71A_SEND_END",
+  "cmd": "echo YB_P71A_BEGIN; H=/data/data/com.termux/files/home; grep -n \"def push\\|?set=\\|setdefault\\|mode\\|_wg_ver\\|rev\\|gen\" $H/worldgen.py | head -24; echo PROC; ps -A -o PID,ARGS 2>/dev/null | grep -i \"worldgen\\|ttsd\" | grep -v grep | head -8; echo YB_P71A_END; echo YB_P71A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:09:15Z",
+  "request_id": "3c780c41-1365-4102-a39b-ca48b7e4aa9e"
+}
