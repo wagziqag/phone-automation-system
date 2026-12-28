@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:27:54Z",
+  "schema_version": "2",
+  "cmd_id": "afbd47f7af3c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "afbd47f7af3c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P72\nPUT_OK\nGATE_FILE gate_chain_report.pre_a3wire.json ITEMS 311\nGATE_COLS ['id', 'type', 'chain', 'final', 'canary_verdict', 'gray_eligible', 'ledger_evidence']\nENRICH 4062 CLASS {'cand': 5, 'err': 4, 'lib': 1} ACTIVE 0 MATCH 0 TREAT []\nGATE_HITS 5\nVERDICT_OK 6507\nSKILL_OK 14091\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:27:50Z",
+    "elapsed_ms": 988,
+    "cmd_sha256": "fb60de593b2e0068",
+    "cmd_len": 3704,
+    "cmd_head": "echo SES_P72; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
