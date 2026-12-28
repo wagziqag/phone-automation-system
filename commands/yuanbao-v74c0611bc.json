@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V74C_BEGIN]; echo [V74C_BEGIN]; timeout 60 sh -c 'adb shell \"grep -n -E \\\"route|world.json|/world|/desk|/face|/cfg|do_GET|18917\\\" /data/data/com.termux/files/home/haru_ctl.py | head -n 45\"'; echo [V74C_MID]; timeout 40 sh -c 'adb shell \"ls -l /data/data/com.termux/files/home/haru_ctl.py /data/data/com.termux/files/home/nav_http.py\"'; echo [V74C_END]; echo END; echo [V74C_END]; echo END"
+}
