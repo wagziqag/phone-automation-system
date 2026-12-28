@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:57:30Z",
+  "schema_version": "2",
+  "cmd_id": "ec9088fff9b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ec9088fff9b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P64B_BEGIN\n/data/data/com.termux/files/home/.yb64b.py: 1 file pushed, 0 skipped. 6.5 MB/s (1604 bytes in 0.000s)\nTS 02:57:19Z\nDAEMON 7908 TAIL ile \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 236, in __init__ |     _socket.socket.__init__(self, family, type, proto, fileno) |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | PermissionError: [Errno 13] Permission denied | Traceback (most recent call last): |   File \"/data/data/com.termux/files/home/wake_daemon.py\", line 616, in <module> |     main() |     ~~~~^^ |   File \"/data/data/com.termux/files/home/wake_daemon.py\", line 564, in main |     _lock = _single_instance() |   File \"/data/data/com.termux/files/home/wake_daemon.py\", line 548, in _single_instance |     s = _st.socket(_st.AF_INET, _st.SOCK_STREAM) |   File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 236, in __init__ |     _socket.socket.__init__(self, family, type, proto, fileno) |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^\nPCM 13 AGE 1685\nLSD drwxr-xr-x 26 u0_a44 u0_a44    12288 2026-12-27 11:19 /data/data/com.termux/files/home/ | drwxrwx--x  7 u0_a56 sdcard_rw  4096 2026-12-28 10:57 /sdcard/Android/data/com.lx04.capsule/files/ | drwxrwx--x  2 u0_a56 sdcard_rw  4096 2026-12-28 10:29 /sdcard/Android/dat\nWDSCAN 1088 HITS 24\n   39     /sdcard \n   84 HUD = os.environ.get(\"LX_HUD\", \"/sdcard/Android/data/com.lx04.capsule/files/hud.stat\n   85 BEAT = os.environ.get(\"LX_BEAT\", \"/sdcard/Android/data/com.lx04.capsule/files/voice.\n   86 LOG = os.environ.get(\"LX_LOG\", \"/sdcard/LX04/wake.log\")\n   87 REQ = os.environ.get(\"LX_REQ\", \"/sdcard/LX04/wake.req\")\n   88 HBF = os.environ.get(\"LX_HB\", \"/sdcard/Android/data/com.lx04.capsule/files/pcm/hb.js\n   89 PENDING = os.environ.get(\"LX_PENDING\", \"/sdcard/LX04/pending.jsonl\")\n   90 PIDF = os.environ.get(\"LX_PID\", \"/sdcard/LX04/daemon.pid\")\n   104 DING_URL = os.environ.get(\"LX_DING_URL\", \"http://127.0.0.1:18911/play?path=/sdcard/L\n   106 HB = os.environ.get(\"LX_HB\", \"/sdcard/Android/data/com.lx04.capsule/files/pcm/hb.jso\n   116         with open(HB, encoding=\"utf-8\") as f:\n   195         with open(LOG, \"a\", encoding=\"utf-8\") as f:\n   219         with open(HUD, \"w\", encoding=\"utf-8\") as f:\n   230         with open(tmp, \"w\", encoding=\"utf-8\") as f:\n   356         urllib.request.urlopen(DING_URL, timeout=2).read()\n   400     cache = \"/sdcard/LX04/tts/cache\"\n   445     with open(tmp, \"wb\") as f:\n   454     cache = \"/sdcard/LX04/tts/cache\"\n   664     \"\"\"F7 512KB  /sdcard \"\"\"\n   671         with open(PENDING, \"a\", encoding=\"utf-8\") as f:\nW 200 1138 {\"rev\": 1798426460, \"PAIR_WORLD\": 1, \"scene\": \"home\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.77, \"y\": 1.0, \"zoom\": 1.0, \"\nWF 1136 HEAD {\"rev\": 1798426460, \"PAIR_WORLD\": 1, \"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\"\nEND\nYB_P64B_END\nYB_P64B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:57:21Z",
+    "elapsed_ms": 1153,
+    "cmd_sha256": "ec48afd79e7881e5",
+    "cmd_len": 3381,
+    "cmd_head": "echo YB_P64B_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
