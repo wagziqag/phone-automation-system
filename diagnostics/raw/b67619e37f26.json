@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:22:46Z",
+  "schema_version": "2",
+  "cmd_id": "b67619e37f26",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b67619e37f26",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V71C2_BEGIN]\n[V71C_BEGIN]\n[V71C_JSON] {\"cfg\": {\"cfg\": {\"max\": 6, \"mode\": \"piper\", \"sid\": 10, \"threads\": 4}, \"err\": null, \"kokoro\": true}, \"debug_code\": \"ok\", \"debug_nocode\": \"200_negative\", \"dump\": \"ok\", \"kws\": {\"chunks\": 4339, \"hits\": 0, \"last_rms\": 68.7, \"mode\": \"kws\", \"ok\": true, \"svc\": \"lx04-kws\", \"vad_rms\": 600}, \"mi9\": {\"18200\": 0, \"18901\": 200, \"18914\": 200, \"18915\": 200, \"18918\": 200, \"18919\": 200, \"19050\": 200}, \"models\": {\"bytes\": 5233, \"n\": 26}, \"mqtt\": \"LISTEN\", \"piper\": {\"cache\": 602, \"err\": null, \"gain\": 1.5, \"lex\": \"mixed\", \"lex_count\": 40806, \"lex_file\": \"/data/data/com.termux/files/home/asr/tts_piper/lex_phrase_mixed.txt\", \"piper\": true, \"speed\": 0.85, \"sr\": 16000, \"threads\": 4}, \"stage_exists\": true, \"stage_files\": [\"inject_plan_v71.json\"]}\n[V71C_END]\nEND\n[V71C2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:22:40Z",
+    "elapsed_ms": 1220,
+    "cmd_sha256": "0f58caf9821bbfb2",
+    "cmd_len": 1658,
+    "cmd_head": "echo [V71C2_BEGIN]; echo [V71C_BEGIN]; timeout 70 python3 -c"
+  }
+}
