@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P68H_BEGIN; H=/data/data/com.termux/files/home; for f in $H/asr/tts_piper/lex_*.txt; do echo $(basename $f) $(wc -c < $f); done | head -13; echo W; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"mode\\\":[^,}]*\\|\\\"_wg_ver\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\" | head -5; echo YB_P68H_END; echo YB_P68H_SEND_END",
+  "cmd": "echo YB_P68H_BEGIN; H=/data/data/com.termux/files/home; for f in $H/asr/tts_piper/lex_*.txt; do echo $(basename $f) $(wc -c < $f); done | head -13; echo W; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"mode\\\":[^,}]*\\|\\\"_wg_ver\\\":[^,}]*\\|\\\"rev\\\":[^,}]*\" | head -5; echo YB_P68H_END; echo YB_P68H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:15:30Z",
+  "request_id": "3effc0ce-0d8f-4830-b7d4-aa3a24c8ea15"
+}
