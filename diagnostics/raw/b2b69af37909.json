@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T09:57:12Z",
+  "schema_version": "2",
+  "cmd_id": "b2b69af37909",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2b69af37909",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V75B_BEGIN]\n[V75B_BEGIN]\n[V75B_JSON] {\"already\": [], \"bak\": [\"wb_1798451817.json\", 1304, \"b298d2865a21\"], \"cur_rev_at_commit\": 1798451817, \"egress\": 1, \"old_keys\": [\"chars\", \"game\", \"greet\", \"note\", \"objects\", \"rev\", \"scene\", \"v\"], \"old_rev\": 1798451817, \"poll_branches_expected\": 1, \"rollback_cmd\": \"GET /world?set=<urlencoded wb_1798451817.json>\", \"set_http\": [200, \"{\\\"ok\\\":true,\\\"len\\\":1115}\"], \"t0\": {\"ep_mode\": \"world\", \"ep_rev\": 1798451820, \"file_rev\": 1798451820, \"gen\": 2704, \"mode\": \"world\", \"objects\": 11, \"sb_room\": 0.6, \"t\": \"t0\", \"wins\": 3570}, \"t8\": {\"ep_mode\": null, \"ep_rev\": 1798451827, \"file_rev\": 1798451827, \"gen\": null, \"mode\": null, \"objects\": 11, \"sb_room\": null, \"t\": \"t8\", \"wins\": 3570}, \"tag\": \"FIELD_ALIGN_V75B\", \"verdict\": \"reclaimed_between_t0_t8\"}\n[V75B_END]\nEND\n[V75B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T09:57:08Z",
+    "elapsed_ms": 8922,
+    "cmd_sha256": "3ad3c0ce94dd62cf",
+    "cmd_len": 3031,
+    "cmd_head": "echo [V75B_BEGIN]; echo [V75B_BEGIN]; timeout 75 python3 -c "
+  }
+}
