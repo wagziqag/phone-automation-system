@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P71I_BEGIN; H=/data/data/com.termux/files/home; grep -n \"_S2C\\|syl2\\|sy2\\|json.load\" $H/ttsd_piper.py | head -8; echo WGHEAD; head -14 $H/worldgen.py | base64 -w0; echo; echo CHARS; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"id\\\": \\\"[a-z]*\\\"\" | head -8; echo YB_P71I_END; echo YB_P71I_SEND_END",
+  "cmd": "echo YB_P71I_BEGIN; H=/data/data/com.termux/files/home; grep -n \"_S2C\\|syl2\\|sy2\\|json.load\" $H/ttsd_piper.py | head -8; echo WGHEAD; head -14 $H/worldgen.py | base64 -w0; echo; echo CHARS; curl -s --max-time 4 http://192.168.43.103:18917/world | grep -o \"\\\"id\\\": \\\"[a-z]*\\\"\" | head -8; echo YB_P71I_END; echo YB_P71I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:23:11Z",
+  "request_id": "8d9c8fb9-5ad5-466c-b9a6-28eb661e6f80"
+}
