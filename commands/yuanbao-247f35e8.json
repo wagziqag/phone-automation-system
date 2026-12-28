@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P55; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_AUD; timeout 14 grep -rnE 'optJSONObject|loadMapping|mapping|L2|正则|sections|modelClass|modelCode' $D/extension/explore/ProposalAuditor.java 2>/dev/null | head -30 | head -c 1600; echo; echo Z_EXP; timeout 14 grep -rnE 'loadMapping|sections|feature_mapping|modelClass' $D/extension/explore/TermuxExporter.java 2>/dev/null | head -22 | head -c 1300; echo; echo Z_APPROVE; timeout 14 grep -rnE 'approve|loadMapping|mapping|FeatureAdapter' $D --include=*.java 2>/dev/null | grep -i approve | head -18 | head -c 1300; echo; echo Z_FA; timeout 14 grep -nE 'public |apply\\(|setObjectValue|Config\\.save|mapping' $D/extension/explore/FeatureAdapter.java 2>/dev/null | head -24 | head -c 1200; echo END",
+  "cmd": "echo SES_P55; D=/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo Z_AUD; timeout 14 grep -rnE 'optJSONObject|loadMapping|mapping|L2|正则|sections|modelClass|modelCode' $D/extension/explore/ProposalAuditor.java 2>/dev/null | head -30 | head -c 1600; echo; echo Z_EXP; timeout 14 grep -rnE 'loadMapping|sections|feature_mapping|modelClass' $D/extension/explore/TermuxExporter.java 2>/dev/null | head -22 | head -c 1300; echo; echo Z_APPROVE; timeout 14 grep -rnE 'approve|loadMapping|mapping|FeatureAdapter' $D --include=*.java 2>/dev/null | grep -i approve | head -18 | head -c 1300; echo; echo Z_FA; timeout 14 grep -nE 'public |apply\\(|setObjectValue|Config\\.save|mapping' $D/extension/explore/FeatureAdapter.java 2>/dev/null | head -24 | head -c 1200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:37:21Z",
+  "request_id": "247f35e8-ffb7-4577-8cc3-8dde4b7d0880"
+}
