@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P67C_BEGIN; H=/data/data/com.termux/files/home; ls $H/asr/tts_piper/ 2>/dev/null | head -12; echo LEX; find $H -name \"lexicon*.txt\" -o -name \"*.onnx.json\" -o -name \"*pinyin*\" -o -name \"*phrase*\" 2>/dev/null | head -18; echo SCRIPTS; grep -l \"jieba\\|pypinyin\\|defix\\|LEX_MODE\" $H/*.py $H/asr/*.py 2>/dev/null | head -14; echo YB_P67C_END; echo YB_P67C_SEND_END",
+  "cmd": "echo YB_P67C_BEGIN; H=/data/data/com.termux/files/home; ls $H/asr/tts_piper/ 2>/dev/null | head -12; echo LEX; find $H -name \"lexicon*.txt\" -o -name \"*.onnx.json\" -o -name \"*pinyin*\" -o -name \"*phrase*\" 2>/dev/null | head -18; echo SCRIPTS; grep -l \"jieba\\|pypinyin\\|defix\\|LEX_MODE\" $H/*.py $H/asr/*.py 2>/dev/null | head -14; echo YB_P67C_END; echo YB_P67C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:52:37Z",
+  "request_id": "94ddb4a2-db0c-4315-beeb-219d9af49d1b"
+}
