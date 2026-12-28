@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P67E_BEGIN; H=/data/data/com.termux/files/home; python3 -c 'import json,base64,os,http.client;H=\"/data/data/com.termux/files/home/\";p=H+\"asr/tts_piper/lex_phrase_full.txt\";q=open(p,\"rb\").read();print(\"LEXPF\",len(q),\"HEAD\",base64.b64encode(q[:120]).decode());d=json.load(open(H+\"asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json\"));print(\"ONNXJSON\",{k:d.get(k) for k in (\"phoneme_type\",\"sample_rate\",\"num_speakers\",\"language\") if k in d},\"KEYS\",str(list(d.keys())[:9]));c=http.client.HTTPConnection(\"192.168.43.103\",18917,timeout=4);c.request(\"GET\",\"/world\");r=c.getresponse();w=json.loads(r.read().decode());print(\"WEP\",\"rev\",w.get(\"rev\"),\"mode\",w.get(\"mode\"),\"wgver\",w.get(\"_wg_ver\"))'; echo SCRIPT; head -16 $H/mk_phrase_lex.py; echo YB_P67E_END; echo YB_P67E_SEND_END",
+  "cmd": "echo YB_P67E_BEGIN; H=/data/data/com.termux/files/home; python3 -c 'import json,base64,os,http.client;H=\"/data/data/com.termux/files/home/\";p=H+\"asr/tts_piper/lex_phrase_full.txt\";q=open(p,\"rb\").read();print(\"LEXPF\",len(q),\"HEAD\",base64.b64encode(q[:120]).decode());d=json.load(open(H+\"asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json\"));print(\"ONNXJSON\",{k:d.get(k) for k in (\"phoneme_type\",\"sample_rate\",\"num_speakers\",\"language\") if k in d},\"KEYS\",str(list(d.keys())[:9]));c=http.client.HTTPConnection(\"192.168.43.103\",18917,timeout=4);c.request(\"GET\",\"/world\");r=c.getresponse();w=json.loads(r.read().decode());print(\"WEP\",\"rev\",w.get(\"rev\"),\"mode\",w.get(\"mode\"),\"wgver\",w.get(\"_wg_ver\"))'; echo SCRIPT; head -16 $H/mk_phrase_lex.py; echo YB_P67E_END; echo YB_P67E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:55:32Z",
+  "request_id": "b152bab2-2507-4838-b21d-33f6cbd64f9b"
+}
