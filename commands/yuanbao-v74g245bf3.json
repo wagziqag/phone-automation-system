@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V74G_BEGIN]; echo [V74G_BEGIN]; timeout 60 sh -c 'adb shell \"grep -n -E \\\"world.json|json.dump|mode|sceneBias|gen|def |wj\\\" /sdcard/Android/data/com.lx04.capsule/files/ags.py | head -n 40\"'; echo [V74G_SRV]; timeout 50 sh -c 'adb shell \"grep -l HTTPServer /data/data/com.termux/files/home/*.py | head -n 20\"'; echo [V74G_STATEJS]; timeout 50 sh -c 'adb shell \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import urllib.request as u;print(u.urlopen(\\\\\\\"http://127.0.0.1:18999/state.js\\\\\\\",timeout=4).read().decode()[:400])\\\"\"'; echo [V74G_END]; echo END; echo [V74G_END]; echo END"
+}
