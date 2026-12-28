@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "12f795121acd",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P118\nSU_PENDING 604\nPPID_TOP [('1', 601), ('13391', 1), ('29839', 1), ('29840', 1)]\n  PP 1 CNT 601 CMD ?\n  PP 13391 CNT 1 CMD python 4.py\n  PP 29839 CNT 1 CMD /data/data/com.termux/files/usr/bin/sh -c echo SES_P118; timeout 30 python3 -c '\nimport glob,os,time,collections\nr={}\nfo\n  PP 29840 CNT 1 CMD timeout 30 python3 -c \nimport glob,os,time,collections\nr={}\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\nAGE_MIN_MAX 1004 1004\nEND\n",
+  "output_b64": "U0VTX1AxMTgKU1VfUEVORElORyA2MDQKUFBJRF9UT1AgWygnMScsIDYwMSksICgnMTMzOTEnLCAxKSwgKCcyOTgzOScsIDEpLCAoJzI5ODQwJywgMSldCiAgUFAgMSBDTlQgNjAxIENNRCA/CiAgUFAgMTMzOTEgQ05UIDEgQ01EIHB5dGhvbiA0LnB5CiAgUFAgMjk4MzkgQ05UIDEgQ01EIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy91c3IvYmluL3NoIC1jIGVjaG8gU0VTX1AxMTg7IHRpbWVvdXQgMzAgcHl0aG9uMyAtYyAnCmltcG9ydCBnbG9iLG9zLHRpbWUsY29sbGVjdGlvbnMKcj17fQpmbwogIFBQIDI5ODQwIENOVCAxIENNRCB0aW1lb3V0IDMwIHB5dGhvbjMgLWMgCmltcG9ydCBnbG9iLG9zLHRpbWUsY29sbGVjdGlvbnMKcj17fQpmb3IgZiBpbiBnbG9iLmdsb2IoIi9wcm9jL1swLTldKi9jbWRsaW5lIik6CiAgICBwPWYuc3BsaXQoIi8KQUdFX01JTl9NQVggMTAwNCAxMDA0CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-28T10:27:28Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
