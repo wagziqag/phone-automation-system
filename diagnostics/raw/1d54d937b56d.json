@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:36:35Z",
+  "schema_version": "2",
+  "cmd_id": "1d54d937b56d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d54d937b56d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P122\nZ_SRC\n#!/bin/sh\n# dual_root_watch.sh : wait for su=0, then run dual_chain_go.sh --confirm ONCE.\n# Stop: touch backup/STOP_ROOT_WATCH. All output -> dual_root_watch.log\nB=/data/data/com.termux/files/home/Sesame-AG/backup\nL=$B/dual_root_watch.log\nSTOP=$B/STOP_ROOT_WATCH\necho WATCH_START $(date +%s) PID $$ >> $L\nn=0\nwhile true; do\n  [ -f \"$STOP\" ] && { echo STOPPED $(date +%s) >> $L; exit 0; }\n  D=$(timeout 20 python3 -c 'import glob;print(len([1 for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"/system/bin/su\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]))' 2>/dev/null | tr -d ' \\n')\n  if [ -n \"$D\" ] && [ \"$D\" -gt 50 ] 2>/dev/null; then\n    [ $((n % 10)) -eq 1 ] && echo QUEUE_BLOCKED $(date +%s) DEPTH=$D >> $L\n    n=$((n+1)); sleep 30; continue\n  fi\n  U=$(timeout 8 su -c 'id -u' </dev/null 2>/dev/null | tr -d ' \\n')\n  if [ \"$U\" = \"0\" ]; then\n    echo SU_RESTORED $(date +%s) >> $L\n    sh $B/dual_Z_EXPR\nD_VAL=616\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:36:23Z",
+    "elapsed_ms": 187,
+    "cmd_sha256": "047677aa5be1b9c1",
+    "cmd_len": 403,
+    "cmd_head": "echo SES_P122; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
