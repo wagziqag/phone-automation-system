@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75B_BEGIN]; echo [V75B_BEGIN]; timeout 60 sh -c 'adb shell \"unzip -l /data/app/com.lx04.capsule-T-aG0nunCCP_Ma5n8n71Hg==/base.apk | grep -iE \\\"asset|avatar|desktop|html\\\" | head -n 40\"'; echo [V75B_BOOT]; timeout 50 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\"'; echo [V75B_ROUTE]; timeout 50 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/conf/SCENE_ROUTE.json\"'; echo [V75B_BRIDGE]; timeout 50 sh -c 'adb shell \"head -n 22 /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js\"'; echo [V75B_END]; echo END; echo [V75B_END]; echo END"
+}
