@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P73D_BEGIN; W=\"http://192.168.43.103:18917/world\"; P=\"http://127.0.0.1:18931\"; echo SYNC1; curl -s --max-time 8 $P/sync|head -c 160; echo; echo EP1; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo PATCH_DESK; curl -s --max-time 8 -X POST --data \"{\\\"mode\\\":\\\"desk\\\"}\" $P/patch|head -c 160; echo; echo EP2; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo SYNC2; curl -s --max-time 8 $P/sync|head -c 160; echo; echo EP3; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo PATCH_WORLD; curl -s --max-time 8 -X POST --data \"{\\\"mode\\\":\\\"world\\\"}\" $P/patch|head -c 130; echo; echo EP4; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo YB_P73D_END; echo YB_P73D_SEND_END",
+  "cmd": "echo YB_P73D_BEGIN; W=\"http://192.168.43.103:18917/world\"; P=\"http://127.0.0.1:18931\"; echo SYNC1; curl -s --max-time 8 $P/sync|head -c 160; echo; echo EP1; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo PATCH_DESK; curl -s --max-time 8 -X POST --data \"{\\\"mode\\\":\\\"desk\\\"}\" $P/patch|head -c 160; echo; echo EP2; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo SYNC2; curl -s --max-time 8 $P/sync|head -c 160; echo; echo EP3; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo PATCH_WORLD; curl -s --max-time 8 -X POST --data \"{\\\"mode\\\":\\\"world\\\"}\" $P/patch|head -c 130; echo; echo EP4; curl -s --max-time 4 $W|grep -o \"\\\"mode\\\":[^,}]*\"|head -2; echo YB_P73D_END; echo YB_P73D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:21:20Z",
+  "request_id": "78beb803-79fb-4cf9-8bbc-5d3e6bcd6d84"
+}
