@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:26:18Z",
+  "schema_version": "2",
+  "cmd_id": "3262d899443a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3262d899443a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P71\nZ_BRIDGE\nN 10\nAP-cand-antFarm-acceptGift -> feature:AntFarm:acceptGift scope.method\nAP-cand-antFarm-feedAnimal -> feature:AntFarm:feedAnimal scope.method\nAP-cand-antFarm-harvestProduce -> feature:AntFarm:harvestProduce scope.method\nAP-cand-antFarm-receiveFarmTaskAward -> feature:AntFarm:receiveFarmTaskAward scope.method\nAP-cand-antFarm-rewardFriend -> feature:AntFarm:rewardFriend scope.method\nAP-err-871cb1ec -> feature:AntFarm:feedAnimal scope.method\nAP-err-169c7fc0 -> feature:AntFarm:harvestProduce scope.method\nAP-err-c563d3dd -> feature:AntFarm:useSpecialFood scope.method\nAP-err-a8bd7254 -> feature:AntFarm:rewardFriend scope.method\nAP-lib-collectprop -> feature:AntForest:collectProp scope.method\nGATE {'AP-cand-antFarm-feedAnimal': '?', 'AP-cand-antFarm-receiveFarmTaskAward': '?', 'AP-cand-antFarm-rewardFriend': '?', 'AP-err-871cb1ec': '?', 'AP-err-169c7fc0': '?', 'AP-err-c563d3dd': '?', 'AP-err-a8bd7254': '?', 'AP-lib-collectprop': '?'}\nWEAK {'antdodo': 20, 'antfarm': 140, 'antforest': 24}\nZ_HOST\nHOST_BEGIN\nPONG True ALIPAY_RUNNING False JAVA_OK False\nBRIDGE_8080 404\nAGE research_state.json 47\nAGE canary_schedule.json 1018\nAGE dryrun_history.json 997\nITER 2320 ACC 0 WRITER_UID 10246\nCS_HIT 495 PASS 67 LAST ['NO_DRYRUN_CHANNEL', 'SKIP_HOST_OFFLINE', 'SKIP_HOST_OFFLINE']\nLAST12_OK 0\nHOST_END\nZ_DOD\nDOD_BEGIN\nwriter_uid 10246 iter 2320 d_iter 486\naccepted 0 nonzero_gain 0 seen_delta 779\nlastVerdict deferred ev_last inconclusive\nDOD_END\nZ_PROC\n 2620 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\n13174 python3 -u explore_server.py\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:26:12Z",
+    "elapsed_ms": 1470,
+    "cmd_sha256": "6222e7226b84fa6e",
+    "cmd_len": 759,
+    "cmd_head": "echo SES_P71; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
