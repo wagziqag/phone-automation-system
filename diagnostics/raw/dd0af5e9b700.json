@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:59:17Z",
+  "schema_version": "2",
+  "cmd_id": "dd0af5e9b700",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dd0af5e9b700",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V75G_BEGIN]\n[V75G_BEGIN]\nassets/boot.html\nassets/boot.htmlPK\n[V75G_FILES]\n138973 /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n11514 /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\n28 /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\n150515 total\n[V75G_HEAD]\n<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><script>\n(function(){\n  if(!/[?&]dbg=1/.test(location.search))return;\n  var box=document.createElement('pre');\n  box.style.cssText='position:absolute;left:0;top:0;right:0;bottom:0;margin:0;padding:4px;background:rgba(0,0,0,.92);color:#0f0;font:11px/1.25 monospace;white-space:pre-wrap;word-break:break-all;z-index:99999;overflow:auto';\n  document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(box);});\n  var n=0;\n  function put(s){ try{ n++; box.textContent+=n+' '+s+'\\n'; }catch(e){} }\n  window.onerror=function(m,src,l,c,err){ put('ERR '+m+' @'+l+':'+c+' '+(err&&err.stack?String(err.stack).split('\\n')[1]:'')); };\n  var _l=console.log;\n  console.log=function(){ var a=[].slice.call(arguments).join(' '); put(a.slice(0,300)); try{_l.apply(console,arguments);}catch(e){} };\n  put('DBG ON ua='+navigator.userAgent.slice(0,90));\n})();\n[V75G_END]\nEND\n[V75G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:59:14Z",
+    "elapsed_ms": 1894,
+    "cmd_sha256": "a56d42133ebbc2f3",
+    "cmd_len": 644,
+    "cmd_head": "echo [V75G_BEGIN]; echo [V75G_BEGIN]; timeout 60 sh -c 'A=$("
+  }
+}
