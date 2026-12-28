@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P60; echo Z_LOGCAT; timeout 20 su -c 'logcat -d </dev/null | grep -E \"flat mapping built|ProposalAuditor|FeatureAdapter|RpcObserve. 挂载|SOLOWRITER|ExploreConfig loaded\" | tail -12' 2>&1 | head -c 900; echo Z_APKSTAT; timeout 20 su -c 'for p in /data/app/*/fansirsqi.xposed.sesame*/base.apk; do stat -c \"%y %s %n\" $p; done' </dev/null 2>&1 | head -c 260; echo Z_LIVEAPK; timeout 10 ls -l /data/data/com.termux/files/home/Sesame-AG/backup/live_module.apk 2>&1 | head -c 150; echo END",
+  "cmd": "echo SES_P60; echo Z_LOGCAT; timeout 20 su -c 'logcat -d </dev/null | grep -E \"flat mapping built|ProposalAuditor|FeatureAdapter|RpcObserve. 挂载|SOLOWRITER|ExploreConfig loaded\" | tail -12' 2>&1 | head -c 900; echo Z_APKSTAT; timeout 20 su -c 'for p in /data/app/*/fansirsqi.xposed.sesame*/base.apk; do stat -c \"%y %s %n\" $p; done' </dev/null 2>&1 | head -c 260; echo Z_LIVEAPK; timeout 10 ls -l /data/data/com.termux/files/home/Sesame-AG/backup/live_module.apk 2>&1 | head -c 150; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:51:25Z",
+  "request_id": "22a59187-25a1-4142-ab09-dc95ff00a0fd"
+}
