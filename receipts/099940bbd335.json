@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "099940bbd335",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P68G_BEGIN\n15:LEX_MAP = {'mixed': 'lex_phrase_mixed.txt', 'phone_big': 'lex_phrase_big.txt', 'phrase_big': 'lex_phrase_big.txt', 'phrase': 'lex_phrase_full.txt',\n24:LEX = os.environ.get('PIPER_LEXF') or (LEX_DIR + '/' + LEX_MAP.get(LEX_MODE, 'lex_phrase_mixed.txt'))\n28:    LEX_COUNT = sum(1 for _ in open(LEX, encoding='utf-8', errors='ignore'))\n30:    LEX_COUNT = -1\n125:                            'threads': THREADS, 'lex': LEX_MODE, 'lex_file': LEX, 'lex_count': LEX_COUNT, 'sr': 16000,\nH\n{\"piper\": true, \"err\": null, \"speed\": 0.85, \"gain\": 1.5, \"threads\": 4, \"lex\": \"mixed\", \"lex_file\": \"/data/data/com.termux/files/home/asr/tts_piper/lex_phrase_mixed.txt\", \"lex_count\": 40806, \"sr\": 1600\nYB_P68G_END\nYB_P68G_SEND_END\n",
+  "output_b64": "WUJfUDY4R19CRUdJTgoxNTpMRVhfTUFQID0geydtaXhlZCc6ICdsZXhfcGhyYXNlX21peGVkLnR4dCcsICdwaG9uZV9iaWcnOiAnbGV4X3BocmFzZV9iaWcudHh0JywgJ3BocmFzZV9iaWcnOiAnbGV4X3BocmFzZV9iaWcudHh0JywgJ3BocmFzZSc6ICdsZXhfcGhyYXNlX2Z1bGwudHh0JywKMjQ6TEVYID0gb3MuZW52aXJvbi5nZXQoJ1BJUEVSX0xFWEYnKSBvciAoTEVYX0RJUiArICcvJyArIExFWF9NQVAuZ2V0KExFWF9NT0RFLCAnbGV4X3BocmFzZV9taXhlZC50eHQnKSkKMjg6ICAgIExFWF9DT1VOVCA9IHN1bSgxIGZvciBfIGluIG9wZW4oTEVYLCBlbmNvZGluZz0ndXRmLTgnLCBlcnJvcnM9J2lnbm9yZScpKQozMDogICAgTEVYX0NPVU5UID0gLTEKMTI1OiAgICAgICAgICAgICAgICAgICAgICAgICAgICAndGhyZWFkcyc6IFRIUkVBRFMsICdsZXgnOiBMRVhfTU9ERSwgJ2xleF9maWxlJzogTEVYLCAnbGV4X2NvdW50JzogTEVYX0NPVU5ULCAnc3InOiAxNjAwMCwKSAp7InBpcGVyIjogdHJ1ZSwgImVyciI6IG51bGwsICJzcGVlZCI6IDAuODUsICJnYWluIjogMS41LCAidGhyZWFkcyI6IDQsICJsZXgiOiAibWl4ZWQiLCAibGV4X2ZpbGUiOiAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvYXNyL3R0c19waXBlci9sZXhfcGhyYXNlX21peGVkLnR4dCIsICJsZXhfY291bnQiOiA0MDgwNiwgInNyIjogMTYwMApZQl9QNjhHX0VORApZQl9QNjhHX1NFTkRfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-28T04:14:42Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
