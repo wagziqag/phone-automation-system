@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:24:28Z",
+  "schema_version": "2",
+  "cmd_id": "2cc190611684",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2cc190611684",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P115\nZ_18901\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_erroZ_18901V1\n{\"error\":{\"message\":\"no route\"}}Z_9527\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798453462, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\": \"支付宝进程未运行，Java 侧握手通道不可达\"}}Z_8080\nCODE=404Z_PROCS\nTOTAL 1242\nP 2620 bash /data/data/com.termux/files/home/Sesame-AG/serve-debug/gate_tick.sh\nP 13174 python3 -u explore_server.py\nP 13391 python 4.py\nP 16971 sh /data/data/com.termux/files/home/Sesame-AG/backup/dual_root_watch.sh\nP 27143 /data/data/com.termux/files/usr/bin/sh -c echo SES_P115; echo Z_18901; timeout 8 curl -s --max-time 5 http://1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:24:22Z",
+    "elapsed_ms": 310,
+    "cmd_sha256": "57b1b599779ab0fa",
+    "cmd_len": 853,
+    "cmd_head": "echo SES_P115; echo Z_18901; timeout 8 curl -s --max-time 5 "
+  }
+}
