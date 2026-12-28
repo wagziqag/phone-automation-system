@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P97; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_DEX; timeout 45 python3 -c 'import zipfile; p=\"'$H'/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; z=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; t=b\"\".join(z.read(n) for n in dx); print(\"DEX_N\",len(dx),\"SIZE\",len(t)); print(\"DUALUID\",t.count(b\"DUALUID\"),\"FLATTEN\",t.count(b\"flattenMapping\"),\"WRITERUID\",t.count(b\"writer_uid\"),\"GETCL\",t.count(b\"getClassLoader\"))' 2>&1 | head -c 300; echo Z_ROOT; timeout 16 su -c 'id -u; echo ROOT_OK' </dev/null 2>&1 | head -c 120; echo Z_PM; timeout 16 su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>&1 | head -c 160; echo END",
+  "cmd": "echo SES_P97; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_DEX; timeout 45 python3 -c 'import zipfile; p=\"'$H'/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\"; z=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]; t=b\"\".join(z.read(n) for n in dx); print(\"DEX_N\",len(dx),\"SIZE\",len(t)); print(\"DUALUID\",t.count(b\"DUALUID\"),\"FLATTEN\",t.count(b\"flattenMapping\"),\"WRITERUID\",t.count(b\"writer_uid\"),\"GETCL\",t.count(b\"getClassLoader\"))' 2>&1 | head -c 300; echo Z_ROOT; timeout 16 su -c 'id -u; echo ROOT_OK' </dev/null 2>&1 | head -c 120; echo Z_PM; timeout 16 su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>&1 | head -c 160; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:45:13Z",
+  "request_id": "2dcf336e-1518-4ef3-8e86-66b96d567bcb"
+}
