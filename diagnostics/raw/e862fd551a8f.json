@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:59:09Z",
+  "schema_version": "2",
+  "cmd_id": "e862fd551a8f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e862fd551a8f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P67G_BEGIN\n2:# 词组级 lexicon 生成器：单字音素来自 lex_toned2.txt，词组声调来自 pypinyin（词典级消歧）\n5:SRC=HOME+'/asr/tts_piper/lex_toned2.txt'\n7:OUT=HOME+'/asr/tts_piper/lex_phrase.txt'\n8:from pypinyin import pinyin, Style\n13:for line in open(SRC,encoding='utf-8'):\n33:        return tone_of(pinyin(ch, style=Style.TONE3, heteronym=False)[0][0])\n40:for line in open(JDICT,encoding='utf-8',errors='ignore'):\n56:        py=pinyin(w, style=Style.TONE3, heteronym=False)\n68:print('phrase entries=%d (scan=%d) %.1fs'%(len(entries), count, time.time()-t0))\n77:    try: py=pinyin(w, style=Style.TONE3, heteronym=False)\n86:with open(OUT,'w',encoding='utf-8') as fo:\n87:    for e in entries: fo.write(e+'\\n')\n88:    for ch,ln in char_line.items(): fo.write(ln+'\\n')\n89:print('WROTE %s lines=%d size=%dB'%(OUT, len(entries)+len(char_line), os.path.getsize(OUT)))\nGEN\n5:LEX2=H+'/asr/tts_piper/lex_toned2.txt'\n7:OUT=sys.argv[1] if len(sys.argv)>1 else H+'/asr/tts_piper/lex_phrase_full.txt'\n11:for ln in open(LEX2,encoding='utf-8'):\n31:with open(DICT,encoding='utf-8') as f:\n65:with open(OUT,'w',encoding='utf-8') as f:\n66:    f.write('\\n'.join(lines)+'\\n')\n67:print('wrote',OUT,os.path.getsize(OUT),'B',flush=True)\nLOG\n/k2-fsa/sherpa-onnx/sherpa-onnx/csrc/lexicon.cc:ConvertTextToTokenIdsChinese:242 OOV 台. Ignore it!\n/k2-fsa/sherpa-onnx/sherpa-onnx/csrc/lexicon.cc:ConvertTextToTokenIdsChinese:242 OOV 灯. Ignore it!\n/k2-fsa/sherpa-onnx/sherpa-onnx/csrc/lexicon.cc:ConvertTextToTokenIdsChinese:242 OOV 吧. Ignore it!\n/k2-fsa/sherpa-onnx/sherpa-onnx/csrc/offline-tts-vits-impl.h:Generate:114 Failed to convert '我们一起去看看那个台灯吧。' to token IDs\nYB_P67G_END\nYB_P67G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:59:03Z",
+    "elapsed_ms": 49,
+    "cmd_sha256": "a09e878868c37b6f",
+    "cmd_len": 310,
+    "cmd_head": "echo YB_P67G_BEGIN; H=/data/data/com.termux/files/home; grep"
+  }
+}
