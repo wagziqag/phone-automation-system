@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74E_BEGIN; L=http://192.168.43.103:18917; echo DESKGREP; curl -s --max-time 5 $L/desk|grep -oE \"android_asset|file:///|src=\\\"[^\\\"]{0,50}|href=\\\"[^\\\"]{0,50}|getj\\([^)]{0,36}|poll\\([^)]{0,36}\"|head -20; echo SVC; timeout 10 adb shell \"dumpsys activity services com.lx04.capsule 2>/dev/null|grep -i servicerecord|head -8\" 2>&1|head -8; echo VER; timeout 10 adb shell \"dumpsys package com.lx04.capsule 2>/dev/null|grep -E \\\"versionName|versionCode\\\"|head -4\" 2>&1|head -4; echo YB_P74E_END; echo YB_P74E_SEND_END",
+  "cmd": "echo YB_P74E_BEGIN; L=http://192.168.43.103:18917; echo DESKGREP; curl -s --max-time 5 $L/desk|grep -oE \"android_asset|file:///|src=\\\"[^\\\"]{0,50}|href=\\\"[^\\\"]{0,50}|getj\\([^)]{0,36}|poll\\([^)]{0,36}\"|head -20; echo SVC; timeout 10 adb shell \"dumpsys activity services com.lx04.capsule 2>/dev/null|grep -i servicerecord|head -8\" 2>&1|head -8; echo VER; timeout 10 adb shell \"dumpsys package com.lx04.capsule 2>/dev/null|grep -E \\\"versionName|versionCode\\\"|head -4\" 2>&1|head -4; echo YB_P74E_END; echo YB_P74E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:47:10Z",
+  "request_id": "d94ac962-9692-4d3c-8b6e-79e5cdcc215b"
+}
