@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P68D_BEGIN; H=/data/data/com.termux/files/home; python3 -c 'import json;d=json.load(open(\"/data/data/com.termux/files/home/asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json\"));print(\"OJ\",str({k:d.get(k) for k in (\"phoneme_type\",\"sample_rate\",\"num_speakers\",\"language\",\"model_type\")})[:170],\"KEYS\",str(list(d.keys())[:8]))'; curl -s --max-time 4 http://127.0.0.1:18919/health | head -c 220; echo; echo YB_P68D_END; echo YB_P68D_SEND_END",
+  "cmd": "echo YB_P68D_BEGIN; H=/data/data/com.termux/files/home; python3 -c 'import json;d=json.load(open(\"/data/data/com.termux/files/home/asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json\"));print(\"OJ\",str({k:d.get(k) for k in (\"phoneme_type\",\"sample_rate\",\"num_speakers\",\"language\",\"model_type\")})[:170],\"KEYS\",str(list(d.keys())[:8]))'; curl -s --max-time 4 http://127.0.0.1:18919/health | head -c 220; echo; echo YB_P68D_END; echo YB_P68D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:06:35Z",
+  "request_id": "4f253cc6-8c3f-4890-824a-e7ba70c234bd"
+}
