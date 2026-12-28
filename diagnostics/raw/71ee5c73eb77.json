@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:18:15Z",
+  "schema_version": "2",
+  "cmd_id": "71ee5c73eb77",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "71ee5c73eb77",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P112\n#!/bin/sh\n# 999 dual-open live probe: READ ONLY; prints real-device data, never writes runtime state\necho DUAL999_BEGIN\ntimeout 35 python3 -c '\nimport json,os,time,glob\nR=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone\"\nfs=[f for f in glob.glob(R+\"/**/*\",recursive=True) if os.path.isfile(f)]\nprint(\"FILES\",len(fs),\"NEWEST_AGE\",int(time.time()-max(os.path.getmtime(f) for f in fs)) if fs else -1)\nps=glob.glob(R+\"/sesame-TK/config/*/config_v2.json\")\nif ps:\n p=max(ps,key=os.path.getmtime); d=json.load(open(p)); m=d.get(\"modelFieldsMap\",{}); n=t=0\n for g in m.values():\n  for o in (g or {}).values():\n   if isinstance(o,dict) and isinstance(o.get(\"value\"),bool): n+=1; t+=int(o[\"value\"])\n sw={k:None for k in (\"AntMember.memberSign\",\"AntMember.rpcSignInClaim\",\"AntMember.beanSignIn\",\"BaseModel.newRpc\")}\n for mc,g in m.items():\n  for fn,o in (g or {}).items():\n   k=mc+\".\"+fn\n   if k in sw and isinstance(o,dict): sw[k]=o.get(\"value\")\n print(\"CFG\",os.path.relpath(p,R),\"BOOL\",n,\"TRUE\",t,\"AGE\",int(time.time()-os.path.getmtime(p)))\n print(\"SW\",sw)\ns=R+\"/sesame-TK/explore/state\"; print(\"STATE_FILES\",len([x for x in os.listdir(s) if os.path.isfile(os.path.join(s,x))]) if os.path.isdir(s) else \"NO_DIR\")\nprint(\"EXPLORE_CONFIG_DIR\",os.path.isdir(R+\"/sesame-TK/explore/config\"))\nL=R+\"/sZ_LOGPATH\nsesame/log/record_2026-07-31.log 108\nsesame/log/record_2026-08-02.log 62464\nsesame/log/record_2026-08-01.log 121708\nsesame-TK/log/record.log 24181\nsesame-TK/log/bak/record-2026-12-25.0.log 578793\nsesame-TK/log/bak/record-2026-12-26.0.log 153372\nsesame-TK/log/bak/record-2026-12-24.0.log 219777\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:18:06Z",
+    "elapsed_ms": 257,
+    "cmd_sha256": "7bdb06ce81f17869",
+    "cmd_len": 378,
+    "cmd_head": "echo SES_P112; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
