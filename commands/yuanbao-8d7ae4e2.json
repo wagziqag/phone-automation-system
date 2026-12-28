@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P73B_BEGIN; H=/data/data/com.termux/files/home; cp $H/worldd.py $H/worldd.py.bak_V72_20261228_1818; echo BAK $(wc -c < $H/worldd.py.bak_V72_20261228_1818); echo aW1wb3J0IG9zLHB5X2NvbXBpbGUKcD1vcy5wYXRoLmV4cGFuZHVzZXIoJ34vd29ybGRkLnB5JykKcz1vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmE9J0RFRkFVTFQ9eyJyZXYiOjAsInYiOjIsInNjZW5lIjoiaG9tZSIsJwpiPSdERUZBVUxUPXsicmV2IjowLCJ2IjoyLCJtb2RlIjoid29ybGQiLCJzY2VuZSI6ImhvbWUiLCcKYXNzZXJ0IHMuY291bnQoYSk9PTEsKCdBX2NvdW50JyxzLmNvdW50KGEpKQpzPXMucmVwbGFjZShhLGIpCmM9IiAgICBvWyd2J109MiIKZD0iICAgIG9bJ21vZGUnXT1kLmdldCgnbW9kZScpIG9yICd3b3JsZCdcbiAgICBvWyd2J109MiIKYXNzZXJ0IHMuY291bnQoYyk9PTEsKCdDX2NvdW50JyxzLmNvdW50KGMpKQpzPXMucmVwbGFjZShjLGQpCm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHlfY29tcGlsZS5jb21waWxlKHAsZG9yYWlzZT1UcnVlKQpwcmludCgnUEFUQ0hFRF9PSyBzaXplJyxvcy5wYXRoLmdldHNpemUocCkpCg== | base64 -d > $H/.yb73patch.py; python3 $H/.yb73patch.py; echo GREP; grep -n \"mode\\|def normalize\\|DEFAULT=\" $H/worldd.py|head -10; echo YB_P73B_END; echo YB_P73B_SEND_END",
+  "cmd": "echo YB_P73B_BEGIN; H=/data/data/com.termux/files/home; cp $H/worldd.py $H/worldd.py.bak_V72_20261228_1818; echo BAK $(wc -c < $H/worldd.py.bak_V72_20261228_1818); echo aW1wb3J0IG9zLHB5X2NvbXBpbGUKcD1vcy5wYXRoLmV4cGFuZHVzZXIoJ34vd29ybGRkLnB5JykKcz1vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmE9J0RFRkFVTFQ9eyJyZXYiOjAsInYiOjIsInNjZW5lIjoiaG9tZSIsJwpiPSdERUZBVUxUPXsicmV2IjowLCJ2IjoyLCJtb2RlIjoid29ybGQiLCJzY2VuZSI6ImhvbWUiLCcKYXNzZXJ0IHMuY291bnQoYSk9PTEsKCdBX2NvdW50JyxzLmNvdW50KGEpKQpzPXMucmVwbGFjZShhLGIpCmM9IiAgICBvWyd2J109MiIKZD0iICAgIG9bJ21vZGUnXT1kLmdldCgnbW9kZScpIG9yICd3b3JsZCdcbiAgICBvWyd2J109MiIKYXNzZXJ0IHMuY291bnQoYyk9PTEsKCdDX2NvdW50JyxzLmNvdW50KGMpKQpzPXMucmVwbGFjZShjLGQpCm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHlfY29tcGlsZS5jb21waWxlKHAsZG9yYWlzZT1UcnVlKQpwcmludCgnUEFUQ0hFRF9PSyBzaXplJyxvcy5wYXRoLmdldHNpemUocCkpCg== | base64 -d > $H/.yb73patch.py; python3 $H/.yb73patch.py; echo GREP; grep -n \"mode\\|def normalize\\|DEFAULT=\" $H/worldd.py|head -10; echo YB_P73B_END; echo YB_P73B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:17:51Z",
+  "request_id": "8d7ae4e2-0207-4502-a744-7b154a385c5d"
+}
