@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:46:06Z",
+  "schema_version": "2",
+  "cmd_id": "4c8f09626ead",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4c8f09626ead",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P74D_BEGIN\nLXCONF\ntotal 16\n-rw-------. 1 u0_a264 u0_a264 2093 Dec 26 12:36 CONFIG_MANIFEST.json\n-rw-------. 1 u0_a264 u0_a264 2399 Dec 26 13:26 SCENE_ROUTE.json\n-rw-------. 1 u0_a264 u0_a264   53 Dec 26 12:33 tts_cfg.json.bak_UNIFY_20261226_123635\n-rw-------. 1 u0_a264 u0_a264 3639 Dec 20 19:42 worldgen.py.bak_ROUTE_20261226_135529\nPATCHPOLL\nGW\n70:  \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\nPUSHMARK\n/data/data/com.termux/files/home/worldgen.py:0\n/data/data/com.termux/files/home/worldd.py:2\nYB_P74D_END\nYB_P74D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:46:02Z",
+    "elapsed_ms": 64,
+    "cmd_sha256": "634e92e280766ff6",
+    "cmd_len": 455,
+    "cmd_head": "echo YB_P74D_BEGIN; H=/data/data/com.termux/files/home; echo"
+  }
+}
