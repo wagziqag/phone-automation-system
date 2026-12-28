@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75F_BEGIN]; echo [V75F_BEGIN]; timeout 60 sh -c 'A=$(adb shell pm path com.lx04.capsule | tr -d \"\\r\"); P=${A#package:}; adb shell \"grep -a -o -E assets/(avatar|desktop|boot|index)[A-Za-z0-9_./-]* $P | sort -u\"'; echo [V75F_BOOTHTML]; timeout 60 sh -c 'A=$(adb shell pm path com.lx04.capsule | tr -d \"\\r\"); P=${A#package:}; adb shell \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import zipfile;z=zipfile.ZipFile(\\\\\\\"$P\\\\\\\");print(z.read(\\\\\\\"assets/boot.html\\\\\\\").decode(\\\\\\\"utf-8\\\\\\\",\\\\\\\"ignore\\\\\\\")[:1800])\\\"\"'; echo [V75F_END]; echo END; echo [V75F_END]; echo END"
+}
