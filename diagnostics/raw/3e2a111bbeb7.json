@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:22:10Z",
+  "schema_version": "2",
+  "cmd_id": "3e2a111bbeb7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3e2a111bbeb7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P73D_BEGIN\nSYNC1\n{\"ok\": true, \"rev\": 1798453313, \"push\": \"{\\\"ok\\\":true,\\\"len\\\":1387}\"}\nEP1\n\"mode\": \"world\"\nPATCH_DESK\n{\"ok\": true, \"rev\": 1798453314, \"push\": \"{\\\"ok\\\":true,\\\"len\\\":1386}\"}\nEP2\n\"mode\": \"desk\"\nSYNC2\n{\"ok\": true, \"rev\": 1798453314, \"push\": \"{\\\"ok\\\":true,\\\"len\\\":1386}\"}\nEP3\n\"mode\": \"desk\"\nPATCH_WORLD\n{\"ok\": true, \"rev\": 1798453314, \"push\": \"{\\\"ok\\\":true,\\\"len\\\":1387}\"}\nEP4\n\"mode\": \"world\"\nYB_P73D_END\nYB_P73D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:21:54Z",
+    "elapsed_ms": 706,
+    "cmd_sha256": "31fdc6df7ce00f7f",
+    "cmd_len": 730,
+    "cmd_head": "echo YB_P73D_BEGIN; W=\"http://192.168.43.103:18917/world\"; P"
+  }
+}
