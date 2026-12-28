@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P59; timeout 45 python3 -c 'import glob,zipfile,os,time,subprocess\nr=subprocess.run([\"su\",\"-c\",\"pm path fansirsqi.xposed.sesame\"],capture_output=True,text=True,timeout=20)\np=(r.stdout or \"\").strip().split(\"package:\")[-1].strip()\nprint(\"APK\",os.path.basename(p),os.path.getsize(p),int(time.time()-os.path.getmtime(p)),\"ago_s\")\nz=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]\nt=b\"\".join(z.read(n) for n in dx); print(\"DEX_N\",len(dx),\"BYTES\",len(t))\nfor k in (b\"flattenMapping\",b\"isPrimaryWriter\",b\"flat mapping built\",b\"sensitiveFields\",b\"SOLOWRITER\"): print(k.decode(),t.count(k))' 2>&1 | head -c 500; echo Z_PKG; timeout 20 su -c 'dumpsys package fansirsqi.xposed.sesame </dev/null | grep -E \"lastUpdateTime|versionCode\" | head -3' 2>&1 | head -c 200; echo END",
+  "cmd": "echo SES_P59; timeout 45 python3 -c 'import glob,zipfile,os,time,subprocess\nr=subprocess.run([\"su\",\"-c\",\"pm path fansirsqi.xposed.sesame\"],capture_output=True,text=True,timeout=20)\np=(r.stdout or \"\").strip().split(\"package:\")[-1].strip()\nprint(\"APK\",os.path.basename(p),os.path.getsize(p),int(time.time()-os.path.getmtime(p)),\"ago_s\")\nz=zipfile.ZipFile(p); dx=[n for n in z.namelist() if n.endswith(\".dex\")]\nt=b\"\".join(z.read(n) for n in dx); print(\"DEX_N\",len(dx),\"BYTES\",len(t))\nfor k in (b\"flattenMapping\",b\"isPrimaryWriter\",b\"flat mapping built\",b\"sensitiveFields\",b\"SOLOWRITER\"): print(k.decode(),t.count(k))' 2>&1 | head -c 500; echo Z_PKG; timeout 20 su -c 'dumpsys package fansirsqi.xposed.sesame </dev/null | grep -E \"lastUpdateTime|versionCode\" | head -3' 2>&1 | head -c 200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T02:45:57Z",
+  "request_id": "c848264b-b299-45a7-9d10-a64f5c994230"
+}
