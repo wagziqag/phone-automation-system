@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P105; echo Z_RISH; timeout 16 python3 -c 'import os,glob; p=[\"/storage/emulated/0/Android/data/moe.shizuku.privileged.api/files/rish\",\"/data/data/com.termux/files/home/rish\",\"/data/data/com.termux/files/home/Sesame-AG/backup/rish\"]+glob.glob(\"/storage/emulated/0/**/rish*\",recursive=True)[:4]; [print(\"F\",x,os.path.getsize(x)) for x in p if os.path.isfile(x)]; print(\"N\",len([x for x in p if os.path.isfile(x)]))' 2>&1 | head -c 300; echo Z_SHIZUKU_DIR; timeout 12 ls -1 /storage/emulated/0/Android/data/moe.shizuku.privileged.api/files/ 2>&1 | head -8 | head -c 220; echo Z_SU2; timeout 10 su 0 sh -c 'echo SU2_OK' </dev/null 2>&1 | head -c 80; echo END",
+  "cmd": "echo SES_P105; echo Z_RISH; timeout 16 python3 -c 'import os,glob; p=[\"/storage/emulated/0/Android/data/moe.shizuku.privileged.api/files/rish\",\"/data/data/com.termux/files/home/rish\",\"/data/data/com.termux/files/home/Sesame-AG/backup/rish\"]+glob.glob(\"/storage/emulated/0/**/rish*\",recursive=True)[:4]; [print(\"F\",x,os.path.getsize(x)) for x in p if os.path.isfile(x)]; print(\"N\",len([x for x in p if os.path.isfile(x)]))' 2>&1 | head -c 300; echo Z_SHIZUKU_DIR; timeout 12 ls -1 /storage/emulated/0/Android/data/moe.shizuku.privileged.api/files/ 2>&1 | head -8 | head -c 220; echo Z_SU2; timeout 10 su 0 sh -c 'echo SU2_OK' </dev/null 2>&1 | head -c 80; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:21:43Z",
+  "request_id": "f5baf2a0-6b6c-4e16-b8d1-f8ac6f8c5a89"
+}
