@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_122x_v68",
-  "updated_at": "2026-12-28 12:2x CST (v68 full lexmap/defix/onxxjson fold)",
+  "checkpoint_id": "ckpt_20261228_124x_v69",
+  "updated_at": "2026-12-28 12:4x CST (v69 default dual-voice landed fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "STILL EVIDENCE-FIRST-NOD-LATER, and probes must be ULTRA-SHORT + SERIAL (parallel burst = 0 receipts). S1 fetch P68A-F outputs serially (5 script internals / lex_phrase_full head / table line counts) + probe sy2char2.json existence and jieba/pypinyin import to judge defix silent-degrade. S2 AWAIT NOD on v65 P1: worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" (.bak_YB65P1_*+compile+rollback) to close X21 (04:15:53Z rev=1798431347 still no mode/_wg_ver); after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline (.bak+lx_recover, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912+18999+real-person P0 acceptance. S3 IF lex governance: cmp_phrase.py coverage + explicit target tier + startup-ENV change + RESTART (LEX_MODE is COLD), PRODUCT change => separate human review + size_gate/sha; FORBID adding 台/灯/吧 from 11:25 experiment log; switching tier / editing ttsd_piper.py / editing lex table CANNOT same batch (OOV attribution). Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-22 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "DEFAULT DUAL-VOICE LANDED (18915 mode=edge, A/B verified). NEXT: S0 coordinate concurrent writers so cfg.mode=edge stays (else /cfg?mode=piper rollback or re-apply after coordination); then OPTIONAL contract wiring: char A/B voice params in dialog layer (per v59 DIALOG_TURN + dialog_mute bubble_only) via existing 18915/tts, NO new port. STILL AWAIT NOD on v65 P1: worldgen.py push() self-report world[\"_wg_ver\"]=\"YB64F\" (.bak_YB65P1_*+compile+rollback) to close X21 (04:41:18Z rev=1798432877 still no mode/_wg_ver); after P1 -> P2 restart-or-whitelist -> P3 /world GET source + ?set= landing -> then world_content.json 2nd face + desktop_v3.html inline (.bak+lx_recover, MUTEX A6/v61/inject/install grayscale) -> P4 sayd/18912+18999+real-person P0 acceptance. Kokoro sid is a SEPARATE offline dual-voice path (/cfg?sid=), do not mix with this edge landing in one batch. Probes stay ULTRA-SHORT + SERIAL (parallel burst = 0 receipts). Read state/CONFIG_INDEX.json sections 8-23 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied. Rollback: /cfg?mode=piper or cp ~/tts_cfg.json.bak_YB70_20261228 && /restart.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -205,7 +205,9 @@
     "v67_stamped": "ttsd_piper.py 6726B Dec28 11:26 (LEX_MODE=env PIPER_LEX mixed / cfg piper_lex / LEX_MAP / lexicon=LEX / md5 PY5|text|sp|GAIN|LEX_MODE / health lex+lex_file+lex_count); 12 lex_* tables; mk_phrase_lex.py + gen_lex_phrase_full.py format; piper_phrase.log OOV 台/灯/吧; catcher target cd1546aed436",
     "v67_pending": "P67F outputs (lex_phrase_full head / onnx.json fields / world mode+_wg_ver); 5 script internals; LEX_MAP full + LEX_COUNT; 12 table sizes; piper_lex cfg value; v65 P1 awaiting nod; X21 300s mode=None; /world face; sayd/18912+18999; S5 wiring eye-green",
     "v68_stamped": "04:14-04:19Z: health lex=mixed lex_file lex_phrase_mixed.txt lex_count=40806 sr=16000 err=null; cfg mode=edge max=6 sid=10 threads=4; 13 lex tables bytes (mixed 1137328 largest); sy2char2.json path; onnx.json 22050/espeak/1; /world rev=1798431347 no mode/_wg_ver",
-    "v68_pending": "P68A-F outputs (5 script internals, lex_phrase_full head, table line counts); sy2char2.json existence + jieba/pypinyin import (silent-degrade judge); v65 P1 awaiting nod; X21 300s mode absent; sayd/18912+18999; S5 wiring eye-green"
+    "v68_pending": "P68A-F outputs (5 script internals, lex_phrase_full head, table line counts); sy2char2.json existence + jieba/pypinyin import (silent-degrade judge); v65 P1 awaiting nod; X21 300s mode absent; sayd/18912+18999; S5 wiring eye-green",
+    "v69_stamped": "04:41:18Z /health cfg {mode:edge,max:6,sid:10,threads:4} err=null; tts_cfg.json same; 18919 health piper:true lex=mixed lex_count=40806; A/B two distinct wavs; ko15.out cache 4ms edge 1329/1597ms; /world rev=1798432877 no mode/_wg_ver",
+    "v69_pending": "cfg long-term stability (concurrent writers); offline fallback drill; X21 closure via v65 P1 (awaiting nod); sayd/18912+18999; S5 wiring eye-green; real-person P0 acceptance"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -618,10 +620,20 @@
     "design_index_v68_files": [
       "v68_词表全量_defix全文与OOV日志定性修正.md",
       "state/CONFIG_INDEX.json section_22"
+    ],
+    "dual_voice_v69": "18915 ttsd_kokoro.py is ONLY dual-voice service (edge VOICE XiaoxiaoNeural / ALT XiaoyiNeural + Kokoro sid multi-speaker); 18919 Piper num_speakers=1 single, 18918 VITS last-resort",
+    "landing_v69": "backed up tts_cfg.json.bak_YB70_20261228; GET 18915/cfg?mode=edge hot-write persisted; /health 04:41:18Z cfg.mode=edge err=null; tts_cfg.json same; guard 40s restart reads same cfg => survives reboot; service already default via start-gateways.sh:76 tts-guard",
+    "ab_v69": "Xiaoxiao 38478B md5 9c05180b6bf078b3 vs Xiaoyi 44622B md5 da17a7e5a552e0e7; 1ch/16000/16bit/1.2s; cache 4ms, edge 1329-1597ms; NO /play; proves mode=edge (piper branch would ignore voice)",
+    "rollback_v69": "/cfg?mode=piper OR cp bak && /restart (existing route, guard revives 40s)",
+    "risk_v69": "tts_cfg.json concurrent-writer LIVE value => observation-instant truth, coordinate writers for stability; kokoro:true stale field; 18919/18918 untouched; edge networked no offline drill; X21 open / v65 P1 awaiting nod",
+    "guard_v69": "NO compile/install/model, NO source/APK/process/route/port change, NO /world?set=, NO /play voice, NO restart; ONLY one /cfg hot-write + 2 temp wavs + 1 backup; serial ultra-short probes; no replay",
+    "design_index_v69_files": [
+      "v69_默认双音色模式落地与验证.md",
+      "state/CONFIG_INDEX.json section_23"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 70,
+  "ledger_offset": 71,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -691,6 +703,7 @@
     "v65": "receipts e078d866ea39 + 21225cf63f96 + 2aa545a18cc6 all ok exit=0; B-probe/P65A/P65D NO marked receipt (NOT replay); READ-ONLY evidence only, NO device patch per user boundary",
     "v66": "B-probe receipts/06ee7d3f158f ok exit=0 only; P66A/P66B/P66C NO marked receipt (NOT replay); user finding adopted on trust NOT independently verified; READ-ONLY reconcile + repo sync only",
     "v67": "B-probe 11668d8f71e1 + P67C 98f0ec6bae70 + P67D 7714c21512b4 + P67G e862fd551a8f all ok exit=0; P67A/B/E/F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
-    "v68": "P68G 099940bbd335 + P68H 89f722792e36 + P68I 0c8b4734b057 + P68J 4a4e36eb109b all ok exit=0 (SERIAL); P68A-F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart"
+    "v68": "P68G 099940bbd335 + P68H 89f722792e36 + P68I 0c8b4734b057 + P68J 4a4e36eb109b all ok exit=0 (SERIAL); P68A-F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
+    "v69": "receipts/d19a306353f1 (re-read) + 6602afe48369 (A/B) ok exit=0; P70W write NO marked receipt but state directly stamped by independent read, NOT replayed; /cfg hot-write + AB read-only + repo sync only"
   }
 }
