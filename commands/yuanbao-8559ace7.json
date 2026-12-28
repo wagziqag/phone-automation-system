@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P116; B=/data/data/com.termux/files/home/Sesame-AG/backup; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_P68FILES; timeout 12 ls -1 $B/p68_keep.sh $H/serve-debug/p68_alipay_probe.py $H/state/alipay_probe.json 2>&1 | head -c 260; echo Z_PROBE_AGE; timeout 14 python3 -c 'import json,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/state/alipay_probe.json\"; print(\"EXISTS\",os.path.exists(p), \"AGE\",int(time.time()-os.path.getmtime(p)) if os.path.exists(p) else -1); print(\"DATA\",(open(p).read()[:220] if os.path.exists(p) else \"\"))' 2>&1 | head -c 340; echo Z_DEBUG; timeout 16 curl -s --max-time 12 -X POST http://127.0.0.1:8080/debugHandler -H 'Content-Type: application/json' -H 'authorization: Bearer ET3vB^#td87sQqKaY*eMUJXP' -d '{\"methodName\":\"alipay.antmember.point.queryPointCert\",\"requestData\":[]}' </dev/null 2>&1 | head -c 280; echo Z_PS; timeout 10 ps -A -o pid,args 2>/dev/null | grep -E 'p68|AlipayGphone' | grep -v grep | head -5 | head -c 300; echo END",
+  "cmd": "echo SES_P116; B=/data/data/com.termux/files/home/Sesame-AG/backup; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_P68FILES; timeout 12 ls -1 $B/p68_keep.sh $H/serve-debug/p68_alipay_probe.py $H/state/alipay_probe.json 2>&1 | head -c 260; echo Z_PROBE_AGE; timeout 14 python3 -c 'import json,os,time; p=\"/data/data/com.termux/files/home/Sesame-AG/state/alipay_probe.json\"; print(\"EXISTS\",os.path.exists(p), \"AGE\",int(time.time()-os.path.getmtime(p)) if os.path.exists(p) else -1); print(\"DATA\",(open(p).read()[:220] if os.path.exists(p) else \"\"))' 2>&1 | head -c 340; echo Z_DEBUG; timeout 16 curl -s --max-time 12 -X POST http://127.0.0.1:8080/debugHandler -H 'Content-Type: application/json' -H 'authorization: Bearer ET3vB^#td87sQqKaY*eMUJXP' -d '{\"methodName\":\"alipay.antmember.point.queryPointCert\",\"requestData\":[]}' </dev/null 2>&1 | head -c 280; echo Z_PS; timeout 10 ps -A -o pid,args 2>/dev/null | grep -E 'p68|AlipayGphone' | grep -v grep | head -5 | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:24:48Z",
+  "request_id": "8559ace7-c19d-41c5-8c6a-9de3f8451b8f"
+}
