@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:16:35Z",
+  "schema_version": "2",
+  "cmd_id": "1d60c0d0ac06",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d60c0d0ac06",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V71B_BEGIN]\n[V71B_BEGIN]\n[V71B_JSON] {\"applied\": false, \"authority\": \"18917/world\", \"bytes\": 513, \"desk_HG\": 0, \"desk_bytes\": 8739, \"desk_status\": 200, \"dry_run\": true, \"readback_ok\": true, \"schema\": \"v2_game\", \"sha12\": \"61650f38076a\", \"stage\": \"es/home/v71_inject_stage\", \"stage_files\": [\"inject_plan_v71.json\"], \"steps\": 7, \"world_bytes\": 1113, \"world_status\": 200}\n[V71B_END]\nEND\n[V71B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:16:27Z",
+    "elapsed_ms": 257,
+    "cmd_sha256": "c2124e595ca07c28",
+    "cmd_len": 1706,
+    "cmd_head": "echo [V71B_BEGIN]; echo [V71B_BEGIN]; timeout 70 python3 -c "
+  }
+}
