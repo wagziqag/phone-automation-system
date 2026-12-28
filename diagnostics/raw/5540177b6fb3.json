@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:38:10Z",
+  "schema_version": "2",
+  "cmd_id": "5540177b6fb3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5540177b6fb3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P55\nZ_AUD\n\nZ_EXP\n\nZ_APPROVE\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/jshook/JshookProbes.java:90:    /** 提案审计探针：approve / reject 都记。 */\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java:18: * Termux 写 requests.json（{\"action\":\"tree\"|\"approve\",\"featureId\":...}），\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java:86:                case \"approve\": {\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/TermuxExporter.java:275:     *  This only makes the channel reachable; no approve() is invoked here. */\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/FeatureAdapter.java:32:        String[] approval = ProposalAuditor.approve(featureId, mapping);\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreStateService.java:18: *  2. 提供 approve / resetCooldown / toggle 等操作 API\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreStateService.java:44:        void onApproval(String featureId, boolean approved);\n/dat\nZ_FA\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:38:06Z",
+    "elapsed_ms": 200,
+    "cmd_sha256": "96e32c55f1401d2e",
+    "cmd_len": 801,
+    "cmd_head": "echo SES_P55; D=/data/data/com.termux/files/home/Sesame-AG/a"
+  }
+}
