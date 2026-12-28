@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74C_BEGIN; echo DESKLEN=$(curl -s --max-time 4 http://127.0.0.1:18917/desk|wc -c); echo DUMP; curl -s --max-time 4 http://127.0.0.1:18917/dump|head -c 180; echo; echo SP; ls -l /data/data/com.lx04.capsule/shared_prefs/ 2>/dev/null|head -8; echo LOG; logcat -d -t 200 2>/dev/null|grep -iE \"loadUrl|android_asset|WebView|file://\"|tail -8; echo YB_P74C_END; echo YB_P74C_SEND_END",
+  "cmd": "echo YB_P74C_BEGIN; echo DESKLEN=$(curl -s --max-time 4 http://127.0.0.1:18917/desk|wc -c); echo DUMP; curl -s --max-time 4 http://127.0.0.1:18917/dump|head -c 180; echo; echo SP; ls -l /data/data/com.lx04.capsule/shared_prefs/ 2>/dev/null|head -8; echo LOG; logcat -d -t 200 2>/dev/null|grep -iE \"loadUrl|android_asset|WebView|file://\"|tail -8; echo YB_P74C_END; echo YB_P74C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:35:13Z",
+  "request_id": "1a5d9413-276f-49d1-8fab-d6b465b53024"
+}
