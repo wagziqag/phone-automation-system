@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P79; timeout 30 python3 -c 'import json,os,time\nA=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/2088312434666766/config_v2.json\"\nB=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/2088802955539259/config_v2.json\"\ndef flat(p):\n d=json.load(open(p)); m=d.get(\"modelFieldsMap\") or {}; o={}\n for mc,fs in m.items():\n  for fn,v in (fs or {}).items():\n   if isinstance(v,dict) and isinstance(v.get(\"value\"),bool): o[mc+\".\"+fn]=v[\"value\"]\n return o\na,b=flat(A),flat(B); ks=set(a)|set(b)\nd0=[k for k in sorted(ks) if a.get(k) and not b.get(k)]\nd9=[k for k in sorted(ks) if b.get(k) and not a.get(k)]\nonly0=sorted(set(a)-set(b)); only9=sorted(set(b)-set(a))\nprint(\"KEYS\",len(ks),\"A_TRUE\",sum(a.values()),\"B_TRUE\",sum(b.values()))\nprint(\"ONLY_A_TRUE_N\",len(d0)); [print(\"  A>\",x) for x in d0[:30]]\nprint(\"ONLY_B_TRUE_N\",len(d9)); [print(\"  B>\",x) for x in d9[:30]]\nprint(\"ONLY_A_KEYS\",len(only0),only0[:10]); print(\"ONLY_B_KEYS\",len(only9),only9[:10])' 2>&1 | head -c 1400; echo END",
+  "cmd": "echo SES_P79; timeout 30 python3 -c 'import json,os,time\nA=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/2088312434666766/config_v2.json\"\nB=\"/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/config/2088802955539259/config_v2.json\"\ndef flat(p):\n d=json.load(open(p)); m=d.get(\"modelFieldsMap\") or {}; o={}\n for mc,fs in m.items():\n  for fn,v in (fs or {}).items():\n   if isinstance(v,dict) and isinstance(v.get(\"value\"),bool): o[mc+\".\"+fn]=v[\"value\"]\n return o\na,b=flat(A),flat(B); ks=set(a)|set(b)\nd0=[k for k in sorted(ks) if a.get(k) and not b.get(k)]\nd9=[k for k in sorted(ks) if b.get(k) and not a.get(k)]\nonly0=sorted(set(a)-set(b)); only9=sorted(set(b)-set(a))\nprint(\"KEYS\",len(ks),\"A_TRUE\",sum(a.values()),\"B_TRUE\",sum(b.values()))\nprint(\"ONLY_A_TRUE_N\",len(d0)); [print(\"  A>\",x) for x in d0[:30]]\nprint(\"ONLY_B_TRUE_N\",len(d9)); [print(\"  B>\",x) for x in d9[:30]]\nprint(\"ONLY_A_KEYS\",len(only0),only0[:10]); print(\"ONLY_B_KEYS\",len(only9),only9[:10])' 2>&1 | head -c 1400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T03:54:23Z",
+  "request_id": "7fa4fb83-271c-48f8-a79c-1d3fb21e810e"
+}
