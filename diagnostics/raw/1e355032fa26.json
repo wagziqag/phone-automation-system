@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:20:52Z",
+  "schema_version": "2",
+  "cmd_id": "1e355032fa26",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1e355032fa26",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P91\nprint(\"TOP_ERR\",json.dumps(dict(errs.most_common(3)),ensure_ascii=True)[:200],\"C3_HIT\",len(hit),\"SHADOW_N\",shn)\nnorm=sum(1 for x in W if not x.get(\"ok\") and (\"whitelist\" in str(x.get(\"error\") or x.get(\"err\") or \"\") or \"ambiguous\" in str(x.get(\"error\") or x.get(\"err\") or \"\")))\nenv=sum(1 for x in W if not x.get(\"ok\") and any(q in str(x.get(\"error\") or x.get(\"err\") or \"\") for q in (\"offline\",\"Connection refused\",\"timed out\",\"risk_policy\",\"empty_result\")))\nprint(\"NORMALIZATION_ERR\",norm,\"RISK_ERR\",sum(1 for x in W if not x.get(\"ok\"))-norm-env,\"ENV_DEGRADED\",env,\"RATE_POLLUTED\",env>0)\ngblock=sum(1 for k,v in (C.get(\"entries\") or C).items() if isinstance(v,dict) and (v.get(\"scope\")==\"global\" or \"global\" in str(k))) if isinstance(C,dict) else 0\nprint(\"ENV_OR_POLICY_ERR\",env,\"GLOBAL_COOLDOWN\",gblock,\"METHOD_COOLDOWN\",max(0,cd-gblock))\nverdict=\"FREEZE\" if gblock>0 else (\"SLOW_DOWN\" if rate<band[0END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:20:41Z",
+    "elapsed_ms": 30,
+    "cmd_sha256": "68661e84fcc87f05",
+    "cmd_len": 138,
+    "cmd_head": "echo SES_P91; F=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
