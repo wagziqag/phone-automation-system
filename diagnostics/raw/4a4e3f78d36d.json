@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:15:20Z",
+  "schema_version": "2",
+  "cmd_id": "4a4e3f78d36d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4a4e3f78d36d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P87\nZ_CHAIN\nREG 63 K_REG 5\nEXTRA 163 K_EXTRA 4\nFQNMAP 464 K_FQN ['querycallappschema']\nENTRIES 5\nTREE 410 RO_SEEN 3770 TREE_AGE 72\nCS 501 67 RS 2326 0 10246\nZ_RISK\nPOLICY rpc-native FAIL_CLOSED True\nBASELINE 25 VERIFY / 0 BAN HOT {\"useFarmFood\": 14, \"cook\": 3, \"familyEatTogether\": 3, \"completeTask\": 2, \"v1\": 1, \"receive\": 1}\nACTIVE_RATE [0.83] BAND [0.7, 0.92] NOW_RATE 0.0\nCOOLDOWN_ENTRIES 0 HEALTH_OK True WIN 15 OTHER_ERR 9 FEED_AGE 276\nTOP_ERR {\"timeout\": 18, \"<urlopen error [Errno 111] Con\": 16, \"risk_policy_c3_deny\": 12} C3_HIT 0 SHADOW_N 584\nNORMALIZATION_ERR 0 RISK_ERR 18 ENV_DEGRADED 42 RATE_POLLUTED True\nENV_OR_POLICY_ERR 42 GLOBAL_COOLDOWN 0 METHOD_COOLDOWN 0\nSHADOW_COUNTS {\"C2_OTHER\": 434, \"C1_READ\": 137, \"C3_DENY\": 8, \"C2_HOT\": 5}\nPOST_FIX_N 200 OK 21 RATE 0.105 NORM_ERR 0 ERRS {\"risk_policy_c3_deny\": 56, \"offline\": 34, \"?\": 33, \"empty_resulZ_HEALTH\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,collections,os,time; S=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"; p=S+\"/rpc_health.json\"; d=json.load(open(p)); w=d.get(\"window\") or d.get(\"recent\") or []; c=collections.Counter(str(x.get(\"result\") or x.get(\"status\") or x.get(\"error\") or \"?\") for x in w) if isinstance(w,list) else {}END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:15:16Z",
+    "elapsed_ms": 437,
+    "cmd_sha256": "411cf3efd43d7bdf",
+    "cmd_len": 822,
+    "cmd_head": "echo SES_P87; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
