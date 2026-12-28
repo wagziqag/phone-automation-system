@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261228_153x_v70",
-  "updated_at": "2026-12-28 15:2x CST (v70 X21 arch migration fold)",
+  "checkpoint_id": "ckpt_20261228_180x_v71",
+  "updated_at": "2026-12-28 18:0x CST (v71 N1 worldd normalize fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "X21 ROOT CAUSE RE-ADDRESSED: v65 P1 (_wg_ver self-report in worldgen.push) is VOID — worldgen.py is now v2 patch-only, worldd(18931) is SOLE world writer. N1 READ-ONLY probe worldd(18931): /health + field merge/whitelist impl + whether mode is preserved (new X21 root-cause face; 18931 is other-source port, do not open/probe-write). N2 from N1 results re-define X21 fix (likely worldd merge with .bak+compile+rollback, NEEDS NOD). N3 dual-char: identify who writes endpoint 2nd char (worldd/pairstep) before MV12 AVATAR_REGISTRY / dual-voice dialog wiring (endpoint currently ONLY haru; MI9 ~/world.json PAIR_WORLD:1 is old file face). N4 P0 input face re-verify (v64 fix long-run closed, real-wake/reply NOT accepted). DEFAULT DUAL-VOICE (18915 mode=edge) landed v69 and stable ~2.5h; rollback stays /cfg?mode=piper or cp ~/tts_cfg.json.bak_YB70_20261228 && /restart. defix chain ACTIVE (syl2char2.json matches, no silent-degrade); cmp_phrase.py is waveform A/B diff NOT coverage tool. Probes stay ULTRA-SHORT + SERIAL (catcher one-target-at-a-time; parallel burst 0 receipts). Coordinate concurrent writers before ANY config/页面 work. Read state/CONFIG_INDEX.json sections 8-24 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "N1 DONE: X21 root cause FINAL = worldd(18931) normalize() whitelist (o={} only scene/chars/objects/game/note/greet/rev/v; DEFAULT no mode) while merge() keeps arbitrary keys and push(w) overwrites CtlServer /world?set= with whole GEN. v65 P1 VOID; v70 arch migration confirmed. N2 AWAIT NOD: B1 recommended (worldd.py normalize() add o[\"mode\"]=d.get(\"mode\") or \"world\" + DEFAULT \"mode\":\"world\"; .bak_V72_*+compile+precise restart [guard owner UNKNOWN]+300s/sync re-verify); B2 temp POST 127.0.0.1:18931/patch {\"mode\":\"world\"} zero-source A/B only (/sync washes it); B3 redirect GO_HOME/GO_WORK from direct CtlServer /world?set= to POST 18931/patch (changes fastpath._scene(), DIFFERENT batch from B1). ACCEPT: /health -> /world mode has value -> /sync -> still -> >=1 300s round. B1/B3 CANNOT same batch; MUTEX cfg change/A6 F3 C1/install grayscale. N3 locate endpoint 2nd-char writer (worldd/pairstep) before MV12 AVATAR_REGISTRY / dual-voice dialog (endpoint chars=1). N4 coordinate concurrent writers then re-apply /cfg?mode=edge (v69 default was OVERWRITTEN back to piper at 09:59:27Z, current 18915 NOT dual-voice; rollback still /cfg?mode=piper or cp bak && /restart). N5 P0 real-wake/reply acceptance (v64 audio long-run closed, real-person NEVER stamped). Probes ULTRA-SHORT + SERIAL (catcher one-target; parallel burst 0 receipts). Read state/CONFIG_INDEX.json sections 8-25 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -209,7 +209,9 @@
     "v69_stamped": "04:41:18Z /health cfg {mode:edge,max:6,sid:10,threads:4} err=null; tts_cfg.json same; 18919 health piper:true lex=mixed lex_count=40806; A/B two distinct wavs; ko15.out cache 4ms edge 1329/1597ms; /world rev=1798432877 no mode/_wg_ver",
     "v69_pending": "cfg long-term stability (concurrent writers); offline fallback drill; X21 closure via v65 P1 (awaiting nod); sayd/18912+18999; S5 wiring eye-green; real-person P0 acceptance",
     "v70_stamped": "07:14-07:24Z: worldgen.py 3458B 11:37 v2 docstring worldd 18931; backups 5827/5733/3882; ttsd_piper.py:40 syl2char2.json; syl2char(+2).json exist; IMPORTS_OK; /health cfg.mode=edge err=null; /world endpoint single haru rev=1798442216 no mode/_wg_ver; ~/world.json rev=1798358882 PAIR_WORLD:1; /dev seq=4 cam motion; catcher 0ba43a3de7f4",
-    "v70_pending": "N1 worldd(18931) /health + merge/whitelist + mode preservation (READ-ONLY); N2 X21 fix redefinition awaiting nod; N3 endpoint 2nd char writer; N4 P0 real-wake/reply acceptance; sayd/18912+18999; S5 wiring eye-green"
+    "v70_pending": "N1 worldd(18931) /health + merge/whitelist + mode preservation (READ-ONLY); N2 X21 fix redefinition awaiting nod; N3 endpoint 2nd char writer; N4 P0 real-wake/reply acceptance; sayd/18912+18999; S5 wiring eye-green",
+    "v71_stamped": "09:52-10:04Z: worldd 6426B 11:46 health rev=1798451574 chars=1 objs=11; /world endpoint scene=home rev=1798451665 NO mode; normalize whitelist 8 keys no mode; DEFAULT 10 keys no mode; merge else keeps; tts_cfg.json mode=piper (v69 edge reverted); / 18931 = nf; worldd.log init rev=1798429179",
+    "v71_pending": "N2 B1/B2/B3 awaiting nod; worldd guard owner unknown; endpoint 2nd-char writer; /cfg?mode=edge re-apply after coordination; P0 real-wake/reply; sayd/18912+18999; S5 eye-green"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -643,10 +645,19 @@
     "design_index_v70_files": [
       "v70_排查_X21架构迁移与defix疑似bug排除.md",
       "state/CONFIG_INDEX.json section_24"
+    ],
+    "x21_final_v71": "worldd(18931) normalize(d) starts o={} whitelist scene/chars/objects/game/note/greet/rev/v ONLY, mode DROPPED; DEFAULT no mode; merge(cur,patch) else out[k]=v KEEPS arbitrary keys; push(w)=quote(whole GEN)->LX /world?set= overwrites endpoint; GET /sync + POST /apply|/patch + watchdog 60s + init all drive push => endpoint face EXCLUSIVELY worldd-owned; v54 direct ?set= mode overwritten/washed => v54/v58/v65/v70 suspense closed",
+    "worldd_v71": "worldd.py 6426B Dec28 11:46, bak_wd1 6046B; /health {ok,svc:worldd,v:2,rev,chars:1,objs:11}; / = nf; /world = GEN; listening 0.0.0.0:18931; wd1-3/wd_patch(2) Dec22-23 incremental",
+    "overwrite_v71": "09:59:27Z tts_cfg.json mode=piper => v69 edge dual-voice default REVERTED by concurrent writer (v70 15:17 still edge); current 18915 NOT dual-voice; restore /cfg?mode=edge needs coordinate writers + nod (not done)",
+    "n2_v71": "B1 RECOMMENDED: normalize() + DEFAULT add mode (source, .bak_V72_*+compile+restart+300s/sync verify, NEEDS NOD); B2 POST 18931/patch {mode:world} temp A/B only (/sync washes); B3 fastpath._scene() redirect to POST /patch (DIFFERENT batch from B1). B1/B3 MUTEX cfg change/A6 F3 C1/install grayscale",
+    "guard_v71": "8 NEW-mark READ-ONLY batches + REPO SYNC only; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO --send, NO /world?set=, NO POST /patch, NO /play voice, NO restart, NO replay, zero new port; evidence-first-nod-later active",
+    "design_index_v71_files": [
+      "v71_N1完成_X21根因定案与双音色默认被覆盖.md",
+      "state/CONFIG_INDEX.json section_25"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 72,
+  "ledger_offset": 73,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -718,6 +729,7 @@
     "v67": "B-probe 11668d8f71e1 + P67C 98f0ec6bae70 + P67D 7714c21512b4 + P67G e862fd551a8f all ok exit=0; P67A/B/E/F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
     "v68": "P68G 099940bbd335 + P68H 89f722792e36 + P68I 0c8b4734b057 + P68J 4a4e36eb109b all ok exit=0 (SERIAL); P68A-F NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
     "v69": "receipts/d19a306353f1 (re-read) + 6602afe48369 (A/B) ok exit=0; P70W write NO marked receipt but state directly stamped by independent read, NOT replayed; /cfg hot-write + AB read-only + repo sync only",
-    "v70": "B-probe 9d18f6a1a1e3 + P71E/F/G/H/I 5/5 ok exit=0; P71A-D NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart"
+    "v70": "B-probe 9d18f6a1a1e3 + P71E/F/G/H/I 5/5 ok exit=0; P71A-D NO marked receipt (NOT replay); READ-ONLY + repo sync only, no service restart",
+    "v71": "6 ok receipts P72A/B/D/E/F/H; P72C/G NO marked receipt (G fetched by NEW mark H NOT replay); READ-ONLY + repo sync only, no service restart"
   }
 }
