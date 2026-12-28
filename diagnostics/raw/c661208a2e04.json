@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:25:00Z",
+  "schema_version": "2",
+  "cmd_id": "c661208a2e04",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c661208a2e04",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P69A_BEGIN\n{\"kokoro\": true, \"cfg\": {\"mode\": \"piper\", \"max\": 6, \"sid\": 10, \"threads\": 4}, \"err\": null}\nCFG\n{\"mode\": \"piper\", \"max\": 6, \"sid\": 10, \"threads\": 4}\nKOK\n9:  GET  /cfg                               读当前配置\n10:  GET  /cfg?mode=hybrid&max=8&sid=10       写入（热生效，持久化到 ~/tts_cfg.json）\n11:  GET  /cfg?threads=6                     写入但需重启（返回 need_restart:true）\n15:mode: kokoro=全 Kokoro | hybrid=按字数 | vits=全 VITS\n32:CFG_PATH = os.path.expanduser(\"~/tts_cfg.json\")\n36:DEFAULTS = {\n37:    \"mode\": \"piper\",       # piper | kokoro | hybrid | vits | edge | auto\n39:    \"sid\": 10,             # 中文女声，10 = zf_008\n45:    d = dict(DEFAULTS)\n46:    d[\"sid\"] = int(os.environ.get(\"KOKORO_SID\", d[\"sid\"]))\n50:        with open(CFG_PATH) as f:\n52:        for k in DEFAULTS:\n54:                d[k] = type(DEFAULTS[k])(j[k]) if not isinstance(DEFAULTS[k], str) else str(j[k])\n67:        tmp = CFG_PATH + \".tmp\"\n70:        os.replace(tmp, CFG_PATH)\n86:            model=f\"{KD}/model.int8.onnx\",\n98:            model=m,\n103:        print(f\"KOKORO_READY sid={CFG['sid']} threads={CFG['threads']} mode={CFG['mode']} max={CFG['max']}\", flush=True)\n124:    m = CFG[\"mode\"]\n137:        a = ttl.generate(clean_for_kokoro(text), sid=CFG[\"sid\"], speed=1.0)\n204:    key = hashlib.md5((\"KO|\" + CFG.get(\"mode\",\"?\") + \"|\" + text + \"|\" + voice + \"|\" + str(CFG[\"sid\"])).encode(\"utf-8\")).hexdigest()\n209:    EDGE_ONLY = (CFG.get(\"mode\") == \"edge\")\nYB_P69A_END\nYB_P69A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:24:52Z",
+    "elapsed_ms": 48,
+    "cmd_sha256": "b625f1afba6f491b",
+    "cmd_len": 318,
+    "cmd_head": "echo YB_P69A_BEGIN; H=/data/data/com.termux/files/home; curl"
+  }
+}
