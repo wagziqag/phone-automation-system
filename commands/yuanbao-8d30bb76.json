@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P69A_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18915/health | head -c 250; echo; echo CFG; cat $H/tts_cfg.json | head -c 200; echo; echo KOK; grep -n \"num_speakers\\|/cfg\\|DEFAULTS\\|CFG_PATH\\|sid\\|mode\" $H/ttsd_kokoro.py | head -22; echo YB_P69A_END; echo YB_P69A_SEND_END",
+  "cmd": "echo YB_P69A_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18915/health | head -c 250; echo; echo CFG; cat $H/tts_cfg.json | head -c 200; echo; echo KOK; grep -n \"num_speakers\\|/cfg\\|DEFAULTS\\|CFG_PATH\\|sid\\|mode\" $H/ttsd_kokoro.py | head -22; echo YB_P69A_END; echo YB_P69A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:24:25Z",
+  "request_id": "8d30bb76-1dde-4bfe-b0fd-276212e8988d"
+}
