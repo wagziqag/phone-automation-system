@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75C2_BEGIN]; echo [V75C2_BEGIN]; timeout 60 sh -c 'adb shell \"grep -a -o -E assets/[A-Za-z0-9_./-]+ /data/app/com.lx04.capsule-T-aG0nunCCP_Ma5n8n71Hg==/base.apk | sort -u | head -n 40\"'; echo [V75C2_END]; echo END; echo [V75C2_END]; echo END"
+}
