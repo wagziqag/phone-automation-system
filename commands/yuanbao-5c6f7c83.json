@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P68J_BEGIN; H=/data/data/com.termux/files/home; sed -n \"32,62p\" $H/ttsd_piper.py | base64 -w0; echo; echo OJSON; grep -o \"phoneme_type[^,}]*\\|sample_rate[^,}]*\\|num_speakers[^,}]*\" $H/asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json | head -6; echo YB_P68J_END; echo YB_P68J_SEND_END",
+  "cmd": "echo YB_P68J_BEGIN; H=/data/data/com.termux/files/home; sed -n \"32,62p\" $H/ttsd_piper.py | base64 -w0; echo; echo OJSON; grep -o \"phoneme_type[^,}]*\\|sample_rate[^,}]*\\|num_speakers[^,}]*\" $H/asr/tts_piper/vits-piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx.json | head -6; echo YB_P68J_END; echo YB_P68J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:18:35Z",
+  "request_id": "5c6f7c83-195c-4fe6-944e-fd59a185127a"
+}
