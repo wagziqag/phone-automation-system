@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:14:14Z",
+  "schema_version": "2",
+  "cmd_id": "e65e6051daa7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e65e6051daa7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P86\nZ_LOAD\n14: *   - saveFromPrefs()/loadToPrefs() 与 explore_config.json 双向同步\n19: * B3 增强：enabled 支持从磁盘 explore_config.json 回填，\n39:    public static volatile boolean rpcObserveEnabled = false;\n84:    public static final String STATE_DIR = SHARE_DIR + \"/state\";\n87:    public static final String CONFIG_DIR = SHARE_DIR + \"/config\";\n92:    public static final String EXPLORE_TREE_FILE = STATE_DIR + \"/exploration_tree.json\";\n93:    public static final String PROPOSALS_FILE = STATE_DIR + \"/proposals.json\";\n94:    public static final String COOLDOWN_STATE_FILE = STATE_DIR + \"/cooldown_state.json\";\n95:    public static final String THROTTLE_STATE_FILE = STATE_DIR + \"/throttle_state.json\";\n96:    public static final String FEATURE_MAPPING_FILE = CONFIG_DIR + \"/feature_mapping.jsZ_CFG0\nFILES ['explore_config.json.bak', 'explore_config.json.bak_marvis_1201', 'explore_config.json.bak_m236', 'explore_config.json', 'explore_config.json.bak_marvis_20261108', 'explore_config.json.qabak']\nKEYS ['configVersion', 'explore_enabled', 'explore_dex_probe', 'explore_rpc_observe', 'explore_rail_ack', 'explore_registry', 'explore_version_adapter', 'explore_telemetry', 'explore_jshook', 'explore_reward', 'explore_snapshot', 'explore_auto_researZ_CFG9\nDIR False \nZ_RISK_READ\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/rpc_risk_live.py:5:S = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/rpc_risk_live.py:6:POLICY = os.path.join(S, \"config\", \"rpc_risk_policy.json\")\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/rpc_risk_live.py:21:        raise RuntimeError(\"rpc_risk_policy unreadable\")\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:17:SH = \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/gate3.py:213:        import rpc_risk_live\n/data/data/com.termux/fiZ_ROOT\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:14:08Z",
+    "elapsed_ms": 16637,
+    "cmd_sha256": "ac1c8941ce13de44",
+    "cmd_len": 1240,
+    "cmd_head": "echo SES_P86; H=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
