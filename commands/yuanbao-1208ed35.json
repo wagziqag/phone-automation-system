@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P71C_BEGIN; H=/data/data/com.termux/files/home; ls -l $H/sy2char2.json 2>/dev/null; timeout 20 python3 -c 'import jieba,pypinyin;print(\"IMPORTS_OK\")' 2>&1 | head -3; echo YB_P71C_END; echo YB_P71C_SEND_END",
+  "cmd": "echo YB_P71C_BEGIN; H=/data/data/com.termux/files/home; ls -l $H/sy2char2.json 2>/dev/null; timeout 20 python3 -c 'import jieba,pypinyin;print(\"IMPORTS_OK\")' 2>&1 | head -3; echo YB_P71C_END; echo YB_P71C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:12:06Z",
+  "request_id": "1208ed35-6682-47fb-b821-9885b936dcb2"
+}
