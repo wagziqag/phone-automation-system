@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T04:39:30Z",
+  "schema_version": "2",
+  "cmd_id": "016a66bbd656",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "016a66bbd656",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V72B_BEGIN]\n[V72B_BEGIN]\n[V72B_JSON] {\"bak\": [\"wb_1798432758.json\", 1202, \"060ba581ecc1\"], \"cur_rev_at_commit\": 1798432758, \"egress\": [1, 1], \"old_bytes\": 1136, \"old_rev\": 1798432758, \"readback\": {\"g\": \"g_v72_1\", \"greet\": \"\\u54c8\\u9c81\\uff1a\\u6211\\u4eec\\u628a\\u4e66\\u67b6\\u642d\\u597d\\u4e86\\u3002\\uff0f\\u53ef\\u54c8\\u9c81\\uff1a\\u597d\\uff0c\\u4e00\\u8d77\\u642d\\u3002\", \"note\": \"A\\u8f68 v72 \\u6570\\u636e\\u9762\\u751f\\u6548\\uff1a\\u4e24\\u4eba\\u5546\\u8bae\\u642d\\u5efa\\u4e0e\\u95ea\\u73a9\\u5c0f\\u6e38\\u620f\", \"objects\": 10, \"rev\": 1798432761, \"shelf\": true, \"wins\": 1037, \"wins_kept\": true}, \"rollback_cmd\": \"GET /world?set=<urlencoded wb_1798432758.json>\", \"set_http\": [200, \"{\\\"ok\\\":true,\\\"len\\\":1305}\"], \"tag\": \"A_TRACK_V72B\", \"verdict\": \"applied_verified\"}\n[V72B_END]\nEND\n[V72B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T04:39:21Z",
+    "elapsed_ms": 720,
+    "cmd_sha256": "2158db69a62a270d",
+    "cmd_len": 3171,
+    "cmd_head": "echo [V72B_BEGIN]; echo [V72B_BEGIN]; timeout 70 python3 -c "
+  }
+}
