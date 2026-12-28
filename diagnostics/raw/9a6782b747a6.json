@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:05:45Z",
+  "schema_version": "2",
+  "cmd_id": "9a6782b747a6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9a6782b747a6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P64E_BEGIN\n[MI9]\nMITS 03:05:17Z WG 164 lines\n  G35 def get(url, timeout=8):\n  G40 def post(url, timeout=8):\n  G58     raw = get(LX + \"/evo\")\n  G66     live = evo.get(\"live\") or {}\n  G67     gen = int(evo.get(\"gen\") or 0)\n  G68     samples = evo.get(\"samples\") or []\n  G71         (int(time.time()), gen, json.dumps(live), len(samples), json.dumps(evo.get(\"hist\") o\n  G98         \"rev\": int(time.time()),\n  G110         \"evo\": {\"gen\": gen, \"hist\": (evo.get(\"hist\") or [])[-4:]},\n  G115 def push(world):\n  G116     # SCENE_ROUTE v1: preserve mode across evolution rounds\n  G118         old = json.loads(get(LX + \"/world\"))\n  G119         if isinstance(old, dict) and old.get(\"mode\"):\n  G120             world[\"mode\"] = old[\"mode\"]\n  G123             if isinstance(old, dict) and isinstance(old.get(\"objects\"), list) and len(old[\"o\n  G125             if isinstance(old, dict) and isinstance(old.get(\"chars\"), list):\n  G126                 for i, ch in enumerate(world.get(\"chars\") or []):\n  G128                         if oc.get(\"id\") == ch.get(\"id\") and oc.get(\"intent\"):\n  G130                             if isinstance(oc.get(\"x\"), (int, float)): ch[\"x\"] = oc[\"x\"]\n  G136     return post(LX + \"/world?set=\" + q)\nBAKS ['worldgen.py.bak_chars']\nSNAP 1030\nEND_MI\n[LX04]\n/data/data/com.termux/files/home/.yb64e_lx.py: 1 file pushed, 0 skipped. 10.3 MB/s (1358 bytes in 0.000s)\nLXTS 03:05:17Z\nT0 HB {\"ts\":1798427115,\"rms\":9,\"peak\":1048,\"quiet\":317,\"thr\":200,\"floor\":60,\"ring\":\"9,1,1,1,0,2,2,3\",\"state\":\"gated\",\"paused\":false} PCM 13 AGE 2\nT0 DAEMON ['15251 python3 /data/data/com.termux/files/home/wake_daemon.py'] N 1\nT0 LOGTAIL 7908 eno) |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | PermissionError: [Errno 13] Permission denied | \nT22 HB {\"ts\":1798427139,\"rms\":1,\"peak\":16,\"quiet\":337,\"thr\":200,\"floor\":60,\"ring\":\"1,0,2,1,2,3,0,3\",\"state\":\"zero\",\"paused\":false} PCM 13 AGE 0\nT22 DAEMON ['15251 python3 /data/data/com.termux/files/home/wake_daemon.py'] N 1\nT22 LOGTAIL 7908 eno) |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | PermissionError: [Errno 13] Permission denied | \nDEV 200 {\"ok\":true,\"seq\":14,\"kind\":\"cam\",\"state\":\"motion\",\"ts\":1798427132296}\nPATCH True BAK ['wake_daemon.py.bak_YB64_20261228_110023']\nEND_LX\n[END]\nYB_P64E_END\nYB_P64E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:05:40Z",
+    "elapsed_ms": 23590,
+    "cmd_sha256": "381480df61184e72",
+    "cmd_len": 4549,
+    "cmd_head": "echo YB_P64E_BEGIN; echo IyEvYmluL3NoCkg9L2RhdGEvZGF0YS9jb20"
+  }
+}
