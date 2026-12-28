@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P69E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18919/health | head -c 200; echo; grep -n \"KOKORO_SID\\|VOICE\\|ALT\\|num_speakers\" $H/ttsd_kokoro.py | head -10; grep -n \"18915\\|18918\\|18919\\|tts-guard\\|restart\" $H/start-gateways.sh $H/99-tts.sh | head -14; echo YB_P69E_END; echo YB_P69E_SEND_END",
+  "cmd": "echo YB_P69E_BEGIN; H=/data/data/com.termux/files/home; curl -s --max-time 4 http://127.0.0.1:18919/health | head -c 200; echo; grep -n \"KOKORO_SID\\|VOICE\\|ALT\\|num_speakers\" $H/ttsd_kokoro.py | head -10; grep -n \"18915\\|18918\\|18919\\|tts-guard\\|restart\" $H/start-gateways.sh $H/99-tts.sh | head -14; echo YB_P69E_END; echo YB_P69E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T04:32:09Z",
+  "request_id": "cba0e6dc-3d49-4d13-a70b-8da140a0cd71"
+}
