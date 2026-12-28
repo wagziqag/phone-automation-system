@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:20:37Z",
+  "schema_version": "2",
+  "cmd_id": "7dba1eda9f6b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7dba1eda9f6b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V66C_BEGIN]\n[V66C_BEGIN]\n[V66C_JSON] {\"cfg\": \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\", \"debug_nocode_locked\": true, \"debug_ok\": 200, \"debug_wrong\": true, \"dev\": {\"kind\": \"cam\", \"seq\": 2, \"state\": \"motion\"}, \"home_files\": 2683, \"models\": -1, \"reg_name_hits\": [], \"state\": {\"keys\": [\"gateway\", \"mqtt\", \"step_index\", \"steps\", \"updated_at\"], \"resume\": \"None\", \"steps\": 25}}\n[V66C_END]\nEND\n[V66C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:20:32Z",
+    "elapsed_ms": 923,
+    "cmd_sha256": "83e76f648a5db2dc",
+    "cmd_len": 1421,
+    "cmd_head": "echo [V66C_BEGIN]; echo [V66C_BEGIN]; timeout 60 python3 -c "
+  }
+}
