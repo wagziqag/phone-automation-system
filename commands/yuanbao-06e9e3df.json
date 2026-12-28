@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P71B_BEGIN; H=/data/data/com.termux/files/home; echo FILE; cat $H/world.json 2>/dev/null | head -c 380; echo; echo EP; curl -s --max-time 4 http://192.168.43.103:18917/world | head -c 380; echo; echo YB_P71B_END; echo YB_P71B_SEND_END",
+  "cmd": "echo YB_P71B_BEGIN; H=/data/data/com.termux/files/home; echo FILE; cat $H/world.json 2>/dev/null | head -c 380; echo; echo EP; curl -s --max-time 4 http://192.168.43.103:18917/world | head -c 380; echo; echo YB_P71B_END; echo YB_P71B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T07:10:41Z",
+  "request_id": "06e9e3df-3a69-4a87-8ad4-2b0f1cca0457"
+}
