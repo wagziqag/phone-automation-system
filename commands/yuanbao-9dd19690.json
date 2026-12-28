@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P120; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_WLOG; timeout 10 tail -5 $B/dual_root_watch.log | head -c 300; echo Z_CHECK; timeout 10 sh $B/dual_watch_check.sh </dev/null 2>&1 | head -c 260; echo Z_SUQ; timeout 30 sh $B/su_queue_check.sh </dev/null 2>&1 | head -c 300; echo Z_999; timeout 30 python3 $B/999_chain_shadow.py </dev/null 2>&1 | grep -E 'POLICY|RUNTIME_CFG|OFFLINE|STATE_FILES|DOD_GAPS' | head -c 300; echo END",
+  "cmd": "echo SES_P120; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_WLOG; timeout 10 tail -5 $B/dual_root_watch.log | head -c 300; echo Z_CHECK; timeout 10 sh $B/dual_watch_check.sh </dev/null 2>&1 | head -c 260; echo Z_SUQ; timeout 30 sh $B/su_queue_check.sh </dev/null 2>&1 | head -c 300; echo Z_999; timeout 30 python3 $B/999_chain_shadow.py </dev/null 2>&1 | grep -E 'POLICY|RUNTIME_CFG|OFFLINE|STATE_FILES|DOD_GAPS' | head -c 300; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:32:40Z",
+  "request_id": "9dd19690-68cf-40f1-8201-4a9825fb89ff"
+}
