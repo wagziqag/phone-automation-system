@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P74A_BEGIN; echo ADB; timeout 10 adb shell id 2>&1|head -2; P=$(timeout 10 adb shell pm path com.lx04.capsule 2>/dev/null|tr -d \"\\r\"|sed \"s/package://\"|head -1); echo APKPATH $P; echo ASSETS; timeout 12 adb shell \"unzip -l $P | grep -i assets/ | head -30\" 2>&1|head -30; echo CNT; timeout 12 adb shell \"unzip -l $P | grep -ci assets/\" 2>&1|head -2; echo YB_P74A_END; echo YB_P74A_SEND_END",
+  "cmd": "echo YB_P74A_BEGIN; echo ADB; timeout 10 adb shell id 2>&1|head -2; P=$(timeout 10 adb shell pm path com.lx04.capsule 2>/dev/null|tr -d \"\\r\"|sed \"s/package://\"|head -1); echo APKPATH $P; echo ASSETS; timeout 12 adb shell \"unzip -l $P | grep -i assets/ | head -30\" 2>&1|head -30; echo CNT; timeout 12 adb shell \"unzip -l $P | grep -ci assets/\" 2>&1|head -2; echo YB_P74A_END; echo YB_P74A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-28T10:41:12Z",
+  "request_id": "f8018754-23bc-4eee-a911-2c08da38c88f"
+}
