@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T02:41:38Z",
+  "schema_version": "2",
+  "cmd_id": "20f39b9e982a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "20f39b9e982a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V67C_BEGIN]\n[V67C_BEGIN]\n[V67C_JSON] {\"cfg\": \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\", \"mi9\": {\"18200\": 0, \"18901\": 200, \"18914\": 200, \"18915\": 200, \"18918\": 200, \"18919\": 200, \"19050\": 200}, \"models\": -1, \"mqtt\": \"LISTEN\"}\n[V67C_END]\nEND\n[V67C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T02:41:31Z",
+    "elapsed_ms": 223,
+    "cmd_sha256": "e9ed164582ee1954",
+    "cmd_len": 842,
+    "cmd_head": "echo [V67C_BEGIN]; echo [V67C_BEGIN]; timeout 60 python3 -c "
+  }
+}
