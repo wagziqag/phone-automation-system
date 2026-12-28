@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:59:55Z",
+  "schema_version": "2",
+  "cmd_id": "dc370b1fcf4f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dc370b1fcf4f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P82\nPUT_OK\nREPORT_OK 2366\nRUNTIME {'0': {'bool': 154, 'true': 116, 'age_s': 176119}, '999': {'bool': 154, 'true': 111, 'age_s': 68457}} DIFF 11 ONLY0 8 ONLY9 3\nP4_FIXED 1119\nVERDICT_OK 7928\nSKILL_OK 14936\nZ_P4\nP4_BEGIN\nACCT 0 BOOL 154 TRUE 116 AGE 176119 PATH sesame-TK/config/2088312434666766/config_v2.json\nSTATE_FILES 6477\nACCT 999 BOOL 154 TRUE 111 AGE 68464 PATH sesame-TK/config/2088802955539259/config_v2.json\nSTATE_FILES 1\nPOLICY live\nP4_NO_WRITE_DONE\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:59:50Z",
+    "elapsed_ms": 8138,
+    "cmd_sha256": "1e503efff7a7236d",
+    "cmd_len": 5210,
+    "cmd_head": "echo SES_P82; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
