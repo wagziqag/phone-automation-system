@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T07:44:38Z",
+  "schema_version": "2",
+  "cmd_id": "20fecd0c47a4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "20fecd0c47a4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V74F_BEGIN]\n[V74F_BEGIN]\n-rw-rw---- 1 u0_a56 sdcard_rw 1304 2026-12-28 15:44 /sdcard/Android/data/com.lx04.capsule/files/world.json\n[V74F_JSON]\n{\"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.37, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.8, \"intent\": \"我去找「rug」，还有 5 步\"}], \"objects\": [{\"id\": \"o0\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.5, \"y\": 0.93, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o1\", \"kind\": \"shelf\", \"name\": \"书架\", \"x\": 0.18, \"y\": 0.9, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o2\", \"kind\": \"lamp\", \"name\": \"台灯\", \"x\": 0.82, \"y\": 0.9, \"by\": \"doll\", \"tgt\": 0}, {\"id\": \"o3\", \"kind\": \"board\", \"name\": \"木板\", \"x\": 0.41, \"y\": 0.92, \"by\": \"doll\", \"tgt\": 0}, {\"id\": \"o4\", \"kind\": \"rug\", \"name\": \"地毯\", \"x\": 0.5, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o5\", \"kind\": \"rug\", \"name\": \"地毯\", \"x\": 0.59, \"y\": 0.92, \"by\": \"doll\", \"tgt\": 1}, {\"id\": \"o6\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.68, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o7\", \"kind\": \"shelf\", \"name\": \"书架\", \"x\": 0.77, \"y\": 0.92, \"by\": \"doll\", \"tgt\": 0}, {\"id\": \"o8\", \"kind\": \"lamp\", \"name\": \"台灯\", \"x\": 0.78, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o_v72_shelf\", \"tgt\": 0, \"x\": null}, {\"id\": \"o_v73_plan\", \"tgt\": 0, \"x\": null}], \"game\": {\"wins\": 3363, \"target\": \"o5\", \"kind\": \"rug\", \"by\": \"haru\", \"since\": 1798443863, \"lastWin\": \"shelf\", \"tx\": 0.59, \"steps\": 3}, \"note\": \"午 探索 n=1085\", \"greet\": \"\", \"rev\": 1798443871, \"v\": 2}[V74F_EP]\n[EP] 1798443871 None 2 ['chars', 'game', 'greet', 'note', 'objects', 'rev', 'scene', 'v']\n[V74F_END]\nEND\n[V74F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T07:44:33Z",
+    "elapsed_ms": 430,
+    "cmd_sha256": "6dad14de8d32116e",
+    "cmd_len": 622,
+    "cmd_head": "echo [V74F_BEGIN]; echo [V74F_BEGIN]; timeout 50 sh -c 'adb "
+  }
+}
