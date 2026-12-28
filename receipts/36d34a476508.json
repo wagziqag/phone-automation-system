@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "36d34a476508",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P73A_BEGIN\n-rw-------. 1 u0_a264 u0_a264 6426 Dec 28 11:46 /data/data/com.termux/files/home/worldd.py\nGREP\n12:DEFAULT={\"rev\":0,\"v\":2,\"scene\":\"home\",\n24:def normalize(d):\n59:    o['v']=2\nPROC\nPROC2\n/proc/18805/cmdline\n/proc/18817/cmdline\n/proc/7198/cmdline\nGUARD\n/data/data/com.termux/files/home/start-gateways.sh:70:  \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\nEP\n\"rev\": 1798452983\nCFG\n{\"mode\": \"piper\", \"max\": 6, \"sid\": 10, \"threads\": 4}\nYB_P73A_END\nYB_P73A_SEND_END\n",
+  "output_b64": "WUJfUDczQV9CRUdJTgotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCA2NDI2IERlYyAyOCAxMTo0NiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS93b3JsZGQucHkKR1JFUAoxMjpERUZBVUxUPXsicmV2IjowLCJ2IjoyLCJzY2VuZSI6ImhvbWUiLAoyNDpkZWYgbm9ybWFsaXplKGQpOgo1OTogICAgb1sndiddPTIKUFJPQwpQUk9DMgovcHJvYy8xODgwNS9jbWRsaW5lCi9wcm9jLzE4ODE3L2NtZGxpbmUKL3Byb2MvNzE5OC9jbWRsaW5lCkdVQVJECi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3N0YXJ0LWdhdGV3YXlzLnNoOjcwOiAgIndvcmxkZHxwcm9jfHdvcmxkZC5weXxlbnYgUE9SVD0xODkzMSBweXRob24zIC11ICRIL3dvcmxkZC5weXx3b3JsZGRfYm9vdC5sb2ciCkVQCiJyZXYiOiAxNzk4NDUyOTgzCkNGRwp7Im1vZGUiOiAicGlwZXIiLCAibWF4IjogNiwgInNpZCI6IDEwLCAidGhyZWFkcyI6IDR9CllCX1A3M0FfRU5ECllCX1A3M0FfU0VORF9FTkQK",
+  "stderr": "/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/18340/cmdline: No such file\n/data/data/com.termux/files/usr/bin/sh: 1: cannot open /proc/18669/cmdline: No such file\n",
+  "received_at": "2026-12-28T10:16:25Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
