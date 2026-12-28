@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T03:29:24Z",
+  "schema_version": "2",
+  "cmd_id": "2773ad34a020",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2773ad34a020",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P73\nPUT_OK\nNODE_KEYS ['featureId', 'label', 'kind', 'status', 'modelCode', 'fieldCode', 'seen', 'sensitive', 'updatedAt']\nTS_SAMPLE [('updatedAt', 1792342240973), ('updatedAt', 1798279124953), ('updatedAt', 1798268564703), ('updatedAt', 1792339972343), ('updatedAt', 1792277094671), ('updatedAt', 1792277094671)]\nACTIVE_N 0 COLD 215 TOP []\nGATE_FILE gate_chain_report.json ITEMS 552\nFIXED MATCH 0 TREAT [] GATE 8\nSKILL_OK 14508\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T03:29:15Z",
+    "elapsed_ms": 817,
+    "cmd_sha256": "95f8c8c68076ab1a",
+    "cmd_len": 3087,
+    "cmd_head": "echo SES_P73; B=/data/data/com.termux/files/home/Sesame-AG/b"
+  }
+}
