@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V75C_BEGIN]; echo [V75C_BEGIN]; timeout 60 sh -c 'adb shell \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import zipfile;z=zipfile.ZipFile(\\\\\\\"/data/app/com.lx04.capsule-T-aG0nunCCP_Ma5n8n71Hg==/base.apk\\\\\\\");n=z.namelist();print(\\\\\\\"ASSETS\\\\\\\",[x for x in n if x.startswith(\\\\\\\"assets/\\\\\\\")][:40]);print(\\\\\\\"APK_SIZE_ENTRIES\\\\\\\",len(n))\\\"\"'; echo [V75C_BOOTREF]; timeout 50 sh -c 'adb shell \"grep -rl boot.json /sdcard/Android/data/com.lx04.capsule/files/ /data/data/com.termux/files/home/*.py | head -n 20\"'; echo [V75C_MANIFEST]; timeout 50 sh -c 'adb shell \"head -n 30 /sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json\"'; echo [V75C_END]; echo END; echo [V75C_END]; echo END"
+}
