@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-28T10:33:35Z",
+  "schema_version": "2",
+  "cmd_id": "25439afe2dcf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "25439afe2dcf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P120\nZ_WLOG\nWAIT_SU 1798452868 N=1\nWAIT_SU 1798453249 N=11\nWAIT_SU 1798453629 N=21\nSTOPPED 1798453926\nWATCH_START 1798453931 PID 4726\nZ_CHECK\nWATCH_CHECK_BEGIN\nINSTANCES 1\n  PID 4726 sh /data/data/com.termux/files/home/Sesame-AG/backup/dual_root_watch.sh\nWATCH_LOG\nWAIT_SU 1798453629 N=21\nSTOPPED 1798453926\nWATCH_START 1798453931 PID 4726\nWATCH_CHECK_END\nZ_SUQ\nSUQ_BEGIN\nDEPTH 610\nPPID_TOP [('1', 606), ('13174', 1), ('5951', 1), ('6183', 1), ('6184', 1)]\nAGE_MIN 0 AGE_MAX 1365\nVERDICT QUEUE_BLOCKED_needs_reboot_or_permanent_grant\nSUQ_END\nZ_999\nPOLICY rpc-native FAIL_CLOSED True C3_DENY 12\nRUNTIME_CFG 154 TRUE 111 AGE 92082\nOFFLINE_INTERCEPT 487 RECOVER 567\nSTATE_FILES 1\nDOD_GAPS root_install,scope_restore,host_warm,writer_uid_99910246_writes_999_tree\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-28T10:33:29Z",
+    "elapsed_ms": 829,
+    "cmd_sha256": "6f2262239802ee04",
+    "cmd_len": 451,
+    "cmd_head": "echo SES_P120; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
