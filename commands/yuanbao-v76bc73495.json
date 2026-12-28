@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V76B_BEGIN]; echo [V76B_BEGIN]; timeout 60 sh -c 'adb shell \"grep -n -E \\\"REACT|weather:|power:|place|hour|priority|bubble|posture|gaze|function react|changes|diff\\\" /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js | head -n 48\"'; echo [V76B_CFG]; timeout 50 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/interact.json /sdcard/Android/data/com.lx04.capsule/files/res/boot.json /sdcard/Android/data/com.lx04.capsule/files/res/scene.json\"'; echo [V76B_AV]; timeout 50 sh -c 'adb shell \"grep -n -E \\\"walkPhase|armF|legF|gazeTX|mouthOpen|THEME|use\\(\\\" /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html | head -n 26\"'; echo [V76B_END]; echo END; echo [V76B_END]; echo END"
+}
