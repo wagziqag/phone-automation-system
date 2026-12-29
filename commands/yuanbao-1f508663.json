@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79A_BEGIN; echo BPROBE; timeout 10 adb shell id 2>&1|head -c 90; echo; echo DAEMON; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"wake_daemon|sayd|agent_server|lxwatch2\"|head -8|cut -c1-120; echo BOOT; timeout 12 adb exec-out tail -c 900 /sdcard/Android/data/com.lx04.capsule/files/daemon.out 2>/dev/null|grep -oiE \"boot|daemon up|asr=True|say=True|agent=True|fix_mux|mux\"|sort|uniq -c|head -10; echo YB_P79A_END; echo YB_P79A_SEND_END",
+  "cmd": "echo YB_P79A_BEGIN; echo BPROBE; timeout 10 adb shell id 2>&1|head -c 90; echo; echo DAEMON; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"wake_daemon|sayd|agent_server|lxwatch2\"|head -8|cut -c1-120; echo BOOT; timeout 12 adb exec-out tail -c 900 /sdcard/Android/data/com.lx04.capsule/files/daemon.out 2>/dev/null|grep -oiE \"boot|daemon up|asr=True|say=True|agent=True|fix_mux|mux\"|sort|uniq -c|head -10; echo YB_P79A_END; echo YB_P79A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:05:13Z",
+  "request_id": "1f508663-eea7-44b9-9734-636425989f8e"
+}
