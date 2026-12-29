@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V112A_BEGIN]; echo [V112A_BEGIN]; timeout 55 python3 -c '\nimport os,glob,collections,time\nH=os.path.expanduser(\"~\")\nfs=[p for p in glob.glob(H+\"/*\") if os.path.isfile(p)]\nc=collections.Counter(os.path.splitext(p)[1].lower() or \"(noext)\" for p in fs)\nprint(\"[SUFFIX]\",c.most_common(16))\nbig=sorted(((os.path.getsize(p),os.path.basename(p)) for p in fs),reverse=True)[:8]\nprint(\"[BIG]\",big)\nold=[p for p in fs if time.time()-os.path.getmtime(p)>7*86400]\nprint(\"[OLD]\",len(old),\"bytes=\",sum(os.path.getsize(p) for p in old))\nprint(\"[NEW]\",len(fs)-len(old))\nprint(\"[DIRS]\",sorted(os.path.basename(d) for d in glob.glob(H+\"/*\") if os.path.isdir(d))[:40])\n' </dev/null; echo [V112A_END]; echo END; echo [V112A_END]; echo END"
+}
