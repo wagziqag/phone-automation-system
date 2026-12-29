@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V113B_BEGIN]; echo [V113B_BEGIN]; timeout 55 python3 -c '\nimport os,glob,time,fnmatch\nH=os.path.expanduser(\"~\");NOW=time.time()\npats=(\"Screenshot_*\",\"screenshot_*\",\"*.png\",\"wk*.png\",\"world?.png\",\"screen*.png\",\"cap*.png\")\nfs=[p for p in glob.glob(H+\"/*\") if os.path.isfile(p)]\ns=[p for p in fs if any(fnmatch.fnmatch(os.path.basename(p),x) for x in pats)]\nprint(\"[SHOT] count=\",len(s),\"bytes=\",sum(os.path.getsize(p) for p in s))\nprint(\"[SHOT_OLD168]\",sum(1 for p in s if NOW-os.path.getmtime(p)>7*86400))\nprint(\"[SHOT_FRESH24]\",sum(1 for p in s if NOW-os.path.getmtime(p)<86400))\nprint(\"[SHOT_BIG]\",sorted(((os.path.getsize(p),os.path.basename(p)) for p in s),reverse=True)[:10])\nprint(\"[SHOT_NAMES]\",sorted(os.path.basename(p) for p in s)[:60])\n' </dev/null; echo [V113B_END]; echo END; echo [V113B_END]; echo END"
+}
