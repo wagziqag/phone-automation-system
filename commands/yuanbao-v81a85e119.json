@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V81A_BEGIN]; echo [V81A_BEGIN]; timeout 55 sh -c 'adb shell \"sed -n \\\"55,75p\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html; echo ---PI---; grep -n -E \\\"GO_HOME|GO_WORK|parseClause|mode\\\" /sdcard/Android/data/com.lx04.capsule/files/res/parse_intent.js | head -n 25; echo ---WWW---; ls /sdcard/Android/data/com.lx04.capsule/files/www/ 2>/dev/null\"'; echo [V81A_END]; echo END; echo [V81A_END]; echo END"
+}
