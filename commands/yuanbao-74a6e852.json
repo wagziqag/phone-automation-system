@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79K_BEGIN; echo MI9PROC; ps -A 2>/dev/null|grep -iE \"daemon|mic_bridge|kws|asr|sayd|wake\"|head -10|cut -c1-140; echo MI9LOGS; ls -lt $HOME/*.log $HOME/*.out 2>/dev/null|head -14|cut -c1-145; echo BRIDGE; tail -c 600 $HOME/mic_bridge_run.log 2>/dev/null|tail -5|cut -c1-150; echo YB_P79K_END; echo YB_P79K_SEND_END",
+  "cmd": "echo YB_P79K_BEGIN; echo MI9PROC; ps -A 2>/dev/null|grep -iE \"daemon|mic_bridge|kws|asr|sayd|wake\"|head -10|cut -c1-140; echo MI9LOGS; ls -lt $HOME/*.log $HOME/*.out 2>/dev/null|head -14|cut -c1-145; echo BRIDGE; tail -c 600 $HOME/mic_bridge_run.log 2>/dev/null|tail -5|cut -c1-150; echo YB_P79K_END; echo YB_P79K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:38:15Z",
+  "request_id": "74a6e852-2fd6-4aef-aece-40a8c32168ae"
+}
