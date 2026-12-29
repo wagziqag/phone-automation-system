@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79F_BEGIN; echo VPM; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"MiVpm|vpm\"|head -4|cut -c1-120; echo NONSIL; timeout 12 adb exec-out tail -c 4000 /sdcard/Android/data/com.lx04.capsule/files/daemon.out 2>/dev/null|grep -oiE \"NON-SIL|r=[0-9]+|silent|rms=[0-9]+\"|tail -10; echo YB_P79F_END; echo YB_P79F_SEND_END",
+  "cmd": "echo YB_P79F_BEGIN; echo VPM; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"MiVpm|vpm\"|head -4|cut -c1-120; echo NONSIL; timeout 12 adb exec-out tail -c 4000 /sdcard/Android/data/com.lx04.capsule/files/daemon.out 2>/dev/null|grep -oiE \"NON-SIL|r=[0-9]+|silent|rms=[0-9]+\"|tail -10; echo YB_P79F_END; echo YB_P79F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:12:33Z",
+  "request_id": "e506847b-9c95-44bf-80fc-3a20d634cad6"
+}
