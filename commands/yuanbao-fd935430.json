@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91H_BEGIN; echo LPORT; timeout 8 adb exec-out \"for p in 18911 18912 18916 18917 18990 18999; do printf \\\\\\\"%s:\\\\\\\" \\$p; curl -s -o /dev/null -w \\\\\\\"%{http_code}\\\\\\\" --max-time 2 http://127.0.0.1:\\$p/health; printf \\\\\\\" \\\\\\\"; done\" 2>/dev/null|cut -c1-160; echo; echo STAT; timeout 8 adb exec-out \"curl -s --max-time 2 http://127.0.0.1:18912/stat 2>/dev/null\"|head -c 180; echo; echo YB_P91H_END; echo YB_P91H_SEND_END",
+  "cmd": "echo YB_P91H_BEGIN; echo LPORT; timeout 8 adb exec-out \"for p in 18911 18912 18916 18917 18990 18999; do printf \\\\\\\"%s:\\\\\\\" \\$p; curl -s -o /dev/null -w \\\\\\\"%{http_code}\\\\\\\" --max-time 2 http://127.0.0.1:\\$p/health; printf \\\\\\\" \\\\\\\"; done\" 2>/dev/null|cut -c1-160; echo; echo STAT; timeout 8 adb exec-out \"curl -s --max-time 2 http://127.0.0.1:18912/stat 2>/dev/null\"|head -c 180; echo; echo YB_P91H_END; echo YB_P91H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:48:47Z",
+  "request_id": "fd935430-1bef-4f35-821b-4d781bc400f5"
+}
