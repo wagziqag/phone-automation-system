@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:01:34Z",
+  "schema_version": "2",
+  "cmd_id": "62ecb43018ce",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62ecb43018ce",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91P_BEGIN\nGWT\n  \"llama-17b|http|18201:/health|llama-server -m $H/models/Qwen3-1.7B-Q4_K_M.gguf --host 127.0.0.1 --port 18201 -t 6 -c 2048 --no-webui|llama_17b.\n  \"talkd-18921|http|18921:/health|python3 $H/talkd.py|talkd.out\"\n  \"sherpa-fanchen|http|18918:/health|python3 $H/sherpa_tts_server.py|sherpa18918_boot.out\"\n  \"tts-guard|proc|99-tts.sh|sh $H/99-tts.sh|tts_guard_boot.out\"\n)\n\n# ---------- 冲突/缺失裁决（只报告，不拉起） ----------\nNOTES=(\n  \"CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\"\n  \"AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\"\n  \"MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\"\n  \"AUDIT   keywords.txt 已人审统一: 豆包豆包(主) / 小豆包(兜底); 小爱系近音词全部退役\"\n  \"FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\"\n)\n\nprobe() {\n  local kind=$1 key=$2\n  case \"$kind\" in\nKEY\n16\nYB_P91P_END\nYB_P91P_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:01:27Z",
+    "elapsed_ms": 37,
+    "cmd_sha256": "c6ff6d0f8000c81f",
+    "cmd_len": 221,
+    "cmd_head": "echo YB_P91P_BEGIN; echo GWT; sed -n \"73,90p\" $HOME/start-ga"
+  }
+}
