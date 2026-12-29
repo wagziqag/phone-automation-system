@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88A_BEGIN; echo LS; timeout 10 adb shell \"ls -l /data/local/tmp/frida-inject /data/local/tmp/frida16 /data/local/tmp/cap.js /data/local/tmp/hook_keep.sh /data/local/tmp/frida16.pid 2>/dev/null\"|cut -c1-130; echo SHA; timeout 30 adb shell \"sha256sum /data/local/tmp/frida16 /data/local/tmp/cap.js /data/local/tmp/hook_keep.sh 2>/dev/null\"|cut -c1-80; echo YB_P88A_END; echo YB_P88A_SEND_END",
+  "cmd": "echo YB_P88A_BEGIN; echo LS; timeout 10 adb shell \"ls -l /data/local/tmp/frida-inject /data/local/tmp/frida16 /data/local/tmp/cap.js /data/local/tmp/hook_keep.sh /data/local/tmp/frida16.pid 2>/dev/null\"|cut -c1-130; echo SHA; timeout 30 adb shell \"sha256sum /data/local/tmp/frida16 /data/local/tmp/cap.js /data/local/tmp/hook_keep.sh 2>/dev/null\"|cut -c1-80; echo YB_P88A_END; echo YB_P88A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T18:49:43Z",
+  "request_id": "fca0effc-868b-4059-9f9a-f430646220cf"
+}
