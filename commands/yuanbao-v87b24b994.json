@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V87B_BEGIN]; echo [V87B_BEGIN]; timeout 55 sh -c 'adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; echo ---BOOTJSON---; cat \\$F/res/boot.json; echo ---RES---; ls \\$F/res/; echo ---HARU---; ls \\$F/res/haru/ | tail -n 30; echo ---KOHARU---; ls \\$F/res/koharu/ | tail -n 12; echo ---FILES---; ls \\$F/ | tail -n 26; echo ---ASSETREFS---; grep -n -E \\\"android_asset|moc3|model3.json|boot.json|L2D_LAYER|pixi.min\\\" \\$F/res/avatar.html | tail -n 18\"'; echo [V87B_END]; echo END; echo [V87B_END]; echo END"
+}
