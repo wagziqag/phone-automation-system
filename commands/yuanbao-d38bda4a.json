@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo U999_DEEP_BEGIN; timeout 8 su -c \"ps -A\" </dev/null 2>/dev/null | grep -i alipay | grep u999 | head -4; echo ---MODMD5---; for U in 0 999; do F=$(timeout 8 su -c \"pm path --user $U fansirsqi.xposed.sesame\" </dev/null 2>/dev/null | sed \"s/package://\" | head -1); echo \"U$U MD5 $(timeout 10 su -c \"md5sum $F\" </dev/null 2>/dev/null | cut -c1-12) PATH ${F##*/}\"; done; echo ---999FILES---; find /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK -maxdepth 3 -type f </dev/null 2>/dev/null | head -18; echo ---LOGCAT---; timeout 14 su -c \"logcat -d -t 500\" </dev/null 2>/dev/null | grep -E \"RpcObserve|ExtensionModule|ExploreConfig|99910246\" | tail -12; echo END",
+  "cmd": "echo U999_DEEP_BEGIN; timeout 8 su -c \"ps -A\" </dev/null 2>/dev/null | grep -i alipay | grep u999 | head -4; echo ---MODMD5---; for U in 0 999; do F=$(timeout 8 su -c \"pm path --user $U fansirsqi.xposed.sesame\" </dev/null 2>/dev/null | sed \"s/package://\" | head -1); echo \"U$U MD5 $(timeout 10 su -c \"md5sum $F\" </dev/null 2>/dev/null | cut -c1-12) PATH ${F##*/}\"; done; echo ---999FILES---; find /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK -maxdepth 3 -type f </dev/null 2>/dev/null | head -18; echo ---LOGCAT---; timeout 14 su -c \"logcat -d -t 500\" </dev/null 2>/dev/null | grep -E \"RpcObserve|ExtensionModule|ExploreConfig|99910246\" | tail -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:27:06Z",
+  "request_id": "d38bda4a-9264-461c-978f-b6af1412cefb"
+}
