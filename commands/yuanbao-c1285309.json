@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78J_BEGIN; echo WRITERS; timeout 14 adb shell \"grep -ril l2d.on /data/adb /data/data/com.termux/files/home 2>/dev/null\"|head -12|cut -c1-120; echo GATELOGTAIL; timeout 10 adb exec-out tail -c 1800 /data/adb/lx04-overlay-gate.log 2>/dev/null|tail -c 700; echo APPOPS; timeout 10 adb shell \"cmd appops get com.lx04.capsule 2>&1\"|grep -iE \"ALERT|OVERLAY\"|head -4; echo YB_P78J_END; echo YB_P78J_SEND_END",
+  "cmd": "echo YB_P78J_BEGIN; echo WRITERS; timeout 14 adb shell \"grep -ril l2d.on /data/adb /data/data/com.termux/files/home 2>/dev/null\"|head -12|cut -c1-120; echo GATELOGTAIL; timeout 10 adb exec-out tail -c 1800 /data/adb/lx04-overlay-gate.log 2>/dev/null|tail -c 700; echo APPOPS; timeout 10 adb shell \"cmd appops get com.lx04.capsule 2>&1\"|grep -iE \"ALERT|OVERLAY\"|head -4; echo YB_P78J_END; echo YB_P78J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:27:48Z",
+  "request_id": "c1285309-cb24-469a-9278-6f23326d2ff3"
+}
