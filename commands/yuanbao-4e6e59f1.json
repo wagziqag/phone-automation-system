@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79E_BEGIN; L=http://192.168.43.103:18917; echo PORTS; for p in 18911 18912 18916 18917 18990 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo DEV; curl -s --max-time 3 $L/dev|head -c 110; echo; echo EAR; curl -s --max-time 3 $L/ear|head -c 110; echo; echo ASRD; curl -s --max-time 4 http://192.168.43.166:18914/health|head -c 150; echo; echo YB_P79E_END; echo YB_P79E_SEND_END",
+  "cmd": "echo YB_P79E_BEGIN; L=http://192.168.43.103:18917; echo PORTS; for p in 18911 18912 18916 18917 18990 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo DEV; curl -s --max-time 3 $L/dev|head -c 110; echo; echo EAR; curl -s --max-time 3 $L/ear|head -c 110; echo; echo ASRD; curl -s --max-time 4 http://192.168.43.166:18914/health|head -c 150; echo; echo YB_P79E_END; echo YB_P79E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:28:45Z",
+  "request_id": "4e6e59f1-da95-4832-ab9d-a336505d3449"
+}
