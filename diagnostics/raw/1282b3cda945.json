@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:41:42Z",
+  "schema_version": "2",
+  "cmd_id": "1282b3cda945",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1282b3cda945",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79M_BEGIN\nLXLOGS\n-rw-r--r-- 1 u0_a44 u0_a44  23999 2026-12-29 15:26 wake_daemon.py\n-rwxr-xr-x 1 u0_a44 u0_a44  15879 2026-12-29 15:09 kwsd2.py\n-rw-rw-rw- 1 root   root    23663 2026-12-29 14:41 wake_daemon.py.bak_analog\n-rw-rw-rw- 1 root   root    15421 2026-12-29 14:20 kwsd2.py.bak_decim\n-rw-rw-rw- 1 root   root    23458 2026-12-29 14:13 wake_daemon.py.bak_muxloop\n-rwxr-xr-x 1 u0_a44 u0_a44   3780 2026-12-29 13:47 on_wake_fallback.sh\n-rw-r--r-- 1 root   root     3785 2026-12-29 13:47 on_wake_fallback.sh.bak_hostfix\n-rwxr-xr-x 1 u0_a44 u0_a44    905 2026-12-29 11:38 on_wake.sh\n-rw-r--r-- 1 root   root      703 2026-12-29 11:38 on_wake.sh.bak_mux\n-rw-r--r-- 1 root   root    22983 2026-12-29 11:34 wake_daemon.py.bak_fixmux\n-rw-rw-rw- 1 root   root      174 2026-12-26 13:10 lxwatch2.out\n-rw-rw-rw- 1 root   root        0 2026-12-26 10:14 sayd.out\n-rwxr-xr-x 1 u0_a44 u0_a44    898 2026-12-25 19:38 start_kws.sh\n-rw-rw-rw- 1 root   root    39131 2026-12-25 13:27 wake_daemon.py.bak_YB64_20261228_110023\n-rw-r--r-- 1 u0_a44 u0_a44  13604 2026-12-25 10:22 nav_router.py\n-rw------- 1 u0_a44 u0_a44    929 2026-12-25 09:59 tap.log\n-rw------- 1 u0_a44 u0_a44    196 2026-12-25 09:55 d3.log\n-rw------- 1 u0_a44 u0_a44    423 2026-12-25 09:54 d2.log\nYB_P79M_END\nYB_P79M_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:41:39Z",
+    "elapsed_ms": 276,
+    "cmd_sha256": "6d210dce575cf219",
+    "cmd_len": 208,
+    "cmd_head": "echo YB_P79M_BEGIN; echo LXLOGS; timeout 12 adb shell \"ls -l"
+  }
+}
