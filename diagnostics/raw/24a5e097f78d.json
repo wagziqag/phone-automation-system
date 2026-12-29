@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:24:35Z",
+  "schema_version": "2",
+  "cmd_id": "24a5e097f78d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "24a5e097f78d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SCOPE_FIX_BEGIN\n---STEP3_SRC---\ntimeout 20 am start --user 0 -n com.eg.android.AlipayGphone/.AlipayLogin </dev/null 2>&1 | head -c 140 | tee -a $L\n[ -f $B/p68_keep.sh ] && echo P68_KEEPER_EXISTS | tee -a $L\n\necho Z_SCOPE_RESTORE | tee -a $L\n# scope row lives in LSPosed modules_config.db; root cp out -> sqlite insert -> cp back\nDB=/data/adb/lspd/config/modules_config.db\ntimeout 20 su -c \"cp -p $DB $B/modules_config.db.go_$(date +%s) 2>/dev/null; cp $DB $B/modules_config.db.go_work\" </dev/null 2>&1 | head -c 100\ntimeout 30 python3 -c '\nimport sqlite3,os\np=\"'$B'/modules_config.db.go_work\"\nif not os.path.exists(p): print(\"DB_COPY_FAIL\"); raise SystemExit\nc=sqlite3.connect(p); n=list(c.execute(\"select * from scope where mid=795 and app_pkg_name=\\\"com.eg.android.AlipayGphone\\\" and user_id=999\")) if False else []\ncols=[r[1] for r in c.execute(\"pragma table_info(scope)\")]\nprint(\"COLS\",cols)\n'\necho SCOPE_STEP_MANUAL_VERIFY_REQUIRED | tee -a $L\n\necho NEXT: warm 45min then sh $B/dual_chain_verify.sh and bash $B/dod_verify.sh | tee -a $L\necho EXPECT: writer_uid 99910246 writes ONLY 999 tree, 0-side stays 10246\necho GO_END\n---FIX---\nBACKUP modules_config.db.bak_rescope_1798583071 45056\nCOLS ['mid', 'app_pkg_name', 'user_id']\nBEFORE []\nINSERT_DONE 1\nAFTER [(795, 'com.eg.android.AlipayGphone', 999)]\nCP [(0, 0, 0)]\nVERIFY [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'com.eg.android.AlipayGphone', 999), (795, 'fansirsqi.xposed.sesame', 0)]\nVERIFY_999_COUNT [(1,)]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:24:31Z",
+    "elapsed_ms": 309,
+    "cmd_sha256": "d379151878db8da5",
+    "cmd_len": 1836,
+    "cmd_head": "echo SCOPE_FIX_BEGIN; echo ---STEP3_SRC---; timeout 8 sed -n"
+  }
+}
