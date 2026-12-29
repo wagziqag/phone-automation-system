@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V102B_BEGIN]; echo [V102B_BEGIN]; timeout 55 sh -c 'C=$HOME/capsule; echo ---DECL---; grep -o -E \"android:name=\\\"\\.[A-Za-z0-9_]+\\\"\" $C/AndroidManifest.xml | sort -u; echo ---RECEIVER---; grep -n -E \"receiver|intent-filter|action android:name\" $C/AndroidManifest.xml | tail -n 18; echo ---VERIFY---; sed -n \"40,48p\" $C/build8.sh; echo ---NONE---'; echo [V102B_END]; echo END; echo [V102B_END]; echo END"
+}
