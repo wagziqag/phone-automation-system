@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T18:53:18Z",
+  "schema_version": "2",
+  "cmd_id": "c58e37a5c09b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c58e37a5c09b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P88C_BEGIN\nM9BAK\nM9FR\n-rw-------. 1 u0_a264 u0_a264 2408 Dec 20 14:09 /data/data/com.termux/files/home/inject_st.py\n\n/data/data/com.termux/files/home/v71_inject_stage:\ntotal 4\n-rw-------. 1 u0_a264 u0_a264 513 Dec 28 12:16 inject_plan_v71.json\nZT\ntotal 20\ndrwxrwx--x  3 root sdcard_rw  4096 2026-12-29 19:06 .\ndrwxrwx--x 45 root sdcard_rw 12288 2026-12-29 22:59 ..\ndrwxrwx--x  3 root sdcard_rw  4096 2026-12-29 19:06 .termux\nYB_P88C_END\nYB_P88C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T18:53:13Z",
+    "elapsed_ms": 198,
+    "cmd_sha256": "cfd8bc125cae49c2",
+    "cmd_len": 334,
+    "cmd_head": "echo YB_P88C_BEGIN; echo M9BAK; ls -la $HOME/frida_backup/ 2"
+  }
+}
