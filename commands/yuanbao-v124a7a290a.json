@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V124A_BEGIN]; echo [V124A_BEGIN]; timeout 55 python3 -c '\nimport os,glob,time,collections,re\nH=os.path.expanduser(\"~\");NOW=time.time()\np=[q for q in glob.glob(H+\"/*\") if os.path.isfile(q) and q.lower().endswith(\".png\")]\nprint(\"[PNG] count=\",len(p),\"bytes=\",sum(os.path.getsize(q) for q in p))\nprint(\"[OLD168]\",sum(1 for q in p if NOW-os.path.getmtime(q)>7*86400),\"[FRESH24]\",sum(1 for q in p if NOW-os.path.getmtime(q)<86400))\nprint(\"[BIG]\",sorted([(os.path.getsize(q),os.path.basename(q)) for q in p],reverse=True)[:10])\nprint(\"[NAMES]\",sorted(os.path.basename(q) for q in p)[:90])\nprint(\"[TOP]\",sum(1 for q in glob.glob(H+\"/*\") if os.path.isfile(q)))\n' </dev/null; echo [V124A_END]; echo END; echo [V124A_END]; echo END"
+}
