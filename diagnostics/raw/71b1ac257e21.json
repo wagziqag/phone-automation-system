@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:52:21Z",
+  "schema_version": "2",
+  "cmd_id": "71b1ac257e21",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "71b1ac257e21",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V102B_BEGIN]\n[V102B_BEGIN]\n---DECL---\nandroid:name=\".BootReceiver\"\nandroid:name=\".CapsuleAccessibilityService\"\nandroid:name=\".DesktopActivity\"\nandroid:name=\".FaceActivity\"\nandroid:name=\".GuardService\"\nandroid:name=\".L2DOverlayService\"\nandroid:name=\".MenuEditActivity\"\nandroid:name=\".ModelPreviewActivity\"\nandroid:name=\".OverlayService\"\nandroid:name=\".PanelActivity\"\nandroid:name=\".RecProbe\"\nandroid:name=\".SettingsActivity\"\nandroid:name=\".VoiceHudActivity\"\nandroid:name=\".VoiceService\"\nandroid:name=\".VoskWakeReceiver\"\n---RECEIVER---\n28:            <intent-filter>\n29:                <action android:name=\"android.intent.action.MAIN\" />\n31:            </intent-filter>\n57:            <intent-filter>\n58:                <action android:name=\"android.accessibilityservice.AccessibilityService\" />\n59:            </intent-filter>\n77:      <receiver android:name=\".VoskWakeReceiver\" android:exported=\"true\">\n78:    <intent-filter><action android:name=\"com.lx04.capsule.VOSK_START\"/><action android:name=\"com.lx04.capsule.VOSK_STOP\"/><action android:name=\"com.lx04.capsule.VOSK_GRAMMAR\"/></intent-filter>\n79:  </receiver>\n80:      <receiver android:name=\".BootReceiver\" android:exported=\"true\">\n81:        <intent-filter>\n82:            <action android:name=\"android.intent.action.BOOT_COMPLETED\" />\n83:            <action android:name=\"android.intent.action.LOCKED_BOOT_COMPLETED\" />\n84:            <action android:name=\"android.intent.action.QUICKBOOT_POWERON\" />\n85:            <action android:name=\"android.intent.action.MY_PACKAGE_REPLACED\" />\n86:        </intent-filter>\n87:      </receiver>\n---VERIFY---\necho \"[4b] verify classes\"\nfor C in RecServer RecProbe DesktopActivity FaceActivity CapsuleAccessibilityService; do\n  if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; fi\ndone\necho \"[5] package\"\npython3 - \"$OUT\" <<'EOF'\nimport sys, zipfile, shutil, os\nout = sys.argv[1]\nsrc = os.path.join(out, 'base.apk'); dst = os.path.join(out, 'unsigned.apk')\n---NONE---\n[V102B_END]\nEND\n[V102B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:52:17Z",
+    "elapsed_ms": 75,
+    "cmd_sha256": "baa15a56d742eec4",
+    "cmd_len": 407,
+    "cmd_head": "echo [V102B_BEGIN]; echo [V102B_BEGIN]; timeout 55 sh -c 'C="
+  }
+}
