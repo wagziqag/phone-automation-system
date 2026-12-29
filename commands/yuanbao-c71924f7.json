@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79E_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 100; echo; echo PERM; timeout 8 adb exec-out cat $F/perm.json 2>/dev/null|head -c 135; echo; echo L2DON; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; echo YB_P79E_END; echo YB_P79E_SEND_END",
+  "cmd": "echo YB_P79E_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 100; echo; echo PERM; timeout 8 adb exec-out cat $F/perm.json 2>/dev/null|head -c 135; echo; echo L2DON; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; echo YB_P79E_END; echo YB_P79E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:11:06Z",
+  "request_id": "c71924f7-1cab-4601-ac53-59c4cd1882b6"
+}
