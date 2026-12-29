@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90P_BEGIN; echo FPID; timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"; echo; echo CMD; F=$(timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"|tr -d \"\\r\"|awk \"{print \\$1}\"); timeout 8 adb exec-out \"cat /proc/$F/cmdline 2>/dev/null|base64 -w0\"; echo; echo MPID; timeout 8 adb exec-out \"pidof com.xiaomi.micolauncher 2>/dev/null\"; echo; echo YB_P90P_END; echo YB_P90P_SEND_END",
+  "cmd": "echo YB_P90P_BEGIN; echo FPID; timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"; echo; echo CMD; F=$(timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"|tr -d \"\\r\"|awk \"{print \\$1}\"); timeout 8 adb exec-out \"cat /proc/$F/cmdline 2>/dev/null|base64 -w0\"; echo; echo MPID; timeout 8 adb exec-out \"pidof com.xiaomi.micolauncher 2>/dev/null\"; echo; echo YB_P90P_END; echo YB_P90P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:19:18Z",
+  "request_id": "1446137e-ea7b-4352-956b-240e866643cf"
+}
