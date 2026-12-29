@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "a9579dbb493d",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P81D_BEGIN\nKWSLOG\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 457, in __init__\n    self.server_bind()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/server.py\", line 148, in server_bind\n    socketserver.TCPServer.server_bind(self)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 478, in server_bind\n    self.socket.bind(self.server_address)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 98] Address already in use\nG2GREP\nYB_P81D_END\nYB_P81D_SEND_END\n",
+  "output_b64": "WUJfUDgxRF9CRUdJTgpLV1NMT0cKICBGaWxlICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2xpYi9weXRob24zLjE0L3NvY2tldHNlcnZlci5weSIsIGxpbmUgNDU3LCBpbiBfX2luaXRfXwogICAgc2VsZi5zZXJ2ZXJfYmluZCgpCiAgICB+fn5+fn5+fn5+fn5+fn5+Xl4KICBGaWxlICIvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2xpYi9weXRob24zLjE0L2h0dHAvc2VydmVyLnB5IiwgbGluZSAxNDgsIGluIHNlcnZlcl9iaW5kCiAgICBzb2NrZXRzZXJ2ZXIuVENQU2VydmVyLnNlcnZlcl9iaW5kKHNlbGYpCiAgICB+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+Xl5eXl5eCiAgRmlsZSAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9saWIvcHl0aG9uMy4xNC9zb2NrZXRzZXJ2ZXIucHkiLCBsaW5lIDQ3OCwgaW4gc2VydmVyX2JpbmQKICAgIHNlbGYuc29ja2V0LmJpbmQoc2VsZi5zZXJ2ZXJfYWRkcmVzcykKICAgIH5+fn5+fn5+fn5+fn5+fn5eXl5eXl5eXl5eXl5eXl5eXl5eXl4KT1NFcnJvcjogW0Vycm5vIDk4XSBBZGRyZXNzIGFscmVhZHkgaW4gdXNlCkcyR1JFUApZQl9QODFEX0VORApZQl9QODFEX1NFTkRfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T08:19:36Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
