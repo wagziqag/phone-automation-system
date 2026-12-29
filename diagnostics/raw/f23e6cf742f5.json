@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:04:33Z",
+  "schema_version": "2",
+  "cmd_id": "f23e6cf742f5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f23e6cf742f5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P94F_BEGIN\nPS\n\nYB_P94F_END\nYB_P94F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:04:27Z",
+    "elapsed_ms": 123,
+    "cmd_sha256": "901c81bd84f33b14",
+    "cmd_len": 236,
+    "cmd_head": "echo YB_P94F_BEGIN; echo PS; timeout 8 adb exec-out \"grep -a"
+  }
+}
