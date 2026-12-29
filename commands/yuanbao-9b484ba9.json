@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo BRIDGE_GATE_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; D=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo FULL_JSON $([ -f $B/namespace_bridge_full.json ] && echo Y || echo N); echo FULL_CAND $(timeout 6 grep -c AP-cand $B/namespace_bridge_full.json </dev/null 2>/dev/null; true); echo CHECK_SRC $(timeout 6 grep -n \"namespace_bridge_full\\|BRIDGE 10\\|VIA\" $B/namespace_bridge_check.sh </dev/null 2>/dev/null | head -3 | tr \"\\n\" \"|\"); echo GATE_AGE $(( $(date +%s) - $(stat -c %Y $B/gate_chain_report.json </dev/null 2>/dev/null || echo 0) )); echo E999 $(tail -2 $D/state/auto_research_evidence.jsonl </dev/null 2>/dev/null | cut -c1-150 | tr \"\\n\" \"|\"); echo END",
+  "cmd": "echo BRIDGE_GATE_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; D=/storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo FULL_JSON $([ -f $B/namespace_bridge_full.json ] && echo Y || echo N); echo FULL_CAND $(timeout 6 grep -c AP-cand $B/namespace_bridge_full.json </dev/null 2>/dev/null; true); echo CHECK_SRC $(timeout 6 grep -n \"namespace_bridge_full\\|BRIDGE 10\\|VIA\" $B/namespace_bridge_check.sh </dev/null 2>/dev/null | head -3 | tr \"\\n\" \"|\"); echo GATE_AGE $(( $(date +%s) - $(stat -c %Y $B/gate_chain_report.json </dev/null 2>/dev/null || echo 0) )); echo E999 $(tail -2 $D/state/auto_research_evidence.jsonl </dev/null 2>/dev/null | cut -c1-150 | tr \"\\n\" \"|\"); echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:28:53Z",
+  "request_id": "9b484ba9-22e9-429d-b3eb-c25d15c4ab0c"
+}
