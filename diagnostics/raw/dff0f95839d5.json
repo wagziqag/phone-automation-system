@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:19:47Z",
+  "schema_version": "2",
+  "cmd_id": "dff0f95839d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dff0f95839d5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P127\nPUT_OK\nCLEAR_BEGIN DEPTH 897 MY_UID 10264\nSAMPLE_KILL 5 DEPTH_AFTER 892\nFULL_KILL 892 REST 0\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/Sesame-AG/backup/p127_clear.py\", line 61, in <module>\n    r = subprocess.run([\"su\", \"-c\", \"echo SU_OK; id -u\"], capture_output=True, text=True,\n                       timeout=14, stdin=subprocess.DEVNULL)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 557, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1221, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 2152, in _commEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:19:42Z",
+    "elapsed_ms": 19647,
+    "cmd_sha256": "52b08cfd05528bf8",
+    "cmd_len": 1685,
+    "cmd_head": "echo SES_P127; B=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
