@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T13:11:14Z",
+  "schema_version": "2",
+  "cmd_id": "55a4a1b3f81a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "55a4a1b3f81a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P85F_BEGIN\nZT\ntotal 20\ndrwxrwx--x  3 root sdcard_rw  4096 2026-12-29 19:06 .\ndrwxrwx--x 45 root sdcard_rw 12288 2026-12-29 21:04 ..\ndrwxrwx--x  3 root sdcard_rw  4096 2026-12-29 19:06 .termux\nMAG\n/data/adb/modules:\n.\n..\nlx04-overlay-gate\nlx04-tune\n\n/data/adb/service.d:\n.\n..\n98-lx-hook.sh\n99-lx-sayd.sh\n99-lx-sayd.sh.bak_miko_v3\n99-lx-sayd.sh.bak_s1\n99-lx-sayd.sh.bak_s10\n99-lxvoice.sh\n99-lxvoice.sh.bak.20261210\n99-lxvoice.sh.bak.v7.1796884249\nFOCUS\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=andr\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=and\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=andr\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=andr\nYB_P85F_END\nYB_P85F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T13:10:42Z",
+    "elapsed_ms": 471,
+    "cmd_sha256": "bcf2773d87c03cc8",
+    "cmd_len": 385,
+    "cmd_head": "echo YB_P85F_BEGIN; echo ZT; timeout 10 adb shell \"ls -la /s"
+  }
+}
