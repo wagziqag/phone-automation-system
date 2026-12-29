@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V133B_BEGIN]; echo [V133B_BEGIN]; timeout 55 python3 -c '\nimport os,glob,json,collections,re\nR=\"/data/data/com.termux/files/usr/share/TERMUX_AGENT\" if os.path.isdir(\"/data/data/com.termux/files/usr/share/TERMUX_AGENT\") else \"\"\nH=os.path.expanduser(\"~\")\nc=[p for p in glob.glob(H+\"/*\") if os.path.isfile(p) and os.path.getsize(p)<300000 and (\"termux-agent\" in open(p,encoding=\"utf-8\",errors=\"replace\").read()[:4000])]\nprint(\"[HOME_AGENT_FILES]\",len(c),[os.path.basename(p) for p in c][:20])\nfor n in (\"MANIFEST\",\"manifest.json\",\"VERSION\",\"state.json\"):\n p=H+\"/\"+n;print(\"[MF]\",n,os.path.getsize(p) if os.path.exists(p) else -1)\nprint(\"[S1_STATE]\",open(H+\"/hygiene_stage_v111/advance_v131/S1_P0_MANIFEST_V131.json\",encoding=\"utf-8\").read()[:600])\n' </dev/null; echo [V133B_END]; echo END; echo [V133B_END]; echo END"
+}
