@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "544ad8acb2f9",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P80L_BEGIN\nSTARTKWS\nLP=$H/.kwsd2.lock\n  OP=$(cat \"$LP\" 2>/dev/null)\necho $$ > \"$LP\"\nexec $P/bin/python3 $H/kwsd2.py --pcm-dir \"$KWS_PCM_DIR\" --kw \"$KWS_KW\" --on-wake \"$KWS_ON_WAKE\" --log \"$KWS_LOG\" --seg \"$KWS_SEG\" --score \"$KWS_SCORE\" --t\nGREPNONSIL\n/data/data/com.termux/files/home/regression_wake.py\n/data/data/com.termux/files/home/kwsd_dbg.py\n/data/data/com.termux/files/home/__pycache__/kwsd2.py.cpython-314.pyc\n/data/data/com.termux/files/home/__pycache__/kwsd2.cpython-314.pyc\nYB_P80L_END\nYB_P80L_SEND_END\n",
+  "output_b64": "WUJfUDgwTF9CRUdJTgpTVEFSVEtXUwpMUD0kSC8ua3dzZDIubG9jawogIE9QPSQoY2F0ICIkTFAiIDI+L2Rldi9udWxsKQplY2hvICQkID4gIiRMUCIKZXhlYyAkUC9iaW4vcHl0aG9uMyAkSC9rd3NkMi5weSAtLXBjbS1kaXIgIiRLV1NfUENNX0RJUiIgLS1rdyAiJEtXU19LVyIgLS1vbi13YWtlICIkS1dTX09OX1dBS0UiIC0tbG9nICIkS1dTX0xPRyIgLS1zZWcgIiRLV1NfU0VHIiAtLXNjb3JlICIkS1dTX1NDT1JFIiAtLXQKR1JFUE5PTlNJTAovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9yZWdyZXNzaW9uX3dha2UucHkKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUva3dzZF9kYmcucHkKL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvX19weWNhY2hlX18va3dzZDIucHkuY3B5dGhvbi0zMTQucHljCi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL19fcHljYWNoZV9fL2t3c2QyLmNweXRob24tMzE0LnB5YwpZQl9QODBMX0VORApZQl9QODBMX1NFTkRfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T08:14:05Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
