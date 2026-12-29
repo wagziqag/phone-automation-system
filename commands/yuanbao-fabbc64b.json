@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94B_BEGIN; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw /sdcard/MiKO/hook.conf /data/local/tmp/v24.js 2>/dev/null\"|cut -c1-120; echo CONF; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo V24; timeout 8 adb exec-out \"grep -acE \\\"asrRequest|byte|pcm.raw\\\" /data/local/tmp/v24.js 2>/dev/null\"; echo YB_P94B_END; echo YB_P94B_SEND_END",
+  "cmd": "echo YB_P94B_BEGIN; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw /sdcard/MiKO/hook.conf /data/local/tmp/v24.js 2>/dev/null\"|cut -c1-120; echo CONF; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo V24; timeout 8 adb exec-out \"grep -acE \\\"asrRequest|byte|pcm.raw\\\" /data/local/tmp/v24.js 2>/dev/null\"; echo YB_P94B_END; echo YB_P94B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:58:08Z",
+  "request_id": "fabbc64b-dac7-4dd8-9f38-128e50c3d35d"
+}
