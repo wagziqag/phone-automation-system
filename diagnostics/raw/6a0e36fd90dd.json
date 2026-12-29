@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:18:27Z",
+  "schema_version": "2",
+  "cmd_id": "6a0e36fd90dd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6a0e36fd90dd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P126\nZ_SU_OWNER\nSAMPLED 200 UID_DIST [('10264', 200)]\nMY_UID 10264\nZ_CAPSULE_PROC\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import glob; [print(f.split(\"/\")[2],open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")[:130]) for f in glob.glob(\"/proc/[0-9]*/cmdline\") if \"capsule.py\" in open(f,\"rb\").read().decode(\"utf8\",\"ignore\") and \" -c \" not in open(f,\"rb\").read().decode(\"utf8\",\"ignore\")]\n                                              Z_LOOP\n                    pass\n    return {\"ok\": True, \"removed\": len(items) - len(keep_items), \"blobs_removed\": removed,\n            \"total\": len(keep_items)}\n\n\n# ── 自动打点 ───────────────────────────────────────────────────────────\ndef _watch(interval=1800):\n    while True:\n        try:\n            r = snapshot(\"auto\", \"watcher\")\n            if not r.get(\"skipped\"):\n       END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:18:13Z",
+    "elapsed_ms": 341,
+    "cmd_sha256": "8df7219f96bef64a",
+    "cmd_len": 1094,
+    "cmd_head": "echo SES_P126; H=/data/data/com.termux/files/home/Sesame-AG;"
+  }
+}
