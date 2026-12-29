@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:25:50Z",
+  "schema_version": "2",
+  "cmd_id": "0006bf8a1f32",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0006bf8a1f32",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V104A_BEGIN]\n[V104A_BEGIN]\n== AtomicJson.java ==\n== BootReceiver.java ==\n== Bridge.java ==\n== CapsuleAccessibilityService.java ==\n== CapsuleMenu.java ==\n== CapsuleView.java ==\n== CtlServer.java ==\n== DesktopActivity.java ==\n== DesktopBridge.java ==\n== EarGate.java ==\n/** 采音门控：四态替代假零 + 偶数路软件增益（2 通道交错，真麦在偶数路）。A1 可回滚灰度。 */\n== FaceActivity.java ==\n== GuardService.java ==\n== IconScanner.java ==\n== InteractStore.java ==\n== L2DOverlayService.java ==\n== L2DStage.java ==\n== LauncherCmd.java ==\n== MemStore.java ==\n== MenuEditActivity.java ==\n== MenuStore.java ==\n== ModelPreviewActivity.java ==\n== ModelStore.java ==\n== MsgStore.java ==\n== NavActions.java ==\n== Obs.java ==\n== OverlayService.java ==\n== PanelActivity.java ==\n== PermProbe.java ==\n== PlayServer.java ==\n== RecProbe.java ==\n== RecServer.java ==\n== RootExec.java ==\n/** root 执行封装：走 su -c，2000ms 超时；失败返回 false，由调用方降级到无障碍通道。 */\n== SelfHeal.java ==\n== SettingsActivity.java ==\n== VersionStore.java ==\n== VoiceHook.java ==\n== VoiceHudActivity.java ==\n== VoiceService.java ==\n== VoskBridge.java ==\n== VoskWakeReceiver.java ==\n---NONE---\nEND\n[V104A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:25:47Z",
+    "elapsed_ms": 815,
+    "cmd_sha256": "56e092b3f2762fe9",
+    "cmd_len": 262,
+    "cmd_head": "echo [V104A_BEGIN]; echo [V104A_BEGIN]; timeout 40 sh -c 'D="
+  }
+}
