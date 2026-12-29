@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V92B_BEGIN]; echo [V92B_BEGIN]; timeout 55 sh -c 'adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; echo ---PERMBYTES---; wc -c \\$F/perm.json; echo ---UIFLAGS---; grep -o -E \\\"focusable=\\\\\\\"true\\\\\\\"|clickable=\\\\\\\"true\\\\\\\"|package=\\\\\\\"com.lx04.capsule\\\\\\\"\\\" \\$F/ui.xml | sort | uniq -c; echo ---PERMREF---; grep -l -E \\\"tier|perm.json|shizuku|a11y\\\" \\$F/*.py \\$F/res/*.js 2>/dev/null | tail -n 8; echo ---UICOUNT---; ls \\$F/ui*.xml | wc -l; echo ---NONE---\"'; echo [V92B_END]; echo END; echo [V92B_END]; echo END"
+}
