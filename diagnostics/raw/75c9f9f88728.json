@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:19:28Z",
+  "schema_version": "2",
+  "cmd_id": "75c9f9f88728",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "75c9f9f88728",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V134G_BEGIN]\n[V134G_BEGIN]\n[RUN] 1 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx04_play11': 'URLError', 'lx04_cfg': 'URLError'}\n[RUN] 2 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx04_play11': 'URLError', 'lx04_cfg': 'URLError'}\n[RUN] 3 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx04_play11': 'URLError', 'lx04_cfg': 'URLError'}\n[VERDICT] mi9= True lx04_play= False p0_closed= False\n[V134G_END]\nEND\n[V134G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:19:25Z",
+    "elapsed_ms": 8438,
+    "cmd_sha256": "ae0c4589e805be73",
+    "cmd_len": 1408,
+    "cmd_head": "echo [V134G_BEGIN]; echo [V134G_BEGIN]; timeout 55 python3 -"
+  }
+}
