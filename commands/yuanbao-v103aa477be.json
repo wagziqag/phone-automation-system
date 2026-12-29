@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V103A_BEGIN]; echo [V103A_BEGIN]; timeout 55 sh -c 'echo ---PYPKG---; python3 -c \"\nimport importlib.util as U\nfor m in [\\\"jieba\\\",\\\"pypinyin\\\",\\\"sherpa_onnx\\\",\\\"onnxruntime\\\",\\\"espeakng\\\"]:\n print(m, \\\"OK\\\" if U.find_spec(m) else \\\"MISS\\\")\n\"; echo ---TTSSCRIPTS---; ls $HOME/*.py 2>/dev/null | xargs -n1 basename | grep -i -E \"piper|tts|say|sherpa\" | tr \"\\n\" \" \"; echo; echo ---MODELDIR---; find $HOME -maxdepth 3 \\( -name \"*.onnx.json\" -o -name \"tokens.txt\" -o -name \"*.onnx\" -o -name \"espeak-ng-data\" -o -name \"lexicon.txt\" \\) 2>/dev/null | head -n 18; echo ---CFG---; cat $HOME/tts_cfg.json 2>/dev/null; echo ---NONE---'; echo [V103A_END]; echo END; echo [V103A_END]; echo END"
+}
