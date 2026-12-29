@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88Y_BEGIN; echo T0=$(date +%s); timeout 80 adb pull /data/local/tmp/frida16 $HOME/frida_backup/ 2>&1|tail -1|cut -c1-130; echo T1=$(date +%s); echo LS; ls -l $HOME/frida_backup/frida16 2>/dev/null|cut -c1-130; echo SH; sha256sum $HOME/frida_backup/frida16 2>/dev/null|cut -c1-30; echo YB_P88Y_END; echo YB_P88Y_SEND_END",
+  "cmd": "echo YB_P88Y_BEGIN; echo T0=$(date +%s); timeout 80 adb pull /data/local/tmp/frida16 $HOME/frida_backup/ 2>&1|tail -1|cut -c1-130; echo T1=$(date +%s); echo LS; ls -l $HOME/frida_backup/frida16 2>/dev/null|cut -c1-130; echo SH; sha256sum $HOME/frida_backup/frida16 2>/dev/null|cut -c1-30; echo YB_P88Y_END; echo YB_P88Y_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:05:17Z",
+  "request_id": "68fa5715-0053-4d58-81f2-3775f041c02c"
+}
