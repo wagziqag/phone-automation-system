@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:05:58Z",
+  "schema_version": "2",
+  "cmd_id": "d61ebe709f56",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d61ebe709f56",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P92D_BEGIN\nBAK\n98-lx-hook.sh\nMANIFEST.json\ncap.js\nfrida-inject\nfrida16\nhook.js\nhook2.js\nhook3.js\nhook_keep.sh\nhook_keep_v2.sh\nhook_keep_v21.sh\nv12.js\nv13.js\nv13_methods.txt\nv14.js\nCFG\n{\"mode\": \"auto\", \"max\": 10, \"sid\": 13, \"threads\": 4}\nGWH\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_erro\nYB_P92D_END\nYB_P92D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:05:53Z",
+    "elapsed_ms": 57,
+    "cmd_sha256": "f767b2a9d086095b",
+    "cmd_len": 261,
+    "cmd_head": "echo YB_P92D_BEGIN; echo BAK; ls -1 $HOME/frida_backup/ 2>/d"
+  }
+}
