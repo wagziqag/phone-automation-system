@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:37:41Z",
+  "schema_version": "2",
+  "cmd_id": "892ed09d47b1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "892ed09d47b1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V85A_BEGIN]\n[V85A_BEGIN]\n4:v1 的问题：worldgen 自己构造完整 world 并 push 到 CtlServer，\n5:和 pairstep / game / wguard 抢写，互相覆盖，objects 无 name。\n8:  scene / note / greet / haru 的 mood+intent\n21:    with urllib.request.urlopen(url, timeout=timeout) as r:\n27:                \" id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER, gen INTEGER,\"\n39:    gen = int(evo.get(\"gen\") or 0)\n40:    con.execute(\"INSERT INTO snapshots(ts,gen,live,samples,hist) VALUES(?,?,?,?,?)\",\n41:                (int(time.time()), gen, json.dumps(live), len(evo.get(\"samples\") or []),\n42:                 json.dumps(evo.get(\"hist\") or [])))\n56:        \"greet\": GREETS[n % len(GREETS)] if n % 3 == 0 else \"\",\n61:    body = json.dumps(patch, ensure_ascii=False).encode()\n64:    with urllib.request.urlopen(req, timeout=12) as r:\n---SIZE---\n3458 /data/data/com.termux/files/home/worldgen.py\n[V85A_END]\nEND\n[V85A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T02:37:37Z",
+    "elapsed_ms": 48,
+    "cmd_sha256": "f36e9c9d97b58754",
+    "cmd_len": 267,
+    "cmd_head": "echo [V85A_BEGIN]; echo [V85A_BEGIN]; timeout 55 sh -c 'grep"
+  }
+}
