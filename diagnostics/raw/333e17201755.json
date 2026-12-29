@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:33:16Z",
+  "schema_version": "2",
+  "cmd_id": "333e17201755",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "333e17201755",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V140C_BEGIN]\n[V140C_BEGIN]\n[RTT3] {'kws50': [18.9, 2.7, 2.6], 'asr14': [3.0, 4.1, 2.6], 'vits18': [4.5, 4.0, 10.2], 'lx_play11': [18.6, 17.3, 20.7], 'lx_cfg': [25.7, 23.1, 32.5], 'edge15': [7.4, 9.3, 3.8]}\n[SRC] 99-tts.sh 22\n[L] 2 # 99-tts.sh — MI9 TTS 守护（piper 已全部移除）\n[L] 3 #   18918 sherpa 本地 VITS（主）\n[L] 7 export LD_LIBRARY_PATH=$PREFIX/lib/python3.14/site-packages/sherpa_onnx/lib:$PREFIX/lib\n[L] 11 echo \"[$(date)] guard start (piper removed, edge-tts fallback)\" >> $LOG\n[L] 13 if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1; then\n[L] 14 echo \"[$(date)] restart sherpa 18918\" >> $LOG\n[L] 15 ( cd $HOME && setsid nohup $PREFIX/bin/python3 $HOME/sherpa_tts_server.py >> $HOME/tts18.out 2>&1 < /dev/null & )\n[L] 21 sleep 40\n[SRC] sayd_lx04.py 353\n[L] 5 GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n[L] 17 capsule 自带 127.0.0.1:18911/play?path=<绝对路径> 正常出声。\n[L] 36 CACHE = OUT + '/cache'\n[L] 42 CAPSULE = 'http://127.0.0.1:18911'\n[L] 54 _stat = {'api': 0, 'hit': 0, 'miss': 0, 'synth_ms': 0, 'play_ms': 0, 'interrupt': 0}\n[L] 96 # ---------------- sherpa 兜底 ----------------\n[L] 104 import sherpa_onnx\n[L] 106 cfg = sherpa_onnx.OfflineTtsConfig(\n[L] 107 model=sherpa_onnx.OfflineTtsModelConfig(\n[L] 108 vits=sherpa_onnx.OfflineTtsVitsModelConfig(\n[L] 113 _tts = sherpa_onnx.OfflineTts(cfg)\n[L] 114 log('sherpa ready load=%.1fs' % (time.time() - t0))\n[L] 124 try:  # REMOTE_TTS：MI9 上的 edge-tts，约 1.8s；本机 sherpa 一句 17s，不可用\n[L] 126 _u = 'http://192.168.43.166:18915/tts?text=' + urllib.parse.quote(text)\n[L] 127 _c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\n[L] 166 body = urllib.request.urlopen(url, timeout=90).read(64).decode('utf-8', 'ignore')\n[SRC] mic_upstream_bridge.py 307\n[L] 8 LX04 capsule VoiceService 落盘 seg_*.pcm（2 通道交错，偶数位真麦 rms 9~22）\n[L] 12 MI9 kws_server.py :19050 → sherpa-onnx KeywordSpotter → /dev?kind=wake\n[L] 15 kws_server.py 已有 POST /mic、GET /health(chunks/hits/last_rms)、GET /reset；\n[L] 16 ~/kws-model/ 五文件齐备；MI9 sherpa_onnx/onnxruntime/paho 全 True；\n[L] 42 ADB = \"adb -s 192.168.43.103:5555\"\n[L] 44 LOCAL_DIR = os.path.expanduser(\"~/mic_seg_cache\")\n[L] 46 KWS_URL = os.environ.get(\"KWS_MIC_URL\", \"http://127.0.0.1:19050/mic\")\n[L] 100 def sh(cmd, timeout=20):\n[L] 104 timeout=timeout)\n[L] 107 return -99, \"\", \"timeout\"\n[L] 118 真机依据：mic_bridge_run.log 连续 `adb_ls_fail: adb: device '192.168.43.103:5555' not found`\n[L] 125 rc, out, err = sh(\"adb connect 192.168.43.103:5555\", 12)\n[L] 130 cmd = \"%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'\" % (ADB, REMOTE_DIR, limit)\n[L] 156 with urllib.request.urlopen(req, timeout=6) as r:\n[L] 167 return {\"ok\": False, \"why\": note or \"no_seg\", \"posted\": 0, \"detail\": []}\n[L] 171 seq = os.path.basename(r).replace(\"seg_\", \"\").replace(\".pcm\", \"\")\n[FRIDA_MI9] done\n\n[V140C_END]\nEND\n[V140C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:33:11Z",
+    "elapsed_ms": 484,
+    "cmd_sha256": "8d8123e71fedeaac",
+    "cmd_len": 1447,
+    "cmd_head": "echo [V140C_BEGIN]; echo [V140C_BEGIN]; timeout 55 python3 -"
+  }
+}
