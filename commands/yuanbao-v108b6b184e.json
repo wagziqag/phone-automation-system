@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V108B_BEGIN]; echo [V108B_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule_clean_v105; echo ---JAVACERR---; grep -i \"error\" $D/build/javac.log | tail -n 6; echo ---JAVAC2ERR---; grep -i \"error\" $D/build/javac2.log | tail -n 4; echo ---V105RES---; find $D/res -type f | sed \"s|$D/||\" | tr \"\\n\" \" \"; echo; echo ---LX04RES---; adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; ls \\$F/res | tr \\\"\\\\n\\\" \\\" \\\"; echo; sed -n \"1,2p\" \\$F/avatar.json 2>/dev/null\"; echo ---NONE---'; echo [V108B_END]; echo END; echo [V108B_END]; echo END"
+}
