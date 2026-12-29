@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79G_BEGIN; echo LOGS; timeout 12 adb shell \"ls -l /data/data/com.termux/files/home/*.log /data/data/com.termux/files/home/*.out 2>/dev/null\"|grep -iE \"kwsd|wake|daemon|mic|turn\"|head -12|cut -c1-145; echo PROC; timeout 12 adb shell \"ls /proc/*/cmdline 2>/dev/null\"|head -1; timeout 12 adb shell ps -A 2>/dev/null|grep -icE \"python|daemon|asr|say|wake\"|head -1; echo YB_P79G_END; echo YB_P79G_SEND_END",
+  "cmd": "echo YB_P79G_BEGIN; echo LOGS; timeout 12 adb shell \"ls -l /data/data/com.termux/files/home/*.log /data/data/com.termux/files/home/*.out 2>/dev/null\"|grep -iE \"kwsd|wake|daemon|mic|turn\"|head -12|cut -c1-145; echo PROC; timeout 12 adb shell \"ls /proc/*/cmdline 2>/dev/null\"|head -1; timeout 12 adb shell ps -A 2>/dev/null|grep -icE \"python|daemon|asr|say|wake\"|head -1; echo YB_P79G_END; echo YB_P79G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:32:03Z",
+  "request_id": "b4d54863-4caa-436b-8b31-7a54d980fb0e"
+}
