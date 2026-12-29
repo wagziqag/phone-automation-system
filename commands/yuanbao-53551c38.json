@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92BW_BEGIN; ls -l $HOME/brain_feed.py|cut -c1-115; sha256sum $HOME/brain_feed.py|cut -c1-18; timeout 40 python3 $HOME/brain_feed.py --dry-run \"ping\" 2>&1|head -4; echo YB_P92BW_END; echo YB_P92BW_SEND_END",
+  "cmd": "echo YB_P92BW_BEGIN; ls -l $HOME/brain_feed.py|cut -c1-115; sha256sum $HOME/brain_feed.py|cut -c1-18; timeout 40 python3 $HOME/brain_feed.py --dry-run \"ping\" 2>&1|head -4; echo YB_P92BW_END; echo YB_P92BW_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:25:52Z",
+  "request_id": "53551c38-46e5-4cfe-8c76-a399ecf70931"
+}
