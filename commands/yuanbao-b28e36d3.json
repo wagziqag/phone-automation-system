@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76J_BEGIN; echo WORLD; curl -s --max-time 4 http://192.168.43.103:18917/world|head -c 280; echo; echo DEV; curl -s --max-time 4 http://192.168.43.103:18917/dev|head -c 140; echo; echo WD_LAN; curl -s --max-time 4 http://192.168.43.166:18931/health|head -c 160; echo; echo WD_LOCAL; curl -s --max-time 4 http://127.0.0.1:18931/health|head -c 160; echo; echo YB_P76J_END; echo YB_P76J_SEND_END",
+  "cmd": "echo YB_P76J_BEGIN; echo WORLD; curl -s --max-time 4 http://192.168.43.103:18917/world|head -c 280; echo; echo DEV; curl -s --max-time 4 http://192.168.43.103:18917/dev|head -c 140; echo; echo WD_LAN; curl -s --max-time 4 http://192.168.43.166:18931/health|head -c 160; echo; echo WD_LOCAL; curl -s --max-time 4 http://127.0.0.1:18931/health|head -c 160; echo; echo YB_P76J_END; echo YB_P76J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T03:00:53Z",
+  "request_id": "b28e36d3-4928-48cf-bb4d-4ae16bd372c0"
+}
