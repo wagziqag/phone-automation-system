@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V103A_BEGIN]; echo [V103A_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule_clean_v105; echo ---V105TREE---; find $D -maxdepth 3 -type f 2>/dev/null | sed \"s|$HOME/||\" | tail -n 30; echo ---PIPERFE---; python3 -c \"\nimport os\np=os.path.expanduser(\\\"~/capsule_clean_v105/tools/PIPER_FE_V105.json\\\")\nprint(open(p,encoding=\\\"utf-8\\\").read()[:1400] if os.path.exists(p) else \\\"MISS\\\")\n\"; echo ---PATCHHEAD---; sed -n \"1,30p\" $D/tools/ttsd_kokoro.py.fix_v105.patch 2>/dev/null; echo ---NONE---'; echo [V103A_END]; echo END; echo [V103A_END]; echo END"
+}
