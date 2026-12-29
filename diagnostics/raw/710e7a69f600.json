@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:10:37Z",
+  "schema_version": "2",
+  "cmd_id": "710e7a69f600",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "710e7a69f600",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V134D_BEGIN]\n[V134D_BEGIN]\n[APK] /sdcard/capsule.apk 4293563\n[INSTALL] Performing Streamed Install\nSuccess\n[PM_PATH] package:/data/app/com.lx04.capsule-pB6VGbnOXH8TPvlh9JM13A==/base.apk\n[PGREP] \n[PORTS] {'play11': ('URLError', ''), 'cfg': ('URLError', ''), 'desk': ('URLError', ''), 'world': ('URLError', '')}\n[MF] 419\n[V134D_END]\nEND\n[V134D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:10:30Z",
+    "elapsed_ms": 10969,
+    "cmd_sha256": "a9c3982e29ecb580",
+    "cmd_len": 1646,
+    "cmd_head": "echo [V134D_BEGIN]; echo [V134D_BEGIN]; timeout 55 python3 -"
+  }
+}
