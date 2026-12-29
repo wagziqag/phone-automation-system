@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90C_BEGIN; echo CTRL; timeout 8 adb exec-out \"grep -anE \\\"function ov|ov =|18901|http|fetch|socket|X-Data|nlpTts|asrPartial|sendEvent|setWakeup|setNewSession|wakeupHandle|V14_READY\\\" /data/local/tmp/v14.js 2>/dev/null|head -30|base64 -w0\"; echo; echo YB_P90C_END; echo YB_P90C_SEND_END",
+  "cmd": "echo YB_P90C_BEGIN; echo CTRL; timeout 8 adb exec-out \"grep -anE \\\"function ov|ov =|18901|http|fetch|socket|X-Data|nlpTts|asrPartial|sendEvent|setWakeup|setNewSession|wakeupHandle|V14_READY\\\" /data/local/tmp/v14.js 2>/dev/null|head -30|base64 -w0\"; echo; echo YB_P90C_END; echo YB_P90C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:59:04Z",
+  "request_id": "4b659c65-e90e-459e-a851-50fd265190c0"
+}
