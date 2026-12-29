@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90O_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v14.js 2>/dev/null\"|cut -c1-110; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v14.js 2>/dev/null\"|cut -c1-18; echo C; timeout 8 adb exec-out \"grep -c V14_READY /data/local/tmp/v14.js 2>/dev/null\"; echo C18901; timeout 8 adb exec-out \"grep -c 18901 /data/local/tmp/v14.js 2>/dev/null\"; echo YB_P90O_END; echo YB_P90O_SEND_END",
+  "cmd": "echo YB_P90O_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v14.js 2>/dev/null\"|cut -c1-110; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v14.js 2>/dev/null\"|cut -c1-18; echo C; timeout 8 adb exec-out \"grep -c V14_READY /data/local/tmp/v14.js 2>/dev/null\"; echo C18901; timeout 8 adb exec-out \"grep -c 18901 /data/local/tmp/v14.js 2>/dev/null\"; echo YB_P90O_END; echo YB_P90O_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:17:49Z",
+  "request_id": "e9d6c3a9-4376-4e8d-8fa7-d261d83b4110"
+}
