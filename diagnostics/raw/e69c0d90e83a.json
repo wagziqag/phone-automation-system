@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:30:59Z",
+  "schema_version": "2",
+  "cmd_id": "e69c0d90e83a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e69c0d90e83a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P82D_BEGIN\nLIVE\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 46473, \"hits\": 0, \"last_rms\": 347.7, \"vad_rms\": 600}\n{\"ts\":1798533053,\"rms\":15,\"peak\":25,\"quiet\":2080,\"thr\":200,\"floor\":60,\"ring\":\"15,15,15,15,15,15,15,15\",\"state\":\"gated\",\"paused\":false}\nCAPTAIL\n12-29 16:30:52 l2d AV GAIT_STOP\n12-29 16:30:53 [EV] ev=seg rss_before=112 rss_after=101 switch_result=ok reason=seq=983352_n=48000_rms=15_peak=25 cfg_hash=f6d04908 avail=210\n12-29 16:30:53 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n12-29 16:30:53 [EV] ev=seg rss_before=112 rss_after=100 switch_result=ok reason=seq=983353_n=48000_rms=15_peak=24 cfg_hash=f6d04908 avail=209\nYB_P82D_END\nYB_P82D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:30:54Z",
+    "elapsed_ms": 552,
+    "cmd_sha256": "6b129e9cfb455994",
+    "cmd_len": 398,
+    "cmd_head": "echo YB_P82D_BEGIN; echo LIVE; curl -s --max-time 3 http://1"
+  }
+}
