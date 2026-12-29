@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79M_BEGIN; H=/data/data/com.termux/files/home; echo GREP; timeout 14 adb shell \"grep -l WAKE_HIT $H/*.log 2>/dev/null\"|head -5; echo ASRLISTEN; timeout 12 adb exec-out tail -c 3000 $H/wake.log 2>/dev/null|grep -oiE \"asr-listen|ask|say|reply|wake\"|sort|uniq -c|head -10; echo YB_P79M_END; echo YB_P79M_SEND_END",
+  "cmd": "echo YB_P79M_BEGIN; H=/data/data/com.termux/files/home; echo GREP; timeout 14 adb shell \"grep -l WAKE_HIT $H/*.log 2>/dev/null\"|head -5; echo ASRLISTEN; timeout 12 adb exec-out tail -c 3000 $H/wake.log 2>/dev/null|grep -oiE \"asr-listen|ask|say|reply|wake\"|sort|uniq -c|head -10; echo YB_P79M_END; echo YB_P79M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:23:20Z",
+  "request_id": "86dbe3a0-81c5-4ca5-890a-f9f4951a32f5"
+}
