@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V115A_BEGIN]; echo [V115A_BEGIN]; timeout 40 sh -c 'H=$HOME; echo ---TARGET---; for f in .yb54a.sh .yb54a3_mi.py; do echo \"$f size=$(stat -c %s $H/$f 2>/dev/null || echo -1) age_s=$(( $(date +%s) - $(stat -c %Y $H/$f 2>/dev/null || echo 0) ))\"; done; echo ---WHOREFS---; grep -lF \".yb54a3_mi.py\" $H/*.sh $H/*.py $H/.yb*.sh $H/.yb*.py 2>/dev/null | sed \"s|$H/||\" | tail -n 12; echo ---NONE---'; echo [V115A_END]; echo END; echo [V115A_END]; echo END"
+}
