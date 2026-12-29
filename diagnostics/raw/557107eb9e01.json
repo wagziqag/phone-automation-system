@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:58:36Z",
+  "schema_version": "2",
+  "cmd_id": "557107eb9e01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "557107eb9e01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V133B_BEGIN]\n[V133B_BEGIN]\n[HOME_AGENT_FILES] 14 ['_f19.json', '_d18.json', '_deploy_new.sh', '_e19.json', '_t214.json', '_f17.json', '_r2.json', '_g18.json', '_k20.json', '_fin.json', '_ta.json', '_vr.json', '_c18.json', '_h20.json']\n[MF] MANIFEST -1\n[MF] manifest.json -1\n[MF] VERSION -1\n[MF] state.json 6299\n[S1_STATE] {\n \"schema\": \"s1_p0_v131.2\",\n \"applied\": true,\n \"ts\": 1798573492,\n \"actions\": [\n  {\n   \"act\": \"guard_start_vits\",\n   \"note\": \"proc cmdline精确核对后无守护, 直接setsid拉起\"\n  },\n  {\n   \"act\": \"c2_manifest_backfill\",\n   \"count\": 5,\n   \"bytes\": 5910\n  },\n  {\n   \"act\": \"start_gateways\",\n   \"out\": \"start-gateways.sh: 60: Syntax error: \\\"(\\\" unexpected\\n\"\n  },\n  {\n   \"act\": \"start_gateways_bash\",\n   \"out\": \"===== AUTOSTART BEGIN mode=start =====\\n[SKIP] dsh-direct-keep already up\\n[SKIP] omni-gateway already up\\n[SKIP] omni-gw-keep already up\\n[SKIP] mqtt-broker already up\\n[SKIP] deskbus already up\\n[SKIP] kws\n[V133B_END]\nEND\n[V133B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:58:32Z",
+    "elapsed_ms": 452,
+    "cmd_sha256": "f01ac84797c84ba4",
+    "cmd_len": 819,
+    "cmd_head": "echo [V133B_BEGIN]; echo [V133B_BEGIN]; timeout 55 python3 -"
+  }
+}
