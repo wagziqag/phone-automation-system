@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:18:38Z",
+  "schema_version": "2",
+  "cmd_id": "f53fcbc36048",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f53fcbc36048",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P90O_BEGIN\nLS\n-rw-rw-rw- 1 root root 6660 2026-12-30 02:56 /data/local/tmp/v14.js\nSH\n8476ca3be8ba22e0bc\nC\n1\nC18901\n0\nYB_P90O_END\nYB_P90O_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:18:33Z",
+    "elapsed_ms": 367,
+    "cmd_sha256": "551c803964979c7e",
+    "cmd_len": 413,
+    "cmd_head": "echo YB_P90O_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /"
+  }
+}
