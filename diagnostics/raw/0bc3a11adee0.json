@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:11:49Z",
+  "schema_version": "2",
+  "cmd_id": "0bc3a11adee0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0bc3a11adee0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107E_BEGIN]\n[V107E_BEGIN]\n[V107E_JSON] {\"cfg\": [200, \"{\\\"cap\\\":1,\\\"ts\\\":1798534265341}\"], \"desk\": 200, \"dev\": \"{\\\"ok\\\":true,\\\"seq\\\":0,\\\"kind\\\":\\\"none\\\",\\\"state\\\":\\\"idle\\\",\\\"ts\\\":0}\", \"dump\": \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.lx04.capsule\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"\\u80f6\\u56ca\\u83dc\\u5355\\u7f16\\u8f91\\\",\\\"cls\\\":\\\"TextView\\\",\\\"click\\\":false,\", \"gw\": 200, \"kw\": 200, \"piper\": 0, \"pp\": 200, \"vits\": 200, \"world\": 200}\n[V107E_END]\nEND\n[V107E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:11:41Z",
+    "elapsed_ms": 492,
+    "cmd_sha256": "4bd8f445e4ff9a08",
+    "cmd_len": 825,
+    "cmd_head": "echo [V107E_BEGIN]; echo [V107E_BEGIN]; timeout 30 python3 -"
+  }
+}
