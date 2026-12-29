@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V98C_BEGIN]; echo [V98C_BEGIN]; timeout 55 sh -c 'echo ---ROUTE---; grep -n -E \"GO_HOME|GO_WORK|parseClause|opSet\" $HOME/capsule/src/com/lx04/capsule/*.java $HOME/res/parse_intent.js 2>/dev/null | tail -n 12; echo ---HOTDIR---; adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; echo BOOT=\\$(cat \\$F/res/boot.json); echo PERM=\\$(cat \\$F/perm.json); echo TRACE=\\$(ls \\$F/perm_trace.log 2>/dev/null | wc -l); echo LOGS=\\$(ls \\$F/*.log | tr \\\"\\\\n\\\" \\\" \\\")\"; echo ---FIXSTAGE---; ls $HOME/fix_stage_v97/ 2>/dev/null | tr \"\\n\" \" \"; echo; echo ---NONE---'; echo [V98C_END]; echo END; echo [V98C_END]; echo END"
+}
