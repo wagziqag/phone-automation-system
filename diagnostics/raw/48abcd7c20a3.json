@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:12:47Z",
+  "schema_version": "2",
+  "cmd_id": "48abcd7c20a3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "48abcd7c20a3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== SCOPE_CH_PROBE ts=1798582360 ===\nDB_FILE                  -rwxr-xr-x 1 root root 45056 2026-12-27 18:09 /data/adb/lspd/config/modules_config.db\nSQLITE3                  \nROWS                     \n=== END ===\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:12:41Z",
+    "elapsed_ms": 237,
+    "cmd_sha256": "34ff2e305351e026",
+    "cmd_len": 495,
+    "cmd_head": "echo \"=== SCOPE_CH_PROBE ts=$(date +%s) ===\"; kv(){ printf \""
+  }
+}
