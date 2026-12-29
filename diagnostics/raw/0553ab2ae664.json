@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:57:07Z",
+  "schema_version": "2",
+  "cmd_id": "0553ab2ae664",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0553ab2ae664",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V103B_BEGIN]\n[V103B_BEGIN]\n---JIEBALINES---\n/data/data/com.termux/files/home/ttsd_kokoro.py:92:            lexicon=f\"{KD}/lexicon-us-en.txt,{KD}/lexicon-zh.txt\",\n/data/data/com.termux/files/home/ttsd_piper2.py:18:# DEFIX: 词级多音字读音纠正（jieba 分词 + pypinyin 词级消歧 + 同音字替换）\n/data/data/com.termux/files/home/ttsd_piper2.py:33:        import json,re,jieba\n/data/data/com.termux/files/home/ttsd_piper2.py:34:        from pypinyin import pinyin,Style\n/data/data/com.termux/files/home/ttsd_piper2.py:37:            jieba.setLogLevel(30)\n/data/data/com.termux/files/home/ttsd_piper2.py:40:        for w in jieba.lcut(text):\n/data/data/com.termux/files/home/ttsd_piper2.py:45:            wp=[x[0] for x in pinyin(w,style=Style.TONE3)]\n/data/data/com.termux/files/home/ttsd_piper2.py:48:                het=pinyin(c,style=Style.TONE3,heteronym=True)[0]\n/data/data/com.termux/files/home/ttsd_piper2.py:52:                        dflt=pinyin(c,style=Style.TONE3)[0][0]\n/data/data/com.termux/files/home/ttsd_piper2.py:70:            model=D + '/zh_CN-huayan-medium.onnx', lexicon=LEX, tokens=D + '/tokens.txt', data_dir=D + '/espeak-ng-data', dict_dir=DICT_DIR)\n---CFG2---\n{\"mode\": \"kokoro\", \"max\": 10, \"sid\": 13, \"threads\": 4}\n---NONE---\n[V103B_END]\nEND\n[V103B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:56:58Z",
+    "elapsed_ms": 108,
+    "cmd_sha256": "d13cb57bab25fa8d",
+    "cmd_len": 509,
+    "cmd_head": "echo [V103B_BEGIN]; echo [V103B_BEGIN]; timeout 55 sh -c 'ec"
+  }
+}
