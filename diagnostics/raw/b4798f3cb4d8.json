@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T15:04:55Z",
+  "schema_version": "2",
+  "cmd_id": "b4798f3cb4d8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b4798f3cb4d8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V123A_BEGIN]\n[V123A_BEGIN]\n[DELETED] count= 1599 bytes= 109032790 cand= 1599 irreversible=True\n[LEFTOVER] 0\n[V123A_END]\nEND\n[V123A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T15:04:48Z",
+    "elapsed_ms": 1811,
+    "cmd_sha256": "67add9da71257e9d",
+    "cmd_len": 2106,
+    "cmd_head": "echo [V123A_BEGIN]; echo [V123A_BEGIN]; timeout 55 python3 -"
+  }
+}
