@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "5b02ecafa310",
+  "id": "e9992e8b39d5",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V116B_BEGIN]\n[V116B_BEGIN]\n[V116B_END]\nEND\n[V116B_END]\nEND\n",
-  "output_b64": "W1YxMTZCX0JFR0lOXQpbVjExNkJfQkVHSU5dCltWMTE2Ql9FTkRdCkVORApbVjExNkJfRU5EXQpFTkQK",
-  "stderr": "  File \"<string>\", line 26\n    \"cand\":len(yb),\"orphan=\",len(orph),\"moved\":mv,\"bytes\":bs,\"deleted\":0,\n                           ^\nSyntaxError: ':' expected after dictionary key\n",
-  "received_at": "2026-12-29T12:03:15Z",
+  "output": "[V116C_BEGIN]\n[V116C_BEGIN]\n[V116C_END]\nEND\n[V116C_END]\nEND\n",
+  "output_b64": "W1YxMTZDX0JFR0lOXQpbVjExNkNfQkVHSU5dCltWMTE2Q19FTkRdCkVORApbVjExNkNfRU5EXQpFTkQK",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 4, in <module>\n    ms=[json.load(open(ST+\"/\"+f,encoding=\"utf-8\")) for f in (\"ARCHIVE_MANIFEST.json\",\"ARCHIVE_MANIFEST_V114.json\",\"ARCHIVE_MANIFEST_V116.json\")]\n                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/hygiene_stage_v111/ARCHIVE_MANIFEST_V116.json'\n",
+  "received_at": "2026-12-29T12:04:13Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
