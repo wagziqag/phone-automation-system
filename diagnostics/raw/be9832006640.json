@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:40:57Z",
+  "schema_version": "2",
+  "cmd_id": "be9832006640",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be9832006640",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135F_BEGIN]\n[V135F_BEGIN]\n[S] a11y_on => \n[S] a11y_del => Deleted 1 rows\n[S] a11y_bind_alive => \n[S] start_desktop => Starting: Intent { cmp=com.lx04.capsule/.DesktopActivity }\n[S] mkdir_mod => \n[S] module_prop => \n[S] push_service => /data/data/com.termux/files/home/service.sh: 1 file pushed, 0 skipped. 1.1 MB/s (3122 bytes in 0.003s)\n[S] chmod => \n[S] loop_start => \n[PORTS] {'play11': ('URLError', ''), 'cfg': ('URLError', ''), 'desk': ('URLError', ''), 'world': ('URLError', '')}\n[MODULES] lx04-overlay-gate\nlx04-tune\nlx04_revive\n[PROC] 15489\n[MF] 984\n[V135F_END]\nEND\n[V135F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:40:51Z",
+    "elapsed_ms": 11814,
+    "cmd_sha256": "21897c5ea9c6eb53",
+    "cmd_len": 2764,
+    "cmd_head": "echo [V135F_BEGIN]; echo [V135F_BEGIN]; timeout 55 python3 -"
+  }
+}
