@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78M_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo SWITCHES; timeout 10 adb shell \"ls $F 2>/dev/null\"|grep -iE \"on$|json$|state$|gate|stage|pill|l2d|overlay|hud\"|head -30; echo HEALTH; curl -s --max-time 4 http://192.168.43.103:18917/health|head -c 300; echo; echo YB_P78M_END; echo YB_P78M_SEND_END",
+  "cmd": "echo YB_P78M_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo SWITCHES; timeout 10 adb shell \"ls $F 2>/dev/null\"|grep -iE \"on$|json$|state$|gate|stage|pill|l2d|overlay|hud\"|head -30; echo HEALTH; curl -s --max-time 4 http://192.168.43.103:18917/health|head -c 300; echo; echo YB_P78M_END; echo YB_P78M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:32:47Z",
+  "request_id": "a36d512f-a3c7-43a9-9710-0f5d6bd76fd3"
+}
