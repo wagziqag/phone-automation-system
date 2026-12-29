@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "8fa7d92a18ab",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "SES_P129\nZ_SU_HANG\nPID 9211 POLL None\nSTATE S PPID 9210\nState:\tS (sleeping)\nUid:\t10264\t10264\t10264\t10264\nWCHAN unix_wait_for_peer\nSU_TIMEOUT_12S\nKILLED\nZ_P76\n    }\n    alipay = None\n    alipay_src = None\n    # P76_DUMPSYS: Termux PATH 内 dumpsys 不存在、直连又需 shell 权限，按 直连→su→PATH 逐级降级\n    out = \"\"\n    for _c in (\"/system/bin/dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m1 versionName\",\n               \"/system/bin/su -c 'dumpsys package com.eg.android.AlipayGphone' 2>/dev/null | grep -m1 versionName\",\n               \"dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m1 versionName\"):\n        out = _sh(_c, 20)\n        if \"versionName\" in (out or \"\"):\n            break\n    m = re.search(r\"versionName=(\\S+)\", out or \"\")\n    if m:\n        alipay = m.group(1)\n        alipay_src = \"duEND\n",
+  "output_b64": "U0VTX1AxMjkKWl9TVV9IQU5HClBJRCA5MjExIFBPTEwgTm9uZQpTVEFURSBTIFBQSUQgOTIxMApTdGF0ZToJUyAoc2xlZXBpbmcpClVpZDoJMTAyNjQJMTAyNjQJMTAyNjQJMTAyNjQKV0NIQU4gdW5peF93YWl0X2Zvcl9wZWVyClNVX1RJTUVPVVRfMTJTCktJTExFRApaX1A3NgogICAgfQogICAgYWxpcGF5ID0gTm9uZQogICAgYWxpcGF5X3NyYyA9IE5vbmUKICAgICMgUDc2X0RVTVBTWVM6IFRlcm11eCBQQVRIIOWGhSBkdW1wc3lzIOS4jeWtmOWcqOOAgeebtOi/nuWPiOmcgCBzaGVsbCDmnYPpmZDvvIzmjIkg55u06L+e4oaSc3XihpJQQVRIIOmAkOe6p+mZjee6pwogICAgb3V0ID0gIiIKICAgIGZvciBfYyBpbiAoIi9zeXN0ZW0vYmluL2R1bXBzeXMgcGFja2FnZSBjb20uZWcuYW5kcm9pZC5BbGlwYXlHcGhvbmUgMj4vZGV2L251bGwgfCBncmVwIC1tMSB2ZXJzaW9uTmFtZSIsCiAgICAgICAgICAgICAgICIvc3lzdGVtL2Jpbi9zdSAtYyAnZHVtcHN5cyBwYWNrYWdlIGNvbS5lZy5hbmRyb2lkLkFsaXBheUdwaG9uZScgMj4vZGV2L251bGwgfCBncmVwIC1tMSB2ZXJzaW9uTmFtZSIsCiAgICAgICAgICAgICAgICJkdW1wc3lzIHBhY2thZ2UgY29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lIDI+L2Rldi9udWxsIHwgZ3JlcCAtbTEgdmVyc2lvbk5hbWUiKToKICAgICAgICBvdXQgPSBfc2goX2MsIDIwKQogICAgICAgIGlmICJ2ZXJzaW9uTmFtZSIgaW4gKG91dCBvciAiIik6CiAgICAgICAgICAgIGJyZWFrCiAgICBtID0gcmUuc2VhcmNoKHIidmVyc2lvbk5hbWU9KFxTKykiLCBvdXQgb3IgIiIpCiAgICBpZiBtOgogICAgICAgIGFsaXBheSA9IG0uZ3JvdXAoMSkKICAgICAgICBhbGlwYXlfc3JjID0gImR1RU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T19:22:14Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
