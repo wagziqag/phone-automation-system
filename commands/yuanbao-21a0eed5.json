@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79N_BEGIN; echo KWS3; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 140; echo; echo HB3; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 190; echo; echo ASRD3; curl -s --max-time 10 \"http://192.168.43.166:18914/listen?seg=966140&head=0&vad=1\"|head -c 230; echo; echo YB_P79N_END; echo YB_P79N_SEND_END",
+  "cmd": "echo YB_P79N_BEGIN; echo KWS3; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 140; echo; echo HB3; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 190; echo; echo ASRD3; curl -s --max-time 10 \"http://192.168.43.166:18914/listen?seg=966140&head=0&vad=1\"|head -c 230; echo; echo YB_P79N_END; echo YB_P79N_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:42:39Z",
+  "request_id": "21a0eed5-9ad2-4c02-9e87-02d0d4a1d03c"
+}
