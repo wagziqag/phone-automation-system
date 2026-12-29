@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V98B_BEGIN]; echo [V98B_BEGIN]; timeout 55 sh -c 'echo ---SAYD_TIMEOUT---; grep -n -E \"timeout|15|6\\.0|6\\\"\" $HOME/sayd.py 2>/dev/null | tail -n 10; echo ---KEEPALIVE---; grep -n -E \"keepalive|12|health\" $HOME/sayd.py 2>/dev/null | tail -n 8; echo ---GUARD---; grep -n -E \"sleep|restart|18915|18918|pgrep\" $HOME/99-tts.sh 2>/dev/null | tail -n 14; echo ---PROCS---; pgrep -f -a \"ttsd_kokoro|sherpa_tts_server|99-tts|sayd|kwsd|wake_asr\" 2>/dev/null | tail -n 14; echo ---NONE---'; echo [V98B_END]; echo END; echo [V98B_END]; echo END"
+}
