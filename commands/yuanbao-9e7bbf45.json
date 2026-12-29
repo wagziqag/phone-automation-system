@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P80E_BEGIN; echo MI9LOGS; ls -lt $HOME/*.log $HOME/*.out 2>/dev/null|head -8|cut -c1-140; echo NON_SIL; grep -rhoE \"NON-SIL r=[0-9]+\" $HOME/g2.log $HOME/kws.log 2>/dev/null|tail -5; echo WAKEHIT; grep -rhoE \"WAKE_HIT|asr-listen|\\[ask\\]|\\[say\" $HOME/g2.log $HOME/kws.log 2>/dev/null|sort|uniq -c|head -8; echo YB_P80E_END; echo YB_P80E_SEND_END",
+  "cmd": "echo YB_P80E_BEGIN; echo MI9LOGS; ls -lt $HOME/*.log $HOME/*.out 2>/dev/null|head -8|cut -c1-140; echo NON_SIL; grep -rhoE \"NON-SIL r=[0-9]+\" $HOME/g2.log $HOME/kws.log 2>/dev/null|tail -5; echo WAKEHIT; grep -rhoE \"WAKE_HIT|asr-listen|\\[ask\\]|\\[say\" $HOME/g2.log $HOME/kws.log 2>/dev/null|sort|uniq -c|head -8; echo YB_P80E_END; echo YB_P80E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:01:55Z",
+  "request_id": "9e7bbf45-93ef-4dfb-b271-fa50e6f487c1"
+}
