@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V136D_BEGIN]; echo [V136D_BEGIN]; timeout 55 python3 -c '\nimport os\nS=os.path.expanduser(\"~\")+\"/capsule/src/com/lx04/capsule\"\ndef seg(n,a,b):\n t=open(S+\"/\"+n,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"[SEG]\",n,a,b,len(t));[print(\"[L]\",i+1,t[i].strip()[:180]) for i in range(a-1,min(b,len(t)))]\nseg(\"OverlayService.java\",140,200)\nseg(\"SettingsActivity.java\",226,280)\n' </dev/null; echo [V136D_END]; echo END; echo [V136D_END]; echo END"
+}
