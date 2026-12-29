@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:23:29Z",
+  "schema_version": "2",
+  "cmd_id": "808b2cac0d12",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "808b2cac0d12",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136P_BEGIN]\n[V136P_BEGIN]\n[CRASH] 12-30 04:36:07.674 13818 13818 E AndroidRuntime: FATAL EXCEPTION: main | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: Process: com.xiaomi.micolauncher, PID: 13818 | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: java.lang.ExceptionInInitializerError | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat com.xiaomi.micolauncher.application.SetupManager.<init>(SetupManager.java:82) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat com.xiaomi.micolauncher.application.SetupManager.<clinit>(SetupManager.java:67) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat com.xiaomi.micolauncher.application.SetupManager.getInstance(SetupManager.java:158) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat com.xiaomi.micolauncher.application.MicoApplication.<init>(MicoApplication.java:27) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat java.lang.Class.newInstance(Native Method) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat android.app.Instrumentation.newApplication(Instrumentation.java:1102) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat android.app.Instrumentation.newApplication(Instrumentation.java:1087) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat android.app.LoadedApk.makeApplication(LoadedApk.java:983) | 12-30 04:36:07.674 13818 13818 E AndroidRuntime: \tat android.app.ActivityThread.handleBindApplication(ActivityThread.java:5756) | 12-30 04:36:07.674 13818 1381\n[FATAL] 12-30 05:23:08.941 19516 19575 E MI_STAT_RDUJ: org.json.JSONException: Value <html> of type java.lang.String cannot be converted to JSONObject\n[AM] \n[SRC] 1357 16\n[K] 3 import android.app.Notification;\n[K] 4 import android.app.NotificationChannel;\n[K] 5 import android.app.NotificationManager;\n[K] 207 /* AV_BOX_POLL：每 3s 向页面问一次人物屏幕包围盒，把触摸窗缩到人身上 -> 框外自动下穿 */\n[K] 387 Bridge.log(this, \"l2d BOX_POLL start\");\n[K] 841 if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(it); else c.startService(it);\n[K] 846 public void onCreate() {\n[K] 847 super.onCreate();\n[K] 933 NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);\n[K] 935 NotificationChannel ch = new NotificationChannel(CH_ID, \"LX04 Live2D\", NotificationManager.IMPORTANCE_MIN);\n[K] 937 nm.createNotificationChannel(ch);\n[K] 939 Notification n = new Notification.Builder(this, CH_ID)\n[K] 945 startForeground(NOTI_ID, n);\n[K] 1191 public int onStartCommand(Intent intent, int flags, int startId) {\n[K] 1206 public void onDestroy() {\n[K] 1248 super.onDestroy();\n[V136P_END]\nEND\n[V136P_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:23:23Z",
+    "elapsed_ms": 1000,
+    "cmd_sha256": "f4ee57e121d06819",
+    "cmd_len": 1224,
+    "cmd_head": "echo [V136P_BEGIN]; echo [V136P_BEGIN]; timeout 55 python3 -"
+  }
+}
