@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V101A_BEGIN]; echo [V101A_BEGIN]; timeout 55 sh -c 'echo ---MI9RESSRC---; for d in $HOME/capsule/res $HOME/lx_conf $HOME/install_v100; do echo \"== $d ==\"; ls $d/ 2>/dev/null | tr \"\\n\" \" \"; echo; done; echo ---HARUSRC---; find $HOME -maxdepth 4 \\( -name \"*.moc3\" -o -name \"haru_greeter_t03.model3.json\" -o -name \"boot.json\" \\) 2>/dev/null | tail -n 12; echo ---CAPSULELOG---; adb shell \"tail -n 10 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null\"; echo ---DESKBODY---; python3 -c \"\nimport urllib.request as U\ns=U.urlopen(\\\"http://192.168.43.103:18917/desk\\\",timeout=3).read(700).decode(\\\"utf-8\\\",\\\"ignore\\\")\nprint(\\\"desk_head=\\\",repr(s[:260]))\n\"; echo ---NONE---'; echo [V101A_END]; echo END; echo [V101A_END]; echo END"
+}
