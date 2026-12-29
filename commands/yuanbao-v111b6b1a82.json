@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V111B_BEGIN]; echo [V111B_BEGIN]; timeout 55 sh -c 'echo ---TOTAL---; echo \"all=$(find $HOME -maxdepth 1 -type f 2>/dev/null | wc -l)\"; echo \"dirs=$(find $HOME -maxdepth 1 -type d 2>/dev/null | wc -l)\"; echo ---SUFFIX---; find $HOME -maxdepth 1 -type f 2>/dev/null | sed \"s/.*\\.//\" | sort | uniq -c | sort -rn | tail -n 18; echo ---BAK---; echo \"bak=$(find $HOME -maxdepth 1 -type f -name \"*.bak*\" 2>/dev/null | wc -l)\"; echo \"old168=$(find $HOME -maxdepth 1 -type f -mtime +7 2>/dev/null | wc -l)\"; echo \"fresh=$(find $HOME -maxdepth 1 -type f -mtime -1 2>/dev/null | wc -l)\"; echo ---SIZE---; du -sh $HOME 2>/dev/null | tail -n 1; echo ---NONE---'; echo [V111B_END]; echo END; echo [V111B_END]; echo END"
+}
