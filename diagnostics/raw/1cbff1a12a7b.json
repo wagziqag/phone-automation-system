@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:05:52Z",
+  "schema_version": "2",
+  "cmd_id": "1cbff1a12a7b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1cbff1a12a7b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80G_BEGIN\ndef main():\n    T0[0] = time.time()\n    _fix_mux()  # 开机/重启后 mux 默认 OPEN，先把麦克风路由摆正\n    _lock = _single_instance()\n    if _lock is None:\n        log(\"boot\", \"another instance alive, exit\")\n        return\n    th = threading.Thread(target=_worker)\n    th.daemon = True\n    th.start()\n    last_run = 0.0\n    try:\n        if os.path.exists(REQ):\n            os.remove(REQ)\n    except Exception:  # noqa: BLE001\n        pass\n    try:\n        with open(PIDF, \"w\") as f:\n            f.write(str(os.getpid()))\n    except Exception:  # noqa: BLE001\n        pass\n    ah, ap = _hostport(ASR)\n    gh, gp = _hostport(AGENT)  # F8\n    log(\"boot\", \"daemon up pid=%d asr=%s say=%s agent=%s stream=%d\" % (\n        os.getpid(), probe(ah, ap), probe(SAY_HOST, SAY_PORT),\n        probe(gh, gp), 1 if USE_STREAM else 0))\n    mux_ts = 0.0\n    while True:\n        try:\n            if time.time() - mux_ts > 5.0:\n                mux_ts = time.time()\n                _fix_mux()\n            sig = \"\"\n            if os.path.exists(REQ):\n                with open(REQ, encoding=\"utf-8\") as f:\n                    sig = f.read().strip()\n                try:\n                    os.remove(REQ)\n                except Exception:  # noqa: BLE001\n                    pass\n            if sig:\n                arg = parse_sig(sig)\n                if arg is None:\n                    log(\"wake\", \"malformed sig=%r\" % sig[:40])  # F9\n                elif arg == \"\":\n                    log(\"wake\", \"empty arg sig=%r\" % sig[:40])  # F9\n                else:\n                    nb, last_run = plan_dispatch(time.time(), last_run)\n                    GEN[0] += 1\n                    gen = GEN[0]\n                    WORK.put((gen, arg, nb))\n                    log(\"dispatch\", \"gen=%d nb_in=%.1fs arg=[%s]\" % (gen, max(0.0, nb - time.time()), arg))\n            time.sleep(0.05)\n        except Exception as e:  # noqa: BLE001\n            log(\"loop-err\", repr(e))\n            time.sleep(0.5)\n\n\nif __name__ == \"__main__\":\n    main()\nYB_P80G_END\nYB_P80G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:05:42Z",
+    "elapsed_ms": 241,
+    "cmd_sha256": "fc761c8e00a082dd",
+    "cmd_len": 189,
+    "cmd_head": "echo YB_P80G_BEGIN; H=/data/data/com.termux/files/home; time"
+  }
+}
