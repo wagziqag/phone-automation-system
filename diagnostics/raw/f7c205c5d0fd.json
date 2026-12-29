@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:09:00Z",
+  "schema_version": "2",
+  "cmd_id": "f7c205c5d0fd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f7c205c5d0fd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136E_BEGIN]\n[V136E_BEGIN]\n[CAPSULE_LOG] 12-30 05:08:48 [EV] ev=seg rss_before=113 rss_after=131 switch_result=ok reason=seq=10261_n=48000_rms=10_peak=34 cfg_hash=4eef56f9 avail=283 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=131 switch_result=ok reason=seq=10262_n=48000_rms=9_peak=34 cfg_hash=4eef56f9 avail=282 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=132 switch_result=ok reason=seq=10263_n=48000_rms=9_peak=34 cfg_hash=4eef56f9 avail=282 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=132 switch_result=ok reason=seq=10264_n=48000_rms=9_peak=34 cfg_hash=4eef56f9 avail=282 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=132 switch_result=ok reason=seq=10265_n=48000_rms=10_peak=34 cfg_hash=4eef56f9 avail=282 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=132 switch_result=ok reason=seq=10266_n=48000_rms=9_peak=34 cfg_hash=4eef56f9 avail=282 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=132 switch_result=ok reason=seq=10267_n=48000_rms=10_peak=34 cfg_hash=4eef56f9 avail=282 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=133 switch_result=ok reason=seq=10268_n=48000_rms=11_peak=34 cfg_hash=4eef56f9 avail=281 | 12-30 05:08:49 [EV] ev=seg rss_before=113 rss_after=133 switch_result=ok reason=seq=10269_n=48000_rms=12_peak=34 cfg_hash=4eef56f9 avail=280 | 12-30 05:08:50 [EV] ev=seg rss_before=113 rss_after=133 switch_result=ok reason=seq=10270_n=48000_rms=9_peak=34 cfg_hash=4eef56f9 avail\n[L2D_ON] 1\n[SELFHEAL] 12-30 04:47:42 SAMPLE avail=358 lv=3 | 12-30 04:47:42 APPLY lv=3 revive_fail\n[VOICE_BEAT] 1798578531 1 72\n[HARU] expressions | haru_greeter_t03.1024 | haru_greeter_t03.moc3 | haru_greeter_t03.model3.json | haru_greeter_t03.physics3.json | haru_greeter_t03.pose3.json | motion\n[LOCAL_APK] 7586748\n[DEX] FaceActivity True\n[DEX] DesktopActivity True\n[DEX] SettingsActivity True\n[DEX] VoiceService True\n[DEX] L2DOverlayService True\n[DEX] OverlayService True\n[DEX] CtlServer True\n[DEX] PlayServer True\n[DEX] CapsuleAccessibilityService True\n[DEX_SIZE] 548724\n[V136E_END]\nEND\n[V136E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:08:54Z",
+    "elapsed_ms": 593,
+    "cmd_sha256": "e631d4382a0e7f93",
+    "cmd_len": 1344,
+    "cmd_head": "echo [V136E_BEGIN]; echo [V136E_BEGIN]; timeout 55 python3 -"
+  }
+}
