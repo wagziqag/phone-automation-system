@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:09:34Z",
+  "schema_version": "2",
+  "cmd_id": "f17f50f74103",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f17f50f74103",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107B_BEGIN]\n[V107B_BEGIN]\n[TOPFNS] ['_load_ph', 'defix', 'get_tts', 'norm', 'synth']\n[DEFIXLINE] [18]\n[EXEC_OK] 5\n[CANDS] ['defix']\n[SAMPLES] [{\"in\": \"我在重庆市银行工作，孩子长大了\", \"want\": \"我在虫庆市银杭工作，孩子掌大了\", \"got\": \"我在重庆市银行工作，孩子长大了\", \"match\": false}, {\"in\": \"重新数一数重量和长度\", \"want\": \"虫新树一树众量和常度\", \"got\": \"重新数一数重量和长度\", \"match\": false}, {\"in\": \"行走在朝阳下的行业\", \"want\": \"形走在朝阳下的杭业\", \"got\": \"行走在朝阳下的行业\", \"match\": false}, {\"in\": \"Happy 123!\", \"want\": \"Happy 123!\", \"got\": \"Happy 123!\", \"match\": true}]\n[V107B_END]\nEND\n[V107B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:09:27Z",
+    "elapsed_ms": 663,
+    "cmd_sha256": "1216adbbbce3b154",
+    "cmd_len": 1191,
+    "cmd_head": "echo [V107B_BEGIN]; echo [V107B_BEGIN]; timeout 55 python3 -"
+  }
+}
