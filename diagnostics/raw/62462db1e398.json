@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:25:32Z",
+  "schema_version": "2",
+  "cmd_id": "62462db1e398",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62462db1e398",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P78H_BEGIN\nDUMP\n{\"ok\":true,\"pkg\":\"com.lx04.capsule\",\"nodes\":[{\"t\":\"LX04 悬浮胶囊\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,-1518]},{\"t\":\"服务状态：已开启\\nSDK：27\\n文件桥：/data/user/0/com.lx04.capsule/files\\n舞台：未运行\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,-1380]},{\"t\":\"模型（● 为当前，点击即热切换并保存）\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,-1331]},{\"t\":\"当前模型：haru/haru_greeter_t03.model3.json\\n人物大小：0.85（0.50~1.30）　调试 HUD：关\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,-1267]},{\"t\":\"未发现模型文件（assets 与外置目录均为空）\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,-1240]},{\"t\":\"重新扫描模型\",\"cls\":\"Button\",\"click\":true,\"editable\":false,\"b\":[30,36,770,-1153]},{\"t\":\"重载舞台（应用模型/缩放）\",\"cls\":\"Button\",\"click\":true,\"editable\":false,\"b\":[30,36,770,-1066]},{\"t\":\"网络与大脑（MI9 地址可自行修改）\",\"cls\":\"TextView\",\"click\":false,\"editable\":false,\"b\":[30,36,770,\nSTATE\nok 15:15:31 hidden\n\nYB_P78H_END\nYB_P78H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:25:24Z",
+    "elapsed_ms": 839,
+    "cmd_sha256": "336feb72a433c612",
+    "cmd_len": 248,
+    "cmd_head": "echo YB_P78H_BEGIN; echo DUMP; curl -s --max-time 5 http://1"
+  }
+}
