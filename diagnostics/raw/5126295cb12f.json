@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T13:16:47Z",
+  "schema_version": "2",
+  "cmd_id": "5126295cb12f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5126295cb12f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P85J_BEGIN\nGW\n{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown\nASRD\n{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"\nTTS\n{\"kokoro\": true, \"cfg\": {\"mode\": \"piper\", \"max\": 10, \"sid\": 13, \"threads\": 4}, \"err\": null}\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 46750, \"hits\": 0, \"last_rms\": 246.7, \"vad_rms\": 600}\nYB_P85J_END\nYB_P85J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T13:16:45Z",
+    "elapsed_ms": 85,
+    "cmd_sha256": "fba84fb171a2213d",
+    "cmd_len": 379,
+    "cmd_head": "echo YB_P85J_BEGIN; echo GW; curl -s --max-time 3 http://127"
+  }
+}
