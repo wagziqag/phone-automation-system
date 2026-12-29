@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:26:50Z",
+  "schema_version": "2",
+  "cmd_id": "c6047336d372",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c6047336d372",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P92BW_BEGIN\n-rw-------. 1 u0_a264 u0_a264 1646 Dec 30 06:23 /data/data/com.termux/files/home/brain_feed.py\n93d258478f4f0b42f2\nASK ms=3920 q=ping\nREPLY pong\nDRY len=4 sha12=9795c5ff8937\nYB_P92BW_END\nYB_P92BW_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:26:46Z",
+    "elapsed_ms": 4108,
+    "cmd_sha256": "ecbfaf63a85b6c4d",
+    "cmd_len": 213,
+    "cmd_head": "echo YB_P92BW_BEGIN; ls -l $HOME/brain_feed.py|cut -c1-115; "
+  }
+}
