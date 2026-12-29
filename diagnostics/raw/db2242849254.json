@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:11:13Z",
+  "schema_version": "2",
+  "cmd_id": "db2242849254",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "db2242849254",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136G_BEGIN]\n[V136G_BEGIN]\n[FIX1] [(162, 'if (A11Y_OWNER && a11yOn()) { Bridge.log(this, \"capsule skip: a11y owns menu\"); return; }'), (163, 'Bridge.log(this, \"FIX_V136 capsule owner=OverlayService A11Y_OWNER=false\");')]\n[MI9_SH] ['ACT=$PKG/.SettingsActivity']\n[PUSH] /data/data/com.termux/files/home/service.sh: 1 file pushed, 0 skipped. 9.7 MB/s (3123 bytes in 0.000s)\n[DEVICE_ACT] ACT=$PKG/.SettingsActivity\n[DEVICE_BB] BB=/sbin/busybox\n[ -x \"$BB\" ] || BB=busybox\n[V136G_END]\nEND\n[V136G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:11:09Z",
+    "elapsed_ms": 401,
+    "cmd_sha256": "1c9aa8ea22f3a904",
+    "cmd_len": 1045,
+    "cmd_head": "echo [V136G_BEGIN]; echo [V136G_BEGIN]; timeout 55 python3 -"
+  }
+}
