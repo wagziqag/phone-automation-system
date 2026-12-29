@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P131; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 14 python3 -c 'import os; B=\"'$B'\"; [print(f,os.path.getsize(B+\"/\"+f) if os.path.exists(B+\"/\"+f) else -1) for f in (\"p130_harden.py\",\"post_auth_verify.sh\",\"su_queue_clear.log\")]; s=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py\").read(); print(\"GUARD\",\"_q > 20\" in s,\"TO6\",\"timeout 6 /system/bin/su\" in s); w=open(B+\"/dual_root_watch.sh\").read(); print(\"POSTAUTH\",\"POST_AUTH_SPAWNED\" in w)' 2>&1 | head -c 320; echo Z_WLOG; timeout 10 tail -3 $B/dual_root_watch.log | head -c 200; echo END",
+  "cmd": "echo SES_P131; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 14 python3 -c 'import os; B=\"'$B'\"; [print(f,os.path.getsize(B+\"/\"+f) if os.path.exists(B+\"/\"+f) else -1) for f in (\"p130_harden.py\",\"post_auth_verify.sh\",\"su_queue_clear.log\")]; s=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py\").read(); print(\"GUARD\",\"_q > 20\" in s,\"TO6\",\"timeout 6 /system/bin/su\" in s); w=open(B+\"/dual_root_watch.sh\").read(); print(\"POSTAUTH\",\"POST_AUTH_SPAWNED\" in w)' 2>&1 | head -c 320; echo Z_WLOG; timeout 10 tail -3 $B/dual_root_watch.log | head -c 200; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:28:50Z",
+  "request_id": "c35707b8-e93d-4edb-8764-52d883a8eeea"
+}
