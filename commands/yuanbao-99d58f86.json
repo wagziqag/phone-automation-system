@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94K_BEGIN; echo PS; timeout 8 adb exec-out \"grep -anE \\\"18920|SAY|18912|18911|pcm.raw|150|socket|connect|cache|play\\\" /data/local/tmp/pcm_stream.py 2>/dev/null|head -20|base64 -w0\"; echo; echo YB_P94K_END; echo YB_P94K_SEND_END",
+  "cmd": "echo YB_P94K_BEGIN; echo PS; timeout 8 adb exec-out \"grep -anE \\\"18920|SAY|18912|18911|pcm.raw|150|socket|connect|cache|play\\\" /data/local/tmp/pcm_stream.py 2>/dev/null|head -20|base64 -w0\"; echo; echo YB_P94K_END; echo YB_P94K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:12:05Z",
+  "request_id": "99d58f86-60a6-4b1f-9365-abb842a8f5d8"
+}
