@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:54:22Z",
+  "schema_version": "2",
+  "cmd_id": "b3b61eb486dd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b3b61eb486dd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V87B_BEGIN]\n[V87B_BEGIN]\n---BOOTJSON---\n{\"page\":\"avatar.html\",\"v\":1}---RES---\navatar.html\navatar.html.bak_1222\navatar.html.bak_HOT\navatar.html.bak_v43\nboot.json\nctl.js\nharu\nkoharu\nl2d.min.js\nlive2d.min.js\nlive2dcubismcore.min.js\nlx04_verify.js\nmodels.json\nout.js\nout.json\nout.json.bak_STEP3\noutbox.js\npair.json\nparse_intent.js\npixi.min.js\nscene.json\nworld_bridge.js\nworld_core.js\nworld_desk.png\nworld_garden.png\nworld_home.png\n---HARU---\nexpressions\nharu_greeter_t03.1024\nharu_greeter_t03.moc3\nharu_greeter_t03.model3.json\nharu_greeter_t03.model3.json.bak_stage\nharu_greeter_t03.physics3.json\nharu_greeter_t03.pose3.json\nmotion\nstage.model3.json\nstage_fallback.model3.json\ntextures\n互动映射与广播.json\n---KOHARU---\nkoharu.model.json\nkoharu.physics.json\nmoc\nmtn\n---FILES---\nprobe.html\nprobe.log\nres\nsayd.py\nselfheal.log\nskills.json\nt.py\nt1.wav\nt2.wav\nt3.wav\nui.xml\nui2.xml\nui3.xml\nui4.xml\nui5.xml\nui6.xml\nvoice.beat\nvoices.json\nvosk-model-small-cn-0.22\nvosk_text.txt\nworld.json\nworld.json.bak_STEP4\nworld_view.html\nz.png\nz2.png\nzz.png\n---ASSETREFS---\n67:<script src=\"./pixi.min.js\"></script>\n73:window.L2D_LAYER = false;\n968:    if (L2D_LAYER) return; // 人物由 Live2D 层负责\n2723:        try{ await load('haru/haru_greeter_t03.model3.json'); log('SELFTEST_C4_LOAD=ok','ms='+Math.round(now()-t0)); }\n2765:          await load('haru/haru_greeter_t03.model3.json');\n2777:    var defModel=st.get('model')||'haru/haru_greeter_t03.model3.json';\n[V87B_END]\nEND\n[V87B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T02:54:15Z",
+    "elapsed_ms": 2637,
+    "cmd_sha256": "0d63f296bb680879",
+    "cmd_len": 512,
+    "cmd_head": "echo [V87B_BEGIN]; echo [V87B_BEGIN]; timeout 55 sh -c 'adb "
+  }
+}
