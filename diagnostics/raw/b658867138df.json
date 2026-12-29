@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T01:38:14Z",
+  "schema_version": "2",
+  "cmd_id": "b658867138df",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b658867138df",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V80A_BEGIN]\n[V80A_BEGIN]\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:56:window.H={setMouth:function(){},react:function(){},setState:function(){},bubble:window.bubble};\n/sdcard/Android/data/com.lx04.capsule/files/res/world_core.js:1:/* world_rules.js + world_core.js —— 与上一轮契约一致的最小实现，供 parseIntent 端到端自测。\n/sdcard/Android/data/com.lx04.capsule/files/res/world_core.js:74:      var p = root.parseIntent(text);\n/sdcard/Android/data/com.lx04.capsule/files/res/parse_intent.js:143:  function parseIntent(text) {\n/sdcard/Android/data/com.lx04.capsule/files/res/parse_intent.js:186:  root.parseIntent = parseIntent;\n/sdcard/Android/data/com.lx04.capsule/files/res/parse_intent.js:188:  root.parseIntentInternals = { normalize: normalize, negated: negated, PLACES: PLACES };\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:1:/* world_bridge.js —— 文本注入 → 理解 → 裁决 → 事务 → 反应/场景（唯一入口 WorldBridge.say）\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:15:  function react(diff, snap) {\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:42:    var parsed = root.parseIntent(text);\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:49:    res.plan = react(r.diff, snap);\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:51:    var S = root.CapsuleStage;\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:52:    if (S && typeof S.setIntent === 'function') {\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:53:      try { S.setIntent({yaw:res.plan.gaze.x, pitch:res.plan.gaze.y, mood:res.plan.mood, posture:res.plan.posture, bubble:res.plan.bubble, scene:res.scene}); res.presented = true; } catch (e) {}\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:58:  root.WorldBridge = {say:say, react:react, sceneOf:sceneOf};\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:61:    module.exports = root.WorldBridge;\n[V80A_END]\nEND\n[V80A_END]\nEND\n",
+    "stderr": "grep: /sdcard/Android/data/com.lx04.capsule/files/ctl.js: No such file or directory\n",
+    "timestamp": "2026-12-29T01:38:09Z",
+    "elapsed_ms": 285,
+    "cmd_sha256": "96b87f0802054962",
+    "cmd_len": 517,
+    "cmd_head": "echo [V80A_BEGIN]; echo [V80A_BEGIN]; timeout 55 sh -c 'adb "
+  }
+}
