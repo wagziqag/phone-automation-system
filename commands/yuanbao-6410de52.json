@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78E_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in capsule.log desk.log; do echo $f; timeout 12 adb exec-out tail -c 6000 $F/$f 2>/dev/null|grep -oiE \"overlay|capsule|button|btn|pill|l2d|window|hide|show|visible|gate|denied|error|removed|added\"|sort|uniq -c|head -18; done; echo YB_P78E_END; echo YB_P78E_SEND_END",
+  "cmd": "echo YB_P78E_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in capsule.log desk.log; do echo $f; timeout 12 adb exec-out tail -c 6000 $F/$f 2>/dev/null|grep -oiE \"overlay|capsule|button|btn|pill|l2d|window|hide|show|visible|gate|denied|error|removed|added\"|sort|uniq -c|head -18; done; echo YB_P78E_END; echo YB_P78E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:20:09Z",
+  "request_id": "6410de52-3343-4c7e-940a-8180ae122c87"
+}
