@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:16:59Z",
+  "schema_version": "2",
+  "cmd_id": "c0caddca7e11",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c0caddca7e11",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P84G_BEGIN\nID2\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r\nX=0\nPKG2\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.termux.tasker\npackage:com.termux\nDD\ncom.termux\ncom.termux.api\ncom.termux.boot\ncom.termux.tasker\nYB_P84G_END\nYB_P84G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:16:55Z",
+    "elapsed_ms": 405,
+    "cmd_sha256": "0b2c3ed55f229990",
+    "cmd_len": 347,
+    "cmd_head": "echo YB_P84G_BEGIN; echo ID2; timeout 8 adb shell \"id 2>&1; "
+  }
+}
