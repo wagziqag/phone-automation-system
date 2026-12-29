@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:14:13Z",
+  "schema_version": "2",
+  "cmd_id": "0e18a8044ea7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0e18a8044ea7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== SCOPE_PY_PROBE ts=$(date +%s) ===\n/system/bin/sh: python3: inaccessible or not found\n=== END ===\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 1: cannot create /data/local/tmp/sc.py: Permission denied\n",
+    "timestamp": "2026-12-29T22:14:08Z",
+    "elapsed_ms": 97,
+    "cmd_sha256": "45dd7be9bbf1f77e",
+    "cmd_len": 457,
+    "cmd_head": "echo '=== SCOPE_PY_PROBE ts=$(date +%s) ==='; echo 'aW1wb3J0"
+  }
+}
