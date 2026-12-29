@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:34:15Z",
+  "schema_version": "2",
+  "cmd_id": "97698b2003dc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "97698b2003dc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79H_BEGIN\nKWSD\ntail: /data/data/com.termux/files/home/kwsd.log: No such file or directory\nWAKE\ntail: /data/data/com.termux/files/home/wake.log: No such file or directory\nDAEMONOUT\n    ~~~~^^\n  File \"/data/data/com.termux/files/home/wake_daemon.py\", line 564, in main\n    _lock = _single_instance()\n  File \"/data/data/com.termux/files/home/wake_daemon.py\", line 548, in _single_instance\n    s = _st.socket(_st.AF_INET, _st.SOCK_STREAM)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 236, in __init__\n    _socket.socket.__init__(self, family, type, proto, fileno)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied\nYB_P79H_END\nYB_P79H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:34:13Z",
+    "elapsed_ms": 1152,
+    "cmd_sha256": "c6393db6152c258f",
+    "cmd_len": 381,
+    "cmd_head": "echo YB_P79H_BEGIN; H=/data/data/com.termux/files/home; echo"
+  }
+}
