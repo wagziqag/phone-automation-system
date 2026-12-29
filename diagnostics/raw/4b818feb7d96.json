@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T15:11:47Z",
+  "schema_version": "2",
+  "cmd_id": "4b818feb7d96",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4b818feb7d96",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P86O_BEGIN\nCAP\nSmF2YS5wZXJmb3JtKGZ1bmN0aW9uICgpIHsKICB2YXIgQjY0ID0gSmF2YS51c2UoImFuZHJvaWQudXRpbC5CYXNlNjQiKTsKICB2YXIgSlN0ciA9IEphdmEudXNlKCJqYXZhLmxhbmcuU3RyaW5nIik7CiAgZnVuY3Rpb24gYjY0KHMpIHsgdHJ5IHsgcmV0dXJuIEI2NC5lbmNvZGVUb1N0cmluZyhKU3RyLiRuZXcoU3RyaW5nKHMpKS5nZXRCeXRlcygiVVRGLTgiKSwgOCk7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuICJFUlIiOyB9IH0KICBmdW5jdGlvbiBMKHMpIHsgY29uc29sZS5sb2cocyk7IH0KICBmdW5jdGlvbiBob29rT2JqKGNscywgbSkgewogICAgdHJ5IHsKICAgICAgdmFyIEMgPSBKYXZhLnVzZShjbHMpOwogICAgICBDW21dLm92ZXJsb2FkKCdqYXZhLmxhbmcuT2JqZWN0JykuaW1wbGVtZW50YXRpb24gPSBmdW5jdGlvbiAobykgewogICAgICAgIHRyeSB7IEwoIk9CSiAiICsgY2xzLnNwbGl0KCcuJykucG9wKCkgKyAiLiIgKyBtICsgIiA6OiAiICsgby5nZXRDbGFzcygpLmdldE5hbWUoKSArICIgOjogIiArIGI2NChTdHJpbmcobykpKTsgfSBjYXRjaCAoZSkge30KICAgICAgICByZXR1cm4gdGhpc1ttXShvKTsKICAgICAgfTsKICAgIH0gY2F0Y2ggKGUpIHsgTCgiaG9vayAiICsgY2xzICsgIi4iICsgbSArICIgZmFpbCAiICsgZSk7IH0KICB9CiAgaG9va09iaigiY29tLnhpYW9taS5taWNvbGF1bmNoZXIuY29tbW9uLnNwZWVjaC5TcGVlY2hNYW5hZ2VyJGEiLCAiYSIpOwogIGhvb2tPYmooImNvbS54aWFvbWkubWljb2xhdW5jaGVyLmNvbW1vbi5zcGVlY2guU3BlZWNoTWFuYWdlciRhIiwgImIiKTsKICB0cnkgewogICAgdmFyIEkgPSBKYXZhLnVzZSgiY29tLnhpYW9taS5haS5hcGkuU3BlZWNoUmVjb2duaXplciRSZWNvZ25pemVSZXN1bHRJdGVtIik7CiAgICBJLnNldFRleHQuaW1wbGVtZW50YXRpb24gPSBmdW5jdGlvbiAodCkgeyBMKCJBU1IgYjY0PSIgKyBiNjQodCkpOyByZXR1cm4gdGhpcy5zZXRUZXh0KHQpOyB9OwogIH0gY2F0Y2ggKGUpIHsgTCgiYXNyIGZhaWwgIiArIGUpOyB9CiAgdHJ5IHsKICAgIHZhciBTUCA9IEphdmEudXNlKCJjb20ueGlhb21pLmFpLmFwaS5TcGVlY2hTeW50aGVzaXplciRTcGVhayIpOwogICAgU1Auc2V0VGV4dC5pbXBsZW1lbnRhdGlvbiA9IGZ1bmN0aW9uICh0KSB7IEwoIlJFUExZIGI2ND0iICsgYjY0KHQpKTsgcmV0dXJuIHRoaXMuc2V0VGV4dCh0KTsgfTsKICB9IGNhdGNoIChlKSB7IEwoInJlcGx5IGZhaWwgIiArIGUpOyB9CiAgdHJ5IHsKICAgIHZhciBTTSA9IEphdmEudXNlKCJjb20ueGlhb21pLm1pY29sYXVuY2hlci5jb21tb24uc3BlZWNoLlNwZWVjaE1hbmFnZXIiKTsKICAgIFNNLnR0c1JlcXVlc3Qub3ZlcmxvYWQoJ2phdmEubGFuZy5TdHJpbmcnKS5pbXBsZW1lbnRhdGlvbiA9IGZ1bmN0aW9uICh0KSB7IEwoIlRUU1JFUSBiNjQ9IiArIGI2NCh0KSk7IHJldHVybiB0aGlzLnR0c1JlcXVlc3QodCk7IH07CiAgfSBjYXRjaCAoZSkgeyBMKCJzbSBmYWlsICIgKyBlKTsgfQogIEwoIlY3IFJFQURZIik7Cn0pOwo=\nYB_P86O_END\nYB_P86O_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T15:11:40Z",
+    "elapsed_ms": 102,
+    "cmd_sha256": "d44d1bb6fb1c645c",
+    "cmd_len": 151,
+    "cmd_head": "echo YB_P86O_BEGIN; echo CAP; timeout 8 adb exec-out \"cat /d"
+  }
+}
