@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V88B_BEGIN]; echo [V88B_BEGIN]; timeout 55 sh -c 'adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files/res; echo ---TEX---; ls \\$F/haru/textures/ | tail -n 8; echo ---EXP---; ls \\$F/haru/expressions/ | tail -n 8; echo ---MTN---; ls \\$F/haru/motion/ | tail -n 8; echo ---JSBYTES---; ls -l \\$F/*.min.js; echo ---AVBYTES---; wc -c \\$F/avatar.html; echo ---FILEPROTO---; grep -l -E \\\"file:///android_asset\\\" \\$F/avatar.html \\$F/world_bridge.js \\$F/parse_intent.js \\$F/ctl.js 2>/dev/null; echo ---NONE---\"'; echo [V88B_END]; echo END; echo [V88B_END]; echo END"
+}
