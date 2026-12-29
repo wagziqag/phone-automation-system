@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P83V2_BEGIN; timeout 8 adb exec-out cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null; timeout 8 adb shell \"ls -l /data/data/com.termux/files/home/asr/kw/kw1.txt.bak_YB83_20261229\" 2>/dev/null|head -1|cut -c1-100; echo YB_P83V2_END; echo YB_P83V2_SEND_END",
+  "cmd": "echo YB_P83V2_BEGIN; timeout 8 adb exec-out cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null; timeout 8 adb shell \"ls -l /data/data/com.termux/files/home/asr/kw/kw1.txt.bak_YB83_20261229\" 2>/dev/null|head -1|cut -c1-100; echo YB_P83V2_END; echo YB_P83V2_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:36:46Z",
+  "request_id": "eb093efd-94b1-45f8-aaa0-d83cdb458a45"
+}
