@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:59:42Z",
+  "schema_version": "2",
+  "cmd_id": "be7efe934b94",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be7efe934b94",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V141F_BEGIN]\n[V141F_BEGIN]\n[V24_JS_TAIL] 2600\nIL', '' + e9); }\n                    });\n                } else { ev('WAKE_REPLY_NONE', 'no wake.txt'); }\n            } catch (e8) { ev('WAKE_REPLY_ERR', '' + e8); }\n            return r0;\n        };\n        lg('OK', 'wakeupHandle+wakeReply');\n    } catch (e) { lg('FAIL', 'wake ' + e); }\n    try {\n        SM.asrFinalResultRequest.overload('java.lang.String').implementation = function (t) {\n            var ts = '' + t;\n            try { ev('ASR_FINAL', ts); wr('/sdcard/MiKO/asr.txt', ts, false); } catch (e2) { }\n            try {\n                var rep = brainText() || readFile('/sdcard/MiKO/reply.txt');\n                if (rep && rep.length > 0 && rep !== ts && (Date.now() - WOKE_AT) < 60000) {\n                    PLAYED = false;\n                    setTimeout(function () {\n                        if (!PLAYED) {\n                            Java.scheduleOnMainThread(function () {\n                                try { var i2 = SM.getInstance(); i2.ttsRequest(rep); ev('LOCAL_SAY', rep); }\n                                catch (e7) { ev('LOCAL_SAY_FAIL', '' + e7); }\n                            });\n                        } else { ev('LOCAL_SAY_SKIP', 'cloud played'); }\n                    }, 1800);\n                }\n            } catch (e6) { }\n            return this.asrFinalResultRequest(t);\n        };\n        lg('OK', 'asrFinalResultRequest');\n    } catch (e) { lg('FAIL', 'asrFinal ' + e); }\n    try { NM.asrPartialResultHandle.overload('java.lang.String').implementation = function (t) { ev('ASR_PARTIAL', t); return this.asrPartialResultHandle(t); }; lg('OK', 'asrPartial'); } catch (e) { lg('FAIL', 'asrPartial ' + e); }\n    try { SM.nlpTtsRequest.overload('java.lang.String').implementation = function (t) { ev('NLP_TTS1', t); return this.nlpTtsRequest(t); }; lg('OK', 'nlpTts1'); } catch (e) { lg('FAIL', 'nlp1 ' + e); }\n    try { SM.nlpTtsRequest.overload('java.lang.String', 'boolean').implementation = function (t, x) { ev('NLP_TTS2', t); return this.nlpTtsRequest(t, x); }; lg('OK', 'nlpTts2'); } catch (e) { lg('FAIL', 'nlp2 ' + e); }\n    // ---------- nlp 正门：用户这句话真正交给大脑的地方 ----------\n    try {\n        SM.nlpRequest.overload('java.lang.String').implementation = function (q) {\n            ev('NLP_REQ', '' + q);\n            try { wr('/sdcard/MiKO/asr.txt', '' + q, false); } catch (e21) { }\n            return this.nlpRequest(q);\n        }; lg('OK', 'nlpReq1');\n    } catch (e) { lg('FAIL', 'nlpReq1 ' + e); }\n    try {\n        SM.nlpRequest.overload('java.lang.String', 'java.lang.String').implementation = function (a, b) { ev('NLP_REQ2', '' + a + ' | ' + b); ret\n[PORTS_PY] 18911 200\n18912 200\n18917 200\n18999 [Errno 111] Connection refused\n[PCM_TICK] END\n[WAKE_TXT] 在\n现在是米可的大脑在说话，苏州今天晴，适合出去走走\n[V141F_END]\nEND\n[V141F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:59:35Z",
+    "elapsed_ms": 835,
+    "cmd_sha256": "563b34b36e6f9b0e",
+    "cmd_len": 1234,
+    "cmd_head": "echo [V141F_BEGIN]; echo [V141F_BEGIN]; timeout 50 python3 -"
+  }
+}
