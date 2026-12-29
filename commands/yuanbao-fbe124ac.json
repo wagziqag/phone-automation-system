@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93P_BEGIN; echo G; grep -anE \"kws-19050|mic-upstream-bridge|lx04-asrd|llama-17b|talkd-18921|tts-guard\" $HOME/start-gateways.sh|head -6|cut -c1-150; echo SEG; timeout 8 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/pcm/ 2>/dev/null|tail -2\"; echo HB; timeout 8 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"|head -c 180; echo; echo YB_P93P_END; echo YB_P93P_SEND_END",
+  "cmd": "echo YB_P93P_BEGIN; echo G; grep -anE \"kws-19050|mic-upstream-bridge|lx04-asrd|llama-17b|talkd-18921|tts-guard\" $HOME/start-gateways.sh|head -6|cut -c1-150; echo SEG; timeout 8 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/pcm/ 2>/dev/null|tail -2\"; echo HB; timeout 8 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"|head -c 180; echo; echo YB_P93P_END; echo YB_P93P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:53:37Z",
+  "request_id": "fbe124ac-e990-4c86-a659-27b5a9a4fa62"
+}
