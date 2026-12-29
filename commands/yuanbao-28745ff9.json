@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93M_BEGIN; ls -l $HOME/talkd.py|cut -c1-110; grep -acE \"18201|18901|18915|stream|chunk|POST|http.client|tts\" $HOME/talkd.py; grep -anE \"18201|18901|18915|stream|chunk\" $HOME/talkd.py|head -8|cut -c1-130; echo YB_P93M_END; echo YB_P93M_SEND_END",
+  "cmd": "echo YB_P93M_BEGIN; ls -l $HOME/talkd.py|cut -c1-110; grep -acE \"18201|18901|18915|stream|chunk|POST|http.client|tts\" $HOME/talkd.py; grep -anE \"18201|18901|18915|stream|chunk\" $HOME/talkd.py|head -8|cut -c1-130; echo YB_P93M_END; echo YB_P93M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:49:05Z",
+  "request_id": "28745ff9-16d5-4927-aae7-d3b9bc797245"
+}
