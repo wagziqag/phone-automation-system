@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261230_034x_v84",
-  "updated_at": "2026-12-30 03:3x CST (v84 v83 reconcile + v14 verify + v15 verdict fold)",
+  "checkpoint_id": "ckpt_20261230_043x_v85",
+  "updated_at": "2026-12-30 04:3x CST (v85 frida voice control deepdive v21 selfdrive fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "V83 FAILURE-MODEL RECONCILE STAMPED (v84, see contract.v83_reconcile_v84 / v14_takeover_v84 / g4_state_v84 / v15_verdict_v84): reboot did not lose frida but lost CAPABILITY; root cause = hook_keep v2.1 switched whole contract face (pidof frida16 / v14.boot / -s v14.js), so frida16.pid=1686 7045 and hook.log=V7 READY are ABANDONED stale; new criteria = ps real pid (2074) + inject pid=7045 v14 line + v14.boot/v14.ev. v14.js is ALREADY takeover (ov(t) three ttsRequest overloads + TTS_OVERRIDE + V14_READY); v14.ev 0B and FOUR=0 => 12 hooks NEVER TRIGGERED. G4 stamped: hook cannot make a mic / fix soundbox; 18912=404 means sayd ALIVE (v4 criterion), rest 000, 19050 hits=0. NEXT: USER must shout 小爱同学，讲个笑话 to DEVICE themselves + reply (no device voice channel, will not fake with /play), then NEW-mark read four columns WAKEUP_HANDLE/ASR_FINAL/PLAY_START/TTS_OVERRIDE + v14.boot V14_READY + ps 2074 hold. v15: interfaces REAL (38 hits in v13_methods.txt) => PREP BUT DO NOT DISPATCH, MUTEX with read-4-columns; log pid+script_sha12 is lowest-risk do-first; L4 human-review needs .bak + syntax + side sha table avoiding concurrent MANIFEST.json. Extension ranked: criteria governance, backup dual-slot, external hook switches, ov/TTS_ORIG rollback, P0 inlet restore (OUTRANKS v15), credential rotation. Probes ULTRA-SHORT+SERIAL, base64 -w0, no-mark NEW-mark refill NOT replay. Read state/CONFIG_INDEX.json sections 8-38 before ANY config work. Sole P0: shout->speak->understood and replied.",
+    "next_action": "FRIDA VOICE CONTROL DEEP-DIVE STAMPED (v85, see contract.v21_selfdrive_v85 / six_layer_surface_v85 / sixth_drift_v85 / next_v85): v21.js self-drive + takeover LANDED (v21.ev 1201B decoded: active setNewSession/setWakeup/nlpTtsRequest(讲个笑话) -> stopTts -> ttsRequest(ours) -> PLAY_START2 id=16000 x3); 6-layer control surface + LX04VAD workmode class discovered; 6th drift v14->v21 with hook_keep comment/log stale; MI9 backup 4 sha CLOSED matching user ledger but v21.js NOT backed up; worldd 18931 ALIVE, soundbox ABSENT. RESPONSE side green but INPUT is INJECTED not human capture => sole P0 STILL NOT GREEN. NEXT MUTEX (one variable each, needs nod): N1 USER shouts 小爱同学，讲个笑话 to DEVICE + replies, then NEW-mark read WAKEUP_HANDLE/ASR_FINAL/PLAY_START/TTS_OVERRIDE + v21.ev delta = ONLY P0 acceptance; N2 ov rep hardcoded -> 18901 (X-Data-Class sensitive -> trusted-only+503); N3 hook NormalSpeechMode4LX04VAD.a(byte[],int,boolean) or MiAivsWrapper.addAsrAudioData -> 18914 ASR = real-input bridge; N4 criteria governance LOWEST RISK DO FIRST; N5 P0 inlet restore OUTRANKS N2/N3. Probes ULTRA-SHORT+SERIAL, base64 -w0, line-based head -N, no-mark NEW-mark refill NOT replay. Read state/CONFIG_INDEX.json sections 8-39 before ANY config work. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -237,7 +237,9 @@
     "v83_stamped": "12-30 02:50-03:12 CST: MI9 frida_backup 9 files total 55952KB + MANIFEST 1811B, SHA_MATCH 9/9; LX04 /data ext4 rw, uptime 19924.67s, hook_keep.log 21:17:17 inject target=6336, frida16 1686 / MicoLauncher 7045 / hook.log V7 READY / frida16.pid 1686 7045; 98-lx-hook.sh 496B autostart chain; zt_backup_v108 empty .termux; 18911/18912/18916/18917/18990 ALL 000; PGA Mux OPEN; _fix_mux 5s not restored; kw1.txt 3 lines",
     "v83_pending": "v12.js content review; E/F control-plane/small-asset readback; 18912/stat; mCurrentFocus; secretKey owner+rotation; user says 小爱同学，讲个笑话 + reply; G1 dual-slot/diff/restore nod; S2 restore P0 inlet; sole P0 real-wake/reply",
     "v84_stamped": "12-30 03:21-03:33 CST: ps frida16 2074 / MicoLauncher 7045 / :miot 7572; frida16.pid STALE 1686 7045; hook.log STALE V7 READY; hook_keep.sh 455B@03:18 v2.1 (pidof frida16 / -s v14.js / >v14.boot / sleep15); .v1bak 601B .v2bak 455B; hk.sh symlink@03:18; 98-lx-hook.sh 496B unchanged; hook_keep.log 03:25:09 inject pid=7045 v14 + 03:10 service.d started hk.sh; v14.ev 0B; FOUR=0; vp.log MASKED=3 live-secret=0; 18911=000 18912=404 18916=000 18917=000 18990=000; 19050 hits=0 last_rms=5.0; v13_methods.txt 38 v15 hits; v14.js ov(t)/TTS_OVERRIDE/V14_READY",
-    "v84_pending": "MI9 frida_backup exact 4 sha12 (H/J/K/L no-mark); MANIFEST tag reread; 98-lx-hook.sh/hook3.js content already stamped; mCurrentFocus; secretKey rotation; user shouting 小爱同学，讲个笑话 + reply; 4-column readback; v15 prep nod; P0 inlet restore; sole P0 real-wake/reply"
+    "v84_pending": "MI9 frida_backup exact 4 sha12 (H/J/K/L no-mark); MANIFEST tag reread; 98-lx-hook.sh/hook3.js content already stamped; mCurrentFocus; secretKey rotation; user shouting 小爱同学，讲个笑话 + reply; 4-column readback; v15 prep nod; P0 inlet restore; sole P0 real-wake/reply",
+    "v85_stamped": "12-30 03:56-04:31 CST: frida16 6423 -p 1086 -s v21.js, MicoLauncher 1086; v21.js 8947B@04:14 sha b5131767312e; v21.ev 1201B@04:17 中文事件链 (SELF_DRIVE/NLP_TTS1/TTS_OVERRIDE/TAKEOVER/TTS_SELF/PLAY_START2 x3); v14.js 6660B@02:56 sha 8476ca3be8ba V14_READY=1 18901=0; v14.ev/v14.boot 0B; hook_keep.sh -s v21.js > boot.log comment stale; hook_keep.log 4 restarts; MI9 backup 4 sha match; 18901/18914/18915/18931=200; 19050 chunks=0; soundbox ABSENT; v13_methods.txt 75 voice / 18 playback / 13 LX04VAD lines",
+    "v85_pending": "v21 outbound 18901 face; U-batch v21 control grep; MI9 18912 vs LX04 sayd; user shout + 4-column readback; N2/N3/N4/N5 nods; sole P0 real-wake/reply"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -812,10 +814,21 @@
     "design_index_v84_files": [
       "v84_v83对账_v14接管态核实与v15裁决.md",
       "state/CONFIG_INDEX.json section_38"
+    ],
+    "v21_selfdrive_v85": "LANDED by concurrent domain: v21.js 8947B@04:14 sha b5131767312e = active self-drive (不依赖麦克风): inst.setNewSession() -> setWakeup() -> nlpTtsRequest(讲个笑话) (:158-161); :86 TTS_SELF anti-recursion, :87 TTS_OVERRIDE/TTS_ORIG/LAST_OV, :109 inst.stopTts(), :110 inst.ttsRequest(rep). v21.ev 1201B@04:17 (URL-safe b64 no padding Chinese decoded in section_39) proves full loop + PLAY_START2 id=16000 x3. rep is HARDCODED LOCAL text (文案自述不经过云端), v14.js 18901=0 => NOT 18901/LLM yet. RESPONSE side real green, INPUT injected => sole P0 STILL NOT GREEN",
+    "six_layer_surface_v85": "v13_methods.txt 75 voice hits / 18 playback hits / 13 LX04VAD lines. L1 session-wake; L2 audio input (MiAivsWrapper.addAsrAudioData(byte[],int,boolean), asrRequest(byte[],String), NormalSpeechMode4LX04VAD private a/b/c raw byte[], asrAudioUpload, startUploadMultiChsAsr, notifyAsrLength, vadEndComing); L3 asrFinalResultRequest/asrPartialResultHandle; L4 nlpTtsRequest 3+2+2 overloads + ov/TTS_*; L5 stopTts/TtsPlayer/SpeechSynthesizerCapabilityImpl.onPcmData/onPlayStart/onPlayFinish/Speak getters; L6 18901 unwired. NEW: NormalSpeechMode4LX04VAD is LX04-EXCLUSIVE VAD workmode n=12, earlier than MiAivsWrapper = best bridge to real input, MISSING from v15 plan",
+    "sixth_drift_v85": "frida16 6423 -p 1086 -s v21.js aligned pid 1086; hook_keep.sh now -s v21.js > boot.log + echo inject pid=$M v21 BUT comment 专注 v14.js and hook_keep.log still writes v14 => 6th state-field!=behavior family; frida16.pid 1686 7045 + hook.log V7 READY still abandoned. MicoLauncher 7045->10733->13274->1086 (7-23min) hook_keep 15s reinject => process+capability self-heal, reboot clears buffer and re-self-drives. cap.js refs 0/0, ONE frida16 single writer. MI9 backup 4 sha ba445466396f/8476ca3be8ba/71d0c4394fbd/57d1d1e128ea MATCH user ledger (v84 pending CLOSED); LX04 v14.js same; v21.js NOT backed up => restore returns v14",
+    "service_v85": "MI9-local curl: 18901/18914/18915/18931 = 200 (worldd ALIVE again), 18912=000 is MI9-side MUST NOT judge LX04 sayd; 19050 chunks=0 hits=0 last_rms=0; com.miui.hybrid.soundbox ABSENT (only mico.gallery/micolauncher/mico.mqtt.service.application)",
+    "next_v85": "MUTEX one-variable-per-batch: N1 user shouts 小爱同学，讲个笑话 -> NEW-mark 4 columns + v21.ev delta = ONLY P0 acceptance; N2 ov rep -> 18901 (X-Data-Class sensitive -> trusted-only+503); N3 hook LX04VAD.a(byte[],int,boolean) or MiAivsWrapper.addAsrAudioData -> 18914 ASR; N4 criteria governance LOWEST RISK DO FIRST (hook_keep comment/log align, v21.js into backup MANIFEST, observed_at+pid+script_sha12); N5 P0 inlet restore (18911/18916/18917/18990, PGA Mux CH0/CH1, _fix_mux 5s, soundbox, zt_backup_v108) OUTRANKS N2/N3. RISKS self-drive setWakeup vs real wake contend session; stopTts interrupts native A/B by ear; LAST_OV lost on reboot; v21.js not backed up",
+    "v72_hard_inherit_v85": "config/manifest MUST explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at; L2/L4 split; unchanged",
+    "guard_v85": "P90 23 READ-ONLY batches 17 ok + D/E/H/I/J/U 6 output-pending (11 NEW-mark refills hit), repo sync ONLY; NO voice, NO device change, NO compile/install/model, NO /cfg, /world?set=, /patch, /reload, /play, zero new port, NO replay; self-corrected L-batch wrong MI9 path; evidence-first-nod-later active",
+    "design_index_v85_files": [
+      "v85_Frida语音交互控制深挖_v21自驾与接管落地.md",
+      "state/CONFIG_INDEX.json section_39"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 86,
+  "ledger_offset": 87,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -901,6 +914,7 @@
     "v81": "16 NEW-mark batches 14 ok exit=0 + 4 no-mark NEW-mark refill + 3 script-read-empty pending; READ-ONLY + repo sync only; no voice no replay",
     "v82": "16 READ-ONLY batches 10 ok + 6 output-pending + 1 real landing write receipt ok + 2 NEW-mark readback ok; no write replay",
     "v83": "6 READ-ONLY (4 ok + 2 pending) + 6 landing batches all ok + 1 independent NEW-mark verify SHA_MATCH 9/9; P88FIX NOT-LANDED no replay; no device content change",
-    "v84": "9 READ-ONLY batches 6 ok + 6 no-mark output-pending (2 refills OK), paper + repo sync ONLY; no voice no replay"
+    "v84": "9 READ-ONLY batches 6 ok + 6 no-mark output-pending (2 refills OK), paper + repo sync ONLY; no voice no replay",
+    "v85": "23 READ-ONLY batches 17 ok + 6 output-pending (11 refills hit), repo sync ONLY; no voice no replay"
   }
 }
