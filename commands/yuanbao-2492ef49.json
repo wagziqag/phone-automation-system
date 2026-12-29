@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88W_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/null|head -3|cut -c1-110; echo S55; python3 -c \"import socket;s=socket.socket();s.settimeout(2);print(chr(82)+chr(67),s.connect_ex((\\\"192.168.43.103\\\",5555)));s.close()\" 2>&1|head -1; echo PROC; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"frida|micolauncher|hk.sh\"|head -6|cut -c1-120; echo SMALL; timeout 10 adb shell \"ls -l /data/local/tmp/*.js /data/local/tmp/*.sh 2>/dev/null\"|cut -c1-125; echo YB_P88W_END; echo YB_P88W_SEND_END",
+  "cmd": "echo YB_P88W_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/null|head -3|cut -c1-110; echo S55; python3 -c \"import socket;s=socket.socket();s.settimeout(2);print(chr(82)+chr(67),s.connect_ex((\\\"192.168.43.103\\\",5555)));s.close()\" 2>&1|head -1; echo PROC; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"frida|micolauncher|hk.sh\"|head -6|cut -c1-120; echo SMALL; timeout 10 adb shell \"ls -l /data/local/tmp/*.js /data/local/tmp/*.sh 2>/dev/null\"|cut -c1-125; echo YB_P88W_END; echo YB_P88W_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:02:04Z",
+  "request_id": "2492ef49-db8e-48a6-957c-af1f2e3c12e8"
+}
