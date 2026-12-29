@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V108C_BEGIN]; echo [V108C_BEGIN]; timeout 50 sh -c 'B=/sdcard/zt_backup_v108; adb shell \"mkdir -p $B\"; echo ---SRC---; adb shell \"su -c \\\"ls -a /data/data/com.termux/files/home | tail -n 12\\\" 2>&1 | tail -n 12\"; echo ---COPY---; adb shell \"su -c \\\"cp -a /data/data/com.termux/files/home/.termux /sdcard/zt_backup_v108/ 2>/dev/null; cp -a /data/data/com.termux/files/home/.config /sdcard/zt_backup_v108/ 2>/dev/null\\\"\"; echo ---READBACK---; adb shell \"ls -la /sdcard/zt_backup_v108 2>&1 | tail -n 10\"; echo ---NONE---'; echo [V108C_END]; echo END; echo [V108C_END]; echo END"
+}
