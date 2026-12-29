@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:29:59Z",
+  "schema_version": "2",
+  "cmd_id": "42909f164033",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "42909f164033",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "BRIDGE_GATE_BEGIN\nFULL_JSON N\nFULL_CAND\nCHECK_SRC 10:print(\"FLAT\",d[\"flat_total\"],\"POOL\",d[\"pool_total\"],\"BRIDGE\",d[\"bridge_total\"],\"VIA\",d[\"by_via\"])|\nGATE_AGE 1798586993\nE999 {\"t\":1798584631686,\"candidate\":\"rpc_observe:alipay.antdodo.rpc.h5.propList\",\"verdict\":\"inconclusive\",\"review\":\"supported\",\"gain\":0.0000,\"base\":0,\"trea|{\"t\":1798584704010,\"candidate\":\"rpc_observe:alipay.antocean.ocean.h5.queryMiscInfo\",\"verdict\":\"inconclusive\",\"review\":\"supported\",\"gain\":0.0000,\"base\"|\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:29:53Z",
+    "elapsed_ms": 98,
+    "cmd_sha256": "e870cb27af56eb9a",
+    "cmd_len": 729,
+    "cmd_head": "echo BRIDGE_GATE_BEGIN; H=/data/data/com.termux/files/home; "
+  }
+}
