@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:34:02Z",
+  "schema_version": "2",
+  "cmd_id": "5018067c754e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5018067c754e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V137A_BEGIN]\n[V137A_BEGIN]\n[VER] versionCode=60 minSdk=26 targetSdk=27\n[SVC] ServiceRecord{bb4628f u0 com.lx04.capsule/.L2DOverlayService} |   * ServiceRecord{45b6342 u0 com.lx04.capsule/.VoiceService} |   * ServiceRecord{5208b83 u0 com.lx04.capsule/.L2DOverlayService} |   * ServiceRecord{f55658d u0 com.lx04.capsule/.GuardService}\n[WIN_ERR] 0\n[A11Y] com.termux/.x11.utils.KeyInterceptor:com.pranavpandey.rotation/.service.RotationService\n[ACT_BB] ACT=$PKG/.SettingsActivity\nBB=/data/adb/magisk/busybox\n[ -x \"$BB\" ] || BB=busybox\n[PORTS] {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[APK] capsule.apk 427069\n[APK] capsule_v59_rollback_136.apk 427069\n[APK] cap.apk 7586748\n[EVOLVE_LOCAL] lib/advance_lint.py= -1\n[V137A_END]\nEND\n[V137A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:33:58Z",
+    "elapsed_ms": 1083,
+    "cmd_sha256": "3bb9f35dd8060636",
+    "cmd_len": 1915,
+    "cmd_head": "echo [V137A_BEGIN]; echo [V137A_BEGIN]; timeout 55 python3 -"
+  }
+}
