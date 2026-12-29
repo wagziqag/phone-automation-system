@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79J_BEGIN; echo ASRD_LISTEN; curl -s --max-time 12 \"http://192.168.43.166:18914/listen?seg=966126&head=0&vad=1\"|head -c 340; echo; echo SEGSIZE; timeout 8 adb exec-out stat -c \"%s %y\" /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_966126.pcm 2>/dev/null|cut -c1-60; echo YB_P79J_END; echo YB_P79J_SEND_END",
+  "cmd": "echo YB_P79J_BEGIN; echo ASRD_LISTEN; curl -s --max-time 12 \"http://192.168.43.166:18914/listen?seg=966126&head=0&vad=1\"|head -c 340; echo; echo SEGSIZE; timeout 8 adb exec-out stat -c \"%s %y\" /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_966126.pcm 2>/dev/null|cut -c1-60; echo YB_P79J_END; echo YB_P79J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:36:23Z",
+  "request_id": "bcc0bbdf-9f2c-4d7b-b0ea-899efa0e6068"
+}
