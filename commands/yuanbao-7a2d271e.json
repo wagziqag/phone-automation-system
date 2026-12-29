@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88FIX_BEGIN; B=$HOME/frida_backup; mkdir -p $B; echo MKDIR; for f in frida16 frida-inject cap.js hook_keep.sh v12.js hook.js hook2.js hook3.js; do timeout 80 adb pull /data/local/tmp/$f $B/ 2>&1|tail -1|cut -c1-115; done; timeout 20 adb pull /data/adb/service.d/98-lx-hook.sh $B/ 2>&1|tail -1|cut -c1-115; echo LS; ls -l $B/|cut -c1-135; echo YB_P88FIX_END; echo YB_P88FIX_SEND_END",
+  "cmd": "echo YB_P88FIX_BEGIN; B=$HOME/frida_backup; mkdir -p $B; echo MKDIR; for f in frida16 frida-inject cap.js hook_keep.sh v12.js hook.js hook2.js hook3.js; do timeout 80 adb pull /data/local/tmp/$f $B/ 2>&1|tail -1|cut -c1-115; done; timeout 20 adb pull /data/adb/service.d/98-lx-hook.sh $B/ 2>&1|tail -1|cut -c1-115; echo LS; ls -l $B/|cut -c1-135; echo YB_P88FIX_END; echo YB_P88FIX_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T18:58:58Z",
+  "request_id": "7a2d271e-8720-44d6-ab0d-02c9ab41123f"
+}
