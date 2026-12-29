@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:42:32Z",
+  "schema_version": "2",
+  "cmd_id": "b2bf7135f9be",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2bf7135f9be",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135G_BEGIN]\n[V135G_BEGIN]\n[Q] bb => /system/bin/sh: busybox: not found\n[Q] wget17 => /system/bin/sh: busybox: not found\n[Q] wget11 => /system/bin/sh: busybox: not found\n[Q] nc17 => /system/bin/sh: busybox: not found\n[Q] nc_tcp => \n[Q] revive_log => 12-25 14:14:52 health FAIL (proc alive) -> revive | 12-25 14:14:52 revive: rebind a11y | 12-25 14:14:56 revive: start DesktopActivity | 12-25 14:15:04 still dead | 12-25 14:15:49 health FAIL (proc alive) -> revive | 12-25 14:15:49 revive: rebind a11y | 12-25 14:15:52 revive: start DesktopActivity | 12-25 14:16:00 still dead | 12-25 14:29:52 entry (boot or manual), MODDIR=/data/adb/modules/lx04_revive | 12-25 14:29:53 loop start pid=31\n[Q] capsule_log => \n[V135G_END]\nEND\n[V135G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:42:26Z",
+    "elapsed_ms": 1025,
+    "cmd_sha256": "e88ea8d5b652b70a",
+    "cmd_len": 1032,
+    "cmd_head": "echo [V135G_BEGIN]; echo [V135G_BEGIN]; timeout 55 python3 -"
+  }
+}
