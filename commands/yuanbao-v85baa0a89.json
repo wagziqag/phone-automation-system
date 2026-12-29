@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V85B_BEGIN]; echo [V85B_BEGIN]; timeout 55 sh -c 'grep -l -E \"world.json|/world\\?set=\" $HOME/*.py 2>/dev/null | tail -n 24; echo ---CONFMIRROR---; ls $HOME/lx_conf/ 2>/dev/null | tail -n 8; echo ---PYCOUNT---; ls $HOME/*.py 2>/dev/null | wc -l'; echo [V85B_END]; echo END; echo [V85B_END]; echo END"
+}
