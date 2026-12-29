@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:08:11Z",
+  "schema_version": "2",
+  "cmd_id": "d13c4cf3d97f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d13c4cf3d97f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91T_BEGIN\nPERMF\nFIND\ncheck-config.sh\nkws.conf\nmosquitto.conf\nnav_router.py\nrouteprobe.py\nYB_P91T_END\nYB_P91T_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:08:05Z",
+    "elapsed_ms": 253,
+    "cmd_sha256": "d2c703572376e819",
+    "cmd_len": 419,
+    "cmd_head": "echo YB_P91T_BEGIN; echo PERMF; timeout 8 adb exec-out \"ls -"
+  }
+}
