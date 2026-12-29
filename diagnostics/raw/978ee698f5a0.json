@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:06:48Z",
+  "schema_version": "2",
+  "cmd_id": "978ee698f5a0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "978ee698f5a0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V127C_BEGIN]\n[V127C_BEGIN]\n[DEL_MF] deleted= 178 bytes= 2522452 cand= 178 irrev= True skip= 0\n[REAPPEARED] 1\n[TOP] 1301 [BY_EXT] [('py', 541), ('json', 152), ('sh', 123), ('log', 63), ('zip', 63), ('wav', 58), ('jpg', 42), ('tgz', 25), ('out', 24), ('html', 22), ('apk', 17), ('raw', 15)]\n[PYC_LEFT] 0 [PNG_LEFT] 0\n[BAK_LEFT] 68 [V_SUFFIX] 80\n[PROT] {'tts_cfg.json': 53, '99-tts.sh': 1044, 'wake_daemon.py': 22983, 'ttsd_piper2.py': 6443, 'collect.sh': 1135, 'l2dcap.sh': 1880}\n[CHAIN] {'asr': 'URLError', 'vits': 200, 'kws': 200, 'brain': 200, 'edge17': 200}\n[V127C_END]\nEND\n[V127C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:06:45Z",
+    "elapsed_ms": 198,
+    "cmd_sha256": "c29db2295b1d48dc",
+    "cmd_len": 1511,
+    "cmd_head": "echo [V127C_BEGIN]; echo [V127C_BEGIN]; timeout 50 python3 -"
+  }
+}
