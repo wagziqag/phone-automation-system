@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V95B_BEGIN]; echo [V95B_BEGIN]; timeout 55 sh -c 'echo ---BRIDGELOG---; grep -n -E \"static void log|void log\\(|log\\(\" $HOME/capsule/src/com/lx04/capsule/Bridge.java 2>/dev/null | tail -n 12; echo ---CAPSRC---; grep -l -E \"\\\"cap\\\"|cap:1|cap *=\" $HOME/*.py $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | tail -n 10; echo ---BAKCOUNT---; ls $HOME/capsule/src/com/lx04/capsule/*.bak_* 2>/dev/null | wc -l; echo ---PERMREFJ---; grep -r -l -E \"perm.json|PermProbe|PERM_DONE\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | tail -n 8; echo ---NONE---'; echo [V95B_END]; echo END; echo [V95B_END]; echo END"
+}
