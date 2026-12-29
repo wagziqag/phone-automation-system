@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107C_BEGIN]; echo [V107C_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule_clean_v105; echo ---V105BUILD---; ls -l $D/build/*.apk 2>/dev/null; echo ---JAVACERR---; grep -c \"error:\" $D/build/javac.log; echo ---JAVACTAIL---; tail -n 6 $D/build/javac.log; echo ---SOURCES---; wc -l < $D/build/sources.txt; sed -n \"1,45p\" $D/build/sources.txt | xargs -n1 basename | tr \"\\n\" \" \"; echo; echo ---DROPPED---; ls $D/dropped/ | tr \"\\n\" \" \"; echo; echo ---RES---; find $D/res -type f | sed \"s|$D/||\" | tr \"\\n\" \" \"; echo; echo ---NONE---'; echo [V107C_END]; echo END; echo [V107C_END]; echo END"
+}
