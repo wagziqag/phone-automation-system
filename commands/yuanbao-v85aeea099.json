@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V85A_BEGIN]; echo [V85A_BEGIN]; timeout 55 sh -c 'grep -n -E \"sceneBias|gen|greet|objects|mode|set=|world.json|post|json.dump|open\\(\" $HOME/worldgen.py | tail -n 40; echo ---SIZE---; wc -c $HOME/worldgen.py'; echo [V85A_END]; echo END; echo [V85A_END]; echo END"
+}
