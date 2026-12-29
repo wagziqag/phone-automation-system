@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:54:27Z",
+  "schema_version": "2",
+  "cmd_id": "b78d4fe109cd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b78d4fe109cd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P93P_BEGIN\nG\n66:  \"kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.log\"\n67:  \"mic-upstream-bridge|proc|mic_upstream_bridge.py|python3 $H/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --f\n68:  \"lx04-asrd|http|18914:/health|ASR_PORT=18914 python3 $H/lx04/asrd.py|asrd_boot.out\"\n73:  \"llama-17b|http|18201:/health|llama-server -m $H/models/Qwen3-1.7B-Q4_K_M.gguf --host 127.0.0.1 --port 18201 -t 6 -c 2048 --no-webui|llama_17b.ou\n74:  \"talkd-18921|http|18921:/health|python3 $H/talkd.py|talkd.out\"\n76:  \"tts-guard|proc|99-tts.sh|sh $H/99-tts.sh|tts_guard_boot.out\"\nSEG\nseg_057595.pcm\nseq\nHB\n{\"ts\":1798584861,\"rms\":0,\"peak\":4,\"quiet\":701,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"zero\",\"paused\":false}\nYB_P93P_END\nYB_P93P_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:54:21Z",
+    "elapsed_ms": 228,
+    "cmd_sha256": "20bbba33394f8b23",
+    "cmd_len": 429,
+    "cmd_head": "echo YB_P93P_BEGIN; echo G; grep -anE \"kws-19050|mic-upstrea"
+  }
+}
