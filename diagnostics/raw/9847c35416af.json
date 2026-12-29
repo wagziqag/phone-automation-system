@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:15:48Z",
+  "schema_version": "2",
+  "cmd_id": "9847c35416af",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9847c35416af",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136K_BEGIN]\n[V136K_BEGIN]\n[RUN] 1 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[RUN] 2 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[RUN] 3 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[PLAY] (200, 'ok') [HEALTH] {\"ok\":true,\"playing\":true} [VERDICT] mi9= True lx04= True\n[V136K_END]\nEND\n[V136K_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:15:43Z",
+    "elapsed_ms": 10889,
+    "cmd_sha256": "a47a4fb88eba6bea",
+    "cmd_len": 2033,
+    "cmd_head": "echo [V136K_BEGIN]; echo [V136K_BEGIN]; timeout 55 python3 -"
+  }
+}
