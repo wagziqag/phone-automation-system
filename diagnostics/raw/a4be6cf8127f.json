@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:49:26Z",
+  "schema_version": "2",
+  "cmd_id": "a4be6cf8127f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a4be6cf8127f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91H_BEGIN\nLPORT\n\"18911:\"/system/bin/sh: curl: not found\n\"\"18912:\"/system/bin/sh: curl: not found\n\"\"18916:\"/system/bin/sh: curl: not found\n\"\"18917:\"/system/bin/sh: curl: not found\n\"\"18990:\"/system/bin/sh: curl: not found\n\"\"18999:\"/system/bin/sh: curl: not found\n\"\n\nSTAT\n\nYB_P91H_END\nYB_P91H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:49:22Z",
+    "elapsed_ms": 568,
+    "cmd_sha256": "e45393a5812f0684",
+    "cmd_len": 426,
+    "cmd_head": "echo YB_P91H_BEGIN; echo LPORT; timeout 8 adb exec-out \"for "
+  }
+}
