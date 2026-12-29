@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e5a7e75aa0a7",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P81F_BEGIN\nP=/data/data/com.termux/files/usr\nH=/data/data/com.termux/files/home\nS=$P/lib/python3.14/site-packages/sherpa_onnx/lib\nexport KWS_VAD KWS_VAD_RATIO KWS_VAD_FLOOR KWS_VAD_CEIL KWS_DEBOUNCE\nexport KWS_CHANNELS=1   # PATCH_KWSCH: capsule 是单声道\nLP=$H/.kwsd2.lock\nexec $P/bin/python3 $H/kwsd2.py --pcm-dir \"$KWS_PCM_DIR\" --kw \"$KWS_KW\" --on-wake \"$KWS_ON_WAKE\" --log \"$KWS_LOG\" --seg \"$KWS_SEG\" --score \"$KWS_SCORE\" --thresh\nYB_P81F_END\nYB_P81F_SEND_END\n",
+  "output_b64": "WUJfUDgxRl9CRUdJTgpQPS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy91c3IKSD0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZQpTPSRQL2xpYi9weXRob24zLjE0L3NpdGUtcGFja2FnZXMvc2hlcnBhX29ubngvbGliCmV4cG9ydCBLV1NfVkFEIEtXU19WQURfUkFUSU8gS1dTX1ZBRF9GTE9PUiBLV1NfVkFEX0NFSUwgS1dTX0RFQk9VTkNFCmV4cG9ydCBLV1NfQ0hBTk5FTFM9MSAgICMgUEFUQ0hfS1dTQ0g6IGNhcHN1bGUg5piv5Y2V5aOw6YGTCkxQPSRILy5rd3NkMi5sb2NrCmV4ZWMgJFAvYmluL3B5dGhvbjMgJEgva3dzZDIucHkgLS1wY20tZGlyICIkS1dTX1BDTV9ESVIiIC0ta3cgIiRLV1NfS1ciIC0tb24td2FrZSAiJEtXU19PTl9XQUtFIiAtLWxvZyAiJEtXU19MT0ciIC0tc2VnICIkS1dTX1NFRyIgLS1zY29yZSAiJEtXU19TQ09SRSIgLS10aHJlc2gKWUJfUDgxRl9FTkQKWUJfUDgxRl9TRU5EX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-29T08:23:29Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
