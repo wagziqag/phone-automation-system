@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V99B_BEGIN]; echo [V99B_BEGIN]; timeout 55 sh -c 'C=$HOME/capsule; echo ---MANIFESTFULL---; cat $C/AndroidManifest.xml; echo ---DISABLED---; for d in asset_disabled asset_disabled2 _cleanup; do echo \"== $d ==\"; ls $C/$d/ 2>/dev/null | tr \"\\n\" \" \"; echo; done; echo ---NONE---'; echo [V99B_END]; echo END; echo [V99B_END]; echo END"
+}
