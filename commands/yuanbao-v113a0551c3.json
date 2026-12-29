@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V113A_BEGIN]; echo [V113A_BEGIN]; timeout 55 python3 -c '\nimport os,glob,time\nH=os.path.expanduser(\"~\");NOW=time.time()\nyb=[p for p in glob.glob(H+\"/.yb*\") if os.path.isfile(p)]\nprint(\"[YB] count=\",len(yb),\"bytes=\",sum(os.path.getsize(p) for p in yb))\nprint(\"[YB_OLD168]\",sum(1 for p in yb if NOW-os.path.getmtime(p)>7*86400))\nprint(\"[YB_FRESH24]\",sum(1 for p in yb if NOW-os.path.getmtime(p)<86400))\nprint(\"[YB_NAMES]\",sorted(os.path.basename(p) for p in yb)[:60])\nprint(\"[YB_OLDEST]\",sorted((int(NOW-os.path.getmtime(p)),os.path.basename(p)) for p in yb,reverse=True)[:6])\n' </dev/null; echo [V113A_END]; echo END; echo [V113A_END]; echo END"
+}
