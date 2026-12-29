@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V79B_BEGIN]; echo [V79B_BEGIN]; timeout 55 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json; ls /sdcard/Android/data/com.lx04.capsule/files/conf/; grep -rln lx_recover /sdcard/Android/data/com.lx04.capsule/files/ | head -n 8\"'; echo [V79B_END]; echo END; echo [V79B_END]; echo END"
+}
