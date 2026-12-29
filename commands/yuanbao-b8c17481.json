@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76G_BEGIN; python3 -c 'import zipfile,os,collections;z=zipfile.ZipFile(os.path.expanduser(\"~/.yb75.apk\"));a=[(n,z.getinfo(n).file_size) for n in z.namelist() if n.startswith(\"assets/\")];print(\"GROUPS\",sorted(collections.Counter(n.split(\"/\")[1] if \"/\" in n[7:] else \"ROOT\" for n,_ in a).items()));print(\"BIG\",sorted(((s,n) for n,s in a),reverse=True)[:8]);print(\"MODELS\",z.read(\"assets/models.json\").decode(\"utf8\",\"replace\")[:420]);print(\"PAIR\",z.read(\"assets/pair.json\").decode(\"utf8\",\"replace\")[:320])' 2>&1|head -10; echo YB_P76G_END; echo YB_P76G_SEND_END",
+  "cmd": "echo YB_P76G_BEGIN; python3 -c 'import zipfile,os,collections;z=zipfile.ZipFile(os.path.expanduser(\"~/.yb75.apk\"));a=[(n,z.getinfo(n).file_size) for n in z.namelist() if n.startswith(\"assets/\")];print(\"GROUPS\",sorted(collections.Counter(n.split(\"/\")[1] if \"/\" in n[7:] else \"ROOT\" for n,_ in a).items()));print(\"BIG\",sorted(((s,n) for n,s in a),reverse=True)[:8]);print(\"MODELS\",z.read(\"assets/models.json\").decode(\"utf8\",\"replace\")[:420]);print(\"PAIR\",z.read(\"assets/pair.json\").decode(\"utf8\",\"replace\")[:320])' 2>&1|head -10; echo YB_P76G_END; echo YB_P76G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:56:28Z",
+  "request_id": "b8c17481-252a-4762-933b-c48c62822b3d"
+}
