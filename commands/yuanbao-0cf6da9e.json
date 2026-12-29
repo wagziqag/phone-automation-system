@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P80C_BEGIN; H=/data/data/com.termux/files/home; echo KWSDSEG; timeout 12 adb exec-out grep -n -E \"32000|96000|0\\.5|seg|48000|16000|decim|feed\" $H/kwsd2.py 2>/dev/null|head -22|cut -c1-170; echo YB_P80C_END; echo YB_P80C_SEND_END",
+  "cmd": "echo YB_P80C_BEGIN; H=/data/data/com.termux/files/home; echo KWSDSEG; timeout 12 adb exec-out grep -n -E \"32000|96000|0\\.5|seg|48000|16000|decim|feed\" $H/kwsd2.py 2>/dev/null|head -22|cut -c1-170; echo YB_P80C_END; echo YB_P80C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:58:50Z",
+  "request_id": "0cf6da9e-c2ee-4ae5-9752-49b3a0bae184"
+}
