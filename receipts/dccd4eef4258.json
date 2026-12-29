@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "dccd4eef4258",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V135B_BEGIN]\n[V135B_BEGIN]\n[SU_TRY] adb shell /sbin/su -c id => /system/bin/sh: /sbin/su: not found\n[SU_TRY] adb shell /system/xbin/su -c id => /system/bin/sh: /system/xbin/su: not found\n[SU_TRY] adb shell su -c id => /system/bin/sh: su: not found\n[SU_TRY] adb root => adbd is already running as root\n[SU_TRY] adb shell id => uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin)\n[SU_WINNER] adb shell id\n[S] pm_grant_overlay => \n[S] appops_allow => \n[S] a11y_enabled => \n[S] a11y_bind => \n[S] start_desktop => Starting: Intent { cmp=com.lx04.capsule/.DesktopActivity } | Warning: Activity not started, its current task has been brought to the front\n[S] readback_pgrep => \n[S] readback_a11y => com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[S] readback_appops => SYSTEM_ALERT_WINDOW: allow\n[MF] 1357\n[V135B_END]\nEND\n[V135B_END]\nEND\n",
+  "output_b64": "W1YxMzVCX0JFR0lOXQpbVjEzNUJfQkVHSU5dCltTVV9UUlldIGFkYiBzaGVsbCAvc2Jpbi9zdSAtYyBpZCA9PiAvc3lzdGVtL2Jpbi9zaDogL3NiaW4vc3U6IG5vdCBmb3VuZApbU1VfVFJZXSBhZGIgc2hlbGwgL3N5c3RlbS94YmluL3N1IC1jIGlkID0+IC9zeXN0ZW0vYmluL3NoOiAvc3lzdGVtL3hiaW4vc3U6IG5vdCBmb3VuZApbU1VfVFJZXSBhZGIgc2hlbGwgc3UgLWMgaWQgPT4gL3N5c3RlbS9iaW4vc2g6IHN1OiBub3QgZm91bmQKW1NVX1RSWV0gYWRiIHJvb3QgPT4gYWRiZCBpcyBhbHJlYWR5IHJ1bm5pbmcgYXMgcm9vdApbU1VfVFJZXSBhZGIgc2hlbGwgaWQgPT4gdWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCksMTAwNChpbnB1dCksMTAwNyhsb2cpLDEwMTEoYWRiKSwxMDE1KHNkY2FyZF9ydyksMTAyOChzZGNhcmRfciksMzAwMShuZXRfYnRfYWRtaW4pCltTVV9XSU5ORVJdIGFkYiBzaGVsbCBpZApbU10gcG1fZ3JhbnRfb3ZlcmxheSA9PiAKW1NdIGFwcG9wc19hbGxvdyA9PiAKW1NdIGExMXlfZW5hYmxlZCA9PiAKW1NdIGExMXlfYmluZCA9PiAKW1NdIHN0YXJ0X2Rlc2t0b3AgPT4gU3RhcnRpbmc6IEludGVudCB7IGNtcD1jb20ubHgwNC5jYXBzdWxlLy5EZXNrdG9wQWN0aXZpdHkgfSB8IFdhcm5pbmc6IEFjdGl2aXR5IG5vdCBzdGFydGVkLCBpdHMgY3VycmVudCB0YXNrIGhhcyBiZWVuIGJyb3VnaHQgdG8gdGhlIGZyb250CltTXSByZWFkYmFja19wZ3JlcCA9PiAKW1NdIHJlYWRiYWNrX2ExMXkgPT4gY29tLmx4MDQuY2Fwc3VsZS9jb20ubHgwNC5jYXBzdWxlLkNhcHN1bGVBY2Nlc3NpYmlsaXR5U2VydmljZQpbU10gcmVhZGJhY2tfYXBwb3BzID0+IFNZU1RFTV9BTEVSVF9XSU5ET1c6IGFsbG93CltNRl0gMTM1NwpbVjEzNUJfRU5EXQpFTkQKW1YxMzVCX0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T20:35:23Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
