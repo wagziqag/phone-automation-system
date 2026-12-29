@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T18:48:51Z",
+  "schema_version": "2",
+  "cmd_id": "8c5e97a3c2b0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8c5e97a3c2b0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V126A_BEGIN]\n[V126A_BEGIN]\n[TOP] 1434 bytes= 700266434\n[EXT] [('py', 541), ('json', 200), ('sh', 123), ('log', 105), ('zip', 63), ('wav', 59), ('out', 51), ('jpg', 50), ('tgz', 25), ('html', 22), ('raw', 18), ('apk', 17), ('pcm', 12), ('m4a', 11), ('java', 10), ('txt', 7), ('(none)', 6), ('pid', 5), ('b64', 4), ('migrated', 3), ('jsonl', 3), ('bz2', 3), ('flac', 3), ('amr', 2), ('bin', 2), ('bak', 2), ('gz', 2), ('bak_wd2', 2), ('aar', 2), ('ogg', 2), ('bak_v43', 2), ('jar', 2), ('bak_voice', 2), ('conf', 1), ('md', 1)]\n[CACHE_EXT] 609 bytes= 390046600\n[AGE] lt24= 164 d1_7= 556 gt7d= 714\n[SIZE] lt10K= 1000 10K_1M= 396 ge1M= 38\n[V126A_END]\nEND\n[V126A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T18:48:46Z",
+    "elapsed_ms": 179,
+    "cmd_sha256": "38762efc974d86db",
+    "cmd_len": 1233,
+    "cmd_head": "echo [V126A_BEGIN]; echo [V126A_BEGIN]; timeout 55 python3 -"
+  }
+}
