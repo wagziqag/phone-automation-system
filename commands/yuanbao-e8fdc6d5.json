@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78V_BEGIN; echo WIN; timeout 12 adb shell dumpsys window 2>/dev/null|grep -oE \"mAlertWindowSurfaces=\\[[^]]{0,70}\"|head -3; echo LOG; timeout 12 adb exec-out tail -c 700 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null|tail -5|cut -c1-130; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 95; echo; echo YB_P78V_END; echo YB_P78V_SEND_END",
+  "cmd": "echo YB_P78V_BEGIN; echo WIN; timeout 12 adb shell dumpsys window 2>/dev/null|grep -oE \"mAlertWindowSurfaces=\\[[^]]{0,70}\"|head -3; echo LOG; timeout 12 adb exec-out tail -c 700 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null|tail -5|cut -c1-130; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 95; echo; echo YB_P78V_END; echo YB_P78V_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:48:40Z",
+  "request_id": "e8fdc6d5-0392-4a4a-b73e-b4b84bbe8e30"
+}
