@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:10:30Z",
+  "schema_version": "2",
+  "cmd_id": "d6af8532faec",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6af8532faec",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P84C_BEGIN\nBUILD\n-rw-------. 1 u0_a264 u0_a264   4297659 Dec 22 09:30 /data/data/com.termux/files/home/_cur.apk\n-rw-------. 1 u0_a264 u0_a264  22694186 Dec 22 03:17 /data/data/com.termux/files/home/_vflynote.apk\n-rw-------. 1 u0_a264 u0_a264   7586748 Dec 29 10:49 /data/data/com.termux/files/home/cap.apk\n-rw-------. 1 u0_a264 u0_a264     74353 Dec 15 18:41 /data/data/com.termux/files/home/cap_now.apk\n-rw-------. 1 u0_a264 u0_a264   7582802 Dec 22 19:20 /data/data/com.termux/files/home/capsule.apk\n-rw-------. 1 u0_a264 u0_a264   7582802 Dec 22 15:20 /data/data/com.termux/files/home/capsule_v23_backup_1797924026.apk\n-rw-------. 1 u0_a264 u0_a264   7582802 Dec 24 13:11 /data/data/com.termux/files/home/capsule_v23_orig.apk\n-rw-------. 1 u0_a264 u0_a264   7582802 Dec 22 19:20 /data/data/com.termux/files/home/capsule_v23_prebuild_1798093872.apk\n-rw-------. 1 u0_a264 u0_a264  10446659 Dec 21 16:18 /data/data/com.termux/files/home/espeak.apk\n-rw-------. 1 u0_a264 u0_a264 129221550 Dec 20 12:31 /data/data/com.termux/files/home/fennec.apk\nGREP\n/data/data/com.termux/files/home/_vosk_fix75.py\n/data/data/com.termux/files/home/_vosk_fixjna.py\n/data/data/com.termux/files/home/_vosk_guard_v2.py\n/data/data/com.termux/files/home/_vosk_prep.py\n/data/data/com.termux/files/home/dl26.py\n/data/data/com.termux/files/home/fx2.py\n/data/data/com.termux/files/home/kwsd2.py\n/data/data/com.termux/files/home/patch4.py\n/data/data/com.termux/files/home/patch5.py\n/data/data/com.termux/files/home/patch7.py\nYB_P84C_END\nYB_P84C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:10:26Z",
+    "elapsed_ms": 91,
+    "cmd_sha256": "3ab79accfbad4518",
+    "cmd_len": 285,
+    "cmd_head": "echo YB_P84C_BEGIN; echo BUILD; ls -l $HOME/*armeabi* $HOME/"
+  }
+}
