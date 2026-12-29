@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92J_BEGIN; echo SHA; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v20.js /data/local/tmp/v21.js /data/local/tmp/v22.js 2>/dev/null\"|cut -c1-30; echo M9V; ls -1 $HOME/frida_backup/|grep -E \"v2[0-9]|brain|cmd\"|head -10; echo YB_P92J_END; echo YB_P92J_SEND_END",
+  "cmd": "echo YB_P92J_BEGIN; echo SHA; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v20.js /data/local/tmp/v21.js /data/local/tmp/v22.js 2>/dev/null\"|cut -c1-30; echo M9V; ls -1 $HOME/frida_backup/|grep -E \"v2[0-9]|brain|cmd\"|head -10; echo YB_P92J_END; echo YB_P92J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:14:30Z",
+  "request_id": "8315205f-a454-4699-88c2-876361d58ef6"
+}
