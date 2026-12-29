@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85E_BEGIN; echo MUX; timeout 10 adb shell \"tinymix 2>/dev/null\"|grep -E \"AIF TX Mux|Left PGA Mux|Right PGA Mux|AIN Mux|PGA Capture Volume\"|head -8|cut -c1-130; echo KW1; timeout 8 adb exec-out grep -c . /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null; echo YB_P85E_END; echo YB_P85E_SEND_END",
+  "cmd": "echo YB_P85E_BEGIN; echo MUX; timeout 10 adb shell \"tinymix 2>/dev/null\"|grep -E \"AIF TX Mux|Left PGA Mux|Right PGA Mux|AIN Mux|PGA Capture Volume\"|head -8|cut -c1-130; echo KW1; timeout 8 adb exec-out grep -c . /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null; echo YB_P85E_END; echo YB_P85E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:08:32Z",
+  "request_id": "dda85cc7-2f6e-407f-a5d8-63b7b5dd23e2"
+}
