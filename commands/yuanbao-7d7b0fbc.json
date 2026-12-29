@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78P_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in l2d.on mute.on game.on hud.dbg net.json voices.json pair.json; do printf \"%s=\" $f; timeout 8 adb exec-out cat $F/$f 2>/dev/null|head -c 130; printf \" | \"; timeout 8 adb shell \"stat -c %y $F/$f 2>/dev/null\"|cut -c1-19; done; echo YB_P78P_END; echo YB_P78P_SEND_END",
+  "cmd": "echo YB_P78P_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in l2d.on mute.on game.on hud.dbg net.json voices.json pair.json; do printf \"%s=\" $f; timeout 8 adb exec-out cat $F/$f 2>/dev/null|head -c 130; printf \" | \"; timeout 8 adb shell \"stat -c %y $F/$f 2>/dev/null\"|cut -c1-19; done; echo YB_P78P_END; echo YB_P78P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:37:35Z",
+  "request_id": "7d7b0fbc-512b-45fe-96ae-6707266280f0"
+}
