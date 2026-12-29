@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T11:08:41Z",
+  "schema_version": "2",
+  "cmd_id": "0e5f1ba55f9c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0e5f1ba55f9c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V109A_BEGIN]\n[V109A_BEGIN]\n---GUARDOUT---\n[Tue Dec 29 18:54:07 CST 2026] restart piper 18919\n[Tue Dec 29 18:54:47 CST 2026] restart piper 18919\n[Tue Dec 29 18:55:27 CST 2026] restart piper 18919\n[Tue Dec 29 18:56:08 CST 2026] restart piper 18919\n[Tue Dec 29 18:56:48 CST 2026] restart piper 18919\n[Tue Dec 29 18:57:28 CST 2026] restart piper 18919\n[Tue Dec 29 18:58:09 CST 2026] restart piper 18919\n[Tue Dec 29 18:58:49 CST 2026] restart piper 18919\n[Tue Dec 29 18:59:29 CST 2026] restart piper 18919\n[Tue Dec 29 19:00:10 CST 2026] restart piper 18919\n[Tue Dec 29 19:00:50 CST 2026] restart piper 18919\n[Tue Dec 29 19:01:30 CST 2026] restart piper 18919\n[Tue Dec 29 19:02:11 CST 2026] restart piper 18919\n[Tue Dec 29 19:02:51 CST 2026] restart piper 18919\n[Tue Dec 29 19:03:31 CST 2026] restart piper 18919\n[Tue Dec 29 19:04:12 CST 2026] restart piper 18919\n[Tue Dec 29 19:04:52 CST 2026] restart piper 18919\n[Tue Dec 29 19:05:33 CST 2026] restart piper 18919\n[Tue Dec 29 19:06:13 CST 2026] restart piper 18919\n[Tue Dec 29 19:06:53 CST 2026] restart piper 18919\n[Tue Dec 29 19:07:34 CST 2026] restart piper 18919\n[Tue Dec 29 19:08:14 CST 2026] restart piper 18919\n---99TTS---\n99-tts.sh\n---BITS---\n/data/data/com.termux/files/home/99-tts.sh:2:# 99-tts.sh — MI9 TTS 守护（piper 已全部移除）\n/data/data/com.termux/files/home/99-tts.sh:11:echo \"[$(date)] guard start (piper removed, edge-tts fallback)\" >> $LOG\n/data/data/com.termux/files/home/99-tts.sh:14:    echo \"[$(date)] restart sherpa 18918\" >> $LOG\n/data/data/com.termux/files/home/99-tts.sh:15:    ( cd $HOME && setsid nohup $PREFIX/bin/python3 $HOME/sherpa_tts_server.py >> $HOME/tts18.out 2>&1 < /dev/null & )\n/data/data/com.termux/files/home/99-tts.sh:18:    echo \"[$(date)] restart edge 18917\" >> $LOG\n/data/data/com.termux/files/home/99-tts.sh:19:    ( cd $HOME && PORT=18917 setsid nohup $PREFIX/bin/python3 $HOME/edge_tts_server.py >> $HOME/edge17.out 2>&1 < /dev/null & )\n---NONE---\n[V109A_END]\nEND\n[V109A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T11:08:37Z",
+    "elapsed_ms": 397,
+    "cmd_sha256": "cc560c0314d6863b",
+    "cmd_len": 415,
+    "cmd_head": "echo [V109A_BEGIN]; echo [V109A_BEGIN]; timeout 45 sh -c 'ec"
+  }
+}
