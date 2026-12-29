@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:01:01Z",
+  "schema_version": "2",
+  "cmd_id": "5722ab6ab0d6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5722ab6ab0d6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V141G_BEGIN]\n[V141G_BEGIN]\n[PORTS] {18914: (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"192.168.43.103:5555\"}'), 18915: (200, '{\"kokoro\": false, \"cfg\": {\"mode\": \"auto\", \"max\": 10, \"sid\": 13, \"threads\": 4}, \"err\": null}'), 18918: (200, 'ok'), 19050: (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5820, \"hits\": 0, \"last_rms\": 267.3, \"vad_rms\": 600}')}\n[LOG] kwswake.log True 1353\n[TAIL] ['06:58:46 heartbeat n=400', '06:59:59 heartbeat n=420']\n[LOG] kws50.out False 0\n[LOG] asr14.out False 0\n[LOG] mic_bridge_run.log True 26298046\n[TAIL] ['{\"round\": 4058, \"posted\": 3, \"why\": \"\"}', '{\"round\": 4059, \"posted\": 3, \"why\": \"\"}']\n[LOG] tts_guard.out True 69801\n[TAIL] ['[Wed Dec 30 06:59:59 CST 2026] restart sherpa 18918', '[Wed Dec 30 07:00:40 CST 2026] restart sherpa 18918']\n[KWS_PROC] 11729 python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\n20746 /data/data/com.termux/files/usr/bin/sh -c echo [V141G_BEGIN]; echo [V141G_BEGIN]; timeout 45\n[V141G_END]\nEND\n[V141G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:00:54Z",
+    "elapsed_ms": 588,
+    "cmd_sha256": "b64def6b8db03493",
+    "cmd_len": 885,
+    "cmd_head": "echo [V141G_BEGIN]; echo [V141G_BEGIN]; timeout 45 python3 -"
+  }
+}
