@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:15:19Z",
+  "schema_version": "2",
+  "cmd_id": "6469f4453d0b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6469f4453d0b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V142C_BEGIN]\n[V142C_BEGIN]\n[SRC] linkd.py lines 198\n[L] 1 import socket, threading, time, os, sys, json, array\n[L] 5 KWS = HOME + '/kws-model'\n[L] 11 FRAME = 1600          # 100ms\n[L] 12 SIL_THR = 0.010       # RMS 静音阈值\n[L] 13 SIL_RUN = 4           # 连续 4 帧(0.4s)静音判停\n[L] 20 kws = sherpa_onnx.KeywordSpotter(\n[L] 21 tokens=KWS + '/tokens.txt', encoder=KWS + '/encoder.onnx',\n[L] 22 decoder=KWS + '/decoder.onnx', joiner=KWS + '/joiner.onnx',\n[L] 23 keywords_file=KWS + '/keywords.txt', num_threads=2,\n[L] 24 sample_rate=SR, feature_dim=80, keywords_score=1.0,\n[L] 25 keywords_threshold=0.25, provider='cpu')\n[L] 81 st = kws.create_stream()\n[L] 106 while kws.is_ready(st):\n[L] 107 kws.decode_stream(st)\n[L] 108 r = kws.get_result(st)\n[L] 150 st = kws.create_stream()\n[L] 153 elif line.startswith(b'SAYB '):\n[L] 165 log('SAYB -> %s to %d conn(s)' % (txt, n))\n[L] 188 srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n[L] 189 srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)\n[L] 190 srv.bind(('0.0.0.0', 18920))\n[L] 192 log('linkd up 18920 (kws+asr resident, vad early-stop)')\n[SRC] wakeguard.py lines 69\n[L] 6 ON = HOME + '/wakeguard.on'          # 存在即启用自动重启，默认不创建（保守）\n[L] 7 STALE = 900                          # 15 分钟无 PCM 视为引擎停摆\n[L] 27 out = sh(\"/data/data/com.termux/files/usr/bin/python3 /data/local/tmp/probe.py 2>&1\")\n[L] 42 log('HEAL restart micolauncher (pids=%s)' % pids)\n[L] 66 time.sleep(30)\n[SRC] kwswake.py lines 143\n[L] 1 import os, subprocess, time, socket, fcntl, sys\n[L] 5 KWS = HOME + '/kws-model'\n[L] 10 LOG = HOME + '/kwswake.log'\n[L] 28 '-e', 'aac', '-r', '16000', '-c', '1'], capture_output=True, timeout=30)\n[L] 34 '-loglevel', 'error'], capture_output=True, timeout=30)\n[L] 40 sr = w.getframerate()\n[L] 42 a.frombytes(w.readframes(w.getnframes()))\n[L] 48 s = socket.create_connection(('127.0.0.1', 18919), timeout=30)\n[L] 83 lock = open(HOME + '/kwswake.lock', 'w')\n[L] 89 log('=== kwswake start pid=' + str(os.getpid()) + ' ===')\n[L] 90 kws = None\n[L] 92 kws = sherpa_onnx.KeywordSpotter(\n[L] 93 tokens=KWS + '/tokens.txt',\n[L] 94 encoder=KWS + '/encoder.onnx',\n[L] 95 decoder=KWS + '/decoder.onnx',\n[L] 96 joiner=KWS + '/joiner.onnx',\n[L] 97 keywords_file=KWS + '/keywords.txt',\n[L] 101 keywords_score=1.0,\n[L] 102 keywords_threshold=0.25,\n[L] 105 log('kws ready')\n[L] 107 log('kws load fail ' + str(e))\n[L] 119 st = kws.create_stream()\n[L] 121 while kws.is_ready(st):\n[L] 122 kws.decode_stream(st)\n[L] 123 hit = kws.get_result(st)\n[V142C_END]\nEND\n[V142C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:15:16Z",
+    "elapsed_ms": 108,
+    "cmd_sha256": "3ed92ad906cf2b91",
+    "cmd_len": 734,
+    "cmd_head": "echo [V142C_BEGIN]; echo [V142C_BEGIN]; timeout 50 python3 -"
+  }
+}
