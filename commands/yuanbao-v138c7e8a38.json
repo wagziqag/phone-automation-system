@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V138C_BEGIN]; echo [V138C_BEGIN]; timeout 55 python3 -u -c '\nimport os\nS=os.path.expanduser(\"~\")+\"/capsule/src/com/lx04/capsule\"\nL=open(S+\"/L2DOverlayService.java\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\nprint(\"[L2D]\",len(L))\nfor i in range(843,min(936,len(L))):print(\"[L]\",i+1,L[i].strip()[:135])\n' </dev/null; echo [V138C_END]; echo END; echo [V138C_END]; echo END"
+}
