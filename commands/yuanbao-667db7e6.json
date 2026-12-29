@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93A_BEGIN; echo FPID; timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"; echo; echo CMD; F=$(timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"|tr -d \"\\r\"|awk \"{print \\$1}\"); timeout 8 adb exec-out \"cat /proc/$F/cmdline 2>/dev/null|base64 -w0\"; echo; echo HK; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v2*.js 2>/dev/null\"|cut -c1-120; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev 2>/dev/null\"|cut -c1-120; echo YB_P93A_END; echo YB_P93A_SEND_END",
+  "cmd": "echo YB_P93A_BEGIN; echo FPID; timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"; echo; echo CMD; F=$(timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"|tr -d \"\\r\"|awk \"{print \\$1}\"); timeout 8 adb exec-out \"cat /proc/$F/cmdline 2>/dev/null|base64 -w0\"; echo; echo HK; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v2*.js 2>/dev/null\"|cut -c1-120; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev 2>/dev/null\"|cut -c1-120; echo YB_P93A_END; echo YB_P93A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:30:32Z",
+  "request_id": "667db7e6-460f-4156-9cd8-ed04aed1c05b"
+}
