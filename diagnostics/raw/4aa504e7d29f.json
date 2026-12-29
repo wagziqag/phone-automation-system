@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:45:46Z",
+  "schema_version": "2",
+  "cmd_id": "4aa504e7d29f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4aa504e7d29f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135I_BEGIN]\n[V135I_BEGIN]\n[S] bb_fix => \n[S] bb_read => BB=/data/adb/magisk/busybox | [ -x \"$BB\" ] || BB=busybox\n[APK] /data/data/com.termux/files/home/capsule/build/capsule.apk 3724500\n[S] install_v58 => Performing Streamed Install | Success\n[S] monkey => bash arg: -p |   bash arg: com.lx04.capsule |   bash arg: 1 | args: [-p, com.lx04.capsule, 1] |  arg: \"-p\" |  arg: \"com.lx04.capsule\" |  arg: \"1\" | data=\"com.lx04.capsule\" | Events injected: 1 | ## Network stats: elaps\n[S] a11y_del => Deleted 1 rows\n[S] a11y_bind => \n[S] start_act => Starting: Intent { cmp=com.lx04.capsule/.DesktopActivity } | Warning: Activity not started, its current task has been brought to the front\n[PORTS] {'play11': ('URLError', ''), 'cfg': ('URLError', ''), 'desk': ('URLError', ''), 'world': ('URLError', '')}\n[VER] versionCode=58 minSdk=26 targetSdk=27\n[PROC] 19673\n[LOCAL_HEALTH] \n[MF] 1133\n[V135I_END]\nEND\n[V135I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:45:43Z",
+    "elapsed_ms": 36879,
+    "cmd_sha256": "964af62c26682258",
+    "cmd_len": 2417,
+    "cmd_head": "echo [V135I_BEGIN]; echo [V135I_BEGIN]; timeout 55 python3 -"
+  }
+}
