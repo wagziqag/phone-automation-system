@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:21:20Z",
+  "schema_version": "2",
+  "cmd_id": "030767338e13",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "030767338e13",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P89A_BEGIN\nLS\n-rw-rw-rw- 1 root  root      1520 2026-12-29 21:27 cap.js\n-rw-rw-rw- 1 root  root       109 2026-12-29 20:12 cap.out\n-rw-rw-rw- 1 root  root       110 2026-12-22 13:01 cap_1.log\n-rw-rw-rw- 1 root  root        63 2026-12-22 13:01 cap_3.log\n-rw-rw-rw- 1 root  root        85 2026-12-22 13:01 cap_5.log\n-rw-rw-rw- 1 root  root        63 2026-12-22 13:01 cap_8.log\n-rwxr-xr-x 1 root  root  35338536 2026-12-29 20:08 frida-inject\n-rwxr-xr-x 1 root  root  21906784 2026-12-29 20:11 frida16\n-rw-rw-rw- 1 root  root        10 2026-12-29 23:15 frida16.pid\n-rw-rw-rw- 1 root  root        10 2026-12-29 23:15 frida16.pid.bak_YB87_20261229\nlrwxrwxrwx 1 root  root        28 2026-12-30 03:18 hk.sh -> /data/local/tmp/hook_keep.sh\n-rw-rw-rw- 1 root  root       765 2026-12-29 20:08 hook.js\n-rw-rw-rw- 1 root  root       230 2026-12-29 20:09 hook.out\n-rw-rw-rw- 1 root  root        98 2026-12-29 20:09 hook2.js\n-rw-rw-rw- 1 root  root        26 2026-12-29 20:09 hook2.out\n-rw-rw-rw- 1 root  root       214 2026-12-29 20:10 hook3.js\n-rw-rw-rw- 1 root  root       209 2026-12-29 20:11 hook3.out\n-rwxr-xr-x 1 root  root       455 2026-12-30 03:18 hook_keep.sh\n-rwxr-xr-x 1 root  root       601 2026-12-30 03:18 hook_keep.sh.v1bak\n-rwxr-xr-x 1 root  root       455 2026-12-30 03:18 hook_keep.sh.v2bak\n-rw-rw-rw- 1 root  root      8998 2026-12-29 16:39 lx04-capsule-guard.log\n-rw-rw-rw- 1 root  root      1925 2026-12-29 20:12 run_cap.sh\nPS\nroot          2074     1   33356  22712 poll_schedule_timeout ae65e440 S frida16\nu0_a34        7045   348 1546060 164396 binder_thread_read b16303a8 S com.xiaomi.micolauncher\nu0_a34        7572   348 1221612  63264 SyS_epoll_wait b1630268 S com.xiaomi.micolauncher:miot\nFPID\n1686 7045\n\nHLOG\nVjcgUkVBRFkK\nYB_P89A_END\nYB_P89A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:21:16Z",
+    "elapsed_ms": 711,
+    "cmd_sha256": "9994733590abb70f",
+    "cmd_len": 475,
+    "cmd_head": "echo YB_P89A_BEGIN; echo LS; timeout 10 adb shell \"ls -l /da"
+  }
+}
