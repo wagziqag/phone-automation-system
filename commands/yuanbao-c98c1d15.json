@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo LOG; timeout 12 adb exec-out tail -c 4000 $F/capsule.log 2>/dev/null|grep -oE \"android_asset|file:///|18917|/desk|loadUrl|WebView|reload|assets/[A-Za-z0-9_./-]*\"|sort|uniq -c|head -18; echo DESKLOG; timeout 12 adb exec-out tail -c 3000 $F/desk.log 2>/dev/null|grep -oE \"android_asset|file:///|18917|/desk|loadUrl|WebView|reload|assets/[A-Za-z0-9_./-]*\"|sort|uniq -c|head -18; echo YB_P76D_END; echo YB_P76D_SEND_END",
+  "cmd": "echo YB_P76D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo LOG; timeout 12 adb exec-out tail -c 4000 $F/capsule.log 2>/dev/null|grep -oE \"android_asset|file:///|18917|/desk|loadUrl|WebView|reload|assets/[A-Za-z0-9_./-]*\"|sort|uniq -c|head -18; echo DESKLOG; timeout 12 adb exec-out tail -c 3000 $F/desk.log 2>/dev/null|grep -oE \"android_asset|file:///|18917|/desk|loadUrl|WebView|reload|assets/[A-Za-z0-9_./-]*\"|sort|uniq -c|head -18; echo YB_P76D_END; echo YB_P76D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:51:35Z",
+  "request_id": "c98c1d15-6f56-4684-a483-b60491af8e77"
+}
