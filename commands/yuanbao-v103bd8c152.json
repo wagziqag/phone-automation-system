@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V103B_BEGIN]; echo [V103B_BEGIN]; timeout 55 sh -c 'echo ---JIEBALINES---; grep -n -E \"jieba|pypinyin|pinyin|消歧|同音|多音|polyphone|lexicon|toned\" $HOME/ttsd_piper.py $HOME/ttsd_kokoro.py $HOME/ttsd4.py $HOME/ttsd_piper2.py $HOME/ttsd.py 2>/dev/null | tail -n 34; echo ---CFG2---; python3 -c \"\nimport os,json\np=os.path.expanduser(\\\"~/tts_cfg.json\\\")\nprint(open(p,encoding=\\\"utf-8\\\").read()[:400] if os.path.exists(p) else \\\"MISS\\\")\n\"; echo ---NONE---'; echo [V103B_END]; echo END; echo [V103B_END]; echo END"
+}
