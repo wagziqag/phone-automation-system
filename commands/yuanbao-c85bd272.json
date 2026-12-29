@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92K_BEGIN; echo FC; python3 -c \"\nimport json;d=json.load(open(\\\"$HOME/fallback_config.json\\\"));print(\\\"tiers\\\",[(t.get(\\\"name\\\"),t.get(\\\"enabled\\\"),t.get(\\\"data_class\\\")) for t in d.get(\\\"tiers\\\",[])]);print(\\\"sens\\\",d.get(\\\"sensitive_policy\\\"),\\\"cd\\\",d.get(\\\"cooldown_s\\\"),\\\"to\\\",d.get(\\\"tier_timeout_s\\\"))\" 2>&1|head -5; echo MARK; ls -l $HOME/.omni_markers.json 2>/dev/null|awk \"{print \\$5}\"; echo YB_P92K_END; echo YB_P92K_SEND_END",
+  "cmd": "echo YB_P92K_BEGIN; echo FC; python3 -c \"\nimport json;d=json.load(open(\\\"$HOME/fallback_config.json\\\"));print(\\\"tiers\\\",[(t.get(\\\"name\\\"),t.get(\\\"enabled\\\"),t.get(\\\"data_class\\\")) for t in d.get(\\\"tiers\\\",[])]);print(\\\"sens\\\",d.get(\\\"sensitive_policy\\\"),\\\"cd\\\",d.get(\\\"cooldown_s\\\"),\\\"to\\\",d.get(\\\"tier_timeout_s\\\"))\" 2>&1|head -5; echo MARK; ls -l $HOME/.omni_markers.json 2>/dev/null|awk \"{print \\$5}\"; echo YB_P92K_END; echo YB_P92K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:15:58Z",
+  "request_id": "c85bd272-ae5f-4f84-b25a-47104b63f5e1"
+}
