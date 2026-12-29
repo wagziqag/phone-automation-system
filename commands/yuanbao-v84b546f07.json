@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V84B_BEGIN]; echo [V84B_BEGIN]; timeout 55 sh -c 'adb shell \"sed -n \\\"40,80p\\\" /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js; echo ---DW---; sed -n \\\"105,150p\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\"'; echo [V84B_END]; echo END; echo [V84B_END]; echo END"
+}
