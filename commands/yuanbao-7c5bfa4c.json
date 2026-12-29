@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76I_BEGIN; printf \"18999=\"; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://192.168.43.103:18999/status; echo; python3 -c 'import json,os,collections;d=json.load(open(os.path.expanduser(\"~/.yb76cfg.json\")));e=d[\"entries\"];print(\"CNT\",len(e));print(\"ROLES\",sorted(collections.Counter(x.get(\"role\") for x in e).items()));print(\"AUTH\",sorted(collections.Counter(x.get(\"authority\") for x in e).items()));print(\"ALL\",\"|\".join(x[\"path\"].rsplit(\"/\",1)[-1]+\":\"+str(x[\"size\"]) for x in e)[:800])' 2>&1|head -6; echo YB_P76I_END; echo YB_P76I_SEND_END",
+  "cmd": "echo YB_P76I_BEGIN; printf \"18999=\"; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://192.168.43.103:18999/status; echo; python3 -c 'import json,os,collections;d=json.load(open(os.path.expanduser(\"~/.yb76cfg.json\")));e=d[\"entries\"];print(\"CNT\",len(e));print(\"ROLES\",sorted(collections.Counter(x.get(\"role\") for x in e).items()));print(\"AUTH\",sorted(collections.Counter(x.get(\"authority\") for x in e).items()));print(\"ALL\",\"|\".join(x[\"path\"].rsplit(\"/\",1)[-1]+\":\"+str(x[\"size\"]) for x in e)[:800])' 2>&1|head -6; echo YB_P76I_END; echo YB_P76I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:59:25Z",
+  "request_id": "7c5bfa4c-72f8-4141-9197-c3436bfcd8d0"
+}
