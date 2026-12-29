@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79C_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo WAKELOG; timeout 12 adb exec-out tail -c 3000 $F/wake.log 2>/dev/null|tail -12|cut -c1-155; echo DAEMONOUT; timeout 12 adb exec-out tail -c 1600 $F/daemon.out 2>/dev/null|tail -8|cut -c1-155; echo YB_P79C_END; echo YB_P79C_SEND_END",
+  "cmd": "echo YB_P79C_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo WAKELOG; timeout 12 adb exec-out tail -c 3000 $F/wake.log 2>/dev/null|tail -12|cut -c1-155; echo DAEMONOUT; timeout 12 adb exec-out tail -c 1600 $F/daemon.out 2>/dev/null|tail -8|cut -c1-155; echo YB_P79C_END; echo YB_P79C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:25:46Z",
+  "request_id": "8cc27f54-bc52-4a63-a8e5-3241e21b96c4"
+}
