@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85P_BEGIN; echo PROBE3; timeout 8 adb exec-out \"tail -c 900 /sdcard/MiKO/probe3.log 2>/dev/null|base64 -w0\"; echo; echo MICCFG; timeout 8 adb exec-out \"cat /sdcard/MiKO/mic.cfg 2>/dev/null|base64 -w0\"; echo; echo VP; timeout 8 adb exec-out \"cat /sdcard/MiKO/vp.log 2>/dev/null|base64 -w0\"; echo; echo YB_P85P_END; echo YB_P85P_SEND_END",
+  "cmd": "echo YB_P85P_BEGIN; echo PROBE3; timeout 8 adb exec-out \"tail -c 900 /sdcard/MiKO/probe3.log 2>/dev/null|base64 -w0\"; echo; echo MICCFG; timeout 8 adb exec-out \"cat /sdcard/MiKO/mic.cfg 2>/dev/null|base64 -w0\"; echo; echo VP; timeout 8 adb exec-out \"cat /sdcard/MiKO/vp.log 2>/dev/null|base64 -w0\"; echo; echo YB_P85P_END; echo YB_P85P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:25:38Z",
+  "request_id": "661fb7da-b5f8-491c-8d00-513091b2419f"
+}
