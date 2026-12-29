@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:21:51Z",
+  "schema_version": "2",
+  "cmd_id": "352ea1baa0f8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "352ea1baa0f8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P92FIX_BEGIN\nBACKED [('v20.js', 8563, 'c8a136c608f6'), ('v21.js', 8947, 'b5131767312e'), ('v22.js', 11266, '9c8ca3d710ae'), ('v23.js', 13263, 'f5e4b62d806e')]\nYB_P92FIX_END\nYB_P92FIX_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:21:39Z",
+    "elapsed_ms": 417,
+    "cmd_sha256": "b04186defc708ec4",
+    "cmd_len": 758,
+    "cmd_head": "echo YB_P92FIX_BEGIN; cd $HOME/frida_backup; for f in v20.js"
+  }
+}
