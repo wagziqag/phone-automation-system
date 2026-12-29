@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85G_BEGIN; echo HOUT; timeout 8 adb exec-out \"cat /data/local/tmp/hook.out 2>/dev/null|base64 -w0\"; echo; echo H2OUT; timeout 8 adb exec-out \"cat /data/local/tmp/hook2.out 2>/dev/null|base64 -w0\"; echo; echo HOOKJS; timeout 8 adb exec-out \"cat /data/local/tmp/hook.js 2>/dev/null|base64 -w0\"; echo; echo YB_P85G_END; echo YB_P85G_SEND_END",
+  "cmd": "echo YB_P85G_BEGIN; echo HOUT; timeout 8 adb exec-out \"cat /data/local/tmp/hook.out 2>/dev/null|base64 -w0\"; echo; echo H2OUT; timeout 8 adb exec-out \"cat /data/local/tmp/hook2.out 2>/dev/null|base64 -w0\"; echo; echo HOOKJS; timeout 8 adb exec-out \"cat /data/local/tmp/hook.js 2>/dev/null|base64 -w0\"; echo; echo YB_P85G_END; echo YB_P85G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:11:46Z",
+  "request_id": "c29f1bd0-e82c-4d83-8179-8b5637f904b6"
+}
