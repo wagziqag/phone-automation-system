@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:03:55Z",
+  "schema_version": "2",
+  "cmd_id": "296c0c77bbf9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "296c0c77bbf9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V127A_BEGIN]\n[V127A_BEGIN]\n[DRY] cand= 333 ref_excluded= 155 final= 178 bytes= 2522158 applied=False\n[BY_EXT] [('json', 48), ('log', 42), ('out', 28), ('pyc', 24), ('b64', 18), ('jpg', 8), ('m4a', 4), ('raw', 3), ('xml', 1), ('wav', 1), ('flac', 1)]\n[PYC] 24\n[CONV_HIT] ['_gap.out', '_p2.json', '_p3.json', '_p3.raw', 'hotwatch.out']\n[REF_SAMPLE] ['4py.out', '_gap.m4a', '_gap.raw', '_p2.wav', '_p3.wav', 'ack.wav', 'actions.log', 'ad_heal.json', 'ad_plain.json', 'ad_sens.json', 'adb_port.txt', 'asrd.log']\n[V127A_END]\nEND\n[V127A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:03:49Z",
+    "elapsed_ms": 174,
+    "cmd_sha256": "c6962ded9e2c67fb",
+    "cmd_len": 2130,
+    "cmd_head": "echo [V127A_BEGIN]; echo [V127A_BEGIN]; timeout 55 python3 -"
+  }
+}
