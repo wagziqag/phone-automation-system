@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79K_BEGIN; H=/data/data/com.termux/files/home; echo HOMELOGS; timeout 12 adb shell \"ls -lt $H/*.log $H/*.out 2>/dev/null\"|head -16|cut -c1-145; echo YB_P79K_END; echo YB_P79K_SEND_END",
+  "cmd": "echo YB_P79K_BEGIN; H=/data/data/com.termux/files/home; echo HOMELOGS; timeout 12 adb shell \"ls -lt $H/*.log $H/*.out 2>/dev/null\"|head -16|cut -c1-145; echo YB_P79K_END; echo YB_P79K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:20:24Z",
+  "request_id": "c84328d6-a78c-4f29-bc0a-eefd56c25c02"
+}
