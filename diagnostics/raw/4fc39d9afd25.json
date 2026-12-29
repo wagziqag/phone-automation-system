@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T18:53:57Z",
+  "schema_version": "2",
+  "cmd_id": "4fc39d9afd25",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4fc39d9afd25",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V126E_BEGIN]\n[V126E_BEGIN]\n[DRY] cand= 220 ref_excluded= 128 final= 92 bytes= 1759779 applied=False\n[BY_EXT] [('json', 46), ('out', 24), ('jpg', 8), ('b64', 8), ('pid', 2), ('raw', 2), ('wav', 1), ('xml', 1)]\n[REF_SAMPLE] ['ack.wav', 'actions.log', 'ad_heal.json', 'ad_plain.json', 'ad_sens.json', 'adb_port.txt', 'asrd.log', 'asrd_boot.out', 'asrd_v4.out', 'autostart_dsh.log', 'avatar.json', 'beep.wav', 'bubfeed_boot.log', 'build.log', 'capsule_build8.log', 'capsule_ear_v21.log', 'capsule_eargate.log', 'capsule_fix_sat.log', 'chunk.pcm', 'cmd1.wav']\n[FINAL_SAMPLE] ['ad_steady.json', 'addons.json', 'am.xml', 'asrd.pid', 'av_cur.json', 'avp0.json', 'brain.json', 'c.jpg', 'c6.jpg', 'cap60.raw', 'cl_plain.json', 'cl_sens.json', 'crop.jpg', 'dl_kokoro.out', 'dm_live.json', 'dm_plain1.json', 'dm_plain2.json', 'dm_plain3.json', 'dm_req1.json', 'dm_req2.json', 'dm_req3.json', 'edsh_req1.json', 'edsh_req2.json', 'f503_plain2.json', 'face.jpg', 'fan_18941.out', 'fan_18942.out', 'genlex.out', 'h.jpg', 'hbj.json']\n[V126E_END]\nEND\n[V126E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T18:53:51Z",
+    "elapsed_ms": 344,
+    "cmd_sha256": "6e84d1e44a4cca60",
+    "cmd_len": 1751,
+    "cmd_head": "echo [V126E_BEGIN]; echo [V126E_BEGIN]; timeout 55 python3 -"
+  }
+}
