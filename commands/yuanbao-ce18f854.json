@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FR5; echo Z_CTSTRUCT; timeout 20 python3 -c '\nimport json\np=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_param_contracts.json\"\nd=json.load(open(p)); print(\"TOP\",list(d.keys()))\nfor k,v in d.items():\n    print(\" \",k,type(v).__name__,len(v) if hasattr(v,\"__len__\") else v)\n    if isinstance(v,dict): print(\"   SAMPLE\",list(v.items())[:2])\n    if isinstance(v,list): print(\"   SAMPLE\",v[:2])\n' 2>&1 | head -c 900; echo Z_TOOLS; timeout 20 sh -c 'for c in frida-ps frida-trace frida; do command -v $c >/dev/null 2>&1 && echo \"$c FOUND\" || echo \"$c MISSING\"; done' | head -c 200; echo Z_BANNEDCTX; timeout 30 python3 -c '\nimport re\nb=open(\"/data/data/com.termux/files/home/Sesame-AG/app/src/main/jniLibs/arm64-v8a/libchecker.so\",\"rb\").read()\nss=[x.decode(\"ascii\",\"ignore\") for x in re.findall(rb\"[ -~]{4,160}\",b)]\ni=[j for j,s in enumerate(ss) if \"BANNED_PACKAGES\" in s or \"bannedId\" in s or \"fastBlacklistCheck\" in s]\nfor j in i[:6]:\n    print(\"CTX\",j,[x[:90] for x in ss[max(0,j-3):j+5]])\n' 2>&1 | head -c 1000; echo END",
+  "cmd": "echo SES_FR5; echo Z_CTSTRUCT; timeout 20 python3 -c '\nimport json\np=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_param_contracts.json\"\nd=json.load(open(p)); print(\"TOP\",list(d.keys()))\nfor k,v in d.items():\n    print(\" \",k,type(v).__name__,len(v) if hasattr(v,\"__len__\") else v)\n    if isinstance(v,dict): print(\"   SAMPLE\",list(v.items())[:2])\n    if isinstance(v,list): print(\"   SAMPLE\",v[:2])\n' 2>&1 | head -c 900; echo Z_TOOLS; timeout 20 sh -c 'for c in frida-ps frida-trace frida; do command -v $c >/dev/null 2>&1 && echo \"$c FOUND\" || echo \"$c MISSING\"; done' | head -c 200; echo Z_BANNEDCTX; timeout 30 python3 -c '\nimport re\nb=open(\"/data/data/com.termux/files/home/Sesame-AG/app/src/main/jniLibs/arm64-v8a/libchecker.so\",\"rb\").read()\nss=[x.decode(\"ascii\",\"ignore\") for x in re.findall(rb\"[ -~]{4,160}\",b)]\ni=[j for j,s in enumerate(ss) if \"BANNED_PACKAGES\" in s or \"bannedId\" in s or \"fastBlacklistCheck\" in s]\nfor j in i[:6]:\n    print(\"CTX\",j,[x[:90] for x in ss[max(0,j-3):j+5]])\n' 2>&1 | head -c 1000; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:47:33Z",
+  "request_id": "ce18f854-24c7-4871-b48c-9c6a66c5a69c"
+}
