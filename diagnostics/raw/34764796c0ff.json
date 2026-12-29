@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:58:49Z",
+  "schema_version": "2",
+  "cmd_id": "34764796c0ff",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "34764796c0ff",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91N_BEGIN\nPS\nu0_a44        1058   350 1235148  77288 SyS_epoll_wait a4a5d268 S com.termux\nroot         21293 21110  216492  39296 poll_schedule_timeout ac4ab440 S python3\nroot         21309 21120   20580   3092 poll_schedule_timeout b25e4440 S python3\nroot         21410 21374   35584   2224 poll_schedule_timeout b0b66440 S frida16\nPERM\n\nCONF\nYB_P91N_END\nYB_P91N_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:58:42Z",
+    "elapsed_ms": 521,
+    "cmd_sha256": "daaa8351249b6171",
+    "cmd_len": 402,
+    "cmd_head": "echo YB_P91N_BEGIN; echo PS; timeout 8 adb shell ps -A 2>/de"
+  }
+}
