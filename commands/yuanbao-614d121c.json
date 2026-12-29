@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91C_BEGIN; echo LPY; timeout 10 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -V 2>&1\"|head -1; echo LH; timeout 10 adb exec-out \"ls -1 /data/data/com.termux/files/home/ 2>/dev/null\"|head -22; echo SVC; timeout 8 adb exec-out \"ls -1 /data/adb/service.d/ 2>/dev/null\"|head -10; echo PYPROC; timeout 8 adb shell ps -A 2>/dev/null|grep -c python3; echo YB_P91C_END; echo YB_P91C_SEND_END",
+  "cmd": "echo YB_P91C_BEGIN; echo LPY; timeout 10 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -V 2>&1\"|head -1; echo LH; timeout 10 adb exec-out \"ls -1 /data/data/com.termux/files/home/ 2>/dev/null\"|head -22; echo SVC; timeout 8 adb exec-out \"ls -1 /data/adb/service.d/ 2>/dev/null\"|head -10; echo PYPROC; timeout 8 adb shell ps -A 2>/dev/null|grep -c python3; echo YB_P91C_END; echo YB_P91C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:40:58Z",
+  "request_id": "614d121c-0702-49fe-ae71-4ce7546c777c"
+}
