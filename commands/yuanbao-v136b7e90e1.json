@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V136B_BEGIN]; echo [V136B_BEGIN]; timeout 55 python3 -c '\nimport os\nH=os.path.expanduser(\"~\");S=H+\"/capsule\"\nt=open(S+\"/AndroidManifest.xml\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\nprint(\"[MANIFEST]\",len(t))\nfor i,x in enumerate(t):\n if any(k in x for k in (\"activity\",\"service\",\"receiver\",\"Face\",\"Desktop\",\"Settings\",\"Voice\",\"Overlay\",\"LAUNCHER\")):print(\"[M]\",i+1,x.strip()[:190])\nb=open(S+\"/build8.sh\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\nprint(\"[BUILD8]\",len(b))\nfor i,x in enumerate(b):print(\"[B]\",i+1,x.strip()[:180])\n' </dev/null; echo [V136B_END]; echo END; echo [V136B_END]; echo END"
+}
