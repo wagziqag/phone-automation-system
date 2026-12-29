@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:01:22Z",
+  "schema_version": "2",
+  "cmd_id": "8b0bfd9873db",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8b0bfd9873db",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V115C_BEGIN]\n[V115C_BEGIN]\n[READBACK] top_files= 2691 stage_files= 288 v111_entries= 97 v114_entries= 297 moved= 297 bytes= 41544031 deleted= 0\n[TARGET] yb54a.sh_in_home= False yb54a3_mi.py_in_home= True\n[PROT_OK] {'tts_cfg.json': 53, '99-tts.sh': 1044, 'wake_daemon.py': 22983, 'ttsd_piper2.py': 6443}\n[ZTSRC] 6754\n[CHAIN] {'asr': 200, 'vits': 200, 'kws': 200, 'brain': 200, 'edge17': 200}\n[V115C_END]\nEND\n[V115C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:01:18Z",
+    "elapsed_ms": 418,
+    "cmd_sha256": "74fb6db52fda1545",
+    "cmd_len": 1358,
+    "cmd_head": "echo [V115C_BEGIN]; echo [V115C_BEGIN]; timeout 50 python3 -"
+  }
+}
