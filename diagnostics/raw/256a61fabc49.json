@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:25:16Z",
+  "schema_version": "2",
+  "cmd_id": "256a61fabc49",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "256a61fabc49",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V100A2_BEGIN]\n[V100A2_BEGIN]\nPLAN_OK 539 c0f70187d942 sha_match True\n---STAGE---\nARCHIVE_MANIFEST.json EXECUTION_PLAN.json FIX_MANIFEST.json bak_archive \n---GUARDUNTOUCHED---\n5\n---NONE---\n[V100A2_END]\nEND\n[V100A2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:25:09Z",
+    "elapsed_ms": 254,
+    "cmd_sha256": "704dbb09a84447b8",
+    "cmd_len": 1262,
+    "cmd_head": "echo [V100A2_BEGIN]; echo [V100A2_BEGIN]; timeout 55 sh -c '"
+  }
+}
