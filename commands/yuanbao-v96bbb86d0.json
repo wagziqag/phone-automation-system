@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V96B_BEGIN]; echo [V96B_BEGIN]; timeout 55 sh -c 'adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; echo ---CAPSULELOG---; tail -n 18 \\$F/capsule.log; echo ---PROBELOG---; tail -n 10 \\$F/probe.log; echo ---DESKLOG---; tail -n 8 \\$F/desk.log; echo ---PERM---; cat \\$F/perm.json; echo ---NONE---\"'; echo [V96B_END]; echo END; echo [V96B_END]; echo END"
+}
