@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86B_BEGIN; echo LXF; timeout 10 adb shell \"ls -l /data/local/tmp/ 2>/dev/null\"|grep -iE \"frida|hook|inject\"|head -12|cut -c1-130; echo PROC; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"frida|micolauncher\"|head -8|cut -c1-135; echo PORT; timeout 10 adb shell \"cat /proc/net/tcp 2>/dev/null\"|grep -i \"69A2\"|head -3|cut -c1-130; echo YB_P86B_END; echo YB_P86B_SEND_END",
+  "cmd": "echo YB_P86B_BEGIN; echo LXF; timeout 10 adb shell \"ls -l /data/local/tmp/ 2>/dev/null\"|grep -iE \"frida|hook|inject\"|head -12|cut -c1-130; echo PROC; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"frida|micolauncher\"|head -8|cut -c1-135; echo PORT; timeout 10 adb shell \"cat /proc/net/tcp 2>/dev/null\"|grep -i \"69A2\"|head -3|cut -c1-130; echo YB_P86B_END; echo YB_P86B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T14:51:01Z",
+  "request_id": "5a7924db-b4a3-4454-abbd-87ec77cc9746"
+}
