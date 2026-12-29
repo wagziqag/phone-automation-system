@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:14:12Z",
+  "schema_version": "2",
+  "cmd_id": "37c233ab39b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "37c233ab39b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V117A_BEGIN]\n[V117A_BEGIN]\n[T_FAM] 96 bytes= 2614686 ext= {'.py': 17, '.sh': 21, '.json': 29, '.wav': 9, '.jpg': 9, '.png': 5, '.pcm': 4, '.raw': 1, '.b64': 1}\n[S_FAM] 774 bytes= 110529886\n[UNION] 777 bytes= 110534894\n[OLD168] 331 FRESH24 128\n[T13] ['t13.png', 't13.py', 't13.sh', 't13l.json']\n[NAMES] ['a1.sh', 'a1.wav', 'a10.png', 'a10.sh', 'a11.sh', 'a12.sh', 'a13.sh', 'a14.png', 'a14.sh', 'a15.sh', 'a16.py', 'a17.sh', 'a18.sh', 'a19.py', 'a2.sh', 'a20.png', 'a20.sh', 'a21.sh', 'a22.sh', 'a23.sh', 'a24.sh', 'a25.sh', 'a26.sh', 'a27.sh', 'a28.sh', 'a29.sh', 'a3.raw', 'a3.sh', 'a30.sh', 'a31.sh', 'a32.sh', 'a33.sh', 'a34.sh', 'a35.sh', 'a36.sh', 'a37.sh', 'a38.sh', 'a39.sh', 'a4.py', 'a4.sh', 'a40.sh', 'a41.sh', 'a42.sh', 'a43.sh', 'a44.sh', 'a45.sh', 'a46.sh', 'a47.sh', 'a48.sh', 'a49.sh', 'a5.py', 'a5.sh', 'a50.sh', 'a51.sh', 'a6.py', 'a6.sh', 'a7.py', 'a7.sh', 'a8.sh', 'a9.sh', 'am56.xml', 'am57.xml', 'am58.xml', 'an1.py', 'an2.py', 'ap48.sh', 'av17.html', 'av18.html', 'b0.mp3', 'b1.jpg', 'b1.mp3', 'b1.png', 'b1.wav', 'b14.png', 'b1a.png', 'b2.log', 'b2.png', 'b2.wav', 'b20.png', 'b26.log', 'b26.png', 'b27.log', 'b28.log', 'b29.log', 'b3.log', 'b3.raw', 'b3.tgz', 'b30.log', 'b31.log', 'b32.log']\n[BIG] [(20601600, 'lx04_live4.raw'), (16896000, 'lx04_live3.raw'), (13817600, 'lx04_live2.raw'), (7603143, 'v42_base.apk'), (4297659, 'lx04_current_base.apk'), (3031495, 'vp3.apk'), (3031495, 'vp2.apk'), (3001600, 'lx04_live.raw')]\n[V117A_END]\nEND\n[V117A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:14:04Z",
+    "elapsed_ms": 196,
+    "cmd_sha256": "0b597ef7ae512f94",
+    "cmd_len": 1101,
+    "cmd_head": "echo [V117A_BEGIN]; echo [V117A_BEGIN]; timeout 55 python3 -"
+  }
+}
