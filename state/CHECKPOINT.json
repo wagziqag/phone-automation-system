@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261229_154x_v78",
-  "updated_at": "2026-12-29 15:4x CST (v78 MI9 audio fallback probe fold)",
+  "checkpoint_id": "ckpt_20261229_165x_v79",
+  "updated_at": "2026-12-29 16:4x CST (v79 capsule subtractive refactor + share reconcile fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "MI9 拾音兜底 SUCCESS PLAN PROBED (v78, see contract.alsa_fallback_v78 / fallback_alive_v78 / acceptance_gap_v78 / source_rewrite_v78 / seg_drift_v78 / N_v78): 7 ALSA lines stamped + MI9 bridge alive 25.49MB growing, BUT quiet observation window (hb gated, asrd silent, 19050 hits=0, WAKE_HIT logs missing) => sole P0 real-human-shout NOT stamped. USER MUST SHOUT 豆包豆包 FIRST (N1), then re-probe three faces: hit (kws.log/g2.log WAKE_HIT/19050 hits), turn (asr-listen->[ask]->say + /listen + /dev), energy (hb active + capsule.log [EV] jump). Then N2 locate real kwsd.log/wake.log path; N3 verify 23999B wake_daemon retains v64 _single_instance() degrade + _fix_mux() 5s; N4 seg 0.5s->1.5s contract; N5 if last_rms stays << vad_rms=600 do READ-ONLY calibration only (B1 freeze). Carry: ps grep daemon-name empty is NOT absent (python3 process name); MI9PROC empty is ps permission shrink; daemon.out 7908B is old v64 traceback; lowering gain 1 1/+0dB is anti-clipping not external raise; 18912=404 means sayd ALIVE; 18990=501 matches inject use; perm.json back to root, l2d.on=1 held; segment size drifted 32000->96000B. Probes ULTRA-SHORT + SERIAL. Read state/CONFIG_INDEX.json sections 8-32 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "CAPSULE SUBTRACTIVE REFACTOR AUDITED (v79, see contract.p0_breakpoint_v79 / wordlist_regression_v79 / contract_evolution_v79 / two_bugs_v79 / share_reconcile_v79 / three_column_v79 / fix_attempt_v79 / N_v79): DECISIVE P0 breakpoint = MI9 19050 MicFeed tinycap D3c DEAD SOURCE (hits=0 even when last_rms=18470.2 real human shout) + LX04 kw1.txt 3rd line @小爱同学 REGRESSION violating 独立唤醒词物理隔离; authoritative wakeword = 豆包豆包+小豆包. FIX83 deletion ATTEMPT NOT LANDED (readback 3 lines, bak absent) => NO replay, redo at N1 after coordinating concurrent writer. Two bugs located NOT fixed: _single_instance() socket outside try (v64 regression) and 19050 duplicate ThreadingHTTPServer OSError 98. Shares reconciled: ALSA Analog MIC bypass = more thorough equivalent of share1 bypass-tap; share2 S1-S4 forbidden until P0 green. Do three-column list: YELLOW deletion ONLY after P0 green, one item per nod. N1 coordinate writer + delete 3rd line; N2 fix _single_instance (socket() INTO try/except(OSError,PermissionError)->None, .bak+py_compile+NO active restart); N3 19050 source READ-ONLY calibration (NO blind vad_rms/keywords_threshold = B1 freeze); N4 user shouts 豆包豆包 -> kwsd2 HIT/NON-SIL + 19050 hits + asr-listen->[ask]->say + EAR reply (sole P0); N5 subtraction. Probes ULTRA-SHORT + SERIAL; P81 F-I interrupted => output-pending NO replay. Read state/CONFIG_INDEX.json sections 8-33 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -225,7 +225,9 @@
     "v77_stamped": "06:14-06:49Z: l2d.on=0 orig mtime 14:09:01 then FIXED to 1 with bak; perm.json tier=shizuku root:false shizuku:true a11y:true ts=1798524542294 (v76 was root); avatar.json on:true; interact.json enabled hitTap:true; gate hidden state 12-25 stale; 3 ServiceRecords; 18911/18916/18917=200 18912=404 18999=000; /dev seq0; capsule.log L2D events active 14:49 cfg_hash=f6d04908; mAlertWindowSurfaces 2; voices.json 14:28; pair.json on:false",
     "v77_pending": "CapsuleMenu config face; l2d.on call-site; menu action table; /reload behavior; l2dmodels/ empty dir; pair.json on:false; SCREEN GREEN (user eye); N1-N5 nod; S0-S9 capsule plan; N3 endpoint 2nd-char; N4 /cfg?mode=edge; P0 real-wake/reply",
     "v78_stamped": "07:23-07:43Z: tinymix 7 lines Analog MIC/CH0/CH1/INT ADC/PGA 1 1/+0dB/Amp 0 0; hb rms 9~13 peak 23~36 gated quiet 2118->4103; seg 96000B n=48000; asrd /listen x2 silent; 19050 chunks 43455->44085 hits=0 last_rms 154~179 vad_rms=600; MI9 mic_bridge_run.log 25.49MB growing posted 2~3; 18990=501 18912=404 18931 dead; perm.json root again; l2d.on=1 held; LX04 wake_daemon.py 23999B analog rewrite; daemon.out 7908B old traceback",
-    "v78_pending": "real-human shout / WAKE_HIT; kwsd.log & wake.log real paths; 23999B daemon v64 degrade; seg conversion; pid=16532 owner; NON-SIL r=13567 moment; three-source controlled A/B; N1-N5 nod; capsule S0-S9; P0 real-wake/reply"
+    "v78_pending": "real-human shout / WAKE_HIT; kwsd.log & wake.log real paths; 23999B daemon v64 degrade; seg conversion; pid=16532 owner; NON-SIL r=13567 moment; three-source controlled A/B; N1-N5 nod; capsule S0-S9; P0 real-wake/reply",
+    "v79_stamped": "07:56-08:39Z: 19050 last_rms 18470.2 -> 347.7 hits=0 constant; hb rms 3318 peak 19714 active thr 3300 floor 1500 -> rms 15 peak 25 gated; kw1.txt LX04 3 lines incl @小爱同学; keywords.txt MI9 3 豆包 lines #0.18/#0.20; kws_server.py keywords_threshold 0.25 vad_rms 600 vad_ms 600; kws.log OSError 98 Address already in use; kwsd2.py seg_%06d.pcm NON-SIL HIT; start_kws.sh KWS_CHANNELS=1; wake_daemon.py 23999B _single_instance socket outside try; _fix_mux 5s loop; asr-stream replaces [win]",
+    "v79_pending": "kwsd2 --kw/--score/--threshold args; start_kws.sh full vars; 19050 MicFeed actual source; pid=16532 owner; NON-SIL r=13567 moment; kw1.txt 3rd-line deletion; _single_instance regression fix; 19050 duplicate instance; user shout + WAKE_HIT; N1-N5 nod; sole P0 real-wake/reply"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -735,10 +737,24 @@
     "design_index_v78_files": [
       "v78_MI9拾音兜底_成功方案真机排查.md",
       "state/CONFIG_INDEX.json section_32"
+    ],
+    "p0_breakpoint_v79": "DECISIVE: P80K 19050 hits=0 last_rms=18470.2 vad_rms=600 + hb rms=3318 peak=19714 state=active thr=3300 floor=1500 => REAL HUMAN SHOUT happened, energy full-scale; P82D back to quiet hits=0 last_rms=347.7 => hits=0 CONSTANT across quiet->shout->quiet. So 喊了没反应 is NOT capture/gain/threshold but KWS DECODE INPUT CONTENT. kws_server.py:7 MicFeed(tinycap D3c) = 播放回采/AEC 参考 DEAD SOURCE (v4), keywords_threshold already 0.25, keywords.txt #0.18 looser than v4 0.35/0.40 => loosening cannot rescue wrong source. 19050 is 并链路 residue NOT P0 main judge",
+    "wordlist_regression_v79": "LX04 $HOME/asr/kw/kw1.txt THREE lines: 豆包豆包 / 小豆包 / ***@小爱同学*** => violates 独立唤醒词物理隔离 AND v4 sec7 防与原小爱同学冲突 => REGRESSION; MI9 $HOME/kws-model/keywords.txt = 小豆包 #0.18 / 豆包豆包 #0.18 / 豆包 #0.20 => CLEAN compliant; paired with v78 Digital MIC suppressed 豆包豆包 rms 4~10 小爱同学 468 => mixing = same-word resonance. Authoritative wakeword for this chain = 豆包豆包 + 小豆包 (NOT 小爱小爱/接管 from shares)",
+    "contract_evolution_v79": "kwsd2.py 15879B eats seg_%06d.pcm (--pcm-dir) with NON-SIL/HIT => KWS+ASR NOW SAME SOURCE, overturns v4 cap*.m4a empty / KWS idle; start_kws.sh KWS_CHANNELS=1 (capsule 单声道) + 96000B/n=48000 + [win]/segs=ceil(span/0.5) GONE replaced by asr-stream + boot stream=%d => v78 seg-drift-pending VOID; _fix_mux() :327 + :622 + loop 5s STAMPED",
+    "two_bugs_v79": "(1) wake_daemon.py 23999B _single_instance() s=_st.socket() OUTSIDE try => v64 PermissionError [Errno 13] REGRESSION, daemon exits, whole P0 dies; (2) kws.log kws_server.py:278 ThreadingHTTPServer OSError [Errno 98] Address already in use while /health 200 => duplicate instance spin. Located NOT fixed",
+    "share_reconcile_v79": "562FfCFFaTxh: methodology holds (no lock fight / bypass read-only / independent wakeword isolation / playback arbitration / 接管!=共存); real device achieved MORE THOROUGH EQUIVALENT = ALSA HARDWARE BYPASS AIF TX Mux Digital MIC->Analog MIC around MiVpmService (v78 7 lines + vpmwatch.log), Digital-MIC suppression IS hardware-layer evidence of privileged-assistant outrank; NOT borrowed ubus/pnshelper/speaker.rs/restart mico_aivs_lab (no evidence on MT8167A API27); MI9 fallback already mic_bridge 25.5MB; 豆包系 authoritative; share1 AudioRecord 必输 NOT true here. DyrtOmO4xDRS: constitution ISOMORPHIC no new clauses; NOT borrowed MQTT-carries-audio-frames (v48/v60); asrok>=1 / 20 consecutive / <1.5s = [他源] and hits=0 NOT stamped => by share2 OWN rule S1-S4 zero lines = subtractive refactor only AFTER P0 green",
+    "three_column_v79": "GREEN KEEP: capsule seg_*.pcm / kwsd2 --pcm-dir / wake_daemon / on_wake.sh->wake.req / 18912 / 18911 / 18917 / 18914 / 18901 / 18915 / 18918 / mic_bridge / world.db / kw1 two lines / keywords.txt / CONFIG_MANIFEST / perm.json / 7 ALSA. YELLOW DELETE after P0 green one-per-nod: (1) kw1 3rd line, (2) MI9 kws_server.py/19050, (3) start_kws.sh lock+dup spawn, (4) 8083/18999/redundant HTTP, (5) APK Cubism2 sets => per v74 BUILTIN stays, only mutual-exclusive instantiation governance. RED NEVER TOUCH: audio/wake/play, perm tier, l2d.on, boot/Magisk, 7 ALSA, tts_cfg.json, v72 worldd whitelist",
+    "fix_attempt_v79": "FIX83 cp -p kw1.txt kw1.txt.bak_YB83_20261229 ; head -2 > kw1.txt -> write batch NO-mark; NEW-mark readback 52132b93aa37: grep -c . = 3 AND bak No such file => NOT LANDED; NO write-command replay, NOT claimed fixed, no cause guessing; N1 redo after writer coordination; rollback cp -p bak",
+    "N_v79": "N1 coordinate writer -> re-delete 3rd line + readback 2 + backup exists; N2 fix _single_instance (socket() into try/except (OSError,PermissionError)->None, .bak+py_compile+NO active restart); N3 19050 source READ-ONLY calibration (NO blind vad_rms/keywords_threshold = B1 freeze); N4 user shouts 豆包豆包 -> kwsd2 HIT/NON-SIL + 19050 hits + asr-listen->[ask]->say + EAR reply (sole P0); N5 only after P0 green do YELLOW subtraction. MUTEX different batches, needs nod",
+    "v72_hard_inherit_v79": "any config/manifest/perm loader MUST explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at; L2/L4 split; unchanged",
+    "guard_v79": "~20 NEW-mark READ-ONLY/ultra-short batches + 1 deletion ATTEMPT NOT LANDED + repo sync ONLY; P81 F-I INTERRUPTED => delivered/output-pending/NO replay; 2 [user_doc] inline as [他源] split links NOT fetched; NO effective device change, NO /cfg, /world?set=, POST /patch, /reload, /play voice, restart, compile/install/model, autostart/route/port change, zero new port; evidence-first-nod-later active",
+    "design_index_v79_files": [
+      "v79_capsule减法重构_分享对账与P0断点.md",
+      "state/CONFIG_INDEX.json section_33"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 80,
+  "ledger_offset": 81,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -818,6 +834,7 @@
     "v75": "10 NEW-mark batches 10/10 ok exit=0; READ-ONLY + repo sync only; no replay",
     "v76": "7 NEW-mark batches 7/7 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay",
     "v77": "14 NEW-mark READ-ONLY/ultra-short batches (core 10/10 ok) + 1 single-variable reversible fix; landing stamped 73259dc8564b; no write-command replay",
-    "v78": "14 NEW-mark batches 14/14 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay"
+    "v78": "14 NEW-mark batches 14/14 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay",
+    "v79": "~20 NEW-mark batches core ok exit=0; 2 [user_doc] inline [他源] split; 1 deletion attempt NOT LANDED by independent NEW-mark readback 52132b93aa37; READ-ONLY + repo sync only; no replay"
   }
 }
