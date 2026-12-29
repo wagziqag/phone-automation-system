@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:55:22Z",
+  "schema_version": "2",
+  "cmd_id": "b77603f5a428",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b77603f5a428",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91L_BEGIN\nMQTT\nRC 0\nV1\n200\nWD\n{\"ok\": true, \"svc\": \"worldd\", \"v\": 2, \"rev\": 1798577538, \"chars\": 1, \"objs\": 0}\nYB_P91L_END\nYB_P91L_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:55:15Z",
+    "elapsed_ms": 171,
+    "cmd_sha256": "53443d661d798d31",
+    "cmd_len": 395,
+    "cmd_head": "echo YB_P91L_BEGIN; echo MQTT; timeout 8 python3 -c \"\nimport"
+  }
+}
