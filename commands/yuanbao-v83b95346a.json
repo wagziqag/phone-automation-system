@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V83B_BEGIN]; echo [V83B_BEGIN]; timeout 55 sh -c 'adb shell \"grep -n -E \\\"tint\\\\(|window.H|setMouth|react\\\\(|setState|drawWorld|data-mode|setInterval|HG.emit|game_spec|brief\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html | head -n 30; echo ---MANIFEST---; head -n 12 /sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json; echo ---RES---; ls /sdcard/Android/data/com.lx04.capsule/files/res/ | grep -E \\\"game|spec|anim|haru\\\"\"'; echo [V83B_END]; echo END; echo [V83B_END]; echo END"
+}
