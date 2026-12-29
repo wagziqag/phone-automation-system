@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:00:45Z",
+  "schema_version": "2",
+  "cmd_id": "4f738218e401",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4f738218e401",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136A_BEGIN]\n[V136A_BEGIN]\n[Q] windows => mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=false parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false |     mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=true parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false |     mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=true parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false |   Window #8 Window{3d72706 u0 com.lx04.capsule/com.lx04.capsule.FaceActivity}: |     mOwnerUid=10056 mShowToOwnerOnly=true package=com.lx04.capsule appop=NON\n[Q] services => * ServiceRecord{a79caaf u0 com.lx04.capsule/.VoiceService} |     app=ProcessRecord{ae69c0c 20621:com.lx04.capsule/u0a56} |   * ServiceRecord{523a1c7 u0 com.lx04.capsule/.GuardService} |     app=ProcessRecord{dbe830f 21380:com.lx04.capsule:guard/u0a56} |   * ConnectionRecord{8a706d2 u0 CR FGSA DEAD com.lx04.capsule/.CapsuleAccessibilityService:@3621d5d} |     binding=AppBindRecord{f3e663c com.lx04.capsule/.CapsuleAccessibilityService:system}\n[Q] appops => SYSTEM_ALERT_WINDOW: allow; time=+2s928ms ago; duration=+4s70ms\n[Q] files => total 80 | drwxrwx--x 4 u0_a56 sdcard_rw  4096 2026-12-30 05:00 . | drwxrwx--x 3 u0_a56 sdcard_rw  4096 2026-12-30 04:40 .. | -rw-rw---- 1 u0_a56 sdcard_rw 36515 2026-12-30 05:00 capsule.log | -rw-rw---- 1 u0_a56 sdcard_rw   164 2026-12-30 04:47 interact.json | -rw-rw---- 1 u0_a56 sdcard_rw     3 2026-12-30 04:48 l2d.mouth | -rw-rw---- 1 u0_a56 sdcard_rw     2 2026-12-30 05:00 l2d.on | drwxrwx--x 2 u0_a56 sdcard_rw  4096 2026-12-30 05:00 pcm | drwxrwx--x 3 u0_a56 sdcard_rw  4096 2026-12-30 04:47 res | -rw-rw---- 1 u0_a56 sdcard_rw    75 2026-12-30 04:47 selfheal.log | -rw-rw---- 1 u0_a56 sdcard_rw    17 2026-12-30 05:00 voice.beat | -rw-rw---- 1 u0_a56 sdcard_rw  \n[Q] res => total 12 | drwxrwx--x 3 u0_a56 sdcard_rw 4096 2026-12-30 04:47 . | drwxrwx--x 4 u0_a56 sdcard_rw 4096 2026-12-30 05:00 .. | drwxrwx--x 5 u0_a56 sdcard_rw 4096 2026-12-30 04:47 haru\n[Q] logcat => \n[Q] pid => 20621\n[HTTP] dump 200 {\"ok\":false,\"err\":\"no_root\"}\n[HTTP] cfg 200 {}\n[HTTP] desk 200 <html><body>no desktop page</body></html>\n[HTTP] dev 200 {\"ok\":true,\"seq\":33,\"kind\":\"cam\",\"state\":\"self_restart\",\"ts\":1798578018517}\n[LOCAL] capsule.log -1\n[LOCAL] hygiene_stage_v111/advance_v131/DEVICE_FULLPKG_MANIFEST_V135.json 1093\n[V136A_END]\nEND\n[V136A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:00:42Z",
+    "elapsed_ms": 1484,
+    "cmd_sha256": "9d6601c6b7a8d745",
+    "cmd_len": 1859,
+    "cmd_head": "echo [V136A_BEGIN]; echo [V136A_BEGIN]; timeout 55 python3 -"
+  }
+}
