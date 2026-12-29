@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:03:15Z",
+  "schema_version": "2",
+  "cmd_id": "08bc4c38abd9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "08bc4c38abd9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91Q_BEGIN\nLBOOT\n00-mouth.sh\n00-rootboot.sh\n00-sshd.sh\n05-lx-cap.sh\n60-lx-voice.sh\n70-lx-mqtt.sh\n70-lx-mqtt.sh.bak_broker_20261220\nMBAK\nhook_keep_v21.sh\nYB_P91Q_END\nYB_P91Q_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:03:09Z",
+    "elapsed_ms": 124,
+    "cmd_sha256": "2f71abc7b70e40a6",
+    "cmd_len": 243,
+    "cmd_head": "echo YB_P91Q_BEGIN; echo LBOOT; timeout 8 adb exec-out \"ls -"
+  }
+}
