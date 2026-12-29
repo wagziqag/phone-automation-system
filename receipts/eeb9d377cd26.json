@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "eeb9d377cd26",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P82A_BEGIN\nVARS\nP=/data/data/com.termux/files/usr\nH=/data/data/com.termux/files/home\nS=$P/lib/python3.14/site-packages/sherpa_onnx/lib\nexport KWS_VAD KWS_VAD_RATIO KWS_VAD_FLOOR KWS_VAD_CEIL KWS_DEBOUNCE\nexport KWS_CHANNELS=1   # PATCH_KWSCH: capsule 是单声道\nLP=$H/.kwsd2.lock\nexec $P/bin/python3 $H/kwsd2.py --pcm-dir \"$KWS_PCM_DIR\" --kw \"$KWS_KW\" --on-wake \"$KWS_ON_WAKE\" --log \"$KWS_LOG\" --seg \"$KWS_SEG\" --score \"$KWS_SCORE\" --t\nKWFILE\nd òu b āo d òu b āo @豆包豆包\nx iǎo d òu b āo @小豆包\nx iǎo à i t óng x u é @小爱同学\nYB_P82A_END\nYB_P82A_SEND_END\n",
+  "output_b64": "WUJfUDgyQV9CRUdJTgpWQVJTClA9L2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3VzcgpIPS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lClM9JFAvbGliL3B5dGhvbjMuMTQvc2l0ZS1wYWNrYWdlcy9zaGVycGFfb25ueC9saWIKZXhwb3J0IEtXU19WQUQgS1dTX1ZBRF9SQVRJTyBLV1NfVkFEX0ZMT09SIEtXU19WQURfQ0VJTCBLV1NfREVCT1VOQ0UKZXhwb3J0IEtXU19DSEFOTkVMUz0xICAgIyBQQVRDSF9LV1NDSDogY2Fwc3VsZSDmmK/ljZXlo7DpgZMKTFA9JEgvLmt3c2QyLmxvY2sKZXhlYyAkUC9iaW4vcHl0aG9uMyAkSC9rd3NkMi5weSAtLXBjbS1kaXIgIiRLV1NfUENNX0RJUiIgLS1rdyAiJEtXU19LVyIgLS1vbi13YWtlICIkS1dTX09OX1dBS0UiIC0tbG9nICIkS1dTX0xPRyIgLS1zZWcgIiRLV1NfU0VHIiAtLXNjb3JlICIkS1dTX1NDT1JFIiAtLXQKS1dGSUxFCmQgw7J1IGIgxIFvIGQgw7J1IGIgxIFvIEDosYbljIXosYbljIUKeCBpx45vIGQgw7J1IGIgxIFvIEDlsI/osYbljIUKeCBpx45vIMOgIGkgdCDDs25nIHggdSDDqSBA5bCP54ix5ZCM5a2mCllCX1A4MkFfRU5ECllCX1A4MkFfU0VORF9FTkQK",
+  "stderr": "",
+  "received_at": "2026-12-29T08:26:27Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
