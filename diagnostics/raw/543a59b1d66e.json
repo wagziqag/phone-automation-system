@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:21:32Z",
+  "schema_version": "2",
+  "cmd_id": "543a59b1d66e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "543a59b1d66e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P90Q_BEGIN\nLS\n-rw-rw-rw- 1 root root 8947 2026-12-30 04:14 /data/local/tmp/v21.js\nSH\nb5131767312e33897d\nC\n14\nHEAD\nLy8gdjE2LmpzIOKAlCB2MTQg5a6J5YWo6JC954K5ICsg6Ieq6amx5LiA6L2u77yI5LiN5L6d6LWW6bqm5YWL6aOO77yJ77yac2V0V2FrZXVwIOKGkiBubHBUdHNSZXF1ZXN0KCLorrLkuKrnrJHor50iKQpKYXZhLnBlcmZvcm0oZnVuY3Rpb24gKCkgewogICAgdmFyIEI2NCA9IEphdmEudXNlKCdhbmRyb2lkLnV0aWwuQmFzZTY0Jyk7CiAgICB2YXIgSlN0ciA9IEphdmEudXNlKCdqYXZhLmxhbmcuU3RyaW5nJyk7Cg==\nYB_P90Q_END\nYB_P90Q_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:21:26Z",
+    "elapsed_ms": 561,
+    "cmd_sha256": "659eb13cf347d808",
+    "cmd_len": 510,
+    "cmd_head": "echo YB_P90Q_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /"
+  }
+}
