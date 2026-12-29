@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:37:11Z",
+  "schema_version": "2",
+  "cmd_id": "d52515363a87",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d52515363a87",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P93E_BEGIN\nCFG\n{\"mode\": \"auto\", \"max\": 10, \"sid\": 13, \"threads\": 4}\nBRAIN\n546w5Zyo5piv57Gz5Y+v55qE5aSn6ISR5Zyo6K+06K+d77yM6IuP5bee5LuK5aSp5pm077yM6YCC5ZCI5Ye65Y676LWw6LWw\nMICCFG\nc291cmNlPTYKc3I9MTYwMDAKY2g9MQo=\nPS\nu0_a44        1058   350 1250088  63748 SyS_epoll_wait a4a5d268 S com.termux\nroot          3243     1    4276   1844 __skb_recv_datagram a7aa81b8 S termux-api\nroot          8051     1   35404  22092 poll_schedule_timeout add97440 S frida16\nroot         21293 21110  217516  12188 poll_schedule_timeout ac4ab440 S python3\nroot         21309 21120   20580   2444 poll_schedule_timeout b25e4440 S python3\nYB_P93E_END\nYB_P93E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:37:03Z",
+    "elapsed_ms": 572,
+    "cmd_sha256": "dc335e871b76dc6e",
+    "cmd_len": 411,
+    "cmd_head": "echo YB_P93E_BEGIN; echo CFG; cat $HOME/tts_cfg.json 2>/dev/"
+  }
+}
