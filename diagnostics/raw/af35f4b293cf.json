@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:05:25Z",
+  "schema_version": "2",
+  "cmd_id": "af35f4b293cf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "af35f4b293cf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V116B2_BEGIN]\n[V116B_BEGIN]\n[APPLIED] moved= 86 bytes= 153091 deleted=0 entries= 86 orphan= 86\n[TARGET] yb54a3_mi.py_left= False\n[LEFTOVER] 0\n[V116B_END]\nEND\n[V116B2_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:05:21Z",
+    "elapsed_ms": 201,
+    "cmd_sha256": "6ed4bbe438a9e7c0",
+    "cmd_len": 1991,
+    "cmd_head": "echo [V116B2_BEGIN]; echo [V116B_BEGIN]; timeout 55 python3 "
+  }
+}
