@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:16:56Z",
+  "schema_version": "2",
+  "cmd_id": "87b2c0a5ceb8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "87b2c0a5ceb8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V109B_BEGIN]\n[V109B_BEGIN]\n---SRCCNT---\n39\nEarGate.java\nVoiceHook.java\nVoskWakeReceiver.java\n---WAKEHEAD---\npackage com.lx04.capsule;\nimport android.content.BroadcastReceiver;\nimport android.content.Context;\nimport android.content.Intent;\npublic class VoskWakeReceiver extends BroadcastReceiver {\n  public void onReceive(Context c, Intent i) {\n    String a = i.getAction();\n    if (\"com.lx04.capsule.VOSK_STOP\".equals(a)) {\n      android.util.Log.i(\"VOSK\", \"stop=\" + VoskBridge.stop());\n      return;\n    }\n    if (\"com.lx04.capsule.VOSK_GRAMMAR\".equals(a)) {\n      String g = i.getStringExtra(\"grammar\");\n      android.util.Log.i(\"VOSK\", \"setGrammar=\" + (g == null ? \"null\" : VoskBridge.setGrammar(g)));\n      return;\n    }\n    String g = i.getStringExtra(\"grammar\");\n    if (g == null) g = \"[\\\"豆\\\",\\\"包\\\",\\\"小\\\",\\\"打开\\\",\\\"关闭\\\",\\\"下雨\\\",\\\"天黑\\\",\\\"[unk]\\\"]\";\n    String mp = i.getStringExtra(\"model\");\n    if (mp == null) mp = \"/sdcard/Android/data/com.lx04.capsule/files/vosk-model-small-cn-0.22\";\n    long ms = i.getLongExtra(\"auto_stop_ms\", 10000L);\n    android.util.Log.i(\"VOSK\", \"start=\" + VoskBridge.start(c, mp, g, ms));\n  }\n}\n---NONE---\n[V109B_END]\nEND\n[V109B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:16:53Z",
+    "elapsed_ms": 383,
+    "cmd_sha256": "a03af00e23608c35",
+    "cmd_len": 375,
+    "cmd_head": "echo [V109B_BEGIN]; echo [V109B_BEGIN]; timeout 55 sh -c 'D="
+  }
+}
