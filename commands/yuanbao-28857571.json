@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93E_BEGIN; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo BRAIN; timeout 8 adb exec-out \"cat /sdcard/MiKO/brain.txt 2>/dev/null|base64 -w0\"; echo; echo MICCFG; timeout 8 adb exec-out \"cat /sdcard/MiKO/mic.cfg 2>/dev/null|base64 -w0\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"python3|frida|termux\"|head -10|cut -c1-120; echo YB_P93E_END; echo YB_P93E_SEND_END",
+  "cmd": "echo YB_P93E_BEGIN; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo BRAIN; timeout 8 adb exec-out \"cat /sdcard/MiKO/brain.txt 2>/dev/null|base64 -w0\"; echo; echo MICCFG; timeout 8 adb exec-out \"cat /sdcard/MiKO/mic.cfg 2>/dev/null|base64 -w0\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"python3|frida|termux\"|head -10|cut -c1-120; echo YB_P93E_END; echo YB_P93E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:36:35Z",
+  "request_id": "28857571-09cd-4ecc-b24e-7a6979c2d062"
+}
