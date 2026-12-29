@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo OBSKEY_BEGIN; for U in 0 999; do D=/storage/emulated/$U/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config; echo \"U$U CFG_LIST $(timeout 6 ls -1 $D </dev/null 2>/dev/null | grep -iE \"observe|explore_config|rpc\" | head -6 | tr \"\\n\" \",\")\"; echo \"U$U OBS_KEYS $(timeout 6 grep -oiE \".{0,14}observe.{0,18}\" $D/explore_config.json </dev/null 2>/dev/null | head -3 | tr \"\\n\" \"|\")\"; done; echo \"APICFG_HEAD $(timeout 6 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | cut -c1-220)\"; echo END",
+  "cmd": "echo OBSKEY_BEGIN; for U in 0 999; do D=/storage/emulated/$U/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config; echo \"U$U CFG_LIST $(timeout 6 ls -1 $D </dev/null 2>/dev/null | grep -iE \"observe|explore_config|rpc\" | head -6 | tr \"\\n\" \",\")\"; echo \"U$U OBS_KEYS $(timeout 6 grep -oiE \".{0,14}observe.{0,18}\" $D/explore_config.json </dev/null 2>/dev/null | head -3 | tr \"\\n\" \"|\")\"; done; echo \"APICFG_HEAD $(timeout 6 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | cut -c1-220)\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:04:23Z",
+  "request_id": "c63cda6d-eb6d-486a-9c82-19af191d5663"
+}
