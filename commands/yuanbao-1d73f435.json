@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78H_BEGIN; echo DUMP; curl -s --max-time 5 http://192.168.43.103:18917/dump|head -c 1100; echo; echo STATE; timeout 8 adb exec-out cat /data/adb/lx04-overlay-gate.state 2>/dev/null|head -c 160; echo; echo YB_P78H_END; echo YB_P78H_SEND_END",
+  "cmd": "echo YB_P78H_BEGIN; echo DUMP; curl -s --max-time 5 http://192.168.43.103:18917/dump|head -c 1100; echo; echo STATE; timeout 8 adb exec-out cat /data/adb/lx04-overlay-gate.state 2>/dev/null|head -c 160; echo; echo YB_P78H_END; echo YB_P78H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:24:52Z",
+  "request_id": "1d73f435-161a-4e71-922e-63574e4d1a8f"
+}
