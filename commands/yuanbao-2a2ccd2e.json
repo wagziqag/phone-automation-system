@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76H_BEGIN; echo GETJ; curl -s --max-time 6 http://192.168.43.103:18917/desk|grep -n \"getj\\|18999\\|XMLHttpRequest\"|head -8|cut -c1-200; echo AVATARREF; timeout 14 adb exec-out grep -oE \"android_asset|file:///|assets/[A-Za-z0-9_./-]{0,48}|pixi|live2d|cubism\" /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null|sort|uniq -c|head -16; echo YB_P76H_END; echo YB_P76H_SEND_END",
+  "cmd": "echo YB_P76H_BEGIN; echo GETJ; curl -s --max-time 6 http://192.168.43.103:18917/desk|grep -n \"getj\\|18999\\|XMLHttpRequest\"|head -8|cut -c1-200; echo AVATARREF; timeout 14 adb exec-out grep -oE \"android_asset|file:///|assets/[A-Za-z0-9_./-]{0,48}|pixi|live2d|cubism\" /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null|sort|uniq -c|head -16; echo YB_P76H_END; echo YB_P76H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:57:56Z",
+  "request_id": "2a2ccd2e-28d0-41f9-9109-b0e5f675382f"
+}
