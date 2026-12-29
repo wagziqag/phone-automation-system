@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T14:54:36Z",
+  "schema_version": "2",
+  "cmd_id": "43c9e5e62ecf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "43c9e5e62ecf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P86D_BEGIN\nADB\nList of devices attached\n192.168.43.103:5555\tdevice\n\nSOCK\nRC 111\nSOCK2\nRC 0\nYB_P86D_END\nYB_P86D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T14:54:31Z",
+    "elapsed_ms": 287,
+    "cmd_sha256": "6b31660ac9b6fb5a",
+    "cmd_len": 445,
+    "cmd_head": "echo YB_P86D_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/"
+  }
+}
