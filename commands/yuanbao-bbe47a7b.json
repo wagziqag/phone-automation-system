@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P125; H=/data/data/com.termux/files/home/Sesame-AG; B=$H/backup; echo Z_QEXACT; timeout 30 python3 -c '\nimport glob,os,time,collections\nr=[]\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \").strip()\n    except Exception: continue\n    if c.startswith(\"/system/bin/su\"):\n        try: a=int(time.time()-os.path.getmtime(\"/proc/\"+p))\n        except Exception: a=-1\n        r.append((p,a))\nprint(\"DEPTH\",len(r),\"AGE_MIN\",min(x[1] for x in r) if r else -1,\"AGE_MAX\",max(x[1] for x in r) if r else -1)\nprint(\"FRESH_LT60\",sum(1 for x in r if 0<=x[1]<60),\"FRESH_LT300\",sum(1 for x in r if 0<=x[1]<300))\nb=collections.Counter((x[1]//300)*300 for x in r); print(\"BUCKETS_300S\",sorted(b.items())[-8:])\n' 2>&1 | head -c 500; echo Z_CAPSULE; timeout 16 grep -n 'dumpsys\\|su -c\\|Popen\\|subprocess\\|while\\|sleep' $H/serve-debug/capsule.py | head -28 | head -c 800; echo Z_CALLERS; timeout 20 grep -rl 'capsule' $H/serve-debug $H/backup 2>/dev/null | head -10 | head -c 400; echo END",
+  "cmd": "echo SES_P125; H=/data/data/com.termux/files/home/Sesame-AG; B=$H/backup; echo Z_QEXACT; timeout 30 python3 -c '\nimport glob,os,time,collections\nr=[]\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \").strip()\n    except Exception: continue\n    if c.startswith(\"/system/bin/su\"):\n        try: a=int(time.time()-os.path.getmtime(\"/proc/\"+p))\n        except Exception: a=-1\n        r.append((p,a))\nprint(\"DEPTH\",len(r),\"AGE_MIN\",min(x[1] for x in r) if r else -1,\"AGE_MAX\",max(x[1] for x in r) if r else -1)\nprint(\"FRESH_LT60\",sum(1 for x in r if 0<=x[1]<60),\"FRESH_LT300\",sum(1 for x in r if 0<=x[1]<300))\nb=collections.Counter((x[1]//300)*300 for x in r); print(\"BUCKETS_300S\",sorted(b.items())[-8:])\n' 2>&1 | head -c 500; echo Z_CAPSULE; timeout 16 grep -n 'dumpsys\\|su -c\\|Popen\\|subprocess\\|while\\|sleep' $H/serve-debug/capsule.py | head -28 | head -c 800; echo Z_CALLERS; timeout 20 grep -rl 'capsule' $H/serve-debug $H/backup 2>/dev/null | head -10 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:16:41Z",
+  "request_id": "bbe47a7b-165d-4821-a40e-db102e71994c"
+}
