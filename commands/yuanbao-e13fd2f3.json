@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91F_BEGIN; echo LFILES; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/sayd.py /data/data/com.termux/files/home/desktop_v3.html /data/data/com.termux/files/home/world_view.html /data/data/com.termux/files/home/eyeself.py 2>/dev/null\"|cut -c1-125; echo M9SEG; timeout 8 adb exec-out \"ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/ 2>/dev/null|tail -2\"|cut -c1-120; echo GW2; grep -anE \"18901|18914|18915|18918|18931|worldd|tts-guard|frida\" $HOME/start-gateways.sh 2>/dev/null|head -12|cut -c1-130; echo YB_P91F_END; echo YB_P91F_SEND_END",
+  "cmd": "echo YB_P91F_BEGIN; echo LFILES; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/sayd.py /data/data/com.termux/files/home/desktop_v3.html /data/data/com.termux/files/home/world_view.html /data/data/com.termux/files/home/eyeself.py 2>/dev/null\"|cut -c1-125; echo M9SEG; timeout 8 adb exec-out \"ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm/ 2>/dev/null|tail -2\"|cut -c1-120; echo GW2; grep -anE \"18901|18914|18915|18918|18931|worldd|tts-guard|frida\" $HOME/start-gateways.sh 2>/dev/null|head -12|cut -c1-130; echo YB_P91F_END; echo YB_P91F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:45:32Z",
+  "request_id": "e13fd2f3-8eab-487e-9473-7e9491a000ab"
+}
