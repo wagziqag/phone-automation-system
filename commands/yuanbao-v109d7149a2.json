@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V109D_BEGIN]; echo [V109D_BEGIN]; timeout 40 sh -c 'echo ---HEAD---; sed -n \"1,6p\" $HOME/tts_guard.out; echo ---PIPERFILES---; ls -l $HOME/*piper*.py $HOME/ttsd_piper.py $HOME/ttsd_piper2.py 2>/dev/null | tail -n 10; echo ---EDGE17---; python3 -c \"\nimport urllib.request as U\ntry:\n r=U.urlopen(\\\"http://127.0.0.1:18917/health\\\",timeout=2);print(r.status,r.read(100))\nexcept Exception as e:print(type(e).__name__)\n\"; echo ---NONE---'; echo [V109D_END]; echo END; echo [V109D_END]; echo END"
+}
