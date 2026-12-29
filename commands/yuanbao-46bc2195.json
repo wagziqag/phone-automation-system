@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85C_BEGIN; grep -n -A12 \"def defix\" $HOME/ttsd_piper.py 2>/dev/null|head -14|cut -c1-150; echo YB_P85C_END; echo YB_P85C_SEND_END",
+  "cmd": "echo YB_P85C_BEGIN; grep -n -A12 \"def defix\" $HOME/ttsd_piper.py 2>/dev/null|head -14|cut -c1-150; echo YB_P85C_END; echo YB_P85C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:30:03Z",
+  "request_id": "46bc2195-32d1-4f8a-9b63-7ef3642e62d7"
+}
