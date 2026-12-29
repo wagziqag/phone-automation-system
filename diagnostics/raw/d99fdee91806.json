@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:12:03Z",
+  "schema_version": "2",
+  "cmd_id": "d99fdee91806",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d99fdee91806",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P84D_BEGIN\nHB\ncat: /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json: No such file or directory\n\nPORTS\n18911:000 18912:404 18916:000 18917:000 18990:501 \nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 46745, \"hits\": 0, \"last_rms\": 17.0, \"vad_rms\": 600}\nYB_P84D_END\nYB_P84D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:11:54Z",
+    "elapsed_ms": 353,
+    "cmd_sha256": "ef2364992d3c3139",
+    "cmd_len": 448,
+    "cmd_head": "echo YB_P84D_BEGIN; echo HB; timeout 8 adb exec-out cat /sdc"
+  }
+}
