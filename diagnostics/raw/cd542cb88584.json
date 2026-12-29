@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:40:19Z",
+  "schema_version": "2",
+  "cmd_id": "cd542cb88584",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cd542cb88584",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P78Q_BEGIN\nSVCDETAIL\n  * ServiceRecord{ae922e7 u0 com.lx04.capsule/.L2DOverlayService}\n    intent={cmp=com.lx04.capsule/.L2DOverlayService}\n    packageName=com.lx04.capsule\n    processName=com.lx04.capsule\n    baseDir=/data/app/com.lx04.capsule-x0XBQjBHVPmIXIRNKn51Ng==/base.apk\n    dataDir=/data/user/0/com.lx04.capsule\nDUMPTAIL\n{\"ok\":false,\"err\":\"no_root\"}\nYB_P78Q_END\nYB_P78Q_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:40:13Z",
+    "elapsed_ms": 166,
+    "cmd_sha256": "68734c3afad2c50f",
+    "cmd_len": 289,
+    "cmd_head": "echo YB_P78Q_BEGIN; echo SVCDETAIL; timeout 12 adb shell dum"
+  }
+}
