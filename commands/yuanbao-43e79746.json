@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91R_BEGIN; echo M9PY; ls -1 $HOME/*.py 2>/dev/null|wc -l; echo M9SH; ls -1 $HOME/*.sh 2>/dev/null|wc -l; echo LXPY; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/*.py 2>/dev/null\"|wc -l; echo LXSH; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/*.sh 2>/dev/null\"|wc -l; echo YB_P91R_END; echo YB_P91R_SEND_END",
+  "cmd": "echo YB_P91R_BEGIN; echo M9PY; ls -1 $HOME/*.py 2>/dev/null|wc -l; echo M9SH; ls -1 $HOME/*.sh 2>/dev/null|wc -l; echo LXPY; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/*.py 2>/dev/null\"|wc -l; echo LXSH; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/*.sh 2>/dev/null\"|wc -l; echo YB_P91R_END; echo YB_P91R_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T21:04:03Z",
+  "request_id": "43e79746-79ab-43e2-87ca-93b88cf5b978"
+}
