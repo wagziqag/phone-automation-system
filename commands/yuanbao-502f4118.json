@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88V_BEGIN; echo BAK; ls -l $HOME/frida_backup/ 2>/dev/null|cut -c1-135; echo SHA; sha256sum $HOME/frida_backup/frida16 $HOME/frida_backup/cap.js $HOME/frida_backup/hook_keep.sh $HOME/frida_backup/98-lx-hook.sh 2>/dev/null|cut -c1-80; echo YB_P88V_END; echo YB_P88V_SEND_END",
+  "cmd": "echo YB_P88V_BEGIN; echo BAK; ls -l $HOME/frida_backup/ 2>/dev/null|cut -c1-135; echo SHA; sha256sum $HOME/frida_backup/frida16 $HOME/frida_backup/cap.js $HOME/frida_backup/hook_keep.sh $HOME/frida_backup/98-lx-hook.sh 2>/dev/null|cut -c1-80; echo YB_P88V_END; echo YB_P88V_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:00:33Z",
+  "request_id": "502f4118-fa07-44a8-b00a-7c3d87a4c383"
+}
