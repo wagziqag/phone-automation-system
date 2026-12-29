@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:46:15Z",
+  "schema_version": "2",
+  "cmd_id": "5e5fc132de85",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5e5fc132de85",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91F_BEGIN\nLFILES\n-rw-rw-rw- 1 root   root    2745 2026-12-24 10:48 /data/data/com.termux/files/home/eyeself.py\n-rw-r--r-- 1 u0_a44 u0_a44 16548 2026-12-29 15:42 /data/data/com.termux/files/home/sayd.py\nM9SEG\nGW2\n62:  \"omni-gateway|http|18901:/health|python3 $H/omni_fallback_gateway.py|omni_gateway.out\"\n68:  \"lx04-asrd|http|18914:/health|ASR_PORT=18914 python3 $H/lx04/asrd.py|asrd_boot.out\"\n70:  \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\n75:  \"sherpa-fanchen|http|18918:/health|python3 $H/sherpa_tts_server.py|sherpa18918_boot.out\"\n76:  \"tts-guard|proc|99-tts.sh|sh $H/99-tts.sh|tts_guard_boot.out\"\n154:# 自启自检：网关 18901 / ASR 18914 / MQTT 1883 由 READBACK 覆盖；keywords.txt 需人审，不自动改\nYB_P91F_END\nYB_P91F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:46:12Z",
+    "elapsed_ms": 385,
+    "cmd_sha256": "0743a5662d6a0897",
+    "cmd_len": 569,
+    "cmd_head": "echo YB_P91F_BEGIN; echo LFILES; timeout 8 adb exec-out \"ls "
+  }
+}
