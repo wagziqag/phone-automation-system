@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:20:37Z",
+  "schema_version": "2",
+  "cmd_id": "e2e95d744196",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e2e95d744196",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "STEP3_READ_BEGIN\n---RESTORE---\n#!/bin/sh\n# Restore LSPosed scope row for user 999. DRY by default; --confirm writes db.\nB=/data/data/com.termux/files/home/Sesame-AG/backup\nT=$(date +%s)\necho DUAL_SCOPE_BEGIN\ntimeout 25 python3 -c '\nimport sqlite3,glob,os\nf=max([x for x in glob.glob(\"'$B'/modules_config.db.*\") if x[-1].isdigit()],key=os.path.getmtime)\nc=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True)\nprint(\"SNAPSHOT\",os.path.basename(f))\nprint(\"S795\",list(c.execute(\"select * from scope where mid=795\")))\n'\nMODE=dry\n[ \"$1\" = \"--confirm\" ] && MODE=confirm\necho MODE $MODE\nif [ \"$MODE\" = \"confirm\" ]; then\n echo \"PREREQ: dual_uid_patch.sh --confirm must have been installed via root first\"\n echo \"ROLLBACK: delete row (795,'com.eg.android.AlipayGphone',999); backup .bak_solo_* exists\"\nfi\necho DUAL_SCOPE_END\n---LOGTail---\nGO_BEGIN 1798442771 MODE dry\nSU=[]\nNEED_MAGISK_AUTH: tap Allow on device, then rerun --confirm\nSTEP3_READ_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:20:32Z",
+    "elapsed_ms": 110,
+    "cmd_sha256": "6ef5a91ea7712333",
+    "cmd_len": 397,
+    "cmd_head": "echo STEP3_READ_BEGIN; B=/data/data/com.termux/files/home/Se"
+  }
+}
