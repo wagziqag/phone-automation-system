@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "fd10b92fccb0",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P80H_BEGIN\ndef _single_instance():\n    \"\"\"绑定本地端口做单实例锁，避免看门狗与手工启动产生双实例\"\"\"\n    import socket as _st\n    s = _st.socket(_st.AF_INET, _st.SOCK_STREAM)\n    s.setsockopt(_st.SOL_SOCKET, _st.SO_REUSEADDR, 1)\n    try:\n        s.bind((\"127.0.0.1\", LOCK_PORT))\n        s.listen(1)\n        return s\n    except OSError:\n        try:\n            s.close()\n        except Exception:\n            pass\n        return None\n\n\ndef main():\nYB_P80H_END\nYB_P80H_SEND_END\n",
+  "output_b64": "WUJfUDgwSF9CRUdJTgpkZWYgX3NpbmdsZV9pbnN0YW5jZSgpOgogICAgIiIi57uR5a6a5pys5Zyw56uv5Y+j5YGa5Y2V5a6e5L6L6ZSB77yM6YG/5YWN55yL6Zeo54uX5LiO5omL5bel5ZCv5Yqo5Lqn55Sf5Y+M5a6e5L6LIiIiCiAgICBpbXBvcnQgc29ja2V0IGFzIF9zdAogICAgcyA9IF9zdC5zb2NrZXQoX3N0LkFGX0lORVQsIF9zdC5TT0NLX1NUUkVBTSkKICAgIHMuc2V0c29ja29wdChfc3QuU09MX1NPQ0tFVCwgX3N0LlNPX1JFVVNFQUREUiwgMSkKICAgIHRyeToKICAgICAgICBzLmJpbmQoKCIxMjcuMC4wLjEiLCBMT0NLX1BPUlQpKQogICAgICAgIHMubGlzdGVuKDEpCiAgICAgICAgcmV0dXJuIHMKICAgIGV4Y2VwdCBPU0Vycm9yOgogICAgICAgIHRyeToKICAgICAgICAgICAgcy5jbG9zZSgpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcGFzcwogICAgICAgIHJldHVybiBOb25lCgoKZGVmIG1haW4oKToKWUJfUDgwSF9FTkQKWUJfUDgwSF9TRU5EX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-29T08:07:14Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
