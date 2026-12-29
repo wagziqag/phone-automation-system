@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94M_BEGIN; echo CACHE; timeout 8 adb exec-out \"ls -l /sdcard/LX04/tts/cache/ 2>/dev/null|head -10\"|cut -c1-120; echo N; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo REPLY; cat $HOME/reply.json 2>/dev/null|head -c 220; echo; echo LOGS; timeout 8 adb exec-out \"ls -1 /sdcard/MiKO/*.log /data/local/tmp/*.log 2>/dev/null\"|head -10; echo YB_P94M_END; echo YB_P94M_SEND_END",
+  "cmd": "echo YB_P94M_BEGIN; echo CACHE; timeout 8 adb exec-out \"ls -l /sdcard/LX04/tts/cache/ 2>/dev/null|head -10\"|cut -c1-120; echo N; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo REPLY; cat $HOME/reply.json 2>/dev/null|head -c 220; echo; echo LOGS; timeout 8 adb exec-out \"ls -1 /sdcard/MiKO/*.log /data/local/tmp/*.log 2>/dev/null\"|head -10; echo YB_P94M_END; echo YB_P94M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:15:19Z",
+  "request_id": "04e14366-9daf-49bd-8c96-4501b908c084"
+}
