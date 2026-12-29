@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:03:56Z",
+  "schema_version": "2",
+  "cmd_id": "088abdf5508e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "088abdf5508e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80F_BEGIN\nDAEMON_SIG\n327:def _fix_mux():\n347:    _fix_mux()\n603:def _single_instance():\n620:def main():\n622:    _fix_mux()  # 开机/重启后 mux 默认 OPEN，先把麦克风路由摆正\n623:    _lock = _single_instance()\n651:                _fix_mux()\n679:    main()\nYB_P80F_END\nYB_P80F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:03:53Z",
+    "elapsed_ms": 579,
+    "cmd_sha256": "313ee57ee8ab4c50",
+    "cmd_len": 245,
+    "cmd_head": "echo YB_P80F_BEGIN; echo DAEMON_SIG; timeout 12 adb exec-out"
+  }
+}
