@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:09:00Z",
+  "schema_version": "2",
+  "cmd_id": "61908390a3f4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "61908390a3f4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V134C_BEGIN]\n[V134C_BEGIN]\n[Q] adb shell pm list packages => package:com.hikaru.update | package:juniojsv.mtk.easy.su | package:com.mx.accessibilitycontroller | package:com.miko.vp | package:com.android.providers.media | package:com.termux.api | package:com.cctv.yangshipin.app.androidp | package:com.android.wallpapercropper | package:com.android.documentsui | package:com.sohu.inputmethod.sogou.tv | package:android.auto_generated_rro__ | package:com.android.externalstorage | packag\n[Q] adb shell getprop ro.build.version.sdk => 27\n[Q] adb shell ls /data/adb/modules => lx04-overlay-gate | lx04-tune\n[Q] adb shell ls /sdcard/zt_backup_v108 => \n[APK_CANDIDATES] 22\n[A] vfly.apk 22694186\n[A] fennec.apk 129221550\n[A] _vflynote.apk 22694186\n[A] capsule_clean_v105/build/base.apk 259339\n[A] capsule_clean_v105/build/base.apk 259339\n[A] /sdcard/ZeroTermux-Engine-0.1.20221116.apk 95523353\n[A] /sdcard/ZeroTermux-0.118.60-debug_arm64-v8a.apk 98898129\n[A] /sdcard/智能传感器_1.0.apk 61559\n[A] /sdcard/ZeroTermux-0.118.56-debug_arm64-v8a.apk 91947055\n[A] /sdcard/ZeroTermux-0.118.54.apk 81096201\n[A] /sdcard/ZeroTermux-0.118.3.62-debug_arm64-v8a.apk 1441792\n[A] /sdcard/shizuku.apk 2571773\n[A] /sdcard/com.tencent.android.marvis_1.1.0.apk 47042513\n[A] /sdcard/capsule.apk 4293563\n[A] /sdcard/ZeroTermux-0.118.3.62-debug_arm64-v8a (1).apk 93171099\n[A] /sdcard/ZeroTermux-0.118.61-debug_arm64-v8a.apk 99123109\n[A] /sdcard/capsule_v05.apk 37489\n[A] /sdcard/按键映射_1.0.001 (212.02.00.0023-40).apk 1900330\n[A] /sdcard/sesame_base.apk 10668185\n[A] /sdcard/capsule_old.apk 33249\n[A] /sdcard/ZeroTermux-0.118.3.63-debug_arm64-v8a.apk 93870170\n[A] /sdcard/WebStart.apk 342525\n[SERVICE_TAIL] [(41, 'revive'), (42, 'sleep 6'), (43, 'if health; then echo \"OK: recovered\"; log \"manual revive: recovered\"; else echo \"!! still dead\"; log \"manual revive: still dead\"; fi'), (44, 'exit 0'), (45, ';;'), (46, '--status|status)'), (47, 'if pidof $PKG >/dev/null 2>&1; then echo \"capsule: running\"; else echo \"capsule: dead\"; fi'), (48, 'if health; then echo \"ctl:$PORT alive\"; else echo \"ctl:$PORT dead\"; fi'), (49, 'if [ -f \"$PIDF\" ] && kill -0 \"$(cat \"$PIDF\")\" 2>/dev/null; then echo \"daemon: pid=$(cat $PIDF)\"; else echo \"daemon: stopped\"; fi'), (50, 'exit 0'), (51, ';;'), (52, '--loop|__loop)'), (54, 'echo $$ > \"$PIDF\"'), (55, 'log \"loop start pid=$$\"'), (56, 'while true; do'), (57, 'if [ -f \"$MODDIR/pause\" ]; then sleep 30; continue; fi'), (58, 'if pidof $PKG >/dev/null 2>&1 && ! health; then'), (59, 'log \"health FAIL (proc alive) -> revive\"'), (60, 'revive'), (61, 'sleep 8'), (62, 'if health; then log \"recovered\"; else log \"still dead\"; fi'), (63, 'fi'), (64, 'sleep 45'), (65, 'done'), (66, ';;')]\n[INSTALL_LOG] ['install_v100', 'install_ow.py', 'install_sayd.py']\n[V134C_END]\nEND\n[V134C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:08:55Z",
+    "elapsed_ms": 2204,
+    "cmd_sha256": "7230e00e7a86c77e",
+    "cmd_len": 1285,
+    "cmd_head": "echo [V134C_BEGIN]; echo [V134C_BEGIN]; timeout 55 python3 -"
+  }
+}
