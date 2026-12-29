@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo PIPERLOG; timeout 12 adb exec-out grep -aoiE \"piper|tts|voice|试听\" $F/capsule.log 2>/dev/null|sort|uniq -c|head -8; echo PORTS; for p in 18911 18912 18916 18917 18919; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo YB_P84D_END; echo YB_P84D_SEND_END",
+  "cmd": "echo YB_P84D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo PIPERLOG; timeout 12 adb exec-out grep -aoiE \"piper|tts|voice|试听\" $F/capsule.log 2>/dev/null|sort|uniq -c|head -8; echo PORTS; for p in 18911 18912 18916 18917 18919; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo YB_P84D_END; echo YB_P84D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:21:00Z",
+  "request_id": "743f9648-3196-4b12-82bb-9bb923ab0791"
+}
