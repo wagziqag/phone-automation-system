@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:53:55Z",
+  "schema_version": "2",
+  "cmd_id": "efe28cdd520f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "efe28cdd520f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V141B_BEGIN]\n[V141B_BEGIN]\n[LX_PORTS] :\n:\n:\n:\n/system/bin/sh: curl: not found\n/system/bin/sh: curl: not found\n/system/bin/sh: curl: not found\n/system/bin/sh: curl: not found\n[EV] v23.ev chars 213 'SELF_DRIVE Z290IGluc3RhbmNl\\n\\nSELF_DRIVE bmV3U2Vzc2lvbiBvaw==\\n\\nSELF_DRIVE c2V0V2FrZXVwIG9r\\n\\nNLP_TTS1 6K6y5Liq56yR6K-d\\n\\nHOOK_OK U0VVX0FfU1RS\\n\\nHOOK_OK U0VVX0FfTkxQ\\n\\nHOOK_OK U0VVX0FfVFRT\\n\\nSELF_DRIVE bmxwVHRzIHNlbnQ=\\n\\n'\n[EV] v24.ev chars 243 'SELF_DRIVE Z290IGluc3RhbmNl\\n\\nSELF_DRIVE bmV3U2Vzc2lvbiBvaw==\\n\\nSELF_DRIVE c2V0V2FrZXVwIG9r\\n\\nHOOK_OK U0VVX0FfU1RS\\n\\nHOOK_OK U0VVX0FfTkxQ\\n\\nNLP_TTS1 6K6y5Liq56yR6K-d\\n\\nHOOK_OK U0VVX0FfVFRT\\n\\nHOOK_OK YXNyUmVxdWVzdF9wY20=\\n\\nSELF_DRIVE bmxwVHRzIHNlbnQ=\\n\\n'\n[EV] pcm.raw chars 53 'cat: /sdcard/MiKO/pcm.raw: No such file or directory\\n'\n[EV] pcm/hb.json chars 122 '{\"ts\":1798584825,\"rms\":0,\"peak\":4,\"quiet\":489,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"zero\",\"paused\":false}'\n[EV] pcm/seq chars 6 '57385\\n'\n[Miko_DIR] total 2312\ndrwxrwx--x  3 root sdcard_rw   4096 2026-12-30 06:53 .\ndrwxrwx--x 45 root sdcard_rw  12288 2026-12-30 06:53 ..\n-rw-rw----  1 root sdcard_rw 155690 2026-12-29 22:52 acct.png\n-rw-rw----  1 root sdcard_rw      0 2026-12-29 19:42 aidl.txt\n-rw-rw----  1 root sdcard_rw      0 2026-12-30 06:28 boot.log\n-rw-rw----  1 root sdcard_rw     72 2026-12-30 04:17 brain.txt\n-rw-rw----  1 root sdcard_rw      0 2026-12-30 04:06 cmd.txt\n-rw-rw----  1 root\n[PCM_RAW_SIZE] \n[FRIDA] root          8051     1   35404   2484 poll_schedule_timeout add97440 S frida16\ncom.xiaomi.micolauncher\n[LX_ZEROTERMUX] package:com.termux.api\npackage:com.termux.boot\npackage:com.termux.tasker\npackage:com.termux\n/data/data/com.termux/files/usr/bin/python3\n[V141B_END]\nEND\n[V141B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:53:50Z",
+    "elapsed_ms": 5414,
+    "cmd_sha256": "c049ca17d5737067",
+    "cmd_len": 1426,
+    "cmd_head": "echo [V141B_BEGIN]; echo [V141B_BEGIN]; timeout 55 python3 -"
+  }
+}
