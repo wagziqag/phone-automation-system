@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79I_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo LOGS; timeout 10 adb shell \"ls -lt $F/*.log $F/*.out 2>/dev/null\"|head -12|cut -c1-145; echo KWSDTAIL; timeout 10 adb exec-out tail -c 400 $F/kwsd.log 2>/dev/null|tail -3|cut -c1-135; echo WAKETAIL; timeout 10 adb exec-out tail -c 400 $F/wake.log 2>/dev/null|tail -3|cut -c1-135; echo YB_P79I_END; echo YB_P79I_SEND_END",
+  "cmd": "echo YB_P79I_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo LOGS; timeout 10 adb shell \"ls -lt $F/*.log $F/*.out 2>/dev/null\"|head -12|cut -c1-145; echo KWSDTAIL; timeout 10 adb exec-out tail -c 400 $F/kwsd.log 2>/dev/null|tail -3|cut -c1-135; echo WAKETAIL; timeout 10 adb exec-out tail -c 400 $F/wake.log 2>/dev/null|tail -3|cut -c1-135; echo YB_P79I_END; echo YB_P79I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:17:11Z",
+  "request_id": "011cd3e3-f556-46a2-98c9-4338051a1920"
+}
