@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:52:05Z",
+  "schema_version": "2",
+  "cmd_id": "e1d1c746c621",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1d1c746c621",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V101B_BEGIN]\n[V101B_BEGIN]\n[V101B_JSON] {\"cfg\": [200, \"{\\\"cap\\\":1,\\\"ts\\\":1798534265341}\"], \"desk\": 200, \"dev\": \"{\\\"ok\\\":true,\\\"seq\\\":0,\\\"kind\\\":\\\"none\\\",\\\"state\\\":\\\"idle\\\",\\\"ts\\\":0}\", \"dump\": \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.termux\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"ZeroTermux\\\\n\\u53cc\\u51fb\\u547d\\u4ee4\\u7a97\\u53e3\\u6253\\u5f00\\u5feb\\u6377\\u680f\\\\n\\u53cc\\u51fb\\u6700\\u5de6(\\u97f3\\u91cf+\\u6309\\u952e)\\\\\", \"gw\": 200, \"kw\": 200, \"piper\": 0, \"pp\": 200, \"vits\": 200, \"world\": 200}\n[V101B_END]\nEND\n[V101B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:52:00Z",
+    "elapsed_ms": 376,
+    "cmd_sha256": "cb4c34b4c4617ace",
+    "cmd_len": 834,
+    "cmd_head": "echo [V101B_BEGIN]; echo [V101B_BEGIN]; timeout 30 python3 -"
+  }
+}
