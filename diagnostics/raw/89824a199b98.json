@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:16:23Z",
+  "schema_version": "2",
+  "cmd_id": "89824a199b98",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "89824a199b98",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P78B_BEGIN\nSVC\n  * ServiceRecord{5d2974b u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{8be5108 u0 com.lx04.capsule/.L2DOverlayService}\n  * ServiceRecord{f43cbfb u0 com.lx04.capsule/.CapsuleAccessibilityService}\nWIN\n    mFocusedWindow=Window{d681f3a u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n    mFocusedApp=Token{5ea5994 ActivityRecord{61bd9e7 u0 com.lx04.capsule/.SettingsActivity t6769}}\n    mTopFullscreenOpaqueWindowState=Window{d681f3a u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n    mTopFullscreenOpaqueOrDimmingWindowState=Window{d681f3a u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n      Window #4: WindowStateAnimator{d688624 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSess\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSes\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSes\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSess\n    mPackageName=com.lx04.capsule\n    mNumWindow=3 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Surface(name=)] mAlertWindowSurfaces=[Surface(name=), Surface(name=\n    mPackageName=com.lx04.capsule\nYB_P78B_END\nYB_P78B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:16:17Z",
+    "elapsed_ms": 1039,
+    "cmd_sha256": "c38138bdcfa03360",
+    "cmd_len": 321,
+    "cmd_head": "echo YB_P78B_BEGIN; echo SVC; timeout 12 adb shell dumpsys a"
+  }
+}
