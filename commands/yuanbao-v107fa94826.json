@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107F_BEGIN]; echo [V107F_BEGIN]; timeout 55 sh -c 'echo ---ADB---; adb devices | tail -n 2; echo ---PMP---; adb shell pm path com.lx04.capsule; echo ---VER---; adb shell dumpsys package com.lx04.capsule | grep -E \"versionCode|versionName|lastUpdateTime\" | tail -n 3; echo ---PERMJSON---; adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo ---FILES---; adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; ls \\$F | tr \\\"\\\\n\\\" \\\" \\\"\"; echo ---NONE---'; echo [V107F_END]; echo END; echo [V107F_END]; echo END"
+}
