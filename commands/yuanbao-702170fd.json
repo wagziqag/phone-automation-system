@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FR7V; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 20 python3 -c '\nimport json,os\nB=\"'$B'\"; P=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_risk_policy.json\"\nd=json.load(open(P)); f=d.get(\"frida_surface\",{})\nprint(\"REDLINES\",len(d.get(\"redlines\",[])),\"LAST\",d[\"redlines\"][-1])\nprint(\"MODE\",f.get(\"mode\"),\"BINDING\",f.get(\"binding_installed\"),\"VERDICT\",f.get(\"baseline_verdict\"))\nprint(\"BANNED\",f.get(\"own_checker\",{}).get(\"banned_packages_visible\"),\"FRIDA_TERMS\",f.get(\"own_checker\",{}).get(\"frida_terms_in_so\"))\nprint(\"LAYERS\",len(d.get(\"defense_layers\",{}).get(\"layers\",[])))\nprint(\"FILES\",[(x,os.path.getsize(B+\"/\"+x)) for x in (\"frida_surface_check.sh\",\"frida_offline_probe.py\",\"frida_offline_sample.json\",\"frida_adoption_shadow.json\")])\ns=json.load(open(B+\"/frida_adoption_shadow.json\")); print(\"CONTRACTS_WRITTEN\",s.get(\"contracts_written\"))\n' 2>&1 | head -c 560; echo END",
+  "cmd": "echo SES_FR7V; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 20 python3 -c '\nimport json,os\nB=\"'$B'\"; P=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/rpc_risk_policy.json\"\nd=json.load(open(P)); f=d.get(\"frida_surface\",{})\nprint(\"REDLINES\",len(d.get(\"redlines\",[])),\"LAST\",d[\"redlines\"][-1])\nprint(\"MODE\",f.get(\"mode\"),\"BINDING\",f.get(\"binding_installed\"),\"VERDICT\",f.get(\"baseline_verdict\"))\nprint(\"BANNED\",f.get(\"own_checker\",{}).get(\"banned_packages_visible\"),\"FRIDA_TERMS\",f.get(\"own_checker\",{}).get(\"frida_terms_in_so\"))\nprint(\"LAYERS\",len(d.get(\"defense_layers\",{}).get(\"layers\",[])))\nprint(\"FILES\",[(x,os.path.getsize(B+\"/\"+x)) for x in (\"frida_surface_check.sh\",\"frida_offline_probe.py\",\"frida_offline_sample.json\",\"frida_adoption_shadow.json\")])\ns=json.load(open(B+\"/frida_adoption_shadow.json\")); print(\"CONTRACTS_WRITTEN\",s.get(\"contracts_written\"))\n' 2>&1 | head -c 560; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 70,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:55:22Z",
+  "request_id": "702170fd-b5b0-49a5-a8b5-9c220caee0d1"
+}
