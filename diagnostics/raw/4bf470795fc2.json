@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:17:19Z",
+  "schema_version": "2",
+  "cmd_id": "4bf470795fc2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4bf470795fc2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P125\nZ_QEXACT\nDEPTH 897 AGE_MIN 402 AGE_MAX 2440\nFRESH_LT60 0 FRESH_LT300 0\nBUCKETS_300S [(300, 7), (600, 1), (1500, 9), (2100, 299), (2400, 581)]\nZ_CAPSULE\n16:import subprocess\n61:        return subprocess.run([\"bash\", \"-c\", cmd], capture_output=True, text=True,\n95:    # P76_DUMPSYS: Termux PATH 内 dumpsys 不存在、直连又需 shell 权限，按 直连→su→PATH 逐级降级\n97:    for _c in (\"/system/bin/dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m1 versionName\",\n98:               \"/system/bin/su -c 'dumpsys package com.eg.android.AlipayGphone' 2>/dev/null | grep -m1 versionName\",\n99:               \"dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m1 versionName\"):\n106:        alipay_src = \"dumpsys\"\n111:            _out = subprocess.run([\"bash\", \"-c\", _cmd], capture_output=True, text=True,\n439:    while True:\n446:        time.sleep(interval)\nZ_CALLERS\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/temp/ui_all.js\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/temp/chk_004.js\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/temp/chk_016.js\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/temp/chk_018.js\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/temp/chk_009.js\n/data/data/com.termux/files/home/Sesame-AG/serEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:17:12Z",
+    "elapsed_ms": 244,
+    "cmd_sha256": "c6bc7e34d9186c36",
+    "cmd_len": 1066,
+    "cmd_head": "echo SES_P125; H=/data/data/com.termux/files/home/Sesame-AG;"
+  }
+}
