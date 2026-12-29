@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V118A_BEGIN]; echo [V118A_BEGIN]; timeout 45 python3 -c '\nimport os,json\nH=os.path.expanduser(\"~\");ST=H+\"/hygiene_stage_v111\";p=ST+\"/ARCHIVE_MANIFEST_V117.json\"\nm=json.load(open(p,encoding=\"utf-8\"))\nprint(\"[V117_MANIFEST] size=\",os.path.getsize(p))\nprint(\"[KEYS]\",sorted(m.keys()))\nprint(\"[RULE]\",str(m.get(\"rule\",\"\"))[:400])\nfor k in (\"schema\",\"applied\",\"ts\",\"cand\",\"ref_excluded\",\"moved\",\"bytes\",\"deleted\",\"stage\"):\n print(\"[F]\",k,\"=\",m.get(k))\ne=m.get(\"entries\",[])\nprint(\"[ENTRIES]\",len(e),\"sample=\",sorted(x.get(\"orig\",\"\") for x in e)[:20])\n' </dev/null; echo [V118A_END]; echo END; echo [V118A_END]; echo END"
+}
