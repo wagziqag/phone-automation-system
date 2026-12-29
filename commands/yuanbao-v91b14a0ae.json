@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V91B_BEGIN]; echo [V91B_BEGIN]; timeout 55 sh -c 'for f in nav_router.py nr.py nr2.py pq1.py; do echo ===\\$f===; grep -n -E \"Runtime.exec|Shizuku|perm.json|uid=0|/system/xbin/su|accessibility|无障碍|root|overlay|档\" $HOME/\\$f | tail -n 14; done; echo ---BYTES---; wc -c $HOME/nav_router.py $HOME/nr.py $HOME/nr2.py $HOME/pq1.py'; echo [V91B_END]; echo END; echo [V91B_END]; echo END"
+}
