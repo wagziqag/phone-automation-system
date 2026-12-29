@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T01:26:08Z",
+  "schema_version": "2",
+  "cmd_id": "0510977c7c5a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0510977c7c5a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V79A_BEGIN]\n[V79A_BEGIN]\n/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html:56:window.H={setMouth:function(){},react:function(){},setState:function(){},bubble:window.bubble};\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:51:    var S = root.CapsuleStage;\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:52:    if (S && typeof S.setIntent === 'function') {\n/sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js:53:      try { S.setIntent({yaw:res.plan.gaze.x, pitch:res.plan.gaze.y, mood:res.plan.mood, posture:res.plan.posture, bubble:res.plan.bubble, scene:res.scene}); res.presented = true; } catch (e) {}\n[V79A_END]\nEND\n[V79A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T01:26:01Z",
+    "elapsed_ms": 2095,
+    "cmd_sha256": "f65685f292e5726c",
+    "cmd_len": 379,
+    "cmd_head": "echo [V79A_BEGIN]; echo [V79A_BEGIN]; timeout 55 sh -c 'adb "
+  }
+}
