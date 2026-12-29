@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84C_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 8 adb exec-out ls -l $F/conf/ 2>/dev/null|head -14|cut -c1-130; echo MF; timeout 8 adb exec-out head -c 420 $F/conf/CONFIG_MANIFEST.json 2>/dev/null; echo; echo YB_P84C_END; echo YB_P84C_SEND_END",
+  "cmd": "echo YB_P84C_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 8 adb exec-out ls -l $F/conf/ 2>/dev/null|head -14|cut -c1-130; echo MF; timeout 8 adb exec-out head -c 420 $F/conf/CONFIG_MANIFEST.json 2>/dev/null; echo; echo YB_P84C_END; echo YB_P84C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:08:52Z",
+  "request_id": "dbfa5da2-d384-4e60-95a4-e951acaa89b0"
+}
