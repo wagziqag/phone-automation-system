@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:56:59Z",
+  "schema_version": "2",
+  "cmd_id": "6c5231b12128",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6c5231b12128",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91M_BEGIN\n18911 200\n18912 404\n18916 200\n18917 200\n18990 ConnectionRefusedError\n18999 ConnectionRefusedError\nYB_P91M_END\nYB_P91M_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:56:53Z",
+    "elapsed_ms": 787,
+    "cmd_sha256": "7aced160ceec03d4",
+    "cmd_len": 416,
+    "cmd_head": "echo YB_P91M_BEGIN; timeout 30 adb exec-out \"/data/data/com."
+  }
+}
