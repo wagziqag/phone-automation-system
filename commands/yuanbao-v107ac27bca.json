@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107A_BEGIN]; echo [V107A_BEGIN]; timeout 55 sh -c 'echo ---DEFIXFULL---; sed -n \"18,72p\" $HOME/ttsd_piper2.py; echo ---CLEANMANIFEST---; python3 -c \"import os;p=os.path.expanduser(\\\"~/capsule_clean_v105/CLEAN_MANIFEST.json\\\");print(open(p,encoding=\\\"utf-8\\\").read()[:1800])\"; echo ---VERIFY---; sed -n \"40,48p\" $HOME/capsule_clean_v105/build8.sh; echo ---DECL---; grep -o -E \"android:name=\\\"\\.[A-Za-z0-9_]+\\\"\" $HOME/capsule_clean_v105/AndroidManifest.xml | sort -u; echo ---NONE---'; echo [V107A_END]; echo END; echo [V107A_END]; echo END"
+}
