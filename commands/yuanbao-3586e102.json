@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92B_BEGIN; echo XHEALTH; timeout 20 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nc=h.HTTPConnection(\\\\\\\"192.168.43.166\\\\\\\",18901,timeout=3);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(r.status,r.read()[:180]);c.close()\\\"\" 2>&1|head -4; echo YB_P92B_END; echo YB_P92B_SEND_END",
+  "cmd": "echo YB_P92B_BEGIN; echo XHEALTH; timeout 20 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nc=h.HTTPConnection(\\\\\\\"192.168.43.166\\\\\\\",18901,timeout=3);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(r.status,r.read()[:180]);c.close()\\\"\" 2>&1|head -4; echo YB_P92B_END; echo YB_P92B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:02:07Z",
+  "request_id": "3586e102-c848-4d9c-853e-5e2fcc3b100a"
+}
