@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107A_BEGIN]; echo [V107A_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule_clean_v105; echo ---CLEANMANIFEST---; python3 -c \"\nimport os\np=os.path.expanduser(\\\"~/capsule_clean_v105/CLEAN_MANIFEST.json\\\")\nprint(open(p,encoding=\\\"utf-8\\\").read()[:1800] if os.path.exists(p) else \\\"MISS\\\")\n\"; echo ---TREECOUNT---; find $D -type f | wc -l; find $D/assets -type f | xargs -n1 basename | tr \"\\n\" \" \"; echo; echo ---DROPPED---; ls $D/dropped/ | tr \"\\n\" \" \"; echo; echo ---BUILD---; ls -l $D/build/ | tail -n 8; echo ---NONE---'; echo [V107A_END]; echo END; echo [V107A_END]; echo END"
+}
