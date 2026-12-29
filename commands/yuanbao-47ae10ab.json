@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76F_BEGIN; L=http://192.168.43.103:18917; for r in health dev world desk evo face avpos ear dump; do printf \"%s:\" $r; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 $L/$r; printf \" \"; done; echo; echo DUMP; curl -s --max-time 4 $L/dump|head -c 150; echo; echo WD; curl -s --max-time 3 http://127.0.0.1:18931/health|head -c 130; echo; echo YB_P76F_END; echo YB_P76F_SEND_END",
+  "cmd": "echo YB_P76F_BEGIN; L=http://192.168.43.103:18917; for r in health dev world desk evo face avpos ear dump; do printf \"%s:\" $r; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 $L/$r; printf \" \"; done; echo; echo DUMP; curl -s --max-time 4 $L/dump|head -c 150; echo; echo WD; curl -s --max-time 3 http://127.0.0.1:18931/health|head -c 130; echo; echo YB_P76F_END; echo YB_P76F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:54:29Z",
+  "request_id": "47ae10ab-eeb2-410a-8b0c-c5ec009044c2"
+}
