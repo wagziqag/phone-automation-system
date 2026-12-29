@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86L_BEGIN; echo PLAN; timeout 8 cat $HOME/v71_inject_stage/inject_plan_v71.json 2>/dev/null|base64 -w0; echo; echo ISTEM; timeout 8 head -30 $HOME/inject_st.py 2>/dev/null|base64 -w0; echo; echo YB_P86L_END; echo YB_P86L_SEND_END",
+  "cmd": "echo YB_P86L_BEGIN; echo PLAN; timeout 8 cat $HOME/v71_inject_stage/inject_plan_v71.json 2>/dev/null|base64 -w0; echo; echo ISTEM; timeout 8 head -30 $HOME/inject_st.py 2>/dev/null|base64 -w0; echo; echo YB_P86L_END; echo YB_P86L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T15:06:18Z",
+  "request_id": "c9552d52-6449-4a53-9cff-572975e3e3b9"
+}
