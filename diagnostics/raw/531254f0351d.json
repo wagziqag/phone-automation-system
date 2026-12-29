@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:10:17Z",
+  "schema_version": "2",
+  "cmd_id": "531254f0351d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "531254f0351d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136F_BEGIN]\n[V136F_BEGIN]\n[DEVICE_ACT] ACT=$PKG/.DesktopActivity\n[MANIFEST] {'face': False, 'desktop': False, 'settings': True, 'voice': True, 'overlay': True, 'l2d': True, 'a11y': True}\n[SETTINGS] {'voice_btn': True, 'stage_btn': True, 'face_desktop_removed_comment': True}\n[FIX1_READBACK] []\n[ACTIONS] [{'act': 'fix1_overlay_owner', 'file': 'OverlayService.java', 'hit': 'a11yOn() let-go -> A11Y_OWNER gated'}, {'act': 'fix2_revive_target', 'file': 'service.sh', 'to': '.SettingsActivity'}, {'act': 'fix2_device_service_sh', 'out': ''}]\n[MF] 745\n[V136F_END]\nEND\n[V136F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:10:11Z",
+    "elapsed_ms": 363,
+    "cmd_sha256": "be43eafb6b39eee0",
+    "cmd_len": 3275,
+    "cmd_head": "echo [V136F_BEGIN]; echo [V136F_BEGIN]; timeout 55 python3 -"
+  }
+}
