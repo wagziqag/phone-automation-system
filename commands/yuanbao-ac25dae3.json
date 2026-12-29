@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85B_BEGIN; echo MIKO; timeout 10 adb shell \"ls -l /sdcard/MiKO/ 2>/dev/null\"|head -12|cut -c1-135; echo READY; timeout 8 adb exec-out \"grep -ac HOOK /sdcard/MiKO/hook.log 2>/dev/null\"; echo NLPCOUNT; timeout 8 adb exec-out \"grep -ac NLP /sdcard/MiKO/hook.log 2>/dev/null\"; echo NLPLINE; timeout 8 adb exec-out \"grep -a NLP /sdcard/MiKO/hook.log 2>/dev/null|tail -1|base64 -w0\"; echo; echo TAIL; timeout 8 adb exec-out \"tail -c 400 /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P85B_END; echo YB_P85B_SEND_END",
+  "cmd": "echo YB_P85B_BEGIN; echo MIKO; timeout 10 adb shell \"ls -l /sdcard/MiKO/ 2>/dev/null\"|head -12|cut -c1-135; echo READY; timeout 8 adb exec-out \"grep -ac HOOK /sdcard/MiKO/hook.log 2>/dev/null\"; echo NLPCOUNT; timeout 8 adb exec-out \"grep -ac NLP /sdcard/MiKO/hook.log 2>/dev/null\"; echo NLPLINE; timeout 8 adb exec-out \"grep -a NLP /sdcard/MiKO/hook.log 2>/dev/null|tail -1|base64 -w0\"; echo; echo TAIL; timeout 8 adb exec-out \"tail -c 400 /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P85B_END; echo YB_P85B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:04:05Z",
+  "request_id": "ac25dae3-5d70-4ae6-8f25-7a621ced6b93"
+}
