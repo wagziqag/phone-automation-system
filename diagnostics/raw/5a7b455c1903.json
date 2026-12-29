@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:46:30Z",
+  "schema_version": "2",
+  "cmd_id": "5a7b455c1903",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5a7b455c1903",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V132C_BEGIN]\n[V132C_BEGIN]\n[SG_55_70]\n[L] 55 fi\n[L] 56 }\n[L] 57 \n[L] 58 # ---------- 服务表：name|probe类型|判据|启动命令|日志 ----------\n[L] 59 # probe: http=端口+路径, proc=pgrep 串\n[L] 60 SERVICES=(\n[L] 61 \"dsh-direct-keep|proc|dsh_direct_keep.sh|sh $H/dsh_direct_keep.sh|dsh_direct_keep.out\"\n[L] 62 \"omni-gateway|http|18901:/health|python3 $H/omni_fallback_gateway.py|omni_gateway.out\"\n[L] 63 \"omni-gw-keep|proc|omni_gw_keep_v3.sh|sh $H/omni_gw_keep_v3.sh|omni_gateway.log\"\n[L] 64 \"mqtt-broker|proc|mosquitto -c|mosquitto -c $H/mqtt.conf -d|mosquitto_boot.out\"\n[L] 65 \"deskbus|proc|devbus.py|python3 $H/devbus.py|devbus_boot.out\"\n[L] 66 \"kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.log\"\n[L] 67 \"mic-upstream-bridge|proc|mic_upstream_bridge.py|python3 $H/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --floor \n[L] 68 \"lx04-asrd|http|18914:/health|ASR_PORT=18914 python3 $H/lx04/asrd.py|asrd_boot.out\"\n[L] 69 \"worldgen|proc|worldgen.py|python3 $H/worldgen.py --loop 300|worldgen_boot.log\"\n[L] 70 \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\n[BASH] True\n[BASH_RUN] ===== AUTOSTART BEGIN mode=start =====\n[SKIP] dsh-direct-keep already up\n[SKIP] omni-gateway already up\n[SKIP] omni-gw-keep already up\n[SKIP] mqtt-broker already up\n[SKIP] deskbus already up\n[SKIP] kws-19050 already up\n[SPAWN] mic-upstream-bridge pid=14507 cmd=python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max\n[ASR_AFTER_BASH] 200\n[GUARD] 1089 piper_total= 1062 tail= ['[Wed Dec 30 03:33:46 CST 2026] restart piper 18919', '[Wed Dec 30 03:44:52 CST 2026] guard start (piper removed, edge-tts fallback)']\n[PORTS_FINAL] {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200}\n[V132C_END]\nEND\n[V132C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:46:26Z",
+    "elapsed_ms": 9587,
+    "cmd_sha256": "0cdfb6c23407e168",
+    "cmd_len": 2078,
+    "cmd_head": "echo [V132C_BEGIN]; echo [V132C_BEGIN]; timeout 55 python3 -"
+  }
+}
