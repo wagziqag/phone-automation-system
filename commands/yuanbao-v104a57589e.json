@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V104A_BEGIN]; echo [V104A_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; echo ---CUSTOMUI---; grep -n -i -E \"url|网址|命令|cmd|调用|扩展|ext|package|launch|添加|自定义|edit\" $D/MenuEditActivity.java | head -n 26; echo ---CTLSERVER---; grep -n -E \"path==|startsWith\\(|equals\\(\" $D/CtlServer.java | grep -i -E \"cmd|url|nav|tts|say|wake|voice|ext|launch|cfg|menu\" | head -n 22; echo ---NAVACT---; cat $D/NavActions.java | grep -n -E \"public|static|case|GLOBAL|BACK|HOME|RECENT\" | head -n 14; echo ---NONE---'; echo [V104A_END]; echo END; echo [V104A_END]; echo END"
+}
