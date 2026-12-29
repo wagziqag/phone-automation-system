@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86A_BEGIN; echo PYFRIDA; python3 -c \"import frida;print(frida.__version__)\" 2>&1|head -2|cut -c1-90; echo BINS; ls -l $HOME/*frida* /data/data/com.termux/files/usr/bin/frida* 2>/dev/null|head -10|cut -c1-130; echo PI; python3 -m pip list 2>/dev/null|grep -i frida|head -4|cut -c1-90; echo YB_P86A_END; echo YB_P86A_SEND_END",
+  "cmd": "echo YB_P86A_BEGIN; echo PYFRIDA; python3 -c \"import frida;print(frida.__version__)\" 2>&1|head -2|cut -c1-90; echo BINS; ls -l $HOME/*frida* /data/data/com.termux/files/usr/bin/frida* 2>/dev/null|head -10|cut -c1-130; echo PI; python3 -m pip list 2>/dev/null|grep -i frida|head -4|cut -c1-90; echo YB_P86A_END; echo YB_P86A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T14:49:30Z",
+  "request_id": "8ab179ff-4982-4844-b0ab-2d6f05c64820"
+}
