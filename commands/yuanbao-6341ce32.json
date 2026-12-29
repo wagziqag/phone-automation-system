@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P89C_BEGIN; echo BAK; ls -l $HOME/frida_backup/ 2>/dev/null|cut -c1-135; echo SHA; for f in v13.js v14.js v13_methods.txt hook_keep_v21.sh; do printf \"%s \" $f; sha256sum $HOME/frida_backup/$f 2>/dev/null|cut -c1-12; done; echo MANIFEST; python3 -c \"\nimport json;m=json.load(open(\\\"$HOME/frida_backup/MANIFEST.json\\\"));print(m.get(\\\"tag\\\"),m.get(\\\"schema_ver\\\"),m.get(\\\"entry_count\\\"),m.get(\\\"unknown_key_policy\\\"))\" 2>&1|head -2; echo YB_P89C_END; echo YB_P89C_SEND_END",
+  "cmd": "echo YB_P89C_BEGIN; echo BAK; ls -l $HOME/frida_backup/ 2>/dev/null|cut -c1-135; echo SHA; for f in v13.js v14.js v13_methods.txt hook_keep_v21.sh; do printf \"%s \" $f; sha256sum $HOME/frida_backup/$f 2>/dev/null|cut -c1-12; done; echo MANIFEST; python3 -c \"\nimport json;m=json.load(open(\\\"$HOME/frida_backup/MANIFEST.json\\\"));print(m.get(\\\"tag\\\"),m.get(\\\"schema_ver\\\"),m.get(\\\"entry_count\\\"),m.get(\\\"unknown_key_policy\\\"))\" 2>&1|head -2; echo YB_P89C_END; echo YB_P89C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:23:31Z",
+  "request_id": "6341ce32-d744-4842-9f97-8f3538b11890"
+}
