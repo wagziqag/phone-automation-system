@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:44:59Z",
+  "schema_version": "2",
+  "cmd_id": "de9ba9a9c2d2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "de9ba9a9c2d2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V105A_BEGIN]\n[V105A_BEGIN]\n[V105A_JSON] {\"src_before\": 40, \"src_after\": 40, \"dropped\": [], \"declared_before\": 15, \"declared_after\": 12, \"remain\": [\"SettingsActivity\", \"MenuEditActivity\", \"OverlayService\", \"L2DOverlayService\", \"CapsuleAccessibilityService\", \"RecProbe\", \"VoiceService\", \"VoiceHudActivity\", \"GuardService\", \"DesktopActivity\", \"VoskWakeReceiver\", \"BootReceiver\"], \"verify_patched\": true, \"manifest_sha12\": \"54db4be29536\", \"ref_top\": {\"Bridge\": 19, \"ModelStore\": 9, \"CtlServer\": 8, \"L2DStage\": 8, \"OverlayService\": 8, \"FaceActivity\": 7}}\n[V105A_END]\nEND\n[V105A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:44:55Z",
+    "elapsed_ms": 171,
+    "cmd_sha256": "a91a087e099a6dd6",
+    "cmd_len": 2382,
+    "cmd_head": "echo [V105A_BEGIN]; echo [V105A_BEGIN]; timeout 65 python3 -"
+  }
+}
