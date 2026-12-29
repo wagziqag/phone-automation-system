@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91N_BEGIN; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"python|frida|hk.sh|sayd|wake|termux\"|head -14|cut -c1-125; echo PERM; timeout 8 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"|head -c 160; echo; echo CONF; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/conf/ 2>/dev/null\"|head -8; echo YB_P91N_END; echo YB_P91N_SEND_END",
+  "cmd": "echo YB_P91N_BEGIN; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"python|frida|hk.sh|sayd|wake|termux\"|head -14|cut -c1-125; echo PERM; timeout 8 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"|head -c 160; echo; echo CONF; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/conf/ 2>/dev/null\"|head -8; echo YB_P91N_END; echo YB_P91N_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:58:00Z",
+  "request_id": "da952286-adff-4005-8d2c-847f3bb32f35"
+}
