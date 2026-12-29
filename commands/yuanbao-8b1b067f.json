@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FINAL_BEGIN; timeout 45 bash /data/data/com.termux/files/home/Sesame-AG/backup/dual_chain_verify.sh </dev/null 2>&1 | tail -12; echo ---DOD---; timeout 45 bash /data/data/com.termux/files/home/Sesame-AG/backup/dod_verify.sh </dev/null 2>&1 | tail -8; echo ---RISK---; timeout 45 python3 /data/data/com.termux/files/home/Sesame-AG/backup/rpc_risk_check.py </dev/null 2>&1 | grep -E 'RISK_ERR|NORMALIZATION_ERR|C3_HIT|VERDICT|COOLDOWN|HEALTH' | head -8; echo END",
+  "cmd": "echo FINAL_BEGIN; timeout 45 bash /data/data/com.termux/files/home/Sesame-AG/backup/dual_chain_verify.sh </dev/null 2>&1 | tail -12; echo ---DOD---; timeout 45 bash /data/data/com.termux/files/home/Sesame-AG/backup/dod_verify.sh </dev/null 2>&1 | tail -8; echo ---RISK---; timeout 45 python3 /data/data/com.termux/files/home/Sesame-AG/backup/rpc_risk_check.py </dev/null 2>&1 | grep -E 'RISK_ERR|NORMALIZATION_ERR|C3_HIT|VERDICT|COOLDOWN|HEALTH' | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:39:15Z",
+  "request_id": "8b1b067f-9dc0-4f78-a281-6e799f1f932f"
+}
