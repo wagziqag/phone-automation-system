@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:57:57Z",
+  "schema_version": "2",
+  "cmd_id": "60269ba6a8ad",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60269ba6a8ad",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80B_BEGIN\nWIN\n367:                    log(\"asr-stream\", \"segs=%s ms=%s reason=%s text=[%s]\" % (\n396:    log(\"asr-listen\", \"segs=%s ms=%s reason=%s\" % (d.get(\"segs\"), d.get(\"ms\"), d.get(\"reason\")))\n675:            time.sleep(0.5)\nYB_P80B_END\nYB_P80B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:57:48Z",
+    "elapsed_ms": 336,
+    "cmd_sha256": "daa41b35e0e2f89c",
+    "cmd_len": 241,
+    "cmd_head": "echo YB_P80B_BEGIN; H=/data/data/com.termux/files/home; echo"
+  }
+}
