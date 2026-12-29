@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V119A_BEGIN]; echo [V119A_BEGIN]; timeout 55 python3 -c '\nimport os,glob,re,subprocess\nH=os.path.expanduser(\"~\");ST=H+\"/hygiene_stage_v111\"\ncf=H+\"/.hyg_cand_v118.txt\"\nhome=glob.glob(H+\"/*.sh\")+glob.glob(H+\"/*.py\")+glob.glob(H+\"/.yb*.sh\")+glob.glob(H+\"/.yb*.py\")\nr=subprocess.run([\"grep\",\"-lFf\",cf]+home,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)\nsrc=sorted(set(os.path.basename(x) for x in r.stdout.decode(\"utf-8\",\"ignore\").split()))\nprint(\"[REF_SRC_COUNT]\",len(src))\nprint(\"[REF_SRC]\",src[:40])\n' </dev/null; echo [V119A_END]; echo END; echo [V119A_END]; echo END"
+}
