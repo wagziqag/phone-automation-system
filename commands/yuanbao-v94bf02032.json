@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V94B_BEGIN]; echo [V94B_BEGIN]; timeout 55 sh -c 'echo ---WATCHBRANCH---; sed -n \"320,390p\" $HOME/nr2.py; echo ---OMNIFALLBACK---; grep -n -E \"perm.json|tier|root|shizuku|a11y|fallback\" $HOME/omni_fallback_gateway.py | tail -n 18; echo ---NONE---'; echo [V94B_END]; echo END; echo [V94B_END]; echo END"
+}
