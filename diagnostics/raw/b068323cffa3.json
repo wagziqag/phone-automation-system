@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:38:44Z",
+  "schema_version": "2",
+  "cmd_id": "b068323cffa3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b068323cffa3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79K_BEGIN\nMI9PROC\nMI9LOGS\n-rw-------. 1 u0_a264 u0_a264  1289916 Dec 29 15:38 /data/data/com.termux/files/home/g2.log\n-rw-------. 1 u0_a264 u0_a264 25492617 Dec 29 15:38 /data/data/com.termux/files/home/mic_bridge_run.log\n-rw-------. 1 u0_a264 u0_a264    57566 Dec 29 15:32 /data/data/com.termux/files/home/omni_gateway.log\n-rw-------. 1 u0_a264 u0_a264    88382 Dec 29 15:29 /data/data/com.termux/files/home/ko15.out\n-rw-------. 1 u0_a264 u0_a264     1376 Dec 29 15:25 /data/data/com.termux/files/home/tts_guard.out\n-rw-------. 1 u0_a264 u0_a264   143099 Dec 29 15:24 /data/data/com.termux/files/home/piper19.out\n-rw-------. 1 u0_a264 u0_a264     3951 Dec 29 15:23 /data/data/com.termux/files/home/sherpa18918_boot.out\n-rw-------. 1 u0_a264 u0_a264      521 Dec 29 14:38 /data/data/com.termux/files/home/vpmwatch.log\n-rw-------. 1 u0_a264 u0_a264    90704 Dec 29 14:33 /data/data/com.termux/files/home/dsh_direct_boot.out\n-rw-------. 1 u0_a264 u0_a264      429 Dec 29 14:29 /data/data/com.termux/files/home/bfs_v39.log\n-rw-------. 1 u0_a264 u0_a264    89404 Dec 29 11:38 /data/data/com.termux/files/home/asrd_boot.out\n-rw-------. 1 u0_a264 u0_a264      429 Dec 29 11:29 /data/data/com.termux/files/home/bfs_v38.log\n-rw-------. 1 u0_a264 u0_a264      865 Dec 29 11:07 /data/data/com.termux/files/home/kws.log\n-rw-------. 1 u0_a264 u0_a264      429 Dec 29 11:05 /data/data/com.termux/files/home/bfs_v37.log\nBRIDGE\n{\"round\": 73983, \"posted\": 3, \"why\": \"\"}\n{\"round\": 73984, \"posted\": 3, \"why\": \"\"}\n{\"round\": 73985, \"posted\": 2, \"why\": \"\"}\n{\"round\": 73986, \"posted\": 3, \"why\": \"\"}\n{\"round\": 73987, \"posted\": 3, \"why\": \"\"}\nYB_P79K_END\nYB_P79K_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:38:39Z",
+    "elapsed_ms": 144,
+    "cmd_sha256": "82ae1b39324cad1b",
+    "cmd_len": 322,
+    "cmd_head": "echo YB_P79K_BEGIN; echo MI9PROC; ps -A 2>/dev/null|grep -iE"
+  }
+}
