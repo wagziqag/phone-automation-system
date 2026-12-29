@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:25:41Z",
+  "schema_version": "2",
+  "cmd_id": "79482f3113b0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "79482f3113b0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136R_BEGIN]\n[V136R_BEGIN]\n[BEFORE] [(841, 'if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(it); else c.startService(it);'), (842, 'return true;'), (843, '}'), (844, ''), (845, '@Override'), (846, 'private void earlyForeground() {'), (847, 'try {'), (848, 'NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);'), (849, 'if (nm != null) nm.createNotificationChannel(new NotificationChannel(CH_ID, \"LX04 Live2D\", NotificationManager.IMPORTANC'), (850, 'Notification n = new Notification.Builder(this, CH_ID).setSmallIcon(android.R.drawable.ic_dialog_info).setContentTitle(\"'), (851, 'startForeground(NOTI_ID, n);'), (852, 'Bridge.log(this, \"FIX_V136 earlyForeground ok\");'), (853, '} catch (Throwable t) { Bridge.log(this, \"FIX_V136 earlyForeground err \" + t); }')]\n[AFTER] [(841, 'if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(it); else c.startService(it);'), (842, 'return true;'), (843, '}'), (844, ''), (845, '@Override'), (846, 'private void earlyForeground() {'), (847, 'try {'), (848, 'NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);'), (849, 'if (nm != null) nm.createNotificationChannel(new NotificationChannel(CH_ID, \"LX04 Live2D\", NotificationManager.IMPORTANC'), (850, 'Notification n = new Notification.Builder(this, CH_ID).setSmallIcon(android.R.drawable.ic_dialog_info).setContentTitle(\"'), (851, 'startForeground(NOTI_ID, n);'), (852, 'Bridge.log(this, \"FIX_V136 earlyForeground ok\");'), (853, '} catch (Throwable t) { Bridge.log(this, \"FIX_V136 earlyForeground err \" + t); }'), (854, '}'), (855, ''), (856, '@Override'), (857, 'public void onCreate() {')]\n[BUILD_TAIL] cp=/data/data/com.termux/files/home/android-sdk/platforms/android-34/android.jar:/data/data/com.termux/files/home/_vosk_classes.jar:/data/data/com.termux/files/home/_vosk_build/jna/classes.jar\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:845: error: method does not override or implement a method from a supertype\nCOMPILE FAILED rc=1 - abort\n[APK] -1\n[V136R_END]\nEND\n[V136R_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:25:37Z",
+    "elapsed_ms": 5004,
+    "cmd_sha256": "0c627eb54044cf65",
+    "cmd_len": 2202,
+    "cmd_head": "echo [V136R_BEGIN]; echo [V136R_BEGIN]; timeout 55 python3 -"
+  }
+}
