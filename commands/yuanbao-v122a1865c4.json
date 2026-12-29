@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V122A_BEGIN]; echo [V122A_BEGIN]; timeout 40 sh -c 'H=$HOME; ST=$H/hygiene_stage_v111; echo ---DELMF---; if [ -f $ST/DELETE_MANIFEST_V121.json ]; then echo \"size=$(stat -c %s $ST/DELETE_MANIFEST_V121.json)\"; grep -o \"\\\"deleted\\\":[0-9]*\" $ST/DELETE_MANIFEST_V121.json | tail -n 1; grep -o \"\\\"bytes\\\":[0-9]*\" $ST/DELETE_MANIFEST_V121.json | tail -n 1; else echo absent; fi; echo ---SAMPLES---; for f in .yb54a.sh t13.py t13.sh t13l.json a1.wav t1.json; do echo \"$f home=$(test -e $H/$f && echo 1 || echo 0) stage=$(test -e $ST/$f && echo 1 || echo 0)\"; done; echo ---NONE---'; echo [V122A_END]; echo END; echo [V122A_END]; echo END"
+}
