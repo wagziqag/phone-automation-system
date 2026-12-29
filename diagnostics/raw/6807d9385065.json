@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T13:06:43Z",
+  "schema_version": "2",
+  "cmd_id": "6807d9385065",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6807d9385065",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P85C_BEGIN\nPKGS\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.xiaomi.mico.gallery\npackage:com.xiaomi.micolauncher\npackage:com.termux.tasker\npackage:com.xiaomi.mico.mqtt.service.application\npackage:com.termux\nPORTS\n18911:000 18912:000 18916:000 18917:000 18990:000 \nHB\ncat: /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json: No such file or directory\n\nYB_P85C_END\nYB_P85C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T13:06:39Z",
+    "elapsed_ms": 374,
+    "cmd_sha256": "704ea460fee885d5",
+    "cmd_len": 502,
+    "cmd_head": "echo YB_P85C_BEGIN; echo PKGS; timeout 10 adb shell cmd pack"
+  }
+}
