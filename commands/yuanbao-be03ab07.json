@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P80F_BEGIN; echo DAEMON_SIG; timeout 12 adb exec-out grep -n -E \"_fix_mux\\(|sleep\\(5\\)|main\\(\\)|_single_instance\\(\" /data/data/com.termux/files/home/wake_daemon.py 2>/dev/null|head -14|cut -c1-170; echo YB_P80F_END; echo YB_P80F_SEND_END",
+  "cmd": "echo YB_P80F_BEGIN; echo DAEMON_SIG; timeout 12 adb exec-out grep -n -E \"_fix_mux\\(|sleep\\(5\\)|main\\(\\)|_single_instance\\(\" /data/data/com.termux/files/home/wake_daemon.py 2>/dev/null|head -14|cut -c1-170; echo YB_P80F_END; echo YB_P80F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:03:27Z",
+  "request_id": "be03ab07-438b-4b1e-857a-7c15e8d7b0f8"
+}
