@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78Z2_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; timeout 8 adb shell \"ls -l $F/l2d.on.bak_YB78_20261229 2>&1\"|head -2|cut -c1-120; echo YB_P78Z2_END; echo YB_P78Z2_SEND_END",
+  "cmd": "echo YB_P78Z2_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; timeout 8 adb shell \"ls -l $F/l2d.on.bak_YB78_20261229 2>&1\"|head -2|cut -c1-120; echo YB_P78Z2_END; echo YB_P78Z2_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:47:02Z",
+  "request_id": "021a02d7-9e83-48a8-8100-ba0eb04a604e"
+}
