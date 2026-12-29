@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P77B_BEGIN; echo ACC; timeout 10 adb shell settings get secure enabled_accessibility_services 2>&1|head -c 220; echo; echo ACCEN; timeout 10 adb shell settings get secure accessibility_enabled 2>&1|head -c 60; echo SHIZUKU; timeout 10 adb shell pm list packages 2>/dev/null|grep -i shizuku|head -4; echo PS; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"shizuku|capsule\"|head -6; echo YB_P77B_END; echo YB_P77B_SEND_END",
+  "cmd": "echo YB_P77B_BEGIN; echo ACC; timeout 10 adb shell settings get secure enabled_accessibility_services 2>&1|head -c 220; echo; echo ACCEN; timeout 10 adb shell settings get secure accessibility_enabled 2>&1|head -c 60; echo SHIZUKU; timeout 10 adb shell pm list packages 2>/dev/null|grep -i shizuku|head -4; echo PS; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"shizuku|capsule\"|head -6; echo YB_P77B_END; echo YB_P77B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T03:11:58Z",
+  "request_id": "3ca14556-4953-4e18-b469-9b54f449815c"
+}
