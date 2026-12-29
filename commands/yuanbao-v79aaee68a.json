@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V79A_BEGIN]; echo [V79A_BEGIN]; timeout 55 sh -c 'adb shell \"grep -rn -E \\\"CapsuleStage|setIntent|window.H|coordinate_feedback|reward_hint|sync_score\\\" /sdcard/Android/data/com.lx04.capsule/files/*.html /sdcard/Android/data/com.lx04.capsule/files/*.js /sdcard/Android/data/com.lx04.capsule/files/res/*.js | head -n 40\"'; echo [V79A_END]; echo END; echo [V79A_END]; echo END"
+}
