@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76C_BEGIN; curl -s --max-time 6 http://192.168.43.103:18917/desk|grep -oE \"android_asset|file:///|http://127.0.0.1[^ \\\"\\x27]*|http://192.168[^ \\\"\\x27]*|getj|poll|world.json|fetch\\(|XMLHttpRequest|/reload|/world\\?set=|src=\\\"[^\\\"]{0,50}|href=\\\"[^\\\"]{0,50}\"|sort|uniq -c|head -24; echo YB_P76C_END; echo YB_P76C_SEND_END",
+  "cmd": "echo YB_P76C_BEGIN; curl -s --max-time 6 http://192.168.43.103:18917/desk|grep -oE \"android_asset|file:///|http://127.0.0.1[^ \\\"\\x27]*|http://192.168[^ \\\"\\x27]*|getj|poll|world.json|fetch\\(|XMLHttpRequest|/reload|/world\\?set=|src=\\\"[^\\\"]{0,50}|href=\\\"[^\\\"]{0,50}\"|sort|uniq -c|head -24; echo YB_P76C_END; echo YB_P76C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:50:07Z",
+  "request_id": "68c23f0c-d2e7-4c21-a22c-7f43046750c8"
+}
