@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:28:06Z",
+  "schema_version": "2",
+  "cmd_id": "eb1a0c423268",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eb1a0c423268",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P82B_BEGIN\nKWSLOG\n  File \"/data/data/com.termux/files/home/kws_server.py\", line 278, in main\n    srv = ThreadingHTTPServer((\"0.0.0.0\", args.port), Hd)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 457, in __init__\n    self.server_bind()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/server.py\", line 148, in server_bind\n    socketserver.TCPServer.server_bind(self)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socketserver.py\", line 478, in server_bind\n    self.socket.bind(self.server_address)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 98] Address already in use\nKWSPROC\n/data/data/com.termux/files/home/_fix_i.py\n/data/data/com.termux/files/home/_fix_n.py\n/data/data/com.termux/files/home/_fix_p.py\n/data/data/com.termux/files/home/_kwonce.py\n/data/data/com.termux/files/home/_scan_cap.py\n/data/data/com.termux/files/home/_vosk_ondemand.py\nYB_P82B_END\nYB_P82B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:27:57Z",
+    "elapsed_ms": 253,
+    "cmd_sha256": "8fa0ac4a62e45611",
+    "cmd_len": 233,
+    "cmd_head": "echo YB_P82B_BEGIN; echo KWSLOG; tail -c 1500 $HOME/kws.log "
+  }
+}
