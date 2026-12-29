@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:56:21Z",
+  "schema_version": "2",
+  "cmd_id": "bb32b9d0080a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bb32b9d0080a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80A_BEGIN\nSINGLE\n603:def _single_instance():\n604-    \"\"\"绑定本地端口做单实例锁，避免看门狗与手工启动产生双实例\"\"\"\n605-    import socket as _st\n606-    s = _st.socket(_st.AF_INET, _st.SOCK_STREAM)\n607-    s.setsockopt(_st.SOL_SOCKET, _st.SO_REUSEADDR, 1)\n608-    try:\n609-        s.bind((\"127.0.0.1\", LOCK_PORT))\n610-        s.listen(1)\nFIXMUX\n327:def _fix_mux():\n328-    \"\"\"TTS/audioserver 切路由会把 PGA Mux 复位成 OPEN，麦克风随即全无信号（rms 掉到 15）。\n329-    每次聆听前重放 CH0/CH1，防复发。\"\"\"\n330-    import subprocess as sp\n331-    try:\n332-        sp.run([\"/system/bin/sh\", \"-c\",\n333-                '/system/bin/tinymix \"AIF TX Mux\" \"Analog MIC\"; '\n334-                '/system/bin/tinymix \"AIN Mux\" \"INT ADC\"; '\n335-                '/system/bin/tinymix \"Left PGA Mux\" CH0; '\n336-                '/system/bin/tinymix \"Right PGA Mux\" CH1; '\nYB_P80A_END\nYB_P80A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:56:17Z",
+    "elapsed_ms": 461,
+    "cmd_sha256": "86986ae462c07d4d",
+    "cmd_len": 335,
+    "cmd_head": "echo YB_P80A_BEGIN; H=/data/data/com.termux/files/home; echo"
+  }
+}
