@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:38:39Z",
+  "schema_version": "2",
+  "cmd_id": "e3e66ee81987",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e3e66ee81987",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "PF2_BEGIN\nPATCHED 39\n---PMLINE---\n39:  PM=$(timeout $T su -c 'md5sum $(pm path fansirsqi.xposed.sesame | sed \"s/package://\" | head -1)' </dev/null 2>/dev/null | cut -c1-12)\nVERIFY_BEGIN\nALIPAY_U999=2\nU0 fresh45=33 writer=10246 files=12072\nU999 fresh45=11 writer=99910246 files=17\n---LOGCAT---\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:38:35Z",
+    "elapsed_ms": 7485,
+    "cmd_sha256": "e4a0c9167ec16bb3",
+    "cmd_len": 1645,
+    "cmd_head": "echo PF2_BEGIN; echo 'cD0iL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbG"
+  }
+}
