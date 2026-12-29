@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:42:48Z",
+  "schema_version": "2",
+  "cmd_id": "d75c48201e30",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d75c48201e30",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V86A_BEGIN]\n[V86A_BEGIN]\n    bias = {}\n    if live:\n        lo = min(live, key=lambda k: live[k]); hi = max(live, key=lambda k: live[k])\n        if live[lo] < 1.9: bias[lo] = 0.15\n        if live[hi] > 1.5: bias[hi] = -0.06\n    h = int(time.strftime(\"%H\"))\n    hi_word = \"早\" if 6 <= h < 11 else (\"午\" if 11 <= h < 18 else \"夜\")\n    mood = max(0.15, min(1.0, 0.45 + 0.35 * (1 if bias else 0) + 0.15 * (1 if (n % 4 == 0) else 0)))\n    return {\n        \"scene\": \"home\" if bias else \"desk\",\n        \"note\": \"%s %s n=%d\" % (hi_word, \"探索\" if bias else \"稳定\", n),\n        \"greet\": GREETS[n % len(GREETS)] if n % 3 == 0 else \"\",\n        \"chars\": [{\"id\": \"haru\", \"mood\": round(mood, 2), \"intent\": INTENTS[n % 4]}],\n    }\n\ndef apply_patch(patch):\n    body = json.dumps(patch, ensure_ascii=False).encode()\n    req = urllib.request.Request(WD + \"/apply\", data=body, method=\"POST\",\n                                 headers={\"Content-Type\": \"application/json\"})\n    with urllib.request.urlopen(req, timeout=12) as r:\n        return r.read().decode(\"utf-8\", \"replace\")\n\ndef round_once():\n    con = db_init(); evo = fetch_evo()\n    if not evo:\n        print(\"no evo\"); con.close(); return\n    patch = build_patch(evo, con)\n    try:\n---GAME---\n30:        patch = {\"game\": w.get(\"game\") or {}, \"chars\": [], \"objects\": []}\n32:            patch[\"chars\"].append({\"id\": c.get(\"id\"), \"x\": c.get(\"x\"), \"intent\": c.get(\"intent\")})\n33:        for o in (w.get(\"objects\") or []):\n34:            patch[\"objects\"].append({\"id\": o.get(\"id\"), \"x\": o.get(\"x\"), \"tgt\": int(o.get(\"tgt\") or 0)})\n35:        req = urllib.request.Request(WD + \"/apply\", data=json.dumps(patch, ensure_ascii=False).encode(),\n81:    objs = w.get(\"objects\") or []\n---PAIR---\n4:读 LX04 /world -> 两个角色各走一步（商量建造）-> 写回 /world?set=\n49:    # BOOTSTRAP：worldgen 旧结构没有 chars 时自建双角色（幂等）\n53:        w[\"scene\"] = \"home\"\n58:        w[\"objects\"] = []\n59:    if not isinstance(w.get(\"objects\"), list):\n60:        w[\"objects\"] = []\n63:    objs = w.get(\"objects\") or []\n64:    gen = int(w.get(\"gen\") or 0)\n70:    nxt = want[0] if want else KINDS[(gen + n) % len(KINDS)]\n92:            \"gen\": gen,\n101:    w[\"objects\"] = objs\n106:        r = post(LX + \"/world?set=\" + q)\n[V86A_END]\nEND\n[V86A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T02:42:35Z",
+    "elapsed_ms": 55,
+    "cmd_sha256": "79818f613834c957",
+    "cmd_len": 374,
+    "cmd_head": "echo [V86A_BEGIN]; echo [V86A_BEGIN]; timeout 55 sh -c 'sed "
+  }
+}
