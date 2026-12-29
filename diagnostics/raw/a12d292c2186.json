@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:24:35Z",
+  "schema_version": "2",
+  "cmd_id": "a12d292c2186",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a12d292c2186",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136Q_BEGIN]\n[V136Q_BEGIN]\n[FG_SEG] [(931, 'private void startFg() {'), (932, 'try {'), (933, 'NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);'), (934, 'if (Build.VERSION.SDK_INT >= 26) {'), (935, 'NotificationChannel ch = new NotificationChannel(CH_ID, \"LX04 Live2D\", NotificationManager.IMPORTANCE_MIN);'), (936, 'ch.setShowBadge(false);'), (937, 'nm.createNotificationChannel(ch);'), (938, '}'), (939, 'Notification n = new Notification.Builder(this, CH_ID)'), (940, '.setContentTitle(\"LX04 Live2D\")'), (941, '.setContentText(\"overlay running\")'), (942, '.setSmallIcon(android.R.drawable.ic_menu_camera)'), (943, '.setOngoing(true)'), (944, '.build();'), (945, 'startForeground(NOTI_ID, n);'), (946, '} catch (Throwable t) {')]\n[PATCH_OK] True\n[BUILD_TAIL] cp=/data/data/com.termux/files/home/android-sdk/platforms/android-34/android.jar:/data/data/com.termux/files/home/_vosk_classes.jar:/data/data/com.termux/files/home/_vosk_build/jna/classes.jar\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:845: error: method does not override or implement a method from a supertype\nCOMPILE FAILED rc=1 - abort\n[APK] -1\n[V136Q_END]\nEND\n[V136Q_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:24:30Z",
+    "elapsed_ms": 5519,
+    "cmd_sha256": "ac5108dbcecd998b",
+    "cmd_len": 3016,
+    "cmd_head": "echo [V136Q_BEGIN]; echo [V136Q_BEGIN]; timeout 55 python3 -"
+  }
+}
