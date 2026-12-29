@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:10:23Z",
+  "schema_version": "2",
+  "cmd_id": "3c83721c2f1c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3c83721c2f1c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V142A_BEGIN]\n[V142A_BEGIN]\n[PORTS] {18901: (200, 41.9, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trus'), 18914: (200, 2.9, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/fi'), 18915: (200, 7.6, '{\"kokoro\": false, \"cfg\": {\"mode\": \"auto\", \"max\": 10, \"sid\": 13, \"threads\": 4}, \"err\": null}'), 18918: (200, 3.9, 'ok'), 19050: (200, 2.5, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 6361, \"hits\": 0, \"last_rms\": 280.4, \"vad_rms\": 600}')}\n[EXIST] linkd.py True 6762\n[EXIST] wakeguard.py True 2230\n[EXIST] kwswake.py True 4155\n[EXIST] asrsrv.py True 2187\n[EXIST] warm.py True 1549\n[EXIST] pcm_stream.py True 3633\n[EXIST] probe.py True 533\n[EXIST] linkd.log True 1619\n[EXIST] wakeguard.on False 0\n[EXIST] wakeguard.out True 0\n[EXIST] kwswake.log True 1698\n[EXIST] sayd_lx04.py True 11804\n[TAIL] linkd.log 42 ['07:07:13 SAYB -> 在 to 1 conn(s)', '07:07:13 LX EV PLAY 66', \"07:07:19 conn closed ('127.0.0.1', 38394)\"]\n[TAIL] wakeguard.out 0 []\n[TAIL] kwswake.log 42 ['07:06:40 heartbeat n=520', '07:07:58 heartbeat n=540', '07:09:16 heartbeat n=560']\n[LINKD_PROC] 14942 /data/data/com.termux/files/usr/bin/sh -c echo [V142A_BEGIN]; echo [V142A_BEGIN]; timeout 50 python3 -u -c ' import os,subprocess,urllib.request as U,time H=os.path.expanduser(\"~\") def g(u):  t=time.time()  try:   \n[WG_PROC] 7703 python3 /data/data/com.termux/files/home/wakeguard.py\n14942 /data/data/com.termux/files/usr/bin/sh -c echo [V142A_BEGIN]; echo [V142A_BEGIN]; timeout 50 python3 -u -c ' import os,subprocess,urlli\n[KW_PROC] 14942 /data/data/com.termux/files/usr/bin/sh -c echo [V142A_BEGIN]; echo [V142A_BEGIN]; timeout 50 python3 -u -c ' import os,subprocess,urllib.request as U,time H=os.path.expanduser(\"~\") def g(u):  t=\n[P18920] connected\n[V142A_END]\nEND\n[V142A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:10:14Z",
+    "elapsed_ms": 409,
+    "cmd_sha256": "a433d9bd6e987abd",
+    "cmd_len": 1569,
+    "cmd_head": "echo [V142A_BEGIN]; echo [V142A_BEGIN]; timeout 50 python3 -"
+  }
+}
