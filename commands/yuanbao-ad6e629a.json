@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92L_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v23.js /sdcard/MiKO/v23.ev 2>/dev/null\"|cut -c1-120; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v23.js 2>/dev/null\"|cut -c1-22; echo C; timeout 8 adb exec-out \"grep -acE \\\"brain.txt|18901|HttpURLConnection|V23_READY|ov\\(|TTS_OVERRIDE|mic.cfg|setWakeup\\\" /data/local/tmp/v23.js 2>/dev/null\"; echo HEAD; timeout 8 adb exec-out \"head -3 /data/local/tmp/v23.js 2>/dev/null|base64 -w0\"; echo; echo YB_P92L_END; echo YB_P92L_SEND_END",
+  "cmd": "echo YB_P92L_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v23.js /sdcard/MiKO/v23.ev 2>/dev/null\"|cut -c1-120; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v23.js 2>/dev/null\"|cut -c1-22; echo C; timeout 8 adb exec-out \"grep -acE \\\"brain.txt|18901|HttpURLConnection|V23_READY|ov\\(|TTS_OVERRIDE|mic.cfg|setWakeup\\\" /data/local/tmp/v23.js 2>/dev/null\"; echo HEAD; timeout 8 adb exec-out \"head -3 /data/local/tmp/v23.js 2>/dev/null|base64 -w0\"; echo; echo YB_P92L_END; echo YB_P92L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:17:43Z",
+  "request_id": "ad6e629a-923c-4b53-bde7-a70c7188411d"
+}
