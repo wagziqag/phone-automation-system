@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261229_145x_v77",
-  "updated_at": "2026-12-29 14:5x CST (v77 capsule button probe+fix fold)",
+  "checkpoint_id": "ckpt_20261229_154x_v78",
+  "updated_at": "2026-12-29 15:4x CST (v78 MI9 audio fallback probe fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "CAPSULE BUTTON NOT SHOWING (v77, see contract.capsule_button_v77 / capsule_button_probe_v77 / capsule_button_next_v77): root = concurrent double-write 14:09:01 l2d.on 1->0 + perm root->shizuku; stage+overlay ALIVE; FIX l2d.on=1 with backup DONE and readback stamped; screen green NOT independently proven => USER EYE-JUDGE FIRST (N1). If still missing: N2 probe CapsuleMenu config face (Java, 28 actions, menu*.json absent, /reload), N3 precise restart L2DOverlayService (different batch), N4 COORDINATE CONCURRENT WRITERS (14:09 double-write + 14:28 voices.json + APK path 4x => l2d.on may be reset), N5 register l2d.on/perm.json/voices.json into CONFIG_MANIFEST HOT layer + sha readback. Carry: /dump static SettingsActivity TEXT is NOT button evidence; gate hidden state 4 days stale EXCLUDED; 18912=404 means sayd ALIVE; Web CSS badge hide is INTENTIONAL bubble-only; l2d.on<->CapsuleMenu only string coexistence not call-site. Probes ULTRA-SHORT + SERIAL. Read state/CONFIG_INDEX.json sections 8-31 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
+    "next_action": "MI9 拾音兜底 SUCCESS PLAN PROBED (v78, see contract.alsa_fallback_v78 / fallback_alive_v78 / acceptance_gap_v78 / source_rewrite_v78 / seg_drift_v78 / N_v78): 7 ALSA lines stamped + MI9 bridge alive 25.49MB growing, BUT quiet observation window (hb gated, asrd silent, 19050 hits=0, WAKE_HIT logs missing) => sole P0 real-human-shout NOT stamped. USER MUST SHOUT 豆包豆包 FIRST (N1), then re-probe three faces: hit (kws.log/g2.log WAKE_HIT/19050 hits), turn (asr-listen->[ask]->say + /listen + /dev), energy (hb active + capsule.log [EV] jump). Then N2 locate real kwsd.log/wake.log path; N3 verify 23999B wake_daemon retains v64 _single_instance() degrade + _fix_mux() 5s; N4 seg 0.5s->1.5s contract; N5 if last_rms stays << vad_rms=600 do READ-ONLY calibration only (B1 freeze). Carry: ps grep daemon-name empty is NOT absent (python3 process name); MI9PROC empty is ps permission shrink; daemon.out 7908B is old v64 traceback; lowering gain 1 1/+0dB is anti-clipping not external raise; 18912=404 means sayd ALIVE; 18990=501 matches inject use; perm.json back to root, l2d.on=1 held; segment size drifted 32000->96000B. Probes ULTRA-SHORT + SERIAL. Read state/CONFIG_INDEX.json sections 8-32 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change, no replay. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -223,7 +223,9 @@
     "v76_stamped": "03:10-03:19Z: perm.json tier=root root:true shizuku:true a11y:false ts=1798513551703; app uid=10056 (NOT uid=0), adb shell uid=0; /sbin/su->magisk only; Shizuku pkg installed; a11y=Termux KeyInterceptor; appops SAW/RECORD_AUDIO/storage allow; 18911=200 18912=404 18916=000 18917=200 18999=000; /dump no_root; /dev seq0; 18931 worldd dead; APK Geo6BKgDs03yHVKvtiSnHw== 4th path change; VoiceService+L2DOverlayService",
     "v76_pending": "pair.json full; GET 18917/world.json; Java loadUrl; who wrote perm.json; app_su Magisk grant; models.json full registry; Chrome61 file:// defaults; S0-S9 nod; N3 endpoint 2nd-char writer; N4 /cfg?mode=edge re-apply; fastpath redirect; >=1 full 300s round; P0 real-wake/reply",
     "v77_stamped": "06:14-06:49Z: l2d.on=0 orig mtime 14:09:01 then FIXED to 1 with bak; perm.json tier=shizuku root:false shizuku:true a11y:true ts=1798524542294 (v76 was root); avatar.json on:true; interact.json enabled hitTap:true; gate hidden state 12-25 stale; 3 ServiceRecords; 18911/18916/18917=200 18912=404 18999=000; /dev seq0; capsule.log L2D events active 14:49 cfg_hash=f6d04908; mAlertWindowSurfaces 2; voices.json 14:28; pair.json on:false",
-    "v77_pending": "CapsuleMenu config face; l2d.on call-site; menu action table; /reload behavior; l2dmodels/ empty dir; pair.json on:false; SCREEN GREEN (user eye); N1-N5 nod; S0-S9 capsule plan; N3 endpoint 2nd-char; N4 /cfg?mode=edge; P0 real-wake/reply"
+    "v77_pending": "CapsuleMenu config face; l2d.on call-site; menu action table; /reload behavior; l2dmodels/ empty dir; pair.json on:false; SCREEN GREEN (user eye); N1-N5 nod; S0-S9 capsule plan; N3 endpoint 2nd-char; N4 /cfg?mode=edge; P0 real-wake/reply",
+    "v78_stamped": "07:23-07:43Z: tinymix 7 lines Analog MIC/CH0/CH1/INT ADC/PGA 1 1/+0dB/Amp 0 0; hb rms 9~13 peak 23~36 gated quiet 2118->4103; seg 96000B n=48000; asrd /listen x2 silent; 19050 chunks 43455->44085 hits=0 last_rms 154~179 vad_rms=600; MI9 mic_bridge_run.log 25.49MB growing posted 2~3; 18990=501 18912=404 18931 dead; perm.json root again; l2d.on=1 held; LX04 wake_daemon.py 23999B analog rewrite; daemon.out 7908B old traceback",
+    "v78_pending": "real-human shout / WAKE_HIT; kwsd.log & wake.log real paths; 23999B daemon v64 degrade; seg conversion; pid=16532 owner; NON-SIL r=13567 moment; three-source controlled A/B; N1-N5 nod; capsule S0-S9; P0 real-wake/reply"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -721,10 +723,22 @@
     "design_index_v77_files": [
       "v77_悬浮胶囊按钮不显示_排查与最小修复.md",
       "state/CONFIG_INDEX.json section_31"
+    ],
+    "alsa_fallback_v78": "USER [他源/并发域] success plan: AIF TX Mux Digital MIC->Analog MIC bypass MiVpmService, PGA 1 1/+0dB. STAMPED all 7 ALSA lines (AIF TX Mux Analog MIC / Left PGA CH0 / Right PGA CH1 / AIN Mux INT ADC / PGA Capture Volume 1 1 / Audio_PGA1+2 +0dB / Audio Amp Playback Volume 0 0) = v4 four-item recipe aligned; lowering gain NOT raising => v33/v4 external-raise-useless intact. Three-source enumeration = [他源] not replayed; stamped FINAL Analog MIC",
+    "fallback_alive_v78": "MI9 mic_bridge_run.log 25,492,617B @15:38 (v34 10MB) tail {round:73983..73987,posted:2~3} growing => MI9 拾音兜底 ALIVE; g2.log 1.29MB; 19050 chunks 43455->43651->44085 hits=0 CONSTANT last_rms 154~179 << vad_rms=600 => received NOT hit (energy ~26-30% of threshold)",
+    "acceptance_gap_v78": "QUIET WINDOW: hb rms=9~13 peak=23~36 state=gated quiet=2118->4103; capsule.log [EV] rms=8~9 peak=25; 18914 /listen x2 reason=silent rms=0 peak=0 bytes=0; kwsd.log/wake.log/daemon.out/turn.jsonl No such file in files/ AND LX04 $HOME => NO real-human-shout evidence, WAKE_HIT cannot be checked yet. 通路修复成立并固化; 整条链路真正通了 LACKS ONE HUMAN SHOUT; rc=ok != listening green != sole-P0 green",
+    "source_rewrite_v78": "LX04 wake_daemon.py 23999B @15:26 (v64 fix 39204B), bak_analog 23663B @14:41, bak_muxloop, bak_fixmux, bak_YB64 39131B; kwsd2.py 15879B @15:09 (bak_decim) => concurrent domain REWROTE daemon into analog version, v64 _single_instance() try/except MAY BE OVERWRITTEN [pending]; daemon.out 7908B @12-15 is OLD v64 socket() PermissionError traceback. ps grep daemon-name empty is NOT absent (python3 process name, 7 resident), MI9PROC empty is ps permission shrink",
+    "seg_drift_v78": "seg 96000B / n=48000 vs v4 32000B=0.5s/seg + [win] segs=ceil(span/0.5) => ~3x; /listen?seg=966126 ok segs=16 reason=silent => interface OK but [win]/head conversion maybe 3x off [pending]",
+    "N_v78": "N1 user shouts 豆包豆包 -> three-face re-probe (sole P0); N2 locate real kwsd.log/wake.log path; N3 verify 23999B daemon retains v64 degrade + _fix_mux 5s; N4 seg contract; N5 if last_rms<<600 READ-ONLY calibration only (B1 freeze). MUTEX different batches, needs nod, never break audio/wake/play",
+    "v72_hard_inherit_v78": "any config/manifest/perm loader MUST explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at; L2/L4 split; unchanged",
+    "guard_v78": "14 NEW-mark READ-ONLY batches 14/14 ok + repo sync ONLY; 29 user_doc ALL parse FAILED not evidence; NO device config/source/APK/process/route/port change, NO compile/install/model, NO /cfg, NO /world?set=, NO POST /patch, NO /reload, NO /play voice, NO restart, NO replay, zero new port; evidence-first-nod-later active",
+    "design_index_v78_files": [
+      "v78_MI9拾音兜底_成功方案真机排查.md",
+      "state/CONFIG_INDEX.json section_32"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 79,
+  "ledger_offset": 80,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -803,6 +817,7 @@
     "v74": "4 NEW-mark batches 4/4 ok exit=0 (137a70c7440a,b133ea76daf8,20f52237fba9,74659b2e8ae2); READ-ONLY + repo sync only; no replay",
     "v75": "10 NEW-mark batches 10/10 ok exit=0; READ-ONLY + repo sync only; no replay",
     "v76": "7 NEW-mark batches 7/7 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay",
-    "v77": "14 NEW-mark READ-ONLY/ultra-short batches (core 10/10 ok) + 1 single-variable reversible fix; landing stamped 73259dc8564b; no write-command replay"
+    "v77": "14 NEW-mark READ-ONLY/ultra-short batches (core 10/10 ok) + 1 single-variable reversible fix; landing stamped 73259dc8564b; no write-command replay",
+    "v78": "14 NEW-mark batches 14/14 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay"
   }
 }
