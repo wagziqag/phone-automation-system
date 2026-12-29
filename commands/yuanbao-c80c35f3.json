@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85F_BEGIN; echo ZT; timeout 10 adb shell \"ls -la /sdcard/zt_backup_v108/ 2>/dev/null\"|cut -c1-115; echo MAG; timeout 10 adb shell \"ls -a /data/adb/modules /data/adb/service.d 2>/dev/null\"|head -18|cut -c1-110; echo FOCUS; timeout 12 adb shell dumpsys window 2>/dev/null|grep -iE \"mCurrentFocus|mAlertWindowSurfaces\"|head -4|cut -c1-135; echo YB_P85F_END; echo YB_P85F_SEND_END",
+  "cmd": "echo YB_P85F_BEGIN; echo ZT; timeout 10 adb shell \"ls -la /sdcard/zt_backup_v108/ 2>/dev/null\"|cut -c1-115; echo MAG; timeout 10 adb shell \"ls -a /data/adb/modules /data/adb/service.d 2>/dev/null\"|head -18|cut -c1-110; echo FOCUS; timeout 12 adb shell dumpsys window 2>/dev/null|grep -iE \"mCurrentFocus|mAlertWindowSurfaces\"|head -4|cut -c1-135; echo YB_P85F_END; echo YB_P85F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:10:00Z",
+  "request_id": "c80c35f3-013f-4860-905a-41f6a6a0f4c5"
+}
