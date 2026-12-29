@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78A_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in l2d.on l2d.mouth hud.state avatar.json interact.json perm.json; do printf \"%s=\" $f; timeout 8 adb exec-out cat $F/$f 2>/dev/null|head -c 190; echo; done; echo GATE; timeout 8 adb exec-out cat /data/adb/lx04-overlay-gate.state 2>/dev/null|head -c 190; echo; echo GATELOG; timeout 8 adb exec-out tail -c 700 /data/adb/lx04-overlay-gate.log 2>/dev/null|head -c 290; echo YB_P78A_END; echo YB_P78A_SEND_END",
+  "cmd": "echo YB_P78A_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in l2d.on l2d.mouth hud.state avatar.json interact.json perm.json; do printf \"%s=\" $f; timeout 8 adb exec-out cat $F/$f 2>/dev/null|head -c 190; echo; done; echo GATE; timeout 8 adb exec-out cat /data/adb/lx04-overlay-gate.state 2>/dev/null|head -c 190; echo; echo GATELOG; timeout 8 adb exec-out tail -c 700 /data/adb/lx04-overlay-gate.log 2>/dev/null|head -c 290; echo YB_P78A_END; echo YB_P78A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:14:06Z",
+  "request_id": "fd6b533f-bdf3-4f6a-9cd7-81f770b8d6e4"
+}
