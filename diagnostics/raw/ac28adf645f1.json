@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:08:43Z",
+  "schema_version": "2",
+  "cmd_id": "ac28adf645f1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ac28adf645f1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107A_BEGIN]\n[V107A_BEGIN]\n---CLEANMANIFEST---\n{\n \"schema\": \"clean_v105.1\",\n \"applied\": false,\n \"op\": \"stage_only\",\n \"keep\": [\n  \"AtomicJson\",\n  \"BootReceiver\",\n  \"Bridge\",\n  \"CapsuleAccessibilityService\",\n  \"CapsuleMenu\",\n  \"CapsuleView\",\n  \"CtlServer\",\n  \"DesktopActivity\",\n  \"DesktopBridge\",\n  \"EarGate\",\n  \"FaceActivity\",\n  \"GuardService\",\n  \"IconScanner\",\n  \"InteractStore\",\n  \"L2DOverlayService\",\n  \"L2DStage\",\n  \"LauncherCmd\",\n  \"MemStore\",\n  \"MenuEditActivity\",\n  \"MenuStore\",\n  \"ModelPreviewActivity\",\n  \"ModelStore\",\n  \"MsgStore\",\n  \"NavActions\",\n  \"Obs\",\n  \"OverlayService\",\n  \"PanelActivity\",\n  \"PermProbe\",\n  \"PlayServer\",\n  \"R\",\n  \"RecProbe\",\n  \"RecServer\",\n  \"RootExec\",\n  \"SelfHeal\",\n  \"SettingsActivity\",\n  \"VersionStore\",\n  \"VoiceHook\",\n  \"VoiceHudActivity\",\n  \"VoiceService\",\n  \"VoskBridge\",\n  \"VoskWakeReceiver\"\n ],\n \"drop\": [],\n \"drop_components\": [\n  \"FaceActivity\",\n  \"ModelPreviewActivity\",\n  \"PanelActivity\"\n ],\n \"src_before\": 40,\n \"src_after\": 40,\n \"dropped\": [],\n \"declared_before\": 15,\n \"declared_after\": 12,\n \"remain\": [\n  \"SettingsActivity\",\n  \"MenuEditActivity\",\n  \"OverlayService\",\n  \"L2DOverlayService\",\n  \"CapsuleAccessibilityService\",\n  \"RecProbe\",\n  \"VoiceService\",\n  \"VoiceHudActivity\",\n  \"GuardService\",\n  \"DesktopActivity\",\n  \"VoskWakeReceiver\",\n  \"BootReceiver\"\n ],\n \"verify_patched\": true,\n \"manifest_sha12\": \"54db4be29536\",\n \"ref_top\": {\n  \"Bridge\": 19,\n  \"ModelStore\": 9,\n  \"CtlServer\": 8,\n  \"L2DStage\": 8,\n  \"OverlayService\": 8,\n  \"FaceActivity\": 7\n }\n}\n---TREECOUNT---\n304\nboot.html live2dcubismcore.min.js live2d.min.js offline.html l2d.min.js pixi.min.js models.json \n---DROPPED---\nVoskBridge.java \n---BUILD---\ntotal 280\n-rw-------. 1 u0_a264 u0_a264 259339 Dec 29 17:45 base.apk\ndrwx------. 3 u0_a264 u0_a264   4096 Dec 29 17:48 classes\ndrwx------. 2 u0_a264 u0_a264   4096 Dec 29 17:45 flat\ndrwx------. 3 u0_a264 u0_a264   4096 Dec 29 17:45 gen\n-rw-------. 1 u0_a264 u0_a264   2818 Dec 29 17:45 javac.log\n-rw-------. 1 u0_a264 u0_a264   1093 Dec 29 17:48 javac2.log\n-rw-------. 1 u0_a264 u0_a264   3616 Dec 29 17:48 sources.txt\n---NONE---\n[V107A_END]\nEND\n[V107A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:08:39Z",
+    "elapsed_ms": 189,
+    "cmd_sha256": "d674dc263215417e",
+    "cmd_len": 575,
+    "cmd_head": "echo [V107A_BEGIN]; echo [V107A_BEGIN]; timeout 55 sh -c 'D="
+  }
+}
