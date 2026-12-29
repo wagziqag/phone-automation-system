@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107A_BEGIN]; echo [V107A_BEGIN]; timeout 55 sh -c 'echo ---ADB---; adb devices | tail -n 2; echo ---ROOT---; su -c id 2>&1 | tail -n 1; echo ---ID---; id 2>&1 | tail -n 1; echo ---MAGISK---; su -c \"ls /data/adb/modules 2>/dev/null\" | tail -n 12; echo ---ZT_PKG---; adb shell pm path com.termux 2>&1 | tail -n 2; echo ---ZT_PROC---; adb shell \"ps -A 2>/dev/null | grep -i termux\" | tail -n 4; echo ---NONE---'; echo [V107A_END]; echo END; echo [V107A_END]; echo END"
+}
