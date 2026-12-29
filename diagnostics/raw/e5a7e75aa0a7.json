@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:23:33Z",
+  "schema_version": "2",
+  "cmd_id": "e5a7e75aa0a7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e5a7e75aa0a7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P81F_BEGIN\nP=/data/data/com.termux/files/usr\nH=/data/data/com.termux/files/home\nS=$P/lib/python3.14/site-packages/sherpa_onnx/lib\nexport KWS_VAD KWS_VAD_RATIO KWS_VAD_FLOOR KWS_VAD_CEIL KWS_DEBOUNCE\nexport KWS_CHANNELS=1   # PATCH_KWSCH: capsule 是单声道\nLP=$H/.kwsd2.lock\nexec $P/bin/python3 $H/kwsd2.py --pcm-dir \"$KWS_PCM_DIR\" --kw \"$KWS_KW\" --on-wake \"$KWS_ON_WAKE\" --log \"$KWS_LOG\" --seg \"$KWS_SEG\" --score \"$KWS_SCORE\" --thresh\nYB_P81F_END\nYB_P81F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:23:29Z",
+    "elapsed_ms": 218,
+    "cmd_sha256": "d7f9a8539e29ee28",
+    "cmd_len": 222,
+    "cmd_head": "echo YB_P81F_BEGIN; H=/data/data/com.termux/files/home; time"
+  }
+}
