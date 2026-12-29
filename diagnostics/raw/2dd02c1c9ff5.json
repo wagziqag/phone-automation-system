@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:21:13Z",
+  "schema_version": "2",
+  "cmd_id": "2dd02c1c9ff5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2dd02c1c9ff5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V100A_BEGIN]\n[V100A_BEGIN]\n---STAGE---\nARCHIVE_MANIFEST.json FIX_MANIFEST.json bak_archive \n---GUARDUNTOUCHED---\n5\n---NONE---\n[V100A_END]\nEND\n[V100A_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n    \"prod_runtime_untouched\":true}\n                             ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+    "timestamp": "2026-12-29T08:21:06Z",
+    "elapsed_ms": 307,
+    "cmd_sha256": "4af5206f24a92812",
+    "cmd_len": 1258,
+    "cmd_head": "echo [V100A_BEGIN]; echo [V100A_BEGIN]; timeout 55 sh -c 'S="
+  }
+}
