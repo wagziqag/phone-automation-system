@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:53:09Z",
+  "schema_version": "2",
+  "cmd_id": "26667f4f64a2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "26667f4f64a2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P93O_BEGIN\nHK\nLS\n-rw-rw-rw- 1 root root  8563 2026-12-30 04:09 /data/local/tmp/v20.js\n-rw-rw-rw- 1 root root  8947 2026-12-30 04:14 /data/local/tmp/v21.js\n-rw-rw-rw- 1 root root 11266 2026-12-30 04:31 /data/local/tmp/v22.js\n-rw-rw-rw- 1 root root 13263 2026-12-30 06:08 /data/local/tmp/v23.js\n-rw-rw-rw- 1 root root 14953 2026-12-30 06:27 /data/local/tmp/v24.js\nEV\n-rw-rw---- 1 root sdcard_rw 981 2026-12-30 04:12 /sdcard/MiKO/v20.ev\n-rw-rw---- 1 root sdcard_rw 147 2026-12-30 04:46 /sdcard/MiKO/v21.ev\n-rw-rw---- 1 root sdcard_rw 147 2026-12-30 06:27 /sdcard/MiKO/v22.ev\n-rw-rw---- 1 root sdcard_rw 213 2026-12-30 06:09 /sdcard/MiKO/v23.ev\n-rw-rw---- 1 root sdcard_rw 243 2026-12-30 06:28 /sdcard/MiKO/v24.ev\nYB_P93O_END\nYB_P93O_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:53:05Z",
+    "elapsed_ms": 333,
+    "cmd_sha256": "562f7e487a621318",
+    "cmd_len": 351,
+    "cmd_head": "echo YB_P93O_BEGIN; echo HK; timeout 8 adb exec-out \"grep -a"
+  }
+}
