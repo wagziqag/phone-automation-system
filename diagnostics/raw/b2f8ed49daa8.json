@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:15:36Z",
+  "schema_version": "2",
+  "cmd_id": "b2f8ed49daa8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2f8ed49daa8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P84F_BEGIN\nWINDOWS\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.S\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.S\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=)] mAlertWindowSurfaces=[Surface(name=)] mClientDead=false m\nL2DON\ncat: /sdcard/Android/data/com.lx04.capsule/files/l2d.on: No such file or directory\n\nDESK\n\nYB_P84F_END\nYB_P84F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:15:30Z",
+    "elapsed_ms": 281,
+    "cmd_sha256": "5067f5425171e2fb",
+    "cmd_len": 380,
+    "cmd_head": "echo YB_P84F_BEGIN; echo WINDOWS; timeout 12 adb shell dumps"
+  }
+}
