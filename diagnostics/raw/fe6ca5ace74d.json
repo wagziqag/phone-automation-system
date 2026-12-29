@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:08:49Z",
+  "schema_version": "2",
+  "cmd_id": "fe6ca5ace74d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fe6ca5ace74d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80I_BEGIN\nKWSDSEG\n78:        cfg.feat_config.sample_rate = 16000\n98:    def feed(self, samples):\n103:        self.lib.SherpaOnnxOnlineStreamAcceptWaveform(self.stream, 16000, buf, n)\n174:    subprocess.run([PREFIX + \"/bin/ffmpeg\", \"-y\", \"-i\", path, \"-ar\", \"16000\",\n197:            subprocess.run([PREFIX + \"/bin/termux-microphone-record\", \"-r\", \"16000\",\n198:                            \"-c\", \"1\", \"-e\", \"aac\", \"-l\", str(a.seg), \"-f\", f],\n206:    print(\"LISTEN seg=%ds th=%.2f\" % (a.seg, a.threshold), flush=True)\n209:            f = q.get(timeout=a.seg * 3)\n217:            hits += eng.feed([x / 32768.0 for x in pcm[i:i + a.chunk]])\n243:            p = os.path.join(d, \"seg_%06d.pcm\" % last)\n261:                print(\"NON-SIL r=%.0f seg %d gain=%s\" % (r, last, _g), flush=True)\n272:                        print(\"rms avg %.1f seg %d sil=%d\" % (rms_acc / cnt, last, _SIL[0]), flush=True)\n276:                        print(\"rms avg %.1f seg %d sil=%d\" % (rms_acc / cnt, last, _SIL[0]), flush=True)\n278:                print(\"rms avg %.1f seg %d\" % (rms_acc / cnt, last), flush=True)\n279:            if _SRC_SR != 16000 and len(arr) >= 3:\n280:                _k = max(1, int(round(_SRC_SR / 16000.0)))\n288:                    hits += eng.feed([x / 32768.0 for x in arr[i:i + a.chunk]])\n290:                print(\"HIT %s seg %d\" % (h, last), flush=True)\nYB_P80I_END\nYB_P80I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:08:42Z",
+    "elapsed_ms": 135,
+    "cmd_sha256": "faf3b9a47f09d3ea",
+    "cmd_len": 225,
+    "cmd_head": "echo YB_P80I_BEGIN; echo KWSDSEG; timeout 12 adb exec-out gr"
+  }
+}
