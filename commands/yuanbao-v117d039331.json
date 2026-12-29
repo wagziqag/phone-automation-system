@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V117D_BEGIN]; echo [V117D_BEGIN]; timeout 50 python3 -c '\nimport os,glob,time,re,collections\nH=os.path.expanduser(\"~\");NOW=time.time()\nEXT={\"json\",\"xml\",\"html\",\"sh\",\"py\"}\npat=re.compile(r\"^[a-z][a-z0-9_]{0,14}$\")\nfs=[p for p in glob.glob(H+\"/*\") if os.path.isfile(p)]\ndef e(p):return os.path.splitext(p)[1].lower().lstrip(\".\")\nshort=[p for p in fs if e(p) in EXT and pat.match(os.path.splitext(os.path.basename(p))[0])]\nprint(\"[REVIEW_OTHER] count=\",len(short),\"ext=\",collections.Counter(e(p) for p in short).most_common())\nprint(\"[NAMES]\",sorted(os.path.basename(p) for p in short)[:40])\nprint(\"[TOP_NOW]\",sum(1 for p in glob.glob(H+\"/*\") if os.path.isfile(p)))\n' </dev/null; echo [V117D_END]; echo END; echo [V117D_END]; echo END"
+}
