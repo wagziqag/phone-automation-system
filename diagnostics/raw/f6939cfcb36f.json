@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:16:19Z",
+  "schema_version": "2",
+  "cmd_id": "f6939cfcb36f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f6939cfcb36f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P124\nZ_QTREND\nDEPTH 900 AGE_MIN 0 AGE_MAX 2381\nFRESH_LT60 3\nSAMPLE_LAST3 [('30903', 0, '/data/data/com.termux/files/usr/bin/sh -c echo SES_P124; H=/data/data/com.termux/files/hom'), ('30904', 0, 'timeout 30 python3 -c \\nimport glob,os,time\\nr=[]\\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\")'), ('30906', 0, 'python3 -c \\nimport glob,os,time\\nr=[]\\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\\n    p=f.s')]\nZ_DUMPSYS_SRC\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p76_patch.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/__pycache__/capsule.cpython-314.pyc\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_archive/bak_20261123/capsule.py.bak_naming_20261114\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/_archive/bak_20261123/capsule.py.bak_v51_20261112_000839\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/capsule.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/Z_PING\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798571775, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\": \"支付宝进程未运行，Java 侧握手通道不可达\"}}END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:16:15Z",
+    "elapsed_ms": 926,
+    "cmd_sha256": "e6322f5458fbd7f8",
+    "cmd_len": 983,
+    "cmd_head": "echo SES_P124; H=/data/data/com.termux/files/home/Sesame-AG;"
+  }
+}
