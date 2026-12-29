@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P129; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_SU_HANG; timeout 30 python3 -c '\nimport subprocess,glob,os,time\np=subprocess.Popen([\"su\",\"-c\",\"echo SU_PROBE_OK\"],stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE)\ntime.sleep(3)\npid=str(p.pid)\nprint(\"PID\",pid,\"POLL\",p.poll())\ntry:\n    st=open(\"/proc/\"+pid+\"/stat\").read().split(); print(\"STATE\",st[2],\"PPID\",st[3])\n    for L in open(\"/proc/\"+pid+\"/status\"):\n        if L.startswith((\"Uid:\",\"State:\")): print(L.strip())\n    try: print(\"WCHAN\",open(\"/proc/\"+pid+\"/wchan\").read()[:80])\n    except Exception: print(\"WCHAN_NA\")\nexcept Exception as e: print(\"PROC_GONE\",str(e)[:60])\ntry:\n    o,e=p.communicate(timeout=12); print(\"OUT\",(o or b\"\")[:80],\"ERR\",(e or b\"\")[:80],\"RC\",p.returncode)\nexcept subprocess.TimeoutExpired:\n    print(\"SU_TIMEOUT_12S\"); p.kill(); o,e=p.communicate(); print(\"KILLED\")\n' 2>&1 | head -c 700; echo Z_P76; timeout 12 sed -n '92,116p' $H/serve-debug/capsule.py | head -c 700; echo END",
+  "cmd": "echo SES_P129; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_SU_HANG; timeout 30 python3 -c '\nimport subprocess,glob,os,time\np=subprocess.Popen([\"su\",\"-c\",\"echo SU_PROBE_OK\"],stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE)\ntime.sleep(3)\npid=str(p.pid)\nprint(\"PID\",pid,\"POLL\",p.poll())\ntry:\n    st=open(\"/proc/\"+pid+\"/stat\").read().split(); print(\"STATE\",st[2],\"PPID\",st[3])\n    for L in open(\"/proc/\"+pid+\"/status\"):\n        if L.startswith((\"Uid:\",\"State:\")): print(L.strip())\n    try: print(\"WCHAN\",open(\"/proc/\"+pid+\"/wchan\").read()[:80])\n    except Exception: print(\"WCHAN_NA\")\nexcept Exception as e: print(\"PROC_GONE\",str(e)[:60])\ntry:\n    o,e=p.communicate(timeout=12); print(\"OUT\",(o or b\"\")[:80],\"ERR\",(e or b\"\")[:80],\"RC\",p.returncode)\nexcept subprocess.TimeoutExpired:\n    print(\"SU_TIMEOUT_12S\"); p.kill(); o,e=p.communicate(); print(\"KILLED\")\n' 2>&1 | head -c 700; echo Z_P76; timeout 12 sed -n '92,116p' $H/serve-debug/capsule.py | head -c 700; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:21:11Z",
+  "request_id": "df89e53f-dfff-4a5e-9285-03b3a38d2ddc"
+}
