@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LT_FIX2_BEGIN; timeout 8 cp -p /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh.bak_modpath_$(date +%s) </dev/null 2>/dev/null; timeout 8 sed -i 's/pm path com.eg.android.AlipayGphone/pm path fansirsqi.xposed.sesame/' /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>/dev/null; timeout 8 grep -n 'pm path' /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>/dev/null; echo ---INSTALL1---; INSTALL=1 timeout 100 sh /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>&1 | head -30; echo END",
+  "cmd": "echo LT_FIX2_BEGIN; timeout 8 cp -p /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh.bak_modpath_$(date +%s) </dev/null 2>/dev/null; timeout 8 sed -i 's/pm path com.eg.android.AlipayGphone/pm path fansirsqi.xposed.sesame/' /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>/dev/null; timeout 8 grep -n 'pm path' /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>/dev/null; echo ---INSTALL1---; INSTALL=1 timeout 100 sh /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>&1 | head -30; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:30:46Z",
+  "request_id": "9d0ad53d-d9d2-48fd-94ce-fe375f936def"
+}
