@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:19:54Z",
+  "schema_version": "2",
+  "cmd_id": "6076d586cb0c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6076d586cb0c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P84I_BEGIN\nAUDIO\n/data/data/com.termux/files/home/kwsd2.py:13:SHERPA = HOME + \"/asr/sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared\"\n/data/data/com.termux/files/home/patch7.py:21:    print(\"overlay already\")\n/data/data/com.termux/files/home/patch7.py:31:    print(\"overlay patched\")\nSO\n-rw-------. 1 u0_a264 u0_a264     16779 Dec 29 18:25 /data/data/com.termux/files/home/miko-ear.apk\n-rw-------. 1 u0_a264 u0_a264   5428548 Dec 17 06:06 /data/data/com.termux/files/home/new.apk\n-rw-------. 1 u0_a264 u0_a264   5428548 Dec 17 06:12 /data/data/com.termux/files/home/new2.apk\n-rw-------. 1 u0_a264 u0_a264   7603143 Dec 25 15:38 /data/data/com.termux/files/home/v42_base.apk\n-rw-------. 1 u0_a264 u0_a264  22694186 Dec 22 03:19 /data/data/com.termux/files/home/vfly.apk\n-rw-------. 1 u0_a264 u0_a264   3027399 Dec 29 19:51 /data/data/com.termux/files/home/vp.apk\nYB_P84I_END\nYB_P84I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:19:48Z",
+    "elapsed_ms": 58,
+    "cmd_sha256": "9f7fa01644ef2b9a",
+    "cmd_len": 269,
+    "cmd_head": "echo YB_P84I_BEGIN; echo AUDIO; grep -n -E \"AudioRecord|audi"
+  }
+}
