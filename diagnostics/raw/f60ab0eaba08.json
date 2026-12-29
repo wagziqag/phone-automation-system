@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:31:10Z",
+  "schema_version": "2",
+  "cmd_id": "f60ab0eaba08",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f60ab0eaba08",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V140B_BEGIN]\n[V140B_BEGIN]\n[LX_PROC] root          8051     1   35404  22408 poll_schedule_timeout add97440 S frida16\nu0_a54        8115   350 1147944  44900 SyS_epoll_wait a4a5d268 S com.iflytek.vflynote:xpush\nu0_a54        8357   350 1162504  53972 SyS_epoll_wait a4a5d268 S com.iflytek.vflynote\n[LX_FRIDA_FILES] frida-inject\nfrida16\nfrida16.pid\nfrida16.pid.bak_YB87_20261229\nlx04-overlay-gate\nlx04-tune\nlx04_revive\n[LX_MODULES] lx04-overlay-gate\nlx04-tune\nlx04_revive\n[LX_FILES] capsule.log\ninteract.json\nkokoro_preview.wav\nl2d.mouth\nl2d.on\nmsgs.json\npcm\nperm.json\nres\nselfheal.log\nvoice.beat\nvoices.json\nworld.json\n[LX_CFG_KEYS] \n[LX_LOG_WAKE] \n[LX_AUDIO] Input device: 0 (AUDIO_DEVICE_NONE)\n  Input device: 0 (AUDIO_DEVICE_NONE)\nInput thread 0xa96831c0, name AudioIn_1E, tid 489, type 3 (RECORD):\n  Input device: 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC)\n  AudioStreamIn: 0xaa41f840 flags 0 (AUDIO_INPUT_FLAG_NONE)\nInput thread 0xa8983d00, name AudioIn_16E, tid 30864, type 3 (RECORD):\n  Input device: 0x80000004 (AUDIO_DEVICE_IN_BUILTIN_MIC)\n  AudioStreamIn: 0xaa4617e0 flags 0 (AUDIO_INPUT_FLAG_NONE)\n  No input streams.\n[LX_18912] no18912\n[LX_18999] no18999\n[V140B_END]\nEND\n[V140B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:31:06Z",
+    "elapsed_ms": 2050,
+    "cmd_sha256": "6b0cf1987411b2aa",
+    "cmd_len": 1458,
+    "cmd_head": "echo [V140B_BEGIN]; echo [V140B_BEGIN]; timeout 55 python3 -"
+  }
+}
