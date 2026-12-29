@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:10:37Z",
+  "schema_version": "2",
+  "cmd_id": "151ea3c44992",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "151ea3c44992",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P88AB_BEGIN\nWROTE 9 sha12 [('frida16', 'e865f8746cee'), ('frida-inject', 'c6507f3904bd'), ('cap.js', '38a6c8572555'), ('hook_keep.sh', '1dab1c4ab7c9'), ('v12.js', 'fc7743f04382'), ('hook.js', '20abec5e4a3c'), ('hook2.js', 'eef47b0deb2b'), ('hook3.js', '9a2ce4946e0a'), ('98-lx-hook.sh', '81d6a25c1cc6')]\nYB_P88AB_END\nYB_P88AB_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:10:31Z",
+    "elapsed_ms": 169,
+    "cmd_sha256": "5c87e653d845d230",
+    "cmd_len": 1450,
+    "cmd_head": "echo YB_P88AB_BEGIN; python3 -c \"\nimport os,json,hashlib,tim"
+  }
+}
