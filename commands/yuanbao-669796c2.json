@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P80D_BEGIN; H=/data/data/com.termux/files/home; echo LOGFILES; timeout 12 adb shell \"ls -lt $H/*.log $H/*.out $H/*.jsonl 2>/dev/null\"|head -12|cut -c1-145; echo GREP16532; timeout 12 adb exec-out grep -rl \"16532\" $H 2>/dev/null|head -6|cut -c1-120; echo YB_P80D_END; echo YB_P80D_SEND_END",
+  "cmd": "echo YB_P80D_BEGIN; H=/data/data/com.termux/files/home; echo LOGFILES; timeout 12 adb shell \"ls -lt $H/*.log $H/*.out $H/*.jsonl 2>/dev/null\"|head -12|cut -c1-145; echo GREP16532; timeout 12 adb exec-out grep -rl \"16532\" $H 2>/dev/null|head -6|cut -c1-120; echo YB_P80D_END; echo YB_P80D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:00:22Z",
+  "request_id": "669796c2-d356-4c6b-955c-6671de5bc8bd"
+}
