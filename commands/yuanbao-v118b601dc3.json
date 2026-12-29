@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V118B_BEGIN]; echo [V118B_BEGIN]; timeout 55 python3 -c '\nimport os,glob,time,re,collections\nH=os.path.expanduser(\"~\");NOW=time.time()\nfs=[p for p in glob.glob(H+\"/*\") if os.path.isfile(p)]\nt=[p for p in fs if re.match(r\"^t\\d\",os.path.basename(p))]\nprint(\"[T_FAMILY] count=\",len(t),\"bytes=\",sum(os.path.getsize(p) for p in t))\nprint(\"[EXT]\",collections.Counter(os.path.splitext(p)[1] for p in t).most_common())\nprint(\"[OLD168]\",sum(1 for p in t if NOW-os.path.getmtime(p)>7*86400))\nprint(\"[NAMES]\",sorted(os.path.basename(p) for p in t))\nprint(\"[BIG]\",sorted([(os.path.getsize(p),os.path.basename(p)) for p in t],reverse=True)[:10])\n' </dev/null; echo [V118B_END]; echo END; echo [V118B_END]; echo END"
+}
