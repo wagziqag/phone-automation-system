@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:33:03Z",
+  "schema_version": "2",
+  "cmd_id": "11b7d377196f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "11b7d377196f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V131E_BEGIN]\n[V131E_BEGIN]\n[V131E_END]\nEND\n[V131E_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 22, in <module>\n    \"active_excluded\":sum(1 for q in L if NOW-os.path.getmtime(q)<600),\"deleted\":len(D),\"bytes\":sum(x[\"size\"] for x in D),\"entries\":D}\n                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 22, in <genexpr>\n    \"active_excluded\":sum(1 for q in L if NOW-os.path.getmtime(q)<600),\"deleted\":len(D),\"bytes\":sum(x[\"size\"] for x in D),\"entries\":D}\n                                              ~~~~~~~~~~~~~~~~^^^\n  File \"<frozen genericpath>\", line 91, in getmtime\nFileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/ttsd2_edge.out'\n",
+    "timestamp": "2026-12-29T19:33:00Z",
+    "elapsed_ms": 212,
+    "cmd_sha256": "eaf3f32907278ca8",
+    "cmd_len": 2245,
+    "cmd_head": "echo [V131E_BEGIN]; echo [V131E_BEGIN]; timeout 55 python3 -"
+  }
+}
