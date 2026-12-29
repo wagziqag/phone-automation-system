@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:27:29Z",
+  "schema_version": "2",
+  "cmd_id": "dc3c06650c1f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dc3c06650c1f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P81I_BEGIN\nLIVE\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 46264, \"hits\": 0, \"last_rms\": 339.2, \"vad_rms\": 600}\n{\"ts\":1798532841,\"rms\":15,\"peak\":25,\"quiet\":1659,\"thr\":200,\"floor\":60,\"ring\":\"15,15,14,15,15,15,15,15\",\"state\":\"gated\",\"paused\":false}\nYB_P81I_END\nYB_P81I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:27:22Z",
+    "elapsed_ms": 206,
+    "cmd_sha256": "14f233b325bfd34d",
+    "cmd_len": 259,
+    "cmd_head": "echo YB_P81I_BEGIN; echo LIVE; curl -s --max-time 3 http://1"
+  }
+}
