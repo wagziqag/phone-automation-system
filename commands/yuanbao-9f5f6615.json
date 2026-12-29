@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84B_BEGIN; grep -n -iE \"piper|18919|tts\" $HOME/start-gateways.sh $HOME/99-tts.sh 2>/dev/null|head -14|cut -c1-150; curl -s --max-time 3 http://127.0.0.1:18919/health|head -c 200; echo; echo YB_P84B_END; echo YB_P84B_SEND_END",
+  "cmd": "echo YB_P84B_BEGIN; grep -n -iE \"piper|18919|tts\" $HOME/start-gateways.sh $HOME/99-tts.sh 2>/dev/null|head -14|cut -c1-150; curl -s --max-time 3 http://127.0.0.1:18919/health|head -c 200; echo; echo YB_P84B_END; echo YB_P84B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:07:22Z",
+  "request_id": "9f5f6615-14cb-4d9d-ab2d-f64831fcf0a5"
+}
