@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93B_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo KEY; timeout 8 adb exec-out \"cat $HOME/kws-model/keywords.txt 2>/dev/null\"|head -1; echo M9KEY; cat $HOME/kws-model/keywords.txt 2>/dev/null|head -c 200; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 150; echo; echo YB_P93B_END; echo YB_P93B_SEND_END",
+  "cmd": "echo YB_P93B_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo KEY; timeout 8 adb exec-out \"cat $HOME/kws-model/keywords.txt 2>/dev/null\"|head -1; echo M9KEY; cat $HOME/kws-model/keywords.txt 2>/dev/null|head -c 200; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 150; echo; echo YB_P93B_END; echo YB_P93B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:32:03Z",
+  "request_id": "e789f378-95b2-4e64-9f76-d7b0cb163e93"
+}
