@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:32:39Z",
+  "schema_version": "2",
+  "cmd_id": "79d46ec514f0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "79d46ec514f0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P93B_BEGIN\nKW1\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQp4IGnHjm8gw6AgaSB0IMOzbmcgeCB1IMOpIEDlsI/niLHlkIzlraYK\nKEY\nM9KEY\nx iǎo d òu b āo :1.2 #0.18 @小豆包\nd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\nd òu b āo :1.0 #0.20 @豆包\n\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 4774, \"hits\": 0, \"last_rms\": 61.2, \"vad_rms\": 600}\nYB_P93B_END\nYB_P93B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:32:33Z",
+    "elapsed_ms": 356,
+    "cmd_sha256": "6b62949cf4b9d1a3",
+    "cmd_len": 421,
+    "cmd_head": "echo YB_P93B_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /d"
+  }
+}
