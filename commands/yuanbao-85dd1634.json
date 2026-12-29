@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94D_BEGIN; echo CACHE; timeout 8 adb exec-out \"ls -ld /sdcard/MiKO/cache/ 2>/dev/null; ls -l /sdcard/MiKO/cache/ 2>/dev/null|head -8\"|cut -c1-120; echo WAV; timeout 8 adb exec-out \"ls -l /sdcard/LX04/ding.wav /sdcard/LX04/ack.wav /sdcard/MiKO/ding.wav 2>/dev/null\"|cut -c1-120; echo YB_P94D_END; echo YB_P94D_SEND_END",
+  "cmd": "echo YB_P94D_BEGIN; echo CACHE; timeout 8 adb exec-out \"ls -ld /sdcard/MiKO/cache/ 2>/dev/null; ls -l /sdcard/MiKO/cache/ 2>/dev/null|head -8\"|cut -c1-120; echo WAV; timeout 8 adb exec-out \"ls -l /sdcard/LX04/ding.wav /sdcard/LX04/ack.wav /sdcard/MiKO/ding.wav 2>/dev/null\"|cut -c1-120; echo YB_P94D_END; echo YB_P94D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:01:04Z",
+  "request_id": "85dd1634-89ce-4aca-8321-6eddfd34ca72"
+}
