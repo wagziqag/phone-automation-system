@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93Q_BEGIN; echo SRC; grep -anE \"tinycap|D3c|MicFeed|fire\\(|vad_rms\" $HOME/kws_server.py 2>/dev/null|head -6|cut -c1-140; echo BR; tail -1 $HOME/mic_bridge_run.log 2>/dev/null|cut -c1-150; echo YB_P93Q_END; echo YB_P93Q_SEND_END",
+  "cmd": "echo YB_P93Q_BEGIN; echo SRC; grep -anE \"tinycap|D3c|MicFeed|fire\\(|vad_rms\" $HOME/kws_server.py 2>/dev/null|head -6|cut -c1-140; echo BR; tail -1 $HOME/mic_bridge_run.log 2>/dev/null|cut -c1-150; echo YB_P93Q_END; echo YB_P93Q_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:55:07Z",
+  "request_id": "8cf04ccc-f1aa-43a8-b629-1529543fd27e"
+}
