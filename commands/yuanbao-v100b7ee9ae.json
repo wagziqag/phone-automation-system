@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V100B_BEGIN]; echo [V100B_BEGIN]; timeout 55 sh -c 'A=$HOME/capsule/build/capsule.apk; echo ---BACKUP---; mkdir -p $HOME/install_v100; cp $A $HOME/install_v100/capsule_preinstall_backup.apk; sha256sum $HOME/install_v100/capsule_preinstall_backup.apk; echo ---INSTALL---; adb install -r $A 2>&1 | tail -n 12; echo ---RC---; echo INSTALL_DONE'; echo [V100B_END]; echo END; echo [V100B_END]; echo END"
+}
