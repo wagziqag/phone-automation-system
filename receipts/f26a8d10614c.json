@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f26a8d10614c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V113A_BEGIN]\n[V113A_BEGIN]\n[V113A_END]\nEND\n[V113A_END]\nEND\n",
+  "output_b64": "W1YxMTNBX0JFR0lOXQpbVjExM0FfQkVHSU5dCltWMTEzQV9FTkRdCkVORApbVjExM0FfRU5EXQpFTkQK",
+  "stderr": "  File \"<string>\", line 9\n    print(\"[YB_OLDEST]\",sorted((int(NOW-os.path.getmtime(p)),os.path.basename(p)) for p in yb,reverse=True)[:6])\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: Generator expression must be parenthesized\n",
+  "received_at": "2026-12-29T11:53:41Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
