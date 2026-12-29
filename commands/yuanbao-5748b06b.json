@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92BV_BEGIN; echo LS; ls -l $HOME/brain_feed.py 2>/dev/null|cut -c1-120; echo SH; sha256sum $HOME/brain_feed.py 2>/dev/null|cut -c1-18; echo CFG; grep -acE \"dry-run|18901|brain.txt|trusted\" $HOME/brain_feed.py 2>/dev/null; echo DRY; timeout 45 python3 $HOME/brain_feed.py --dry-run \"讲个笑话\" 2>&1|head -5; echo BRAIN; timeout 8 adb exec-out \"cat /sdcard/MiKO/brain.txt 2>/dev/null|base64 -w0\"; echo; echo YB_P92BV_END; echo YB_P92BV_SEND_END",
+  "cmd": "echo YB_P92BV_BEGIN; echo LS; ls -l $HOME/brain_feed.py 2>/dev/null|cut -c1-120; echo SH; sha256sum $HOME/brain_feed.py 2>/dev/null|cut -c1-18; echo CFG; grep -acE \"dry-run|18901|brain.txt|trusted\" $HOME/brain_feed.py 2>/dev/null; echo DRY; timeout 45 python3 $HOME/brain_feed.py --dry-run \"讲个笑话\" 2>&1|head -5; echo BRAIN; timeout 8 adb exec-out \"cat /sdcard/MiKO/brain.txt 2>/dev/null|base64 -w0\"; echo; echo YB_P92BV_END; echo YB_P92BV_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:24:19Z",
+  "request_id": "5748b06b-0491-468c-85ea-0f45a43c2440"
+}
