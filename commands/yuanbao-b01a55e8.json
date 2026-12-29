@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84J_BEGIN; echo GUARDOUT; tail -c 900 $HOME/tts_guard.out 2>/dev/null|tail -6|cut -c1-150; echo STARTGW; grep -n -E \"tts|18915|18917|18918|piper|sherpa|edge\" $HOME/start-gateways.sh 2>/dev/null|head -14|cut -c1-150; echo YB_P84J_END; echo YB_P84J_SEND_END",
+  "cmd": "echo YB_P84J_BEGIN; echo GUARDOUT; tail -c 900 $HOME/tts_guard.out 2>/dev/null|tail -6|cut -c1-150; echo STARTGW; grep -n -E \"tts|18915|18917|18918|piper|sherpa|edge\" $HOME/start-gateways.sh 2>/dev/null|head -14|cut -c1-150; echo YB_P84J_END; echo YB_P84J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:19:33Z",
+  "request_id": "b01a55e8-97ac-4f10-a782-1bddad0ad493"
+}
