@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RESTART_BEGIN; for U in 0 999; do timeout 15 su -c \"am force-stop --user $U com.eg.android.AlipayGphone\" </dev/null 2>&1 | head -1; timeout 20 su -c \"am start --user $U -n com.eg.android.AlipayGphone/.AlipayLogin\" </dev/null 2>&1 | head -2; done; echo ---PM_LINE---; timeout 8 grep -n 'PM=' /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>/dev/null | head -3; echo RESTART_END",
+  "cmd": "echo RESTART_BEGIN; for U in 0 999; do timeout 15 su -c \"am force-stop --user $U com.eg.android.AlipayGphone\" </dev/null 2>&1 | head -1; timeout 20 su -c \"am start --user $U -n com.eg.android.AlipayGphone/.AlipayLogin\" </dev/null 2>&1 | head -2; done; echo ---PM_LINE---; timeout 8 grep -n 'PM=' /data/data/com.termux/files/home/Sesame-AG/backup/sesame_livetest.sh </dev/null 2>/dev/null | head -3; echo RESTART_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:34:25Z",
+  "request_id": "48cd9a25-5e19-4804-bda3-112124fbe645"
+}
