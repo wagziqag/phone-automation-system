@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85B_BEGIN; curl -s --max-time 3 http://192.168.43.166:18919/health|head -c 200; echo; echo YB_P85B_END; echo YB_P85B_SEND_END",
+  "cmd": "echo YB_P85B_BEGIN; curl -s --max-time 3 http://192.168.43.166:18919/health|head -c 200; echo; echo YB_P85B_END; echo YB_P85B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:28:33Z",
+  "request_id": "5ba441ab-e710-4c9d-952e-0287e16b7c77"
+}
