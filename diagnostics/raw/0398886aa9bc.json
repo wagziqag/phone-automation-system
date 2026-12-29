@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:34:14Z",
+  "schema_version": "2",
+  "cmd_id": "0398886aa9bc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0398886aa9bc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135A_BEGIN]\n[V135A_BEGIN]\n[Q] su_id => /system/bin/sh: su: not found\n[Q] a11y => com.termux/com.termux.x11.utils.KeyInterceptor:com.pranavpandey.rotation/com.pranavpandey.rotation.service.RotationService\n[Q] a11y_on => 1\n[Q] overlay => No operations.\n[Q] modules => lx04-overlay-gate | lx04-tune\n[Q] pm => package:/data/app/com.lx04.capsule-pB6VGbnOXH8TPvlh9JM13A==/base.apk\n[Q] pgrep => \n[Q] boot => 1\n[HTTP] lx04_18911 ('URLError', '')\n[HTTP] lx04_18917 ('URLError', '')\n[HTTP] lx04_desk ('URLError', '')\n[V135A_END]\nEND\n[V135A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:34:10Z",
+    "elapsed_ms": 7826,
+    "cmd_sha256": "cf91627f1ccad0d9",
+    "cmd_len": 1238,
+    "cmd_head": "echo [V135A_BEGIN]; echo [V135A_BEGIN]; timeout 55 python3 -"
+  }
+}
