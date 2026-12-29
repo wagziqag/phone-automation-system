@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V90A_BEGIN]; echo [V90A_BEGIN]; timeout 55 sh -c 'adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; echo ---PERMFILES---; ls \\$F/ | grep -i -E \\\"perm|shizuku|access|overlay|root\\\"; echo ---UIXML---; for x in \\$F/ui*.xml; do printf \\\"%s \\\" \\$x; grep -o -E \\\"SYSTEM_ALERT_WINDOW|TYPE_APPLICATION_OVERLAY|FLAG_NOT_FOCUSABLE|FLAG_LAYOUT_IN_SCREEN|alpha|focusable|gravity\\\" \\$x | sort -u | tr \\\"\\\\n\\\" \\\" \\\"; echo; done; echo ---CFGREF---; grep -l -E \\\"perm.json|Shizuku|accessibility|Runtime.exec\\\" \\$F/*.py \\$F/res/ctl.js \\$F/res/world_bridge.js 2>/dev/null; echo ---PTR---; grep -c -E \\\"pointer-events:none\\\" \\$F/desktop_v3.html 2>/dev/null; echo ---NONE---\"'; echo [V90A_END]; echo END; echo [V90A_END]; echo END"
+}
