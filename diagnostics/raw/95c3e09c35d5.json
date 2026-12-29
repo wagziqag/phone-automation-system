@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:52:20Z",
+  "schema_version": "2",
+  "cmd_id": "95c3e09c35d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "95c3e09c35d5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91J_BEGIN\nGW\n61:  \"dsh-direct-keep|proc|dsh_direct_keep.sh|sh $H/dsh_direct_keep.sh|dsh_direct_keep.out\"\n62:  \"omni-gateway|http|18901:/health|python3 $H/omni_fallback_gateway.py|omni_gateway.out\"\n63:  \"omni-gw-keep|proc|omni_gw_keep_v3.sh|sh $H/omni_gw_keep_v3.sh|omni_gateway.log\"\n64:  \"mqtt-broker|proc|mosquitto -c|mosquitto -c $H/mqtt.conf -d|mosquitto_boot.out\"\n65:  \"deskbus|proc|devbus.py|python3 $H/devbus.py|devbus_boot.out\"\n66:  \"kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.log\"\n67:  \"mic-upstream-bridge|proc|mic_upstream_bridge.py|python3 $H/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 3\n68:  \"lx04-asrd|http|18914:/health|ASR_PORT=18914 python3 $H/lx04/asrd.py|asrd_boot.out\"\n69:  \"worldgen|proc|worldgen.py|python3 $H/worldgen.py --loop 300|worldgen_boot.log\"\n70:  \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\n71:  \"bubfeed|proc|bubfeed.py|python3 -u $H/bubfeed.py|bubfeed_boot.log\"\n72:  \"game|proc|game.py|python3 -u $H/game.py|game_boot.log\"\n73:  \"llama-17b|http|18201:/health|llama-server -m $H/models/Qwen3-1.7B-Q4_K_M.gguf --host 127.0.0.1 --port 18201 -t 6 -c 2048 --no-webui|llama_1\n74:  \"talkd-18921|http|18921:/health|python3 $H/talkd.py|talkd.out\"\n75:  \"sherpa-fanchen|http|18918:/health|python3 $H/sherpa_tts_server.py|sherpa18918_boot.out\"\n76:  \"tts-guard|proc|99-tts.sh|sh $H/99-tts.sh|tts_guard_boot.out\"\nBASHRC\nexport JAVA_HOME=/data/data/com.termux/files/usr/lib/jvm/java-21-openjdk\nexport ANDROID_HOME=/data/data/com.termux/files/home/android-sdk\nexport ANDROID_SDK_ROOT=/data/data/com.termux/files/home/andro\nYB_P91J_END\nYB_P91J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:52:16Z",
+    "elapsed_ms": 53,
+    "cmd_sha256": "6307da8e11bd7e84",
+    "cmd_len": 228,
+    "cmd_head": "echo YB_P91J_BEGIN; echo GW; grep -anE \"\\\"[a-z0-9-]+\\|(http|"
+  }
+}
