@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:02:05Z",
+  "schema_version": "2",
+  "cmd_id": "09e6bf928ce7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "09e6bf928ce7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V138E_BEGIN]\n[V138E_BEGIN]\n[NAV] 69\n[N] 11 public class NavActions {\n[N] 12 \n[N] 13 private static final String TAG = \"lx04nav\";\n[N] 14 \n[N] 15 private final AccessibilityService svc;\n[N] 16 \n[N] 17 public NavActions(AccessibilityService s) {\n[N] 18 this.svc = s;\n[N] 19 }\n[N] 20 \n[N] 21 private boolean key(int code, int a11y) {\n[N] 22 try {\n[N] 23 if (svc != null && svc.performGlobalAction(a11y)) {\n[N] 24 Log.i(TAG, \"a11y \" + a11y);\n[N] 25 return true;\n[N] 26 }\n[N] 27 } catch (Throwable t) { }\n[N] 28 if (RootExec.sh(\"input keyevent \" + code)) {\n[N] 29 Log.i(TAG, \"root keyevent \" + code);\n[N] 30 return true;\n[N] 31 }\n[N] 32 return false;\n[N] 33 }\n[N] 34 \n[N] 35 public boolean back() {\n[N] 36 return key(4, AccessibilityService.GLOBAL_ACTION_BACK);\n[N] 37 }\n[N] 38 \n[N] 39 public boolean home() {\n[N] 40 return key(3, AccessibilityService.GLOBAL_ACTION_HOME);\n[N] 41 }\n[N] 42 \n[N] 43 public boolean recents() {\n[N] 44 return key(187, AccessibilityService.GLOBAL_ACTION_RECENTS);\n[N] 45 }\n[N] 46 \n[N] 47 public boolean notifications() {\n[N] 48 if (RootExec.sh(\"cmd statusbar expand-notifications\")) {\n[N] 49 Log.i(TAG, \"root statusbar expand-notifications\");\n[N] 50 return true;\n[N] 51 }\n[N] 52 return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS);\n[N] 53 }\n[N] 54 \n[N] 55 public boolean quickSettings() {\n[N] 56 if (RootExec.sh(\"cmd statusbar expand-settings\")) {\n[N] 57 Log.i(TAG, \"root statusbar expand-settings\");\n[N] 58 return true;\n[N] 59 }\n[N] 60 return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS);\n[N] 61 }\n[N] 62 \n[N] 63 // ---- 直连无障碍：不经 root。performGlobalAction 本身是毫秒级 ----\n[N] 64 public boolean backA11y() { return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_BACK); }\n[N] 65 public boolean homeA11y() { return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_HOME); }\n[N] 66 public boolean recentsA11y() { return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_RECENTS); }\n[N] 67 public boolean notificationsA11y() { return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS); }\n[N] 68 public boolean quickSettingsA11y() { return svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS); }\n[N] 69 }\n[MSTORE] 149\n[S] 27 if (\"edit\".equals(type)) return \"编辑菜单\";\n[S] 34 * type: builtin(返回/桌面/最近/通知/快捷设置/面板/场景/睡眠/隐藏) | app(包名) | url | edit\n[S] 47 static List<MenuItem> defaults() {\n[S] 49 l.add(new MenuItem(\"人物\", \"settings\", \"open\"));\n[S] 50 l.add(new MenuItem(\"返回\", \"builtin\", \"back\"));\n[S] 51 l.add(new MenuItem(\"桌面\", \"builtin\", \"home\"));\n[S] 52 l.add(new MenuItem(\"最近\", \"builtin\", \"recents\"));\n[S] 53 l.add(new MenuItem(\"编辑\", \"edit\", \"edit\"));\n[S] 54 l.add(new MenuItem(\"快捷\", \"builtin\", \"quick\"));\n[S] 55 l.add(new MenuItem(\"场景\", \"builtin\", \"scene\"));\n[S] 56 l.add(new MenuItem(\"睡眠\", \"builtin\", \"sleep\"));\n[S] 57 l.add(new MenuItem(\"急停\", \"builtin\", \"estop\"));\n[S] 58 l.add(new MenuItem(\"隐藏\", \"builtin\", \"hide\"));\n[S] 72 if (raw == null || raw.length() == 0) return defaults();\n[S] 87 if (out.isEmpty()) return defaults();\n[S] 92 if (!_he) out.add(new MenuItem(\"急停\", \"builtin\", \"estop\"));\n[S] 98 if (!hasSet) out.add(0, new MenuItem(\"人物\", \"settings\", \"open\"));\n[V138E_END]\nEND\n[V138E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:01:59Z",
+    "elapsed_ms": 55038,
+    "cmd_sha256": "127efdf16752a495",
+    "cmd_len": 1156,
+    "cmd_head": "echo [V138E_BEGIN]; echo [V138E_BEGIN]; timeout 55 python3 -"
+  }
+}
