@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T18:54:45Z",
+  "schema_version": "2",
+  "cmd_id": "1abe369a62bc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1abe369a62bc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P88D_BEGIN\nTMPMOUNT\n/dev/block/dm-1 on /data type ext4 (rw,seclabel,nosuid,nodev,noatime,discard,noauto_da_alloc,data=ordered)\nUPTIME\n19924.67 20391.35\nPID\n1686 7045\n\nHLOG\nVjcgUkVBRFkK\nYB_P88D_END\nYB_P88D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T18:54:40Z",
+    "elapsed_ms": 416,
+    "cmd_sha256": "d086e2e89362b481",
+    "cmd_len": 432,
+    "cmd_head": "echo YB_P88D_BEGIN; echo TMPMOUNT; timeout 8 adb shell \"moun"
+  }
+}
