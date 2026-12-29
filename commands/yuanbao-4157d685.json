@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90T_BEGIN; echo EV21; timeout 8 adb exec-out \"cat /sdcard/MiKO/v21.ev 2>/dev/null|base64 -w0\"; echo; echo BOOT; timeout 8 adb exec-out \"cat /sdcard/MiKO/boot.log 2>/dev/null|base64 -w0\"; echo; echo YB_P90T_END; echo YB_P90T_SEND_END",
+  "cmd": "echo YB_P90T_BEGIN; echo EV21; timeout 8 adb exec-out \"cat /sdcard/MiKO/v21.ev 2>/dev/null|base64 -w0\"; echo; echo BOOT; timeout 8 adb exec-out \"cat /sdcard/MiKO/boot.log 2>/dev/null|base64 -w0\"; echo; echo YB_P90T_END; echo YB_P90T_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:25:34Z",
+  "request_id": "4157d685-adf0-4664-94f1-e4a0ba05f19e"
+}
