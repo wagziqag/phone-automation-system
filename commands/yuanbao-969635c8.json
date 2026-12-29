@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84E_BEGIN; echo LXCONF; ls -l $HOME/lx_conf/ 2>/dev/null|head -8|cut -c1-120; echo CFG; curl -s --max-time 3 http://127.0.0.1:18915/health|head -c 180; echo; echo YB_P84E_END; echo YB_P84E_SEND_END",
+  "cmd": "echo YB_P84E_BEGIN; echo LXCONF; ls -l $HOME/lx_conf/ 2>/dev/null|head -8|cut -c1-120; echo CFG; curl -s --max-time 3 http://127.0.0.1:18915/health|head -c 180; echo; echo YB_P84E_END; echo YB_P84E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:11:55Z",
+  "request_id": "969635c8-32a9-4cef-9c66-20d571709caa"
+}
