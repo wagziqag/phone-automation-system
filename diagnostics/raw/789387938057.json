@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:08:10Z",
+  "schema_version": "2",
+  "cmd_id": "789387938057",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "789387938057",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V98B_BEGIN]\n[V98B_BEGIN]\n---SAYD_TIMEOUT---\n---KEEPALIVE---\n---GUARD---\n3:#   18918 sherpa 本地 VITS（主）\n13:  if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1; then\n14:    echo \"[$(date)] restart sherpa 18918\" >> $LOG\n17:  if ! $PREFIX/bin/pgrep -f 'python3 .*edge_tts_server\\.py' > /dev/null 2>&1; then\n18:    echo \"[$(date)] restart edge 18917\" >> $LOG\n21:  sleep 40\n---PROCS---\n9721 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/ttsd_kokoro.py\n12873 python3 /data/data/com.termux/files/home/sherpa_tts_server.py\n12883 sh /data/data/com.termux/files/home/99-tts.sh\n21467 /data/data/com.termux/files/usr/bin/sh -c echo [V98B_BEGIN]; echo [V98B_BEGIN]; timeout 55 sh -c 'echo ---SAYD_TIMEOUT---; grep -n -E \"timeout|15|6\\.0|6\\\"\" $HOME/sayd.py 2>/dev/null | tail -n 10; echo ---KEEPALIVE---; grep -n -E \"keepalive|12|health\" $HOME/sayd.py 2>/dev/null | tail -n 8; echo ---GUARD---; grep -n -E \"sleep|restart|18915|18918|pgrep\" $HOME/99-tts.sh 2>/dev/null | tail -n 14; echo ---PROCS---; pgrep -f -a \"ttsd_kokoro|sherpa_tts_server|99-tts|sayd|kwsd|wake_asr\" 2>/dev/null | tail -n 14; echo ---NONE---'; echo [V98B_END]; echo END; echo [V98B_END]; echo END\n21468 timeout 55 sh -c echo ---SAYD_TIMEOUT---; grep -n -E \"timeout|15|6\\.0|6\\\"\" $HOME/sayd.py 2>/dev/null | tail -n 10; echo ---KEEPALIVE---; grep -n -E \"keepalive|12|health\" $HOME/sayd.py 2>/dev/null | tail -n 8; echo ---GUARD---; grep -n -E \"sleep|restart|18915|18918|pgrep\" $HOME/99-tts.sh 2>/dev/null | tail -n 14; echo ---PROCS---; pgrep -f -a \"ttsd_kokoro|sherpa_tts_server|99-tts|sayd|kwsd|wake_asr\" 2>/dev/null | tail -n 14; echo ---NONE---\n21469 sh -c echo ---SAYD_TIMEOUT---; grep -n -E \"timeout|15|6\\.0|6\\\"\" $HOME/sayd.py 2>/dev/null | tail -n 10; echo ---KEEPALIVE---; grep -n -E \"keepalive|12|health\" $HOME/sayd.py 2>/dev/null | tail -n 8; echo ---GUARD---; grep -n -E \"sleep|restart|18915|18918|pgrep\" $HOME/99-tts.sh 2>/dev/null | tail -n 14; echo ---PROCS---; pgrep -f -a \"ttsd_kokoro|sherpa_tts_server|99-tts|sayd|kwsd|wake_asr\" 2>/dev/null | tail -n 14; echo ---NONE---\n27097 sh /data/data/com.termux/files/home/99-tts.sh\n---NONE---\n[V98B_END]\nEND\n[V98B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:08:01Z",
+    "elapsed_ms": 186,
+    "cmd_sha256": "25cc17817d613211",
+    "cmd_len": 537,
+    "cmd_head": "echo [V98B_BEGIN]; echo [V98B_BEGIN]; timeout 55 sh -c 'echo"
+  }
+}
