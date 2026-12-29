@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "088abdf5508e",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P80F_BEGIN\nDAEMON_SIG\n327:def _fix_mux():\n347:    _fix_mux()\n603:def _single_instance():\n620:def main():\n622:    _fix_mux()  # 开机/重启后 mux 默认 OPEN，先把麦克风路由摆正\n623:    _lock = _single_instance()\n651:                _fix_mux()\n679:    main()\nYB_P80F_END\nYB_P80F_SEND_END\n",
+  "output_b64": "WUJfUDgwRl9CRUdJTgpEQUVNT05fU0lHCjMyNzpkZWYgX2ZpeF9tdXgoKToKMzQ3OiAgICBfZml4X211eCgpCjYwMzpkZWYgX3NpbmdsZV9pbnN0YW5jZSgpOgo2MjA6ZGVmIG1haW4oKToKNjIyOiAgICBfZml4X211eCgpICAjIOW8gOacui/ph43lkK/lkI4gbXV4IOm7mOiupCBPUEVO77yM5YWI5oqK6bqm5YWL6aOO6Lev55Sx5pGG5q2jCjYyMzogICAgX2xvY2sgPSBfc2luZ2xlX2luc3RhbmNlKCkKNjUxOiAgICAgICAgICAgICAgICBfZml4X211eCgpCjY3OTogICAgbWFpbigpCllCX1A4MEZfRU5ECllCX1A4MEZfU0VORF9FTkQK",
+  "stderr": "",
+  "received_at": "2026-12-29T08:03:53Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
