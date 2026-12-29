@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:58:55Z",
+  "schema_version": "2",
+  "cmd_id": "5a8ecd18c961",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5a8ecd18c961",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P76H_BEGIN\nGETJ\n62:function getj(u,cb){try{var x=new XMLHttpRequest();x.open('GET',u,true);\n66:function poll(){getj('world.json?t='+Date.now(),function(w){if(!w)return;\n84:function cmd(path){var s=document.createElement('script');s.src='http://127.0.0.1:18999'+path+((path.indexOf('?')<0)?'?':'&')+'_='+Date.now();\nAVATARREF\n      4 cubism\n      9 live2d\n      4 pixi\nYB_P76H_END\nYB_P76H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T02:58:50Z",
+    "elapsed_ms": 3570,
+    "cmd_sha256": "6178a7e9e2c1f3be",
+    "cmd_len": 400,
+    "cmd_head": "echo YB_P76H_BEGIN; echo GETJ; curl -s --max-time 6 http://1"
+  }
+}
