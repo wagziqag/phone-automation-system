@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:14:55Z",
+  "schema_version": "2",
+  "cmd_id": "4626e5b18080",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4626e5b18080",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136J_BEGIN]\n[V136J_BEGIN]\n[LOG_FIX] \n[LOG_CAP] \n[LOG_TAIL] 12-30 05:14:46 [EV] ev=seg rss_before=92 rss_after=124 switch_result=ok reason=seq=13259_n=48000_rms=5_peak=19 cfg_hash=4eef56f9 avail=278 | 12-30 05:14:46 [EV] ev=seg rss_before=92 rss_after=124 switch_result=ok reason=seq=13260_n=48000_rms=4_peak=19 cfg_hash=4eef56f9 avail=278 | 12-30 05:14:46 [EV] ev=seg rss_before=92 rss_after=125 switch_result=ok reason=seq=13261_n=48000_rms=5_peak=20 cfg_hash=4eef56f9 avail=278 | 12-30 05:14:46 [EV] ev=seg rss_before=92 rss_after=125 switch_result=ok reason=seq=13262_n=48000_rms=5_peak=19 cfg_hash=4eef56f9 avail=278 | 12-30 05:14:46 [EV] ev=seg rss_before=92 rss_after=125 switch_result=ok reason=seq=13263_n=48000_rms=5_peak=20 cfg_hash=4eef56f9 avail=277 | 12-30 05:14:46 [EV] ev=seg rss_before=92 rss_after=125 switch_result=ok reason=seq=13264_n=48000_rms=4_peak=19 cfg_hash=4eef56f9 avail=277 | 12-30 05:14:47 [EV] ev=seg rss_before=92 rss_after=125 switch_resu\n[WIN] mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=false parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false |     mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=true parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false |   Window #10 Window{5768eef u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}: |     mOwnerUid=10056 mShowToOwnerOnly=true package=com.lx04.capsule appop=NONE |     mToken=*** token=*** ActivityRecord{5da0d3b u0 com.lx04.capsule/.SettingsActivity t7084}}} |     mAppToken=*** token=*** ActivityRecord{5da0d3b u0 co\n[DUMP] 8837276 com.lx04.capsule/.SettingsActivity filter a863e9c\n[A11Y] com.termux/com.termux.x11.utils.KeyInterceptor:com.pranavpandey.rotation/com.pranavpandey.rotation.service.RotationService:com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[ACT] ACT=$PKG/.SettingsActivity\n[V136J_END]\nEND\n[V136J_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:14:48Z",
+    "elapsed_ms": 1074,
+    "cmd_sha256": "e5ac7dac366f8ac9",
+    "cmd_len": 1330,
+    "cmd_head": "echo [V136J_BEGIN]; echo [V136J_BEGIN]; timeout 55 python3 -"
+  }
+}
