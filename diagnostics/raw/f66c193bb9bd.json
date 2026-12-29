@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:17:10Z",
+  "schema_version": "2",
+  "cmd_id": "f66c193bb9bd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f66c193bb9bd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V99B_BEGIN]\n[V99B_BEGIN]\n---CAPLOG---\n12-29 16:17:01 [EV] ev=seg rss_before=112 rss_after=128 switch_result=ok reason=seq=981692_n=48000_rms=14_peak=24 cfg_hash=f6d04908 avail=201\n12-29 16:17:01 [EV] ev=seg rss_before=112 rss_after=128 switch_result=ok reason=seq=981693_n=48000_rms=14_peak=24 cfg_hash=f6d04908 avail=201\n12-29 16:17:01 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n12-29 16:17:02 [EV] ev=seg rss_before=112 rss_after=129 switch_result=ok reason=seq=981694_n=48000_rms=14_peak=23 cfg_hash=f6d04908 avail=201\n12-29 16:17:02 l2d BOXRV \"\\\"{\\\\\\\"m\\\\\\\":\\\\\\\"u/haru_greeter_t03.model3.json\\\\\\\",\\\\\\\"m2\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"bg\\\\\\\":\\\\\\\"world_garden.png\\\\\\\",\\\\\\\"s2\\\\\\\":false,\\\\\\\"n\\\\\\\":1,\\\\\\\"W\\\\\\\":534,\\\\\\\"H\\\\\\\":344,\\\\\\\"mx\\\\\\\":117,\\\\\\\"my\\\\\\\":238,\\\\\\\"sx\\\\\\\":-0.076,\\\\\\\"mw\\\\\\\":-183,\\\\\\\"bn\\\\\\\":0,\\\\\\\"cw\\\\\\\":534,\\\\\\\"ch\\\\\\\":344,\\\\\\\"iw\\\\\\\":534,\\\\\\\"ih\\\\\\\":344,\\\\\\\"spk\\\\\\\":false,\\\\\\\"pb\\\\\\\":false,\\\\\\\"bd\\\\\\\":\\\\\\\"none\\\\\\\",\\\\\\\"mh\\\\\\\":344}\\\"\"\n12-29 16:17:02 [EV] ev=seg rss_before=112 rss_after=129 switch_result=ok reason=seq=981695_n=48000_rms=13_peak=23 cfg_hash=f6d04908 avail=201\n12-29 16:17:03 [EV] ev=seg rss_before=112 rss_after=129 switch_result=ok reason=seq=981696_n=48000_rms=13_peak=23 cfg_hash=f6d04908 avail=200\n12-29 16:17:03 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n---DESKLOG---\ndevr0 cam:motion\ndevr want n=7\nautop ch= gen=2703 rest=7\ndevp 245 cam:motion\ndevr0 cam:motion\ndevr want n=8\nautop ch=want+ gen=2704 rest=6\nevo GEN2704 want+\n---SELFHEAL---\n12-29 15:01:50 APPLY lv=3 revive_fail\n12-29 15:06:53 DOWN lv=2 avail=195 low=false\n12-29 15:06:53 SAMPLE avail=195 lv=2\n12-29 15:06:53 APPLY lv=2 revive_fail\n12-29 15:14:51 SAMPLE avail=236 lv=3\n12-29 15:14:52 APPLY lv=3 revive_fail\n---PERM---\n{\"tier\":\"shizuku\",\"root\":false,\"shizuku\":true,\"a11y\":true,\"ts\":1798531316078}---PCMCNT---\n16\n---NONE---\n[V99B_END]\nEND\n[V99B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:17:04Z",
+    "elapsed_ms": 736,
+    "cmd_sha256": "69ef024be4b30b56",
+    "cmd_len": 411,
+    "cmd_head": "echo [V99B_BEGIN]; echo [V99B_BEGIN]; timeout 55 sh -c 'adb "
+  }
+}
