@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V97A_BEGIN]; echo [V97A_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; echo ---BAKBEFORE---; ls $D/*.bak_* 2>/dev/null | wc -l; echo ---PERM---; adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/perm.json\"; echo ---LOGTAIL---; adb shell \"tail -n 4 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\"; echo ---STAGE---; ls $HOME/fix_stage_v97 2>/dev/null | wc -l; echo ---NONE---'; echo [V97A_END]; echo END; echo [V97A_END]; echo END"
+}
