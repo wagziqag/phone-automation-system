@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V77C_BEGIN]; echo [V77C_BEGIN]; timeout 60 sh -c 'adb shell \"grep -c -E \\\"walkPhase|armF|armB|legF|legB|gazeTX|gazeTY|bob|mouthOpen\\\" /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html; grep -n \\\"function react\\\" /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js; wc -c /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html /sdcard/Android/data/com.lx04.capsule/files/world.json /sdcard/Android/data/com.lx04.capsule/files/res/boot.json; cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\"'; echo [V77C_END]; echo END; echo [V77C_END]; echo END"
+}
