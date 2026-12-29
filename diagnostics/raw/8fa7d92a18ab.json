@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:22:19Z",
+  "schema_version": "2",
+  "cmd_id": "8fa7d92a18ab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8fa7d92a18ab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_P129\nZ_SU_HANG\nPID 9211 POLL None\nSTATE S PPID 9210\nState:\tS (sleeping)\nUid:\t10264\t10264\t10264\t10264\nWCHAN unix_wait_for_peer\nSU_TIMEOUT_12S\nKILLED\nZ_P76\n    }\n    alipay = None\n    alipay_src = None\n    # P76_DUMPSYS: Termux PATH 内 dumpsys 不存在、直连又需 shell 权限，按 直连→su→PATH 逐级降级\n    out = \"\"\n    for _c in (\"/system/bin/dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m1 versionName\",\n               \"/system/bin/su -c 'dumpsys package com.eg.android.AlipayGphone' 2>/dev/null | grep -m1 versionName\",\n               \"dumpsys package com.eg.android.AlipayGphone 2>/dev/null | grep -m1 versionName\"):\n        out = _sh(_c, 20)\n        if \"versionName\" in (out or \"\"):\n            break\n    m = re.search(r\"versionName=(\\S+)\", out or \"\")\n    if m:\n        alipay = m.group(1)\n        alipay_src = \"duEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:22:14Z",
+    "elapsed_ms": 15130,
+    "cmd_sha256": "bc82def2b6b1bffc",
+    "cmd_len": 997,
+    "cmd_head": "echo SES_P129; H=/data/data/com.termux/files/home/Sesame-AG;"
+  }
+}
