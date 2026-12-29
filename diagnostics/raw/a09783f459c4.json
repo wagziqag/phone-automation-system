@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:31:50Z",
+  "schema_version": "2",
+  "cmd_id": "a09783f459c4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a09783f459c4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LT_FIX2_BEGIN\n28:INST=$(timeout $T su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>/dev/null | sed 's/package://' | head -1)\n---INSTALL1---\n=== LIVETEST ts=1798583503 INSTALL=1 ===\n--------------------\n[0] ENV_REAL\nROOT_UID                   0\nSU_QUEUE                   1\nALIPAY_U0                  4\nALIPAY_U999                2\n--------------------\n[1] BUILT_APK\nAPK                        /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\nAPK_MD5                    993d3fcd08d0\nINSTALLED_PATH             /data/app/~~IIHF2kVx4PY0pWxl6tKNIA==/fansirsqi.xposed.sesame-VLhCbPZ4IDBUFN8TgOwzvg==/base.apk\nINSTALLED_MD5              993d3fcd08d0\nMD5_MATCH                  YES\n--------------------\n[2] OPTIONAL_INSTALL\nBACKUP                     base.apk.pre_livetest_1798583504\n  Success\nPOST_INSTALL_MD5           NA\nPOST_INSTALL_MATCH         NO_OR_NA\nINSTALL_RC                 see above + POST_INSTALL_MATCH\n--------------------\n[3] WEB_INTERACTION_FACE\n[0] ROOT_QUEUE\nROOT_UID                   0\nSU_QUEUE                   1\n[1] SESAME_WEB_ASSETS\nBACKUP_DIR                 Y\nCONSOLE_PAGE               N\n[2] EXISTING_HTTP_FACES\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:31:46Z",
+    "elapsed_ms": 2761,
+    "cmd_sha256": "61c50e11817e3a8b",
+    "cmd_len": 677,
+    "cmd_head": "echo LT_FIX2_BEGIN; timeout 8 cp -p /data/data/com.termux/fi"
+  }
+}
