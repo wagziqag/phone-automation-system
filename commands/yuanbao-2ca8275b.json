@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91U_BEGIN; echo LXCMD; for p in 21293 21309; do printf \"%s \" $p; timeout 8 adb exec-out \"cat /proc/$p/cmdline 2>/dev/null|base64 -w0\"; echo; done; echo M9PY; ps -A 2>/dev/null|grep -i python|head -12|cut -c1-130; echo YB_P91U_END; echo YB_P91U_SEND_END",
+  "cmd": "echo YB_P91U_BEGIN; echo LXCMD; for p in 21293 21309; do printf \"%s \" $p; timeout 8 adb exec-out \"cat /proc/$p/cmdline 2>/dev/null|base64 -w0\"; echo; done; echo M9PY; ps -A 2>/dev/null|grep -i python|head -12|cut -c1-130; echo YB_P91U_END; echo YB_P91U_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T21:08:56Z",
+  "request_id": "2ca8275b-ce72-4eb5-9e2a-e98548b69b32"
+}
