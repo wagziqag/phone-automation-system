@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107C_BEGIN]; echo [V107C_BEGIN]; timeout 55 sh -c 'echo ---ZT_SRC---; find $HOME -maxdepth 3 \\( -iname \"*zerotermux*\" -o -iname \"*termux*.apk\" -o -iname \"*ZeroTermux*\" \\) 2>/dev/null | sed \"s|$HOME/||\" | tail -n 20; echo ---BACKUP_SRC---; ls -ld $HOME/.termux $HOME/.config/termux /sdcard/termux* 2>/dev/null | tail -n 8; echo ---SDCARD---; adb shell \"df /sdcard 2>/dev/null | tail -n 1; ls /sdcard 2>/dev/null | tail -n 12\"; echo ---CFG---; python3 -c \"\nimport os\np=os.path.expanduser(\\\"~/tts_cfg.json\\\")\nprint(open(p,encoding=\\\"utf-8\\\").read()[:200] if os.path.exists(p) else \\\"MISS\\\")\n\"; echo ---NONE---'; echo [V107C_END]; echo END; echo [V107C_END]; echo END"
+}
