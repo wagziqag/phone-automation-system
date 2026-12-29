@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:43:44Z",
+  "schema_version": "2",
+  "cmd_id": "cec60c9b5f17",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cec60c9b5f17",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V86B_BEGIN]\n[V86B_BEGIN]\n[V86B_JSON] {\"d\": {\"b\": 11253, \"gen\": 11, \"greet\": 7, \"s\": 200, \"sceneBias\": 4}, \"gw\": 200, \"kw\": 200, \"pp\": 200, \"w\": {\"has_bias\": false, \"has_gen\": false, \"keys\": [\"chars\", \"game\", \"greet\", \"mode\", \"note\", \"objects\", \"rev\", \"scene\", \"v\"], \"mode\": \"world\", \"objs\": 12, \"rev\": 1798512217, \"wins\": 9719}}\n[V86B_END]\nEND\n[V86B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T02:43:40Z",
+    "elapsed_ms": 410,
+    "cmd_sha256": "2f1d6e5d8b33b872",
+    "cmd_len": 1024,
+    "cmd_head": "echo [V86B_BEGIN]; echo [V86B_BEGIN]; timeout 30 python3 -c "
+  }
+}
