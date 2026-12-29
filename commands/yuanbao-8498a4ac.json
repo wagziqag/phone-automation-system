@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94C_BEGIN; echo LP; timeout 25 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nfor p in [18911,18912,18916,18917]:\n try:\n  c=h.HTTPConnection(\\\\\\\"127.0.0.1\\\\\\\",p,timeout=1);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(p,r.status);c.close()\n except Exception as e: print(p,type(e).__name__)\n\\\"\" 2>&1|head -6; echo PS; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/pcm_stream.py /data/data/com.termux/files/home/sayd.py 2>/dev/null\"|cut -c1-120; echo YB_P94C_END; echo YB_P94C_SEND_END",
+  "cmd": "echo YB_P94C_BEGIN; echo LP; timeout 25 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nfor p in [18911,18912,18916,18917]:\n try:\n  c=h.HTTPConnection(\\\\\\\"127.0.0.1\\\\\\\",p,timeout=1);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(p,r.status);c.close()\n except Exception as e: print(p,type(e).__name__)\n\\\"\" 2>&1|head -6; echo PS; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/pcm_stream.py /data/data/com.termux/files/home/sayd.py 2>/dev/null\"|cut -c1-120; echo YB_P94C_END; echo YB_P94C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:59:37Z",
+  "request_id": "8498a4ac-130e-4532-a33f-99482e364afa"
+}
