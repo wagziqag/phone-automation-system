@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "11bdf9e55e9a",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V107C_BEGIN]\n[V107C_BEGIN]\n---PATCHSTATE---\napplied= False sha12= a16cc1a2278e samples= 4\nfrontend_exists= False\nprod_has_normalize= False prod_bytes= 11910\n---VERIFYLINE---\n40:echo \"[4b] verify classes\"\n41-for C in RecServer RecProbe BootReceiver CapsuleAccessibilityService NavActions MenuEditActivity; do\n42-  if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; fi\n43-done\n44-echo \"[5] package\"\n---JAVACLOG---\n/data/data/com.termux/files/home/capsule_clean_v105/build/javac.log:12\n/data/data/com.termux/files/home/capsule_clean_v105/build/javac2.log:4\n---NONE---\n[V107C_END]\nEND\n[V107C_END]\nEND\n",
+  "output_b64": "W1YxMDdDX0JFR0lOXQpbVjEwN0NfQkVHSU5dCi0tLVBBVENIU1RBVEUtLS0KYXBwbGllZD0gRmFsc2Ugc2hhMTI9IGExNmNjMWEyMjc4ZSBzYW1wbGVzPSA0CmZyb250ZW5kX2V4aXN0cz0gRmFsc2UKcHJvZF9oYXNfbm9ybWFsaXplPSBGYWxzZSBwcm9kX2J5dGVzPSAxMTkxMAotLS1WRVJJRllMSU5FLS0tCjQwOmVjaG8gIls0Yl0gdmVyaWZ5IGNsYXNzZXMiCjQxLWZvciBDIGluIFJlY1NlcnZlciBSZWNQcm9iZSBCb290UmVjZWl2ZXIgQ2Fwc3VsZUFjY2Vzc2liaWxpdHlTZXJ2aWNlIE5hdkFjdGlvbnMgTWVudUVkaXRBY3Rpdml0eTsgZG8KNDItICBpZiBncmVwIC1hcSAiTGNvbS9seDA0L2NhcHN1bGUvJEM7IiAkT1VUL2RleC9jbGFzc2VzLmRleDsgdGhlbiBlY2hvICIgIE9LICAgJEMiOyBlbHNlIGVjaG8gIiAgTUlTUyAkQyI7IGV4aXQgMzsgZmkKNDMtZG9uZQo0NC1lY2hvICJbNV0gcGFja2FnZSIKLS0tSkFWQUNMT0ctLS0KL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZV9jbGVhbl92MTA1L2J1aWxkL2phdmFjLmxvZzoxMgovZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlX2NsZWFuX3YxMDUvYnVpbGQvamF2YWMyLmxvZzo0Ci0tLU5PTkUtLS0KW1YxMDdDX0VORF0KRU5ECltWMTA3Q19FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-29T10:10:16Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
