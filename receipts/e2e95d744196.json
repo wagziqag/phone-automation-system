@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e2e95d744196",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "STEP3_READ_BEGIN\n---RESTORE---\n#!/bin/sh\n# Restore LSPosed scope row for user 999. DRY by default; --confirm writes db.\nB=/data/data/com.termux/files/home/Sesame-AG/backup\nT=$(date +%s)\necho DUAL_SCOPE_BEGIN\ntimeout 25 python3 -c '\nimport sqlite3,glob,os\nf=max([x for x in glob.glob(\"'$B'/modules_config.db.*\") if x[-1].isdigit()],key=os.path.getmtime)\nc=sqlite3.connect(\"file:\"+f+\"?mode=ro\",uri=True)\nprint(\"SNAPSHOT\",os.path.basename(f))\nprint(\"S795\",list(c.execute(\"select * from scope where mid=795\")))\n'\nMODE=dry\n[ \"$1\" = \"--confirm\" ] && MODE=confirm\necho MODE $MODE\nif [ \"$MODE\" = \"confirm\" ]; then\n echo \"PREREQ: dual_uid_patch.sh --confirm must have been installed via root first\"\n echo \"ROLLBACK: delete row (795,'com.eg.android.AlipayGphone',999); backup .bak_solo_* exists\"\nfi\necho DUAL_SCOPE_END\n---LOGTail---\nGO_BEGIN 1798442771 MODE dry\nSU=[]\nNEED_MAGISK_AUTH: tap Allow on device, then rerun --confirm\nSTEP3_READ_END\n",
+  "output_b64": "U1RFUDNfUkVBRF9CRUdJTgotLS1SRVNUT1JFLS0tCiMhL2Jpbi9zaAojIFJlc3RvcmUgTFNQb3NlZCBzY29wZSByb3cgZm9yIHVzZXIgOTk5LiBEUlkgYnkgZGVmYXVsdDsgLS1jb25maXJtIHdyaXRlcyBkYi4KQj0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvYmFja3VwClQ9JChkYXRlICslcykKZWNobyBEVUFMX1NDT1BFX0JFR0lOCnRpbWVvdXQgMjUgcHl0aG9uMyAtYyAnCmltcG9ydCBzcWxpdGUzLGdsb2Isb3MKZj1tYXgoW3ggZm9yIHggaW4gZ2xvYi5nbG9iKCInJEInL21vZHVsZXNfY29uZmlnLmRiLioiKSBpZiB4Wy0xXS5pc2RpZ2l0KCldLGtleT1vcy5wYXRoLmdldG10aW1lKQpjPXNxbGl0ZTMuY29ubmVjdCgiZmlsZToiK2YrIj9tb2RlPXJvIix1cmk9VHJ1ZSkKcHJpbnQoIlNOQVBTSE9UIixvcy5wYXRoLmJhc2VuYW1lKGYpKQpwcmludCgiUzc5NSIsbGlzdChjLmV4ZWN1dGUoInNlbGVjdCAqIGZyb20gc2NvcGUgd2hlcmUgbWlkPTc5NSIpKSkKJwpNT0RFPWRyeQpbICIkMSIgPSAiLS1jb25maXJtIiBdICYmIE1PREU9Y29uZmlybQplY2hvIE1PREUgJE1PREUKaWYgWyAiJE1PREUiID0gImNvbmZpcm0iIF07IHRoZW4KIGVjaG8gIlBSRVJFUTogZHVhbF91aWRfcGF0Y2guc2ggLS1jb25maXJtIG11c3QgaGF2ZSBiZWVuIGluc3RhbGxlZCB2aWEgcm9vdCBmaXJzdCIKIGVjaG8gIlJPTExCQUNLOiBkZWxldGUgcm93ICg3OTUsJ2NvbS5lZy5hbmRyb2lkLkFsaXBheUdwaG9uZScsOTk5KTsgYmFja3VwIC5iYWtfc29sb18qIGV4aXN0cyIKZmkKZWNobyBEVUFMX1NDT1BFX0VORAotLS1MT0dUYWlsLS0tCkdPX0JFR0lOIDE3OTg0NDI3NzEgTU9ERSBkcnkKU1U9W10KTkVFRF9NQUdJU0tfQVVUSDogdGFwIEFsbG93IG9uIGRldmljZSwgdGhlbiByZXJ1biAtLWNvbmZpcm0KU1RFUDNfUkVBRF9FTkQK",
+  "stderr": "",
+  "received_at": "2026-12-29T22:20:32Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
