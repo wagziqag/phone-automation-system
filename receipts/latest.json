@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "00312bbb4d26",
+  "id": "79d4dc5bba21",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SES_FR7V\nREDLINES 6 LAST no Frida injection into Alipay host process\nMODE offline_only_no_new_framework BINDING False VERDICT CLEAN_NO_LOCAL_FRIDA\nBANNED ['com.leo.xposed.xradiant'] FRIDA_TERMS 0\nLAYERS 3\nFILES [('frida_surface_check.sh', 1350), ('frida_offline_probe.py', 1789), ('frida_offline_sample.json', 597), ('frida_adoption_shadow.json', 320)]\nCONTRACTS_WRITTEN 0\nEND\n",
-  "output_b64": "U0VTX0ZSN1YKUkVETElORVMgNiBMQVNUIG5vIEZyaWRhIGluamVjdGlvbiBpbnRvIEFsaXBheSBob3N0IHByb2Nlc3MKTU9ERSBvZmZsaW5lX29ubHlfbm9fbmV3X2ZyYW1ld29yayBCSU5ESU5HIEZhbHNlIFZFUkRJQ1QgQ0xFQU5fTk9fTE9DQUxfRlJJREEKQkFOTkVEIFsnY29tLmxlby54cG9zZWQueHJhZGlhbnQnXSBGUklEQV9URVJNUyAwCkxBWUVSUyAzCkZJTEVTIFsoJ2ZyaWRhX3N1cmZhY2VfY2hlY2suc2gnLCAxMzUwKSwgKCdmcmlkYV9vZmZsaW5lX3Byb2JlLnB5JywgMTc4OSksICgnZnJpZGFfb2ZmbGluZV9zYW1wbGUuanNvbicsIDU5NyksICgnZnJpZGFfYWRvcHRpb25fc2hhZG93Lmpzb24nLCAzMjApXQpDT05UUkFDVFNfV1JJVFRFTiAwCkVORAo=",
+  "output": "YB_P90A_BEGIN\nPS\nu0_a34        4870   348 1505580 232248 SyS_epoll_wait acd27268 S com.xiaomi.micolauncher\nu0_a34        5245   348 1220732  79480 SyS_epoll_wait acd27268 S com.xiaomi.micolauncher:miot\nroot          6462     1   33484  22596 poll_schedule_timeout b0e2a440 S frida16\nEV\n0 /sdcard/MiKO/v14.ev\n37 /sdcard/MiKO/v14.boot\n37 total\nFOUR\n0\nKP\nV2VkIERlYyAzMCAwMzoyNTo1MiBDU1QgMjAyNiBpbmplY3QgcGlkPTcwNDUgdjE0CldlZCBEZWMgMzAgMDM6MzU6MDAgQ1NUIDIwMjYgaW5qZWN0IHBpZD0xMDczMyB2MTQKV2VkIERlYyAzMCAwMzo0MjozNSBDU1QgMjAyNiBpbmplY3QgcGlkPTEzMjc0IHYxNAo=\nYB_P90A_END\nYB_P90A_SEND_END\n",
+  "output_b64": "WUJfUDkwQV9CRUdJTgpQUwp1MF9hMzQgICAgICAgIDQ4NzAgICAzNDggMTUwNTU4MCAyMzIyNDggU3lTX2Vwb2xsX3dhaXQgYWNkMjcyNjggUyBjb20ueGlhb21pLm1pY29sYXVuY2hlcgp1MF9hMzQgICAgICAgIDUyNDUgICAzNDggMTIyMDczMiAgNzk0ODAgU3lTX2Vwb2xsX3dhaXQgYWNkMjcyNjggUyBjb20ueGlhb21pLm1pY29sYXVuY2hlcjptaW90CnJvb3QgICAgICAgICAgNjQ2MiAgICAgMSAgIDMzNDg0ICAyMjU5NiBwb2xsX3NjaGVkdWxlX3RpbWVvdXQgYjBlMmE0NDAgUyBmcmlkYTE2CkVWCjAgL3NkY2FyZC9NaUtPL3YxNC5ldgozNyAvc2RjYXJkL01pS08vdjE0LmJvb3QKMzcgdG90YWwKRk9VUgowCktQClYyVmtJRVJsWXlBek1DQXdNem95TlRvMU1pQkRVMVFnTWpBeU5pQnBibXBsWTNRZ2NHbGtQVGN3TkRVZ2RqRTBDbGRsWkNCRVpXTWdNekFnTURNNk16VTZNREFnUTFOVUlESXdNallnYVc1cVpXTjBJSEJwWkQweE1EY3pNeUIyTVRRS1YyVmtJRVJsWXlBek1DQXdNem8wTWpvek5TQkRVMVFnTWpBeU5pQnBibXBsWTNRZ2NHbGtQVEV6TWpjMElIWXhOQW89CllCX1A5MEFfRU5ECllCX1A5MEFfU0VORF9FTkQK",
   "stderr": "",
-  "received_at": "2026-12-29T19:56:06Z",
+  "received_at": "2026-12-29T19:56:39Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
