@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:50:14Z",
+  "schema_version": "2",
+  "cmd_id": "17ee7b677195",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "17ee7b677195",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135L_BEGIN]\n[V135L_BEGIN]\n[GUARD] 1166 piper= 1062 sherpa= 72 edge= 1\n[TAIL] ['[Wed Dec 30 04:45:04 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:45:44 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:46:24 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:47:04 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:47:44 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:48:24 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:49:04 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:49:44 CST 2026] restart sherpa 18918']\n[PGREP_SH] 17456 /data/data/com.termux/files/usr/bin/sh -c echo [V135L_BEGIN]; echo [V135L_BEGIN]; timeout 55 python3 -c ' import os,subprocess,urllib.request as U H=os.path.expanduser(\"~\") def sh(c,t=15):  try:return subprocess.run([\"/system/bin/sh\",\"-c\",c],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,time\n[99_PGREP] [(13, \"if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\\\.py' > /dev/null 2>&1; then\"), (17, \"if ! $PREFIX/bin/pgrep -f 'python3 .*edge_tts_server\\\\.py' > /dev/null 2>&1; then\")]\n[HTTP] vits18 200 ok\n[HTTP] lx_play11 200 {\"ok\":true,\"playing\":true}\n[HTTP] lx_cfg 200 {}\n[V135L_END]\nEND\n[V135L_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:50:06Z",
+    "elapsed_ms": 266,
+    "cmd_sha256": "a3b8439eee9cf4c7",
+    "cmd_len": 1277,
+    "cmd_head": "echo [V135L_BEGIN]; echo [V135L_BEGIN]; timeout 55 python3 -"
+  }
+}
