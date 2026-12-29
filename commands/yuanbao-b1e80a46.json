@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79J_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; sleep 5; echo HB2; timeout 8 adb exec-out cat $F/pcm/hb.json 2>/dev/null|head -c 220; echo; echo EV; timeout 12 adb exec-out tail -c 2500 $F/capsule.log 2>/dev/null|grep -oiE \"NON-SIL|ev=seg|rms=[0-9]+|peak=[0-9]+|switch_result=[a-z]+\"|tail -12; echo YB_P79J_END; echo YB_P79J_SEND_END",
+  "cmd": "echo YB_P79J_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; sleep 5; echo HB2; timeout 8 adb exec-out cat $F/pcm/hb.json 2>/dev/null|head -c 220; echo; echo EV; timeout 12 adb exec-out tail -c 2500 $F/capsule.log 2>/dev/null|grep -oiE \"NON-SIL|ev=seg|rms=[0-9]+|peak=[0-9]+|switch_result=[a-z]+\"|tail -12; echo YB_P79J_END; echo YB_P79J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:18:39Z",
+  "request_id": "b1e80a46-da00-42f9-9be3-00bc3074218c"
+}
