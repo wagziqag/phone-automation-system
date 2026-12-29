@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V99C_BEGIN]; echo [V99C_BEGIN]; timeout 30 sh -c 'echo ---ADBDEV---; adb devices; echo ---GETPROP---; adb shell getprop ro.build.version.release 2>&1 | tail -n 1; echo ---PMP---; adb shell pm path com.lx04.capsule 2>&1 | tail -n 1; echo ---NONE---'; echo END; echo [V99C_END]; echo END"
+}
