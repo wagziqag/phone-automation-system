@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V108D_BEGIN]; echo [V108D_BEGIN]; timeout 45 sh -c 'echo ---PROCS---; ps -A 2>/dev/null | grep -E \"ttsd|piper|kws|vosk|llama\" | tail -n 10; echo ---CFG---; python3 -c \"\nimport os\np=os.path.expanduser(\\\"~/tts_cfg.json\\\")\nprint(open(p,encoding=\\\"utf-8\\\").read()[:200] if os.path.exists(p) else \\\"MISS\\\")\n\"; echo ---GUARD---; ls -l $HOME/*guard*.sh $HOME/*boot*.sh $HOME/tts_guard.out 2>/dev/null | tail -n 8; echo ---PORTS---; python3 -c \"\nimport socket\nfor p in (18911,18914,18918,18919,19050):\n s=socket.socket();s.settimeout(.4)\n try:s.connect((\\\"127.0.0.1\\\",p));print(p,\\\"UP\\\",end=\\\" \\\")\n except Exception:print(p,\\\"DOWN\\\",end=\\\" \\\")\n finally:s.close()\nprint()\n\"; echo ---NONE---'; echo [V108D_END]; echo END; echo [V108D_END]; echo END"
+}
