@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93R_BEGIN; echo C; timeout 8 adb exec-out \"for p in 21293 21309; do printf \\\\\\\"%s \\\\\\\" \\$p; cat /proc/\\$p/cmdline 2>/dev/null|base64 -w0; echo; done\"; echo S; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/kwsd2.py /data/data/com.termux/files/home/wake_daemon.py /data/data/com.termux/files/home/sayd.py /data/data/com.termux/files/home/mouthd.py 2>/dev/null\"|cut -c1-120; echo YB_P93R_END; echo YB_P93R_SEND_END",
+  "cmd": "echo YB_P93R_BEGIN; echo C; timeout 8 adb exec-out \"for p in 21293 21309; do printf \\\\\\\"%s \\\\\\\" \\$p; cat /proc/\\$p/cmdline 2>/dev/null|base64 -w0; echo; done\"; echo S; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/kwsd2.py /data/data/com.termux/files/home/wake_daemon.py /data/data/com.termux/files/home/sayd.py /data/data/com.termux/files/home/mouthd.py 2>/dev/null\"|cut -c1-120; echo YB_P93R_END; echo YB_P93R_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:56:36Z",
+  "request_id": "d28a9ed4-a938-445b-845f-5615737c8931"
+}
