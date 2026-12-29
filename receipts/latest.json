@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "2dd02c1c9ff5",
+  "id": "6fc7a2bc81b6",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V100A_BEGIN]\n[V100A_BEGIN]\n---STAGE---\nARCHIVE_MANIFEST.json FIX_MANIFEST.json bak_archive \n---GUARDUNTOUCHED---\n5\n---NONE---\n[V100A_END]\nEND\n[V100A_END]\nEND\n",
-  "output_b64": "W1YxMDBBX0JFR0lOXQpbVjEwMEFfQkVHSU5dCi0tLVNUQUdFLS0tCkFSQ0hJVkVfTUFOSUZFU1QuanNvbiBGSVhfTUFOSUZFU1QuanNvbiBiYWtfYXJjaGl2ZSAKLS0tR1VBUkRVTlRPVUNIRUQtLS0KNQotLS1OT05FLS0tCltWMTAwQV9FTkRdCkVORApbVjEwMEFfRU5EXQpFTkQK",
-  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n    \"prod_runtime_untouched\":true}\n                             ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
-  "received_at": "2026-12-29T08:21:06Z",
+  "output": "YB_P81E_BEGIN\nLIVE2\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 45929, \"hits\": 0, \"last_rms\": 334.6, \"vad_rms\": 600}\n{\"ts\":1798532500,\"rms\":14,\"peak\":24,\"quiet\":978,\"thr\":200,\"floor\":60,\"ring\":\"14,14,14,14,14,14,14,14\",\"state\":\"gated\",\"paused\":false}\nYB_P81E_END\nYB_P81E_SEND_END\n",
+  "output_b64": "WUJfUDgxRV9CRUdJTgpMSVZFMgp7Im9rIjogdHJ1ZSwgInN2YyI6ICJseDA0LWt3cyIsICJtb2RlIjogImt3cyIsICJjaHVua3MiOiA0NTkyOSwgImhpdHMiOiAwLCAibGFzdF9ybXMiOiAzMzQuNiwgInZhZF9ybXMiOiA2MDB9CnsidHMiOjE3OTg1MzI1MDAsInJtcyI6MTQsInBlYWsiOjI0LCJxdWlldCI6OTc4LCJ0aHIiOjIwMCwiZmxvb3IiOjYwLCJyaW5nIjoiMTQsMTQsMTQsMTQsMTQsMTQsMTQsMTQiLCJzdGF0ZSI6ImdhdGVkIiwicGF1c2VkIjpmYWxzZX0KWUJfUDgxRV9FTkQKWUJfUDgxRV9TRU5EX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-29T08:21:41Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
