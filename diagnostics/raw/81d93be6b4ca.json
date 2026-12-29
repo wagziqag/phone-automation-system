@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T01:51:08Z",
+  "schema_version": "2",
+  "cmd_id": "81d93be6b4ca",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "81d93be6b4ca",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V81B_BEGIN]\n[V81B_BEGIN]\n{\"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.27, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.8, \"intent\": \"我去找「rug」，还有 7 步\"}], \"objects\": [{\"id\": \"o0\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.5, \"y\": 0.93, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o1\", \"kind\": \"shelf\", \"name\": \"书架\", \"x\": 0.18, \"y\": 0.9, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o2\", \"kind\": \"lamp\", \"name\": \"台灯\", \"x\": 0.82, \"y\": 0.9, \"by\": \"doll\", \"tgt\": 0}, {\"id\": \"o3\", \"kind\": \"board\", \"name\": \"木板\", \"x\": 0.41, \"y\": 0.92, \"by\": \"doll\", \"tgt\": 0}, {\"id\": \"o4\", \"kind\": \"rug\", \"name\": \"地毯\", \"x\": 0.5, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o5\", \"kind\": \"rug\", \"name\": \"地毯\", \"x\": 0.59, \"y\": 0.92, \"by\": \"doll\", \"tgt\": 1}, {\"id\": \"o6\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.15, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o7\", \"kind\": \"shelf\", \"name\": \"书架\", \"x\": 0.77, \"y\": 0.92, \"by\": \"doll\", \"tgt\": 0}, {\"id\": \"o8\", \"kind\": \"lamp\", \"name\": \"台灯\", \"x\": 0.78, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o_v72_shelf\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.5, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o_v73_plan\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.5, \"y\": 0.92, \"by\": \"haru\", \"tgt\": 0}, {\"id\": \"o_build1\", \"x\": 0.62, \"tgt\": 0}], \"game\": {\"wins\": 9661, \"target\": \"o5\", \"kind\": \"rug\", \"by\": \"haru\", \"since\": 1798509040, \"lastWin\": \"floor\", \"tx\": 0.59, \"steps\": 4, \"guess\": 0}, \"note\": \"夜 探索 n=1122\", \"greet\": \"我刚想到点事，说给你听？\", \"rev\": 1798509058, \"mode\": \"world\", \"v\": 2}\n---CONF---\n17\n5: \"state\": \"contract_landed / wiring_pending (NOT vision_only, NOT applied)\",\n6: \"authority\": \"LX04 conf + MI9 lx_conf mirror + state/CONFIG_INDEX.json section 9\",\n36:  \"world_state\": \"/sdcard/Android/data/com.lx04.capsule/files/world.json (232B, rev/gen/note/sceneBias/greet/evo.hist) written by MI9 worldgen.py:100 post(LX+'/world?set='+q)\",\n40: \"proposed_single_variable_diff\": \"add GO_HOME/GO_WORK clause to parseClause + add mode field to world.json via 18917 /world?set= + one mode branch inside desktop_v3.html poll(); ONE variable at a time, backup .bak_ROUTE_<ts>, rollback by restore\",\n---RECOVER---\n[V81B_END]\nEND\n[V81B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T01:51:02Z",
+    "elapsed_ms": 828,
+    "cmd_sha256": "c23a7395dfc47ef0",
+    "cmd_len": 484,
+    "cmd_head": "echo [V81B_BEGIN]; echo [V81B_BEGIN]; timeout 55 sh -c 'adb "
+  }
+}
