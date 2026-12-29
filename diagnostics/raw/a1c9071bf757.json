@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:36:57Z",
+  "schema_version": "2",
+  "cmd_id": "a1c9071bf757",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a1c9071bf757",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79J_BEGIN\nASRD_LISTEN\n{\"ok\": true, \"text\": \"\", \"segs\": 16, \"ms\": 1127, \"reason\": \"silent\", \"rms\": 0, \"peak\": 0, \"gain\": 1.0, \"bytes\": 0, \"cut\": {\"head\": 0.0, \"voiced\": 17.0, \"cut0\": 0.0, \"cut1\": 0.0}, \"sec\": 0.0}\nSEGSIZE\nstat: '/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_9\nYB_P79J_END\nYB_P79J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:36:52Z",
+    "elapsed_ms": 1357,
+    "cmd_sha256": "e0938daa09c42330",
+    "cmd_len": 319,
+    "cmd_head": "echo YB_P79J_BEGIN; echo ASRD_LISTEN; curl -s --max-time 12 "
+  }
+}
