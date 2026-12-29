@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86P_BEGIN; echo PID; timeout 8 adb exec-out \"pidof com.xiaomi.micolauncher 2>/dev/null\"; echo; echo FPID; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo HL; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P86P_END; echo YB_P86P_SEND_END",
+  "cmd": "echo YB_P86P_BEGIN; echo PID; timeout 8 adb exec-out \"pidof com.xiaomi.micolauncher 2>/dev/null\"; echo; echo FPID; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo HL; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P86P_END; echo YB_P86P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T15:12:44Z",
+  "request_id": "48249eb6-c2d7-4867-b163-3da598d7f678"
+}
