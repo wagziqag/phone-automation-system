@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78F_BEGIN; echo APPOPS; timeout 10 adb shell \"cmd appops get com.lx04.capsule 2>&1\"|grep -iE \"ALERT|OVERLAY\"|head -4; echo PS; timeout 10 adb shell ps -A 2>/dev/null|grep -i capsule|head -4|cut -c1-130; echo PERM; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null|head -c 150; echo; echo YB_P78F_END; echo YB_P78F_SEND_END",
+  "cmd": "echo YB_P78F_BEGIN; echo APPOPS; timeout 10 adb shell \"cmd appops get com.lx04.capsule 2>&1\"|grep -iE \"ALERT|OVERLAY\"|head -4; echo PS; timeout 10 adb shell ps -A 2>/dev/null|grep -i capsule|head -4|cut -c1-130; echo PERM; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null|head -c 150; echo; echo YB_P78F_END; echo YB_P78F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:21:37Z",
+  "request_id": "7c5f3eda-4506-4cab-a4eb-4881d9fe26ac"
+}
