@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79I_BEGIN; echo MI9_MICBRIDGE; curl -s --max-time 3 \"http://192.168.43.166:19050/health\"|head -c 150; echo; echo NON_SIL_HOME; timeout 12 adb exec-out grep -rhoE \"NON-SIL r=[0-9]+\" /data/data/com.termux/files/home 2>/dev/null|tail -5; echo TURN; timeout 12 adb exec-out tail -c 900 /data/data/com.termux/files/home/turn.jsonl 2>/dev/null|tail -3|cut -c1-155; echo YB_P79I_END; echo YB_P79I_SEND_END",
+  "cmd": "echo YB_P79I_BEGIN; echo MI9_MICBRIDGE; curl -s --max-time 3 \"http://192.168.43.166:19050/health\"|head -c 150; echo; echo NON_SIL_HOME; timeout 12 adb exec-out grep -rhoE \"NON-SIL r=[0-9]+\" /data/data/com.termux/files/home 2>/dev/null|tail -5; echo TURN; timeout 12 adb exec-out tail -c 900 /data/data/com.termux/files/home/turn.jsonl 2>/dev/null|tail -3|cut -c1-155; echo YB_P79I_END; echo YB_P79I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:34:57Z",
+  "request_id": "85bfcbca-9fba-46a3-84b0-5037d77a12d1"
+}
