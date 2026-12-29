@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P77G_BEGIN; echo ROOTSTATE; timeout 10 adb shell id 2>&1|head -c 130; echo; echo SVC_D; timeout 10 adb shell \"ls /data/adb/service.d 2>&1\"|head -8; echo APKPATH; timeout 10 adb shell pm path com.lx04.capsule 2>/dev/null|tr -d \"\\r\"|head -1; echo YB_P77G_END; echo YB_P77G_SEND_END",
+  "cmd": "echo YB_P77G_BEGIN; echo ROOTSTATE; timeout 10 adb shell id 2>&1|head -c 130; echo; echo SVC_D; timeout 10 adb shell \"ls /data/adb/service.d 2>&1\"|head -8; echo APKPATH; timeout 10 adb shell pm path com.lx04.capsule 2>/dev/null|tr -d \"\\r\"|head -1; echo YB_P77G_END; echo YB_P77G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T03:19:16Z",
+  "request_id": "d9004161-4096-4b4f-b2f5-8c75b9e6b6ae"
+}
