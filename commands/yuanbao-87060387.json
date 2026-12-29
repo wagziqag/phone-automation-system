@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84C_BEGIN; echo BUILD; ls -l $HOME/*armeabi* $HOME/*.apk $HOME/*.so 2>/dev/null|head -10|cut -c1-130; echo GREP; grep -rlE \"AudioRecord|audio_record|armeabi-v7a|fullscreen|overlay\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -10|cut -c1-110; echo YB_P84C_END; echo YB_P84C_SEND_END",
+  "cmd": "echo YB_P84C_BEGIN; echo BUILD; ls -l $HOME/*armeabi* $HOME/*.apk $HOME/*.so 2>/dev/null|head -10|cut -c1-130; echo GREP; grep -rlE \"AudioRecord|audio_record|armeabi-v7a|fullscreen|overlay\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -10|cut -c1-110; echo YB_P84C_END; echo YB_P84C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T12:10:02Z",
+  "request_id": "87060387-bbdc-4d27-9405-9a9986aa717d"
+}
