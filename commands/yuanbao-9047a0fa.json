@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78FIX_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo BEFORE; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; timeout 10 adb shell \"cp -p $F/l2d.on $F/l2d.on.bak_YB78_20261229; printf 1 > $F/l2d.on; ls -l $F/l2d.on $F/l2d.on.bak_YB78_20261229\" 2>&1|head -4; echo AFTER; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; echo BAK; timeout 8 adb exec-out cat $F/l2d.on.bak_YB78_20261229 2>/dev/null; echo; echo YB_P78FIX_END; echo YB_P78X_SEND_END",
+  "cmd": "echo YB_P78FIX_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo BEFORE; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; timeout 10 adb shell \"cp -p $F/l2d.on $F/l2d.on.bak_YB78_20261229; printf 1 > $F/l2d.on; ls -l $F/l2d.on $F/l2d.on.bak_YB78_20261229\" 2>&1|head -4; echo AFTER; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; echo BAK; timeout 8 adb exec-out cat $F/l2d.on.bak_YB78_20261229 2>/dev/null; echo; echo YB_P78FIX_END; echo YB_P78X_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:42:22Z",
+  "request_id": "9047a0fa-631c-4ff4-b93e-efd4694cf355"
+}
