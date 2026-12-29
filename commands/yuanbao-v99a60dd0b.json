@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V99A_BEGIN]; echo [V99A_BEGIN]; timeout 55 sh -c 'C=$HOME/capsule; echo ---BUILD8TAIL---; sed -n \"40,110p\" $C/build8.sh; echo ---BUILDOUT---; ls -l $C/build/*.apk 2>/dev/null; echo ---PATCHMANIFEST---; sed -n \"1,50p\" $C/patch_manifest.py; echo ---NONE---'; echo [V99A_END]; echo END; echo [V99A_END]; echo END"
+}
