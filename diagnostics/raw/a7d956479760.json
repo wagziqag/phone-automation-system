@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:50:06Z",
+  "schema_version": "2",
+  "cmd_id": "a7d956479760",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a7d956479760",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V100D_BEGIN]\n[V100D_BEGIN]\n---PMPATH---\npackage:/data/app/com.lx04.capsule-XZ98HqP2asv4QD5CMGDf3w==/base.apk\n---DUMPSYS---\n    versionCode=58 minSdk=26 targetSdk=27\n    versionName=58-scan\n    firstInstallTime=2026-12-29 16:48:13\n    lastUpdateTime=2026-12-29 16:48:13\n---FILESDIR---\ncapsule.log kokoro_preview.wav l2d.mouth voices.json world.json \nRES:\n---PROCS---\nu0_a53        6795   350 1190820 101380 SyS_epoll_wait b2ed7268 S com.lx04.capsule\n---NONE---\n[V100D_END]\nEND\n[V100D_END]\nEND\n",
+    "stderr": "ls: /sdcard/Android/data/com.lx04.capsule/files/res: No such file or directory\n",
+    "timestamp": "2026-12-29T08:49:58Z",
+    "elapsed_ms": 1980,
+    "cmd_sha256": "c0de21f12d378049",
+    "cmd_len": 563,
+    "cmd_head": "echo [V100D_BEGIN]; echo [V100D_BEGIN]; timeout 55 sh -c 'ec"
+  }
+}
