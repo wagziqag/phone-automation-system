@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:37:46Z",
+  "schema_version": "2",
+  "cmd_id": "83390fc8c8cd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "83390fc8c8cd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V103A_BEGIN]\n[V103A_BEGIN]\n---PYPKG---\njieba OK\npypinyin OK\nsherpa_onnx OK\nonnxruntime OK\nespeakng MISS\n---TTSSCRIPTS---\ndl_piper.py edge_tts_server.py fix_ttsd.py install_sayd.py patch_say.py patch_sayd.py patch_tts_ui.py piper_abc.py piper_bench.py piper_dbg.py piper_eval.py piper_hy.py piper_lex_probe.py sayd_lx04.py sherpa_tts_server.py test_say.py tts1.py tts2.py tts3.py tts4.py tts5.py ttschk.py ttsd.py ttsd2.py ttsd3.py ttsd4.py ttsd_kokoro.py ttsd_piper2.py ttsl.py ttsl_sup.py up_tts.py \n---MODELDIR---\n/data/data/com.termux/files/home/asr_para/tokens.txt\n/data/data/com.termux/files/home/asr_para/model.int8.onnx\n/data/data/com.termux/files/home/kws-model/tokens.txt\n/data/data/com.termux/files/home/kws-model/joiner.onnx\n/data/data/com.termux/files/home/kws-model/decoder.onnx\n/data/data/com.termux/files/home/kws-model/encoder.onnx\n/data/data/com.termux/files/home/asr/tts/tokens.txt\n/data/data/com.termux/files/home/asr/tts/lexicon.txt\n/data/data/com.termux/files/home/asr/tts/model.onnx\n/data/data/com.termux/files/home/asr/tts_fan/tokens.txt\n/data/data/com.termux/files/home/asr/tts_fan/vits-zh-hf-fanchen-C.onnx\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/tokens.txt\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/joiner-epoch-99-avg-1-chunk-16-left-64.int8.onnx\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/joiner-epoch-12-avg-2-chunk-16-left-64.onnx\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/decoder-epoch-12-avg-2-chunk-16-left-64.onnx\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/decoder-epoch-99-avg-1-chunk-16-left-64.onnx\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx\n/data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx\n---CFG---\n{\"mode\": \"kokoro\", \"max\": 10, \"sid\": 13, \"threads\": 4}---NONE---\n[V103A_END]\nEND\n[V103A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:37:40Z",
+    "elapsed_ms": 7179,
+    "cmd_sha256": "119aba45ae12cedc",
+    "cmd_len": 685,
+    "cmd_head": "echo [V103A_BEGIN]; echo [V103A_BEGIN]; timeout 55 sh -c 'ec"
+  }
+}
