@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T11:31:07Z",
+  "schema_version": "2",
+  "cmd_id": "60ad4684c55d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60ad4684c55d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V111C_BEGIN]\n[V111C_BEGIN]\n---PROTECT---\ntts_cfg.json=53\n99-tts.sh=1044\ntts_guard.out=18896\nCONFIG_MANIFEST.json=-1\nworld.json=1436\nttsd_piper2.py=6443\nwake_daemon.py=22983\nlx_boot.sh=699\nmicguard.sh=1048\nsvc_guard.sh=1107\nwguard.sh=309\nbootvoice.sh=982\n---REFHITS---\nttsd_piper2.py=0\nwake_daemon.py=66\nworldmap.py=0\nttsd_kokoro.py=1\nttsd.py=7\n---STAGES---\nlx04_stage_probe\nagent_world_stage\nfix_stage_v97\nv71_inject_stage\nlx04_stage_pack\nhygiene_stage_v52\n---NONE---\n[V111C_END]\nEND\n[V111C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T11:31:00Z",
+    "elapsed_ms": 274,
+    "cmd_sha256": "ecfc85e54798127d",
+    "cmd_len": 710,
+    "cmd_head": "echo [V111C_BEGIN]; echo [V111C_BEGIN]; timeout 55 sh -c 'ec"
+  }
+}
