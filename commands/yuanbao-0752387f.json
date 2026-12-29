@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P89I_BEGIN; echo M9V15; grep -acE \"addAsrAudioData|asrRequest|TtsPlayer|MiAivsWrapper\" $HOME/frida_backup/v13_methods.txt 2>/dev/null; echo LXV15; timeout 8 adb exec-out \"grep -acE \\\"addAsrAudioData|asrRequest|TtsPlayer|MiAivsWrapper\\\" /sdcard/MiKO/v13_methods.txt /data/local/tmp/v13_methods.txt 2>/dev/null\"; echo V14EV; timeout 8 adb exec-out \"grep -acE \\\"V14_READY|WAKEUP_HANDLE|ASR_FINAL|PLAY_START|TTS_OVERRIDE\\\" /sdcard/MiKO/hook.log /sdcard/MiKO/v14.ev 2>/dev/null\"; echo YB_P89I_END; echo YB_P89I_SEND_END",
+  "cmd": "echo YB_P89I_BEGIN; echo M9V15; grep -acE \"addAsrAudioData|asrRequest|TtsPlayer|MiAivsWrapper\" $HOME/frida_backup/v13_methods.txt 2>/dev/null; echo LXV15; timeout 8 adb exec-out \"grep -acE \\\"addAsrAudioData|asrRequest|TtsPlayer|MiAivsWrapper\\\" /sdcard/MiKO/v13_methods.txt /data/local/tmp/v13_methods.txt 2>/dev/null\"; echo V14EV; timeout 8 adb exec-out \"grep -acE \\\"V14_READY|WAKEUP_HANDLE|ASR_FINAL|PLAY_START|TTS_OVERRIDE\\\" /sdcard/MiKO/hook.log /sdcard/MiKO/v14.ev 2>/dev/null\"; echo YB_P89I_END; echo YB_P89I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:32:43Z",
+  "request_id": "0752387f-22b7-430e-9ee2-2884926b16d6"
+}
