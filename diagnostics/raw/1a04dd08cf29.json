@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:56:48Z",
+  "schema_version": "2",
+  "cmd_id": "1a04dd08cf29",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1a04dd08cf29",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V88A_BEGIN]\n[V88A_BEGIN]\n---PMPATH---\ncmd: Failure calling service package: Failed transaction (2147483646)\n---SIZES---\n---PKGS---\n---DUMPSYS---\n[V88A_END]\nEND\n[V88A_END]\nEND\n",
+    "stderr": "ls: cannot access 'cmd:': No such file or directory\nls: cannot access 'Failure': No such file or directory\nls: cannot access 'calling': No such file or directory\nls: cannot access 'service': No such file or directory\nls: cannot access 'Failed': No such file or directory\nls: cannot access 'transaction': No such file or directory\nls: cannot access '(2147483646)': No such file or directory\nsh: 1: dumpsys: not found\n",
+    "timestamp": "2026-12-29T02:56:38Z",
+    "elapsed_ms": 143,
+    "cmd_sha256": "8026641404747f02",
+    "cmd_len": 441,
+    "cmd_head": "echo [V88A_BEGIN]; echo [V88A_BEGIN]; timeout 55 sh -c 'echo"
+  }
+}
