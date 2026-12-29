@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P80G_BEGIN; H=/data/data/com.termux/files/home; timeout 12 adb exec-out sed -n \"620,679p\" $H/wake_daemon.py 2>/dev/null|head -60|cut -c1-165; echo YB_P80G_END; echo YB_P80G_SEND_END",
+  "cmd": "echo YB_P80G_BEGIN; H=/data/data/com.termux/files/home; timeout 12 adb exec-out sed -n \"620,679p\" $H/wake_daemon.py 2>/dev/null|head -60|cut -c1-165; echo YB_P80G_END; echo YB_P80G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:05:14Z",
+  "request_id": "ac67ae20-b20d-4e6b-a7f1-66e05904e731"
+}
