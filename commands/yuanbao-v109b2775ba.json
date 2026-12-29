@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V109B_BEGIN]; echo [V109B_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule_clean_v105/src/com/lx04/capsule; echo ---SRCCNT---; ls $D/*.java | wc -l; ls $D/*.java | xargs -n1 basename | grep -E \"VoskBridge|VoskWakeReceiver|VoiceHook|EarGate\"; echo ---WAKEHEAD---; sed -n \"1,26p\" $D/VoskWakeReceiver.java; echo ---NONE---'; echo [V109B_END]; echo END; echo [V109B_END]; echo END"
+}
