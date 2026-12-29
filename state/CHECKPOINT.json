@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261229_232x_v82",
-  "updated_at": "2026-12-29 23:2x CST (v82 MI9 frida import+inject landed fold)",
+  "checkpoint_id": "ckpt_20261230_031x_v83",
+  "updated_at": "2026-12-30 03:1x CST (v83 MI9 frida offsite backup + extension sweep fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "MI9 FRIDA IMPORT + INJECT LANDED (v82, see contract.mi9_inject_landed_v82 / capjs_keeper_v82 / N_v82): frida-server remote route REJECTED (MI9 no frida pkg, 27042 RC111, adb 5555 RC0); LANDED MI9 control plane via adb 5555 + LX04 frida16 -p 7045 -s cap.js execution, v12.js imported sha fc7743f04382. BONUS real bug fixed: stale V5 seh-fail instance -> V7 READY with ASR b64= / REPLY b64= / TTSREQ b64= live read-only taps; hook_keep 15s single-writer intact, built-in rollback (cp -p hook.log.bak_YB87_20261229 + frida16.pid.bak_YB87_20261229, rm v12.js, or 15s auto-reinject). NEXT = user says 小爱同学，讲个笑话 and replies, then NEW-mark decode the three b64= lines (full-line base64, no UTF-8 cut) => v81 N3 semantic-layer original stamped; only then v81 N4 nlpRequest READ-ONLY shadow to 18901 (X-Data-Class sensitive -> trusted-only+503), N5 short-circuit takeover + ttsRequest. DO NOT crowd sole P0: 18911/18912/18916/18917/18990 still 000, zt_backup_v108 empty, kw1.txt 3 lines, tinymix PGA Mux OPEN, _fix_mux() 5s not restored. Probes ULTRA-SHORT+SERIAL, base64 -w0, no-mark batches NEW-mark refill NOT replay. Read state/CONFIG_INDEX.json sections 8-36 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change. Sole P0: shout->speak->understood and replied.",
+    "next_action": "MI9 FRIDA OFFSITE BACKUP LANDED (v83, see contract.frida_backup_landed_v83 / failure_model_v83 / extension_sweep_v83): 9 assets + MANIFEST + SHA_MATCH 9/9 on MI9 $HOME/frida_backup/. FAILURE MODEL CORRECTED: reboot did NOT lose frida (/data ext4 persistent, uptime 19924.67s => boot 21:17 CST aligns hook_keep.log 21:17:17 inject target=6336, asset mtimes predate reboot yet present); 98-lx-hook.sh + hook_keep 15s = 3-layer autostart + single writer. Real value = offsite second copy / anti-concurrent-writer / anti-service.d-deletion. ROLLBACK rm -rf $HOME/frida_backup/ zero LX04 impact. NEXT MUTEX BATCHES (one variable each, needs nod): (1) user says 小爱同学，讲个笑话 and replies -> NEW-mark decode cap.js ASR b64= / REPLY b64= / TTSREQ b64= = v81 N3 semantic original; (2) nod then G1 (CONFIG_MANIFEST register, version-pin 16.7.19 --version check, dual-slot atomic rename, sha12 incremental diff, frida_restore.sh dry-run sha-only NO real reboot due watchdog, cap.js prefix whitelist, size_gate); (3) coordinate concurrent writer -> S2 restore P0 inlet (18911/18912/18916/18917/18990 still ALL 000, PGA Mux OPEN, _fix_mux 5s NOT restored), only then takeover. FORBID second controller (v82 single-writer); frida tap semantic bypass does NOT replace ears/mouth; takeover still MicoLauncher NATIVE-DOMAIN conflicting with v79 豆包系 isolation. Probes ULTRA-SHORT+SERIAL, base64 -w0, no-mark batches NEW-mark refill NOT replay (P88FIX judged NOT-LANDED). Read state/CONFIG_INDEX.json sections 8-37 before ANY config work. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -233,7 +233,9 @@
     "v81_stamped": "21:03-21:26 CST: frida16 16.7.19; ps MicoLauncher 1269 + frida16 28621 + magiskd 10463; hook_keep.log target 1269(21:01)->1295x4->6336(21:17); frida16.pid 4963 1295; hook.log 52B @21:14 seh fail SpeechEventHandler + V5 READY no NLP query=; try.log SENT nlpTtsRequest ok / SENT ttsRequest ok; hook.out ReferenceError Java undefined; hook2.out CORE OK mods=246 ARCH arm; 18911/18912/18916/18917/18990 ALL 000; hb/perm absent; 18901 4 tiers; 18914 src=capsule-seg; 18915 piper/10/13; 19050 hits=0 last_rms=246.7; tinymix AIF Analog MIC + AIN INT ADC OK, PGA OPEN + vol 3 3; kw1 3 lines; zt_backup_v108 total 0; /sdcard/MiKO/mic live.raw 4243200B mic.cfg source=6; vp.log RD done nonzero=0 total=0; mAlertWindowSurfaces=[]",
     "v81_pending": "hook.js FOUND lines + full method table; 98-lx-hook.sh/hook_keep.sh/hook3.js content; whether current script writes NLP query=; pid 6336 owner; 18912/stat; mCurrentFocus; secretKey owner+rotation; user speaking 小爱同学，讲个笑话 + reply; N0-N7 nod; sole P0 real-wake/reply",
     "v82_stamped": "22:50-23:18 CST: MI9 no frida pkg/bin, 27042 RC111, 5555 RC0 adb connected; LX04 frida-inject 35338536B frida16 21906784B hook_keep.sh 601B cap.js 1520B@21:27 v12.js 4440B imported sha fc7743f04382; before frida16.pid 7609 6336 vs pid 7045 hook.log V5 stale; after frida16.pid 1686 7045 hook.log V7 READY, ps frida16 1686 + MicoLauncher 7045 + :miot 7572, hook_keep.log tail 21:17:17 no new inject 20s+; MI9 v12.js 4440B@22:58 inject_st.py 2408B outbox.js 2463B inject_plan_v71.json dry_run true; 18911/18912/18916/18917/18990 ALL 000, zt_backup_v108 empty, kw1.txt 3 lines, PGA Mux OPEN, _fix_mux() 5s not restored",
-    "v82_pending": "v12.js content review; 98-lx-hook.sh/hook3.js content; 18912/stat; mCurrentFocus; secretKey aa5ec4... owner+rotation; user says 小爱同学，讲个笑话 + reply; v81 N4/N5 nod; sole P0 real-wake/reply"
+    "v82_pending": "v12.js content review; 98-lx-hook.sh/hook3.js content; 18912/stat; mCurrentFocus; secretKey aa5ec4... owner+rotation; user says 小爱同学，讲个笑话 + reply; v81 N4/N5 nod; sole P0 real-wake/reply",
+    "v83_stamped": "12-30 02:50-03:12 CST: MI9 frida_backup 9 files total 55952KB + MANIFEST 1811B, SHA_MATCH 9/9; LX04 /data ext4 rw, uptime 19924.67s, hook_keep.log 21:17:17 inject target=6336, frida16 1686 / MicoLauncher 7045 / hook.log V7 READY / frida16.pid 1686 7045; 98-lx-hook.sh 496B autostart chain; zt_backup_v108 empty .termux; 18911/18912/18916/18917/18990 ALL 000; PGA Mux OPEN; _fix_mux 5s not restored; kw1.txt 3 lines",
+    "v83_pending": "v12.js content review; E/F control-plane/small-asset readback; 18912/stat; mCurrentFocus; secretKey owner+rotation; user says 小爱同学，讲个笑话 + reply; G1 dual-slot/diff/restore nod; S2 restore P0 inlet; sole P0 real-wake/reply"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -787,10 +789,19 @@
     "design_index_v82_files": [
       "v82_MI9导入并注入LX04_真机落地.md",
       "state/CONFIG_INDEX.json section_36"
+    ],
+    "frida_backup_landed_v83": "MI9 $HOME/frida_backup/ = 9 assets + MANIFEST.json 1811B + SHA_MATCH 9/9 (2bff5506d436). frida16 21906784B e865f8746cee (matches LX04 side byte-level), frida-inject 35338536B c6507f3904bd, cap.js 38a6c8572555, hook_keep.sh 1dab1c4ab7c9, 98-lx-hook.sh 81d6a25c1cc6, v12.js fc7743f04382. MANIFEST schema_ver=2 unknown_key_policy=preserve tag=V83_FRIDA_BACKUP ver=16.7.19 arch=armeabi-v7a. ROLLBACK rm -rf $HOME/frida_backup/ (zero LX04 impact). P88FIX one-shot 9-pull batch NOT-LANDED / NO replay / redone via NEW-mark serial X/Y/Z/AA",
+    "failure_model_v83": "CORRECTED: /data ext4 rw persistent NOT tmpfs; uptime 19924.67s => boot ~21:17 CST; hook_keep.log 21:17:17 inject target=6336 = exact boot reinjection; all frida asset mtimes predate reboot yet present => reboot did NOT lose frida. 98-lx-hook.sh (boot_completed wait<=240s, sleep20, ln -sf hook_keep.sh hk.sh, pgrep else setsid nohup sh hk.sh; comment 与 lx_recover v5 双保险) + hook_keep.sh 15s watchdog = 3-layer autostart + SINGLE writer. Real loss = Magisk service.d deletion (v9) / lx04-overlay-gate-disable / single-copy concurrent-writer churn / cap.js silent-degrade no baseline / empty zt_backup_v108. Criterion = sha12 9/9 not reboot recovery",
+    "extension_sweep_v83": "6 groups / 32 items ALL DESIGN-STATE. G1 asset governance (CONFIG_MANIFEST register, version-pin 16.7.19 vs 17.x JVMTI hang, dual-slot atomic rename cfg_hash, sha12 incremental diff, MI9 frida_restore.sh NOT executed, dry-run sha-only NO real reboot due watchdog, cap.js prefix whitelist, size_gate). G2 autostart (FORBID second controller, pgrep toybox A/B, boot_completed cold window must not carry P0). G3 injection (cap.js external config, multi-script grayscale, v12.js review pending, frida-inject vs frida16 -p -s A/B, EventBus.post Asr/Query/Wake, startUploadMultiChsAsr read-only). G4 sole-P0 redline (18911/18912/18916/18917/18990 ALL 000, PGA Mux OPEN, _fix_mux 5s NOT restored; frida tap semantic bypass does NOT replace ears/mouth; takeover still MicoLauncher native-domain). G5 security (secretKey plaintext 3rd reminder, two tokens plaintext). G6 observability (hook.log observed_at+pid+script_sha12 DESIGN ONLY; serial small-batch discipline). NEXT MUTEX: (1) user speaks 小爱同学，讲个笑话 -> decode ASR/REPLY/TTSREQ b64=; (2) nod then G1 dual-slot/diff/restore; (3) coordinate writer -> S2 restore P0 inlet",
+    "v72_hard_inherit_v83": "config/manifest MUST explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at; L2/L4 split; unchanged",
+    "guard_v83": "P88 6 READ-ONLY (4 ok + E/F pending) + X/Y/Z/AA/AB/AC 6 landing batches all ok + 1 independent verify SHA_MATCH 9/9 + repo sync ONLY; NO existing source/config/process change, NO new port/package/boot image/reboot/compile/install/model, NO /cfg, /world?set=, /patch, /reload, /play voice, zero new port, NO replay; evidence-first-nod-later active",
+    "design_index_v83_files": [
+      "v83_MI9_Frida异地备份落地与扩展穷举.md",
+      "state/CONFIG_INDEX.json section_37"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 84,
+  "ledger_offset": 85,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -874,6 +885,7 @@
     "v79": "~20 NEW-mark batches core ok exit=0; 2 [user_doc] inline [他源] split; 1 deletion attempt NOT LANDED by independent NEW-mark readback 52132b93aa37; READ-ONLY + repo sync only; no replay",
     "v80": "14 NEW-mark batches 11 ok exit=0 + 3+3 output-pending; READ-ONLY + repo sync only; no replay",
     "v81": "16 NEW-mark batches 14 ok exit=0 + 4 no-mark NEW-mark refill + 3 script-read-empty pending; READ-ONLY + repo sync only; no voice no replay",
-    "v82": "16 READ-ONLY batches 10 ok + 6 output-pending + 1 real landing write receipt ok + 2 NEW-mark readback ok; no write replay"
+    "v82": "16 READ-ONLY batches 10 ok + 6 output-pending + 1 real landing write receipt ok + 2 NEW-mark readback ok; no write replay",
+    "v83": "6 READ-ONLY (4 ok + 2 pending) + 6 landing batches all ok + 1 independent NEW-mark verify SHA_MATCH 9/9; P88FIX NOT-LANDED no replay; no device content change"
   }
 }
