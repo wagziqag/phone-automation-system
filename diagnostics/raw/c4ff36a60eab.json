@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:47:52Z",
+  "schema_version": "2",
+  "cmd_id": "c4ff36a60eab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c4ff36a60eab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V132D_BEGIN]\n[V132D_BEGIN]\n[TOP] 900 [EXT] [('py', 417), ('sh', 101), ('json', 73), ('wav', 55), ('jpg', 42), ('log', 40), ('b64', 23), ('out', 22), ('html', 20), ('raw', 15)]\n[MF] ADVANCE_MANIFEST_V131.json deleted= 418 bytes= 126574118 applied= True groups= {'C3': 276, 'C7': 139, 'C9': 3}\n[MF] ADVANCE_C2_MANIFEST_V131.json deleted= 5 bytes= 5910 applied= True groups= None\n[MF] S1_P0_MANIFEST_V131.json deleted= None bytes= None applied= True groups= None\n[STAGE] 429\n[C2_LEFT] 62 [BAK_LEFT] 2 [PNG] 0 [PYC] 0\n[GUARD] 1089 piper_total= 1062 tail= ['[Wed Dec 30 03:33:06 CST 2026] restart piper 18919', '[Wed Dec 30 03:33:46 CST 2026] restart piper 18919', '[Wed Dec 30 03:44:52 CST 2026] guard start (piper removed, edge-tts fallback)']\n[CFG] {\"mode\": \"vits\", \"max\": 10, \"sid\": 13, \"threads\": 4}\n[CHAIN] {'asr14': 200, 'vits18': 200, 'piper19': 'URLError', 'play11': 'URLError', 'kws50': 200, 'brain': 200, 'edge17': 200}\n[PROT] {'tts_cfg.json': 52, '99-tts.sh': 1044, 'wake_daemon.py': 22983, 'ttsd_piper2.py': 6443, 'collect.sh': 1135, 'l2dcap.sh': 1880, 'start-gateways.sh': 7339}\n[V132D_END]\nEND\n[V132D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:47:48Z",
+    "elapsed_ms": 217,
+    "cmd_sha256": "6da6ce31678fc757",
+    "cmd_len": 1929,
+    "cmd_head": "echo [V132D_BEGIN]; echo [V132D_BEGIN]; timeout 50 python3 -"
+  }
+}
