@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T15:17:21Z",
+  "schema_version": "2",
+  "cmd_id": "62c24cf62f07",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62c24cf62f07",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P87V_BEGIN\nHLOG\nVjcgUkVBRFkK\nPROC\nroot          1686     1   33484  22380 poll_schedule_timeout b6d2b440 S frida16\nu0_a34        7045   348 1554964 201640 SyS_epoll_wait b1630268 S com.xiaomi.micolauncher\nu0_a34        7572   348 1221612  71104 SyS_epoll_wait b1630268 S com.xiaomi.micolauncher:miot\nFPID\n1686 7045\n\nYB_P87V_END\nYB_P87V_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T15:17:17Z",
+    "elapsed_ms": 508,
+    "cmd_sha256": "998f085a07b1a37f",
+    "cmd_len": 337,
+    "cmd_head": "echo YB_P87V_BEGIN; echo HLOG; timeout 8 adb exec-out \"cat /"
+  }
+}
