@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V111C_BEGIN]; echo [V111C_BEGIN]; timeout 55 sh -c 'echo ---PROTECT---; for f in tts_cfg.json 99-tts.sh tts_guard.out CONFIG_MANIFEST.json world.json ttsd_piper2.py wake_daemon.py lx_boot.sh micguard.sh svc_guard.sh wguard.sh bootvoice.sh; do echo \"$f=$(stat -c %s $HOME/$f 2>/dev/null || echo -1)\"; done; echo ---REFHITS---; for f in ttsd_piper2.py wake_daemon.py worldmap.py ttsd_kokoro.py ttsd.py; do echo \"$f=$(grep -rl \"$f\" $HOME/*.sh $HOME/*.py 2>/dev/null | wc -l)\"; done; echo ---STAGES---; find $HOME -maxdepth 1 -type d -name \"*stage*\" -o -maxdepth 1 -type d -name \"*archive*\" 2>/dev/null | sed \"s|$HOME/||\" | tail -n 12; echo ---NONE---'; echo [V111C_END]; echo END; echo [V111C_END]; echo END"
+}
