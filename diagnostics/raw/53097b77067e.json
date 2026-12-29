@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:09:42Z",
+  "schema_version": "2",
+  "cmd_id": "53097b77067e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "53097b77067e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V98C_BEGIN]\n[V98C_BEGIN]\n---ROUTE---\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CapsuleAccessibilityService.java:222:        MemStore.estopSet(on);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1254:                hit = \"estop\"; MemStore.estopSet(true); ok = true;\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1256:                hit = \"resume\"; MemStore.estopSet(false); ok = true;\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1376:            MemStore.estopSet(true);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1385:            MemStore.estopSet(false);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/MemStore.java:286:    public static void estopSet(boolean on) {\n---HOTDIR---\nBOOT=\"page\":\"avatar.html\" BOOT=\"v\":1\nPERM=\"tier\":\"shizuku\" PERM=\"root\":false PERM=\"shizuku\":true PERM=\"a11y\":true PERM=\"ts\":1798531316078\nTRACE=0\nLOGS=/sdcard/Android/data/com.lx04.capsule/files/capsule.log /sdcard/Android/data/com.lx04.capsule/files/desk.log /sdcard/Android/data/com.lx04.capsule/files/probe.log /sdcard/Android/data/com.lx04.capsule/files/selfheal.log\n---FIXSTAGE---\nARCHIVE_MANIFEST.json FIX_MANIFEST.json bak_archive \n---NONE---\n[V98C_END]\nEND\n[V98C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:09:30Z",
+    "elapsed_ms": 427,
+    "cmd_sha256": "d81c1821f4260503",
+    "cmd_len": 616,
+    "cmd_head": "echo [V98C_BEGIN]; echo [V98C_BEGIN]; timeout 55 sh -c 'echo"
+  }
+}
