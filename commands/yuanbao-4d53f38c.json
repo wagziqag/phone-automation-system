@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84I_BEGIN; echo LXDEP; timeout 10 adb exec-out /data/data/com.termux/files/usr/bin/python3 -c \"import jieba,pypinyin;print(chr(79)+chr(75))\" 2>&1|head -3|cut -c1-120; echo SYL; timeout 8 adb exec-out ls -l /data/data/com.termux/files/home/syl2char2.json 2>/dev/null|cut -c1-100; echo YB_P84I_END; echo YB_P84I_SEND_END",
+  "cmd": "echo YB_P84I_BEGIN; echo LXDEP; timeout 10 adb exec-out /data/data/com.termux/files/usr/bin/python3 -c \"import jieba,pypinyin;print(chr(79)+chr(75))\" 2>&1|head -3|cut -c1-120; echo SYL; timeout 8 adb exec-out ls -l /data/data/com.termux/files/home/syl2char2.json 2>/dev/null|cut -c1-100; echo YB_P84I_END; echo YB_P84I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:18:05Z",
+  "request_id": "4d53f38c-a097-4ecc-8b4f-5c12622f9a46"
+}
