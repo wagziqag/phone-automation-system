@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:39:24Z",
+  "schema_version": "2",
+  "cmd_id": "cad8e1a8ec01",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cad8e1a8ec01",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135E_BEGIN]\n[V135E_BEGIN]\n[DUMP] ad2db13 com.lx04.capsule/.DesktopActivity filter 174e4a6 |       android.accessibilityservice.AccessibilityService: |         e394150 com.lx04.capsule/.CapsuleAccessibilityService filter f6407e8 |           Action: \"android.accessibilityservice.AccessibilityService\"\n[LOGCAT0] \n[MONKEY] rgs: [-p, com.lx04.capsule, 1] |  arg: \"-p\" |  arg: \"com.lx04.capsule\" |  arg: \"1\" | data=\"com.lx04.capsule\" | Events injected: 1 | ## Network stats: elapsed time=115ms (0ms mobile, 0ms wifi, 115ms not connected)\n[PS] u0_a56       15489   350 1174712  74848 SyS_epoll_wait a4a5d268 S com.lx04.capsule\n[PIDOF] 15489\n[LOGCAT1] 12-30 04:39:16.720   492  2348 V WindowManager: findFocusedWindow: Found new focus @ Window{a17521b u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity} | 12-30 04:39:16.725   492 13809 V WindowManager: findFocusedWindow: Found new focus @ Window{a17521b u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity} | 12-30 04:39:17.244   956   959 D GasService: pkg a:[com.lx04.capsule] [D] pid:15489 uid:10056 audio:0,_s:0 | 12-30 04:39:17.346   242   648 I BufferQueueProducer: [com.lx04.capsule/com.lx04.capsule.SettingsActivity#0](this:0xaf25b000,id:89,api:1,p:15489,c:242) queueBuffer: fps=1.63 dur=1224.47 max=1194.91 min=29.55\n[HTTP] ('URLError', '') ('URLError', '')\n[APP_OPS] SYSTEM_ALERT_WINDOW: allow\n[V135E_END]\nEND\n[V135E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:39:19Z",
+    "elapsed_ms": 11955,
+    "cmd_sha256": "97149e1c47e5f870",
+    "cmd_len": 1464,
+    "cmd_head": "echo [V135E_BEGIN]; echo [V135E_BEGIN]; timeout 55 python3 -"
+  }
+}
