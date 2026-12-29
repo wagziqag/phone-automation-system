@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V109B_BEGIN]; echo [V109B_BEGIN]; timeout 45 sh -c 'echo ---MODPROP---; adb shell \"su -c \\\"cat /data/adb/modules/lx04-overlay-gate/module.prop; echo ===; cat /data/adb/modules/lx04-tune/module.prop\\\"\"; echo ---MODFILES---; adb shell \"su -c \\\"ls -R /data/adb/modules/lx04-overlay-gate /data/adb/modules/lx04-tune | tail -n 26\\\"\"; echo ---FULLSCREEN---; adb shell \"dumpsys window 2>/dev/null | grep -i -E \\\"mPackageName=com.termux|mNumWindow=8\\\" | tail -n 4\"; echo ---NONE---'; echo [V109B_END]; echo END; echo [V109B_END]; echo END"
+}
