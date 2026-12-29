@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "531254f0351d",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V136F_BEGIN]\n[V136F_BEGIN]\n[DEVICE_ACT] ACT=$PKG/.DesktopActivity\n[MANIFEST] {'face': False, 'desktop': False, 'settings': True, 'voice': True, 'overlay': True, 'l2d': True, 'a11y': True}\n[SETTINGS] {'voice_btn': True, 'stage_btn': True, 'face_desktop_removed_comment': True}\n[FIX1_READBACK] []\n[ACTIONS] [{'act': 'fix1_overlay_owner', 'file': 'OverlayService.java', 'hit': 'a11yOn() let-go -> A11Y_OWNER gated'}, {'act': 'fix2_revive_target', 'file': 'service.sh', 'to': '.SettingsActivity'}, {'act': 'fix2_device_service_sh', 'out': ''}]\n[MF] 745\n[V136F_END]\nEND\n[V136F_END]\nEND\n",
+  "output_b64": "W1YxMzZGX0JFR0lOXQpbVjEzNkZfQkVHSU5dCltERVZJQ0VfQUNUXSBBQ1Q9JFBLRy8uRGVza3RvcEFjdGl2aXR5CltNQU5JRkVTVF0geydmYWNlJzogRmFsc2UsICdkZXNrdG9wJzogRmFsc2UsICdzZXR0aW5ncyc6IFRydWUsICd2b2ljZSc6IFRydWUsICdvdmVybGF5JzogVHJ1ZSwgJ2wyZCc6IFRydWUsICdhMTF5JzogVHJ1ZX0KW1NFVFRJTkdTXSB7J3ZvaWNlX2J0bic6IFRydWUsICdzdGFnZV9idG4nOiBUcnVlLCAnZmFjZV9kZXNrdG9wX3JlbW92ZWRfY29tbWVudCc6IFRydWV9CltGSVgxX1JFQURCQUNLXSBbXQpbQUNUSU9OU10gW3snYWN0JzogJ2ZpeDFfb3ZlcmxheV9vd25lcicsICdmaWxlJzogJ092ZXJsYXlTZXJ2aWNlLmphdmEnLCAnaGl0JzogJ2ExMXlPbigpIGxldC1nbyAtPiBBMTFZX09XTkVSIGdhdGVkJ30sIHsnYWN0JzogJ2ZpeDJfcmV2aXZlX3RhcmdldCcsICdmaWxlJzogJ3NlcnZpY2Uuc2gnLCAndG8nOiAnLlNldHRpbmdzQWN0aXZpdHknfSwgeydhY3QnOiAnZml4Ml9kZXZpY2Vfc2VydmljZV9zaCcsICdvdXQnOiAnJ31dCltNRl0gNzQ1CltWMTM2Rl9FTkRdCkVORApbVjEzNkZfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-29T21:10:11Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
