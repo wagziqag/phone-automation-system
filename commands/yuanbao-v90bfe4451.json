@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V90B_BEGIN]; echo [V90B_BEGIN]; timeout 55 sh -c 'echo ---MI9PERM---; grep -l -E \"Runtime.exec|Shizuku|perm.json|uid=0|/system/xbin/su\" $HOME/*.py 2>/dev/null | tail -n 12; echo ---COUNT---; grep -l -E \"Runtime.exec|Shizuku|perm.json\" $HOME/*.py 2>/dev/null | wc -l; echo ---CTL---; grep -n -i -E \"overlay|alert_window|悬浮|wakelock\" $HOME/haru_ctl.py 2>/dev/null | tail -n 10; echo ---NONE---'; echo [V90B_END]; echo END; echo [V90B_END]; echo END"
+}
