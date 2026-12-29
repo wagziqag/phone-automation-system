@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90F_BEGIN; echo CAPREF; timeout 8 adb exec-out \"grep -ac cap.js /data/local/tmp/hook_keep.sh /data/adb/service.d/98-lx-hook.sh 2>/dev/null\"; echo V15SIG; timeout 8 adb exec-out \"grep -anE \\\"MiAivsWrapper.addAsrAudioData|MiAivsWrapper.asrRequest|TtsPlayer.play|SpeechManager.setWakeup|SpeechManager.setNewSession\\\" /sdcard/MiKO/v13_methods.txt 2>/dev/null|head -12|base64 -w0\"; echo; echo YB_P90F_END; echo YB_P90F_SEND_END",
+  "cmd": "echo YB_P90F_BEGIN; echo CAPREF; timeout 8 adb exec-out \"grep -ac cap.js /data/local/tmp/hook_keep.sh /data/adb/service.d/98-lx-hook.sh 2>/dev/null\"; echo V15SIG; timeout 8 adb exec-out \"grep -anE \\\"MiAivsWrapper.addAsrAudioData|MiAivsWrapper.asrRequest|TtsPlayer.play|SpeechManager.setWakeup|SpeechManager.setNewSession\\\" /sdcard/MiKO/v13_methods.txt 2>/dev/null|head -12|base64 -w0\"; echo; echo YB_P90F_END; echo YB_P90F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:03:44Z",
+  "request_id": "d1fbc9da-54e7-4913-89e8-b43ab8deb972"
+}
