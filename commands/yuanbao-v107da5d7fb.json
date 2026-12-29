@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107D_BEGIN]; echo [V107D_BEGIN]; timeout 55 sh -c 'echo ---APPOP---; adb shell \"appops get com.lx04.capsule SYSTEM_ALERT_WINDOW 2>&1 | tail -n 2; appops get com.termux SYSTEM_ALERT_WINDOW 2>&1 | tail -n 2\"; echo ---AUDIO---; adb shell \"dumpsys media.audio_flinger 2>/dev/null | grep -i -E \\\"record|track\\\" | tail -n 6\"; echo ---WINDOW---; adb shell \"dumpsys window 2>/dev/null | grep -i -E \\\"capsule|termux|overlay\\\" | tail -n 8\"; echo ---MODULES---; su -c \"ls -l /data/adb/modules/ 2>/dev/null | tail -n 12\"; echo ---NONE---'; echo [V107D_END]; echo END; echo [V107D_END]; echo END"
+}
