@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:25:42Z",
+  "schema_version": "2",
+  "cmd_id": "b71dac1ecebe",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b71dac1ecebe",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79N_BEGIN\nSELFHEAL\n12-29 15:01:50 APPLY lv=3 revive_fail\n12-29 15:06:53 DOWN lv=2 avail=195 low=false\n12-29 15:06:53 SAMPLE avail=195 lv=2\n12-29 15:06:53 APPLY lv=2 revive_fail\n12-29 15:14:51 SAMPLE avail=236 lv=3\n12-29 15:14:52 APPLY lv=3 revive_fail\nPROC\n/proc/19536/cmdline /system/bin/sh -c for p in /proc/[0-9]*/cmdline; do c=$(tr \"\u0000\" \" \" <\n/proc/24840/cmdline /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/file\n/proc/29906/cmdline /system/bin/sh -c cd /data/data/com.termux/files/home/lx04 && setsid /\n/proc/29907/cmdline /data/data/com.termux/files/usr/bin/python3 ./agent_server.py\n/proc/30060/cmdline /system/bin/sh -c cd /data/data/com.termux/files/home && KWS_VAD_FLOOR\n/proc/30061/cmdline /data/data/com.termux/files/usr/bin/python3 ./kwsd2.py --pcm-dir /sdca\n/proc/30321/cmdline /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/file\nYB_P79N_END\nYB_P79N_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:25:37Z",
+    "elapsed_ms": 11159,
+    "cmd_sha256": "08add7fe9a122059",
+    "cmd_len": 452,
+    "cmd_head": "echo YB_P79N_BEGIN; echo SELFHEAL; timeout 12 adb exec-out t"
+  }
+}
