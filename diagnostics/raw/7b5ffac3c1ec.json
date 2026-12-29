@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:12:36Z",
+  "schema_version": "2",
+  "cmd_id": "7b5ffac3c1ec",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7b5ffac3c1ec",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136H_BEGIN]\n[V136H_BEGIN]\n[BB] BB=/data/adb/magisk/busybox\n[ -x \"$BB\" ] || BB=busybox\n[BACKUP] 427069\n[BUILD] cp=/data/data/com.termux/files/home/android-sdk/platforms/android-34/android.jar:/data/data/com.termux/files/home/_vosk_classes.jar:/data/data/com.termux/files/home/_vosk_build/jna/classes.jar\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\nclasses: 286\n[4] d8 (tools 35)\n[4b] verify classes\n  OK   RecServer\n  OK   RecProbe\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 417665\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 427069 Dec 30 05:12 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[DEX] {'FaceActivity': False, 'DesktopActivity': False, 'SettingsActivity': True, 'VoiceService': True, 'L2DOverlayService': True, 'OverlayService': True, 'CtlServer': True, 'PlayServer': True, 'CapsuleAccessibilityService': True, 'RecServer': True, 'RecProbe': True}\n[APK] 427069 [MF] 1268\n[V136H_END]\nEND\n[V136H_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:12:32Z",
+    "elapsed_ms": 13095,
+    "cmd_sha256": "737659ec69819fe5",
+    "cmd_len": 2202,
+    "cmd_head": "echo [V136H_BEGIN]; echo [V136H_BEGIN]; timeout 55 python3 -"
+  }
+}
