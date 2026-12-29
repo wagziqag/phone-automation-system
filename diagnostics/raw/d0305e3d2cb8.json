@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:18:19Z",
+  "schema_version": "2",
+  "cmd_id": "d0305e3d2cb8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d0305e3d2cb8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P81C_BEGIN\nSTARTKWS\nLP=$H/.kwsd2.lock\n  OP=$(cat \"$LP\" 2>/dev/null)\necho $$ > \"$LP\"\nexec $P/bin/python3 $H/kwsd2.py --pcm-dir \"$KWS_PCM_DIR\" --kw \"$KWS_KW\" --on-wake \"$KWS_ON_WAKE\" --log \"$KWS_LOG\" --seg \"$KWS_SEG\" --score \"$KWS_SCORE\" --t\nKWARGS\n/proc/1/cmdline\nYB_P81C_END\nYB_P81C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:18:15Z",
+    "elapsed_ms": 530,
+    "cmd_sha256": "a8e067979c4fa519",
+    "cmd_len": 311,
+    "cmd_head": "echo YB_P81C_BEGIN; H=/data/data/com.termux/files/home; echo"
+  }
+}
