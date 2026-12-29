@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79C_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo HB; timeout 8 adb exec-out cat $F/pcm/hb.json 2>/dev/null|head -c 230; echo; echo PCM; timeout 10 adb shell \"ls -t $F/pcm/seg_*.pcm 2>/dev/null|head -2\"; echo AGE; timeout 8 adb shell \"stat -c %Y $F/pcm/hb.json 2>/dev/null\"; echo NOW; date +%s; echo YB_P79C_END; echo YB_P79C_SEND_END",
+  "cmd": "echo YB_P79C_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo HB; timeout 8 adb exec-out cat $F/pcm/hb.json 2>/dev/null|head -c 230; echo; echo PCM; timeout 10 adb shell \"ls -t $F/pcm/seg_*.pcm 2>/dev/null|head -2\"; echo AGE; timeout 8 adb shell \"stat -c %Y $F/pcm/hb.json 2>/dev/null\"; echo NOW; date +%s; echo YB_P79C_END; echo YB_P79C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:08:08Z",
+  "request_id": "ceadb1dd-7232-4920-bbf5-093395b2c830"
+}
