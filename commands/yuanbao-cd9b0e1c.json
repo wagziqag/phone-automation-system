@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91O_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v2*.js /sdcard/MiKO/v2*.ev /sdcard/MiKO/boot.log 2>/dev/null\"|cut -c1-125; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v22.js 2>/dev/null\"|cut -c1-22; echo C; timeout 8 adb exec-out \"grep -acE \\\"18901|setWakeup|nlpTtsRequest|stopTts|addAsrAudioData|V22_READY\\\" /data/local/tmp/v22.js 2>/dev/null\"; echo HEAD; timeout 8 adb exec-out \"head -2 /data/local/tmp/v22.js 2>/dev/null|base64 -w0\"; echo; echo YB_P91O_END; echo YB_P91O_SEND_END",
+  "cmd": "echo YB_P91O_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v2*.js /sdcard/MiKO/v2*.ev /sdcard/MiKO/boot.log 2>/dev/null\"|cut -c1-125; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v22.js 2>/dev/null\"|cut -c1-22; echo C; timeout 8 adb exec-out \"grep -acE \\\"18901|setWakeup|nlpTtsRequest|stopTts|addAsrAudioData|V22_READY\\\" /data/local/tmp/v22.js 2>/dev/null\"; echo HEAD; timeout 8 adb exec-out \"head -2 /data/local/tmp/v22.js 2>/dev/null|base64 -w0\"; echo; echo YB_P91O_END; echo YB_P91O_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:59:31Z",
+  "request_id": "cd9b0e1c-9731-4fed-b804-6e449b64d433"
+}
