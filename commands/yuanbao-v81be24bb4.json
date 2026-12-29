@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V81B_BEGIN]; echo [V81B_BEGIN]; timeout 55 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/world.json; echo; echo ---CONF---; ls /sdcard/Android/data/com.lx04.capsule/files/conf/ | wc -l; grep -n -E \\\"state|single_variable|wiring_pending\\\" /sdcard/Android/data/com.lx04.capsule/files/conf/SCENE_ROUTE.json | head -n 8; echo ---RECOVER---; ls /sdcard/Android/data/com.lx04.capsule/files/ | grep -i recover\"'; echo [V81B_END]; echo END; echo [V81B_END]; echo END"
+}
