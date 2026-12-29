@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:19:11Z",
+  "schema_version": "2",
+  "cmd_id": "d2a4a12b1efb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d2a4a12b1efb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V99C_BEGIN]\n[V99C_BEGIN]\n[V99C_JSON] {\"asr\": {\"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\", \\\"pcm\\\": \\\"/sdcard/Android/data/com.lx04.\", \"s\": 200}, \"brain\": {\"b\": \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_cla\", \"s\": 200}, \"cfg\": 200, \"desk\": 200, \"dev\": 200, \"face\": 200, \"kokoro\": {\"b\": \"{\\\"kokoro\\\": true, \\\"cfg\\\": {\\\"mode\\\": \\\"piper\\\", \\\"max\\\": 6, \\\"sid\\\": 10, \\\"threads\\\": 4}, \\\"err\\\": null}\", \"s\": 200}, \"kws\": {\"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 45777, \\\"hits\\\": 0, \\\"last_rms\\\": 321.5, \\\"vad_rms\\\": 600}\", \"s\": 200}, \"piper\": {\"b\": \"URLError\", \"s\": 0}, \"vits\": {\"b\": \"ok\", \"s\": 200}, \"world\": 200}\n[V99C_END]\nEND\n[V99C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:19:08Z",
+    "elapsed_ms": 557,
+    "cmd_sha256": "624021b5b0be7d9c",
+    "cmd_len": 723,
+    "cmd_head": "echo [V99C_BEGIN]; echo [V99C_BEGIN]; timeout 30 python3 -c "
+  }
+}
