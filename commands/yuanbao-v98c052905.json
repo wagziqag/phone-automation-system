@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V98C_BEGIN]; echo [V98C_BEGIN]; timeout 55 sh -c 'echo ---PMPATH---; adb shell pm path com.lx04.capsule; echo ---DUMPSYS---; adb shell dumpsys package com.lx04.capsule | grep -E \"versionCode|versionName|firstInstallTime|lastUpdateTime|signatures|Signature\" | head -n 10; echo ---APK---; P=$(adb shell pm path com.lx04.capsule | tr -d \"\\r\" | sed \"s/package://\"); adb shell \"ls -l $P; unzip -l $P 2>/dev/null | tail -n 3\"; echo ---FILESDIR---; adb shell \"F=/sdcard/Android/data/com.lx04.capsule/files; ls \\$F | tr \\\"\\\\n\\\" \\\" \\\"; echo; ls \\$F/res | tr \\\"\\\\n\\\" \\\" \\\"\"; echo ---NONE---'; echo [V98C_END]; echo END; echo [V98C_END]; echo END"
+}
