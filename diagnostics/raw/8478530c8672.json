@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:24:37Z",
+  "schema_version": "2",
+  "cmd_id": "8478530c8672",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8478530c8672",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P89C_BEGIN\nBAK\ntotal 56016\n-rw-------. 1 u0_a264 u0_a264      496 Dec 30 03:08 98-lx-hook.sh\n-rw-------. 1 u0_a264 u0_a264     1811 Dec 30 03:10 MANIFEST.json\n-rw-------. 1 u0_a264 u0_a264     1520 Dec 30 03:04 cap.js\n-rw-------. 1 u0_a264 u0_a264 35338536 Dec 30 03:07 frida-inject\n-rw-------. 1 u0_a264 u0_a264 21906784 Dec 30 03:06 frida16\n-rw-------. 1 u0_a264 u0_a264      765 Dec 30 03:08 hook.js\n-rw-------. 1 u0_a264 u0_a264       98 Dec 30 03:08 hook2.js\n-rw-------. 1 u0_a264 u0_a264      214 Dec 30 03:08 hook3.js\n-rw-------. 1 u0_a264 u0_a264      601 Dec 30 03:08 hook_keep.sh\n-rw-------. 1 u0_a264 u0_a264      378 Dec 30 03:18 hook_keep_v2.sh\n-rw-------. 1 u0_a264 u0_a264      455 Dec 30 03:19 hook_keep_v21.sh\n-rw-------. 1 u0_a264 u0_a264     4440 Dec 30 03:08 v12.js\n-rw-------. 1 u0_a264 u0_a264     7167 Dec 30 03:18 v13.js\n-rw-------. 1 u0_a264 u0_a264    37670 Dec 30 03:18 v13_methods.txt\n-rw-------. 1 u0_a264 u0_a264     6660 Dec 30 03:18 v14.js\nSHA\nv13.js ba445466396f\nv14.js 8476ca3be8ba\nv13_methods.txt 71d0c4394fbd\nhook_keep_v21.sh 57d1d1e128ea\nMANIFEST\nV83_FRIDA_BACKUP 2 9 preserve\nYB_P89C_END\nYB_P89C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:24:34Z",
+    "elapsed_ms": 104,
+    "cmd_sha256": "fcfafcaf5c196945",
+    "cmd_len": 477,
+    "cmd_head": "echo YB_P89C_BEGIN; echo BAK; ls -l $HOME/frida_backup/ 2>/d"
+  }
+}
