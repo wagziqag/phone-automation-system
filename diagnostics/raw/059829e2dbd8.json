@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:15:01Z",
+  "schema_version": "2",
+  "cmd_id": "059829e2dbd8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "059829e2dbd8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V130B_BEGIN]\n[V130B_BEGIN]\n[TOP] 1301 [EXT] [('py', 541), ('json', 152), ('sh', 123), ('log', 63), ('zip', 63), ('wav', 58), ('jpg', 42), ('tgz', 25), ('out', 24), ('html', 22)]\n[C3] v_suffix_any= 181 bak= 68 zip= 63 tgz= 25 apk= 17\n[C6_TTS_CACHE] 11 pyc= 0\n[C7] 173 [C8_HIDDEN_FILES] 41 [HIDDEN_DIRS] 35\n[C2] 87 ge1M= 2 gt7d= 50\n[BIG_LOG] [(26112698, 'mic_bridge_run.log'), (1258996, 'lx04_utt.log'), (312628, 'devbus_boot.out'), (199411, 'llama_17b.out'), (136554, 'ear.log'), (92144, 'dsh_direct_boot.out')]\n[CHAIN] {'asr': 'URLError', 'vits': 200, 'kws': 200, 'brain': 200, 'edge17': 200}\n[V130B_END]\nEND\n[V130B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:14:54Z",
+    "elapsed_ms": 234,
+    "cmd_sha256": "f1009a70a6d22a14",
+    "cmd_len": 1854,
+    "cmd_head": "echo [V130B_BEGIN]; echo [V130B_BEGIN]; timeout 55 python3 -"
+  }
+}
