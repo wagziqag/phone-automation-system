@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V103B_BEGIN]; echo [V103B_BEGIN]; timeout 55 python3 -c '\nimport json,urllib.request as U,os\ndef g(u):\n try:\n  with U.urlopen(u,timeout=3) as r:return r.status,r.read(600).decode(\"utf-8\",\"ignore\")[:400]\n except Exception as e:return 0,type(e).__name__\nO={\"piper\":g(\"http://127.0.0.1:18919/health\"),\"cfg18915\":g(\"http://127.0.0.1:18915/cfg\")}\nH=os.path.expanduser(\"~/\");hits=[]\nfor f in (\"sherpa_tts_server.py\",\"ttsd_kokoro.py\",\"piper_frontend.py\"):\n p=H+f\n if os.path.isfile(p):\n  for i,l in enumerate(open(p,encoding=\"utf-8\",errors=\"ignore\"),1):\n   if any(k in l.lower() for k in (\"piper\",\"jieba\",\"pypinyin\",\"phonem\",\"lexicon\",\"espeak\",\"g2p\")):\n    hits.append(f+\":\"+str(i)+\":\"+l.strip()[:90])\nO[\"tts_hits\"]=hits[:22]\nprint(\"[V103B_JSON] \"+json.dumps(O,ensure_ascii=False,sort_keys=True)[:1400])\n' </dev/null; echo [V103B_END]; echo END; echo [V103B_END]; echo END"
+}
