@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T13:07:34Z",
+  "schema_version": "2",
+  "cmd_id": "418888e13163",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "418888e13163",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V119C_BEGIN]\n[V119C_BEGIN]\n[MANIFESTS] [('hygiene_v111.1', 97, 97, 0), ('hygiene_v114.1', 297, 297, 0), ('hygiene_v116.1', 86, 86, 0), ('hygiene_v117.1', 656, 656, 0), ('hygiene_v118.1', 2, 2, 0)]\n[TOTAL] moved= 1138 bytes= 85426233 deleted= 0\n[READBACK] top_files= 2034 stage_files= 955\n[T_LEFT] 55 yb_left= 1\n[PROT_OK] {'tts_cfg.json': 53, '99-tts.sh': 1044, 'wake_daemon.py': 22983, 'ttsd_piper2.py': 6443}\n[ZTSRC] 6754\n[CHAIN] {'asr': 200, 'vits': 200, 'kws': 200, 'brain': 200, 'edge17': 200}\n[V119C_END]\nEND\n[V119C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T13:07:28Z",
+    "elapsed_ms": 924,
+    "cmd_sha256": "f5d2036e866088e9",
+    "cmd_len": 1534,
+    "cmd_head": "echo [V119C_BEGIN]; echo [V119C_BEGIN]; timeout 50 python3 -"
+  }
+}
