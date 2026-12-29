@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "2aba8aa0eaeb",
+  "id": "f26a8d10614c",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V112D_BEGIN]\n[V112D_BEGIN]\n[READBACK] top_files= 2873 stage_files= 100 manifest_entries= 97 moved= 97 bytes= 1228309 deleted= 0\n[PROT_OK] {'tts_cfg.json': 53, '99-tts.sh': 1044, 'tts_guard.out': 19304, 'wake_daemon.py': 22983, 'ttsd_piper2.py': 6443}\n[ZTSRC] 6754\n[CHAIN] {'asr': 200, 'vits': 200, 'kws': 200, 'brain': 200, 'edge17': 200}\n[V112D_END]\nEND\n[V112D_END]\nEND\n",
-  "output_b64": "W1YxMTJEX0JFR0lOXQpbVjExMkRfQkVHSU5dCltSRUFEQkFDS10gdG9wX2ZpbGVzPSAyODczIHN0YWdlX2ZpbGVzPSAxMDAgbWFuaWZlc3RfZW50cmllcz0gOTcgbW92ZWQ9IDk3IGJ5dGVzPSAxMjI4MzA5IGRlbGV0ZWQ9IDAKW1BST1RfT0tdIHsndHRzX2NmZy5qc29uJzogNTMsICc5OS10dHMuc2gnOiAxMDQ0LCAndHRzX2d1YXJkLm91dCc6IDE5MzA0LCAnd2FrZV9kYWVtb24ucHknOiAyMjk4MywgJ3R0c2RfcGlwZXIyLnB5JzogNjQ0M30KW1pUU1JDXSA2NzU0CltDSEFJTl0geydhc3InOiAyMDAsICd2aXRzJzogMjAwLCAna3dzJzogMjAwLCAnYnJhaW4nOiAyMDAsICdlZGdlMTcnOiAyMDB9CltWMTEyRF9FTkRdCkVORApbVjExMkRfRU5EXQpFTkQK",
-  "stderr": "",
-  "received_at": "2026-12-29T11:36:15Z",
+  "output": "[V113A_BEGIN]\n[V113A_BEGIN]\n[V113A_END]\nEND\n[V113A_END]\nEND\n",
+  "output_b64": "W1YxMTNBX0JFR0lOXQpbVjExM0FfQkVHSU5dCltWMTEzQV9FTkRdCkVORApbVjExM0FfRU5EXQpFTkQK",
+  "stderr": "  File \"<string>\", line 9\n    print(\"[YB_OLDEST]\",sorted((int(NOW-os.path.getmtime(p)),os.path.basename(p)) for p in yb,reverse=True)[:6])\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: Generator expression must be parenthesized\n",
+  "received_at": "2026-12-29T11:53:41Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
