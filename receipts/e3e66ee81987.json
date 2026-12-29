@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e3e66ee81987",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "PF2_BEGIN\nPATCHED 39\n---PMLINE---\n39:  PM=$(timeout $T su -c 'md5sum $(pm path fansirsqi.xposed.sesame | sed \"s/package://\" | head -1)' </dev/null 2>/dev/null | cut -c1-12)\nVERIFY_BEGIN\nALIPAY_U999=2\nU0 fresh45=33 writer=10246 files=12072\nU999 fresh45=11 writer=99910246 files=17\n---LOGCAT---\nEND\n",
+  "output_b64": "UEYyX0JFR0lOClBBVENIRUQgMzkKLS0tUE1MSU5FLS0tCjM5OiAgUE09JCh0aW1lb3V0ICRUIHN1IC1jICdtZDVzdW0gJChwbSBwYXRoIGZhbnNpcnNxaS54cG9zZWQuc2VzYW1lIHwgc2VkICJzL3BhY2thZ2U6Ly8iIHwgaGVhZCAtMSknIDwvZGV2L251bGwgMj4vZGV2L251bGwgfCBjdXQgLWMxLTEyKQpWRVJJRllfQkVHSU4KQUxJUEFZX1U5OTk9MgpVMCBmcmVzaDQ1PTMzIHdyaXRlcj0xMDI0NiBmaWxlcz0xMjA3MgpVOTk5IGZyZXNoNDU9MTEgd3JpdGVyPTk5OTEwMjQ2IGZpbGVzPTE3Ci0tLUxPR0NBVC0tLQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-29T22:38:35Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
