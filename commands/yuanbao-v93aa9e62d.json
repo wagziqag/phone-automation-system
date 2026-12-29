@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V93A_BEGIN]; echo [V93A_BEGIN]; timeout 55 sh -c 'echo ---PERMCONSUMER---; grep -l -E \"perm.json|PERM_PROBE|\\\"tier\\\"|tier=\" $HOME/*.py $HOME/scripts/*.py 2>/dev/null | tail -n 16; echo ---GUARDS---; ls $HOME/ | grep -i -E \"guard|heal|watch|perm|tier|recover\" | tail -n 18; echo ---SELFHEAL---; tail -n 12 $HOME/selfheal.log 2>/dev/null; echo ---LXPERM---; adb shell \"grep -l -E \\\"perm.json|tier\\\" /sdcard/Android/data/com.lx04.capsule/files/*.py 2>/dev/null | tail -n 8\"; echo ---NONE---'; echo [V93A_END]; echo END; echo [V93A_END]; echo END"
+}
