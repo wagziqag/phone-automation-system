@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V138D_BEGIN]; echo [V138D_BEGIN]; timeout 55 python3 -u -c '\nimport os\nS=os.path.expanduser(\"~\")+\"/capsule/src/com/lx04/capsule\"\nL=open(S+\"/OverlayService.java\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\nprint(\"[OV]\",len(L))\nfor i in range(280,min(370,len(L))):print(\"[L]\",i+1,L[i].strip()[:135])\nM=open(S+\"/CapsuleMenu.java\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\nprint(\"[MENU_SHOW]\")\nfor i in list(range(85,101))+list(range(150,180)):\n if i<len(M):print(\"[M]\",i+1,M[i].strip()[:135])\n' </dev/null; echo [V138D_END]; echo END; echo [V138D_END]; echo END"
+}
