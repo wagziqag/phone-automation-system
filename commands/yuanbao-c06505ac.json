@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo \"=== SCOPE_CH_PROBE ts=$(date +%s) ===\"; kv(){ printf \"%-24s %s\\n\" \"$1\" \"$2\"; }; kv DB_FILE \"$(timeout 8 su -c \"ls -l /data/adb/lspd/config/modules_config.db\" </dev/null 2>/dev/null | head -1)\"; kv SQLITE3 \"$(timeout 8 su -c \"command -v sqlite3\" </dev/null 2>/dev/null | head -1)\"; kv ROWS \"$(timeout 8 su -c \"sqlite3 /data/adb/lspd/config/modules_config.db \\\"select mid||chr(47)||user_id from scope where mid=795;\\\"\" </dev/null 2>/dev/null | tr \"\\n\" \" \" | cut -c1-160)\"; echo \"=== END ===\"",
+  "cmd": "echo \"=== SCOPE_CH_PROBE ts=$(date +%s) ===\"; kv(){ printf \"%-24s %s\\n\" \"$1\" \"$2\"; }; kv DB_FILE \"$(timeout 8 su -c \"ls -l /data/adb/lspd/config/modules_config.db\" </dev/null 2>/dev/null | head -1)\"; kv SQLITE3 \"$(timeout 8 su -c \"command -v sqlite3\" </dev/null 2>/dev/null | head -1)\"; kv ROWS \"$(timeout 8 su -c \"sqlite3 /data/adb/lspd/config/modules_config.db \\\"select mid||chr(47)||user_id from scope where mid=795;\\\"\" </dev/null 2>/dev/null | tr \"\\n\" \" \" | cut -c1-160)\"; echo \"=== END ===\"",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:11:57Z",
+  "request_id": "c06505ac-48ad-425f-866f-c20156d443d8"
+}
