@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P82D_BEGIN; echo LIVE; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 145; echo; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 185; echo; echo CAPTAIL; timeout 10 adb exec-out tail -c 700 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null|tail -4|cut -c1-150; echo YB_P82D_END; echo YB_P82D_SEND_END",
+  "cmd": "echo YB_P82D_BEGIN; echo LIVE; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 145; echo; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 185; echo; echo CAPTAIL; timeout 10 adb exec-out tail -c 700 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null|tail -4|cut -c1-150; echo YB_P82D_END; echo YB_P82D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:30:12Z",
+  "request_id": "e26bd3ee-f95d-46a1-90cc-e864a8d6fa2c"
+}
