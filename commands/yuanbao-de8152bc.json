@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88AC_BEGIN; echo LS; ls -l $HOME/frida_backup/|cut -c1-130; echo VERIFY; python3 -c \"\nimport os,json,hashlib\nB=os.path.expanduser(\\\"~/frida_backup\\\");m=json.load(open(B+\\\"/MANIFEST.json\\\"));ok=0\nfor f,e in m[\\\"entries\\\"].items():\n d=open(B+\\\"/\\\"+f,\\\"rb\\\").read();v=(len(d)==e[\\\"size\\\"] and hashlib.sha256(d).hexdigest()[:12]==e[\\\"sha12\\\"]);ok+=v;print(f,e[\\\"sha12\\\"],e[\\\"size\\\"],\\\"OK\\\" if v else \\\"BAD\\\")\nprint(\\\"SHA_MATCH\\\",ok,\\\"/\\\",len(m[\\\"entries\\\"]))\n\" 2>&1|tail -12; echo YB_P88AC_END; echo YB_P88AC_SEND_END",
+  "cmd": "echo YB_P88AC_BEGIN; echo LS; ls -l $HOME/frida_backup/|cut -c1-130; echo VERIFY; python3 -c \"\nimport os,json,hashlib\nB=os.path.expanduser(\\\"~/frida_backup\\\");m=json.load(open(B+\\\"/MANIFEST.json\\\"));ok=0\nfor f,e in m[\\\"entries\\\"].items():\n d=open(B+\\\"/\\\"+f,\\\"rb\\\").read();v=(len(d)==e[\\\"size\\\"] and hashlib.sha256(d).hexdigest()[:12]==e[\\\"sha12\\\"]);ok+=v;print(f,e[\\\"sha12\\\"],e[\\\"size\\\"],\\\"OK\\\" if v else \\\"BAD\\\")\nprint(\\\"SHA_MATCH\\\",ok,\\\"/\\\",len(m[\\\"entries\\\"]))\n\" 2>&1|tail -12; echo YB_P88AC_END; echo YB_P88AC_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:11:35Z",
+  "request_id": "de8152bc-eef7-4144-a956-260ff68c5875"
+}
