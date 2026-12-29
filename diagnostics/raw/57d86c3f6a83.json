@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T15:06:29Z",
+  "schema_version": "2",
+  "cmd_id": "57d86c3f6a83",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "57d86c3f6a83",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V123B_BEGIN]\n[V123B_BEGIN]\n[READBACK] deleted= 1599 bytes= 109032790 reappeared= 0 irreversible= True\n[STAGE_FILES] 21 [MANIFESTS] 7\n[TOP] 1580 [T_LEFT] 0 [YB_LEFT] 1\n[PROT_OK] {'tts_cfg.json': 53, '99-tts.sh': 1044, 'wake_daemon.py': 22983, 'ttsd_piper2.py': 6443, 'collect.sh': 1135, 'l2dcap.sh': 1880}\n[ZTSRC] 6754\n[CHAIN] {'asr': 'URLError', 'vits': 200, 'kws': 200, 'brain': 200, 'edge17': 200}\n[V123B_END]\nEND\n[V123B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T15:06:25Z",
+    "elapsed_ms": 878,
+    "cmd_sha256": "8950a0613372e97d",
+    "cmd_len": 1501,
+    "cmd_head": "echo [V123B_BEGIN]; echo [V123B_BEGIN]; timeout 50 python3 -"
+  }
+}
