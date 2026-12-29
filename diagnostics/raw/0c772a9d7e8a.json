@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:44:03Z",
+  "schema_version": "2",
+  "cmd_id": "0c772a9d7e8a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c772a9d7e8a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_FR3\nZ_FRIDAMOD\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/jshook/JshookAssetLoader.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/web/js/varlet.js\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/web/js/semi-ui.min.js\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/jniLibs/x86/libchecker.so\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/jniLibs/arm64-v8a/libchecker.so\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/jniLibs/x86_64/libchecker.so\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/jniLibs/armeabi-v7a/libchecker.so\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/uv.lock\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/pyproject.toml\nZ_IMPORT\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/jshook/JshookAssetLoader.java:18: * filesDir/jshook/，供 JsHook / FridaMod 以真实文件路径加载\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/jshook/JshookAssetLoader.java:19: * （assets 非真实文件系统路径，无法被 JsHook/FridaMod 直接加载）。\nZ_CHECKERCPP\nZ_CPP\nZ_BANNED\nPKG_N 1\n   com.leo.xposed.xradiant\nZ_LAYERS\ndefense_layers {'at': 1798182105, 'layers': ['gate3.canary live semantic gate (pre-_post)', 'execute_dryrun C3 entry gate (fail-closed)', 'CooldownManager on NewRpcBridge (Java, already present)'], 'note': 'two Python gates + one Java gate; no new framework'}\nredlines ['no reverse-engineering risk SDK', 'no hook of risk decision function', 'no device fingerprint forgery', 'no C3 fund operations', 'no cross-account aggregation']\ngates {'whitelist_n': 621, 'canary_allow_risk': ['LOW', '低', ''], 'tick_budget': 3, 'tick_interval_s': 300, 'gate_tick_s': 1800, 'ledger_ttl_ok_s': 86400, 'offline_recover_ms': 600000, 'cooldown_flush_s': 30}\nquota {'daily_c2': 200, 'hour_c2': 20, 'per_30m_c2': 30, 'success_rate_band': [0.7, 0.92], 'persona_gap_ms': [800, 4800], 'note': 'empirical starting points; calibrate with own baseline', 'calibrated_by': 'active-window 0.76..0.83 matches empirical band 0.70..0.92', 'c2_hot_quota': {'hour': 8, 'daily': 60\nerror_classes {'RISK_BAN': 86400000, 'RISK_VERIFY': 3600000, 'AUTH_DENIED': 86400000, 'REMOTE_CLOSED': 1800000, 'NETWORK': 30000, 'RPC_UNSUPPORTED': -1, 'REMOTE_INVOKE': 3600000, 'EMPTY_RESPONSE': 60000, 'UNKNOWN': 3600000}\nbaseline {'source': 'cooldown_events.log + dryrun_history', 'span': '2025-12-15..2025-12-25', 'risk_verify_n': 25, 'risk_ban_n': 0, 'scope': 'method-only (never global)', 'hot_methods': {'useFarmFood': 14, 'cook': 3, 'familyEatTogether': 3, 'completeTask': 2, 'v1': 1, 'receive': 1}, 'active_window_rate': [0.\nshadow_result {'at': 1798177447, 'samples': 584, 'counts': {'C2_OTHER': 434, 'C1_READ': 137, 'C3_DENY': 8, 'C2_HOT': 5}, 'mode': 'offline_replay', 'replayed': True, 'norm': 'scope.method or last-segment', 'hot_rule': 'exact short-name only', 'note': 'shadow only; no live interception'}\nnormalization_finding {'at': END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:43:59Z",
+    "elapsed_ms": 973,
+    "cmd_sha256": "9f245dfd42c19740",
+    "cmd_len": 1401,
+    "cmd_head": "echo SES_FR3; H=/data/data/com.termux/files/home/Sesame-AG; "
+  }
+}
