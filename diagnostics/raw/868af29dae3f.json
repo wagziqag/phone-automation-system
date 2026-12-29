@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T11:03:42Z",
+  "schema_version": "2",
+  "cmd_id": "868af29dae3f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "868af29dae3f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107D_BEGIN]\n[V107D_BEGIN]\n---APPOP---\nError: No UID for com.lx04.capsule in user 0\nSYSTEM_ALERT_WINDOW: allow\n---AUDIO---\n            numTracks=1 writeErrors=0 underruns=3 overruns=5\n  Fast tracks: sMaxFastTracks=8 activeMask=0x1\n  2 Tracks of which 0 are active\nInput thread 0xb3c03200, name AudioIn_1E, tid 492, type 3 (RECORD):\n  Fast track available: no\n  1 Tracks of which 1 are active\n---WINDOW---\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@db8c8e6\n    mNumWindow=0 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@b2f471b\n    mPackageName=com.termux\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@4adb0b8\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@1c7e91\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@fd841f6\n    mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=false parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false\n    mPolicyVisibility=false mPolicyVisibilityAfterAnim=false mAppOpVisibility=true parentHidden=false mPermanentlyHidden=false mForceHideNonSystemOverlayWindow=false\n---MODULES---\n[V107D_END]\nEND\n[V107D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T11:03:36Z",
+    "elapsed_ms": 55034,
+    "cmd_sha256": "497b57639b817fd7",
+    "cmd_len": 589,
+    "cmd_head": "echo [V107D_BEGIN]; echo [V107D_BEGIN]; timeout 55 sh -c 'ec"
+  }
+}
