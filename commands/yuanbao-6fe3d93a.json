@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P89E_BEGIN; echo PORTS; for p in 18911 18912 18916 18917 18990; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 130; echo; echo FOUR; timeout 8 adb exec-out \"grep -acE \\\"WAKEUP_HANDLE|ASR_FINAL|PLAY_START|TTS_OVERRIDE\\\" /sdcard/MiKO/v14.ev 2>/dev/null\"; echo YB_P89E_END; echo YB_P89E_SEND_END",
+  "cmd": "echo YB_P89E_BEGIN; echo PORTS; for p in 18911 18912 18916 18917 18990; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 130; echo; echo FOUR; timeout 8 adb exec-out \"grep -acE \\\"WAKEUP_HANDLE|ASR_FINAL|PLAY_START|TTS_OVERRIDE\\\" /sdcard/MiKO/v14.ev 2>/dev/null\"; echo YB_P89E_END; echo YB_P89E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:26:32Z",
+  "request_id": "6fe3d93a-2f01-48a5-a92c-c7680540b30e"
+}
