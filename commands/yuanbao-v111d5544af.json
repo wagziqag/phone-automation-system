@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V111D_BEGIN]; echo [V111D_BEGIN]; timeout 55 sh -c 'echo ---CANDIDATES---; find $HOME -maxdepth 1 -type f -mtime +7 \\( -name \"*.bak*\" -o -name \"*.out\" -o -name \"*.log\" -o -name \"*.err\" -o -name \"*.tmp\" -o -name \"*.py.bak*\" \\) 2>/dev/null | sed \"s|$HOME/||\" | sort | tail -n 30; echo ---CANDCOUNT---; find $HOME -maxdepth 1 -type f -mtime +7 \\( -name \"*.bak*\" -o -name \"*.out\" -o -name \"*.log\" -o -name \"*.err\" -o -name \"*.tmp\" \\) 2>/dev/null | wc -l; echo ---NONE---'; echo [V111D_END]; echo END; echo [V111D_END]; echo END"
+}
