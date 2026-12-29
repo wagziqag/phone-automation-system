@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78K_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo L2DLOG; timeout 12 adb exec-out tail -c 30000 $F/capsule.log 2>/dev/null|grep -i l2d|tail -14|cut -c1-160; echo YB_P78K_END; echo YB_P78K_SEND_END",
+  "cmd": "echo YB_P78K_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo L2DLOG; timeout 12 adb exec-out tail -c 30000 $F/capsule.log 2>/dev/null|grep -i l2d|tail -14|cut -c1-160; echo YB_P78K_END; echo YB_P78K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:29:47Z",
+  "request_id": "f8f4cd3a-1228-45fe-b247-c1ad9fc20356"
+}
