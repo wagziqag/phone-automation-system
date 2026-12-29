@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "bb32b9d0080a",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P80A_BEGIN\nSINGLE\n603:def _single_instance():\n604-    \"\"\"绑定本地端口做单实例锁，避免看门狗与手工启动产生双实例\"\"\"\n605-    import socket as _st\n606-    s = _st.socket(_st.AF_INET, _st.SOCK_STREAM)\n607-    s.setsockopt(_st.SOL_SOCKET, _st.SO_REUSEADDR, 1)\n608-    try:\n609-        s.bind((\"127.0.0.1\", LOCK_PORT))\n610-        s.listen(1)\nFIXMUX\n327:def _fix_mux():\n328-    \"\"\"TTS/audioserver 切路由会把 PGA Mux 复位成 OPEN，麦克风随即全无信号（rms 掉到 15）。\n329-    每次聆听前重放 CH0/CH1，防复发。\"\"\"\n330-    import subprocess as sp\n331-    try:\n332-        sp.run([\"/system/bin/sh\", \"-c\",\n333-                '/system/bin/tinymix \"AIF TX Mux\" \"Analog MIC\"; '\n334-                '/system/bin/tinymix \"AIN Mux\" \"INT ADC\"; '\n335-                '/system/bin/tinymix \"Left PGA Mux\" CH0; '\n336-                '/system/bin/tinymix \"Right PGA Mux\" CH1; '\nYB_P80A_END\nYB_P80A_SEND_END\n",
+  "output_b64": "WUJfUDgwQV9CRUdJTgpTSU5HTEUKNjAzOmRlZiBfc2luZ2xlX2luc3RhbmNlKCk6CjYwNC0gICAgIiIi57uR5a6a5pys5Zyw56uv5Y+j5YGa5Y2V5a6e5L6L6ZSB77yM6YG/5YWN55yL6Zeo54uX5LiO5omL5bel5ZCv5Yqo5Lqn55Sf5Y+M5a6e5L6LIiIiCjYwNS0gICAgaW1wb3J0IHNvY2tldCBhcyBfc3QKNjA2LSAgICBzID0gX3N0LnNvY2tldChfc3QuQUZfSU5FVCwgX3N0LlNPQ0tfU1RSRUFNKQo2MDctICAgIHMuc2V0c29ja29wdChfc3QuU09MX1NPQ0tFVCwgX3N0LlNPX1JFVVNFQUREUiwgMSkKNjA4LSAgICB0cnk6CjYwOS0gICAgICAgIHMuYmluZCgoIjEyNy4wLjAuMSIsIExPQ0tfUE9SVCkpCjYxMC0gICAgICAgIHMubGlzdGVuKDEpCkZJWE1VWAozMjc6ZGVmIF9maXhfbXV4KCk6CjMyOC0gICAgIiIiVFRTL2F1ZGlvc2VydmVyIOWIh+i3r+eUseS8muaKiiBQR0EgTXV4IOWkjeS9jeaIkCBPUEVO77yM6bqm5YWL6aOO6ZqP5Y2z5YWo5peg5L+h5Y+377yIcm1zIOaOieWIsCAxNe+8ieOAggozMjktICAgIOavj+asoeiBhuWQrOWJjemHjeaUviBDSDAvQ0gx77yM6Ziy5aSN5Y+R44CCIiIiCjMzMC0gICAgaW1wb3J0IHN1YnByb2Nlc3MgYXMgc3AKMzMxLSAgICB0cnk6CjMzMi0gICAgICAgIHNwLnJ1bihbIi9zeXN0ZW0vYmluL3NoIiwgIi1jIiwKMzMzLSAgICAgICAgICAgICAgICAnL3N5c3RlbS9iaW4vdGlueW1peCAiQUlGIFRYIE11eCIgIkFuYWxvZyBNSUMiOyAnCjMzNC0gICAgICAgICAgICAgICAgJy9zeXN0ZW0vYmluL3RpbnltaXggIkFJTiBNdXgiICJJTlQgQURDIjsgJwozMzUtICAgICAgICAgICAgICAgICcvc3lzdGVtL2Jpbi90aW55bWl4ICJMZWZ0IFBHQSBNdXgiIENIMDsgJwozMzYtICAgICAgICAgICAgICAgICcvc3lzdGVtL2Jpbi90aW55bWl4ICJSaWdodCBQR0EgTXV4IiBDSDE7ICcKWUJfUDgwQV9FTkQKWUJfUDgwQV9TRU5EX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-29T07:56:17Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
