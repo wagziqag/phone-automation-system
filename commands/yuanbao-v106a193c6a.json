@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V106A_BEGIN]; echo [V106A_BEGIN]; timeout 55 sh -c 'C=$HOME/capsule; S=$HOME/capsule_clean_v105; echo ---VOSKBRIDGE---; sed -n \"1,32p\" $C/src/com/lx04/capsule/VoskBridge.java; echo ---JAVACLOG---; sed -n \"1,22p\" $S/build/javac.log; echo ---LIBS---; find $C -maxdepth 3 \\( -name \"*.jar\" -o -name \"*.aar\" -o -name \"libs\" \\) 2>/dev/null | tail -n 12; echo ---GEN---; ls $S/build/gen/com/lx04/capsule/ 2>/dev/null; echo ---PRODJAVAC---; grep -n -E \"javac|classpath|bootclasspath\" $C/build8.sh | head -n 6; echo ---NONE---'; echo [V106A_END]; echo END; echo [V106A_END]; echo END"
+}
