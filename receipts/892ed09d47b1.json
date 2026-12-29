@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "892ed09d47b1",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V85A_BEGIN]\n[V85A_BEGIN]\n4:v1 的问题：worldgen 自己构造完整 world 并 push 到 CtlServer，\n5:和 pairstep / game / wguard 抢写，互相覆盖，objects 无 name。\n8:  scene / note / greet / haru 的 mood+intent\n21:    with urllib.request.urlopen(url, timeout=timeout) as r:\n27:                \" id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER, gen INTEGER,\"\n39:    gen = int(evo.get(\"gen\") or 0)\n40:    con.execute(\"INSERT INTO snapshots(ts,gen,live,samples,hist) VALUES(?,?,?,?,?)\",\n41:                (int(time.time()), gen, json.dumps(live), len(evo.get(\"samples\") or []),\n42:                 json.dumps(evo.get(\"hist\") or [])))\n56:        \"greet\": GREETS[n % len(GREETS)] if n % 3 == 0 else \"\",\n61:    body = json.dumps(patch, ensure_ascii=False).encode()\n64:    with urllib.request.urlopen(req, timeout=12) as r:\n---SIZE---\n3458 /data/data/com.termux/files/home/worldgen.py\n[V85A_END]\nEND\n[V85A_END]\nEND\n",
+  "output_b64": "W1Y4NUFfQkVHSU5dCltWODVBX0JFR0lOXQo0OnYxIOeahOmXrumimO+8mndvcmxkZ2VuIOiHquW3seaehOmAoOWujOaVtCB3b3JsZCDlubYgcHVzaCDliLAgQ3RsU2VydmVy77yMCjU65ZKMIHBhaXJzdGVwIC8gZ2FtZSAvIHdndWFyZCDmiqLlhpnvvIzkupLnm7jopobnm5bvvIxvYmplY3RzIOaXoCBuYW1l44CCCjg6ICBzY2VuZSAvIG5vdGUgLyBncmVldCAvIGhhcnUg55qEIG1vb2QraW50ZW50CjIxOiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4odXJsLCB0aW1lb3V0PXRpbWVvdXQpIGFzIHI6CjI3OiAgICAgICAgICAgICAgICAiIGlkIElOVEVHRVIgUFJJTUFSWSBLRVkgQVVUT0lOQ1JFTUVOVCwgdHMgSU5URUdFUiwgZ2VuIElOVEVHRVIsIgozOTogICAgZ2VuID0gaW50KGV2by5nZXQoImdlbiIpIG9yIDApCjQwOiAgICBjb24uZXhlY3V0ZSgiSU5TRVJUIElOVE8gc25hcHNob3RzKHRzLGdlbixsaXZlLHNhbXBsZXMsaGlzdCkgVkFMVUVTKD8sPyw/LD8sPykiLAo0MTogICAgICAgICAgICAgICAgKGludCh0aW1lLnRpbWUoKSksIGdlbiwganNvbi5kdW1wcyhsaXZlKSwgbGVuKGV2by5nZXQoInNhbXBsZXMiKSBvciBbXSksCjQyOiAgICAgICAgICAgICAgICAganNvbi5kdW1wcyhldm8uZ2V0KCJoaXN0Iikgb3IgW10pKSkKNTY6ICAgICAgICAiZ3JlZXQiOiBHUkVFVFNbbiAlIGxlbihHUkVFVFMpXSBpZiBuICUgMyA9PSAwIGVsc2UgIiIsCjYxOiAgICBib2R5ID0ganNvbi5kdW1wcyhwYXRjaCwgZW5zdXJlX2FzY2lpPUZhbHNlKS5lbmNvZGUoKQo2NDogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0xMikgYXMgcjoKLS0tU0laRS0tLQozNDU4IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3dvcmxkZ2VuLnB5CltWODVBX0VORF0KRU5ECltWODVBX0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T02:37:37Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
