@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:43:32Z",
+  "schema_version": "2",
+  "cmd_id": "6d1b3cee767f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6d1b3cee767f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V99A_BEGIN]\n[V99A_BEGIN]\n---BUILD8TAIL---\necho \"[4b] verify classes\"\nfor C in RecServer RecProbe DesktopActivity FaceActivity CapsuleAccessibilityService; do\n  if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; fi\ndone\necho \"[5] package\"\npython3 - \"$OUT\" <<'EOF'\nimport sys, zipfile, shutil, os\nout = sys.argv[1]\nsrc = os.path.join(out, 'base.apk'); dst = os.path.join(out, 'unsigned.apk')\nshutil.copy(src, dst)\nwith zipfile.ZipFile(dst, 'a', zipfile.ZIP_DEFLATED) as z:\n    z.write(os.path.join(out, 'dex', 'classes.dex'), 'classes.dex')\nprint('packed', os.path.getsize(dst))\nEOF\n\necho \"[6] align + sign\"\n$ZA -f 4 $OUT/unsigned.apk $OUT/aligned.apk\n$BT/apksigner sign --ks \"$KS\" --ks-pass pass:android --key-pass pass:android \\\n  --v1-signing-enabled true --v2-signing-enabled true \\\n  --out $OUT/capsule.apk $OUT/aligned.apk\necho \"KEYSTORE=$KS\"\nls -l $OUT/capsule.apk\necho DONE\n---BUILDOUT---\n-rw-------. 1 u0_a264 u0_a264 3713551 Dec 29 14:29 /data/data/com.termux/files/home/capsule/build/aligned.apk\n-rw-------. 1 u0_a264 u0_a264  259463 Dec 29 14:29 /data/data/com.termux/files/home/capsule/build/base.apk\n-rw-------. 1 u0_a264 u0_a264 3724500 Dec 29 14:29 /data/data/com.termux/files/home/capsule/build/capsule.apk\n-rw-------. 1 u0_a264 u0_a264 3713551 Dec 29 14:29 /data/data/com.termux/files/home/capsule/build/unsigned.apk\n---PATCHMANIFEST---\nimport re, shutil, sys\np = '/data/data/com.termux/files/home/capsule/AndroidManifest.xml'\ns = open(p, encoding='utf-8').read()\nshutil.copy(p, p + '.bak_face')\nif '.FaceActivity' in s:\n    print('ALREADY')\nelse:\n    add = ('\\n        <activity android:name=\".FaceActivity\" android:exported=\"true\"'\n           ' android:launchMode=\"singleTop\" android:screenOrientation=\"landscape\"'\n           ' android:configChanges=\"orientation|screenSize|keyboardHidden\"'\n           ' android:excludeFromRecents=\"true\"'\n           ' android:theme=\"@android:style/Theme.Translucent.NoTitleBar\"></activity>\\n')\n    i = s.rindex('</application>')\n    s = s[:i] + add + s[i:]\n    open(p, 'w', encoding='utf-8').write(s)\n    print('PATCHED')\nprint('HAS_FACE_ACT:', '.FaceActivity' in open(p, encoding='utf-8').read())\n---NONE---\n[V99A_END]\nEND\n[V99A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:43:28Z",
+    "elapsed_ms": 80,
+    "cmd_sha256": "aa45a47f7cf2bc16",
+    "cmd_len": 315,
+    "cmd_head": "echo [V99A_BEGIN]; echo [V99A_BEGIN]; timeout 55 sh -c 'C=$H"
+  }
+}
