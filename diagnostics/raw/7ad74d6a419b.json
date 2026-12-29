@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:09:31Z",
+  "schema_version": "2",
+  "cmd_id": "7ad74d6a419b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7ad74d6a419b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P94I_BEGIN\nFIND\n-rw-rw-rw- 1 root root 3633 2026-12-30 07:05 /data/local/tmp/pcm_stream.py\nRAW\nPS\nroot          3265  2924  217516  16112 poll_schedule_timeout b6314440 S python3\nroot          3277  2936   20580   4508 poll_schedule_timeout a851c440 S python3\nroot          3520     1   35532   2008 poll_schedule_timeout b4e97440 S frida16\nroot          8451     1   22008  15996 hrtimer_nanosleep aa060068 S python3\nroot          8463     1   20300  15820 poll_schedule_timeout b4cea440 S python3\nYB_P94I_END\nYB_P94I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:09:28Z",
+    "elapsed_ms": 500,
+    "cmd_sha256": "97cc55efbb97588d",
+    "cmd_len": 410,
+    "cmd_head": "echo YB_P94I_BEGIN; echo FIND; timeout 8 adb exec-out \"ls -l"
+  }
+}
