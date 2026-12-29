@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T13:09:11Z",
+  "schema_version": "2",
+  "cmd_id": "cc221c1a44b0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cc221c1a44b0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V120A_BEGIN]\n[V120A_BEGIN]\n[CLUSTER] t= 55 ref_src= 34 cluster= 81 outside_scripts= 743\n[OUTSIDE_REFS] 2 ['collect.sh', 'l2dcap.sh']\n[V120A_END]\nEND\n[V120A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T13:09:02Z",
+    "elapsed_ms": 173,
+    "cmd_sha256": "bf8d04a4fb427a22",
+    "cmd_len": 1185,
+    "cmd_head": "echo [V120A_BEGIN]; echo [V120A_BEGIN]; timeout 55 python3 -"
+  }
+}
