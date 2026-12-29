@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86F_BEGIN; echo M9ASSET; ls -l $HOME/*.js $HOME/*frida* $HOME/*inject* 2>/dev/null|head -12|cut -c1-130; echo MOD; timeout 10 adb shell \"ls -lR /data/adb/modules/lx04-overlay-gate/ 2>/dev/null\"|head -18|cut -c1-130; echo YB_P86F_END; echo YB_P86F_SEND_END",
+  "cmd": "echo YB_P86F_BEGIN; echo M9ASSET; ls -l $HOME/*.js $HOME/*frida* $HOME/*inject* 2>/dev/null|head -12|cut -c1-130; echo MOD; timeout 10 adb shell \"ls -lR /data/adb/modules/lx04-overlay-gate/ 2>/dev/null\"|head -18|cut -c1-130; echo YB_P86F_END; echo YB_P86F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T14:56:55Z",
+  "request_id": "4f7122c7-8e7b-408e-88b6-7e0e77dcfbf2"
+}
