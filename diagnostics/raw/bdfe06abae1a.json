@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:38:32Z",
+  "schema_version": "2",
+  "cmd_id": "bdfe06abae1a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bdfe06abae1a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V103B_BEGIN]\n[V103B_BEGIN]\n[V103B_JSON] {\"cfg18915\": [200, \"{\\\"cfg\\\": {\\\"mode\\\": \\\"kokoro\\\", \\\"max\\\": 10, \\\"sid\\\": 13, \\\"threads\\\": 4}, \\\"kokoro\\\": true, \\\"speakers\\\": 103, \\\"need_restart\\\": false}\"], \"piper\": [0, \"URLError\"], \"tts_hits\": [\"sherpa_tts_server.py:5:c=S.OfflineTtsConfig(model=S.OfflineTtsModelConfig(vits=S.OfflineTtsVitsModelConfig(model=\", \"ttsd_kokoro.py:34:PIPER = \\\"http://127.0.0.1:18919/tts\\\"\", \"ttsd_kokoro.py:37:\\\"mode\\\": \\\"piper\\\",       # piper | kokoro | hybrid | vits | edge | auto\", \"ttsd_kokoro.py:89:data_dir=f\\\"{KD}/espeak-ng-data\\\",\", \"ttsd_kokoro.py:92:lexicon=f\\\"{KD}/lexicon-us-en.txt,{KD}/lexicon-zh.txt\\\",\", \"ttsd_kokoro.py:189:def try_piper(text, wav):\", \"ttsd_kokoro.py:192:r = urllib.request.urlopen(PIPER + \\\"?text=\\\" + q, timeout=15)\", \"ttsd_kokoro.py:199:print(\\\"PIPER_FALL \\\" + repr(e)[:100], flush=True)\", \"ttsd_kokoro.py:210:if (not EDGE_ONLY) and CFG.get(\\\"mode\\\") in (\\\"piper\\\", \\\"auto\\\"):\", \"ttsd_kokoro.py:211:if try_piper(text, wav):\", \"ttsd_kokoro.py:212:return wav, \\\"piper\\\"\", \"ttsd_kokoro.py:273:if \\\"mode\\\" in q and q[\\\"mode\\\"] in (\\\"kokoro\\\", \\\"hybrid\\\", \\\"vits\\\", \\\"piper\\\", \\\"auto\\\", \\\"edge\\\"):\", \"ttsd_kokoro.py:331:if CFG.get(\\\"mode\\\") in (\\\"piper\\\", \\\"vits\\\"):\"]}\n[V103B_END]\nEND\n[V103B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:38:25Z",
+    "elapsed_ms": 169,
+    "cmd_sha256": "78341ea52addfe72",
+    "cmd_len": 871,
+    "cmd_head": "echo [V103B_BEGIN]; echo [V103B_BEGIN]; timeout 55 python3 -"
+  }
+}
