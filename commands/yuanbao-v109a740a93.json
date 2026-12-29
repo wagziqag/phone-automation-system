@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V109A_BEGIN]; echo [V109A_BEGIN]; timeout 45 sh -c 'echo ---GUARDOUT---; tail -n 22 $HOME/tts_guard.out; echo ---99TTS---; find $HOME -maxdepth 3 -name \"99-tts.sh\" 2>/dev/null | sed \"s|$HOME/||\" | tail -n 3; echo ---BITS---; grep -n -E \"18919|piper|ttsd|setsid|nohup|restart\" $HOME/99-tts.sh $HOME/svc_guard.sh 2>/dev/null | tail -n 22; echo ---NONE---'; echo [V109A_END]; echo END; echo [V109A_END]; echo END"
+}
