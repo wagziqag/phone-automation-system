@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P81G_BEGIN; echo KWSSRC; grep -n -E \"vad_rms|hits|fire|keywords|kw1|score|threshold\" $HOME/kws_server.py 2>/dev/null|head -20|cut -c1-160; echo YB_P81G_END; echo YB_P81G_SEND_END",
+  "cmd": "echo YB_P81G_BEGIN; echo KWSSRC; grep -n -E \"vad_rms|hits|fire|keywords|kw1|score|threshold\" $HOME/kws_server.py 2>/dev/null|head -20|cut -c1-160; echo YB_P81G_END; echo YB_P81G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:23:39Z",
+  "request_id": "589f31d7-145a-4f87-925a-0c3c19cb5e67"
+}
