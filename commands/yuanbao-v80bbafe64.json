@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V80B_BEGIN]; echo [V80B_BEGIN]; timeout 55 sh -c 'adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/conf/SCENE_ROUTE.json; echo ---; cat /sdcard/Android/data/com.lx04.capsule/files/scene.json; echo ---; ls /sdcard/Android/data/com.lx04.capsule/files/res/\"'; echo [V80B_END]; echo END; echo [V80B_END]; echo END"
+}
