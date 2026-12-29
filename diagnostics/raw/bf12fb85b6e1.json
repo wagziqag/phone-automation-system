@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:01:35Z",
+  "schema_version": "2",
+  "cmd_id": "bf12fb85b6e1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bf12fb85b6e1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P94D_BEGIN\nCACHE\nWAV\n-rw-rw---- 1 root sdcard_rw 26008 2026-12-23 12:47 /sdcard/LX04/ack.wav\n-rw-rw---- 1 root sdcard_rw  6444 2026-12-22 19:43 /sdcard/LX04/ding.wav\n-rw-rw---- 1 root sdcard_rw  8078 2026-12-30 03:25 /sdcard/MiKO/ding.wav\nYB_P94D_END\nYB_P94D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:01:31Z",
+    "elapsed_ms": 301,
+    "cmd_sha256": "5bb795fe25ce484b",
+    "cmd_len": 326,
+    "cmd_head": "echo YB_P94D_BEGIN; echo CACHE; timeout 8 adb exec-out \"ls -"
+  }
+}
