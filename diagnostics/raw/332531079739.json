@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:30:32Z",
+  "schema_version": "2",
+  "cmd_id": "332531079739",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "332531079739",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P85C_BEGIN\nYB_P85C_END\nYB_P85C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:30:25Z",
+    "elapsed_ms": 34,
+    "cmd_sha256": "e2af4b1612427d03",
+    "cmd_len": 138,
+    "cmd_head": "echo YB_P85C_BEGIN; grep -n -A12 \"def defix\" $HOME/ttsd_pipe"
+  }
+}
