@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V117C_BEGIN]; echo [V117C_BEGIN]; timeout 55 sh -c 'H=$HOME; echo ---T13_NAMES---; ls $H/t13* $H/t9b* $H/t12* $H/t5b* 2>/dev/null | sed \"s|$H/||\" | tail -n 30; echo ---WHOREFS---; grep -lF \"t13_a.png\" $H/*.sh $H/*.py 2>/dev/null | sed \"s|$H/||\" | tail -n 8; echo ---OLDSTAGE---; ls $H/hygiene_stage_v111/ARCHIVE_MANIFEST* 2>/dev/null | sed \"s|$H/||\"; echo ---NONE---'; echo [V117C_END]; echo END; echo [V117C_END]; echo END"
+}
