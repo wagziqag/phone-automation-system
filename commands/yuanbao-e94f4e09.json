@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84B_BEGIN; echo SDCARD; timeout 10 adb shell ls -l /sdcard/ 2>/dev/null|grep -iE \"termux|backup|bak|home|zerot\"|head -14|cut -c1-135; echo LXHOME; timeout 10 adb shell ls /data/data/com.termux/files/home/ 2>/dev/null|grep -iE \"audio|record|full|overlay|screen|render|termux|zerot|apk|so\"|head -14|cut -c1-110; echo YB_P84B_END; echo YB_P84B_SEND_END",
+  "cmd": "echo YB_P84B_BEGIN; echo SDCARD; timeout 10 adb shell ls -l /sdcard/ 2>/dev/null|grep -iE \"termux|backup|bak|home|zerot\"|head -14|cut -c1-135; echo LXHOME; timeout 10 adb shell ls /data/data/com.termux/files/home/ 2>/dev/null|grep -iE \"audio|record|full|overlay|screen|render|termux|zerot|apk|so\"|head -14|cut -c1-110; echo YB_P84B_END; echo YB_P84B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T12:08:33Z",
+  "request_id": "e94f4e09-4018-42da-8fd0-ae16439e4707"
+}
