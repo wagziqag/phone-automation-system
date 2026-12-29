@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:47:56Z",
+  "schema_version": "2",
+  "cmd_id": "482471c263f4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "482471c263f4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V106A_BEGIN]\n[V106A_BEGIN]\n---VOSKBRIDGE---\npackage com.lx04.capsule;\nimport org.vosk.Model;\nimport org.vosk.Recognizer;\nimport org.vosk.android.SpeechService;\nimport org.vosk.android.RecognitionListener;\nimport org.json.JSONObject;\npublic class VoskBridge {\n  private static SpeechService svc; private static Model model; private static Recognizer rec;\n  private static android.content.Context lastCtx; private static String lastModel;\n  private static long autoStopMs = 0;\n  private static final android.os.Handler HND =\n      new android.os.Handler(android.os.Looper.getMainLooper());\n  private static final Runnable AUTO_STOP = new Runnable() {\n    public void run() {\n      android.util.Log.i(\"VOSK\", \"auto_stop fired ms=\" + autoStopMs);\n      stop();\n    }\n  };\n  public static synchronized String start(android.content.Context c, String mp, String g, long ms) {\n    try {\n      if (svc != null) return \"already\";\n      lastCtx = c; lastModel = mp; autoStopMs = ms;\n      model = new Model(mp);\n      rec = new Recognizer(model, 16000.0f);\n      if (g != null && g.length() > 2) rec.setGrammar(g);\n      svc = new SpeechService(rec, 16000.0f);\n      svc.startListening(new RecognitionListener() {\n        public void onPartialResult(String s) {}\n        public void onResult(String s) { onText(s); }\n        public void onFinalResult(String s) { onText(s); }\n        public void onError(Exception e) { android.util.Log.e(\"VOSK\", \"err \" + e); }\n        public void onTimeout() {}\n---JAVACLOG---\n/data/data/com.termux/files/home/capsule_clean_v105/src/com/lx04/capsule/VoskBridge.java:2: error: package org.vosk does not exist\nimport org.vosk.Model;\n               ^\n/data/data/com.termux/files/home/capsule_clean_v105/src/com/lx04/capsule/VoskBridge.java:3: error: package org.vosk does not exist\nimport org.vosk.Recognizer;\n               ^\n/data/data/com.termux/files/home/capsule_clean_v105/src/com/lx04/capsule/VoskBridge.java:4: error: package org.vosk.android does not exist\nimport org.vosk.android.SpeechService;\n                       ^\n/data/data/com.termux/files/home/capsule_clean_v105/src/com/lx04/capsule/VoskBridge.java:5: error: package org.vosk.android does not exist\nimport org.vosk.android.RecognitionListener;\n                       ^\n/data/data/com.termux/files/home/capsule_clean_v105/src/com/lx04/capsule/VoskBridge.java:8: error: cannot find symbol\n  private static SpeechService svc; private static Model model; private static Recognizer rec;\n                 ^\n  symbol:   class SpeechService\n  location: class VoskBridge\n/data/data/com.termux/files/home/capsule_clean_v105/src/com/lx04/capsule/VoskBridge.java:8: error: cannot find symbol\n  private static SpeechService svc; private static Model model; private static Recognizer rec;\n                                                   ^\n  symbol:   class Model\n  location: class VoskBridge\n---LIBS---\n---GEN---\nR.java\n---PRODJAVAC---\n26:echo \"[3] javac\"\n29:javac -nowarn -encoding UTF-8 -source 8 -target 8 -classpath \"$JAR\" -bootclasspath \"$JAR\" -d $OUT/classes @$OUT/sources.txt > $OUT/javac.log 2>&1\n32:grep -E 'error:' $OUT/javac.log | head -5 || true\n---NONE---\n[V106A_END]\nEND\n[V106A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:47:49Z",
+    "elapsed_ms": 100,
+    "cmd_sha256": "d5f3291c3f9fe6a6",
+    "cmd_len": 580,
+    "cmd_head": "echo [V106A_BEGIN]; echo [V106A_BEGIN]; timeout 55 sh -c 'C="
+  }
+}
