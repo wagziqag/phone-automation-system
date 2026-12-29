@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V95A_BEGIN]; echo [V95A_BEGIN]; timeout 55 sh -c 'P=$HOME/capsule/src/com/lx04/capsule/PermProbe.java; echo ---PERMJAVA---; sed -n \"1,95p\" $P; echo ---OVERLAYHOOK---; sed -n \"340,356p\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java; echo ---CALLER---; sed -n \"1150,1162p\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java; echo ---NONE---'; echo [V95A_END]; echo END; echo [V95A_END]; echo END"
+}
