@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T03:20:00Z",
+  "schema_version": "2",
+  "cmd_id": "cc3329d9cfe2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cc3329d9cfe2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P77G_BEGIN\nROOTSTATE\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_\nSVC_D\n99-lx-sayd.sh\n99-lx-sayd.sh.bak_s1\n99-lx-sayd.sh.bak_s10\n99-lxvoice.sh\n99-lxvoice.sh.bak.20261210\n99-lxvoice.sh.bak.v7.1796884249\nAPKPATH\npackage:/data/app/com.lx04.capsule-Geo6BKgDs03yHVKvtiSnHw==/base.apk\nYB_P77G_END\nYB_P77G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T03:19:51Z",
+    "elapsed_ms": 5827,
+    "cmd_sha256": "483dd7ee4a645552",
+    "cmd_len": 287,
+    "cmd_head": "echo YB_P77G_BEGIN; echo ROOTSTATE; timeout 10 adb shell id "
+  }
+}
