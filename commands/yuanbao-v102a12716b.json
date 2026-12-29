@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V102A_BEGIN]; echo [V102A_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; for f in $D/*.java; do echo \"== $(basename $f) $(stat -c %s $f)B ==\"; sed -n \"1,7p\" $f | grep -E \"^/\\*|^\\s*\\*|package|import\" | head -n 4; done; echo ---NONE---'; echo [V102A_END]; echo END; echo [V102A_END]; echo END"
+}
