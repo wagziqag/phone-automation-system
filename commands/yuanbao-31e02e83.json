@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84I_BEGIN; echo AUDIO; grep -n -E \"AudioRecord|audio_record|armeabi|fullscreen|overlay|Surface\" $HOME/kwsd2.py $HOME/patch7.py 2>/dev/null|head -18|cut -c1-155; echo SO; ls -l $HOME/*.apk 2>/dev/null|tail -6|cut -c1-130; echo YB_P84I_END; echo YB_P84I_SEND_END",
+  "cmd": "echo YB_P84I_BEGIN; echo AUDIO; grep -n -E \"AudioRecord|audio_record|armeabi|fullscreen|overlay|Surface\" $HOME/kwsd2.py $HOME/patch7.py 2>/dev/null|head -18|cut -c1-155; echo SO; ls -l $HOME/*.apk 2>/dev/null|tail -6|cut -c1-130; echo YB_P84I_END; echo YB_P84I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T12:19:19Z",
+  "request_id": "31e02e83-e486-4748-bd76-0eb933318b5d"
+}
