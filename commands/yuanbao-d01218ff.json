@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo SEG; timeout 12 adb shell \"ls -lt $F/pcm/seg_*.pcm 2>/dev/null\"|head -5|cut -c1-135; echo NON_SIL; timeout 12 adb exec-out tail -c 9000 $F/daemon.out 2>/dev/null|grep -oE \"NON-SIL r=[0-9]+|\\[win\\] segs=[0-9]+|asr-listen|\\[ask\\]|say \" |tail -14; echo CAPSULELOG; timeout 12 adb exec-out tail -c 1200 $F/capsule.log 2>/dev/null|tail -5|cut -c1-145; echo YB_P79D_END; echo YB_P79D_SEND_END",
+  "cmd": "echo YB_P79D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo SEG; timeout 12 adb shell \"ls -lt $F/pcm/seg_*.pcm 2>/dev/null\"|head -5|cut -c1-135; echo NON_SIL; timeout 12 adb exec-out tail -c 9000 $F/daemon.out 2>/dev/null|grep -oE \"NON-SIL r=[0-9]+|\\[win\\] segs=[0-9]+|asr-listen|\\[ask\\]|say \" |tail -14; echo CAPSULELOG; timeout 12 adb exec-out tail -c 1200 $F/capsule.log 2>/dev/null|tail -5|cut -c1-145; echo YB_P79D_END; echo YB_P79D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:27:16Z",
+  "request_id": "d01218ff-7967-4c70-949d-0892e353ada3"
+}
