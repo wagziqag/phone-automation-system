@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:43:19Z",
+  "schema_version": "2",
+  "cmd_id": "e7749d88b9c0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e7749d88b9c0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V132A_BEGIN]\n[V132A_BEGIN]\n[CFG] {\"mode\": \"vits\", \"max\": 10, \"sid\": 13, \"threads\": 4}\n[GUARD_PROC] []\n[GUARD] 1088 piper= 1062 tail= ['[Wed Dec 30 03:32:26 CST 2026] restart piper 18919', '[Wed Dec 30 03:33:06 CST 2026] restart piper 18919', '[Wed Dec 30 03:33:46 CST 2026] restart piper 18919']\n[STAGE] 427 known= 418 extra= 5 extra_sample= ['dl.log', 'l2dt1.run.log', 'menu_toggle_build.log', 'menu_toggle_deploy.log', 'ttsd2_edge.out']\n[C2_LEFT] 61\n[PORTS] {'asr14': 'URLError', 'vits18': 200, 'piper19': 'URLError', 'play11': 'URLError', 'kws50': 200, 'brain': 200, 'edge17': 200}\n[V132A_END]\nEND\n[V132A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:43:15Z",
+    "elapsed_ms": 206,
+    "cmd_sha256": "f27fe79279d69b02",
+    "cmd_len": 1840,
+    "cmd_head": "echo [V132A_BEGIN]; echo [V132A_BEGIN]; timeout 55 python3 -"
+  }
+}
