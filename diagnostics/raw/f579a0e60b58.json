@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:24:28Z",
+  "schema_version": "2",
+  "cmd_id": "f579a0e60b58",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f579a0e60b58",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P90S_BEGIN\nLOGS\n-rw-rw---- 1 root sdcard_rw    0 2026-12-30 04:15 /sdcard/MiKO/v14.boot\n-rw-rw---- 1 root sdcard_rw    0 2026-12-30 03:35 /sdcard/MiKO/v14.ev\n-rw-rw---- 1 root sdcard_rw 1201 2026-12-30 04:17 /sdcard/MiKO/v21.ev\nKP\nV2VkIERlYyAzMCAwMzoyNTo1MiBDU1QgMjAyNiBpbmplY3QgcGlkPTcwNDUgdjE0CldlZCBEZWMgMzAgMDM6MzU6MDAgQ1NUIDIwMjYgaW5qZWN0IHBpZD0xMDczMyB2MTQKV2VkIERlYyAzMCAwMzo0MjozNSBDU1QgMjAyNiBpbmplY3QgcGlkPTEzMjc0IHYxNApXZWQgRGVjIDMwIDA0OjA1OjE1IENTVCAyMDI2IGluamVjdCBwaWQ9MTA4NiB2MTQKV2VkIERlYyAzMCAwNDoxNToyMCBDU1QgMjAyNiBpbmplY3QgcGlkPTEwODYgdjE0Cg==\nYB_P90S_END\nYB_P90S_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:24:24Z",
+    "elapsed_ms": 233,
+    "cmd_sha256": "5c3a90d04c2e8cdf",
+    "cmd_len": 309,
+    "cmd_head": "echo YB_P90S_BEGIN; echo LOGS; timeout 8 adb exec-out \"ls -l"
+  }
+}
