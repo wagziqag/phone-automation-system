@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85D_BEGIN; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 140; echo; adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 185; echo; echo YB_P85D_END; echo YB_P85D_SEND_END",
+  "cmd": "echo YB_P85D_BEGIN; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 140; echo; adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 185; echo; echo YB_P85D_END; echo YB_P85D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:31:31Z",
+  "request_id": "fdc73b71-0cb2-4ba8-8d31-f5f27fc681fa"
+}
