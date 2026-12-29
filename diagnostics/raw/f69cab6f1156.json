@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:56:14Z",
+  "schema_version": "2",
+  "cmd_id": "f69cab6f1156",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f69cab6f1156",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V103A_BEGIN]\n[V103A_BEGIN]\n---V105TREE---\ncapsule_clean_v105/tools/ttsd_kokoro.py.fix_v105.patch\ncapsule_clean_v105/tools/PIPER_FE_V105.json\ncapsule_clean_v105/CLEAN_MANIFEST.json\ncapsule_clean_v105/build8.sh\ncapsule_clean_v105/AndroidManifest.xml\ncapsule_clean_v105/assets/boot.html\ncapsule_clean_v105/assets/live2dcubismcore.min.js\ncapsule_clean_v105/assets/live2d.min.js\ncapsule_clean_v105/assets/offline.html\ncapsule_clean_v105/assets/l2d.min.js\ncapsule_clean_v105/assets/pixi.min.js\ncapsule_clean_v105/assets/models.json\ncapsule_clean_v105/dropped/VoskBridge.java\ncapsule_clean_v105/debug.keystore\ncapsule_clean_v105/build/javac2.log\ncapsule_clean_v105/build/javac.log\ncapsule_clean_v105/build/base.apk\ncapsule_clean_v105/build/sources.txt\ncapsule_clean_v105/build/flat/res.zip\ncapsule_clean_v105/res/xml/accessibility_service_config.xml\ncapsule_clean_v105/res/values/strings.xml\ncapsule_clean_v105/res/drawable/ic_capsule.xml\ncapsule_clean_v105/res/drawable/ic_panel.xml\n---PIPERFE---\n{\n \"schema\": \"clean_v105.1\",\n \"applied\": false,\n \"piper_fe\": {\n  \"jieba\": \"0.42.1\",\n  \"pypinyin\": \"0.56.0\",\n  \"samples\": [\n   {\n    \"in\": \"我在重庆市银行工作，孩子长大了\",\n    \"out\": \"我在虫庆市银杭工作，孩子掌大了\",\n    \"hits\": [\n     \"重庆:重->虫\",\n     \"银行:行->杭\",\n     \"长大:长->掌\"\n    ],\n    \"idem\": true\n   },\n   {\n    \"in\": \"重新数一数重量和长度\",\n    \"out\": \"虫新树一树众量和常度\",\n    \"hits\": [\n     \"重新:重->虫\",\n     \"数一数:数->树\",\n     \"重量:重->众\",\n     \"长度:长->常\"\n    ],\n    \"idem\": true\n   },\n   {\n    \"in\": \"行走在朝阳下的行业\",\n    \"out\": \"形走在朝阳下的杭业\",\n    \"hits\": [\n     \"行走:行->形\",\n     \"行业:行->杭\"\n    ],\n    \"idem\": true\n   },\n   {\n    \"in\": \"Happy 123!\",\n    \"out\": \"Happy 123!\",\n    \"hits\": [],\n    \"idem\": true\n   }\n  ],\n  \"patch_bytes\": 275,\n  \"patch_sha12\": \"a16cc1a2278e\",\n  \"note\": \"PIPER_FE_V105 隔离 stage patch, 生产 ttsd_kokoro.py 未覆盖\"\n }\n}\n---PATCHHEAD---\n/* PIPER_FE_V105 幂等上车: try_piper 入口前做词级消歧+同音字替换 */\nimport sys; sys.path.insert(0, os.path.dirname(__file__)+\"/tools\")\nfrom piper_text_frontend import normalize_text\ndef try_piper(text, wav):\n    text = normalize_text(text)   # PIPER_FE_V105\n---NONE---\n[V103A_END]\nEND\n[V103A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:56:07Z",
+    "elapsed_ms": 104,
+    "cmd_sha256": "fab952bf38eb8b9a",
+    "cmd_len": 542,
+    "cmd_head": "echo [V103A_BEGIN]; echo [V103A_BEGIN]; timeout 55 sh -c 'D="
+  }
+}
