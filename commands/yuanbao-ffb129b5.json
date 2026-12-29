@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91A_BEGIN; echo M9HOME=$HOME; python3 -V; echo GW; ls -l $HOME/start-gateways.sh $HOME/.bashrc 2>/dev/null|cut -c1-120; echo GWL; wc -l $HOME/start-gateways.sh 2>/dev/null; echo BOOT; ls -1 $HOME/.termux/boot/ 2>/dev/null|head -14; echo BAK; ls -1 $HOME/frida_backup/ 2>/dev/null|head -14; echo YB_P91A_END; echo YB_P91A_SEND_END",
+  "cmd": "echo YB_P91A_BEGIN; echo M9HOME=$HOME; python3 -V; echo GW; ls -l $HOME/start-gateways.sh $HOME/.bashrc 2>/dev/null|cut -c1-120; echo GWL; wc -l $HOME/start-gateways.sh 2>/dev/null; echo BOOT; ls -1 $HOME/.termux/boot/ 2>/dev/null|head -14; echo BAK; ls -1 $HOME/frida_backup/ 2>/dev/null|head -14; echo YB_P91A_END; echo YB_P91A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:37:57Z",
+  "request_id": "ffb129b5-40d2-435c-95e5-83d294cb8558"
+}
