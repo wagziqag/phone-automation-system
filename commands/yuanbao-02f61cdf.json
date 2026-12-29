@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91D_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/null|head -3|cut -c1-110; echo PERM; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/perm.json 2>/dev/null\"|head -c 160; echo; echo MANI; timeout 8 adb exec-out \"grep -ao \\\\\\\"entry_count\\\\\\\": [0-9]* /data/data/com.termux/files/home/conf/CONFIG_MANIFEST.json 2>/dev/null\"|head -1; echo PORTS; for p in 18911 18912 18916 18917 18990 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo HK; timeout 8 adb exec-out \"grep -ao v21.js /data/local/tmp/hook_keep.sh 2>/dev/null\"|head -1; echo EV; timeout 8 adb exec-out \"wc -c /sdcard/MiKO/v21.ev 2>/dev/null\"|cut -c1-60; echo YB_P91D_END; echo YB_P91D_SEND_END",
+  "cmd": "echo YB_P91D_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/null|head -3|cut -c1-110; echo PERM; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/perm.json 2>/dev/null\"|head -c 160; echo; echo MANI; timeout 8 adb exec-out \"grep -ao \\\\\\\"entry_count\\\\\\\": [0-9]* /data/data/com.termux/files/home/conf/CONFIG_MANIFEST.json 2>/dev/null\"|head -1; echo PORTS; for p in 18911 18912 18916 18917 18990 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo HK; timeout 8 adb exec-out \"grep -ao v21.js /data/local/tmp/hook_keep.sh 2>/dev/null\"|head -1; echo EV; timeout 8 adb exec-out \"wc -c /sdcard/MiKO/v21.ev 2>/dev/null\"|cut -c1-60; echo YB_P91D_END; echo YB_P91D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:42:32Z",
+  "request_id": "02f61cdf-025a-4398-b176-2fde2cda6b3d"
+}
