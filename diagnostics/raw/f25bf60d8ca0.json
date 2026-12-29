@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:26:34Z",
+  "schema_version": "2",
+  "cmd_id": "f25bf60d8ca0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f25bf60d8ca0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V131A_BEGIN]\n[V131A_BEGIN]\n[FILE] tts_cfg.json 53\n[CONTENT] tts_cfg.json {\"mode\": \"piper\", \"max\": 10, \"sid\": 13, \"threads\": 4}\n[FILE] 99-tts.sh 1044\n[CONTENT] 99-tts.sh #!/system/bin/sh\\n# 99-tts.sh — MI9 TTS 守护（piper 已全部移除）\\n#   18918 sherpa 本地 VITS（主）\\n#   18917 edge-tts 云端兜底（次）\\nexport PREFIX=/data/data/com.termux/files/usr\\nexport PATH=$PREFIX/bin:/system/bin\\nexport LD_LIBRARY_PATH=$PREFIX/lib/python3.14/site-packages/sherpa_onnx/lib:$PREFIX/lib\\nexport HOME=/data/data/com.termux/files/home\\nexport TMPDIR=$PREFIX/tmp\\nLOG=$HOME/tts_guard.out\\necho \"[$(date)] guard start (piper removed, edge-tts fallback)\" >> $LOG\\nwhile true; do\\n  if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1; then\\n    echo \"[$(date)] restart sherpa 18918\" >> $LOG\\n    ( cd $HOME && setsid nohup $PREFIX/bin/python3 $HOME/sherpa_tts_server.py >> $HOME/tts18.out 2>&1 < /dev/null & )\\n  fi\\n  if ! $PREFIX/bin/pgrep -f 'python3 .*edge_tts_server\\.py' > /dev/null 2>&1; then\\n    echo \"[$(date)] restart edge 18917\" >> $LOG\\n    ( cd $HOME && PORT=18917 setsid nohup $PREFIX/bin/python3 $HOME/edge_tts_server.py >> $HOME/edge17.out 2>&1 < /dev/null & )\\n  fi\\n  sleep 40\\ndone\\n\n[WRITER_HITS] 3\n[W] ttsd_kokoro.py 34 PIPER = \"http://127.0.0.1:18919/tts\"\n[W] patch_sayd.py 7 new1=\"for _port in (18919, 18918, 18915):\"\n[W] ttsd_piper2.py 9 PORT = int(os.environ.get('PORT', '18919'))\n[GUARD] 1077 restart_piper= 1051 restart_vits= 3 tail= ['[Wed Dec 30 03:25:05 CST 2026] restart piper 18919', '[Wed Dec 30 03:25:45 CST 2026] restart piper 18919', '[Wed Dec 30 03:26:25 CST 2026] restart piper 18919']\n[PORTS] {'asr14': 'URLError', 'vits18': 200, 'piper19': 'URLError', 'play11': 'URLError', 'kws50': 200, 'brain': 200, 'edge17': 200}\n[V131A_END]\nEND\n[V131A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:26:27Z",
+    "elapsed_ms": 211,
+    "cmd_sha256": "ff40b8ef95d02faf",
+    "cmd_len": 1630,
+    "cmd_head": "echo [V131A_BEGIN]; echo [V131A_BEGIN]; timeout 55 python3 -"
+  }
+}
