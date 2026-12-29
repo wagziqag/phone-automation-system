@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:23:23Z",
+  "schema_version": "2",
+  "cmd_id": "4d03baab46ed",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4d03baab46ed",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79A_BEGIN\nMIX\n15\tINT\t2\tAudio Amp Playback Volume                0 0\n17\tINT\t2\tPGA Capture Volume                       1 1\n21\tENUM\t1\tAudio_PGA1_Setting                       +0dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +0dB\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\nDAEMON\nHB\n{\"ts\":1798528996,\"rms\":13,\"peak\":36,\"quiet\":2118,\"thr\":200,\"floor\":60,\"ring\":\"13,15,15,14,16,14,14,14\",\"state\":\"gated\",\"paused\":false}\nYB_P79A_END\nYB_P79A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:23:17Z",
+    "elapsed_ms": 750,
+    "cmd_sha256": "983733d974b4b87c",
+    "cmd_len": 489,
+    "cmd_head": "echo YB_P79A_BEGIN; echo MIX; timeout 12 adb shell \"tinymix "
+  }
+}
