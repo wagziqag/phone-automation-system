@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V104B_BEGIN]; echo [V104B_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; echo ---WAKECFG---; grep -rn -i -E \"wake|keyword|kws|grammar|VOSK_START|热词|唤醒\" $D/*.java 2>/dev/null | grep -v \"^.*:.*//.*$\" | head -n 18; echo ---TTSPATH---; grep -rn -i -E \"piper|tts|say\\(|18919|18915|/tts|synthes\" $D/*.java 2>/dev/null | head -n 16; echo ---BOOTSELF---; grep -n -E \"root|shizuku|a11y|BOOT|startService|startForeground|perm.json\" $D/BootReceiver.java | head -n 18; echo ---NONE---'; echo [V104B_END]; echo END; echo [V104B_END]; echo END"
+}
