@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91Q_BEGIN; echo LBOOT; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/.termux/boot/ 2>/dev/null\"|head -12; echo MBAK; ls -1 $HOME/frida_backup/|grep -E \"v2[0-9]|v21|v22\"|head -8; echo YB_P91Q_END; echo YB_P91Q_SEND_END",
+  "cmd": "echo YB_P91Q_BEGIN; echo LBOOT; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/.termux/boot/ 2>/dev/null\"|head -12; echo MBAK; ls -1 $HOME/frida_backup/|grep -E \"v2[0-9]|v21|v22\"|head -8; echo YB_P91Q_END; echo YB_P91Q_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T21:02:32Z",
+  "request_id": "3c8395f8-9d62-43c6-a200-424f4750a1d4"
+}
