@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:06:45Z",
+  "schema_version": "2",
+  "cmd_id": "07965b04ce17",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "07965b04ce17",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V98A_BEGIN]\n[V98A_BEGIN]\n[V98A_JSON] {\"asr\": {\"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-asrd\\\", \\\"ver\\\": 3, \\\"port\\\": 18914, \\\"model\\\": \\\"paraformer-zh-small\\\", \\\"src\\\": \\\"capsule-seg\\\", \\\"pcm\\\": \\\"/sdcard/Android/data/com.lx04.capsule/files/pcm\\\", \\\"dev\\\": \\\"192.168.43.103:5555\\\"}\", \"s\": 200}, \"brain\": {\"b\": \"{\\\"ok\\\": true, \\\"alive_tiers\\\": [\\\"tier0-dsh\\\", \\\"tier3-llm7\\\", \\\"tier3-pollinations\\\", \\\"tier3-ovh\\\"], \\\"tiers\\\": [{\\\"name\\\": \\\"tier0-dsh\\\", \\\"enabled\\\": true, \\\"data_class\\\": \\\"trusted\\\", \\\"cooldown_until\\\": null, \\\"last_erro\", \"s\": 200}, \"cfg\": {\"b\": \"{\\\"on\\\":true,\\\"model\\\":\\\"haru\\\\/haru_greeter_t03.model3.json\\\",\\\"zoom\\\":1,\\\"zoomMin\\\":0.5,\\\"zoomMax\\\":1.3,\\\"ox\\\":-0.126,\\\"oy\\\":-0.307,\\\"bg\\\":\\\"world_home.png\\\",\\\"bgHide\\\":false,\\\"fit\\\":\\\"cover\\\",\\\"boot\\\":0,\\\"to\", \"s\": 200}, \"desk\": {\"b\": \"<!doctype html><html lang=\\\"zh-CN\\\"><head><meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width,initial-scale=1\\\">\\n<title>haru \\u00b7 \\u684c\\u9762</title>\\n<style>\\nhtml,body{margin\", \"s\": 200}, \"dev\": {\"b\": \"{\\\"ok\\\":true,\\\"seq\\\":0,\\\"kind\\\":\\\"none\\\",\\\"state\\\":\\\"idle\\\",\\\"ts\\\":0}\", \"s\": 200}, \"dump\": {\"b\": \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.xiaomi.micolauncher\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"16:06\\\",\\\"cls\\\":\\\"TextView\\\",\\\"click\\\":false,\\\"editable\\\":false,\\\"b\\\":[0,120,800,322]},{\\\"t\\\":\\\"12\\u670829\\u65e5 \\u5468\\u4e8c\\\",\\\"cls\\\":\\\"TextView\\\",\\\"click\\\":fals\", \"s\": 200}, \"face\": {\"b\": \"ok state=idle text=\", \"s\": 200}, \"kws\": {\"b\": \"{\\\"ok\\\": true, \\\"svc\\\": \\\"lx04-kws\\\", \\\"mode\\\": \\\"kws\\\", \\\"chunks\\\": 45257, \\\"hits\\\": 0, \\\"last_rms\\\": 14653.8, \\\"vad_rms\\\": 600}\", \"s\": 200}, \"models\": {\"b\": 600, \"head\": \"{\\\"object\\\":\\\"list\\\",\\\"data\\\":[{\\\"id\\\":\\\"big-pickle\\\",\\\"object\\\":\\\"model\\\",\\\"created\\\":179853159\", \"s\": 200}, \"tts_kokoro\"\n[V98A_END]\nEND\n[V98A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:06:39Z",
+    "elapsed_ms": 1765,
+    "cmd_sha256": "f5b4ace782420aaf",
+    "cmd_len": 851,
+    "cmd_head": "echo [V98A_BEGIN]; echo [V98A_BEGIN]; timeout 30 python3 -c "
+  }
+}
