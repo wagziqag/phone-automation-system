@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:58:59Z",
+  "schema_version": "2",
+  "cmd_id": "6c71e5dc6647",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6c71e5dc6647",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "WEBPROBE_COPIED\nROOT_UID                   0\nSU_QUEUE                   1\n--------------------\n[1] SESAME_WEB_ASSETS\nBACKUP_DIR                 Y\nHTML_FILES                 3\n  /data/data/com.termux/files/home/Sesame-AG/serve-debug/ui_block.html\n  /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\n  /data/data/com.termux/files/home/Sesame-AG/build/reports/problems/problems-report.html\nCONSOLE_PAGE               N\n--------------------\n[2] EXISTING_HTTP_FACES\nGET_9527/api/ping          200 {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798581531, \"alipay_running\"\nGET_9527/api/config        200 {\"ok\": true, \"config\": {\"enabled\": true, \"exploreRegistry\": true, \"dexProbe\": false, \"rpcO\nGET_8080/debugHandler      401 {\"status\":\"unauthorized\"}\nGET_18901/health           200 {\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"]\nGET_8083/status            NA\n--------------------\n[3] CHROME61_CONSTRAINT\nWEBVIEW_VER                \nANDROID_REL                11\nNO_NEW_SERVER              READ_ONLY\n--------------------\n[4] DESK_SHELL_REALITY\n\nDESK_NOTE                  EMPTY_SHELL_OR_NA_NOT_EVIDENCE_OF_FAILURE\n--------------------\n[5] POLICY_REDLINES\nREDLINES                   6\nFAIL_CLOSED                True\n--------------------\n=== END ===\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:58:52Z",
+    "elapsed_ms": 595,
+    "cmd_sha256": "61ce34e53f963e70",
+    "cmd_len": 3616,
+    "cmd_head": "echo 'IyEvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9iYX"
+  }
+}
