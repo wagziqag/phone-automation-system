@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86C_BEGIN; echo HKEEP; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo H3; timeout 8 adb exec-out \"cat /data/local/tmp/hook3.js 2>/dev/null|base64 -w0\"; echo; echo SH98; timeout 8 adb exec-out \"cat /data/adb/service.d/98-lx-hook.sh 2>/dev/null|base64 -w0\"; echo; echo YB_P86C_END; echo YB_P86C_SEND_END",
+  "cmd": "echo YB_P86C_BEGIN; echo HKEEP; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo H3; timeout 8 adb exec-out \"cat /data/local/tmp/hook3.js 2>/dev/null|base64 -w0\"; echo; echo SH98; timeout 8 adb exec-out \"cat /data/adb/service.d/98-lx-hook.sh 2>/dev/null|base64 -w0\"; echo; echo YB_P86C_END; echo YB_P86C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T14:52:29Z",
+  "request_id": "44bb0673-db62-4bcf-8b7f-3fb7c0ae8100"
+}
