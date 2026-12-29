@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:48:51Z",
+  "schema_version": "2",
+  "cmd_id": "0c6d7a87b478",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0c6d7a87b478",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135K_BEGIN]\n[V135K_BEGIN]\n[RUN] 1 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[RUN] 2 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[RUN] 3 {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[WAV] /sdcard/ABC_18930.wav | /sdcard/ABC_18931.wav | /sdcard/ABC_18932.wav | /sdcard/FX_0.wav | /sdcard/FX_1.wav | /sdcard/_az.wav | /sdcard/_ba.wav | /sdcard/_bb0.wav | /sdcard/_bb1.wav | /sdcard/_be.wav | /sdcard/_micprobe.wav | /sdcard/_mp.wav | /sdcard/ab_m0.wav | /sdcard/ab_m1.wav | /sdcard/ab_m2.wav | /sdcard/ab_phrase.wav | /sdc\n[PLAY_CALL] (200, 'ok')\n[PLAY_AFTER] (200, '{\"ok\":true,\"playing\":true}')\n[VERDICT] mi9= True lx04= True play_called= True ear_check=False\n[GUARD] 1164 piper= 1062 tail= ['[Wed Dec 30 04:47:44 CST 2026] restart sherpa 18918', '[Wed Dec 30 04:48:24 CST 2026] restart sherpa 18918']\n[V135K_END]\nEND\n[V135K_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:48:43Z",
+    "elapsed_ms": 10865,
+    "cmd_sha256": "b4c3316a36b72e2f",
+    "cmd_len": 2517,
+    "cmd_head": "echo [V135K_BEGIN]; echo [V135K_BEGIN]; timeout 55 python3 -"
+  }
+}
