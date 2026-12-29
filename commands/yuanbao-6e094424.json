@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84A_BEGIN; H=$HOME; ls -l $H/ttsd_piper.py; grep -n -E \"def defix|syl2char|jieba|pypinyin|text = defix|except Exception|LEX_MODE|defix\\(\" $H/ttsd_piper.py|head -16|cut -c1-150; echo YB_P84A_END; echo YB_P84A_SEND_END",
+  "cmd": "echo YB_P84A_BEGIN; H=$HOME; ls -l $H/ttsd_piper.py; grep -n -E \"def defix|syl2char|jieba|pypinyin|text = defix|except Exception|LEX_MODE|defix\\(\" $H/ttsd_piper.py|head -16|cut -c1-150; echo YB_P84A_END; echo YB_P84A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:05:50Z",
+  "request_id": "6e094424-e2cc-4197-b856-81fcfcbb7681"
+}
