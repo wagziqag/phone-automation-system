@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:37:39Z",
+  "schema_version": "2",
+  "cmd_id": "d6ee9ae71263",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6ee9ae71263",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135D_BEGIN]\n[V135D_BEGIN]\n[Q] pkg_ver => versionCode=17 minSdk=26 targetSdk=27 |     versionName=1.7-alpha |     firstInstallTime=2026-12-30 04:10:22 |     lastUpdateTime=2026-12-30 04:10:22\n[Q] activities => /system/bin/sh: AccessibilityService: not found\n[Q] logcat => /system/bin/sh: FATAL: not found | /system/bin/sh: AndroidRuntime: not found\n[Q] monkey => bash arg: -p |   bash arg: com.lx04.capsule |   bash arg: 1 | args: [-p, com.lx04.capsule, 1] |  arg: \"-p\" |  arg: \"com.lx04.capsule\" |  arg: \"1\" | data=\"com.lx04.capsule\" | Events injected: 1 | ## Network stats: elapsed time=80ms (0ms mobile, 0ms wifi, 80ms not connected)\n[Q] logcat2 => /system/bin/sh: AndroidRuntime: not found | /system/bin/sh: FATAL: not found\n[PS_ALL] root          9832     2       0      0 worker_thread       0 S [kworker/u8:5] | root         10579     2       0      0 worker_thread       0 S [kworker/1:1] | root         11056     2       0      0 worker_thread       0 S [kworker/u9:2] | root         11726     2       0      0 worker_thread       0 S [kworker/0:2] | u0_a7        12228   350 1141464  45340 SyS_epoll_wait a4a5d268 S android.process.media | root         12616     2       0      0 worker_thread       0 S [kworker/u8:2] | root         12781     2       0      0 worker_thread       0 S [kworker/u8:6] | root         12927     2       0      0 worker_thread       0 S [kworker/1:0] | root         13072     2       0      0 worker_thread       0 \n[V135D_END]\nEND\n[V135D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:37:36Z",
+    "elapsed_ms": 2555,
+    "cmd_sha256": "c43606a524c9909a",
+    "cmd_len": 996,
+    "cmd_head": "echo [V135D_BEGIN]; echo [V135D_BEGIN]; timeout 55 python3 -"
+  }
+}
