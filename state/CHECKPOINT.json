@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261229_165x_v79",
-  "updated_at": "2026-12-29 16:4x CST (v79 capsule subtractive refactor + share reconcile fold)",
+  "checkpoint_id": "ckpt_20261229_201x_v80",
+  "updated_at": "2026-12-29 20:2x CST (v80 full-permission sweep + overlay-install state fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "CAPSULE SUBTRACTIVE REFACTOR AUDITED (v79, see contract.p0_breakpoint_v79 / wordlist_regression_v79 / contract_evolution_v79 / two_bugs_v79 / share_reconcile_v79 / three_column_v79 / fix_attempt_v79 / N_v79): DECISIVE P0 breakpoint = MI9 19050 MicFeed tinycap D3c DEAD SOURCE (hits=0 even when last_rms=18470.2 real human shout) + LX04 kw1.txt 3rd line @小爱同学 REGRESSION violating 独立唤醒词物理隔离; authoritative wakeword = 豆包豆包+小豆包. FIX83 deletion ATTEMPT NOT LANDED (readback 3 lines, bak absent) => NO replay, redo at N1 after coordinating concurrent writer. Two bugs located NOT fixed: _single_instance() socket outside try (v64 regression) and 19050 duplicate ThreadingHTTPServer OSError 98. Shares reconciled: ALSA Analog MIC bypass = more thorough equivalent of share1 bypass-tap; share2 S1-S4 forbidden until P0 green. Do three-column list: YELLOW deletion ONLY after P0 green, one item per nod. N1 coordinate writer + delete 3rd line; N2 fix _single_instance (socket() INTO try/except(OSError,PermissionError)->None, .bak+py_compile+NO active restart); N3 19050 source READ-ONLY calibration (NO blind vad_rms/keywords_threshold = B1 freeze); N4 user shouts 豆包豆包 -> kwsd2 HIT/NON-SIL + 19050 hits + asr-listen->[ask]->say + EAR reply (sole P0); N5 subtraction. Probes ULTRA-SHORT + SERIAL; P81 F-I interrupted => output-pending NO replay. Read state/CONFIG_INDEX.json sections 8-33 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change. Sole P0: shout->speak->understood and replied.",
+    "next_action": "FULL-PERMISSION CAPABILITY SWEEP DONE (v80, see contract.overlay_install_state_v80 / capability_8_layers_v80 / verdicts_v80 / S_v80): DECISIVE = overlay-install half-done + sdcard backup EMPTY + capsule APK face offline => ROLLBACK-FIRST STATE, P0 inlet broken. Capability faces almost all green (uid=0 root, ZeroTermux 4 pkgs, armeabi-v7a sherpa build, overlay patch, MI9 7.59MB cap.apk), missing is ORDER not permission. DO NOT start fullscreen/floating/AudioRecord-new-chain until P0 green. S0 coordinate concurrent writer + fill 3+3 pending probes (sayd/asrd/tts live, foreground, Magisk); S1 REAL BACKUP LX04 $HOME key config to /sdcard/zt_backup_v108/ with sha12+count readback (currently EMPTY), confirm MI9 cap.apk/v42_base.apk usable as rollback; S2 restore P0 inlet (18911 /play, 18917 CtlServer, hb.json) judged by CHAIN not checklist (18912/stat, 18914/health, kwsd2 HIT/NON-SIL); S3 user shouts 豆包豆包 -> kwsd2 HIT -> asr-listen->[ask]->say -> EAR reply = SOLE P0 GREEN; S4 ONLY THEN ZeroTermux-host shadow run (AudioRecord vs seg_*.pcm A/B, fullscreen WebView vs /desk byte-compare, no main-chain change); S5 floating window/CapsuleMenu/dialog_mute/bubble-only reuse v77 l2d.on governance; S6 world/two-chars/minigame/evolution back to 18901+world.db L2/L4 split; S7 com.termux.boot+service.d SINGLE WRITER + CONFIG_MANIFEST schema_ver=2 unknown_key_policy=preserve. Architecture unchanged: MI9 sole brain, LX04 dumb terminal, NEVER move thinking/world.db/generation onto LX04. v79 two bugs (_single_instance socket outside try, 19050 dup OSError 98) recheck on new host. Probes ULTRA-SHORT+SERIAL; P84 F/J/K L/M/N output-pending NO replay. Read state/CONFIG_INDEX.json sections 8-34 before ANY config work. One variable per batch, zero new ports/framework/resident/model/online-weight change. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -227,7 +227,9 @@
     "v78_stamped": "07:23-07:43Z: tinymix 7 lines Analog MIC/CH0/CH1/INT ADC/PGA 1 1/+0dB/Amp 0 0; hb rms 9~13 peak 23~36 gated quiet 2118->4103; seg 96000B n=48000; asrd /listen x2 silent; 19050 chunks 43455->44085 hits=0 last_rms 154~179 vad_rms=600; MI9 mic_bridge_run.log 25.49MB growing posted 2~3; 18990=501 18912=404 18931 dead; perm.json root again; l2d.on=1 held; LX04 wake_daemon.py 23999B analog rewrite; daemon.out 7908B old traceback",
     "v78_pending": "real-human shout / WAKE_HIT; kwsd.log & wake.log real paths; 23999B daemon v64 degrade; seg conversion; pid=16532 owner; NON-SIL r=13567 moment; three-source controlled A/B; N1-N5 nod; capsule S0-S9; P0 real-wake/reply",
     "v79_stamped": "07:56-08:39Z: 19050 last_rms 18470.2 -> 347.7 hits=0 constant; hb rms 3318 peak 19714 active thr 3300 floor 1500 -> rms 15 peak 25 gated; kw1.txt LX04 3 lines incl @小爱同学; keywords.txt MI9 3 豆包 lines #0.18/#0.20; kws_server.py keywords_threshold 0.25 vad_rms 600 vad_ms 600; kws.log OSError 98 Address already in use; kwsd2.py seg_%06d.pcm NON-SIL HIT; start_kws.sh KWS_CHANNELS=1; wake_daemon.py 23999B _single_instance socket outside try; _fix_mux 5s loop; asr-stream replaces [win]",
-    "v79_pending": "kwsd2 --kw/--score/--threshold args; start_kws.sh full vars; 19050 MicFeed actual source; pid=16532 owner; NON-SIL r=13567 moment; kw1.txt 3rd-line deletion; _single_instance regression fix; 19050 duplicate instance; user shout + WAKE_HIT; N1-N5 nod; sole P0 real-wake/reply"
+    "v79_pending": "kwsd2 --kw/--score/--threshold args; start_kws.sh full vars; 19050 MicFeed actual source; pid=16532 owner; NON-SIL r=13567 moment; kw1.txt 3rd-line deletion; _single_instance regression fix; 19050 duplicate instance; user shout + WAKE_HIT; N1-N5 nod; sole P0 real-wake/reply",
+    "v80_stamped": "12:07-12:2xZ: uid=0(root); pkgs com.termux/.api/.boot/.tasker NO capsule; hb.json/perm.json No such file; 18911/18916/18917=000, 18912=404, 18990=501; 19050 chunks=46745 hits=0 last_rms=17.0; /sdcard/zt_backup_v108/ EMPTY @19:06; MI9 cap.apk 7586748B @10:49 + v42_base.apk 7603143B; kwsd2.py:13 armeabi-v7a sherpa; patch7.py overlay patched; LX04 $HOME apkprobe.py/audio_fix.sh/learn_patch.json/lx04_fallback.json; miko-ear.apk 16779B@18:25 vp.apk 3027399B@19:51",
+    "v80_pending": "18912/stat + 18915/health live; mCurrentFocus/mAlertWindowSurfaces; /data/adb/modules + service.d real list; vp.apk/miko-ear.apk nature+signature; zt_backup hidden files; capsule uninstalled vs disabled; CONFIG_MANIFEST survival on new host; S0-S7 nod; sole P0 real-wake/reply (inlet broken)"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -751,10 +753,20 @@
     "design_index_v79_files": [
       "v79_capsule减法重构_分享对账与P0断点.md",
       "state/CONFIG_INDEX.json section_33"
+    ],
+    "overlay_install_state_v80": "DECISIVE: uid=0(root) + ZeroTermux 4 pkgs (com.termux/.api/.boot/.tasker) BUT com.lx04.capsule NO LONGER in package face; hb.json/perm.json gone; 18911=000 18916=000 18917=000; pm path empty; ServiceRecord empty => capsule HTTP/capture/play face OFFLINE, P0 inlet BROKEN. /sdcard/zt_backup_v108/ @19:06 total 0 EMPTY DIR => config backup NOT landed. MI9 $HOME cap.apk 7,586,748B @10:49 (=7.59MB capsule) + v42_base.apk 7,603,143B => rollback assets on MI9 NOT sdcard. Still alive: 18912=404 (sayd alive), 18990=501, 19050 hits=0 last_rms=17.0, 18914/18915/mic_bridge => ZeroTermux python chain alive, capsule APK face is not",
+    "capability_8_layers_v80": "L1 root ✓ / L2 ZeroTermux ✓ / L7 编译适配 ✓ (kwsd2.py:13 sherpa-onnx-v2.0.3-android-armeabi-v7a-termux-shared; patch7.py overlay patched; miko-ear.apk 16779B@18:25, vp.apk 3027399B@19:51) / L8 发布回滚 ✓ ; L3 Magisk ⚠ / L4 AudioRecord ⚠ / L5 全屏覆盖 ⚠ / L6 悬浮窗 ⚠ = script-exists-but-state-pending. What is missing is NOT permission but ORDER",
+    "verdicts_v80": "(1) overlay-install MUTEX with sole P0, restore P0 green FIRST; (2) sdcard backup EMPTY => use MI9 cap.apk/v42_base.apk as rollback; (3) v79 subtractive timing still applies, capsule off package face = concurrent domain took subtraction to limit, NOT authorization to add cuts. Architecture direction unchanged: MI9 sole brain, LX04 dumb terminal; full-permission must NOT move 18901/world.db/game_spec/Kokoro-Piper synthesis onto LX04 (1GB/MT8167A/armeabi-v7a/Chrome61)",
+    "S_v80": "S0 coord writer + fill pending probes; S1 REAL BACKUP to zt_backup_v108 + sha12/count readback; S2 restore 18911/18917/hb.json judged by chain (18912/stat, 18914/health, kwsd2 HIT/NON-SIL); S3 human shout 豆包豆包 -> EAR reply = sole P0 green; S4 ONLY THEN ZeroTermux-host shadow run (AudioRecord vs seg_*.pcm A/B, WebView vs /desk byte-compare); S5 floating/mute/bubble; S6 world/minigame/evolution to 18901+world.db; S7 boot+service.d single writer + CONFIG_MANIFEST schema_ver=2 unknown_key_policy=preserve. MUTEX one variable per batch, needs nod",
+    "v72_hard_inherit_v80": "any config/manifest/perm loader MUST explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at; L2/L4 split; unchanged",
+    "guard_v80": "P84 14 NEW-mark READ-ONLY batches 11 ok + 3+3 output-pending; paper sweep + repo sync ONLY; ULTRA-SHORT+SERIAL; NO overlay-install/restore/effective device change, NO compile/install/model, NO /cfg, /world?set=, POST /patch, /reload, /play, restart, replay, zero new port; evidence-first-nod-later active",
+    "design_index_v80_files": [
+      "v80_全权限能力面穷举_覆盖安装态裁决.md",
+      "state/CONFIG_INDEX.json section_34"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 81,
+  "ledger_offset": 82,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -835,6 +847,7 @@
     "v76": "7 NEW-mark batches 7/7 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay",
     "v77": "14 NEW-mark READ-ONLY/ultra-short batches (core 10/10 ok) + 1 single-variable reversible fix; landing stamped 73259dc8564b; no write-command replay",
     "v78": "14 NEW-mark batches 14/14 ok exit=0; 29 user_doc parse FAILED (not evidence); READ-ONLY + repo sync only; no replay",
-    "v79": "~20 NEW-mark batches core ok exit=0; 2 [user_doc] inline [他源] split; 1 deletion attempt NOT LANDED by independent NEW-mark readback 52132b93aa37; READ-ONLY + repo sync only; no replay"
+    "v79": "~20 NEW-mark batches core ok exit=0; 2 [user_doc] inline [他源] split; 1 deletion attempt NOT LANDED by independent NEW-mark readback 52132b93aa37; READ-ONLY + repo sync only; no replay",
+    "v80": "14 NEW-mark batches 11 ok exit=0 + 3+3 output-pending; READ-ONLY + repo sync only; no replay"
   }
 }
