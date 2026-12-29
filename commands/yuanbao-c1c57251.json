@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P89A_BEGIN; echo LS; timeout 10 adb shell \"ls -l /data/local/tmp/ 2>/dev/null\"|grep -iE \"frida|hook|cap|v1[234]|hk.sh|\\.ev\"|head -22|cut -c1-135; echo PS; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"frida|micolauncher|hk.sh\"|head -8|cut -c1-135; echo FPID; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo HLOG; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P89A_END; echo YB_P89A_SEND_END",
+  "cmd": "echo YB_P89A_BEGIN; echo LS; timeout 10 adb shell \"ls -l /data/local/tmp/ 2>/dev/null\"|grep -iE \"frida|hook|cap|v1[234]|hk.sh|\\.ev\"|head -22|cut -c1-135; echo PS; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"frida|micolauncher|hk.sh\"|head -8|cut -c1-135; echo FPID; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo HLOG; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P89A_END; echo YB_P89A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:20:26Z",
+  "request_id": "c1c57251-78ab-4173-874e-b38ead89cb08"
+}
