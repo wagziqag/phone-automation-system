@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91J_BEGIN; echo GW; grep -anE \"\\\"[a-z0-9-]+\\|(http|proc)\\|\" $HOME/start-gateways.sh 2>/dev/null|head -16|cut -c1-145; echo BASHRC; cat $HOME/.bashrc 2>/dev/null|head -c 200; echo; echo YB_P91J_END; echo YB_P91J_SEND_END",
+  "cmd": "echo YB_P91J_BEGIN; echo GW; grep -anE \"\\\"[a-z0-9-]+\\|(http|proc)\\|\" $HOME/start-gateways.sh 2>/dev/null|head -16|cut -c1-145; echo BASHRC; cat $HOME/.bashrc 2>/dev/null|head -c 200; echo; echo YB_P91J_END; echo YB_P91J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:51:48Z",
+  "request_id": "b233d29f-4027-4a07-aa57-8d2650385652"
+}
