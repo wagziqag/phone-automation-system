@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:19:47Z",
+  "schema_version": "2",
+  "cmd_id": "f6831330e9e6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f6831330e9e6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P92M_BEGIN\nREF\n/data/local/tmp/v21.js\n/data/local/tmp/v22.js\n/data/local/tmp/v23.js\nHIT\nMTMyOiAgICBmdW5jdGlvbiBicmFpblRleHQoKSB7IHRyeSB7IHZhciBmID0gcmVhZEZpbGUoJy9zZGNhcmQvTWlLTy9icmFpbi50eHQnKTsgcmV0dXJuIGYgfHwgJyc7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuICcnOyB9IH0K\nYB_P92M_END\nYB_P92M_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:19:38Z",
+    "elapsed_ms": 978,
+    "cmd_sha256": "52ca580133853c33",
+    "cmd_len": 312,
+    "cmd_head": "echo YB_P92M_BEGIN; echo REF; timeout 10 adb exec-out \"grep "
+  }
+}
