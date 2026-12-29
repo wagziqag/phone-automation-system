@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V86A_BEGIN]; echo [V86A_BEGIN]; timeout 55 sh -c 'sed -n \"45,72p\" $HOME/worldgen.py; echo ---GAME---; grep -n -E \"patch|scene|note|greet|mode|gen|sceneBias|objects|set=\" $HOME/game.py | tail -n 22; echo ---PAIR---; grep -n -E \"patch|scene|note|greet|mode|gen|sceneBias|objects|set=\" $HOME/pairstep.py | tail -n 22'; echo [V86A_END]; echo END; echo [V86A_END]; echo END"
+}
