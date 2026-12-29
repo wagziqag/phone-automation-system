@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:17:47Z",
+  "schema_version": "2",
+  "cmd_id": "851b850083b2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "851b850083b2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P81B_BEGIN\nKWFILES\n-rw-------. 1 u0_a264 u0_a264 68 Dec 22 07:04 kw1.txt\n-rw-------. 1 u0_a264 u0_a264 74 Dec  2 13:19 kw2.txt\n-rw-------. 1 u0_a264 u0_a264 60 Dec 14 14:27 kw_cn.txt\n-rw-------. 1 u0_a264 u0_a264 121 Dec 28 10:31 keywords.txt\n-rw-------. 1 u0_a264 u0_a264  90 Dec 27 18:06 keywords.txt.bak35\n-rw-------. 1 u0_a264 u0_a264 113 Dec 22 04:13 keywords.txt.bak_1797883989\n-rw-------. 1 u0_a264 u0_a264  97 Dec 22 08:03 keywords.txt.bak_N1797897832\n-rw-------. 1 u0_a264 u0_a264  97 Dec 22 08:07 keywords.txt.bak_P1797898029\n-rw-------. 1 u0_a264 u0_a264  90 Dec 28 10:31 keywords.txt.bak_kw2\n-rw-------. 1 u0_a264 u0_a264  98 Dec 26 13:38 keywords.txt.bak_kwset\nlrwxrwxrwx. 1 u0_a264 u0_a264 101 Dec 21 09:22 tokens.txt -> /data/data/com.termux/files/home/asr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024\nKW1\nd òu b āo d òu b āo @豆包豆包\nx iǎo d òu b āo @小豆包\nKEYWORDS\nx iǎo d òu b āo :1.2 #0.18 @小豆包\nd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\nd òu b āo :1.0 #0.20 @豆包\nYB_P81B_END\nYB_P81B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:17:40Z",
+    "elapsed_ms": 64,
+    "cmd_sha256": "5931180245beac2a",
+    "cmd_len": 315,
+    "cmd_head": "echo YB_P81B_BEGIN; echo KWFILES; ls -l $HOME/asr/kw/ $HOME/"
+  }
+}
