@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88AA_BEGIN; B=$HOME/frida_backup; for f in hook_keep.sh v12.js hook.js hook2.js hook3.js; do timeout 20 adb pull /data/local/tmp/$f $B/ 2>&1|tail -1|cut -c1-115; done; timeout 20 adb pull /data/adb/service.d/98-lx-hook.sh $B/ 2>&1|tail -1|cut -c1-115; echo LS; ls -l $B/|cut -c1-130; echo YB_P88AA_END; echo YB_P88AA_SEND_END",
+  "cmd": "echo YB_P88AA_BEGIN; B=$HOME/frida_backup; for f in hook_keep.sh v12.js hook.js hook2.js hook3.js; do timeout 20 adb pull /data/local/tmp/$f $B/ 2>&1|tail -1|cut -c1-115; done; timeout 20 adb pull /data/adb/service.d/98-lx-hook.sh $B/ 2>&1|tail -1|cut -c1-115; echo LS; ls -l $B/|cut -c1-130; echo YB_P88AA_END; echo YB_P88AA_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:08:22Z",
+  "request_id": "e99a0c79-b358-4b3b-ac3f-871d7b3fa8a3"
+}
