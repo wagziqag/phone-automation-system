@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:27:29Z",
+  "schema_version": "2",
+  "cmd_id": "0d58af84407f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0d58af84407f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V104B_BEGIN]\n[V104B_BEGIN]\nandroid:name=\".BootReceiver\"\nandroid:name=\".CapsuleAccessibilityService\"\nandroid:name=\".DesktopActivity\"\nandroid:name=\".FaceActivity\"\nandroid:name=\".GuardService\"\nandroid:name=\".L2DOverlayService\"\nandroid:name=\".MenuEditActivity\"\nandroid:name=\".ModelPreviewActivity\"\nandroid:name=\".OverlayService\"\nandroid:name=\".PanelActivity\"\nandroid:name=\".RecProbe\"\nandroid:name=\".SettingsActivity\"\nandroid:name=\".VoiceHudActivity\"\nandroid:name=\".VoiceService\"\nandroid:name=\".VoskWakeReceiver\"\n---VERIFY---\necho \"[4b] verify classes\"\nfor C in RecServer RecProbe DesktopActivity FaceActivity CapsuleAccessibilityService; do\n  if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; fi\ndone\necho \"[5] package\"\npython3 - \"$OUT\" <<'EOF'\nimport sys, zipfile, shutil, os\nout = sys.argv[1]\n---BOOT---\n15:    <uses-permission android:name=\"android.permission.RECEIVE_BOOT_COMPLETED\" />\n77:      <receiver android:name=\".VoskWakeReceiver\" android:exported=\"true\">\n79:  </receiver>\n80:      <receiver android:name=\".BootReceiver\" android:exported=\"true\">\n82:            <action android:name=\"android.intent.action.BOOT_COMPLETED\" />\n83:            <action android:name=\"android.intent.action.LOCKED_BOOT_COMPLETED\" />\n87:      </receiver>\n---NONE---\nEND\n[V104B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:27:21Z",
+    "elapsed_ms": 55,
+    "cmd_sha256": "408873d3a2772014",
+    "cmd_len": 339,
+    "cmd_head": "echo [V104B_BEGIN]; echo [V104B_BEGIN]; timeout 40 sh -c 'C="
+  }
+}
