@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84C_BEGIN; echo H; curl -s --max-time 3 http://192.168.43.166:18919/health|head -c 200; echo; echo DEFIX; grep -n -A16 \"def defix\" $HOME/ttsd_piper.py 2>/dev/null|head -19|cut -c1-160; echo CALL; grep -n -E \"defix\\(|PIPER_LEX|LEX_MODE|syl2char|key=\" $HOME/ttsd_piper.py 2>/dev/null|head -14|cut -c1-160; echo YB_P84C_END; echo YB_P84C_SEND_END",
+  "cmd": "echo YB_P84C_BEGIN; echo H; curl -s --max-time 3 http://192.168.43.166:18919/health|head -c 200; echo; echo DEFIX; grep -n -A16 \"def defix\" $HOME/ttsd_piper.py 2>/dev/null|head -19|cut -c1-160; echo CALL; grep -n -E \"defix\\(|PIPER_LEX|LEX_MODE|syl2char|key=\" $HOME/ttsd_piper.py 2>/dev/null|head -14|cut -c1-160; echo YB_P84C_END; echo YB_P84C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:19:31Z",
+  "request_id": "38357506-24d6-4892-ad6c-c6f12a226fa0"
+}
