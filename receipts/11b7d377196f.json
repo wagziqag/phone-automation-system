@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "11b7d377196f",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V131E_BEGIN]\n[V131E_BEGIN]\n[V131E_END]\nEND\n[V131E_END]\nEND\n",
+  "output_b64": "W1YxMzFFX0JFR0lOXQpbVjEzMUVfQkVHSU5dCltWMTMxRV9FTkRdCkVORApbVjEzMUVfRU5EXQpFTkQK",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 22, in <module>\n    \"active_excluded\":sum(1 for q in L if NOW-os.path.getmtime(q)<600),\"deleted\":len(D),\"bytes\":sum(x[\"size\"] for x in D),\"entries\":D}\n                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 22, in <genexpr>\n    \"active_excluded\":sum(1 for q in L if NOW-os.path.getmtime(q)<600),\"deleted\":len(D),\"bytes\":sum(x[\"size\"] for x in D),\"entries\":D}\n                                              ~~~~~~~~~~~~~~~~^^^\n  File \"<frozen genericpath>\", line 91, in getmtime\nFileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/ttsd2_edge.out'\n",
+  "received_at": "2026-12-29T19:33:00Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
