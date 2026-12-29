@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V128A_BEGIN]; echo [V128A_BEGIN]; timeout 45 python3 -c '\nimport os,json\nH=os.path.expanduser(\"~\");ST=H+\"/hygiene_stage_v111\"\nm=json.load(open(ST+\"/DELETE_MANIFEST_V127.json\",encoding=\"utf-8\"))\nr=[e for e in m[\"entries\"] if os.path.exists(H+\"/\"+e[\"path\"])]\nprint(\"[REAPPEARED]\",len(r))\nfor e in r:print(\"[R]\",e[\"path\"],\"now_size=\",os.path.getsize(H+\"/\"+e[\"path\"]),\"orig_size=\",e[\"size\"],\"sha12=\",e[\"sha12\"],\"mtime=\",int(os.path.getmtime(H+\"/\"+e[\"path\"])))\n' </dev/null; echo [V128A_END]; echo END; echo [V128A_END]; echo END"
+}
