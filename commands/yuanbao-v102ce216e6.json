@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V102C_BEGIN]; echo [V102C_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; for k in NavActions MenuStore MenuEditActivity CapsuleMenu LauncherCmd RootExec VoiceService VoskWakeReceiver VoiceHook VoiceHudActivity EarGate RecProbe PlayServer RecServer VoskBridge DesktopActivity DesktopBridge CtlServer FaceActivity ModelStore ModelPreviewActivity SelfHeal GuardService IconScanner InteractStore; do n=$(grep -l \"$k\" $D/*.java 2>/dev/null | wc -l); echo \"$k=$n\"; done; echo ---KEYS---; for k in \"nav\" \"url\" \"http\" \"cmd\" \"wake\" \"tts\" \"say\" \"edit\" \"ext\" \"plugin\" \"custom\"; do echo \"$k=$(grep -ril \"$k\" $D/*.java 2>/dev/null | wc -l)\"; done; echo ---NONE---'; echo [V102C_END]; echo END; echo [V102C_END]; echo END"
+}
