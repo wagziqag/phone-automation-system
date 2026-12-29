@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76B_BEGIN; H=/data/data/com.termux/files/home; timeout 12 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json > $H/.yb76cfg.json; python3 -c 'import json,os;d=json.load(open(os.path.expanduser(\"~/.yb76cfg.json\")));print(\"SCHEMA\",d.get(\"schema_ver\"),\"HOST\",d.get(\"host\"),\"CNT\",d.get(\"entry_count\"));print(\"UDIR\",d.get(\"unified_dir\"),\"TAG\",d.get(\"backup_tag\"));e=d.get(\"entries\",[]);print(\"ETYPE\",type(e).__name__);print(\"E0\",str((e[0] if isinstance(e,list) and e else list(e)[:3]))[:230]);print(\"PATHS\",\"|\".join([str(x.get(\"path\") if isinstance(x,dict) else x) for x in (e if isinstance(e,list) else list(e))][:24])[:750])' 2>&1|head -7; echo YB_P76B_END; echo YB_P76B_SEND_END",
+  "cmd": "echo YB_P76B_BEGIN; H=/data/data/com.termux/files/home; timeout 12 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/conf/CONFIG_MANIFEST.json > $H/.yb76cfg.json; python3 -c 'import json,os;d=json.load(open(os.path.expanduser(\"~/.yb76cfg.json\")));print(\"SCHEMA\",d.get(\"schema_ver\"),\"HOST\",d.get(\"host\"),\"CNT\",d.get(\"entry_count\"));print(\"UDIR\",d.get(\"unified_dir\"),\"TAG\",d.get(\"backup_tag\"));e=d.get(\"entries\",[]);print(\"ETYPE\",type(e).__name__);print(\"E0\",str((e[0] if isinstance(e,list) and e else list(e)[:3]))[:230]);print(\"PATHS\",\"|\".join([str(x.get(\"path\") if isinstance(x,dict) else x) for x in (e if isinstance(e,list) else list(e))][:24])[:750])' 2>&1|head -7; echo YB_P76B_END; echo YB_P76B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:48:40Z",
+  "request_id": "27992f55-0128-4eb4-853a-d7c806a131a5"
+}
