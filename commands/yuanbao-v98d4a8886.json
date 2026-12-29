@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V98D_BEGIN]; echo [V98D_BEGIN]; timeout 30 python3 -c '\nimport json,urllib.request as U\ndef g(u,n=500):\n try:\n  with U.urlopen(u,timeout=3) as r:return r.status,r.read(n).decode(\"utf-8\",\"ignore\")\n except Exception as e:return 0,type(e).__name__\nO={};M=\"http://192.168.43.166:\";L=\"http://192.168.43.103:18917\"\nfor k,p in ((\"kws\",\"19050\"),(\"asr\",\"18914\"),(\"brain\",\"18901\"),(\"tts_kokoro\",\"18915\"),(\"tts_vits\",\"18918\"),(\"tts_piper\",\"18919\")):\n O[k]=g(M+p+\"/health\")[0]\nfor k,p in ((\"world\",\"/world\"),(\"cfg\",\"/cfg\"),(\"desk\",\"/desk\"),(\"face\",\"/face\")):O[k]=g(L+p,200)[0]\nprint(\"[V98D_JSON] \"+json.dumps(O,sort_keys=True))\n' </dev/null; echo [V98D_END]; echo END; echo [V98D_END]; echo END"
+}
