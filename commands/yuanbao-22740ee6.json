@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92C_BEGIN; echo XV1; timeout 25 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h,json\nc=h.HTTPConnection(\\\\\\\"192.168.43.166\\\\\\\",18901,timeout=6);b=json.dumps({\\\\\\\"model\\\\\\\":\\\\\\\"auto\\\\\\\",\\\\\\\"messages\\\\\\\":[{\\\\\\\"role\\\\\\\":\\\\\\\"user\\\\\\\",\\\\\\\"content\\\\\\\":\\\\\\\"ping\\\\\\\"}]});c.request(\\\\\\\"POST\\\\\\\",\\\\\\\"/v1/chat/completions\\\\\\\",b,{\\\\\\\"Content-Type\\\\\\\":\\\\\\\"application/json\\\\\\\"});r=c.getresponse();print(r.status,r.read()[:220]);c.close()\\\"\" 2>&1|head -4; echo YB_P92C_END; echo YB_P92C_SEND_END",
+  "cmd": "echo YB_P92C_BEGIN; echo XV1; timeout 25 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h,json\nc=h.HTTPConnection(\\\\\\\"192.168.43.166\\\\\\\",18901,timeout=6);b=json.dumps({\\\\\\\"model\\\\\\\":\\\\\\\"auto\\\\\\\",\\\\\\\"messages\\\\\\\":[{\\\\\\\"role\\\\\\\":\\\\\\\"user\\\\\\\",\\\\\\\"content\\\\\\\":\\\\\\\"ping\\\\\\\"}]});c.request(\\\\\\\"POST\\\\\\\",\\\\\\\"/v1/chat/completions\\\\\\\",b,{\\\\\\\"Content-Type\\\\\\\":\\\\\\\"application/json\\\\\\\"});r=c.getresponse();print(r.status,r.read()[:220]);c.close()\\\"\" 2>&1|head -4; echo YB_P92C_END; echo YB_P92C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:03:38Z",
+  "request_id": "22740ee6-5a47-4223-b48a-4eef4905d920"
+}
