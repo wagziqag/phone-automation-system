@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:58:19Z",
+  "schema_version": "2",
+  "cmd_id": "1cfea38e6466",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1cfea38e6466",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V138B_BEGIN]\n[V138B_BEGIN]\n[TTSMODE] [(36, 'private Button ttsModeBtn;'), (37, 'private String ttsMode = \"auto\";  // 默认不写死：auto 探活选可用引擎'), (694, 'for (int i = 0; i < MODE_KEY.length; i++) if (MODE_KEY[i].equals(ttsMode)) sp.setSelection(i);'), (698, 'if (m.equals(ttsMode)) return;'), (699, 'ttsMode = m;'), (980, 'ttsMode = c.optString(\"mode\", ttsMode);')]\n[SAYD] dl/lx04/sayd.py lines 114 hits 10\n[K] 3 # 提供 http://0.0.0.0:18912/say?text=...  -> sherpa-onnx VITS 合成 + tinyplay 播放\n[K] 26 def engine():\n[K] 29 import sherpa_onnx\n[K] 30 cfg = sherpa_onnx.OfflineTtsConfig(\n[K] 31 model=sherpa_onnx.OfflineTtsModelConfig(\n[K] 32 vits=sherpa_onnx.OfflineTtsVitsModelConfig(\n[K] 36 _tts = sherpa_onnx.OfflineTts(cfg)\n[K] 37 log('engine ready sr=%d' % _tts.sample_rate)\n[K] 42 t = engine()\n[K] 91 return self._out(200, json.dumps({'ok': True, 'engine': _tts is not None, 'pid': os.getpid()}))\n[DEV_VER] versionCode=60 minSdk=26 targetSdk=27\n[DEV_WIN] 14\n[DEV_SVC] 4\n[V138B_END]\nEND\n[V138B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:58:15Z",
+    "elapsed_ms": 31079,
+    "cmd_sha256": "ba2370c0f351c852",
+    "cmd_len": 1339,
+    "cmd_head": "echo [V138B_BEGIN]; echo [V138B_BEGIN]; timeout 55 python3 -"
+  }
+}
