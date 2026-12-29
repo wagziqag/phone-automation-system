@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92FIX_BEGIN; cd $HOME/frida_backup; for f in v20.js v21.js v22.js v23.js; do adb pull /data/local/tmp/$f ./$f >/dev/null 2>&1; done; python3 -c \"\nimport os,json,hashlib\nd=os.getcwd(); out={}\nfor f in ['v20.js','v21.js','v22.js','v23.js']:\n p=os.path.join(d,f); e=os.path.exists(p)\n out[f]={'size':os.path.getsize(p) if e else -1,'sha12':hashlib.sha256(open(p,'rb').read()).hexdigest()[:12] if e else 'MISS'}\njson.dump({'tag':'YB92_FRIDA_V2X_ASSET_BACKUP','schema_ver':2,'unknown_key_policy':'preserve','note':'side sha table; concurrent MANIFEST.json untouched','assets':out},open('YB92_SHA_TABLE.json','w'),ensure_ascii=False,indent=2)\nprint('BACKED',[(k,v['size'],v['sha12']) for k,v in out.items()])\n\"; echo YB_P92FIX_END; echo YB_P92FIX_SEND_END",
+  "cmd": "echo YB_P92FIX_BEGIN; cd $HOME/frida_backup; for f in v20.js v21.js v22.js v23.js; do adb pull /data/local/tmp/$f ./$f >/dev/null 2>&1; done; python3 -c \"\nimport os,json,hashlib\nd=os.getcwd(); out={}\nfor f in ['v20.js','v21.js','v22.js','v23.js']:\n p=os.path.join(d,f); e=os.path.exists(p)\n out[f]={'size':os.path.getsize(p) if e else -1,'sha12':hashlib.sha256(open(p,'rb').read()).hexdigest()[:12] if e else 'MISS'}\njson.dump({'tag':'YB92_FRIDA_V2X_ASSET_BACKUP','schema_ver':2,'unknown_key_policy':'preserve','note':'side sha table; concurrent MANIFEST.json untouched','assets':out},open('YB92_SHA_TABLE.json','w'),ensure_ascii=False,indent=2)\nprint('BACKED',[(k,v['size'],v['sha12']) for k,v in out.items()])\n\"; echo YB_P92FIX_END; echo YB_P92FIX_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:21:10Z",
+  "request_id": "f72cb338-4334-4bf3-ba60-721cc183f615"
+}
