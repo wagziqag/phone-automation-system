@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:34:57Z",
+  "schema_version": "2",
+  "cmd_id": "46641f3ad46e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "46641f3ad46e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RESTART_BEGIN\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n---PM_LINE---\n39:  PM=$(timeout $T su -c \"md5sum ${INST:-/none}\" </dev/null 2>/dev/null | cut -c1-12)\nRESTART_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:34:51Z",
+    "elapsed_ms": 683,
+    "cmd_sha256": "c66ea8e145e1ccf0",
+    "cmd_len": 415,
+    "cmd_head": "echo RESTART_BEGIN; for U in 0 999; do timeout 15 su -c \"am "
+  }
+}
