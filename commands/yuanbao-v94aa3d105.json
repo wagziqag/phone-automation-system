@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V94A_BEGIN]; echo [V94A_BEGIN]; timeout 55 sh -c 'echo ---PERMPROBE---; ls $HOME/capsule/src/com/lx04/capsule/ | grep -i -E \"PermProbe|Overlay|Perm\" ; echo ---HOOK---; grep -n -E \"PERM_DONE|PermProbe|startBoxPoll|perm.json|tier|uid=0|Shizuku|a11y\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java | tail -n 16; echo ---PERMJAVA---; grep -n -E \"uid=0|shizuku|a11y|tier|perm.json|root|probe\" $HOME/capsule/src/com/lx04/capsule/PermProbe.java 2>/dev/null | tail -n 24; echo ---WGUARD---; cat $HOME/w_guard.json; echo ---NONE---'; echo [V94A_END]; echo END; echo [V94A_END]; echo END"
+}
