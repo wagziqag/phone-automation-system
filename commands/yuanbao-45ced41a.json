@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91S_BEGIN; echo HIT; timeout 8 adb exec-out \"grep -anE \\\"18901|setWakeup|nlpTtsRequest|stopTts|addAsrAudioData|V22_READY|http|fetch\\\" /data/local/tmp/v22.js 2>/dev/null|head -14|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"cat /sdcard/MiKO/v22.ev 2>/dev/null|base64 -w0\"; echo; echo YB_P91S_END; echo YB_P91S_SEND_END",
+  "cmd": "echo YB_P91S_BEGIN; echo HIT; timeout 8 adb exec-out \"grep -anE \\\"18901|setWakeup|nlpTtsRequest|stopTts|addAsrAudioData|V22_READY|http|fetch\\\" /data/local/tmp/v22.js 2>/dev/null|head -14|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"cat /sdcard/MiKO/v22.ev 2>/dev/null|base64 -w0\"; echo; echo YB_P91S_END; echo YB_P91S_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T21:05:53Z",
+  "request_id": "45ced41a-c8bd-41e2-ae82-7c436609aeb0"
+}
