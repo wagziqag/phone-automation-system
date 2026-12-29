@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:07:12Z",
+  "schema_version": "2",
+  "cmd_id": "f3a3071755c9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f3a3071755c9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V134B_BEGIN]\n[V134B_BEGIN]\n[SERVICE_SH] 81 3122\n[L] 1 #!/system/bin/sh\n[L] 2 # LX04 Revive —— 让 CtlServer(18917)/RecServer(18916)/PlayServer(18911) 自己回来\n[L] 3 # 原理：三个 server 只在 CapsuleAccessibilityService 绑定那一刻 start。\n[L] 4 #      force-stop 之后 a11y 不会自己重绑，于是端口全无。\n[L] 5 #  探活：busybox nc 打 HTTP /health（这台机器 /proc/net/tcp 里看不到 18917 的 LISTEN 行）\n[L] 6 #  自愈：探不到且 capsule 进程还活着 → 重设 enabled_accessibility_services + 拉起 DesktopActivity\n[L] 7 # 用法：\n[L] 8 #   su -c sh /data/adb/modules/lx04_revive/revive.sh          手动救一次\n[L] 9 #   su -c sh /data/adb/modules/lx04_revive/service.sh --status 看状态\n[L] 10 #   touch /data/adb/modules/lx04_revive/pause                  暂停自愈（rm 恢复）\n[L] 11 MODDIR=${0%/*}\n[L] 12 PKG=com.lx04.capsule\n[L] 13 ACT=$PKG/.DesktopActivity\n[L] 14 A11Y=$PKG/$PKG.CapsuleAccessibilityService\n[L] 15 PORT=18917\n[L] 16 LOG=/data/local/tmp/lx04_revive.log\n[L] 17 PIDF=$MODDIR/daemon.pid\n[L] 18 BB=/sbin/busybox\n[L] 19 [ -x \"$BB\" ] || BB=busybox\n[L] 20 \n[L] 21 log() { echo \"$(date '+%m-%d %H:%M:%S') $*\" >> \"$LOG\"; }\n[L] 22 \n[L] 23 health() {\n[L] 24 printf 'GET /health HTTP/1.0\\r\\n\\r\\n' | $BB nc 127.0.0.1 $PORT 2>/dev/null | grep -q '\"ok\":[ ]*true'\n[L] 25 }\n[L] 26 \n[L] 27 revive() {\n[L] 28 log \"revive: rebind a11y\"\n[L] 29 settings put secure accessibility_enabled 1\n[L] 30 settings put secure enabled_accessibility_services \"$A11Y\"\n[L] 31 sleep 3\n[L] 32 log \"revive: start DesktopActivity\"\n[L] 33 am start -n \"$ACT\" >/dev/null 2>&1\n[L] 34 }\n[L] 35 \n[L] 36 case \"$1\" in\n[L] 37 --once|once)\n[L] 38 echo \"[1/3] health probe ...\"\n[L] 39 if health; then echo \"OK: $PORT alive\"; log \"manual check: alive\"; exit 0; fi\n[L] 40 echo \"FAIL: $PORT dead -> revive\"\n[BEFORE] ('URLError', '') ('URLError', '')\n[PKG] \n[MONKEY] bash arg: -p\n  bash arg: com.lx04.capsule\n  bash arg: 1\nargs: [-p, com.lx04.capsule, 1]\n arg: \"-p\"\n arg: \"com.lx04.capsule\"\n arg: \"1\"\ndata=\"com.lx04.capsule\"\n** No activities found to run, monkey aborted.\n[AFTER_PGREP] \n[AFTER_HTTP] ('URLError', '') ('URLError', '')\n[MF_OK] 558\n[V134B_END]\nEND\n[V134B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:07:07Z",
+    "elapsed_ms": 8415,
+    "cmd_sha256": "c59787824973a4b5",
+    "cmd_len": 1911,
+    "cmd_head": "echo [V134B_BEGIN]; echo [V134B_BEGIN]; timeout 55 python3 -"
+  }
+}
