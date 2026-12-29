@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T03:13:19Z",
+  "schema_version": "2",
+  "cmd_id": "a45f4c912fe4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a45f4c912fe4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V92A_BEGIN]\n[V92A_BEGIN]\n/data/data/com.termux/files/home/nr.py:65:    \"a11y\":    {\"back\", \"home\", \"recents\", \"notif\", \"qs\"},\n/data/data/com.termux/files/home/nr.py:191:def exec_a11y(op):\n/data/data/com.termux/files/home/nr.py:193:    return _done(_http(\"/navx?op=%s&via=a11y\" % op))\n/data/data/com.termux/files/home/nr.py:219:    \"a11y\": exec_a11y,\n/data/data/com.termux/files/home/nr.py:230:    # intent / a11y 都依赖壳活着\n/data/data/com.termux/files/home/nr.py:235:        st[\"a11y\"] = (True, \"\")\n/data/data/com.termux/files/home/nr.py:240:        st[\"a11y\"] = (None, \"壳不可达（未验证）\")\n/data/data/com.termux/files/home/nr.py:246:    st[\"root\"] = (ok and \"uid=0\" in out, \"\" if ok else (out or \"su 不可用\"))\n/data/data/com.termux/files/home/nr.py:261:    否则 a11y 失效后会先试 root 再试 shizuku，把 fallback 的优先级打乱。\"\"\"\n/data/data/com.termux/files/home/nr.py:281:        if b in (\"intent\", \"a11y\") and shell_down:\n/data/data/com.termux/files/home/nr.py:308:            if b in (\"intent\", \"a11y\"):\n/data/data/com.termux/files/home/nr2.py:4:nav_router.py —— LX04 导航键多后端路由（正常 → Shizuku → 无障碍 → root）\n/data/data/com.termux/files/home/nr2.py:9:  * 后台探针复活：Shizuku 常常中途才起来，拉黑不能是永久的。\n/data/data/com.termux/files/home/nr2.py:11:  * intent / a11y 只能由壳执行（Python 是 u0_a44，发不了 Intent、调不了 performGlobalAction），\n/data/data/com.termux/files/home/nr2.py:20:    nav_router.py back --force=a11y   指定后端调试\n/data/data/com.termux/files/home/nr2.py:49:SU = _find(\"su\", [\"/sbin/su\", \"/system/bin/su\", \"/system/xbin/su\", \"/su/bin/su\"])\n/data/data/com.termux/files/home/nr2.py:59:ORDER = [\"intent\", \"shizuku\", \"a11y\", \"root\"]\n/data/data/com.termux/files/home/nr2.py:65:    \"a11y\":    {\"back\", \"home\", \"recents\", \"notif\", \"qs\"},\n/data/data/com.termux/files/home/nr2.py:135:    # 结果 /navx?op=back&via=a11y 被拆成 \"op=back\" + 后台 \"via=a11y\"，壳收到空 via\n/data/data/com.termux/files/home/nr2.py:193:def exec_a11y(op):\n/data/data/com.termux/files/home/nr2.py:195:    return _done(_http(\"/navx?op=%s&via=a11y\" % op))\n/data/data/com.termux/files/home/nr2.py:221:    \"a11y\": exec_a11y,\n/data/data/com.termux/files/home/nr2.py:232:    # intent / a11y 都依赖壳活着\n/data/data/com.termux/files/home/nr2.py:237:        st[\"a11y\"] = (True, \"\")\n/data/data/com.termux/files/home/nr2.py:242:        st[\"a11y\"] = (None, \"壳不可达（未验证）\")\n/data/data/com.termux/files/home/nr2.py:248:    st[\"root\"] = (ok and \"uid=0\" in out, \"\" if ok else (out or \"su 不可用\"))\n/data/data/com.termux/files/home/nr2.py:263:    否则 a11y 失效后会先试 root 再试 shizuku，把 fallback 的优先级打乱。\"\"\"\n/data/data/com.termux/files/home/nr2.py:283:        if b in (\"intent\", \"a11y\") and shell_down:\n/data/data/com.termux/files/home/nr2.py:310:            if b in (\"intent\", \"a11y\"):\n/data/data/com.termux/files/home/pq1.py:8:        /* PERM_PROBE: 启动探测 root -> Shizuku -> 无障碍 -> 普通，结果写 files/perm.json */\n---NONE---\n[V92A_END]\nEND\n[V92A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T03:13:12Z",
+    "elapsed_ms": 44,
+    "cmd_sha256": "5b7fabb8c4091283",
+    "cmd_len": 288,
+    "cmd_head": "echo [V92A_BEGIN]; echo [V92A_BEGIN]; timeout 55 sh -c 'grep"
+  }
+}
