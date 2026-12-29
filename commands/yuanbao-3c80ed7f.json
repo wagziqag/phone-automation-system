@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85A_BEGIN; adb shell \"ls /sdcard/Android/data/com.lx04.capsule/files/\"|grep -iE \"piper|tts|defix|jieba|pinyin|syl2|lex|voice\"|head -12|cut -c1-110; echo YB_P85A_END; echo YB_P85A_SEND_END",
+  "cmd": "echo YB_P85A_BEGIN; adb shell \"ls /sdcard/Android/data/com.lx04.capsule/files/\"|grep -iE \"piper|tts|defix|jieba|pinyin|syl2|lex|voice\"|head -12|cut -c1-110; echo YB_P85A_END; echo YB_P85A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:27:05Z",
+  "request_id": "3c80ed7f-9e9b-4b9c-81cd-ab414a4e5a2e"
+}
