@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:42:40Z",
+  "schema_version": "2",
+  "cmd_id": "b219bd1dae7f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b219bd1dae7f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V96A_BEGIN]\n[V96A_BEGIN]\n---LASTTIERUSE---\n---PROBECALL---\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:349:                try { PermProbe.probe(L2DOverlayService.this); } catch (Throwable ig) {}\n---BRIDGELOGBODY---\n            Log.i(TAG, \"intent -> \" + action);\n        } catch (Exception e) {\n            Log.e(TAG, \"writeIntent fail\", e);\n        }\n        log(c, action);\n    }\n\n    public static void log(Context c, String msg) {\n        try {\n            File f = new File(dir(c), LOG_FILE);\n            FileOutputStream fos = new FileOutputStream(f, true);\n            String ts = new SimpleDateFormat(\"MM-dd HH:mm:ss\", Locale.US).format(new Date());\n            fos.write((ts + \" \" + msg + \"\\n\").getBytes(\"UTF-8\"));\n            fos.close();\n            if (f.length() > 64 * 1024) {\n                trim(f, 32 * 1024);\n            }\n        } catch (Exception ignored) {\n        }\n    }\n\n    /** 超限时保留尾部约 keep 字节，从下一个完整行开始，避免整份日志被删掉。 */\n    private static void trim(File f, int keep) {\n        java.io.FileInputStream in = null;\n        FileOutputStream out = null;\n        try {\n            long len = f.length();\n---NONE---\n[V96A_END]\nEND\n[V96A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:42:32Z",
+    "elapsed_ms": 53,
+    "cmd_sha256": "3b26c812e1b27fb9",
+    "cmd_len": 425,
+    "cmd_head": "echo [V96A_BEGIN]; echo [V96A_BEGIN]; timeout 55 sh -c 'D=$H"
+  }
+}
