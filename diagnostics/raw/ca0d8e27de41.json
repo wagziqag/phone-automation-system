@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T18:36:20Z",
+  "schema_version": "2",
+  "cmd_id": "ca0d8e27de41",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ca0d8e27de41",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V124B_BEGIN]\n[V124B_BEGIN]\n[REF_SRC] count= 19 sample= ['crop.py', 'crop1.py', 'dark1.py', 'dep2.py', 'face2.py', 'inst13.py', 'l2dt1.sh', 'm9sight.py', 'rel1.py', 'shot.py', 'shot2.py', 'shot3.py', 'shot4.py', 'shot5.py', 'shot6.py', 'shot7.py', 'shot8.py', 'verify20.py', 'vm.py']\n[PROT_HIT] []\n[CMD_OUTSIDE_REFS] 3 ['l2dt1.sh', 'm9sight.py', 'shot.py']\n[CMD_FINAL] 16\n[V124B_END]\nEND\n[V124B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T18:36:14Z",
+    "elapsed_ms": 453,
+    "cmd_sha256": "92931ac89c6d9542",
+    "cmd_len": 1492,
+    "cmd_head": "echo [V124B_BEGIN]; echo [V124B_BEGIN]; timeout 55 python3 -"
+  }
+}
