@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V98B_BEGIN]; echo [V98B_BEGIN]; timeout 55 sh -c 'C=$HOME/capsule; echo ---ASSETS105---; ls $C/assets/ 2>/dev/null | wc -l; ls $C/assets/ 2>/dev/null | grep -i -E \"moc3|model3|physics3|pose3|exp3|motion3|texture|png|boot\" | tail -n 14; echo ---BUILDSH---; for f in $C/build*.sh $C/*.sh $C/Makefile $C/build.gradle; do [ -f \"$f\" ] && echo \"== $f ==\" && sed -n \"1,40p\" \"$f\"; done; echo ---KEYSTORE---; find $C $HOME -maxdepth 2 -name \"*.jks\" -o -name \"*.keystore\" 2>/dev/null | tail -n 8; echo ---ANDJAR---; ls $HOME/android.jar /data/data/com.termux/files/usr/share/java/android.jar 2>/dev/null; echo ---NONE---'; echo [V98B_END]; echo END; echo [V98B_END]; echo END"
+}
