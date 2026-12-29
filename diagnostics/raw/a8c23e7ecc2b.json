@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:48:22Z",
+  "schema_version": "2",
+  "cmd_id": "a8c23e7ecc2b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a8c23e7ecc2b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SES_FR5\nZ_CTSTRUCT\nTOP ['schema', 'built_at', 'source', 'contracts', 'autofill_at', 'paramdeep_at']\n  schema int 1\n  built_at int 1798173486\n  source str 50\n  contracts dict 137\n   SAMPLE [('signincointask', {'params': [{'apiVersion': 'energy', 'chInfo': 'medical_health', 'clientOS': 'android', 'operatorType': 'query'}], 'dynamic': [], 'src': 'AntSportsRpcCall.kt:156', 'note': 'query is read-only; signIn is mutating'}), ('querymembersignincalendar', {'params': [{'autoSignIn': True, 'invitorUserId': '', 'sceneCode': 'QUERY'}], 'dynamic': [], 'src': 'AntMemberRpcCall.java:31', 'param_names': ['autoSignIn', 'invitorUserId', 'sceneCode']})]\n  autofill_at int 1798179846\n  paramdeep_at int 1798179972\nZ_TOOLS\nfrida-ps MISSING\nfrida-trace MISSING\nfrida MISSING\nZ_BANNEDCTX\nCTX 122 ['__android_log_print', '_ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEmmPKcm', '_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc', '_Z18fastBlacklistCheckv', 'access', 'exit', '_ZNSt6__ndk16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE2', 'terIT_EE5valueEiE4typeELi0EEESA_SC_']\nCTX 2341 ['FDE has zero length', '2088170955109432', '/Android/media/com.eg.android.AlipayGphone/sesame-TK/config', 'fastBlacklistCheck::FATAL: Found blacklisted ID [%s] in user space [%s]', 'your_real_signature_sha256_hash_here', 'getFolderList', 'android/content/pm/PackageManager', 'LSPatch']\nCTX 2659 ['_Unwind_Resume', 'libunwind: malformed DW_CFA_undefined DWARF unwind, reg too big', 'CIE ID is not zero', 'fastBlacklistCheck:: Failed to open scan root: %s', '()[B', 'android/app/Activity', 'showAlertDialog', '(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V']\nCTX 2709 ['libunwinEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:48:16Z",
+    "elapsed_ms": 299,
+    "cmd_sha256": "feed364c3e9d918d",
+    "cmd_len": 1073,
+    "cmd_head": "echo SES_FR5; echo Z_CTSTRUCT; timeout 20 python3 -c '\nimpor"
+  }
+}
