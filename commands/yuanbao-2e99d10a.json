@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79L_BEGIN; H=/data/data/com.termux/files/home; for f in kwsd.log wake.log daemon.out; do echo $f; timeout 10 adb exec-out tail -c 700 $H/$f 2>/dev/null|tail -4|cut -c1-140; done; echo YB_P79L_END; echo YB_P79L_SEND_END",
+  "cmd": "echo YB_P79L_BEGIN; H=/data/data/com.termux/files/home; for f in kwsd.log wake.log daemon.out; do echo $f; timeout 10 adb exec-out tail -c 700 $H/$f 2>/dev/null|tail -4|cut -c1-140; done; echo YB_P79L_END; echo YB_P79L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:21:53Z",
+  "request_id": "2e99d10a-9e86-41de-b77f-40b69afd623a"
+}
