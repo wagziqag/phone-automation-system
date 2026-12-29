@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:56:33Z",
+  "schema_version": "2",
+  "cmd_id": "e2b06fc6f6a4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e2b06fc6f6a4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V141D_BEGIN]\n[V141D_BEGIN]\n[KWS_SERVER] 284\n[L] 7 LX04  MicFeed(tinycap D3c) → /sdcard/lx04/mic/*.raw\n[L] 8 → capsule CtlServer /pcm → 页面 JS 每 200ms 拉取 → POST 到这里\n[L] 16 POST http://<lx04>:18917/dev?kind=wake&state=doubao\n[L] 21 ~/kws-model/{tokens.txt,encoder.onnx,decoder.onnx,joiner.onnx,keywords.txt}\n[L] 35 SR = 16000\n[L] 41 \"\"\"尝试加载 sherpa-onnx KeywordSpotter；失败返回 None\"\"\"\n[L] 48 need = [\"tokens.txt\", \"encoder.onnx\", \"decoder.onnx\", \"joiner.onnx\", \"keywords.txt\"]\n[L] 55 kws = sherpa_onnx.KeywordSpotter(\n[L] 60 keywords_file=os.path.join(model_dir, \"keywords.txt\"),\n[L] 62 keywords_score=1.0,\n[L] 63 keywords_threshold=0.25,\n[L] 66 print(\"[kws] sherpa-onnx KeywordSpotter 已加载\")\n[L] 76 url = \"http://%s/dev?kind=wake&state=%s\" % (lx04, state)\n[L] 102 self.chunks = 0\n[L] 107 def feed(self, pcm: bytes):\n[L] 108 if len(pcm) < 2:\n[L] 110 n = len(pcm) // 2\n[L] 111 samples = struct.unpack(\"<%dh\" % n, pcm[:n * 2])\n[L] 117 self.chunks += 1\n[L] 125 r = self.kws.get_result(self.stream)\n[L] 150 print(\"[HIT] %s  (rms=%.0f chunks=%d)\" % (text, self.last_rms, self.chunks))\n[L] 178 self.send_header(\"Access-Control-Allow-Methods\", \"POST,GET,OPTIONS\")\n[L] 185 if u.path == \"/health\":\n[L] 189 \"chunks\": e.chunks, \"hits\": e.hits,\n[L] 216 if u.path == \"/reset\":\n[L] 240 'hits_total': e.hits, 'chunks': getattr(e, 'chunks', 0),\n[KEYWORDS] kws-model/keywords.txt 'x iǎo d òu b āo :1.2 #0.18 @小豆包\\nd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\\nd òu b āo :1.0 #0.20 @豆包\\n'\n[KEYWORDS] lx04voice/keywords.txt 'd òu b āo d òu b āo @豆包豆包\\nx iǎo d òu b āo @小豆包\\n'\n[MI9_18919] down\n\n[MI9_SAYD_LX04] [('sayd_lx04.py', 11804), ('tsayd3.sh', 1203), ('_99-lx-sayd.sh', 1206), ('tsayd.sh', 574), ('sup_sayd.sh', 501), ('install_sayd.py', 9612), ('tsayd2.sh', 1032)]\n[V141D_END]\nEND\n[V141D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:56:27Z",
+    "elapsed_ms": 167,
+    "cmd_sha256": "d4bfdda7cee3b0d2",
+    "cmd_len": 1019,
+    "cmd_head": "echo [V141D_BEGIN]; echo [V141D_BEGIN]; timeout 55 python3 -"
+  }
+}
