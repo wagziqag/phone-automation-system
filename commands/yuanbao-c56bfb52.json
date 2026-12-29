@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91E_BEGIN; echo M9PKGS; python3 -c \"\nimport importlib.util as u\nfor m in [\\\"sherpa_onnx\\\",\\\"numpy\\\",\\\"jieba\\\",\\\"pypinyin\\\",\\\"frida\\\",\\\"flask\\\",\\\"requests\\\"]:\n print(m, bool(u.find_spec(m)))\n\" 2>&1|head -8; echo BIN; for b in adb ffmpeg curl mosquitto_sub sqlite3; do printf \"%s \" $b; command -v $b >/dev/null 2>&1 && echo Y || echo N; done; echo LPKGS; timeout 8 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import importlib.util as u;[print(m,bool(u.find_spec(m))) for m in [\\\\\\\"numpy\\\\\\\",\\\\\\\"jieba\\\\\\\",\\\\\\\"sherpa_onnx\\\\\\\",\\\\\\\"requests\\\\\\\"]]\\\" 2>&1\"|head -6; echo YB_P91E_END; echo YB_P91E_SEND_END",
+  "cmd": "echo YB_P91E_BEGIN; echo M9PKGS; python3 -c \"\nimport importlib.util as u\nfor m in [\\\"sherpa_onnx\\\",\\\"numpy\\\",\\\"jieba\\\",\\\"pypinyin\\\",\\\"frida\\\",\\\"flask\\\",\\\"requests\\\"]:\n print(m, bool(u.find_spec(m)))\n\" 2>&1|head -8; echo BIN; for b in adb ffmpeg curl mosquitto_sub sqlite3; do printf \"%s \" $b; command -v $b >/dev/null 2>&1 && echo Y || echo N; done; echo LPKGS; timeout 8 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import importlib.util as u;[print(m,bool(u.find_spec(m))) for m in [\\\\\\\"numpy\\\\\\\",\\\\\\\"jieba\\\\\\\",\\\\\\\"sherpa_onnx\\\\\\\",\\\\\\\"requests\\\\\\\"]]\\\" 2>&1\"|head -6; echo YB_P91E_END; echo YB_P91E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:44:01Z",
+  "request_id": "c56bfb52-6efb-4931-ba09-e23cd4c3d355"
+}
