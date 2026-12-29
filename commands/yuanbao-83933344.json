@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85A_BEGIN; echo PROC; timeout 10 adb shell \"ps -A 2>/dev/null\"|grep -iE \"frida|mico|launcher|magisk\"|head -12|cut -c1-140; echo TMP; timeout 10 adb shell \"ls -l /data/local/tmp/ 2>/dev/null\"|grep -iE \"frida|gadget|hook\"|head -8|cut -c1-130; echo YB_P85A_END; echo YB_P85A_SEND_END",
+  "cmd": "echo YB_P85A_BEGIN; echo PROC; timeout 10 adb shell \"ps -A 2>/dev/null\"|grep -iE \"frida|mico|launcher|magisk\"|head -12|cut -c1-140; echo TMP; timeout 10 adb shell \"ls -l /data/local/tmp/ 2>/dev/null\"|grep -iE \"frida|gadget|hook\"|head -8|cut -c1-130; echo YB_P85A_END; echo YB_P85A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:02:35Z",
+  "request_id": "83933344-c08a-419a-9ced-3425aa294948"
+}
