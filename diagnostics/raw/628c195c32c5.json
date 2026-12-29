@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:47:21Z",
+  "schema_version": "2",
+  "cmd_id": "628c195c32c5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "628c195c32c5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135J_BEGIN]\n[V135J_BEGIN]\n[APK] /data/data/com.termux/files/home/hygiene_stage_v111/advance_v131/cap.apk 7586748\n[S] install_full => Performing Streamed Install | Success\n[S] ver => versionCode=58 minSdk=26 targetSdk=27\n[S] monkey => bash arg: -p |   bash arg: com.lx04.capsule |   bash arg: 1 | args: [-p, com.lx04.capsule, 1] |  arg: \"-p\" |  arg: \"com.lx04.capsule\" |  arg: \"1\" | data=\"com.lx04.capsule\" | Events injected: 1 | ## Network stats: elaps\n[S] a11y_del => Deleted 1 rows\n[S] a11y_bind => \n[S] start_act => Starting: Intent { cmp=com.lx04.capsule/.DesktopActivity }\n[PORTS] {'play11': (200, '{\"ok\":true,\"playing\":false}'), 'cfg': (200, '{}'), 'desk': (200, '<html><body>no desktop page</body></html>'), 'world': (200, '{\"rev\":0}')}\n[TCP] \n[A11Y_DUMP] /system/bin/sh: enabled: not found\n[MF] 1093\n[V135J_END]\nEND\n[V135J_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:47:16Z",
+    "elapsed_ms": 22949,
+    "cmd_sha256": "fb9cbd504018334f",
+    "cmd_len": 2189,
+    "cmd_head": "echo [V135J_BEGIN]; echo [V135J_BEGIN]; timeout 55 python3 -"
+  }
+}
