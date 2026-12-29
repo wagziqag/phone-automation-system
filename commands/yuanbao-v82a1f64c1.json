@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V82A_BEGIN]; echo [V82A_BEGIN]; timeout 55 sh -c 'adb shell \"sed -n \\\"1,40p\\\" /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js; echo ---EXT---; grep -rn -E \\\"shiver|fan|flinch|settle|ttl_ms|weather:cold|touch:press|REACT\\\" /sdcard/Android/data/com.lx04.capsule/files/res/*.js /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html | head -n 22\"'; echo [V82A_END]; echo END; echo [V82A_END]; echo END"
+}
