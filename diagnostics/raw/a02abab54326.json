@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:58:21Z",
+  "schema_version": "2",
+  "cmd_id": "a02abab54326",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a02abab54326",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V141E_BEGIN]\n[V141E_BEGIN]\n[V141E_END]\nEND\n[V141E_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 15: paraformer: not found\n/data/data/com.termux/files/usr/bin/sh: 16: sherpa_tts | head -n 5\"],stdout=subprocess.PIPE,timeout=8).stdout.decode()[:250])\n: not found\n  File \"<string>\", line 15\n    print(\"[PROC]\",subprocess.run([\"/system/bin/sh\",\"-c\",\"pgrep -af kws_server\n                                                         ^\nSyntaxError: unterminated string literal (detected at line 15)\n",
+    "timestamp": "2026-12-29T22:58:16Z",
+    "elapsed_ms": 154,
+    "cmd_sha256": "dcdb0df2efa3db5e",
+    "cmd_len": 882,
+    "cmd_head": "echo [V141E_BEGIN]; echo [V141E_BEGIN]; timeout 50 python3 -"
+  }
+}
