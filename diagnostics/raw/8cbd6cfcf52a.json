@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T13:14:13Z",
+  "schema_version": "2",
+  "cmd_id": "8cbd6cfcf52a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8cbd6cfcf52a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P85H_BEGIN\nMIKODIR\ntotal 1944\ndrwxrwx--x  3 root sdcard_rw   4096 2026-12-29 21:13 .\ndrwxrwx--x 45 root sdcard_rw  12288 2026-12-29 21:04 ..\n-rw-rw----  1 root sdcard_rw      0 2026-12-29 19:42 aidl.txt\n-rw-rw----  1 root sdcard_rw    454 2026-12-29 19:18 dexscan.py\n-rw-rw----  1 root sdcard_rw   1328 2026-12-29 19:18 dexscan.txt\n-rw-rw----  1 root sdcard_rw  25188 2026-12-29 19:07 fl.txt\n-rw-rw----  1 root sdcard_rw     52 2026-12-29 21:14 hook.log\n-rw-rw----  1 root sdcard_rw    156 2026-12-29 21:10 hook_keep.log\n-rw-rw----  1 root sdcard_rw 438042 2026-12-29 19:00 lg2.txt\n-rw-rw----  1 root sdcard_rw 178066 2026-12-29 19:07 lg5.txt\n-rw-rw----  1 root sdcard_rw 177760 2026-12-29 19:10 lg7.txt\n-rw-rw----  1 root sdcard_rw    405 2026-12-29 18:53 lxapk.py\n-rw-rw----  1 root sdcard_rw    773 2026-12-29 18:51 lxcap.log\n-rw-rw----  1 root sdcard_rw    428 2026-12-29 18:36 lxgen.log\ndrwxrwx--x  2 root sdcard_rw   4096 2026-12-29 19:34 mic\n-rw-rw----  1 root sdcard_rw     23 2026-12-29 19:32 mic.cfg\n-rw-rw----  1 root sdcard_rw  25542 2026-12-29 18:49 mico_pkg.txt\n-rw-rw----  1 root sdcard_rw     55 2026-12-29 18:03 mike_srv.log\n-rw-rw----  1 root sdcard_rw   5215 2026-12-29 18:03 mike_srv.py\n-rw-rw----  1 root sdcard_rw   4760 2026-12-29 19:04 mqtt_pkg.txt\n-rw-rw----  1 root sdcard_rw  24758 2026-12-29 19:44 pkg_ml.txt\n-rw-rw----  1 root sdcard_rw   4395 2026-12-29 21:09 probe.log\n-rw-rw----  1 root sdcard_rw   3690 2026-12-29 21:10 probe2.log\n-rw-rw----  1 root sdcard_rw   4398 2026-12-29 21:10 probe3.log\n-rw-rw----  1 root sdcard_rw      0 2026-12-29 19:21 sshd_boot.log\n-rw-rw----  1 root sdcard_rw   4884 2026-12-29 18:34 tinymix.txt\n-rw-rw----  1 root sdcard_rw     41 2026-12-29 21:14 try.log\n-rw-rw----  1 root sdcard_rw     77 2026-12-29 19:42 unzip.log\n-rw-rw----  1 root sdcard_rw    883 2026-12-29 20:07 vp.log\n-rw-rw----  1 root sdcard_rw 988700 2026-12-29 19:43 wake_trace.log\nFINDLOG\n/data/local/tmp/hook.out\n/data/local/tmp/hook.js\n/data/local/tmp/hook3.out\n/data/local/tmp/hook_keep.sh\n/data/local/tmp/hook2.js\n/data/local/tmp/hook3.js\n/data/local/tmp/hook2.out\nPIDFILE\n4963 1295\n\nYB_P85H_END\nYB_P85H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T13:14:04Z",
+    "elapsed_ms": 357,
+    "cmd_sha256": "e2ad47c19b67ef28",
+    "cmd_len": 344,
+    "cmd_head": "echo YB_P85H_BEGIN; echo MIKODIR; timeout 10 adb shell \"ls -"
+  }
+}
