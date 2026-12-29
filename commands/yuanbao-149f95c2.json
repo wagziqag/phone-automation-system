@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P124; H=/data/data/com.termux/files/home/Sesame-AG; B=$H/backup; echo Z_QTREND; timeout 30 python3 -c '\nimport glob,os,time\nr=[]\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")\n    except Exception: continue\n    if \"/system/bin/su\" in c:\n        try: a=int(time.time()-os.path.getmtime(\"/proc/\"+p))\n        except Exception: a=-1\n        r.append((p,a,c[:90]))\nprint(\"DEPTH\",len(r),\"AGE_MIN\",min(x[1] for x in r) if r else -1,\"AGE_MAX\",max(x[1] for x in r) if r else -1)\nprint(\"FRESH_LT60\",sum(1 for x in r if 0<=x[1]<60))\nprint(\"SAMPLE_LAST3\",sorted(r,key=lambda x:x[1])[:3])\n' 2>&1 | head -c 560; echo Z_DUMPSYS_SRC; timeout 24 grep -rl 'dumpsys package com.eg.android.AlipayGphone' $H/serve-debug $H/backup $H/*.py $H/scripts 2>/dev/null | head -12 | head -c 500; echo Z_PING; timeout 8 curl -s --max-time 5 http://127.0.0.1:9527/api/ping </dev/null 2>&1 | head -c 220; echo END",
+  "cmd": "echo SES_P124; H=/data/data/com.termux/files/home/Sesame-AG; B=$H/backup; echo Z_QTREND; timeout 30 python3 -c '\nimport glob,os,time\nr=[]\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \")\n    except Exception: continue\n    if \"/system/bin/su\" in c:\n        try: a=int(time.time()-os.path.getmtime(\"/proc/\"+p))\n        except Exception: a=-1\n        r.append((p,a,c[:90]))\nprint(\"DEPTH\",len(r),\"AGE_MIN\",min(x[1] for x in r) if r else -1,\"AGE_MAX\",max(x[1] for x in r) if r else -1)\nprint(\"FRESH_LT60\",sum(1 for x in r if 0<=x[1]<60))\nprint(\"SAMPLE_LAST3\",sorted(r,key=lambda x:x[1])[:3])\n' 2>&1 | head -c 560; echo Z_DUMPSYS_SRC; timeout 24 grep -rl 'dumpsys package com.eg.android.AlipayGphone' $H/serve-debug $H/backup $H/*.py $H/scripts 2>/dev/null | head -12 | head -c 500; echo Z_PING; timeout 8 curl -s --max-time 5 http://127.0.0.1:9527/api/ping </dev/null 2>&1 | head -c 220; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 80,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:15:43Z",
+  "request_id": "149f95c2-08b1-4398-8c2c-290af0885f29"
+}
