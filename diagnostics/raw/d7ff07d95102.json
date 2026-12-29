@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T02:59:44Z",
+  "schema_version": "2",
+  "cmd_id": "d7ff07d95102",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d7ff07d95102",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V89A_BEGIN]\n[V89A_BEGIN]\n[V89A_JSON] {\"path\": \"/data/app/com.lx04.capsule-tu1tC920qBpaNZmIofaeAA==/base.apk\", \"apk_bytes\": 7586748, \"apk_total\": 116, \"assets\": 105, \"cubism_n\": 43, \"cubism\": [\"assets/bg/bg_gray.png\", \"assets/bg/bg_night.png\", \"assets/bg/bg_warm.png\", \"assets/haru/expressions/F01.exp3.json\", \"assets/haru/expressions/F02.exp3.json\", \"assets/haru/expressions/F03.exp3.json\", \"assets/haru/expressions/f00.exp3.json\", \"assets/haru/expressions/f01.exp3.json\", \"assets/haru/expressions/f02.exp3.json\", \"assets/haru/expressions/f03.exp3.json\", \"assets/haru/expressions/f04.exp3.json\", \"assets/haru/expressions/f05.exp3.json\", \"assets/haru/expressions/f06.exp3.json\", \"assets/haru/expressions/f07.exp3.json\", \"assets/haru/haru_greeter_t03.1024/texture_00.png\", \"assets/haru/haru_greeter_t03.1024/texture_01.png\", \"assets/haru/haru_greeter_t03.moc3\", \"assets/haru/haru_greeter_t03.model3.json\", \"assets/haru/haru_greeter_t03.physics3.json\", \"assets/haru/haru_greeter_t03.pose3.json\", \"assets/haru/motion/haru_g_idle.motion3.json\", \"assets/haru/motion/haru_g_m01.motion3.json\", \"assets/haru/motion/haru_g_m02.motion3.json\", \"assets/haru/motion/haru_g_m03.motion3.json\"], \"boot\": [\"assets/boot.html\"], \"other\": [\"assets/boot.html\", \"assets/koharu/koharu.model.json\", \"assets/koharu/koharu.physics.json\", \"assets/koharu/moc/koharu.moc\", \"assets/koharu/mtn/01.mtn\", \"assets/koharu/mtn/02.mtn\", \"assets/koharu/mtn/03.mtn\", \"assets/koharu/mtn/04.mtn\", \"assets/koharu/mtn/05.mtn\", \"assets/koharu/mtn/06.mtn\", \"assets/koharu/mtn/07.mtn\", \"assets/koharu/mtn/08.mtn\", \"assets/koharu/mtn/09.mtn\", \"assets/koharu/mtn/idle.mtn\", \"assets/l2d.min.js\", \"assets/live2d.min.js\", \"assets/live2dcubismcore.min.js\", \"assets/models.json\"]}\n[V89A_BOOTHTML] <!DOCTYPE html><html><head><meta charset=\"utf-8\"> | <meta name=\"viewport\" content=\"width=device-width,initial-scale=1,user-scalable=no\"> | <title>LX04 hot page</title> | <style> | html,body{margin:0;height:100%;background:#0f1418;color:#dfeaf2;font:13px/1.7 sans-serif;overflow:hidden} | .wrap{padding:20px 22px} | h2{color:#ffb74d;font-size:17px;margin:0 0 10px} | code{background:#1b2530;padding:1px 5px;border-radius:3px;color:#8fd6ff;word-break:break-all} | .btn{display:inline-block;margin-top:14px;padding:9px 16px;background:#2a6bd6;color:#fff;border-radius:7px;text-decoration:none;font-weight:bold} | .tip{color:#7d8b98;margin-top:10px} | </style></head><body><div class=\"wrap\"> | <h2>热更新页未加载</h2> | <p>APK 内不内置页面，只做载体。请从 MI9 把页面推到热目录：</p> | <p><code>/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html</code></p> | <p>并在 <code>res/boot.json</code> 写 <code>{\"page\":\"avatar.html\"}</code></p> | <p class=\"tip\">page \n[V89A_END]\nEND\n[V89A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T02:59:40Z",
+    "elapsed_ms": 10722,
+    "cmd_sha256": "fea7c1fcccaf6b68",
+    "cmd_len": 1018,
+    "cmd_head": "echo [V89A_BEGIN]; echo [V89A_BEGIN]; timeout 70 python3 -c "
+  }
+}
