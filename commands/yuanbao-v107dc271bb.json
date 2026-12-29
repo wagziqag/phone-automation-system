@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107D_BEGIN]; echo [V107D_BEGIN]; timeout 55 sh -c 'echo ---MODELS---; find $HOME -maxdepth 5 \\( -name \"*.onnx\" -o -name \"tokens.txt\" -o -name \"lexicon.txt\" -o -name \"espeak-ng-data\" \\) 2>/dev/null | sed \"s|$HOME/||\" | tail -n 20; echo ---PIPERLIB---; python3 -c \"import piper;print(\\\"piper OK\\\")\" 2>&1 | tail -n 1; echo ---CFG---; python3 -c \"import os;p=os.path.expanduser(\\\"~/tts_cfg.json\\\");print(open(p).read()[:200])\" 2>&1 | tail -n 1; echo ---LOG---; adb shell \"tail -n 8 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null\"; echo ---PERM---; adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo ---NONE---'; echo [V107D_END]; echo END; echo [V107D_END]; echo END"
+}
