@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91B_BEGIN; echo PY; for f in omni_fallback_gateway.py asrd.py ttsd_kokoro.py worldd.py sherpa_tts_server.py worldgen.py ttsd_piper.py; do printf \"%s \" $f; ls -l $HOME/$f 2>/dev/null|awk \"{print \\$5}\"; done; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo DB; ls -l $HOME/world.db $HOME/world.json 2>/dev/null|cut -c1-120; echo PORTS; for p in 18901 18914 18915 18931; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo YB_P91B_END; echo YB_P91B_SEND_END",
+  "cmd": "echo YB_P91B_BEGIN; echo PY; for f in omni_fallback_gateway.py asrd.py ttsd_kokoro.py worldd.py sherpa_tts_server.py worldgen.py ttsd_piper.py; do printf \"%s \" $f; ls -l $HOME/$f 2>/dev/null|awk \"{print \\$5}\"; done; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo DB; ls -l $HOME/world.db $HOME/world.json 2>/dev/null|cut -c1-120; echo PORTS; for p in 18901 18914 18915 18931; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo YB_P91B_END; echo YB_P91B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:39:29Z",
+  "request_id": "4ac3bccd-2b7e-4ef0-874e-abb701cb692e"
+}
