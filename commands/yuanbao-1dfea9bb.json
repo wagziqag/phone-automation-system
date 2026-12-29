@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88F_BEGIN; echo SMALL; timeout 10 adb shell \"ls -l /data/local/tmp/*.js /data/local/tmp/*.sh /data/local/tmp/*.pid 2>/dev/null\"|cut -c1-130; echo MIKO; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/hook_keep.log /sdcard/MiKO/try.log 2>/dev/null\"|cut -c1-120; echo YB_P88F_END; echo YB_P88F_SEND_END",
+  "cmd": "echo YB_P88F_BEGIN; echo SMALL; timeout 10 adb shell \"ls -l /data/local/tmp/*.js /data/local/tmp/*.sh /data/local/tmp/*.pid 2>/dev/null\"|cut -c1-130; echo MIKO; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/hook_keep.log /sdcard/MiKO/try.log 2>/dev/null\"|cut -c1-120; echo YB_P88F_END; echo YB_P88F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T18:57:13Z",
+  "request_id": "1dfea9bb-7cef-4f7f-b4d3-b6147daca6c6"
+}
