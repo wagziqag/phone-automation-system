@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:06:56Z",
+  "schema_version": "2",
+  "cmd_id": "4e35bc0f4c51",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4e35bc0f4c51",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V139B_BEGIN]\n[V139B_BEGIN]\n[AUTO_CAND] [('lat3.py', 609), ('dl_kokoro.py', 1886), ('sayd_lx04.py', 11154), ('dl_fan.py', 1081), ('dl_piper.py', 1433), ('psd.py', 1269), ('ttsd2.py', 4041), ('mic_upstream_bridge.py', 10725), ('ttsd3.py', 3708), ('ttsd_kokoro.py', 11578), ('kwsd2.py', 14264), ('pt_kws.py', 3606)]\n[AF] lat3.py lines 12\n[A] 6 p = os.path.join(H, \"tts_cache\", k + \".wav\")\n[A] 8 c = http.client.HTTPConnection(\"127.0.0.1\", 18915, timeout=45)\n[AF] dl_kokoro.py lines 62\n[A] 4 走 api.github.com/assets/{id}（可 302 到 release-assets.githubusercontent.com，该域名可达）\n[A] 15 URL = f\"https://api.github.com/repos/k2-fsa/sherpa-onnx/releases/assets/{ASSET_ID}\"\n[AF] sayd_lx04.py lines 353\n[A] 5 GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n[A] 36 CACHE = OUT + '/cache'\n[A] 54 _stat = {'api': 0, 'hit': 0, 'miss': 0, 'synth_ms': 0, 'play_ms': 0, 'interrupt': 0}\n[A] 91 TTS_ENGINE = os.environ.get('SAYD_ENGINE', 'auto')\n[A] 93 API_ENGINE = os.environ.get('SAYD_API_ENGINE', 'com.iflytek.vflynote')\n[A] 96 # ---------------- sherpa 兜底 ----------------\n[A] 104 import sherpa_onnx\n[A] 106 cfg = sherpa_onnx.OfflineTtsConfig(\n[A] 107 model=sherpa_onnx.OfflineTtsModelConfig(\n[A] 108 vits=sherpa_onnx.OfflineTtsVitsModelConfig(\n[A] 113 _tts = sherpa_onnx.OfflineTts(cfg)\n[A] 114 log('sherpa ready load=%.1fs' % (time.time() - t0))\n[A] 124 try:  # REMOTE_TTS：MI9 上的 edge-tts，约 1.8s；本机 sherpa 一句 17s，不可用\n[A] 126 _u = 'http://192.168.43.166:18915/tts?text=' + urllib.parse.quote(text)\n[A] 127 _c = http.client.HTTPConnection('192.168.43.166', 18915, timeout=20)  # REMOTE_TTS_HC\n[A] 248 def say_text(text, engine_mode='auto', split=False):\n[DEV_DEX] 431165 347320 {'nav menu shown': True, 'toggleNavMenu': True, 'navDo': True, 'nav act ': True, 'cap.nav.off': True, 'earlyForeground': True}\n[LOG_SIZE] 64820\n[LOG_NAV] \n[V139B_END]\nEND\n[V139B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:06:50Z",
+    "elapsed_ms": 2017,
+    "cmd_sha256": "362fff0b2ca719ef",
+    "cmd_len": 1819,
+    "cmd_head": "echo [V139B_BEGIN]; echo [V139B_BEGIN]; timeout 55 python3 -"
+  }
+}
