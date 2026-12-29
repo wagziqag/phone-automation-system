@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91K_BEGIN; echo M9MOD; python3 -c \"\nimport importlib.util as u\nfor m in [\\\"sqlite3\\\",\\\"wave\\\",\\\"array\\\",\\\"http.client\\\",\\\"socket\\\",\\\"json\\\",\\\"hashlib\\\",\\\"subprocess\\\"]:\n print(m,bool(u.find_spec(m)))\" 2>&1|head -9; echo LXM; timeout 8 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import importlib.util as u;[print(m,bool(u.find_spec(m))) for m in [\\\\\\\"sqlite3\\\\\\\",\\\\\\\"wave\\\\\\\",\\\\\\\"array\\\\\\\",\\\\\\\"http.client\\\\\\\"]]\\\" 2>&1\"|head -6; echo YB_P91K_END; echo YB_P91K_SEND_END",
+  "cmd": "echo YB_P91K_BEGIN; echo M9MOD; python3 -c \"\nimport importlib.util as u\nfor m in [\\\"sqlite3\\\",\\\"wave\\\",\\\"array\\\",\\\"http.client\\\",\\\"socket\\\",\\\"json\\\",\\\"hashlib\\\",\\\"subprocess\\\"]:\n print(m,bool(u.find_spec(m)))\" 2>&1|head -9; echo LXM; timeout 8 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import importlib.util as u;[print(m,bool(u.find_spec(m))) for m in [\\\\\\\"sqlite3\\\\\\\",\\\\\\\"wave\\\\\\\",\\\\\\\"array\\\\\\\",\\\\\\\"http.client\\\\\\\"]]\\\" 2>&1\"|head -6; echo YB_P91K_END; echo YB_P91K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:53:16Z",
+  "request_id": "1488ba9e-53a1-4e25-acbf-48a101a88ba1"
+}
