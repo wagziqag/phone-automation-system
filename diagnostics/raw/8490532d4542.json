@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:46:58Z",
+  "schema_version": "2",
+  "cmd_id": "8490532d4542",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8490532d4542",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V141A_BEGIN]\n[V141A_BEGIN]\n[MI9_PORTS] {18901: (200, 64.5, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"cooldown_until\": null, \"last_erro'), 18914: (200, 6.7, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"192.168.43.103:5555\"}'), 18915: (200, 4.6, '{\"kokoro\": false, \"cfg\": {\"mode\": \"auto\", \"max\": 10, \"sid\": 13, \"threads\": 4}, \"err\": null}'), 18918: (200, 6.2, 'ok'), 18919: ('BadStatusLine', 6.5, ''), 19050: (200, 3.2, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5407, \"hits\": 0, \"last_rms\": 82.8, \"vad_rms\": 600}')}\n[LOG] kwswake.log 894 lines 21 tail ['06:43:45 heartbeat n=160', '06:44:56 heartbeat n=180', '06:46:08 heartbeat n=200']\n[MISS] kws50.out\n[MISS] asr14.out\n[LOG] mic_bridge_run.log 26285799 lines 297752 tail ['{\"round\": 3757, \"posted\": 3, \"why\": \"\"}', '{\"round\": 3758, \"posted\": 0, \"why\": \"\"}', '{\"round\": 3759, \"posted\": 0, \"why\": \"\"}']\n[LOG] tts_guard.out 68657 lines 1340 tail ['[Wed Dec 30 06:44:38 CST 2026] restart sherpa 18918', '[Wed Dec 30 06:45:18 CST 2026] restart sherpa 18918', '[Wed Dec 30 06:45:58 CST 2026] restart sherpa 18918']\n[KWS_PROC] /system/bin/sh: asrd\": inaccessible or not found\n/system/bin/sh: sherpa_tts: inaccessible or not found\n/system/bin/sh: paraformer: inaccessible or not found\n[MI9_TERMUX] package:com.termux.api\npackage:com.termux.x11\npackage:com.termux.boot\npackage:com.termux.styling\npackage:com.termux.tasker\npackage:com.termux.widget\npackage:com.termux.window\npackage:com.termux\n[V141A_END]\nEND\n[V141A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:46:28Z",
+    "elapsed_ms": 655,
+    "cmd_sha256": "097b9b8f1b82dad7",
+    "cmd_len": 1236,
+    "cmd_head": "echo [V141A_BEGIN]; echo [V141A_BEGIN]; timeout 55 python3 -"
+  }
+}
