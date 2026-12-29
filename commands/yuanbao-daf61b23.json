@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92D_BEGIN; echo BAK; ls -1 $HOME/frida_backup/ 2>/dev/null|head -20; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo GWH; curl -s --max-time 3 http://127.0.0.1:18901/health|head -c 200; echo; echo YB_P92D_END; echo YB_P92D_SEND_END",
+  "cmd": "echo YB_P92D_BEGIN; echo BAK; ls -1 $HOME/frida_backup/ 2>/dev/null|head -20; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo GWH; curl -s --max-time 3 http://127.0.0.1:18901/health|head -c 200; echo; echo YB_P92D_END; echo YB_P92D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:05:11Z",
+  "request_id": "daf61b23-9868-4c84-a794-0582a75f0062"
+}
