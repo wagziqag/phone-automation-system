@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93O_BEGIN; echo HK; timeout 8 adb exec-out \"grep -aoE \\\"v[0-9]+\\.js|boot.log\\\" /data/local/tmp/hook_keep.sh 2>/dev/null\"|head -4; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v2*.js 2>/dev/null\"|cut -c1-110; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev 2>/dev/null\"|cut -c1-110; echo YB_P93O_END; echo YB_P93O_SEND_END",
+  "cmd": "echo YB_P93O_BEGIN; echo HK; timeout 8 adb exec-out \"grep -aoE \\\"v[0-9]+\\.js|boot.log\\\" /data/local/tmp/hook_keep.sh 2>/dev/null\"|head -4; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v2*.js 2>/dev/null\"|cut -c1-110; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev 2>/dev/null\"|cut -c1-110; echo YB_P93O_END; echo YB_P93O_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:52:08Z",
+  "request_id": "51449ca2-f25a-4aca-8c1f-4a51733dfd8e"
+}
