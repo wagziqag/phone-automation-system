@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:47:57Z",
+  "schema_version": "2",
+  "cmd_id": "74118b6cac06",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "74118b6cac06",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== BUILD_PROBE ts=1798580869 ===\n--------------------\n[0] PRECONDITIONS\nROOT_UID                   0\nPROJ                       Y\nGRADLEW                    Y\nBACKUP                     Y\nGRADLE_JAVA                /data/data/com.termux/files/usr/lib/jvm/java-21-openjdk\n--------------------\n[1] APK_BEFORE\nAPK_PATH                   /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\nAPK_MTIME                  1798432848\nAPK_MD5                    993d3fcd08d0\nAPK_SIZE                   41281459\n--------------------\n[2] SOURCE_MTIME\nSRC_SAMPLE                 /data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/util/HanziToPinyin.java\nSRC_NEWEST                 1798432679\nSRC_COUNT                  193\n--------------------\n[3] PRIOR_BUILD_STATE\nLOG_EXISTS                 N\nLOG_TAIL                   \nRUNNING                    3\n--------------------\n[4] SPAWN_BUILD_ASYNC\nBUILD_PID                  9579\nBUILD_LOG                  /data/data/com.termux/files/home/Sesame-AG/backup/sesame_build_run.log\nBUILD_MODE                 ASYNC_NO_WAIT\n--------------------\n[5] JUDGE\nNEXT                       bash backup/sesame_build_verify.sh after 3-5min\nWRITE_SIDE                 BUILD_LOG_ONLY\n--------------------\n=== END ===\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:47:50Z",
+    "elapsed_ms": 612,
+    "cmd_sha256": "dc2040fb6787b624",
+    "cmd_len": 2792,
+    "cmd_head": "#!/data/data/com.termux/files/usr/bin/bash\n# SESAME_BUILD_PR"
+  }
+}
