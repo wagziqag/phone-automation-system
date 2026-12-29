@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86J_BEGIN; echo FRHELP; timeout 10 adb shell \"/data/local/tmp/frida16 --help 2>&1\"|head -14|cut -c1-135; echo INJHELP; timeout 10 adb shell \"/data/local/tmp/frida-inject --help 2>&1\"|head -10|cut -c1-135; echo YB_P86J_END; echo YB_P86J_SEND_END",
+  "cmd": "echo YB_P86J_BEGIN; echo FRHELP; timeout 10 adb shell \"/data/local/tmp/frida16 --help 2>&1\"|head -14|cut -c1-135; echo INJHELP; timeout 10 adb shell \"/data/local/tmp/frida-inject --help 2>&1\"|head -10|cut -c1-135; echo YB_P86J_END; echo YB_P86J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T15:03:09Z",
+  "request_id": "0c64b1f5-1cb1-44b8-a077-cb855486a47b"
+}
