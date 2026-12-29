@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "b78d4fe109cd",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P93P_BEGIN\nG\n66:  \"kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.log\"\n67:  \"mic-upstream-bridge|proc|mic_upstream_bridge.py|python3 $H/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain 16 --thr 30 --f\n68:  \"lx04-asrd|http|18914:/health|ASR_PORT=18914 python3 $H/lx04/asrd.py|asrd_boot.out\"\n73:  \"llama-17b|http|18201:/health|llama-server -m $H/models/Qwen3-1.7B-Q4_K_M.gguf --host 127.0.0.1 --port 18201 -t 6 -c 2048 --no-webui|llama_17b.ou\n74:  \"talkd-18921|http|18921:/health|python3 $H/talkd.py|talkd.out\"\n76:  \"tts-guard|proc|99-tts.sh|sh $H/99-tts.sh|tts_guard_boot.out\"\nSEG\nseg_057595.pcm\nseq\nHB\n{\"ts\":1798584861,\"rms\":0,\"peak\":4,\"quiet\":701,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"zero\",\"paused\":false}\nYB_P93P_END\nYB_P93P_SEND_END\n",
+  "output_b64": "WUJfUDkzUF9CRUdJTgpHCjY2OiAgImt3cy0xOTA1MHxodHRwfDE5MDUwOi9oZWFsdGh8cHl0aG9uMyAkSC9rd3Nfc2VydmVyLnB5IC0tcG9ydCAxOTA1MCAtLWx4MDQgMTkyLjE2OC40My4xMDM6MTg5MTd8a3dzX3J1bi5sb2ciCjY3OiAgIm1pYy11cHN0cmVhbS1icmlkZ2V8cHJvY3xtaWNfdXBzdHJlYW1fYnJpZGdlLnB5fHB5dGhvbjMgJEgvbWljX3Vwc3RyZWFtX2JyaWRnZS5weSAtLWxvb3AgLS1pbnRlcnZhbCAyIC0tbWF4LXJvdW5kcyAxMDAwMDAgLS1nYWluIDE2IC0tdGhyIDMwIC0tZgo2ODogICJseDA0LWFzcmR8aHR0cHwxODkxNDovaGVhbHRofEFTUl9QT1JUPTE4OTE0IHB5dGhvbjMgJEgvbHgwNC9hc3JkLnB5fGFzcmRfYm9vdC5vdXQiCjczOiAgImxsYW1hLTE3YnxodHRwfDE4MjAxOi9oZWFsdGh8bGxhbWEtc2VydmVyIC1tICRIL21vZGVscy9Rd2VuMy0xLjdCLVE0X0tfTS5nZ3VmIC0taG9zdCAxMjcuMC4wLjEgLS1wb3J0IDE4MjAxIC10IDYgLWMgMjA0OCAtLW5vLXdlYnVpfGxsYW1hXzE3Yi5vdQo3NDogICJ0YWxrZC0xODkyMXxodHRwfDE4OTIxOi9oZWFsdGh8cHl0aG9uMyAkSC90YWxrZC5weXx0YWxrZC5vdXQiCjc2OiAgInR0cy1ndWFyZHxwcm9jfDk5LXR0cy5zaHxzaCAkSC85OS10dHMuc2h8dHRzX2d1YXJkX2Jvb3Qub3V0IgpTRUcKc2VnXzA1NzU5NS5wY20Kc2VxCkhCCnsidHMiOjE3OTg1ODQ4NjEsInJtcyI6MCwicGVhayI6NCwicXVpZXQiOjcwMSwidGhyIjoyMDAsImZsb29yIjo2MCwicmluZyI6IjAsMCwwLDAsMCwwLDAsMCIsInN0YXRlIjoiemVybyIsInBhdXNlZCI6ZmFsc2V9CllCX1A5M1BfRU5ECllCX1A5M1BfU0VORF9FTkQK",
+  "stderr": "",
+  "received_at": "2026-12-29T22:54:21Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
