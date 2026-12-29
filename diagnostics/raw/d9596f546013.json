@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:23:32Z",
+  "schema_version": "2",
+  "cmd_id": "d9596f546013",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d9596f546013",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V142F_BEGIN]\n[V142F_BEGIN]\n[PROBE] import os\nRAW = '/sdcard/MiKO/pcm.raw'\nEV = '/sdcard/MiKO/v24.ev'\nraw = os.path.getsize(RAW) if os.path.exists(RAW) else -1\nev = int(os.path.getmtime(EV)) if os.path.exists(EV) else 0\npid = ''\nfor d in os.listdir('/proc'):\n    if not d.isdigit():\n        continue\n    try:\n        c = open('/proc/' + d + '/cmdline', 'rb').read().decode('utf-8', 'replace')\n    except Exception:\n        continue\n    if c.rstrip('\\x00') == 'com.xiaomi.micolauncher':\n        pid = d\n        break\nprint('raw=%d ev=%d pid=%s' % (raw, ev, pid or '-'))\n\n[SRC] /data/local/tmp/pcm_stream.py lines 121\n[L] 1 import socket, time, os, sys, hashlib, threading, urllib.parse, urllib.request\n[L] 3 HOST = '192.168.43.166'\n[L] 4 PORT = 18920\n[L] 5 RAW = '/sdcard/MiKO/pcm.raw'\n[L] 7 CACHE = '/sdcard/LX04/tts/cache'      # key = md5(text|1.00)\n[L] 8 PLAY = 'http://127.0.0.1:18911/play?path='\n[L] 9 TTS = 'http://192.168.43.166:18918/tts?text='   # MI9 端 TTS，Termux 直连\n[L] 21 def cache_path(text):\n[L] 22 return os.path.join(CACHE, hashlib.md5((text + '|1.00').encode('utf-8')).hexdigest() + '.wav')\n[L] 25 def fetch_wav(text):\n[L] 26 \"\"\"从 MI9 18918 直接取 wav 字节（约 0.5-1.2s），完全绕开 sayd 的 synth。\"\"\"\n[L] 39 p = cache_path(text)\n[L] 42 d = fetch_wav(text)\n[L] 52 log('cache write fail %r' % (e,))\n[L] 56 log('PLAY %s %.2fs %s' % ('cached' if hit else 'x', time.time() - t0, text))\n[L] 88 s = socket.create_connection((HOST, PORT), timeout=5)\n[SRC] /data/local/tmp/warm.py lines 48\n[L] 3 CACHE = '/sdcard/LX04/tts/cache'\n[L] 4 TTS = 'http://192.168.43.166:18918/tts?text='      # MI9（Termux 直连，不经 adb）\n[L] 11 return os.path.join(CACHE, hashlib.md5((t + '|1.00').encode('utf-8')).hexdigest() + '.wav')\n[V142F_END]\nEND\n[V142F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:23:27Z",
+    "elapsed_ms": 859,
+    "cmd_sha256": "c534fcb5c39d8f03",
+    "cmd_len": 1059,
+    "cmd_head": "echo [V142F_BEGIN]; echo [V142F_BEGIN]; timeout 45 python3 -"
+  }
+}
