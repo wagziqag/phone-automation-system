@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:10:20Z",
+  "schema_version": "2",
+  "cmd_id": "11bdf9e55e9a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "11bdf9e55e9a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107C_BEGIN]\n[V107C_BEGIN]\n---PATCHSTATE---\napplied= False sha12= a16cc1a2278e samples= 4\nfrontend_exists= False\nprod_has_normalize= False prod_bytes= 11910\n---VERIFYLINE---\n40:echo \"[4b] verify classes\"\n41-for C in RecServer RecProbe BootReceiver CapsuleAccessibilityService NavActions MenuEditActivity; do\n42-  if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; fi\n43-done\n44-echo \"[5] package\"\n---JAVACLOG---\n/data/data/com.termux/files/home/capsule_clean_v105/build/javac.log:12\n/data/data/com.termux/files/home/capsule_clean_v105/build/javac2.log:4\n---NONE---\n[V107C_END]\nEND\n[V107C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:10:16Z",
+    "elapsed_ms": 120,
+    "cmd_sha256": "8d982f6fc960cba5",
+    "cmd_len": 971,
+    "cmd_head": "echo [V107C_BEGIN]; echo [V107C_BEGIN]; timeout 55 sh -c 'D="
+  }
+}
