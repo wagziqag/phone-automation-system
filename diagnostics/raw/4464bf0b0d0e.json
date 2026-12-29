@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T03:17:06Z",
+  "schema_version": "2",
+  "cmd_id": "4464bf0b0d0e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4464bf0b0d0e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P77E_BEGIN\nDUMP\n{\"ok\":false,\"err\":\"no_root\"}\nDEV\n{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}\nWD\n\nPORTS\n18911:200 18912:404 18916:000 18917:200 18999:000 \nYB_P77E_END\nYB_P77E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T03:17:00Z",
+    "elapsed_ms": 227,
+    "cmd_sha256": "c0ea1542f03ec7ad",
+    "cmd_len": 471,
+    "cmd_head": "echo YB_P77E_BEGIN; L=http://192.168.43.103:18917; echo DUMP"
+  }
+}
