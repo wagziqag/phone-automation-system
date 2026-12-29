@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T23:06:24Z",
+  "schema_version": "2",
+  "cmd_id": "3a187d037e21",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3a187d037e21",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P94G_BEGIN\nHEAD\n06:52:52 linkd up 18920 (kws+asr resident)\n06:53:06 conn from ('127.0.0.1', 49564)\n06:53:06 conn closed ('127.0.0.1', 49564)\n06:53:18 conn from ('192.168.43.103', 53256)\n06:55:10 conn closed ('192.168.43.103', 53256)\n06:57:11 conn from ('127.0.0.1', 49864)\n06:57:11 RX GET /health HTTP/1.1\n06:57:11 RX Host: 127.0.0.1:18920\n06:57:11 RX User-Agent: curl/8.23.0\n06:57:11 RX Accept: */*\nGREP\n06:59:30 conn from ('192.168.43.103', 42772)\n07:02:29 linkd up 18920 (kws+asr resident, vad early-stop)\n07:02:30 conn from ('192.168.43.103', 42888)\n07:02:39 conn from ('127.0.0.1', 37696)\n07:02:39 SAYB -> \\u6211\\u5728\\u542c to 1 conn(s)\n07:03:12 conn from ('127.0.0.1', 37806)\n07:03:12 SAYB -> 我在听 to 1 conn(s)\n07:03:18 SAYB -> 在 to 1 conn(s)\n07:04:41 conn from ('127.0.0.1', 38044)\n07:04:41 SAYB -> 我在听 to 1 conn(s)\n07:04:47 SAYB -> 在 to 1 conn(s)\n07:06:10 conn from ('192.168.43.103', 43014)\nYB_P94G_END\nYB_P94G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T23:06:17Z",
+    "elapsed_ms": 77,
+    "cmd_sha256": "4494bd79408ac7ee",
+    "cmd_len": 234,
+    "cmd_head": "echo YB_P94G_BEGIN; echo HEAD; head -10 $HOME/linkd.log 2>/d"
+  }
+}
