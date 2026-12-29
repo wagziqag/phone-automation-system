@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V106B_BEGIN]; echo [V106B_BEGIN]; timeout 65 sh -c 'S=$HOME/capsule_clean_v105; D=$S/src/com/lx04/capsule; echo ---VOSKREFS---; grep -rn \"VoskBridge\" $D/*.java | head -n 8; n=$(grep -l \"VoskBridge\" $D/*.java | wc -l); echo REFFILES=$n; if [ \"$n\" -le 2 ]; then mkdir -p $S/dropped; mv $D/VoskBridge.java $S/dropped/VoskBridge.java; echo VOSK_MOVED; fi; J=$HOME/android-sdk/platforms/android-34/android.jar; O=$S/build; rm -rf $O/classes; mkdir -p $O/classes; find $S/src $O/gen -name \"*.java\" > $O/sources.txt; javac -nowarn -encoding UTF-8 -source 8 -target 8 -classpath $J -bootclasspath $J -d $O/classes @$O/sources.txt > $O/javac2.log 2>&1; echo JAVAC2_RC=$?; echo CLASSES=$(find $O/classes -name \"*.class\" | wc -l); grep -E \"error:\" $O/javac2.log | tail -n 6'; echo [V106B_END]; echo END; echo [V106B_END]; echo END"
+}
