@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86M_BEGIN; echo HKEEP; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo YB_P86M_END; echo YB_P86M_SEND_END",
+  "cmd": "echo YB_P86M_BEGIN; echo HKEEP; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo YB_P86M_END; echo YB_P86M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T15:07:49Z",
+  "request_id": "89223969-6ae0-4f53-9fa8-a2fa15f5cdd7"
+}
