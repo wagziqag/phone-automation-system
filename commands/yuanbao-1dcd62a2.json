@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79F_BEGIN; echo MI9BRIDGE; timeout 12 adb -s 192.168.43.166:5555 shell true 2>/dev/null; echo 19050; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 130; echo; echo 18931; curl -s --max-time 3 http://192.168.43.166:18931/health|head -c 130; echo; echo PERM; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null|head -c 130; echo; echo L2DON; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; echo; echo YB_P79F_END; echo YB_P79F_SEND_END",
+  "cmd": "echo YB_P79F_BEGIN; echo MI9BRIDGE; timeout 12 adb -s 192.168.43.166:5555 shell true 2>/dev/null; echo 19050; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 130; echo; echo 18931; curl -s --max-time 3 http://192.168.43.166:18931/health|head -c 130; echo; echo PERM; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null|head -c 130; echo; echo L2DON; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; echo; echo YB_P79F_END; echo YB_P79F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:30:14Z",
+  "request_id": "1dcd62a2-f78a-427c-b472-e4e19fb0b185"
+}
