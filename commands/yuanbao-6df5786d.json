@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90R_BEGIN; echo HK; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"hk.sh|hook_keep|frida|keep.sh\"|head -8|cut -c1-125; echo YB_P90R_END; echo YB_P90R_SEND_END",
+  "cmd": "echo YB_P90R_BEGIN; echo HK; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"hk.sh|hook_keep|frida|keep.sh\"|head -8|cut -c1-125; echo YB_P90R_END; echo YB_P90R_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:22:26Z",
+  "request_id": "6df5786d-be49-4175-b037-7f188116c6b8"
+}
