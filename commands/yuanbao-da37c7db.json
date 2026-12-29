@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P92E_BEGIN; echo MPID; timeout 8 adb exec-out \"pidof com.xiaomi.micolauncher 2>/dev/null\"; echo; echo KP; timeout 8 adb exec-out \"tail -4 /sdcard/MiKO/hook_keep.log 2>/dev/null|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev /sdcard/MiKO/boot.log 2>/dev/null\"|cut -c1-120; echo EV22; timeout 8 adb exec-out \"cat /sdcard/MiKO/v22.ev 2>/dev/null|base64 -w0\"; echo; echo YB_P92E_END; echo YB_P92E_SEND_END",
+  "cmd": "echo YB_P92E_BEGIN; echo MPID; timeout 8 adb exec-out \"pidof com.xiaomi.micolauncher 2>/dev/null\"; echo; echo KP; timeout 8 adb exec-out \"tail -4 /sdcard/MiKO/hook_keep.log 2>/dev/null|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev /sdcard/MiKO/boot.log 2>/dev/null\"|cut -c1-120; echo EV22; timeout 8 adb exec-out \"cat /sdcard/MiKO/v22.ev 2>/dev/null|base64 -w0\"; echo; echo YB_P92E_END; echo YB_P92E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:06:45Z",
+  "request_id": "da37c7db-2101-48ca-b557-0d1d5f078778"
+}
