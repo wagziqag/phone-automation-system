@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P89D_BEGIN; echo VP; timeout 8 adb exec-out \"grep -ac MASKED /sdcard/MiKO/vp.log 2>/dev/null\"; echo VPLIVE; timeout 8 adb exec-out \"grep -ac aa5ec4d7d22bafb8f140301d43e03a67 /sdcard/MiKO/vp.log 2>/dev/null\"; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v14.ev /data/local/tmp/v14.ev 2>/dev/null\"|cut -c1-125; echo EVCNT; timeout 8 adb exec-out \"wc -c /sdcard/MiKO/v14.ev 2>/dev/null\"; echo KP; timeout 8 adb exec-out \"tail -4 /sdcard/MiKO/hook_keep.log 2>/dev/null|base64 -w0\"; echo; echo YB_P89D_END; echo YB_P89D_SEND_END",
+  "cmd": "echo YB_P89D_BEGIN; echo VP; timeout 8 adb exec-out \"grep -ac MASKED /sdcard/MiKO/vp.log 2>/dev/null\"; echo VPLIVE; timeout 8 adb exec-out \"grep -ac aa5ec4d7d22bafb8f140301d43e03a67 /sdcard/MiKO/vp.log 2>/dev/null\"; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v14.ev /data/local/tmp/v14.ev 2>/dev/null\"|cut -c1-125; echo EVCNT; timeout 8 adb exec-out \"wc -c /sdcard/MiKO/v14.ev 2>/dev/null\"; echo KP; timeout 8 adb exec-out \"tail -4 /sdcard/MiKO/hook_keep.log 2>/dev/null|base64 -w0\"; echo; echo YB_P89D_END; echo YB_P89D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:25:01Z",
+  "request_id": "ac29c4e5-2238-4b60-a98f-dbefd1d1e914"
+}
