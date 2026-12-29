@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P93J_BEGIN; echo FF; command -v ffmpeg; echo WAV; ls -l $HOME/LX04/ack.wav /sdcard/LX04/ding.wav 2>/dev/null|cut -c1-120; timeout 8 adb exec-out \"ls -l /sdcard/LX04/ding.wav /sdcard/LX04/ack.wav 2>/dev/null\"|cut -c1-120; echo KO15; tail -3 $HOME/ko15.out 2>/dev/null|cut -c1-150; echo YB_P93J_END; echo YB_P93J_SEND_END",
+  "cmd": "echo YB_P93J_BEGIN; echo FF; command -v ffmpeg; echo WAV; ls -l $HOME/LX04/ack.wav /sdcard/LX04/ding.wav 2>/dev/null|cut -c1-120; timeout 8 adb exec-out \"ls -l /sdcard/LX04/ding.wav /sdcard/LX04/ack.wav 2>/dev/null\"|cut -c1-120; echo KO15; tail -3 $HOME/ko15.out 2>/dev/null|cut -c1-150; echo YB_P93J_END; echo YB_P93J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:44:22Z",
+  "request_id": "9d685de3-9fb4-4c6a-b109-0428dd77d9b4"
+}
