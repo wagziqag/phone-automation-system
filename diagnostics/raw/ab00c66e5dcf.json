@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:24:57Z",
+  "schema_version": "2",
+  "cmd_id": "ab00c66e5dcf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ab00c66e5dcf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V94A_BEGIN]\n[V94A_BEGIN]\n---PERMPROBE---\nL2DOverlayService.java\nL2DOverlayService.java.bak_1p\nL2DOverlayService.java.bak_alpha0b\nL2DOverlayService.java.bak_autoreload\nL2DOverlayService.java.bak_bub\nL2DOverlayService.java.bak_framework\nL2DOverlayService.java.bak_fs\nL2DOverlayService.java.bak_full\nL2DOverlayService.java.bak_hv\nL2DOverlayService.java.bak_inject\nL2DOverlayService.java.bak_mouthpump\nL2DOverlayService.java.bak_offguard\nL2DOverlayService.java.bak_onlyfs\nL2DOverlayService.java.bak_p70\nL2DOverlayService.java.bak_p73\nL2DOverlayService.java.bak_p75\nL2DOverlayService.java.bak_p81\nL2DOverlayService.java.bak_pass\nL2DOverlayService.java.bak_perm\nL2DOverlayService.java.bak_port\nL2DOverlayService.java.bak_uni\nL2DOverlayService.java.bak_unshackle\nOverlayService.java\nOverlayService.java.bak_a11yowner\nOverlayService.java.bak_capstatic\nOverlayService.java.bak_dup2\nOverlayService.java.bak_dupcap\nOverlayService.java.bak_p80\nPermProbe.java\n---HOOK---\n343:    private static volatile boolean PERM_DONE = false;\n344:    private void startBoxPoll() {\n345:        /* PERM_PROBE: 启动探测 root -> Shizuku -> 无障碍 -> 普通，结果写 files/perm.json */\n346:        if (!PERM_DONE) {\n347:            PERM_DONE = true;\n349:                try { PermProbe.probe(L2DOverlayService.this); } catch (Throwable ig) {}\n1156:            startBoxPoll();\n---PERMJAVA---\n10:/** PERM_PROBE：启动探测 root -> Shizuku -> 无障碍 -> 普通，写 files/perm.json 记忆上次档位 */\n12:    public static final String FILE = \"/sdcard/Android/data/com.lx04.capsule/files/perm.json\";\n21:                last = j.optString(\"tier\", \"none\");\n38:    public static String probe(Context c) {\n39:        boolean root = hasRoot();\n40:        boolean shizuku = hasShizuku(c);\n41:        boolean a11y = hasA11y(c);\n42:        String tier = root ? \"root\" : (shizuku ? \"shizuku\" : (a11y ? \"a11y\" : \"none\"));\n43:        last = tier;\n46:            j.put(\"tier\", tier);\n47:            j.put(\"root\", root);\n48:            j.put(\"shizuku\", shizuku);\n49:            j.put(\"a11y\", a11y);\n55:        try { Bridge.log(c, \"PERM tier=\" + tier + \" root=\" + root + \" shizuku=\" + shizuku + \" a11y=\" + a11y); } catch (Throwable ig) {}\n56:        return tier;\n59:    /** root 探测：Runtime.exec(\"id\") 看 uid=0，比查 /system/xbin/su 可靠 */\n67:            return line != null && line.contains(\"uid=0\");\n73:            c.getPackageManager().getPackageInfo(\"moe.shizuku.privileged.api\", 0);\n---WGUARD---\n{\"rev\": 1800000200, \"scene\": \"home\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.75, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.95, \"intent\": \"我把地毯铺好了，你看看稳不稳\"}], \"objects\": [{\"id\": \"o0\", \"kind\": \"floor\", \"x\": 0.4, \"y\": 0.92, \"by\": \"haru\"}, {\"id\": \"o1\", \"kind\": \"shelf\", \"x\": 0.7, \"y\": 0.92, \"by\": \"doll\"}], \"v\": 2}---NONE---\n[V94A_END]\nEND\n[V94A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:24:52Z",
+    "elapsed_ms": 76,
+    "cmd_sha256": "6c9fafff68950786",
+    "cmd_len": 594,
+    "cmd_head": "echo [V94A_BEGIN]; echo [V94A_BEGIN]; timeout 55 sh -c 'echo"
+  }
+}
