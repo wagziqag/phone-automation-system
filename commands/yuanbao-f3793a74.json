@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94G_BEGIN; echo HEAD; head -10 $HOME/linkd.log 2>/dev/null|cut -c1-160; echo GREP; grep -aE \"linkd up|conn from|PING|PONG|WAKE|ASR|SAY\" $HOME/linkd.log 2>/dev/null|tail -12|cut -c1-160; echo YB_P94G_END; echo YB_P94G_SEND_END",
+  "cmd": "echo YB_P94G_BEGIN; echo HEAD; head -10 $HOME/linkd.log 2>/dev/null|cut -c1-160; echo GREP; grep -aE \"linkd up|conn from|PING|PONG|WAKE|ASR|SAY\" $HOME/linkd.log 2>/dev/null|tail -12|cut -c1-160; echo YB_P94G_END; echo YB_P94G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:05:51Z",
+  "request_id": "f3793a74-8a75-434c-ba0f-60a450710787"
+}
