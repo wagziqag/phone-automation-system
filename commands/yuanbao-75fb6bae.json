@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84E_BEGIN; H=/data/data/com.termux/files/home; echo LXPIPER; timeout 12 adb shell \"ls -lt $H 2>/dev/null\"|grep -iE \"piper|defix|jieba|pinyin|syl2|lex|tts\"|head -14|cut -c1-140; echo YB_P84E_END; echo YB_P84E_SEND_END",
+  "cmd": "echo YB_P84E_BEGIN; H=/data/data/com.termux/files/home; echo LXPIPER; timeout 12 adb shell \"ls -lt $H 2>/dev/null\"|grep -iE \"piper|defix|jieba|pinyin|syl2|lex|tts\"|head -14|cut -c1-140; echo YB_P84E_END; echo YB_P84E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:22:29Z",
+  "request_id": "75fb6bae-0ee6-4718-8add-68357df050d1"
+}
