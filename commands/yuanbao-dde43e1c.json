@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90Q_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v21.js 2>/dev/null\"|cut -c1-110; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v21.js 2>/dev/null\"|cut -c1-18; echo C; timeout 8 adb exec-out \"grep -acE \\\"V21_READY|18901|ov\\(|TTS_OVERRIDE|asrFinalResultRequest|wakeupHandle|addAsrAudioData|nlpTts\\\" /data/local/tmp/v21.js 2>/dev/null\"; echo HEAD; timeout 8 adb exec-out \"head -4 /data/local/tmp/v21.js 2>/dev/null|base64 -w0\"; echo; echo YB_P90Q_END; echo YB_P90Q_SEND_END",
+  "cmd": "echo YB_P90Q_BEGIN; echo LS; timeout 8 adb exec-out \"ls -l /data/local/tmp/v21.js 2>/dev/null\"|cut -c1-110; echo SH; timeout 8 adb exec-out \"sha256sum /data/local/tmp/v21.js 2>/dev/null\"|cut -c1-18; echo C; timeout 8 adb exec-out \"grep -acE \\\"V21_READY|18901|ov\\(|TTS_OVERRIDE|asrFinalResultRequest|wakeupHandle|addAsrAudioData|nlpTts\\\" /data/local/tmp/v21.js 2>/dev/null\"; echo HEAD; timeout 8 adb exec-out \"head -4 /data/local/tmp/v21.js 2>/dev/null|base64 -w0\"; echo; echo YB_P90Q_END; echo YB_P90Q_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:20:58Z",
+  "request_id": "dde43e1c-ddcb-4df9-b9da-dd442e8c68e2"
+}
