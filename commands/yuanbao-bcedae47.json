@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79B_BEGIN; for c in \"AIF TX Mux\" \"Left PGA Mux\" \"Right PGA Mux\" \"AIN Mux\" \"PGA Capture Volume\"; do printf \"%s=\" \"$c\"; timeout 8 adb shell tinymix \"$c\" 2>/dev/null|tr \"\\n\" \" \"|head -c 95; echo; done; echo YB_P79B_END; echo YB_P79B_SEND_END",
+  "cmd": "echo YB_P79B_BEGIN; for c in \"AIF TX Mux\" \"Left PGA Mux\" \"Right PGA Mux\" \"AIN Mux\" \"PGA Capture Volume\"; do printf \"%s=\" \"$c\"; timeout 8 adb shell tinymix \"$c\" 2>/dev/null|tr \"\\n\" \" \"|head -c 95; echo; done; echo YB_P79B_END; echo YB_P79B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:06:41Z",
+  "request_id": "bcedae47-75db-4a90-81bb-65345883768b"
+}
