@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_P134; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_TWO; timeout 20 python3 -c '\nimport glob,os,time\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \").strip()\n    except Exception: continue\n    if \"dual_root_watch.sh\" in c and \" -c \" not in c and \"dual_watch_check\" not in c:\n        st=open(\"/proc/\"+p+\"/stat\").read().split()\n        print(\"PID\",p,\"PPID\",st[3],\"STATE\",st[2],\"AGE\",int(time.time()-os.path.getmtime(\"/proc/\"+p)),\"CMD\",c[:140])\n' 2>&1 | head -c 500; echo Z_LOG; timeout 10 tail -4 $B/dual_root_watch.log | head -c 220; echo Z_GO; timeout 10 tail -3 $B/dual_chain_go.log 2>/dev/null | head -c 180; echo END",
+  "cmd": "echo SES_P134; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo Z_TWO; timeout 20 python3 -c '\nimport glob,os,time\nfor f in glob.glob(\"/proc/[0-9]*/cmdline\"):\n    p=f.split(\"/\")[2]\n    try: c=open(f,\"rb\").read().decode(\"utf8\",\"ignore\").replace(chr(0),\" \").strip()\n    except Exception: continue\n    if \"dual_root_watch.sh\" in c and \" -c \" not in c and \"dual_watch_check\" not in c:\n        st=open(\"/proc/\"+p+\"/stat\").read().split()\n        print(\"PID\",p,\"PPID\",st[3],\"STATE\",st[2],\"AGE\",int(time.time()-os.path.getmtime(\"/proc/\"+p)),\"CMD\",c[:140])\n' 2>&1 | head -c 500; echo Z_LOG; timeout 10 tail -4 $B/dual_root_watch.log | head -c 220; echo Z_GO; timeout 10 tail -3 $B/dual_chain_go.log 2>/dev/null | head -c 180; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:36:51Z",
+  "request_id": "081e434e-1973-435e-b171-7cc946ec4146"
+}
