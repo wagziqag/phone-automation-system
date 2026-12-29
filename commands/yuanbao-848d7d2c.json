@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P89F_BEGIN; echo V14LINES; timeout 8 adb exec-out \"grep -anE \\\"WAKEUP_HANDLE|ASR_FINAL|PLAY_START|TTS_OVERRIDE|asrFinalResultRequest|ttsRequest|V14\\\" /data/local/tmp/v14.js 2>/dev/null|base64 -w0\"; echo; echo V15CAND; timeout 8 adb exec-out \"grep -acE \\\"addAsrAudioData|asrRequest|TtsPlayer|MiAivsWrapper|SoundBox\\\" /data/local/tmp/v13_methods.txt 2>/dev/null\"; echo YB_P89F_END; echo YB_P89F_SEND_END",
+  "cmd": "echo YB_P89F_BEGIN; echo V14LINES; timeout 8 adb exec-out \"grep -anE \\\"WAKEUP_HANDLE|ASR_FINAL|PLAY_START|TTS_OVERRIDE|asrFinalResultRequest|ttsRequest|V14\\\" /data/local/tmp/v14.js 2>/dev/null|base64 -w0\"; echo; echo V15CAND; timeout 8 adb exec-out \"grep -acE \\\"addAsrAudioData|asrRequest|TtsPlayer|MiAivsWrapper|SoundBox\\\" /data/local/tmp/v13_methods.txt 2>/dev/null\"; echo YB_P89F_END; echo YB_P89F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:28:04Z",
+  "request_id": "848d7d2c-0ab7-455c-9308-1ef4373ff5bb"
+}
