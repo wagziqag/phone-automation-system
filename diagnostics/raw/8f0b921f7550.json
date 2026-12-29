@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:53:13Z",
+  "schema_version": "2",
+  "cmd_id": "8f0b921f7550",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f0b921f7550",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107C_BEGIN]\n[V107C_BEGIN]\n---V105BUILD---\n-rw-------. 1 u0_a264 u0_a264 259339 Dec 29 17:45 /data/data/com.termux/files/home/capsule_clean_v105/build/base.apk\n---JAVACERR---\n11\n---JAVACTAIL---\n                             ^\n  symbol:   class RecognitionListener\n  location: class VoskBridge\nNote: Some input files use or override a deprecated API.\nNote: Recompile with -Xlint:deprecation for details.\n11 errors\n---SOURCES---\n40\nAtomicJson.java VersionStore.java EarGate.java CapsuleView.java MenuStore.java LauncherCmd.java Bridge.java L2DOverlayService.java MenuEditActivity.java CapsuleAccessibilityService.java FaceActivity.java OverlayService.java L2DStage.java VoiceHook.java RecServer.java NavActions.java VoiceService.java PermProbe.java CtlServer.java RootExec.java MemStore.java SettingsActivity.java ModelPreviewActivity.java MsgStore.java DesktopActivity.java DesktopBridge.java BootReceiver.java PlayServer.java InteractStore.java VoskWakeReceiver.java CapsuleMenu.java RecProbe.java Obs.java IconScanner.java VoiceHudActivity.java GuardService.java SelfHeal.java ModelStore.java PanelActivity.java R.java \n---DROPPED---\nVoskBridge.java \n---RES---\nres/xml/accessibility_service_config.xml res/values/strings.xml res/drawable/ic_capsule.xml res/drawable/ic_panel.xml \n---NONE---\n[V107C_END]\nEND\n[V107C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:53:06Z",
+    "elapsed_ms": 422,
+    "cmd_sha256": "3f6112e1714591ac",
+    "cmd_len": 581,
+    "cmd_head": "echo [V107C_BEGIN]; echo [V107C_BEGIN]; timeout 55 sh -c 'D="
+  }
+}
