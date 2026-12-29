@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:27:52Z",
+  "schema_version": "2",
+  "cmd_id": "e7bf53d2df2d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e7bf53d2df2d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V131B_BEGIN]\n[V131B_BEGIN]\n[PIPER_WRITER_ALL] 5\n[PW] 99-tts.sh.bak_piperfull 22 echo \"[$(date)] restart piper 18919\" >> $LOG\n[PW] 99-tts.sh.bak_prepipermod 23 echo \"[$(date)] restart piper 18919\" >> $LOG\n[PW] tts_guard.out 6 [Sat Dec 26 12:07:37 CST 2026] restart piper 18919\n[PW] tts_guard.out 16 [Sat Dec 26 15:18:47 CST 2026] restart piper 18919\n[PW] tts_guard.out 20 [Sun Dec 27 16:44:09 CST 2026] restart piper 18919\n[PS] \n[SVC] asrd.py -1\n[SVC] asr_server.py -1\n[SVC] play_server.py -1\n[SVC] sayd.py -1\n[SVC] edge_tts_server.py 2936\n[SVC] sherpa_tts_server.py 1584\n[SVC] ttsd_piper2.py 6443\n[SVC] svc_guard.sh 1107\n[SVC] wguard.sh 309\n[SVC] micguard.sh 1048\n[HIDDEN_SH] []\n[V131B_END]\nEND\n[V131B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:27:46Z",
+    "elapsed_ms": 1305,
+    "cmd_sha256": "73dd4755fa33d904",
+    "cmd_len": 1247,
+    "cmd_head": "echo [V131B_BEGIN]; echo [V131B_BEGIN]; timeout 55 python3 -"
+  }
+}
