@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo KWSD; timeout 12 adb exec-out tail -c 3000 $F/kwsd.log 2>/dev/null|grep -oiE \"WAKE_HIT|wake|hit|score|rms|cap\"|sort|uniq -c|head -12; echo WAKELOG; timeout 12 adb exec-out tail -c 3000 $F/wake.log 2>/dev/null|grep -oiE \"asr-listen|ask|say|wake|reply\"|sort|uniq -c|head -12; echo DAEMONTAIL; timeout 12 adb exec-out tail -c 900 $F/daemon.out 2>/dev/null|tail -5|cut -c1-140; echo YB_P79D_END; echo YB_P79D_SEND_END",
+  "cmd": "echo YB_P79D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo KWSD; timeout 12 adb exec-out tail -c 3000 $F/kwsd.log 2>/dev/null|grep -oiE \"WAKE_HIT|wake|hit|score|rms|cap\"|sort|uniq -c|head -12; echo WAKELOG; timeout 12 adb exec-out tail -c 3000 $F/wake.log 2>/dev/null|grep -oiE \"asr-listen|ask|say|wake|reply\"|sort|uniq -c|head -12; echo DAEMONTAIL; timeout 12 adb exec-out tail -c 900 $F/daemon.out 2>/dev/null|tail -5|cut -c1-140; echo YB_P79D_END; echo YB_P79D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:09:36Z",
+  "request_id": "6a4cc1b7-582c-4000-a14e-be454fe36f69"
+}
