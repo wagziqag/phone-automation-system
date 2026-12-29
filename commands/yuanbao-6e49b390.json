@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88D_BEGIN; echo TMPMOUNT; timeout 8 adb shell \"mount 2>/dev/null\"|grep -E \" /data | /data/local | /sdcard \"|head -4|cut -c1-140; echo UPTIME; timeout 8 adb exec-out \"cat /proc/uptime 2>/dev/null\"|cut -c1-60; echo PID; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo HLOG; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P88D_END; echo YB_P88D_SEND_END",
+  "cmd": "echo YB_P88D_BEGIN; echo TMPMOUNT; timeout 8 adb shell \"mount 2>/dev/null\"|grep -E \" /data | /data/local | /sdcard \"|head -4|cut -c1-140; echo UPTIME; timeout 8 adb exec-out \"cat /proc/uptime 2>/dev/null\"|cut -c1-60; echo PID; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo HLOG; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.log 2>/dev/null|base64 -w0\"; echo; echo YB_P88D_END; echo YB_P88D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T18:54:14Z",
+  "request_id": "6e49b390-15b5-4a29-91f3-bdb91f8bee7d"
+}
