@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:35:29Z",
+  "schema_version": "2",
+  "cmd_id": "dccd4eef4258",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dccd4eef4258",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135B_BEGIN]\n[V135B_BEGIN]\n[SU_TRY] adb shell /sbin/su -c id => /system/bin/sh: /sbin/su: not found\n[SU_TRY] adb shell /system/xbin/su -c id => /system/bin/sh: /system/xbin/su: not found\n[SU_TRY] adb shell su -c id => /system/bin/sh: su: not found\n[SU_TRY] adb root => adbd is already running as root\n[SU_TRY] adb shell id => uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin)\n[SU_WINNER] adb shell id\n[S] pm_grant_overlay => \n[S] appops_allow => \n[S] a11y_enabled => \n[S] a11y_bind => \n[S] start_desktop => Starting: Intent { cmp=com.lx04.capsule/.DesktopActivity } | Warning: Activity not started, its current task has been brought to the front\n[S] readback_pgrep => \n[S] readback_a11y => com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[S] readback_appops => SYSTEM_ALERT_WINDOW: allow\n[MF] 1357\n[V135B_END]\nEND\n[V135B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:35:23Z",
+    "elapsed_ms": 9149,
+    "cmd_sha256": "97a50de1933dfb3d",
+    "cmd_len": 1974,
+    "cmd_head": "echo [V135B_BEGIN]; echo [V135B_BEGIN]; timeout 55 python3 -"
+  }
+}
