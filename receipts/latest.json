@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "531254f0351d",
+  "id": "db2242849254",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V136F_BEGIN]\n[V136F_BEGIN]\n[DEVICE_ACT] ACT=$PKG/.DesktopActivity\n[MANIFEST] {'face': False, 'desktop': False, 'settings': True, 'voice': True, 'overlay': True, 'l2d': True, 'a11y': True}\n[SETTINGS] {'voice_btn': True, 'stage_btn': True, 'face_desktop_removed_comment': True}\n[FIX1_READBACK] []\n[ACTIONS] [{'act': 'fix1_overlay_owner', 'file': 'OverlayService.java', 'hit': 'a11yOn() let-go -> A11Y_OWNER gated'}, {'act': 'fix2_revive_target', 'file': 'service.sh', 'to': '.SettingsActivity'}, {'act': 'fix2_device_service_sh', 'out': ''}]\n[MF] 745\n[V136F_END]\nEND\n[V136F_END]\nEND\n",
-  "output_b64": "W1YxMzZGX0JFR0lOXQpbVjEzNkZfQkVHSU5dCltERVZJQ0VfQUNUXSBBQ1Q9JFBLRy8uRGVza3RvcEFjdGl2aXR5CltNQU5JRkVTVF0geydmYWNlJzogRmFsc2UsICdkZXNrdG9wJzogRmFsc2UsICdzZXR0aW5ncyc6IFRydWUsICd2b2ljZSc6IFRydWUsICdvdmVybGF5JzogVHJ1ZSwgJ2wyZCc6IFRydWUsICdhMTF5JzogVHJ1ZX0KW1NFVFRJTkdTXSB7J3ZvaWNlX2J0bic6IFRydWUsICdzdGFnZV9idG4nOiBUcnVlLCAnZmFjZV9kZXNrdG9wX3JlbW92ZWRfY29tbWVudCc6IFRydWV9CltGSVgxX1JFQURCQUNLXSBbXQpbQUNUSU9OU10gW3snYWN0JzogJ2ZpeDFfb3ZlcmxheV9vd25lcicsICdmaWxlJzogJ092ZXJsYXlTZXJ2aWNlLmphdmEnLCAnaGl0JzogJ2ExMXlPbigpIGxldC1nbyAtPiBBMTFZX09XTkVSIGdhdGVkJ30sIHsnYWN0JzogJ2ZpeDJfcmV2aXZlX3RhcmdldCcsICdmaWxlJzogJ3NlcnZpY2Uuc2gnLCAndG8nOiAnLlNldHRpbmdzQWN0aXZpdHknfSwgeydhY3QnOiAnZml4Ml9kZXZpY2Vfc2VydmljZV9zaCcsICdvdXQnOiAnJ31dCltNRl0gNzQ1CltWMTM2Rl9FTkRdCkVORApbVjEzNkZfRU5EXQpFTkQK",
+  "output": "[V136G_BEGIN]\n[V136G_BEGIN]\n[FIX1] [(162, 'if (A11Y_OWNER && a11yOn()) { Bridge.log(this, \"capsule skip: a11y owns menu\"); return; }'), (163, 'Bridge.log(this, \"FIX_V136 capsule owner=OverlayService A11Y_OWNER=false\");')]\n[MI9_SH] ['ACT=$PKG/.SettingsActivity']\n[PUSH] /data/data/com.termux/files/home/service.sh: 1 file pushed, 0 skipped. 9.7 MB/s (3123 bytes in 0.000s)\n[DEVICE_ACT] ACT=$PKG/.SettingsActivity\n[DEVICE_BB] BB=/sbin/busybox\n[ -x \"$BB\" ] || BB=busybox\n[V136G_END]\nEND\n[V136G_END]\nEND\n",
+  "output_b64": "W1YxMzZHX0JFR0lOXQpbVjEzNkdfQkVHSU5dCltGSVgxXSBbKDE2MiwgJ2lmIChBMTFZX09XTkVSICYmIGExMXlPbigpKSB7IEJyaWRnZS5sb2codGhpcywgImNhcHN1bGUgc2tpcDogYTExeSBvd25zIG1lbnUiKTsgcmV0dXJuOyB9JyksICgxNjMsICdCcmlkZ2UubG9nKHRoaXMsICJGSVhfVjEzNiBjYXBzdWxlIG93bmVyPU92ZXJsYXlTZXJ2aWNlIEExMVlfT1dORVI9ZmFsc2UiKTsnKV0KW01JOV9TSF0gWydBQ1Q9JFBLRy8uU2V0dGluZ3NBY3Rpdml0eSddCltQVVNIXSAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9zZXJ2aWNlLnNoOiAxIGZpbGUgcHVzaGVkLCAwIHNraXBwZWQuIDkuNyBNQi9zICgzMTIzIGJ5dGVzIGluIDAuMDAwcykKW0RFVklDRV9BQ1RdIEFDVD0kUEtHLy5TZXR0aW5nc0FjdGl2aXR5CltERVZJQ0VfQkJdIEJCPS9zYmluL2J1c3lib3gKWyAteCAiJEJCIiBdIHx8IEJCPWJ1c3lib3gKW1YxMzZHX0VORF0KRU5ECltWMTM2R19FTkRdCkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-29T21:10:11Z",
+  "received_at": "2026-12-29T21:11:09Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
