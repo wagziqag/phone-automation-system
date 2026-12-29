@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78Q_BEGIN; echo SVCDETAIL; timeout 12 adb shell dumpsys activity services com.lx04.capsule 2>/dev/null|grep -A4 \"L2DOverlayService\"|head -8|cut -c1-150; echo DUMPTAIL; curl -s --max-time 4 http://192.168.43.103:18917/dump|tail -c 450; echo; echo YB_P78Q_END; echo YB_P78Q_SEND_END",
+  "cmd": "echo YB_P78Q_BEGIN; echo SVCDETAIL; timeout 12 adb shell dumpsys activity services com.lx04.capsule 2>/dev/null|grep -A4 \"L2DOverlayService\"|head -8|cut -c1-150; echo DUMPTAIL; curl -s --max-time 4 http://192.168.43.103:18917/dump|tail -c 450; echo; echo YB_P78Q_END; echo YB_P78Q_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:39:04Z",
+  "request_id": "a145a5ee-fc8c-4c15-87cd-d5b7d057a8d8"
+}
