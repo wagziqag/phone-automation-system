@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:22:57Z",
+  "schema_version": "2",
+  "cmd_id": "e4ca6668f87e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e4ca6668f87e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P90R_BEGIN\nHK\nIyEvc3lzdGVtL2Jpbi9zaAojIGhvb2tfa2VlcCB2Mi4xICgyMDI2LTEyLTMwKSDigJQgMTVzIOW3oeajgCArIOWNleWGmeiAhe+8muWPquiupCB2MTQuanPvvIzlt7LmnIkgYWdlbnQg57ud5LiN5Yqo5omLCndoaWxlIHRydWU7IGRvCiAgTT0kKHBpZG9mIGNvbS54aWFvbWkubWljb2xhdW5jaGVyKQogIGlmIFsgLW4gIiRNIiBdOyB0aGVuCiAgICBGPSQocGlkb2YgZnJpZGExNikKICAgIGlmIFsgLXogIiRGIiBdOyB0aGVuCiAgICAgIHNldHNpZCBub2h1cCAvZGF0YS9sb2NhbC90bXAvZnJpZGExNiAtcCAkTSAtcyAvZGF0YS9sb2NhbC90bXAvdjIxLmpzID4gL3NkY2FyZC9NaUtPL2Jvb3QubG9nIDI+JjEgPC9kZXYvbnVsbCAmCiAgICAgIGVjaG8gIiQoZGF0ZSkgaW5qZWN0IHBpZD0kTSB2MjEiID4+IC9zZGNhcmQvTWlLTy9ob29rX2tlZXAubG9nCiAgICBmaQogIGZpCiAgc2xlZXAgMTUKZG9uZQo=\nPS\nroot          6423     1   33484  22488 poll_schedule_timeout a719d440 S frida16\nYB_P90R_END\nYB_P90R_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:22:50Z",
+    "elapsed_ms": 477,
+    "cmd_sha256": "a0b8e078b7595234",
+    "cmd_len": 265,
+    "cmd_head": "echo YB_P90R_BEGIN; echo HK; timeout 8 adb exec-out \"cat /da"
+  }
+}
