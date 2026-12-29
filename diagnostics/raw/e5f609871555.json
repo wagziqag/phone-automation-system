@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:24:08Z",
+  "schema_version": "2",
+  "cmd_id": "e5f609871555",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e5f609871555",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P78G_BEGIN\nFILES\n-rw-rw-rw- 1 root root 252710 2026-12-25 15:12 /data/adb/lx04-overlay-gate.log\n-rw-rw-rw- 1 root root     19 2026-12-25 15:15 /data/adb/lx04-overlay-gate.state\nSCRIPT\n\nYB_P78G_END\nYB_P78G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:24:02Z",
+    "elapsed_ms": 718,
+    "cmd_sha256": "1afe82c0a21e2647",
+    "cmd_len": 314,
+    "cmd_head": "echo YB_P78G_BEGIN; echo FILES; timeout 10 adb shell \"ls -l "
+  }
+}
