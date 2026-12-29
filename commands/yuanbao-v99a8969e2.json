@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V99A_BEGIN]; echo [V99A_BEGIN]; timeout 55 sh -c 'echo ---GUARDFULL---; cat $HOME/99-tts.sh; echo ---GUARDLOG---; tail -n 10 $HOME/tts_guard.out 2>/dev/null; echo ---PIDS---; pgrep -f -a \"99-tts.sh\" 2>/dev/null; echo ---NONE---'; echo [V99A_END]; echo END; echo [V99A_END]; echo END"
+}
