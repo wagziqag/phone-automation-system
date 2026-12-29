@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90D_BEGIN; echo PORTS; for p in 18901 18912 18914 18915 18931; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo BOX; timeout 8 adb shell \"pm list packages 2>/dev/null\"|grep -iE \"hybrid|soundbox|mico\"|head -5|cut -c1-110; echo MUX; timeout 8 adb exec-out \"tinymix 2>/dev/null|grep -E \\\"AIF TX Mux|Left PGA Mux|Right PGA Mux|PGA Capture Volume\\\"|head -6\"|cut -c1-120; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo; echo YB_P90D_END; echo YB_P90D_SEND_END",
+  "cmd": "echo YB_P90D_BEGIN; echo PORTS; for p in 18901 18912 18914 18915 18931; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo BOX; timeout 8 adb shell \"pm list packages 2>/dev/null\"|grep -iE \"hybrid|soundbox|mico\"|head -5|cut -c1-110; echo MUX; timeout 8 adb exec-out \"tinymix 2>/dev/null|grep -E \\\"AIF TX Mux|Left PGA Mux|Right PGA Mux|PGA Capture Volume\\\"|head -6\"|cut -c1-120; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo; echo YB_P90D_END; echo YB_P90D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:00:36Z",
+  "request_id": "5711fe36-1d03-4bfa-af5a-cfc31b57b0e6"
+}
