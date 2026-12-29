@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V88A_BEGIN]; echo [V88A_BEGIN]; timeout 55 sh -c 'echo ---PMPATH---; pm path com.lx04.capsule; echo ---SIZES---; for p in $(pm path com.lx04.capsule | sed \"s/package://\"); do ls -l \"$p\"; done; echo ---PKGS---; pm list packages | grep -i -E \"capsule|lx04\" | tail -n 12; echo ---DUMPSYS---; dumpsys package com.lx04.capsule | grep -i -E \"versionCode|codePath|split|apk\" | tail -n 14'; echo [V88A_END]; echo END; echo [V88A_END]; echo END"
+}
