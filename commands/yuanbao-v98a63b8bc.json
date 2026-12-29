@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V98A_BEGIN]; echo [V98A_BEGIN]; timeout 55 sh -c 'C=$HOME/capsule; echo ---TOOLCHAIN---; for t in aapt aapt2 d8 dx javac zipalign apksigner gradle java keytool; do p=$(command -v $t 2>/dev/null); echo \"$t=${p:-MISS}\"; done; echo ---ANDSRC---; ls $C/ | tr \"\\n\" \" \"; echo; echo ---JAVAFILES---; ls $C/src/com/lx04/capsule/*.java 2>/dev/null | xargs -n1 basename | tr \"\\n\" \" \"; echo; echo ---MANIFEST---; grep -n -E \"package=|versionCode|versionName|uses-permission|application|activity|service\" $C/AndroidManifest.xml 2>/dev/null | tail -n 28; echo ---BUILD---; ls $C/ | grep -i -E \"build|gradle|sign|key|apk|mk\" | tr \"\\n\" \" \"; echo; echo ---NONE---'; echo [V98A_END]; echo END; echo [V98A_END]; echo END"
+}
