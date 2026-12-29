@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:14:55Z",
+  "schema_version": "2",
+  "cmd_id": "3dec5d250ed8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3dec5d250ed8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79G_BEGIN\nID\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r\nPY\nYB_P79G_END\nYB_P79G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:14:47Z",
+    "elapsed_ms": 1087,
+    "cmd_sha256": "d634fc32d48cc7d0",
+    "cmd_len": 241,
+    "cmd_head": "echo YB_P79G_BEGIN; echo ID; timeout 10 adb shell id 2>&1|he"
+  }
+}
