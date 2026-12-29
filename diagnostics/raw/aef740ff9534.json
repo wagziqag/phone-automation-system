@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T12:09:07Z",
+  "schema_version": "2",
+  "cmd_id": "aef740ff9534",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aef740ff9534",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P84B_BEGIN\nSDCARD\ndrwxrwx--x  4 root sdcard_rw   4096 2026-12-02 15:30 backups\ndrwxrwx--x  3 root sdcard_rw   4096 2026-12-29 19:06 zt_backup_v108\nLXHOME\napkprobe.py\naudio_fix.sh\nlearn_patch.json\nlx04_fallback.json\nYB_P84B_END\nYB_P84B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T12:09:03Z",
+    "elapsed_ms": 369,
+    "cmd_sha256": "7d5784c2e55db78d",
+    "cmd_len": 358,
+    "cmd_head": "echo YB_P84B_BEGIN; echo SDCARD; timeout 10 adb shell ls -l "
+  }
+}
