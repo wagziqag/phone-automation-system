@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P76E_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in desktop_v3.html haru.html haru_core.js avatar.html boot.html world.json avatar.json; do printf \"%s=\" $f; timeout 8 adb exec-out cat $F/$f 2>/dev/null|wc -c; done; echo APKHTMLJS; python3 -c 'import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\"~/.yb75.apk\"));print(\"|\".join(n for n in z.namelist() if n.startswith(\"assets/\") and n.endswith((\".html\",\".js\",\".css\",\".json\")) and \"/haru/\" not in n)[:700])' 2>&1|head -3; echo YB_P76E_END; echo YB_P76E_SEND_END",
+  "cmd": "echo YB_P76E_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; for f in desktop_v3.html haru.html haru_core.js avatar.html boot.html world.json avatar.json; do printf \"%s=\" $f; timeout 8 adb exec-out cat $F/$f 2>/dev/null|wc -c; done; echo APKHTMLJS; python3 -c 'import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\"~/.yb75.apk\"));print(\"|\".join(n for n in z.namelist() if n.startswith(\"assets/\") and n.endswith((\".html\",\".js\",\".css\",\".json\")) and \"/haru/\" not in n)[:700])' 2>&1|head -3; echo YB_P76E_END; echo YB_P76E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T02:53:02Z",
+  "request_id": "5659b5f5-d5b7-4e61-8399-8874aae58624"
+}
