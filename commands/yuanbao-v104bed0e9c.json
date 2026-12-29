@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V104B_BEGIN]; echo [V104B_BEGIN]; timeout 40 sh -c 'C=$HOME/capsule; grep -o -E \"android:name=\\\"\\.[A-Za-z0-9_]+\\\"\" $C/AndroidManifest.xml | sort -u; echo ---VERIFY---; sed -n \"40,47p\" $C/build8.sh; echo ---BOOT---; grep -n -i -E \"receiver|BOOT_COMPLETED\" $C/AndroidManifest.xml; echo ---NONE---'; echo END; echo [V104B_END]; echo END"
+}
