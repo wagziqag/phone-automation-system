@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88B_BEGIN; echo SH98; timeout 8 adb exec-out \"cat /data/adb/service.d/98-lx-hook.sh 2>/dev/null|base64 -w0\"; echo; echo HKEEP; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo SVCLS; timeout 8 adb shell \"ls -l /data/adb/service.d/ 2>/dev/null\"|grep -iE \"hook|frida|lx\"|head -8|cut -c1-120; echo YB_P88B_END; echo YB_P88B_SEND_END",
+  "cmd": "echo YB_P88B_BEGIN; echo SH98; timeout 8 adb exec-out \"cat /data/adb/service.d/98-lx-hook.sh 2>/dev/null|base64 -w0\"; echo; echo HKEEP; timeout 8 adb exec-out \"cat /data/local/tmp/hook_keep.sh 2>/dev/null|base64 -w0\"; echo; echo SVCLS; timeout 8 adb shell \"ls -l /data/adb/service.d/ 2>/dev/null\"|grep -iE \"hook|frida|lx\"|head -8|cut -c1-120; echo YB_P88B_END; echo YB_P88B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T18:51:15Z",
+  "request_id": "1f42ce07-95da-4af5-b86b-799769c92d2e"
+}
