@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:39:57Z",
+  "schema_version": "2",
+  "cmd_id": "310362f69840",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "310362f69840",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91B_BEGIN\nPY\nomni_fallback_gateway.py 12565\nasrd.py ttsd_kokoro.py 11910\nworldd.py 6480\nsherpa_tts_server.py 1584\nworldgen.py 3458\nttsd_piper.py CFG\n{\"mode\": \"vits\", \"max\": 10, \"sid\": 13, \"threads\": 4}\nDB\n-rw-------. 1 u0_a264 u0_a264 405504 Dec 29 18:22 /data/data/com.termux/files/home/world.db\n-rw-------. 1 u0_a264 u0_a264   1436 Dec 27 16:17 /data/data/com.termux/files/home/world.json\nPORTS\n18901:200 18914:200 18915:200 18931:200 \nYB_P91B_END\nYB_P91B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:39:53Z",
+    "elapsed_ms": 208,
+    "cmd_sha256": "9cf13c99e5a1a77f",
+    "cmd_len": 561,
+    "cmd_head": "echo YB_P91B_BEGIN; echo PY; for f in omni_fallback_gateway."
+  }
+}
