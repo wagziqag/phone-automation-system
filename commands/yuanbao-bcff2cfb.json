@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P81B_BEGIN; echo KWFILES; ls -l $HOME/asr/kw/ $HOME/kws-model/ 2>/dev/null|grep -iE \"kw1|keywords|\\.txt\"|head -12|cut -c1-145; echo KW1; head -6 $HOME/asr/kw/kw1.txt 2>/dev/null|cut -c1-140; echo KEYWORDS; head -6 $HOME/kws-model/keywords.txt 2>/dev/null|cut -c1-140; echo YB_P81B_END; echo YB_P81B_SEND_END",
+  "cmd": "echo YB_P81B_BEGIN; echo KWFILES; ls -l $HOME/asr/kw/ $HOME/kws-model/ 2>/dev/null|grep -iE \"kw1|keywords|\\.txt\"|head -12|cut -c1-145; echo KW1; head -6 $HOME/asr/kw/kw1.txt 2>/dev/null|cut -c1-140; echo KEYWORDS; head -6 $HOME/kws-model/keywords.txt 2>/dev/null|cut -c1-140; echo YB_P81B_END; echo YB_P81B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:16:10Z",
+  "request_id": "bcff2cfb-111e-4f43-adb1-74c82e4e1a74"
+}
