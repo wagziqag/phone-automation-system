@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:05:26Z",
+  "schema_version": "2",
+  "cmd_id": "349ba480cd7d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "349ba480cd7d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V139A_BEGIN]\n[V139A_BEGIN]\n[PORTS] {'asr14': 200, 'vits18': 200, 'kws50': 200, 'brain': 200, 'edge17': 200, 'lx_play11': 200, 'lx_cfg': 200, 'lx_desk': 200, 'lx_world': 200}\n[DEV_VER] versionCode=60 minSdk=26 targetSdk=27\n[DEV_WIN] 4\n[DEV_SVC] 4\n[DEV_ERR] 0\n[DEV_A11Y] com.termux/com.termux.x11.utils.KeyInterceptor:com.pranavpandey.rotation/com.pranavpandey.rotation.service.RotationService:com.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[DEV_LOG] \n[DEV_MOD] ACT=$PKG/.SettingsActivity\nBB=/data/adb/magisk/busybox\n[ -x \"$BB\" ] || BB=busybox\n[L2D_LINES] 1468\n[L] 924 try { w.removeView(navCap); } catch (Throwable ig) { }\n[L] 925 navCap = null;\n[L] 926 }\n[L] 927 Bridge.log(this, \"nav capsule hidden by menu\");\n[L] 928 } else {\n[L] 929 boolean ok = false;\n[L] 930 if (\"back\".equals(t)) ok = RootExec.sh(\"input keyevent 4\");\n[L] 931 else if (\"recents\".equals(t)) ok = RootExec.sh(\"input keyevent 187\");\n[L] 932 else if (\"quick\".equals(t) || \"notif\".equals(t)) ok = RootExec.sh(\"cmd statusbar expand-notifications\");\n[L] 933 Bridge.log(this, \"nav key \" + t + \" ok=\" + ok);\n[L] 934 }\n[L] 935 } else {\n[L] 936 Bridge.log(this, \"nav act unsupported \" + it.type);\n[L] 937 }\n[L] 938 } catch (Throwable t) {\n[L] 939 Bridge.log(this, \"nav act fail \" + t);\n[L] 940 }\n[L] 941 }\n[L] 942 \n[L] 943 private void earlyForeground() {\n[L] 944 try {\n[L] 945 NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);\n[L] 946 if (nm != null) nm.createNotificationChannel(new NotificationChannel(CH_ID, \"LX04 Live2D\", NotificationManager.IMPORTANC\n[L] 947 Notification n = new Notification.Builder(this, CH_ID).setSmallIcon(android.R.drawable.ic_dialog_info).setContentTitle(\"\n[L] 948 startForeground(NOTI_ID, n);\n[L] 949 Bridge.log(this, \"FIX_V136 earlyForeground ok\");\n[L] 950 } catch (Throwable t) { Bridge.log(this, \"FIX_V136 earlyForeground err \" + t); }\n[L] 951 }\n[L] 952 \n[L] 953 @Override\n[L] 954 public void onCreate() {\n[L] 955 super.onCreate();\n[L] 956 earlyForeground();\n[L] 957 // P59b：图像层默认开启；/sdcard/MiKO/cap.hide 存在时才隐藏\n[L] 958 if (new java.io.File(\"/sdcard/MiKO/cap.hide\").exists()) {\n[L] 959 android.util.Log.i(\"Lx04Cap\", \"overlay hidden by cap.hide\");\n[L] 960 stopSelf();\n[TTSMODE] [(37, 'private String ttsMode = \"auto\";  // 默认不写死：auto 探活选可用引擎'), (699, 'ttsMode = m;'), (980, 'ttsMode = c.optString(\"mode\", ttsMode);')]\n[LOCAL_DEX] {'nav menu shown': True, 'nav capsule attached': True, 'toggleNavMenu': True, 'navDo': True, 'cap.nav.off': True} size 347320\n[V138F_LOCAL] False\n[V139A_END]\nEND\n[V139A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:05:19Z",
+    "elapsed_ms": 1495,
+    "cmd_sha256": "41b73402dfbd053e",
+    "cmd_len": 2597,
+    "cmd_head": "echo [V139A_BEGIN]; echo [V139A_BEGIN]; timeout 55 python3 -"
+  }
+}
