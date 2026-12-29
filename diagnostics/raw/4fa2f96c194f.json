@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:16:33Z",
+  "schema_version": "2",
+  "cmd_id": "4fa2f96c194f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4fa2f96c194f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P92K_BEGIN\nFC\ntiers [('tier0-dsh', True, 'trusted'), ('tier1-freellmapi', False, 'trusted'), ('tier2-router', False, 'trusted'), ('tier3-kilo', False, 'anonymous'), ('tier3-llm7', True, 'anonymous'), ('tier3-pollinations', True, 'anonymous'), ('tier3-ovh', True, 'anonymous')]\nsens None cd 30 to 30\nMARK\n73\nYB_P92K_END\nYB_P92K_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:16:25Z",
+    "elapsed_ms": 143,
+    "cmd_sha256": "bb96c7410679f1f1",
+    "cmd_len": 444,
+    "cmd_head": "echo YB_P92K_BEGIN; echo FC; python3 -c \"\nimport json;d=json"
+  }
+}
