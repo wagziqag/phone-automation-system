@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T09:46:54Z",
+  "schema_version": "2",
+  "cmd_id": "d8f614c609f9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d8f614c609f9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V105C_BEGIN]\n[V105C_BEGIN]\n[V105C_JSON] {\"jieba\": \"0.42.1\", \"pypinyin\": \"0.56.0\", \"samples\": [{\"in\": \"我在重庆市银行工作，孩子长大了\", \"out\": \"我在虫庆市银杭工作，孩子掌大了\", \"hits\": [\"重庆:重->虫\", \"银行:行->杭\", \"长大:长->掌\"], \"idem\": true}, {\"in\": \"重新数一数重量和长度\", \"out\": \"虫新树一树众量和常度\", \"hits\": [\"重新:重->虫\", \"数一数:数->树\", \"重量:重->众\", \"长度:长->常\"], \"idem\": true}, {\"in\": \"行走在朝阳下的行业\", \"out\": \"形走在朝阳下的杭业\", \"hits\": [\"行走:行->形\", \"行业:行->杭\"], \"idem\": true}, {\"in\": \"Happy 123!\", \"out\": \"Happy 123!\", \"hits\": [], \"idem\": true}], \"patch_bytes\": 275, \"patch_sha12\": \"a16cc1a2278e\", \"note\": \"PIPER_FE_V105 隔离 stage patch, 生产 ttsd_kokoro.py 未覆盖\"}\n[V105C_END]\nEND\n[V105C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T09:46:51Z",
+    "elapsed_ms": 1081,
+    "cmd_sha256": "d93ad739fe58bba3",
+    "cmd_len": 1909,
+    "cmd_head": "echo [V105C_BEGIN]; echo [V105C_BEGIN]; timeout 60 python3 -"
+  }
+}
