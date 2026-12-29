@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V80A_BEGIN]; echo [V80A_BEGIN]; timeout 55 sh -c 'adb shell \"grep -rn -E \\\"CapsuleStage|setIntent|WorldBridge|parseIntent|setState|react\\\\(\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html /sdcard/Android/data/com.lx04.capsule/files/ctl.js /sdcard/Android/data/com.lx04.capsule/files/res/world_core.js /sdcard/Android/data/com.lx04.capsule/files/res/parse_intent.js /sdcard/Android/data/com.lx04.capsule/files/res/world_bridge.js | head -n 45\"'; echo [V80A_END]; echo END; echo [V80A_END]; echo END"
+}
