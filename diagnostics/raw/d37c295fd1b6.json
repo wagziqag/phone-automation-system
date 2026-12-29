@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:17:50Z",
+  "schema_version": "2",
+  "cmd_id": "d37c295fd1b6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d37c295fd1b6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136M_BEGIN]\n[V136M_BEGIN]\n[LAUNCHER] BootReceiver.java [(12, '*   ① 起 L2DOverlayService（按 learn.json 的 model/zoom 渲染，窗口随 zoom 缩放）'), (31, 'Intent it = new Intent(c, L2DOverlayService.class);'), (44, '// UNIFY_V2: 不再拉起旧 OverlayService（它是第二套渲染，会导致多窗口+双人物）'), (45, '// 胶囊由 L2DOverlayService 独家承担（上方 ③ 已 startForegroundService）'), (46, 'Bridge.log(c, \"boot unify: skip OverlayService\");'), (99, 'Intent d = new Intent(c, L2DOverlayService.class);')]\n[LAUNCHER] CapsuleAccessibilityService.java [(86, '// UNIFY_PILL: 无障碍胶囊默认不画（与 L2DOverlayService 的 touchRoot 重复→多窗口/双胶囊）'), (96, 'else Bridge.log(s, \"a11y pill skipped (unified to L2DOverlayService)\");')]\n[LAUNCHER] SettingsActivity.java [(192, 'it.setClassName(getPackageName(), getPackageName() + \".L2DOverlayService\");'), (218, 'it.setClassName(getPackageName(), getPackageName() + \".L2DOverlayService\");'), (237, 'it.setClassName(getPackageName(), getPackageName() + \".L2DOverlayService\");'), (250, 'it.setClassName(getPackageName(), getPackageName() + \".L2DOverlayService\");')]\n[LAUNCHER] GuardService.java [(27, '// AUTOCAP: 每 60s 幂等 startService(OverlayService)；若胶囊窗及服务丢了会自动补'), (31, 'try { startService(new Intent(GuardService.this, L2DOverlayService.class)); } catch (Throwable ig) {}')]\n[LAUNCHER] SelfHeal.java []\n[S] start_overlay => Starting service: Intent { cmp=com.lx04.capsule/.OverlayService }\n[S] services_after => * ServiceRecord{d6fed94 u0 com.lx04.capsule/.VoiceService} |   * ServiceRecord{1be6a0b u0 com.lx04.capsule/.OverlayService} |   * ServiceRecord{fe4bb2b u0 com.lx04.capsule/.GuardService}\n[WIN] Window #10 Window{5768eef u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}: |     mOwnerUid=10056 mShowToOwnerOnly=true package=com.lx04.capsule appop=NONE |     mToken=*** token=*** ActivityRecord{5da0d3b u0 com.lx04.capsule/.SettingsActivity t7084}}} |     mAppToken=*** token=*** ActivityRecord{5da0d3b u0 com.lx04.capsule/.SettingsActivity t7084}}} |     WindowStateAnimator{db98155 com.lx04.capsule/com.lx04.capsule.SettingsActivity}: |   Window #11 Window{4e2050e u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}: |     mOwnerUid=10056 \n[LOG] 12-30 05:17:38 showCapsule enter cap=false up=false | 12-30 05:17:38 FIX_V136 capsule owner=OverlayService A11Y_OWNER=false\n[MF] 445\n[V136M_END]\nEND\n[V136M_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:17:44Z",
+    "elapsed_ms": 5906,
+    "cmd_sha256": "cf0970b5db3158ad",
+    "cmd_len": 1775,
+    "cmd_head": "echo [V136M_BEGIN]; echo [V136M_BEGIN]; timeout 55 python3 -"
+  }
+}
