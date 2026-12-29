@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:43:42Z",
+  "schema_version": "2",
+  "cmd_id": "436edeed4484",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "436edeed4484",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135H_BEGIN]\n[V135H_BEGIN]\n[APK_ALL] 25\n[A] hygiene_stage_v111/advance_v131/_cur.apk 4297659\n[A] hygiene_stage_v111/advance_v131/live.apk 5412079\n[A] hygiene_stage_v111/advance_v131/cap_now.apk 74353\n[A] hygiene_stage_v111/advance_v131/miko-ear.apk 16779\n[A] hygiene_stage_v111/advance_v131/capsule_v23_backup_1797924026.apk 7582802\n[A] hygiene_stage_v111/advance_v131/vp.apk 3027399\n[A] hygiene_stage_v111/advance_v131/capsule.apk 7582802\n[A] hygiene_stage_v111/advance_v131/capsule_v23_orig.apk 7582802\n[A] hygiene_stage_v111/advance_v131/cap.apk 7586748\n[A] hygiene_stage_v111/advance_v131/espeak.apk 10446659\n[A] hygiene_stage_v111/advance_v131/capsule_v23_prebuild_1798093872.apk 7582802\n[A] hygiene_stage_v111/advance_v131/lx04_current_base.apk 4297659\n[A] hygiene_stage_v111/advance_v131/new.apk 5428548\n[A] hygiene_stage_v111/advance_v131/new2.apk 5428548\n[A] vfly.apk 22694186\n[A] fennec.apk 129221550\n[A] _vflynote.apk 22694186\n[A] capsule/build/aligned.apk 3713551\n[A] capsule/build/base.apk 259463\n[A] capsule/build/capsule.apk 3724500\n[A] capsule/build/unsigned.apk 3713551\n[A] capsule_clean_v105/build/base.apk 259339\n[A] /sdcard/capsule.apk 4293563\n[A] /sdcard/capsule_v05.apk 37489\n[A] /sdcard/capsule_old.apk 33249\n[BB] adb shell ls /sbin/busybox => ls: /sbin/busybox: No such file or directory\n[BB] adb shell ls /data/adb/magisk/busybox => /data/adb/magisk/busybox\n[BB] adb shell ls /data/adb/modules/lx04-tune => module.prop | post-fs-data.sh | service.sh\n[BB] adb shell \"find /sbin /data/adb -maxdepth 3 -name busybox 2> => /data/adb/magisk/busybox\n[STAGE_APK_NAMES] ['_cur.apk', 'live.apk', 'cap_now.apk', 'miko-ear.apk', 'capsule_v23_backup_1797924026.apk', 'vp.apk', 'capsule.apk', 'capsule_v23_orig.apk', 'cap.apk', 'espeak.apk', 'capsule_v23_prebuild_1798093872.apk', 'lx04_current_base.apk', 'new.apk', 'new2.apk']\n[V135H_END]\nEND\n[V135H_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:43:36Z",
+    "elapsed_ms": 1059,
+    "cmd_sha256": "e060863185547ce9",
+    "cmd_len": 1063,
+    "cmd_head": "echo [V135H_BEGIN]; echo [V135H_BEGIN]; timeout 55 python3 -"
+  }
+}
