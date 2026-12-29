@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V102E_BEGIN]; echo [V102E_BEGIN]; timeout 55 sh -c 'echo ---JIEBA---; python3 -c \"import jieba;print(\\\"jieba OK\\\",jieba.__version__)\" 2>&1 | tail -n 1; python3 -c \"import pypinyin;print(\\\"pypinyin OK\\\",pypinyin.__version__)\" 2>&1 | tail -n 1; echo ---PIPERFILES---; find $HOME -maxdepth 3 \\( -iname \"*piper*\" -o -iname \"*ttsd*\" -o -iname \"tts_cfg.json\" -o -iname \"*lexicon*\" -o -iname \"espeak-ng-data\" \\) 2>/dev/null | tail -n 18; echo ---HITS---; for k in jieba pypinyin pinyin polyphone 消歧 同音 多音; do echo \"$k=$(grep -ril \"$k\" $HOME/*.py $HOME/scripts/*.py 2>/dev/null | wc -l)\"; done; echo ---CFG---; python3 -c \"import os,json;p=os.path.expanduser('~/tts_cfg.json');print(open(p,encoding='utf-8').read()[:300] if os.path.exists(p) else 'MISS')\" 2>&1 | tail -n 1; echo ---NONE---'; echo [V102E_END]; echo END; echo [V102E_END]; echo END"
+}
