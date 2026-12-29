@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78R_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 14 adb exec-out tail -c 40000 $F/capsule.log 2>/dev/null|grep -iE \"menu|button|btn|show|hide|visibility|GONE|VISIBLE|pill|badge|panel\"|tail -16|cut -c1-160; echo YB_P78R_END; echo YB_P78R_SEND_END",
+  "cmd": "echo YB_P78R_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; timeout 14 adb exec-out tail -c 40000 $F/capsule.log 2>/dev/null|grep -iE \"menu|button|btn|show|hide|visibility|GONE|VISIBLE|pill|badge|panel\"|tail -16|cut -c1-160; echo YB_P78R_END; echo YB_P78R_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:40:33Z",
+  "request_id": "3c174044-e52c-4979-8bf4-178bcad1756a"
+}
