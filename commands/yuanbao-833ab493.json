@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P90G_BEGIN; echo PORTS; for p in 18901 18912 18914 18915 18931; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo BOX; timeout 8 adb shell \"pm list packages 2>/dev/null\"|grep -iE \"hybrid|soundbox|mico\"|head -5|cut -c1-110; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo; echo YB_P90G_END; echo YB_P90G_SEND_END",
+  "cmd": "echo YB_P90G_BEGIN; echo PORTS; for p in 18901 18912 18914 18915 18931; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo BOX; timeout 8 adb shell \"pm list packages 2>/dev/null\"|grep -iE \"hybrid|soundbox|mico\"|head -5|cut -c1-110; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo; echo YB_P90G_END; echo YB_P90G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:05:32Z",
+  "request_id": "833ab493-45eb-453f-9c46-046e1ed3f366"
+}
