@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V105B_BEGIN]; echo [V105B_BEGIN]; timeout 65 sh -c 'S=$HOME/capsule_clean_v105; J=$HOME/android-sdk/platforms/android-34/android.jar; O=$S/build; mkdir -p $O/flat $O/classes $O/gen; aapt2 compile --dir $S/res -o $O/flat/res.zip >/dev/null 2>&1 && echo AAPT2C_OK; aapt2 link -o $O/base.apk -A $S/assets -I $J --manifest $S/AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 27 --java $O/gen $O/flat/res.zip >/dev/null 2>&1 && echo AAPT2L_OK; find $S/src $O/gen -name \"*.java\" > $O/sources.txt; javac -nowarn -encoding UTF-8 -source 8 -target 8 -classpath $J -bootclasspath $J -d $O/classes @$O/sources.txt > $O/javac.log 2>&1; echo JAVAC_RC=$?; echo CLASSES=$(find $O/classes -name \"*.class\" | wc -l); echo SRC=$(wc -l < $O/sources.txt); grep -E \"error:\" $O/javac.log | tail -n 5'; echo [V105B_END]; echo END; echo [V105B_END]; echo END"
+}
