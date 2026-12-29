@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:52:37Z",
+  "schema_version": "2",
+  "cmd_id": "1ca0926e9d05",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1ca0926e9d05",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "=== BUILD_VERIFY ts=1798581152 ===\n--------------------\n[0] LOG_VERDICT\nLOG_EXISTS                 Y\nLOG_LINES                  0\nSUCCESS                    1\nFAILED                     0\n0\nTAIL                       BUILD SUCCESSFUL in 21s 40 actionable tasks: 40 up-to-date Configuration cache entry reused. \nDAEMON_ERR                 0\n0\n--------------------\n[1] APK_AFTER\nAPK_PATH                   /data/data/com.termux/files/home/Sesame-AG/app/build/outputs/apk/debug/Sesame-TK-universal-0.9.9-debug.apk\nAPK_MTIME                  1798432848\nAPK_SIZE                   41281459\nAPK_MD5                    993d3fcd08d0\nAPK_AGE_S                  148304\n--------------------\n[2] SRC_VS_APK\nSRC_NEWEST                 1798432679\nAPK_MTIME                  1798432848\nAPK_NEWER_THAN_SRC         YES\n--------------------\n[3] DEX_SPECIFIC_ASSERT\nDEX_COUNT                  19\nSHARE_PREFIX               3\nEMULATED_PREFIX            4\nFLATTEN                    1\nWRITER_UID                 1\nPRIMARY                    3\n--------------------\n[4] JUDGE\nBUILD_VERDICT              IN_PROGRESS_OR_PARTIAL\nINSTALL                    NOT_DONE_REQUIRES_EXPLICIT_OK\nWRITE_SIDE                 READ_ONLY\n--------------------\n=== END ===\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 60: [: Illegal number: 0\n0\n/data/data/com.termux/files/usr/bin/sh: 62: [: Illegal number: 0\n0\n",
+    "timestamp": "2026-12-29T21:52:33Z",
+    "elapsed_ms": 1010,
+    "cmd_sha256": "8a71d151be5d1bf4",
+    "cmd_len": 3120,
+    "cmd_head": "#!/data/data/com.termux/files/usr/bin/bash\n# SESAME_BUILD_VE"
+  }
+}
