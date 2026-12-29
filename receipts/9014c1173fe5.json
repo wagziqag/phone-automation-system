@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "9014c1173fe5",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V134A2_BEGIN]\n[V134A2_BEGIN]\n[Q] adb shell pgrep -af capsule \n[Q] adb shell \"curl -s -m 2 http://127.0.0.1:18917/cfg\" /system/bin/sh: curl: not found\n[Q] adb shell \"curl -s -m 2 http://127.0.0.1:18911/health\" /system/bin/sh: curl: not found\n[S] service.sh [(2, '# LX04 Revive —— 让 CtlServer(18917)/RecServer(18916)/PlayServer(18911) 自己回来')]\n[S] mouth_demo.py [(34, '# 2) 起播（PlayServer 127.0.0.1:18911）'), (35, 'print(\"play:\", sh(\"busybox wget -q -O - \\'http://127.0.0.1:18911/play?path=%s\\'\" % WAV)[:120])')]\n[S] pp_patch.py [(7, \"'        try { PlayServer.start(getApplicationContext()); } catch (Throwable _ps) { }  // selfstart play 18911\\\\n'\")]\n[V134A2_END]\nEND\n[V134A2_END]\nEND\n",
+  "output_b64": "W1YxMzRBMl9CRUdJTl0KW1YxMzRBMl9CRUdJTl0KW1FdIGFkYiBzaGVsbCBwZ3JlcCAtYWYgY2Fwc3VsZSAKW1FdIGFkYiBzaGVsbCAiY3VybCAtcyAtbSAyIGh0dHA6Ly8xMjcuMC4wLjE6MTg5MTcvY2ZnIiAvc3lzdGVtL2Jpbi9zaDogY3VybDogbm90IGZvdW5kCltRXSBhZGIgc2hlbGwgImN1cmwgLXMgLW0gMiBodHRwOi8vMTI3LjAuMC4xOjE4OTExL2hlYWx0aCIgL3N5c3RlbS9iaW4vc2g6IGN1cmw6IG5vdCBmb3VuZApbU10gc2VydmljZS5zaCBbKDIsICcjIExYMDQgUmV2aXZlIOKAlOKAlCDorqkgQ3RsU2VydmVyKDE4OTE3KS9SZWNTZXJ2ZXIoMTg5MTYpL1BsYXlTZXJ2ZXIoMTg5MTEpIOiHquW3seWbnuadpScpXQpbU10gbW91dGhfZGVtby5weSBbKDM0LCAnIyAyKSDotbfmkq3vvIhQbGF5U2VydmVyIDEyNy4wLjAuMToxODkxMe+8iScpLCAoMzUsICdwcmludCgicGxheToiLCBzaCgiYnVzeWJveCB3Z2V0IC1xIC1PIC0gXCdodHRwOi8vMTI3LjAuMC4xOjE4OTExL3BsYXk/cGF0aD0lc1wnIiAlIFdBVilbOjEyMF0pJyldCltTXSBwcF9wYXRjaC5weSBbKDcsICInICAgICAgICB0cnkgeyBQbGF5U2VydmVyLnN0YXJ0KGdldEFwcGxpY2F0aW9uQ29udGV4dCgpKTsgfSBjYXRjaCAoVGhyb3dhYmxlIF9wcykgeyB9ICAvLyBzZWxmc3RhcnQgcGxheSAxODkxMVxcbiciKV0KW1YxMzRBMl9FTkRdCkVORApbVjEzNEEyX0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T20:05:25Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
