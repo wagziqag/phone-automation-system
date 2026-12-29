@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:12:24Z",
+  "schema_version": "2",
+  "cmd_id": "4922622d9f0d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4922622d9f0d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80K_BEGIN\nLIVE\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 45437, \"hits\": 0, \"last_rms\": 18470.2, \"vad_rms\": 600}\n{\"ts\":1798531932,\"rms\":3318,\"peak\":19714,\"quiet\":48,\"thr\":3300,\"floor\":1500,\"ring\":\"3318,3426,1526,1099,2419,3091,3608,3479\",\"state\":\"active\",\"paused\":false}\nDAEMONPID\ncat: /data/data/com.termux/files/home/wa\nYB_P80K_END\nYB_P80K_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:12:17Z",
+    "elapsed_ms": 224,
+    "cmd_sha256": "ac9fbe7c5cf5851f",
+    "cmd_len": 381,
+    "cmd_head": "echo YB_P80K_BEGIN; echo LIVE; curl -s --max-time 3 http://1"
+  }
+}
