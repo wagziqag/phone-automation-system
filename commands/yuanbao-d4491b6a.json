@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P86D_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/null|head -5|cut -c1-120; echo SOCK; python3 -c \"import socket;s=socket.socket();s.settimeout(2);print(chr(82)+chr(67),s.connect_ex((\\\"192.168.43.103\\\",27042)));s.close()\" 2>&1|head -2; echo SOCK2; python3 -c \"import socket;s=socket.socket();s.settimeout(2);print(chr(82)+chr(67),s.connect_ex((\\\"192.168.43.103\\\",5555)));s.close()\" 2>&1|head -2; echo YB_P86D_END; echo YB_P86D_SEND_END",
+  "cmd": "echo YB_P86D_BEGIN; echo ADB; timeout 10 adb devices 2>/dev/null|head -5|cut -c1-120; echo SOCK; python3 -c \"import socket;s=socket.socket();s.settimeout(2);print(chr(82)+chr(67),s.connect_ex((\\\"192.168.43.103\\\",27042)));s.close()\" 2>&1|head -2; echo SOCK2; python3 -c \"import socket;s=socket.socket();s.settimeout(2);print(chr(82)+chr(67),s.connect_ex((\\\"192.168.43.103\\\",5555)));s.close()\" 2>&1|head -2; echo YB_P86D_END; echo YB_P86D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T14:53:59Z",
+  "request_id": "d4491b6a-6b41-45f3-85ef-30449d72503a"
+}
