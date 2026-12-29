@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V93B_BEGIN]; echo [V93B_BEGIN]; timeout 55 sh -c 'echo ---NRHEAD---; sed -n \"1,24p\" $HOME/nr2.py; echo ---ORDERUSE---; grep -n -E \"ORDER|force|black|revive|probe|shell_down|st\\[\" $HOME/nr2.py | tail -n 24; echo ---ROUTESTATE---; ls $HOME/ | grep -i -E \"nav|route|state|stat\" | tail -n 14; echo ---PQ---; cat $HOME/pq1.py; echo ---NONE---'; echo [V93B_END]; echo END; echo [V93B_END]; echo END"
+}
