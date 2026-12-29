@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:06:06Z",
+  "schema_version": "2",
+  "cmd_id": "449b9249dddd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "449b9249dddd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P88Y_BEGIN\nT0=1798571153\n/data/local/tmp/frida16: 1 file pulled, 0 skipped. 3.1 MB/s (21906784 bytes in 6.832s)\nT1=1798571160\nLS\n-rw-------. 1 u0_a264 u0_a264 21906784 Dec 30 03:06 /data/data/com.termux/files/home/frida_backup/frida16\nSH\ne865f8746cee97761af50a31528315\nYB_P88Y_END\nYB_P88Y_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:06:01Z",
+    "elapsed_ms": 7104,
+    "cmd_sha256": "cb13b54fe405876f",
+    "cmd_len": 328,
+    "cmd_head": "echo YB_P88Y_BEGIN; echo T0=$(date +%s); timeout 80 adb pull"
+  }
+}
