@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84F_BEGIN; echo WINDOWS; timeout 12 adb shell dumpsys window 2>/dev/null|grep -iE \"mCurrentFocus|mAlertWindowSurfaces\"|head -6|cut -c1-145; echo L2DON; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|head -c 70; echo; echo YB_P84F_END; echo YB_P84F_SEND_END",
+  "cmd": "echo YB_P84F_BEGIN; echo WINDOWS; timeout 12 adb shell dumpsys window 2>/dev/null|grep -iE \"mCurrentFocus|mAlertWindowSurfaces\"|head -6|cut -c1-145; echo L2DON; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|head -c 70; echo; echo YB_P84F_END; echo YB_P84F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T12:14:27Z",
+  "request_id": "aa8fd009-bb58-4cd5-9be5-00ebabe3fc03"
+}
