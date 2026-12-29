@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V104C_BEGIN]; echo [V104C_BEGIN]; timeout 45 sh -c 'echo ---LIBS---; python3 -c \"\nimport importlib.util as U\nfor m in (\\\"jieba\\\",\\\"pypinyin\\\",\\\"sherpa_onnx\\\"): print(m, bool(U.find_spec(m)))\n\"; echo ---TTS---; ls $HOME/*tts*.py $HOME/*piper*.py 2>/dev/null | xargs -n1 basename | tr \"\\n\" \" \"; echo; echo ---MODELS---; find $HOME -maxdepth 3 -iname \"*piper*\" 2>/dev/null | tail -n 10; echo ---LEX---; find $HOME -maxdepth 3 \\( -name \"tokens.txt\" -o -name \"*.onnx.json\" \\) 2>/dev/null | tail -n 8; echo ---NONE---'; echo END; echo [V104C_END]; echo END"
+}
