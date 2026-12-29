@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V126D_BEGIN]; echo [V126D_BEGIN]; timeout 55 python3 -c '\nimport os,glob,collections\nH=os.path.expanduser(\"~\")\nfs=[p for p in glob.glob(H+\"/*\") if os.path.isfile(p)]\nst=collections.defaultdict(set)\nfor p in fs:\n s,e=os.path.splitext(os.path.basename(p));st[s].add(e.lower().lstrip(\".\"))\ncl={k:sorted(v) for k,v in st.items() if len(v)>=2}\nCONV={\"b64\",\"raw\",\"pcm\",\"wav\",\"json\",\"log\",\"txt\",\"png\",\"jpg\",\"html\",\"xml\",\"out\"}\nconv={k:v for k,v in cl.items() if len(set(v)&CONV)>=2}\nprint(\"[STEM_CLUSTER]\",len(cl),\"conv=\",len(conv))\nprint(\"[CONV_SAMPLE]\",sorted(conv.items())[:40])\nprint(\"[BAK_FAMILY]\",len([f for f in os.listdir(H) if \".bak\" in f]))\n' </dev/null; echo [V126D_END]; echo END; echo [V126D_END]; echo END"
+}
