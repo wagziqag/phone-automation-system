@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:12:51Z",
+  "schema_version": "2",
+  "cmd_id": "f4776bc15e1b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f4776bc15e1b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V129A_BEGIN]\n[V129A_BEGIN]\n[C2_LEFT] count= 87 bytes= 28814035\n[BY_EXT] Counter({'.log': 63, '.out': 24})\n[ACTIVE_600s] 5 ['devbus_boot.out', 'lx04_utt.log', 'mi9_utt.log', 'piper19.out', 'tts_guard.out']\n[DRY] cand= 87 ref_excluded= 86 active_excluded= 5 final= 0 bytes= 0 applied=False\n[FINAL_SAMPLE] []\n[REF_SAMPLE] ['4py.out', 'actions.log', 'asrd.log', 'asrd_boot.out', 'asrd_v4.out', 'autostart-services.log', 'autostart_dsh.log', 'bubfeed_boot.log', 'build.log', 'build_cmd_switch.out', 'capsule_build8.log', 'capsule_build8_v19.log', 'capsule_build8_v20.log', 'capsule_build8_v21.log', 'capsule_build8_v22.log', 'capsule_build8_v23.log', 'capsule_ear_v21.log', 'capsule_eargate.log', 'capsule_fix_sat.log', 'capsule_portclean.log']\n[V129A_END]\nEND\n[V129A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:12:47Z",
+    "elapsed_ms": 149,
+    "cmd_sha256": "3c93bba207e67edf",
+    "cmd_len": 1813,
+    "cmd_head": "echo [V129A_BEGIN]; echo [V129A_BEGIN]; timeout 55 python3 -"
+  }
+}
