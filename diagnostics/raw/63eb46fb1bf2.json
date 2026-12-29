@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:13:57Z",
+  "schema_version": "2",
+  "cmd_id": "63eb46fb1bf2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "63eb46fb1bf2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136I_BEGIN]\n[V136I_BEGIN]\n[APK] /data/data/com.termux/files/home/capsule/build/capsule.apk 427069\n[S] install => Performing Streamed Install | Success\n[S] ver => versionCode=59 minSdk=26 targetSdk=27\n[S] monkey => bash arg: -p |   bash arg: com.lx04.capsule |   bash arg: 1 | args: [-p, com.lx04.capsule, 1] |  arg: \"-p\" |  arg: \"com.lx04.capsule\" |  arg: \"1\" | data=\"com.lx04.capsule\" | Events injected: 1 | ## Network stats: elaps\n[S] a11y_del => Deleted 1 rows\n[S] a11y_bind => \n[S] start_settings => Starting: Intent { cmp=com.lx04.capsule/.SettingsActivity }\n[PORTS] {'play11': (200, '{\"ok\":true,\"playing\":false}'), 'cfg': (200, '{}'), 'desk': (200, '<html><body>no desktop page</body></html>'), 'world': (200, '{\"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.62, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.45, \"intent\": \"在窗边铺地板\"}], \"objects\"')}\n[S] pidof => 32698\n[APP_OPS] SYSTEM_ALERT_WINDOW: allow; time=+12s450ms ago; duration=+6s800ms\n[MF] 1379\n[V136I_END]\nEND\n[V136I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:13:53Z",
+    "elapsed_ms": 25042,
+    "cmd_sha256": "37987c01ba81600d",
+    "cmd_len": 2217,
+    "cmd_head": "echo [V136I_BEGIN]; echo [V136I_BEGIN]; timeout 55 python3 -"
+  }
+}
