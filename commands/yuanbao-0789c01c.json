@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo '=== SCOPE_PY_PROBE ts=$(date +%s) ==='; echo 'aW1wb3J0IHNxbGl0ZTMKYz1zcWxpdGUzLmNvbm5lY3QoIi9kYXRhL2FkYi9sc3BkL2NvbmZpZy9tb2R1bGVzX2NvbmZpZy5kYiIpCnByaW50KCJTQ09QRTc5NSIsIGMuZXhlY3V0ZSgic2VsZWN0IG1pZCx1c2VyX2lkIGZyb20gc2NvcGUgd2hlcmUgbWlkPTc5NSIpLmZldGNoYWxsKCkpCg==' | base64 -d > /data/local/tmp/sc.py; timeout 10 su -c 'python3 /data/local/tmp/sc.py' </dev/null 2>&1 | head -4; rm -f /data/local/tmp/sc.py </dev/null 2>/dev/null; echo '=== END ==='",
+  "cmd": "echo '=== SCOPE_PY_PROBE ts=$(date +%s) ==='; echo 'aW1wb3J0IHNxbGl0ZTMKYz1zcWxpdGUzLmNvbm5lY3QoIi9kYXRhL2FkYi9sc3BkL2NvbmZpZy9tb2R1bGVzX2NvbmZpZy5kYiIpCnByaW50KCJTQ09QRTc5NSIsIGMuZXhlY3V0ZSgic2VsZWN0IG1pZCx1c2VyX2lkIGZyb20gc2NvcGUgd2hlcmUgbWlkPTc5NSIpLmZldGNoYWxsKCkpCg==' | base64 -d > /data/local/tmp/sc.py; timeout 10 su -c 'python3 /data/local/tmp/sc.py' </dev/null 2>&1 | head -4; rm -f /data/local/tmp/sc.py </dev/null 2>/dev/null; echo '=== END ==='",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T22:13:33Z",
+  "request_id": "0789c01c-face-4b5f-987b-7066f7a36930"
+}
