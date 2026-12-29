@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78D_BEGIN; L=http://192.168.43.103:18917; for r in health dev dump face; do printf \"%s:\" $r; curl -s --max-time 3 $L/$r|head -c 95; echo; done; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo YB_P78D_END; echo YB_P78D_SEND_END",
+  "cmd": "echo YB_P78D_BEGIN; L=http://192.168.43.103:18917; for r in health dev dump face; do printf \"%s:\" $r; curl -s --max-time 3 $L/$r|head -c 95; echo; done; echo PORTS; for p in 18911 18912 18916 18917 18999; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo YB_P78D_END; echo YB_P78D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:18:39Z",
+  "request_id": "697adb93-4e2d-4882-b127-d0f8a79d3647"
+}
