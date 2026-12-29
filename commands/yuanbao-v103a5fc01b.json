@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V103A_BEGIN]; echo [V103A_BEGIN]; timeout 55 sh -c 'echo ---PYLIBS---; python3 -c \"\nimport importlib.util as U\nfor m in (\\\"jieba\\\",\\\"pypinyin\\\",\\\"sherpa_onnx\\\",\\\"espeakng_loader\\\",\\\"piper_phonemize\\\"):\n print(m, bool(U.find_spec(m)))\n\" 2>&1; echo ---TTSSCRIPTS---; ls $HOME/*tts*.py $HOME/*piper*.py $HOME/*say*.py 2>/dev/null | xargs -n1 basename | tr \"\\n\" \" \"; echo; echo ---PIPERDIR---; find $HOME -maxdepth 3 -iname \"*piper*\" 2>/dev/null | tail -n 16; echo ---LEXICON---; find $HOME -maxdepth 4 \\( -name \"tokens.txt\" -o -name \"lexicon.txt\" -o -name \"*.onnx.json\" -o -name \"espeak-ng-data\" \\) 2>/dev/null | tail -n 12; echo ---FRONTENDKEYS---; grep -ril -E \"jieba|pypinyin|polyphone|多音|消歧|同音\" $HOME/*.py 2>/dev/null | xargs -n1 basename | tr \"\\n\" \" \"; echo; echo ---NONE---'; echo [V103A_END]; echo END; echo [V103A_END]; echo END"
+}
