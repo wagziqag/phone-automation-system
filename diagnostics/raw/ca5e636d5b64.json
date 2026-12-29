@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:36:34Z",
+  "schema_version": "2",
+  "cmd_id": "ca5e636d5b64",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ca5e636d5b64",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V135C_BEGIN]\n[V135C_BEGIN]\n[S] ps => \n[S] pidof => \n[HTTP0] ('URLError', '') ('URLError', '')\n[S] a11y_clear => Bad arguments\n[S] a11y_rebind => \n[S] force_stop => \n[S] start_act => Starting: Intent { cmp=com.lx04.capsule/.DesktopActivity } | Warning: Activity not started, its current task has been brought to the front\n[S] ps_after => \n[PORTS] {'play11': ('URLError', ''), 'cfg': ('URLError', ''), 'desk': ('URLError', '')}\n[MF] 682\n[V135C_END]\nEND\n[V135C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:36:31Z",
+    "elapsed_ms": 10512,
+    "cmd_sha256": "1b242739080ef08d",
+    "cmd_len": 1901,
+    "cmd_head": "echo [V135C_BEGIN]; echo [V135C_BEGIN]; timeout 55 python3 -"
+  }
+}
