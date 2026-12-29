@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V111A_BEGIN]; echo [V111A_BEGIN]; timeout 50 sh -c 'D=$HOME/zt-src; echo ---EXIST---; ls -ld $D 2>&1; echo ---TOP---; ls $D 2>/dev/null | tail -n 24; echo ---COUNT---; find $D -maxdepth 3 -type f 2>/dev/null | wc -l; echo ---FILES---; find $D -maxdepth 3 -type f 2>/dev/null | sed \"s|$HOME/||\" | tail -n 26; echo ---APK---; find $D -iname \"*.apk\" -o -iname \"*.aab\" 2>/dev/null | sed \"s|$HOME/||\" | tail -n 8; echo ---NONE---'; echo [V111A_END]; echo END; echo [V111A_END]; echo END"
+}
