@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:11:45Z",
+  "schema_version": "2",
+  "cmd_id": "d21373302253",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d21373302253",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80J_BEGIN\nSCANLOG\n/data/data/com.termux/files/home/q120.py\n/data/data/com.termux/files/home/asr/tts_kokoro/kokoro-int8-multi-lang-v1_1/dict/pos_dict/prob_emit.utf8\n/data/data/com.termux/files/home/execution_log.json.migrated\n/data/data/com.termux/files/home/.relay_records.db\n/data/data/com.termux/files/home/rt2.sh\n/data/data/com.termux/files/home/wht/tiny-tokens.txt\n/data/data/com.termux/files/home/sbx_m43_000212/sh/state/observe.log\n/data/data/com.termux/files/home/patch_kws.py\n/data/data/com.termux/files/home/mic_bridge_run.log\n/data/data/com.termux/files/home/.memory/events.log\nG2TAIL\nGAME_TICK t=1798531890.5 tgt=o6 gtx=0.15 ctx=0.15 cx=0.62 dt=15.6\nGAME_TICK t=1798531893.8 tgt=o6 gtx=0.15 ctx=0.15 cx=0.57 dt=18.9\nGAME_TICK t=1798531897.1 tgt=o6 gtx=0.15 ctx=0.15 cx=0.52 dt=22.2\nGAME_TICK t=1798531900.4 tgt=o6 gtx=0.15 ctx=0.15 cx=0.47 dt=25.5\nLIVE\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 45414, \"hits\": 0, \"last_rms\": 8710.5, \"vad_rms\": 600}\n{\"ts\":1798531887,\"rms\":1561,\"peak\":18973,\"quiet\":26,\"thr\":3291,\"floor\":1496,\"ring\":\"1561,2629,1282,1853,3607,3516,2180,4063\",\"state\":\"active\",\"paused\":false}\nYB_P80J_END\nYB_P80J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:11:42Z",
+    "elapsed_ms": 86650,
+    "cmd_sha256": "1b8ce632812bb3e3",
+    "cmd_len": 419,
+    "cmd_head": "echo YB_P80J_BEGIN; echo SCANLOG; grep -rlE \"NON-SIL|WAKE_HI"
+  }
+}
