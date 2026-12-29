@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94J_BEGIN; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(200).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -3; echo T19; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:18919/health; echo; echo YB_P94J_END; echo YB_P94J_SEND_END",
+  "cmd": "echo YB_P94J_BEGIN; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(200).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -3; echo T19; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:18919/health; echo; echo YB_P94J_END; echo YB_P94J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:10:19Z",
+  "request_id": "03a5ab73-1d55-43e2-b570-8b5ac2a9321e"
+}
