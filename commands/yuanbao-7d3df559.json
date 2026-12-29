@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78Z_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo L2DON; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; echo MTIME; timeout 8 adb shell \"stat -c %y $F/l2d.on 2>/dev/null\"|cut -c1-19; echo BAK; timeout 8 adb shell \"ls -l $F/l2d.on.bak_YB78_20261229 2>&1\"|head -2|cut -c1-130; echo WIN; timeout 12 adb shell dumpsys window 2>/dev/null|grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"|head -4|cut -c1-160; echo DUMP; curl -s --max-time 4 http://192.168.43.103:18917/dump|grep -oE \"LX04 悬浮胶囊|舞台：[^\\\\\"]{0,14}|胶囊\"|head -4; echo PERM; timeout 8 adb exec-out cat $F/perm.json 2>/dev/null|head -c 130; echo; echo YB_P78Z_END; echo YB_P78Z_SEND_END",
+  "cmd": "echo YB_P78Z_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo L2DON; timeout 8 adb exec-out cat $F/l2d.on 2>/dev/null; echo; echo MTIME; timeout 8 adb shell \"stat -c %y $F/l2d.on 2>/dev/null\"|cut -c1-19; echo BAK; timeout 8 adb shell \"ls -l $F/l2d.on.bak_YB78_20261229 2>&1\"|head -2|cut -c1-130; echo WIN; timeout 12 adb shell dumpsys window 2>/dev/null|grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"|head -4|cut -c1-160; echo DUMP; curl -s --max-time 4 http://192.168.43.103:18917/dump|grep -oE \"LX04 悬浮胶囊|舞台：[^\\\\\"]{0,14}|胶囊\"|head -4; echo PERM; timeout 8 adb exec-out cat $F/perm.json 2>/dev/null|head -c 130; echo; echo YB_P78Z_END; echo YB_P78Z_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:45:28Z",
+  "request_id": "7d3df559-bedd-4ed3-a844-f5f7839add8f"
+}
