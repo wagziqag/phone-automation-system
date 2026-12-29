@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T01:58:37Z",
+  "schema_version": "2",
+  "cmd_id": "cb42f079c8ff",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cb42f079c8ff",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V82C_BEGIN]\n[V82C_BEGIN]\n[V82C_JSON] {\"d\": {\"b\": 11253, \"bubble\": 11, \"mode\": 15, \"react\": 0, \"s\": 200, \"ttl\": 0}, \"dbg\": {\"code_unlock\": false, \"nocode_lock\": true}, \"dev\": \"{\\\"ok\\\":true,\\\"seq\\\":58,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"self_restart\\\",\\\"ts\\\":1798507711783}\", \"dump\": \"{\\\"ok\\\":true,\\\"pkg\\\":\\\"com.termux\\\",\\\"nodes\\\":[{\\\"t\\\":\\\"- Install: pkg install <package>\\\\n \", \"gw\": 200, \"kw\": 200, \"pp\": 200, \"w\": {\"keys\": 9, \"mode\": \"world\", \"objs\": 12, \"rev\": 1798509501, \"scene\": \"garden\", \"wins\": 9669}}\n[V82C_END]\nEND\n[V82C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T01:58:27Z",
+    "elapsed_ms": 4557,
+    "cmd_sha256": "78e69f31de508d23",
+    "cmd_len": 1296,
+    "cmd_head": "echo [V82C_BEGIN]; echo [V82C_BEGIN]; timeout 30 python3 -c "
+  }
+}
