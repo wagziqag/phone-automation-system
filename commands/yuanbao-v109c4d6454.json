@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V109C_BEGIN]; echo [V109C_BEGIN]; timeout 35 sh -c 'adb shell \"su -c \\\"cat /data/adb/modules/lx04-overlay-gate/module.prop; echo ===; cat /data/adb/modules/lx04-tune/module.prop\\\"\" | tail -n 14'; echo [V109C_END]; echo END; echo [V109C_END]; echo END"
+}
