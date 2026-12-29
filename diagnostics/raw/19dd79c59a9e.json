@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T14:48:33Z",
+  "schema_version": "2",
+  "cmd_id": "19dd79c59a9e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "19dd79c59a9e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V121B_BEGIN]\n[V121B_BEGIN]\n[DRY_DEL] stage_files= 1218 home_cand= 490 home_ref_excluded= 109 home_final= 381 total= 1599 bytes= 108998728 applied=False\n[HOME_FINAL] ['a1.wav', 'a_list.txt', 'aa.raw', 'ab_18919.wav', 'ab_18930.wav', 'ab_full.wav', 'ab_ko.wav', 'ab_ko_vs_vi.wav', 'ab_m0.wav', 'ab_m1.wav', 'ab_m2.wav', 'ab_mixed.wav', 'ab_phrase.wav', 'ab_t0.wav', 'ab_t1.wav', 'ab_t2.wav', 'ab_toned.wav', 'ab_vi.wav', 'afl.txt', 'an.b64', 'aw_d3.raw', 'aw_d5.raw', 'beep30.wav', 'bfs.log', 'bfs68.log', 'bfs69.log', 'bfs70.log', 'bfs72.log', 'bfs73.log', 'bfs74.log']\n[STAGE_SAMPLE] ['.yb39b.sh', '.yb39c.sh', '.yb39d.sh', '.yb40a.sh', '.yb40b.sh', '.yb40b2.sh', '.yb40c.sh', '.yb40d.sh', '.yb40e.sh', '.yb42a.sh', '.yb42b2.sh', '.yb42c.sh']\n[V121B_END]\nEND\n[V121B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T14:48:30Z",
+    "elapsed_ms": 472,
+    "cmd_sha256": "b80ac0719ebd17ea",
+    "cmd_len": 2030,
+    "cmd_head": "echo [V121B_BEGIN]; echo [V121B_BEGIN]; timeout 55 python3 -"
+  }
+}
