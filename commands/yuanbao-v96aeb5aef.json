@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V96A_BEGIN]; echo [V96A_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; echo ---LASTTIERUSE---; grep -r -n -E \"lastTier\\(|PermProbe.last|PermProbe.read|tier\" $D/*.java | grep -v \"^$D/PermProbe.java\" | tail -n 20; echo ---PROBECALL---; grep -r -n \"PermProbe.probe\" $D/*.java; echo ---BRIDGELOGBODY---; sed -n \"60,86p\" $D/Bridge.java; echo ---NONE---'; echo [V96A_END]; echo END; echo [V96A_END]; echo END"
+}
