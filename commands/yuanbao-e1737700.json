@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P77A_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo PERM; timeout 10 adb exec-out cat $F/perm.json 2>&1|head -c 240; echo; echo UID; timeout 10 adb shell dumpsys package com.lx04.capsule 2>/dev/null|grep -m1 userId; echo SU; timeout 10 adb shell \"ls -l /system/xbin/su /system/bin/su /sbin/su 2>&1\"|head -4; echo MAGISK; timeout 10 adb shell \"ls /data/adb 2>&1\"|head -8; echo YB_P77A_END; echo YB_P77A_SEND_END",
+  "cmd": "echo YB_P77A_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo PERM; timeout 10 adb exec-out cat $F/perm.json 2>&1|head -c 240; echo; echo UID; timeout 10 adb shell dumpsys package com.lx04.capsule 2>/dev/null|grep -m1 userId; echo SU; timeout 10 adb shell \"ls -l /system/xbin/su /system/bin/su /sbin/su 2>&1\"|head -4; echo MAGISK; timeout 10 adb shell \"ls /data/adb 2>&1\"|head -8; echo YB_P77A_END; echo YB_P77A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T03:10:30Z",
+  "request_id": "e1737700-7cce-45b8-9502-d6c301286962"
+}
