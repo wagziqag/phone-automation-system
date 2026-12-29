@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79G_BEGIN; echo ID; timeout 10 adb shell id 2>&1|head -c 100; echo; echo PY; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"wake_daemon|sayd|agent_server|lxwatch2|kwsd2\"|head -9|cut -c1-125; echo YB_P79G_END; echo YB_P79G_SEND_END",
+  "cmd": "echo YB_P79G_BEGIN; echo ID; timeout 10 adb shell id 2>&1|head -c 100; echo; echo PY; timeout 10 adb shell ps -A 2>/dev/null|grep -iE \"wake_daemon|sayd|agent_server|lxwatch2|kwsd2\"|head -9|cut -c1-125; echo YB_P79G_END; echo YB_P79G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:14:15Z",
+  "request_id": "8397db78-019e-41c4-84bf-5cea508923f3"
+}
