@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85C_BEGIN; echo PKGS; timeout 10 adb shell cmd package list packages 2>/dev/null|grep -iE \"mico|xiaoai|launcher|capsule|termux\"|head -14|cut -c1-110; echo PORTS; for p in 18911 18912 18916 18917 18990; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo HB; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 175; echo; echo YB_P85C_END; echo YB_P85C_SEND_END",
+  "cmd": "echo YB_P85C_BEGIN; echo PKGS; timeout 10 adb shell cmd package list packages 2>/dev/null|grep -iE \"mico|xiaoai|launcher|capsule|termux\"|head -14|cut -c1-110; echo PORTS; for p in 18911 18912 18916 18917 18990; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:$p/health; printf \" \"; done; echo; echo HB; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 175; echo; echo YB_P85C_END; echo YB_P85C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:05:35Z",
+  "request_id": "75d3e3c5-943b-47ff-94b7-fc0d13b1f221"
+}
