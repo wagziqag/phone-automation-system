@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V111A_BEGIN]; echo [V111A_BEGIN]; timeout 55 sh -c 'echo ---ZTSRC---; ls -ld $HOME/zt-src $HOME/*/zt-src 2>/dev/null; echo ---TREE---; find $HOME/zt-src -maxdepth 2 2>/dev/null | sed \"s|$HOME/zt-src|.|\" | tail -n 40; echo ---COUNT---; echo \"files=$(find $HOME/zt-src -type f 2>/dev/null | wc -l)\"; echo \"py=$(find $HOME/zt-src -name \"*.py\" 2>/dev/null | wc -l)\"; echo \"java=$(find $HOME/zt-src -name \"*.java\" 2>/dev/null | wc -l)\"; echo \"gradle=$(find $HOME/zt-src -name \"*gradle*\" 2>/dev/null | wc -l)\"; echo \"apk=$(find $HOME/zt-src -name \"*.apk\" 2>/dev/null | wc -l)\"; echo ---NONE---'; echo [V111A_END]; echo END; echo [V111A_END]; echo END"
+}
