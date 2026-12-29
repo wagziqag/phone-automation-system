@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SES_FR1; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_FRIDA_HITS; timeout 35 grep -rilE 'frida|frida-gum|gadget|27042|gum-js|zygisk|riru' $H/app/src $H/serve-debug $H/backup $H/*.gradle $H/app/build.gradle 2>/dev/null | head -30 | head -c 800; echo Z_RISKFILES; timeout 30 python3 -c '\nimport glob,os\nH=\"/data/data/com.termux/files/home/Sesame-AG\"\np=[\"*CooldownManager*\",\"*RpcErrorClassifier*\",\"*NewRpcBridge*\",\"*ApplicationHook*\",\"*RequestManager*\",\"*TaskThrottleManager*\",\"*RpcRailWire*\",\"*RpcObserveAdapter*\",\"*v61_quota*\",\"*rpc_risk_live*\",\"*rpc_risk_policy*\",\"*ExperimentJudge*\",\"*LearningPauseGuard*\",\"*gate3.py\"]\nfor q in p:\n    for f in glob.glob(H+\"/**/\"+q,recursive=True)[:3]:\n        try: print(os.path.relpath(f,H),sum(1 for _ in open(f,errors=\"ignore\")))\n        except Exception: print(os.path.relpath(f,H),-1)\n' 2>&1 | head -c 1200; echo Z_GRADLE; timeout 15 grep -iE 'frida|xposed|lsposed|zygisk|riru' $H/app/build.gradle $H/build.gradle $H/settings.gradle 2>/dev/null | head -20 | head -c 400; echo END",
+  "cmd": "echo SES_FR1; H=/data/data/com.termux/files/home/Sesame-AG; echo Z_FRIDA_HITS; timeout 35 grep -rilE 'frida|frida-gum|gadget|27042|gum-js|zygisk|riru' $H/app/src $H/serve-debug $H/backup $H/*.gradle $H/app/build.gradle 2>/dev/null | head -30 | head -c 800; echo Z_RISKFILES; timeout 30 python3 -c '\nimport glob,os\nH=\"/data/data/com.termux/files/home/Sesame-AG\"\np=[\"*CooldownManager*\",\"*RpcErrorClassifier*\",\"*NewRpcBridge*\",\"*ApplicationHook*\",\"*RequestManager*\",\"*TaskThrottleManager*\",\"*RpcRailWire*\",\"*RpcObserveAdapter*\",\"*v61_quota*\",\"*rpc_risk_live*\",\"*rpc_risk_policy*\",\"*ExperimentJudge*\",\"*LearningPauseGuard*\",\"*gate3.py\"]\nfor q in p:\n    for f in glob.glob(H+\"/**/\"+q,recursive=True)[:3]:\n        try: print(os.path.relpath(f,H),sum(1 for _ in open(f,errors=\"ignore\")))\n        except Exception: print(os.path.relpath(f,H),-1)\n' 2>&1 | head -c 1200; echo Z_GRADLE; timeout 15 grep -iE 'frida|xposed|lsposed|zygisk|riru' $H/app/build.gradle $H/build.gradle $H/settings.gradle 2>/dev/null | head -20 | head -c 400; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T19:38:58Z",
+  "request_id": "dea744f6-6045-4c70-a67f-ea9c6785bf11"
+}
