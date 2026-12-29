@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T10:53:52Z",
+  "schema_version": "2",
+  "cmd_id": "12cd88a36d8a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "12cd88a36d8a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V107D_BEGIN]\n[V107D_BEGIN]\n---MODELS---\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/decoder-epoch-12-avg-2-chunk-16-left-64.int8.onnx\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/joiner-epoch-12-avg-2-chunk-16-left-64.int8.onnx\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-12-avg-2-chunk-16-left-64.onnx\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/joiner-epoch-99-avg-1-chunk-16-left-64.onnx\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/encoder-epoch-99-avg-1-chunk-16-left-64.onnx\nasr/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/decoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx\nasr_parabig/tokens.txt\nasr_parabig/model.int8.onnx\nwht/tiny-decoder.int8.onnx\nwht/tiny-encoder.int8.onnx\nsherpa-onnx-paraformer-zh-small-2024-03-09/tokens.txt\nsherpa-onnx-paraformer-zh-small-2024-03-09/model.int8.onnx\nlx04tts/tts/tokens.txt\nlx04tts/tts/lexicon.txt\nlx04tts/tts/model.onnx\nasr14/tokens.txt\nasr14/decoder-epoch-99-avg-1.onnx\nasr14/encoder-epoch-99-avg-1.int8.onnx\nasr14/joiner-epoch-99-avg-1.int8.onnx\n---PIPERLIB---\nModuleNotFoundError: No module named 'piper'\n---CFG---\n{\"mode\": \"piper\", \"max\": 10, \"sid\": 13, \"threads\": 4}\n---LOG---\n---PERM---\n---NONE---\n[V107D_END]\nEND\n[V107D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T10:53:47Z",
+    "elapsed_ms": 3192,
+    "cmd_sha256": "ed44b207aa41867c",
+    "cmd_len": 727,
+    "cmd_head": "echo [V107D_BEGIN]; echo [V107D_BEGIN]; timeout 55 sh -c 'ec"
+  }
+}
