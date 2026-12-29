@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P80J_BEGIN; echo SCANLOG; grep -rlE \"NON-SIL|WAKE_HIT|16532\" $HOME 2>/dev/null|head -10|cut -c1-120; echo G2TAIL; tail -c 700 $HOME/g2.log 2>/dev/null|tail -4|cut -c1-155; echo LIVE; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 145; echo; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 185; echo; echo YB_P80J_END; echo YB_P80J_SEND_END",
+  "cmd": "echo YB_P80J_BEGIN; echo SCANLOG; grep -rlE \"NON-SIL|WAKE_HIT|16532\" $HOME 2>/dev/null|head -10|cut -c1-120; echo G2TAIL; tail -c 700 $HOME/g2.log 2>/dev/null|tail -4|cut -c1-155; echo LIVE; curl -s --max-time 3 http://192.168.43.166:19050/health|head -c 145; echo; timeout 8 adb exec-out cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null|head -c 185; echo; echo YB_P80J_END; echo YB_P80J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T08:09:44Z",
+  "request_id": "3993dd12-fea7-448a-bd20-3faf6c9c4bbb"
+}
