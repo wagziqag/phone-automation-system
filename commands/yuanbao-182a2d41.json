@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84B_BEGIN; A=$(timeout 10 adb shell pm path com.lx04.capsule|head -1|cut -d: -f2|tr -d \"\\r\"); echo APK=$A; timeout 25 adb exec-out cat \"$A\" > $HOME/_p84.apk 2>/dev/null; python3 -c \"import zipfile;z=zipfile.ZipFile(\\\"$HOME/_p84.apk\\\");n=[x for x in z.namelist() if any(k in x.lower() for k in [\\\"piper\\\",\\\"defix\\\",\\\"jieba\\\",\\\"pinyin\\\",\\\"syl2\\\",\\\"lex\\\",\\\"voice\\\",\\\"tts\\\"])];print(chr(10).join(n[:25]));print(\\\"TOTAL\\\",len(n))\" 2>/dev/null|head -28|cut -c1-140; rm -f $HOME/_p84.apk; echo YB_P84B_END; echo YB_P84B_SEND_END",
+  "cmd": "echo YB_P84B_BEGIN; A=$(timeout 10 adb shell pm path com.lx04.capsule|head -1|cut -d: -f2|tr -d \"\\r\"); echo APK=$A; timeout 25 adb exec-out cat \"$A\" > $HOME/_p84.apk 2>/dev/null; python3 -c \"import zipfile;z=zipfile.ZipFile(\\\"$HOME/_p84.apk\\\");n=[x for x in z.namelist() if any(k in x.lower() for k in [\\\"piper\\\",\\\"defix\\\",\\\"jieba\\\",\\\"pinyin\\\",\\\"syl2\\\",\\\"lex\\\",\\\"voice\\\",\\\"tts\\\"])];print(chr(10).join(n[:25]));print(\\\"TOTAL\\\",len(n))\" 2>/dev/null|head -28|cut -c1-140; rm -f $HOME/_p84.apk; echo YB_P84B_END; echo YB_P84B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T09:18:03Z",
+  "request_id": "182a2d41-f4ab-44dd-89f7-6473f4b84fc0"
+}
