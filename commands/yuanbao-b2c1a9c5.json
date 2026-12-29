@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P94L_BEGIN; echo FR; grep -anE \"FRAME|SR|MIN_SEC|MAX_SEC|SILTHR|SILRUN|MAP|reply_for|18920\" $HOME/linkd.py 2>/dev/null|head -14|base64 -w0; echo; echo YB_P94L_END; echo YB_P94L_SEND_END",
+  "cmd": "echo YB_P94L_BEGIN; echo FR; grep -anE \"FRAME|SR|MIN_SEC|MAX_SEC|SILTHR|SILRUN|MAP|reply_for|18920\" $HOME/linkd.py 2>/dev/null|head -14|base64 -w0; echo; echo YB_P94L_END; echo YB_P94L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T23:13:36Z",
+  "request_id": "b2c1a9c5-b1a2-4465-b705-8a7390387f38"
+}
