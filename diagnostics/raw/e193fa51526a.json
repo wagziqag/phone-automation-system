@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:49:11Z",
+  "schema_version": "2",
+  "cmd_id": "e193fa51526a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e193fa51526a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P78V_BEGIN\nWIN\nmAlertWindowSurfaces=[Surface(name=), Surface(name=)\nmAlertWindowSurfaces=[\nmAlertWindowSurfaces=[\nLOG\n3.json\\\\\\\",\\\\\\\"m2\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"bg\\\\\\\":\\\\\\\"world_garden.png\\\\\\\",\\\\\\\"s2\\\\\\\":false,\\\\\\\"n\\\\\\\":3,\\\\\\\"W\\\\\\\":534,\\\\\\\"H\\\\\\\":344,\\\\\\\"mx\n12-29 14:49:06 [EV] ev=seg rss_before=100 rss_after=97 switch_result=ok reason=seq=960090_n=48000_rms=23_peak=36 cfg_hash=f6d04908\n12-29 14:49:06 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n12-29 14:49:06 [EV] ev=seg rss_before=100 rss_after=98 switch_result=ok reason=seq=960091_n=48000_rms=23_peak=36 cfg_hash=f6d04908\nDEV\n{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}\nYB_P78V_END\nYB_P78V_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:49:08Z",
+    "elapsed_ms": 448,
+    "cmd_sha256": "0e6121b39af5dd28",
+    "cmd_len": 387,
+    "cmd_head": "echo YB_P78V_BEGIN; echo WIN; timeout 12 adb shell dumpsys w"
+  }
+}
