@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T20:47:53Z",
+  "schema_version": "2",
+  "cmd_id": "6677da208fc2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6677da208fc2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P91G_BEGIN\nFPID\n21410\n\nCMD\nL2RhdGEvbG9jYWwvdG1wL2ZyaWRhMTYALXAAMTk1MTYALXMAL2RhdGEvbG9jYWwvdG1wL3YyMi5qcwA=\nHK\nv14.js\nv22.js\nboot.log\nEV\nU0VMRl9EUklWRSBaMjkwSUdsdWMzUmhibU5sCgpTRUxGX0RSSVZFIGJtVjNVMlZ6YzJsdmJpQnZhdz09CgpTRUxGX0RSSVZFIGMyVjBWMkZyWlhWd0lHOXIKCk5MUF9UVFMxIDZLNnk1TGlxNTZ5UjZLLWQKClNFTEZfRFJJVkUgYm14d1ZIUnpJSE5sYm5RPQoK\nYB_P91G_END\nYB_P91G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T20:47:49Z",
+    "elapsed_ms": 688,
+    "cmd_sha256": "16f26fa18ef100b3",
+    "cmd_len": 520,
+    "cmd_head": "echo YB_P91G_BEGIN; echo FPID; timeout 8 adb exec-out \"pidof"
+  }
+}
