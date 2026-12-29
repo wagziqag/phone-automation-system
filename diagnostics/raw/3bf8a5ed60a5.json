@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T01:50:20Z",
+  "schema_version": "2",
+  "cmd_id": "3bf8a5ed60a5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3bf8a5ed60a5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V81A_BEGIN]\n[V81A_BEGIN]\nwindow.bubble=function(t,ms){if(!t)return;bb.textContent=t;bb.className='on';clearTimeout(bt);bt=setTimeout(function(){bb.className='';},ms||4200);};\nwindow.H={setMouth:function(){},react:function(){},setState:function(){},bubble:window.bubble};\nfunction rgb(a,b,c){return 'rgb('+a+','+b+','+c+')'}\nfunction tint(v){v=Math.max(-1,Math.min(1,v||0));\n bg.style.background='linear-gradient(180deg,'+rgb(Math.round(52+v*-18),Math.round(64+v*-16),Math.round(104+v*-18))+' 0%,'+\n rgb(Math.round(74+v*-20),Math.round(88+v*-16),Math.round(132+v*-14))+' 55%,'+\n rgb(Math.round(96+v*-12),Math.round(84+v*-10),Math.round(118+v*-8))+' 100%)';}\nfunction getj(u,cb){try{var x=new XMLHttpRequest();x.open('GET',u,true);\n x.onreadystatechange=function(){if(x.readyState===4&&(x.status===0||x.status===200)){try{cb(JSON.parse(x.responseText||'{}'))}catch(e){}}};\n x.send();}catch(e){}}\nvar lastMode='';\nfunction poll(){getj('world.json?t='+Date.now(),function(w){if(!w)return;\n\n   // WORLD_VIEW v1  mode=world -> canvas world layer\n   if(w.mode==='world'){var cv=document.getElementById('wcv');if(cv){cv.style.display='block';window.__W=w;if(window.drawWorld)drawWorld(w);}}else{var cv2=document.getElementById('wcv');if(cv2)cv2.style.display='none';}\n\n   // SCENE_ROUTE v1  mode branch (desk <-> world)\n   if(w.mode && w.mode!==lastMode){lastMode=w.mode;\n     var pn=document.getElementById('panel');\n     if(pn)pn.className=(w.mode==='desk')?'on':'';\n     document.body.setAttribute('data-mode',w.mode);\n---PI---\n56:  function parseClause(raw) {\n61:    // SCENE_ROUTE v1  GO_HOME / GO_WORK\n63:      return { intent: 'GO_HOME', ops: [opSet('mode', 'world')] };\n66:      return { intent: 'GO_WORK', ops: [opSet('mode', 'desk')] };\n153:      var r = parseClause(seg);\n---WWW---\n[V81A_END]\nEND\n[V81A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T01:50:15Z",
+    "elapsed_ms": 738,
+    "cmd_sha256": "5a458c0dabdb1f95",
+    "cmd_len": 422,
+    "cmd_head": "echo [V81A_BEGIN]; echo [V81A_BEGIN]; timeout 55 sh -c 'adb "
+  }
+}
