@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V108B_BEGIN]; echo [V108B_BEGIN]; timeout 40 sh -c 'echo ---TERMUX_SU---; timeout 6 su -c id 2>&1 | tail -n 1; echo ---ADB_SU---; adb shell \"su -c id 2>&1 | tail -n 1\"; echo ---MAGISK_DIR---; adb shell \"ls /data/adb/modules 2>&1 | tail -n 8\"; echo ---ZT_PKG---; adb shell pm path com.termux 2>&1 | tail -n 1; echo ---NONE---'; echo [V108B_END]; echo END; echo [V108B_END]; echo END"
+}
