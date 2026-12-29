@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P77D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo LOGKEY; timeout 12 adb exec-out tail -c 6000 $F/capsule.log 2>/dev/null|grep -oiE \"root|shizuku|accessib|perm.json|uid=0|grant|permission|denied\"|sort|uniq -c|head -12; echo MANIFEST; timeout 10 adb exec-out grep -o \"perm.json\" $F/conf/CONFIG_MANIFEST.json 2>/dev/null|head -2; echo YB_P77D_END; echo YB_P77D_SEND_END",
+  "cmd": "echo YB_P77D_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/files; echo LOGKEY; timeout 12 adb exec-out tail -c 6000 $F/capsule.log 2>/dev/null|grep -oiE \"root|shizuku|accessib|perm.json|uid=0|grant|permission|denied\"|sort|uniq -c|head -12; echo MANIFEST; timeout 10 adb exec-out grep -o \"perm.json\" $F/conf/CONFIG_MANIFEST.json 2>/dev/null|head -2; echo YB_P77D_END; echo YB_P77D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T03:14:53Z",
+  "request_id": "9ee43b12-e42f-4943-b807-316b813f9994"
+}
