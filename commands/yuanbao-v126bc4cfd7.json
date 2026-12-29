@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V126B_BEGIN]; echo [V126B_BEGIN]; timeout 55 python3 -c '\nimport os,re,collections\nH=os.path.expanduser(\"~\")\nfs=[f for f in os.listdir(H) if os.path.isfile(H+\"/\"+f)]\nP={\"short_family\":r\"^[a-z][a-z0-9_]{0,14}$\",\"t_family\":r\"^t\\d\",\"dot_yb\":r\"^\\.yb\",\"bfs\":r\"^bfs\",\"ab_\":r\"^ab_\",\n   \"v_suffix\":r\"_v\\d+\",\"bak\":r\"\\.bak\",\"cap_shot\":r\"^(cap|shot|sc|snap|dump|screen)\",\n   \"gen_cmd\":r\"^(build|patch|gen|mk|make|conv|pack|inject|deploy|drain|observe|verify)\",\n   \"l_json\":r\"l\\.json$\",\"out_log\":r\"(out|log|err|pid|lock)$\",\"hidden\":r\"^\\.\"}\nR={}\nfor k,v in P.items():\n m=[f for f in fs if re.search(v,f)]\n R[k]=m\n print(\"[PAT]\",k,\"count=\",len(m),\"sample=\",sorted(m)[:14])\nprint(\"[UNCLASSIFIED]\",len([f for f in fs if not any(re.search(v,f) for v in P.values())]))\n' </dev/null; echo [V126B_END]; echo END; echo [V126B_END]; echo END"
+}
