@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91T_BEGIN; echo PERMF; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/perm.json /data/data/com.termux/files/home/conf/CONFIG_MANIFEST.json /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"|cut -c1-125; echo FIND; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/ 2>/dev/null|grep -iE \\\"perm|conf|manifest|route\\\"\"|head -10; echo YB_P91T_END; echo YB_P91T_SEND_END",
+  "cmd": "echo YB_P91T_BEGIN; echo PERMF; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/perm.json /data/data/com.termux/files/home/conf/CONFIG_MANIFEST.json /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"|cut -c1-125; echo FIND; timeout 8 adb exec-out \"ls -1 /data/data/com.termux/files/home/ 2>/dev/null|grep -iE \\\"perm|conf|manifest|route\\\"\"|head -10; echo YB_P91T_END; echo YB_P91T_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T21:07:25Z",
+  "request_id": "a0865485-cffd-4ac8-822e-72b8be94551d"
+}
