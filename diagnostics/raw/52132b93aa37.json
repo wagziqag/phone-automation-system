@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:39:41Z",
+  "schema_version": "2",
+  "cmd_id": "52132b93aa37",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "52132b93aa37",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P83V3_BEGIN\n3\ngrep: /data/data/com.termux/files/home/asr/kw/kw1.txt.bak_YB83_20261229: No such file or directory\nYB_P83V3_END\nYB_P83V3_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:39:38Z",
+    "elapsed_ms": 214,
+    "cmd_sha256": "a94e36970dd5711d",
+    "cmd_len": 226,
+    "cmd_head": "echo YB_P83V3_BEGIN; adb exec-out grep -c . /data/data/com.t"
+  }
+}
