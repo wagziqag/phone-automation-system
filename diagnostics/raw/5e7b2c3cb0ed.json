@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T21:22:07Z",
+  "schema_version": "2",
+  "cmd_id": "5e7b2c3cb0ed",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5e7b2c3cb0ed",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V136O_BEGIN]\n[V136O_BEGIN]\n[S] start_l2d_fg => Starting service: Intent { cmp=com.lx04.capsule/.L2DOverlayService }\n[S] svc => * ServiceRecord{85ed7b0 u0 com.lx04.capsule/.VoiceService} |   * ServiceRecord{84a2ad0 u0 com.lx04.capsule/.GuardService} |   * Destroy ServiceRecord{bb4628f u0 com.lx04.capsule/.L2DOverlayServi\n[WIN] Window #7 Window{6d858a8 u0 Application Error: com.lx04.capsule}: |     WindowStateAnimator{b9e98ab Application Error: com.lx04.capsule}: |       mSurface=Surface(name=Application Error: com.lx04.capsule) |   Window #11 Window{ce56721 u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}: |     mOwnerUid=10056 mShowToOwnerOnly=true package=com.lx04.capsule appop=NONE |     mToken=*** token=*** ActivityRecord{9240d0d u0 com.lx04.capsule/.SettingsActivity t7086}}} |     mAppToken=*** token=*** ActivityRecord{9240d0d u0 com.lx04.capsule/.SettingsActivity t7086}}} |     WindowStateAnimator{dbaf382 com.lx04.capsule/com.lx04.capsule.SettingsActivity}: |   mCurrentFocus=Window{6d858a8 u0 Application Error: com.lx04.capsule} |       topApp=AppWindowToken{f4ddb3c token=*** ActivityRecord{9240d0d u0 com.lx04.capsule/.SettingsActivity t7086}}} |     \n[LOGCAT] 12-30 05:21:57.668   492   507 W ActivityManager: Bringing down service while still waiting for start foreground: ServiceRecord{bb4628f u0 com.lx04.capsule/.L2DOverlayService}\n[LOG] 12-30 05:20:02 l2d resize zoom=1.0 wh=219x297 xy=252,494 fit=contain | 12-30 05:20:02 l2d touch mode=0 | 12-30 05:20:02 l2d passRx on | 12-30 05:20:02 l2d BOX_POLL start | 12-30 05:20:02 l2d world injected bytes=283 | 12-30 05:20:02 l2d overlay shown file:///android_asset/boot.html?embed=1&model=haru%2Fharu_greeter_t03.model3.json&zoom=1.0&boot=1&ox=0.0&oy=0.0&learn=0&bghide=0&fps=15&zmin=0.3&zmax=2.0&wj=%7B%22scene%22%3A%20%22garden%22%2C%20%22chars%22%3A%20%5B%7B%22id%22%3A%20%22haru%22%2C%20%22name%22%3A%20%22Haru%22%2C%20%22x%22%3A%200.62%2C%20%22y%22%3A%201.0%2C%20%22zoom%22%3A%201.0%2C%20%22mood%22%3A%200.45%2C%20%22intent%22%3A%20%22%E6%83%B3%E7%BB%99%E6%88%BF%E9%97%B4%E5%8A%A0%E7%9B%8F%E7%81%AF%22%7D%5D%2C%20%22objects%22%3A%20%5B%5D%2C%20%22game%22%3A%20%7B%22wins%22%3A%200%2C%20%22target%22%3A%20null%7D%2C%20%22note%22%3A%20%22%E5%A4%9C%20%E7%A8%B3%E5%AE%9A%20n%3D1250%22%2C%20%22greet%22\n[APP_OPS] SYSTEM_ALERT_WINDOW: allow; time=+1m53s328ms ago; duration=+4s63ms\n[MF] 443\n[V136O_END]\nEND\n[V136O_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T21:21:59Z",
+    "elapsed_ms": 7113,
+    "cmd_sha256": "46a9946e924afcba",
+    "cmd_len": 1639,
+    "cmd_head": "echo [V136O_BEGIN]; echo [V136O_BEGIN]; timeout 55 python3 -"
+  }
+}
