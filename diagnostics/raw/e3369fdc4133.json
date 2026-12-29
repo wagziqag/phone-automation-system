@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:35:52Z",
+  "schema_version": "2",
+  "cmd_id": "e3369fdc4133",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e3369fdc4133",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P79I_BEGIN\nMI9_MICBRIDGE\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 43651, \"hits\": 0, \"last_rms\": 154.1, \"vad_rms\": 600}\nNON_SIL_HOME\nTURN\ntail: /data/data/com.termux/files/home/turn.jsonl: No such file or directory\nYB_P79I_END\nYB_P79I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:35:44Z",
+    "elapsed_ms": 12408,
+    "cmd_sha256": "2588cd80d74712df",
+    "cmd_len": 407,
+    "cmd_head": "echo YB_P79I_BEGIN; echo MI9_MICBRIDGE; curl -s --max-time 3"
+  }
+}
