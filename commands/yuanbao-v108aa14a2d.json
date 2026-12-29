@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V108A_BEGIN]; echo [V108A_BEGIN]; timeout 55 sh -c 'echo ---DEFIXBODY---; sed -n \"18,62p\" $HOME/ttsd_piper2.py; echo ---GLOBALS---; grep -n -E \"^[A-Z_]+ *=|^PH *=|lexicon|homophone|同音|except|return text|def _load_ph\" $HOME/ttsd_piper2.py | tail -n 20; echo ---PHFILES---; python3 -c \"\nimport os\nfor p in [os.path.expanduser(\\\"~/piper_homophone.json\\\"),os.path.expanduser(\\\"~/piper_ph.json\\\"),os.path.expanduser(\\\"~/lx04tts/tts/lexicon.txt\\\")]:\n print(os.path.basename(p),os.path.exists(p),os.path.getsize(p) if os.path.exists(p) else -1)\n\"; echo ---NONE---'; echo [V108A_END]; echo END; echo [V108A_END]; echo END"
+}
