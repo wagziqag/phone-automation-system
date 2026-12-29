@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T11:13:21Z",
+  "schema_version": "2",
+  "cmd_id": "fe079a3c86b7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fe079a3c86b7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V109C_BEGIN]\n[V109C_BEGIN]\nid=lx04-overlay-gate\nname=LX04 Overlay Gate\nversion=v1.0\nversionCode=1\nauthor=lx04-capsule\ndescription=压制 systemui 的 ty=2006 全屏 SYSTEM_ALERT_WINDOW 层，解除 Fennec 扩展安装/授权点击拦截\n===\nid=lx04-tune\nname=LX04 Tune (auto-root / no-update / su-clean / busybox)\nversion=v1.0\nversionCode=1\nauthor=Marvis\ndescription=一键固化：隐藏非 Magisk 的 /system/xbin/su、busybox 进 PATH、root_access=3、关闭更新检查。删除本模块并重启即回滚。\n[V109C_END]\nEND\n[V109C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T11:13:13Z",
+    "elapsed_ms": 216,
+    "cmd_sha256": "f61c150e15a5e70f",
+    "cmd_len": 256,
+    "cmd_head": "echo [V109C_BEGIN]; echo [V109C_BEGIN]; timeout 35 sh -c 'ad"
+  }
+}
