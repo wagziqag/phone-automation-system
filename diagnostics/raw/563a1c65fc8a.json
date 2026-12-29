@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T22:22:30Z",
+  "schema_version": "2",
+  "cmd_id": "563a1c65fc8a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "563a1c65fc8a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SCOPE_STRUCT_BEGIN\nCOLS ['mid', 'app_pkg_name', 'user_id']\nS795 [(795, 'com.byyoung.setting', 0), (795, 'com.eg.android.AlipayGphone', 0), (795, 'fansirsqi.xposed.sesame', 0)]\nU999 [(408, 'com.eg.android.AlipayGphone', 999), (470, 'com.eg.android.AlipayGphone', 999), (562, 'com.eg.android.AlipayGphone', 999), (2, 'com.eg.android.AlipayGphone', 999)]\nJOURNAL [('wal',)]\n---USER999---\nUsers:\n\tUserInfo{0:机主:c13} running\n\tUserInfo{999:XSpace:801030} running\npackage:fansirsqi.xposed.sesame\npackage:io.github.lazyimmortal.sesame\npackage:com.eg.android.AlipayGphone\n---GOSTEP---\n13:echo \"STEP0 root check\"\n32:  echo \"  3 restore scope row (795,'com.eg.android.AlipayGphone',999)\"\n54:# scope row lives in LSPosed modules_config.db; root cp out -> sqlite insert -> cp back\n61:c=sqlite3.connect(p); n=list(c.execute(\"select * from scope where mid=795 and app_pkg_name=\\\"com.eg.android.AlipayGphone\\\" and user_id=999\")) if False else []\n62:cols=[r[1] for r in c.execute(\"pragma table_info(scope)\")]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T22:22:28Z",
+    "elapsed_ms": 474,
+    "cmd_sha256": "719f710e29559141",
+    "cmd_len": 1151,
+    "cmd_head": "echo SCOPE_STRUCT_BEGIN; echo 'aW1wb3J0IHNxbGl0ZTMKYz1zcWxpd"
+  }
+}
