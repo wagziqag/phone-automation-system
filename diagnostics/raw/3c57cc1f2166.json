@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:14:06Z",
+  "schema_version": "2",
+  "cmd_id": "3c57cc1f2166",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3c57cc1f2166",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V130A_BEGIN]\n[V130A_BEGIN]\n[REF_SOURCES] 68 prot_hit= 3\n[GEN_CMD_SRC] 13 ['deploy2.sh', 'deploy3.sh', 'deploy4.sh', 'deploy49.sh', 'deploy5.sh', 'deploy6.sh', 'deploy7.sh', 'deploy8.sh', 'deploy_cmd_switch.sh', 'deploy_gen.sh', 'deploy_menu_toggle.sh', 'deploy_portclean.sh', 'verify_failover.sh']\n[RUN_SRC] 1 ['pairstep.py']\n[OTHER_SRC] 54 ['99-tts.sh', '_fix_i.py', '_fix_p.py', '_mon.py', '_mon2.py', '_rst.py', '_rst2.py', '_vosk_fix75.py', '_vosk_fixjna.py', '_vosk_prep.py', 'ap48.sh', 'autostart_dsh.sh', 'cmp_cap.py', 'daily_digest.py', 'direct_model.sh', 'dsh_direct_keep.sh', 'ear_c.py', 'enable_dsh.sh', 'fix503.sh', 'fix_keep_gap.sh', 'fix_ttsd.py', 'hotwatch.sh', 'kwset.py', 'l2d5b.sh', 'l2d5d.sh', 'l2d5e.sh', 'l2d5f.sh', 'l2d5g.sh', 'l2dcap.sh', 'l2dt1.sh']\n[ACTIVE5] ['devbus_boot.out', 'lx04_utt.log', 'mi9_utt.log', 'piper19.out', 'tts_guard.out']\n[ACTIVE5_PROT] ['tts_guard.out']\n[V130A_END]\nEND\n[V130A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:14:01Z",
+    "elapsed_ms": 115,
+    "cmd_sha256": "f81132724654bcfb",
+    "cmd_len": 1511,
+    "cmd_head": "echo [V130A_BEGIN]; echo [V130A_BEGIN]; timeout 55 python3 -"
+  }
+}
