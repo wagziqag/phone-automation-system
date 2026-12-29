@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "557107eb9e01",
+  "id": "563490641c6b",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V133B_BEGIN]\n[V133B_BEGIN]\n[HOME_AGENT_FILES] 14 ['_f19.json', '_d18.json', '_deploy_new.sh', '_e19.json', '_t214.json', '_f17.json', '_r2.json', '_g18.json', '_k20.json', '_fin.json', '_ta.json', '_vr.json', '_c18.json', '_h20.json']\n[MF] MANIFEST -1\n[MF] manifest.json -1\n[MF] VERSION -1\n[MF] state.json 6299\n[S1_STATE] {\n \"schema\": \"s1_p0_v131.2\",\n \"applied\": true,\n \"ts\": 1798573492,\n \"actions\": [\n  {\n   \"act\": \"guard_start_vits\",\n   \"note\": \"proc cmdline精确核对后无守护, 直接setsid拉起\"\n  },\n  {\n   \"act\": \"c2_manifest_backfill\",\n   \"count\": 5,\n   \"bytes\": 5910\n  },\n  {\n   \"act\": \"start_gateways\",\n   \"out\": \"start-gateways.sh: 60: Syntax error: \\\"(\\\" unexpected\\n\"\n  },\n  {\n   \"act\": \"start_gateways_bash\",\n   \"out\": \"===== AUTOSTART BEGIN mode=start =====\\n[SKIP] dsh-direct-keep already up\\n[SKIP] omni-gateway already up\\n[SKIP] omni-gw-keep already up\\n[SKIP] mqtt-broker already up\\n[SKIP] deskbus already up\\n[SKIP] kws\n[V133B_END]\nEND\n[V133B_END]\nEND\n",
-  "output_b64": "W1YxMzNCX0JFR0lOXQpbVjEzM0JfQkVHSU5dCltIT01FX0FHRU5UX0ZJTEVTXSAxNCBbJ19mMTkuanNvbicsICdfZDE4Lmpzb24nLCAnX2RlcGxveV9uZXcuc2gnLCAnX2UxOS5qc29uJywgJ190MjE0Lmpzb24nLCAnX2YxNy5qc29uJywgJ19yMi5qc29uJywgJ19nMTguanNvbicsICdfazIwLmpzb24nLCAnX2Zpbi5qc29uJywgJ190YS5qc29uJywgJ192ci5qc29uJywgJ19jMTguanNvbicsICdfaDIwLmpzb24nXQpbTUZdIE1BTklGRVNUIC0xCltNRl0gbWFuaWZlc3QuanNvbiAtMQpbTUZdIFZFUlNJT04gLTEKW01GXSBzdGF0ZS5qc29uIDYyOTkKW1MxX1NUQVRFXSB7CiAic2NoZW1hIjogInMxX3AwX3YxMzEuMiIsCiAiYXBwbGllZCI6IHRydWUsCiAidHMiOiAxNzk4NTczNDkyLAogImFjdGlvbnMiOiBbCiAgewogICAiYWN0IjogImd1YXJkX3N0YXJ0X3ZpdHMiLAogICAibm90ZSI6ICJwcm9jIGNtZGxpbmXnsr7noa7moLjlr7nlkI7ml6DlrojmiqQsIOebtOaOpXNldHNpZOaLiei1tyIKICB9LAogIHsKICAgImFjdCI6ICJjMl9tYW5pZmVzdF9iYWNrZmlsbCIsCiAgICJjb3VudCI6IDUsCiAgICJieXRlcyI6IDU5MTAKICB9LAogIHsKICAgImFjdCI6ICJzdGFydF9nYXRld2F5cyIsCiAgICJvdXQiOiAic3RhcnQtZ2F0ZXdheXMuc2g6IDYwOiBTeW50YXggZXJyb3I6IFwiKFwiIHVuZXhwZWN0ZWRcbiIKICB9LAogIHsKICAgImFjdCI6ICJzdGFydF9nYXRld2F5c19iYXNoIiwKICAgIm91dCI6ICI9PT09PSBBVVRPU1RBUlQgQkVHSU4gbW9kZT1zdGFydCA9PT09PVxuW1NLSVBdIGRzaC1kaXJlY3Qta2VlcCBhbHJlYWR5IHVwXG5bU0tJUF0gb21uaS1nYXRld2F5IGFscmVhZHkgdXBcbltTS0lQXSBvbW5pLWd3LWtlZXAgYWxyZWFkeSB1cFxuW1NLSVBdIG1xdHQtYnJva2VyIGFscmVhZHkgdXBcbltTS0lQXSBkZXNrYnVzIGFscmVhZHkgdXBcbltTS0lQXSBrd3MKW1YxMzNCX0VORF0KRU5ECltWMTMzQl9FTkRdCkVORAo=",
+  "output": "YB_P90C_BEGIN\nCTRL\n\nYB_P90C_END\nYB_P90C_SEND_END\n",
+  "output_b64": "WUJfUDkwQ19CRUdJTgpDVFJMCgpZQl9QOTBDX0VORApZQl9QOTBDX1NFTkRfRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-29T19:58:32Z",
+  "received_at": "2026-12-29T19:59:35Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
