@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T07:59:15Z",
+  "schema_version": "2",
+  "cmd_id": "f62a5f52ad1c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f62a5f52ad1c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V97A_BEGIN]\n[V97A_BEGIN]\n---BAKBEFORE---\n54\n---PERM---\n{\"tier\":\"root\",\"root\":true,\"shizuku\":true,\"a11y\":false,\"ts\":1798530632834}---LOGTAIL---\n12-29 15:59:07 [EV] ev=seg rss_before=120 rss_after=118 switch_result=ok reason=seq=977053_n=48000_rms=8_peak=24 cfg_hash=f6d04908 avail=275\n12-29 15:59:07 [EV] ev=seg rss_before=120 rss_after=118 switch_result=ok reason=seq=977054_n=48000_rms=7_peak=24 cfg_hash=f6d04908 avail=275\n12-29 15:59:07 l2d AV AV MOUTH v=0.000 rb4=0 rb2=0 tgt=0.000 spk=false tier=full\n12-29 15:59:07 [EV] ev=seg rss_before=120 rss_after=117 switch_result=ok reason=seq=977055_n=48000_rms=9_peak=24 cfg_hash=f6d04908 avail=276\n---STAGE---\n0\n---NONE---\n[V97A_END]\nEND\n[V97A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T07:59:08Z",
+    "elapsed_ms": 250,
+    "cmd_sha256": "8cc3ab40ab77042d",
+    "cmd_len": 470,
+    "cmd_head": "echo [V97A_BEGIN]; echo [V97A_BEGIN]; timeout 55 sh -c 'D=$H"
+  }
+}
