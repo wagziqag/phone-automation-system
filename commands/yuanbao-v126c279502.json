@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V126C_BEGIN]; echo [V126C_BEGIN]; timeout 55 python3 -c '\nimport os,glob\nH=os.path.expanduser(\"~\")\ndirs=[d for d in os.listdir(H) if os.path.isdir(H+\"/\"+d)]\nprint(\"[DIRS]\",len(dirs))\nprint(\"[CACHE_DIRS]\",[d for d in dirs if any(k in d.lower() for k in (\"cache\",\"tmp\",\"temp\",\"stage\",\"backup\",\"out\",\"log\"))])\npc=glob.glob(H+\"/*/__pycache__\")\nprint(\"[PYCACHE]\",len(pc),\"files=\",sum(len(os.listdir(p)) for p in pc if os.path.isdir(p)))\nprint(\"[PYC]\",len(glob.glob(H+\"/*/__pycache__/*.pyc\")))\nhid=[f for f in os.listdir(H) if f.startswith(\".\") and os.path.isfile(H+\"/\"+f)]\nprint(\"[HIDDEN_FILES]\",len(hid),\"sample=\",sorted(hid)[:25])\nprint(\"[HIDDEN_DIRS]\",[d for d in dirs if d.startswith(\".\")])\nS=H+\"/hygiene_stage_v111\"\nprint(\"[STAGE]\",sum(1 for q in os.listdir(S) if os.path.isfile(S+\"/\"+q)))\n' </dev/null; echo [V126C_END]; echo END; echo [V126C_END]; echo END"
+}
