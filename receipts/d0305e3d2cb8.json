@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "d0305e3d2cb8",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P81C_BEGIN\nSTARTKWS\nLP=$H/.kwsd2.lock\n  OP=$(cat \"$LP\" 2>/dev/null)\necho $$ > \"$LP\"\nexec $P/bin/python3 $H/kwsd2.py --pcm-dir \"$KWS_PCM_DIR\" --kw \"$KWS_KW\" --on-wake \"$KWS_ON_WAKE\" --log \"$KWS_LOG\" --seg \"$KWS_SEG\" --score \"$KWS_SCORE\" --t\nKWARGS\n/proc/1/cmdline\nYB_P81C_END\nYB_P81C_SEND_END\n",
+  "output_b64": "WUJfUDgxQ19CRUdJTgpTVEFSVEtXUwpMUD0kSC8ua3dzZDIubG9jawogIE9QPSQoY2F0ICIkTFAiIDI+L2Rldi9udWxsKQplY2hvICQkID4gIiRMUCIKZXhlYyAkUC9iaW4vcHl0aG9uMyAkSC9rd3NkMi5weSAtLXBjbS1kaXIgIiRLV1NfUENNX0RJUiIgLS1rdyAiJEtXU19LVyIgLS1vbi13YWtlICIkS1dTX09OX1dBS0UiIC0tbG9nICIkS1dTX0xPRyIgLS1zZWcgIiRLV1NfU0VHIiAtLXNjb3JlICIkS1dTX1NDT1JFIiAtLXQKS1dBUkdTCi9wcm9jLzEvY21kbGluZQpZQl9QODFDX0VORApZQl9QODFDX1NFTkRfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-29T08:18:15Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
