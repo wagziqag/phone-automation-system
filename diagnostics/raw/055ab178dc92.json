@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T03:01:44Z",
+  "schema_version": "2",
+  "cmd_id": "055ab178dc92",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "055ab178dc92",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P76J_BEGIN\nWORLD\n{\"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.77, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.8, \"intent\": \"拿到「lamp」了！（已学会 9740 次）\"}], \"objects\": [{\"id\": \"o0\", \"kind\": \"floor\", \"name\": \"地板\", \"x\": 0.5, \"y\": 0.93, \"by\": \"haru\", \"tgt\": 0}, {\"id\nDEV\n{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}\nWD_LAN\n\nWD_LOCAL\n\nYB_P76J_END\nYB_P76J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T03:01:38Z",
+    "elapsed_ms": 222,
+    "cmd_sha256": "bf2a12d5008617a2",
+    "cmd_len": 400,
+    "cmd_head": "echo YB_P76J_BEGIN; echo WORLD; curl -s --max-time 4 http://"
+  }
+}
