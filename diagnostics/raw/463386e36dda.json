@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T01:27:40Z",
+  "schema_version": "2",
+  "cmd_id": "463386e36dda",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "463386e36dda",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V79C_BEGIN]\n[V79C_BEGIN]\n[V79C_JSON] {\"debug\": {\"code_unlock\": false, \"nocode_lock\": false}, \"desk\": {\"b\": 11253, \"hits\": {\"SCENE_ROUTE\": 1, \"WORLD_VIEW\": 2, \"bubble\": 11, \"sceneBias\": 4, \"setMouth\": 1, \"tint(\": 2, \"ttl_ms\": 0, \"weather:cold\": 0, \"window.H\": 1}, \"s\": 200}, \"dev\": \"{\\\"ok\\\":true,\\\"seq\\\":55,\\\"kind\\\":\\\"cam\\\",\\\"state\\\":\\\"self_restart\\\",\\\"ts\\\":1798507636602}\", \"dump\": \"{\\\"ok\\\":false,\\\"err\\\":\\\"no_root\\\"}\", \"gateway\": 200, \"kws\": 200, \"piper\": 200, \"world\": {\"keys\": [\"chars\", \"game\", \"greet\", \"mode\", \"note\", \"objects\", \"rev\", \"scene\", \"v\"], \"mode\": \"world\", \"rev\": 1798507655, \"scene\": \"garden\", \"wins\": 9631}}\n[V79C_END]\nEND\n[V79C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T01:27:38Z",
+    "elapsed_ms": 295,
+    "cmd_sha256": "661c7079e08e4777",
+    "cmd_len": 1388,
+    "cmd_head": "echo [V79C_BEGIN]; echo [V79C_BEGIN]; timeout 65 python3 -c "
+  }
+}
