@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P84G_BEGIN; echo ID2; timeout 8 adb shell \"id 2>&1; echo X=\\$?\"|cut -c1-100; echo PKG2; timeout 10 adb shell cmd package list packages 2>/dev/null|grep -iE \"termux|capsule\"|head -10|cut -c1-110; echo DD; timeout 10 adb shell ls /data/data/ 2>/dev/null|grep -iE \"termux|capsule\"|head -10|cut -c1-110; echo YB_P84G_END; echo YB_P84G_SEND_END",
+  "cmd": "echo YB_P84G_BEGIN; echo ID2; timeout 8 adb shell \"id 2>&1; echo X=\\$?\"|cut -c1-100; echo PKG2; timeout 10 adb shell cmd package list packages 2>/dev/null|grep -iE \"termux|capsule\"|head -10|cut -c1-110; echo DD; timeout 10 adb shell ls /data/data/ 2>/dev/null|grep -iE \"termux|capsule\"|head -10|cut -c1-110; echo YB_P84G_END; echo YB_P84G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T12:16:21Z",
+  "request_id": "77875920-ce44-40f2-8045-6c8c097e7a0a"
+}
