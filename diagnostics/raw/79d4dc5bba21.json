@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T19:56:47Z",
+  "schema_version": "2",
+  "cmd_id": "79d4dc5bba21",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "79d4dc5bba21",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P90A_BEGIN\nPS\nu0_a34        4870   348 1505580 232248 SyS_epoll_wait acd27268 S com.xiaomi.micolauncher\nu0_a34        5245   348 1220732  79480 SyS_epoll_wait acd27268 S com.xiaomi.micolauncher:miot\nroot          6462     1   33484  22596 poll_schedule_timeout b0e2a440 S frida16\nEV\n0 /sdcard/MiKO/v14.ev\n37 /sdcard/MiKO/v14.boot\n37 total\nFOUR\n0\nKP\nV2VkIERlYyAzMCAwMzoyNTo1MiBDU1QgMjAyNiBpbmplY3QgcGlkPTcwNDUgdjE0CldlZCBEZWMgMzAgMDM6MzU6MDAgQ1NUIDIwMjYgaW5qZWN0IHBpZD0xMDczMyB2MTQKV2VkIERlYyAzMCAwMzo0MjozNSBDU1QgMjAyNiBpbmplY3QgcGlkPTEzMjc0IHYxNAo=\nYB_P90A_END\nYB_P90A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T19:56:39Z",
+    "elapsed_ms": 440,
+    "cmd_sha256": "a188c353567fcdbf",
+    "cmd_len": 500,
+    "cmd_head": "echo YB_P90A_BEGIN; echo PS; timeout 8 adb shell ps -A 2>/de"
+  }
+}
