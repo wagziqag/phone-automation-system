@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78O_BEGIN; python3 -c 'import zipfile,os,re;z=zipfile.ZipFile(os.path.expanduser(\"~/.yb75.apk\"));s=\"\".join(z.read(n).decode(\"latin1\") for n in z.namelist() if n.endswith(\".dex\"));a=set(re.findall(r\"[ -~]{4,90}\",s));print(\"CTX\",sorted(x for x in a if re.search(r\"CapsuleMenu|l2d\\.on|showMenu|hideMenu|btn|GONE|VISIBLE|setVisibility|floating|menu\",x,re.I))[:34])' 2>&1|head -7; echo YB_P78O_END; echo YB_P78O_SEND_END",
+  "cmd": "echo YB_P78O_BEGIN; python3 -c 'import zipfile,os,re;z=zipfile.ZipFile(os.path.expanduser(\"~/.yb75.apk\"));s=\"\".join(z.read(n).decode(\"latin1\") for n in z.namelist() if n.endswith(\".dex\"));a=set(re.findall(r\"[ -~]{4,90}\",s));print(\"CTX\",sorted(x for x in a if re.search(r\"CapsuleMenu|l2d\\.on|showMenu|hideMenu|btn|GONE|VISIBLE|setVisibility|floating|menu\",x,re.I))[:34])' 2>&1|head -7; echo YB_P78O_END; echo YB_P78O_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:36:06Z",
+  "request_id": "c452b3e8-d522-4dbd-a167-8ee4a0905c6e"
+}
