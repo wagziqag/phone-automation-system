@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P85H_BEGIN; echo MIKODIR; timeout 10 adb shell \"ls -la /sdcard/MiKO/ 2>/dev/null\"|cut -c1-120; echo FINDLOG; timeout 12 adb shell \"find /sdcard /data/local/tmp -iname *hook* 2>/dev/null\"|head -14|cut -c1-120; echo PIDFILE; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo YB_P85H_END; echo YB_P85H_SEND_END",
+  "cmd": "echo YB_P85H_BEGIN; echo MIKODIR; timeout 10 adb shell \"ls -la /sdcard/MiKO/ 2>/dev/null\"|cut -c1-120; echo FINDLOG; timeout 12 adb shell \"find /sdcard /data/local/tmp -iname *hook* 2>/dev/null\"|head -14|cut -c1-120; echo PIDFILE; timeout 8 adb exec-out cat /data/local/tmp/frida16.pid 2>/dev/null; echo; echo YB_P85H_END; echo YB_P85H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T13:13:16Z",
+  "request_id": "e82f03c8-7e36-4dda-9951-3e1b29ca5bb4"
+}
