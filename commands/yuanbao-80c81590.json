@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P88C_BEGIN; echo M9BAK; ls -la $HOME/frida_backup/ 2>/dev/null|head -14|cut -c1-130; echo M9FR; ls -l $HOME/*frida* $HOME/*inject* $HOME/cap.js $HOME/hook_keep.sh 2>/dev/null|head -10|cut -c1-130; echo ZT; timeout 8 adb exec-out \"ls -la /sdcard/zt_backup_v108/ 2>/dev/null\"|cut -c1-115; echo YB_P88C_END; echo YB_P88C_SEND_END",
+  "cmd": "echo YB_P88C_BEGIN; echo M9BAK; ls -la $HOME/frida_backup/ 2>/dev/null|head -14|cut -c1-130; echo M9FR; ls -l $HOME/*frida* $HOME/*inject* $HOME/cap.js $HOME/hook_keep.sh 2>/dev/null|head -10|cut -c1-130; echo ZT; timeout 8 adb exec-out \"ls -la /sdcard/zt_backup_v108/ 2>/dev/null\"|cut -c1-115; echo YB_P88C_END; echo YB_P88C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T18:52:45Z",
+  "request_id": "80c81590-2b4b-40ef-aa2e-42fe7ee591ce"
+}
