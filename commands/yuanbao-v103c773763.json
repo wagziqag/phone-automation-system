@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V103C_BEGIN]; echo [V103C_BEGIN]; timeout 55 sh -c 'D=$HOME/capsule/src/com/lx04/capsule; echo ---BOOT---; sed -n \"1,90p\" $D/BootReceiver.java; echo ---NAV---; sed -n \"1,60p\" $D/NavActions.java; echo ---MENUKEYS---; grep -n -E \"url|http|cmd|command|wake|tts|say|ext|edit|package|launch|custom|扩展|网址|命令|调用|唤醒\" $D/MenuEditActivity.java | tail -n 24; echo ---NONE---'; echo [V103C_END]; echo END; echo [V103C_END]; echo END"
+}
