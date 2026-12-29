@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V107B_BEGIN]; echo [V107B_BEGIN]; timeout 30 python3 -c '\nimport json,urllib.request as U\ndef g(u,n=180):\n try:\n  with U.urlopen(u,timeout=3) as r:return r.status,r.read(n).decode(\"utf-8\",\"ignore\")\n except Exception as e:return 0,type(e).__name__\nO={};L=\"http://192.168.43.103:18917\";M=\"http://192.168.43.166:\"\nfor k,p in ((\"cfg\",\"/cfg\"),(\"desk\",\"/desk\"),(\"world\",\"/world\"),(\"dump\",\"/dump\"),(\"dev\",\"/dev\"),(\"face\",\"/face\")):O[k]=g(L+p)[0]\nfor k,pt,p in ((\"brain\",18901,\"/v1/models\"),(\"asr\",18914,\"/health\"),(\"tts\",18919,\"/health\"),(\"vits\",18918,\"/health\"),(\"kws\",19050,\"/health\"),(\"play\",18911,\"/health\")):O[k]=g(M+str(pt)+p)[0]\nO[\"cfg_body\"]=g(L+\"/cfg\",200)[1][:160]\nprint(\"[V107B_JSON] \"+json.dumps(O,sort_keys=True,default=str)[:600])\n' </dev/null; echo [V107B_END]; echo END; echo [V107B_END]; echo END"
+}
