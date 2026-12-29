@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:35:08Z",
+  "schema_version": "2",
+  "cmd_id": "dd3dc7166f3f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dd3dc7166f3f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P78N_BEGIN\n21:#fb{display:none;position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}\n22:#hud{position:absolute;left:6px;top:4px;color:#7f7;font:12px monospace;opacity:.65;pointer-events:none;z-index:3}\n23:#bg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;display:none}\n25:#badge{position:absolute;right:8px;top:32px;min-width:20px;height:20px;line-height:20px;padding:0 5px;border-radius:10px;background:#e53935;color:#fff;font:11px monospace;t\n26:#msgpanel{position:absolute;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.72);z-index:9;display:none}\n43:#msgtip{position:absolute;right:8px;top:58px;max-width:56%;padding:4px 8px;border-radius:6px;background:rgba(0,0,0,.62);color:#fff;font:12px sans-serif;z-index:5;display:no\n44:#lv{position:absolute;left:6px;bottom:6px;max-width:70%;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,.55);color:#9fe;font:11px monospace;z-index:5;display:none;p\n47:#hud,#msgtip,#lv,#badge,#fb,#msgpanel,#lxbootc{display:none!important}\n48:.bub{display:none!important}\n56:<div id=\"hud\">boot</div>\n57:<div id=\"badge\">0</div>\n60:<div id=\"msgpanel\">\n1453:          +'font:13px sans-serif;line-height:1.35;z-index:20;display:none;pointer-events:none;'\n2528:    msgPanel:function(json){\n2529:      var p=document.getElementById('msgpanel');\n2583:      log('MSG_PANEL_OPEN','n='+n);\n2600:      var p=document.getElementById('msgpanel');\n2605:      log('MSG_PANEL_CLOSE','top='+MSG_TOP);\n2856:    on('msgpanel',function(ev){\n2861:      if(tg&&tg.id&&tg.id!=='msgpanel'){ log('MSG_CLOSE_SKIP','inner='+tg.id); return; }\n2863:      if(dn&&dn.id&&dn.id!=='msgpanel'){ log('MSG_CLOSE_SKIP','down='+dn.id); return; }\n2866:    },'panel');\n3057:#lxbootc{position:fixed;bottom:0;left:0;z-index:0;pointer-events:none;display:none;}\nYB_P78N_END\nYB_P78N_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:35:00Z",
+    "elapsed_ms": 415,
+    "cmd_sha256": "48582cdb6db338a7",
+    "cmd_len": 255,
+    "cmd_head": "echo YB_P78N_BEGIN; F=/sdcard/Android/data/com.lx04.capsule/"
+  }
+}
