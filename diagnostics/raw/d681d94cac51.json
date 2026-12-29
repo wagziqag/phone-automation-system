@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T08:02:51Z",
+  "schema_version": "2",
+  "cmd_id": "d681d94cac51",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d681d94cac51",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P80E_BEGIN\nMI9LOGS\n-rw-------. 1 u0_a264 u0_a264 25511665 Dec 29 16:02 /data/data/com.termux/files/home/mic_bridge_run.log\n-rw-------. 1 u0_a264 u0_a264  1316486 Dec 29 16:02 /data/data/com.termux/files/home/g2.log\n-rw-------. 1 u0_a264 u0_a264   147463 Dec 29 16:02 /data/data/com.termux/files/home/piper19.out\n-rw-------. 1 u0_a264 u0_a264     2984 Dec 29 16:02 /data/data/com.termux/files/home/tts_guard.out\n-rw-------. 1 u0_a264 u0_a264      572 Dec 29 16:02 /data/data/com.termux/files/home/vpmwatch.log\n-rw-------. 1 u0_a264 u0_a264    90818 Dec 29 15:49 /data/data/com.termux/files/home/dsh_direct_boot.out\n-rw-------. 1 u0_a264 u0_a264       50 Dec 29 15:42 /data/data/com.termux/files/home/edge17.out\n-rw-------. 1 u0_a264 u0_a264    88414 Dec 29 15:41 /data/data/com.termux/files/home/ko15.out\nNON_SIL\nWAKEHIT\nYB_P80E_END\nYB_P80E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T08:02:46Z",
+    "elapsed_ms": 94,
+    "cmd_sha256": "76adf303a04b3026",
+    "cmd_len": 351,
+    "cmd_head": "echo YB_P80E_BEGIN; echo MI9LOGS; ls -lt $HOME/*.log $HOME/*"
+  }
+}
