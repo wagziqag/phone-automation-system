@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P79N_BEGIN; echo SELFHEAL; timeout 12 adb exec-out tail -c 800 /sdcard/Android/data/com.lx04.capsule/files/selfheal.log 2>/dev/null|tail -6|cut -c1-140; echo PROC; timeout 14 adb shell \"for p in /proc/[0-9]*/cmdline; do c=\\$(tr \\\"\\\\0\\\" \\\" \\\" < \\$p 2>/dev/null); case \\\"\\$c\\\" in *wake_daemon*|*sayd.py*|*agent_server*|*lxwatch2*|*kwsd2*) echo \\$p \\${c:0:70};; esac; done\" 2>/dev/null|head -10|cut -c1-130; echo YB_P79N_END; echo YB_P79N_SEND_END",
+  "cmd": "echo YB_P79N_BEGIN; echo SELFHEAL; timeout 12 adb exec-out tail -c 800 /sdcard/Android/data/com.lx04.capsule/files/selfheal.log 2>/dev/null|tail -6|cut -c1-140; echo PROC; timeout 14 adb shell \"for p in /proc/[0-9]*/cmdline; do c=\\$(tr \\\"\\\\0\\\" \\\" \\\" < \\$p 2>/dev/null); case \\\"\\$c\\\" in *wake_daemon*|*sayd.py*|*agent_server*|*lxwatch2*|*kwsd2*) echo \\$p \\${c:0:70};; esac; done\" 2>/dev/null|head -10|cut -c1-130; echo YB_P79N_END; echo YB_P79N_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T07:24:49Z",
+  "request_id": "08ad99e6-e597-4a68-b013-ed676bfc9b80"
+}
