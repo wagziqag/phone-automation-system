@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P77C_BEGIN; P=$(timeout 10 adb shell pidof com.lx04.capsule 2>/dev/null|tr -d \"\\r\"|head -1); echo PID $P; timeout 10 adb shell \"cat /proc/$P/status 2>&1\"|grep -E \"^(Uid|Gid|NoNewPrivs|Seccomp)\"|head -5; echo YB_P77C_END; echo YB_P77C_SEND_END",
+  "cmd": "echo YB_P77C_BEGIN; P=$(timeout 10 adb shell pidof com.lx04.capsule 2>/dev/null|tr -d \"\\r\"|head -1); echo PID $P; timeout 10 adb shell \"cat /proc/$P/status 2>&1\"|grep -E \"^(Uid|Gid|NoNewPrivs|Seccomp)\"|head -5; echo YB_P77C_END; echo YB_P77C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T03:13:25Z",
+  "request_id": "44ba98c7-4ff6-4704-b583-caafc624d19a"
+}
