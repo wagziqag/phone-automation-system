@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-29T06:22:12Z",
+  "schema_version": "2",
+  "cmd_id": "2355473149a8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2355473149a8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V93B_BEGIN]\n[V93B_BEGIN]\n---NRHEAD---\n#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\"\nnav_router.py —— LX04 导航键多后端路由（正常 → Shizuku → 无障碍 → root）\n\n设计要点（每条都对应一个真实踩过的坑）：\n  * 记忆按 (op, backend) 记，不是全局记一个 —— home 能走 intent，back 不能。\n  * 一次失败立即熔断，后续跳过，避免每次都先试死档再超时。\n  * 后台探针复活：Shizuku 常常中途才起来，拉黑不能是永久的。\n  * 探测永不出现在按键路径上 —— 按的时候只查表 + 执行。\n  * intent / a11y 只能由壳执行（Python 是 u0_a44，发不了 Intent、调不了 performGlobalAction），\n    走 18917 的 /navx 通道；shizuku / root 由 Python 自己跑。\n\n用法：\n    nav_router.py back|home|recents|notif|qs\n    nav_router.py diag          看四档状态\n    nav_router.py probe         强制重探\n    nav_router.py watch         后台复活（每 60s）\n    nav_router.py reset         清空记忆\n    nav_router.py back --force=a11y   指定后端调试\n    nav_router.py back --fresh        忽略记忆，从头转\n\"\"\"\n\nimport json\n---ORDERUSE---\n227:def probe():\n236:        st[\"intent\"] = (True, \"\")\n237:        st[\"a11y\"] = (True, \"\")\n241:        st[\"intent\"] = (None, \"壳不可达（未验证）\")\n242:        st[\"a11y\"] = (None, \"壳不可达（未验证）\")\n245:    st[\"shizuku\"] = (ok and out.strip() == \"1\", \"\" if ok else (out or \"rish 不可用\"))\n248:    st[\"root\"] = (ok and \"uid=0\" in out, \"\" if ok else (out or \"su 不可用\"))\n269:def nav(op, force=None, fresh=False):\n271:    if force:\n272:        backends = [force]\n279:    shell_down = False          # 同一轮里壳挂了，别再为第二个档多等一次超时\n283:        if b in (\"intent\", \"a11y\") and shell_down:\n286:        if not force and s[\"ok\"].get(b) is False:\n302:            if not force:\n303:                save(s)         # 调试用的 force 不污染记忆\n311:                shell_down = True\n334:                st = probe()\n373:    if cmd in (\"diag\", \"probe\", \"reset\", \"watch\"):\n376:        elif cmd == \"probe\":\n377:            st = probe()\n392:    force = None\n395:        if x.startswith(\"--force=\"):\n396:            force = x.split(\"=\", 1)[1]\n399:    return 0 if nav(op, force, fresh) else 1\n---ROUTESTATE---\nfix_navx.py\ngame_stats.json\nmic_bridge_state.json\nnav_router.py\npatch_navx.py\nsesame_build_falsestate.log\nstate\nstate.json\nstate.json.lock\nstate1.py\nstate2.py\nstate3.py\nstate4.py\nstate5.py\n---PQ---\nP='/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java'\nt=open(P,encoding='utf-8').read()\nopen(P+'.bak_perm','w',encoding='utf-8').write(t)\nr=[]\na='    private void startBoxPoll() {'\nb='''    private static volatile boolean PERM_DONE = false;\n    private void startBoxPoll() {\n        /* PERM_PROBE: 启动探测 root -> Shizuku -> 无障碍 -> 普通，结果写 files/perm.json */\n        if (!PERM_DONE) {\n            PERM_DONE = true;\n            new Thread(new Runnable() { public void run() {\n                try { PermProbe.probe(L2DOverlayService.this); } catch (Throwable ig) {}\n            } }).start();\n        }'''\nif a in t: t=t.replace(a,b,1); r.append('PERM_HOOK')\nelse: r.append('MISS_HOOK')\nopen(P,'w',encoding='utf-8').write(t)\nprint('RES',r)\n---NONE---\n[V93B_END]\nEND\n[V93B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-29T06:22:05Z",
+    "elapsed_ms": 70,
+    "cmd_sha256": "5430c647dc5e38b2",
+    "cmd_len": 398,
+    "cmd_head": "echo [V93B_BEGIN]; echo [V93B_BEGIN]; timeout 55 sh -c 'echo"
+  }
+}
