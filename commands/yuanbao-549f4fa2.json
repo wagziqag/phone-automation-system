@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P91L_BEGIN; echo MQTT; timeout 8 python3 -c \"\nimport socket;s=socket.socket();s.settimeout(2);print(\\\"RC\\\",s.connect_ex((\\\"127.0.0.1\\\",1883)));s.close()\" 2>&1|head -1; echo V1; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18901/v1/models; echo; echo WD; curl -s --max-time 3 http://127.0.0.1:18931/health|head -c 130; echo; echo YB_P91L_END; echo YB_P91L_SEND_END",
+  "cmd": "echo YB_P91L_BEGIN; echo MQTT; timeout 8 python3 -c \"\nimport socket;s=socket.socket();s.settimeout(2);print(\\\"RC\\\",s.connect_ex((\\\"127.0.0.1\\\",1883)));s.close()\" 2>&1|head -1; echo V1; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18901/v1/models; echo; echo WD; curl -s --max-time 3 http://127.0.0.1:18931/health|head -c 130; echo; echo YB_P91L_END; echo YB_P91L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T20:54:44Z",
+  "request_id": "549f4fa2-2b9d-4aee-beb8-f27948714660"
+}
