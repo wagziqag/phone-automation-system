@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P78B_BEGIN; echo SVC; timeout 12 adb shell dumpsys activity services com.lx04.capsule 2>/dev/null|grep -i ServiceRecord|head -6|cut -c1-140; echo WIN; timeout 12 adb shell dumpsys window 2>/dev/null|grep -iE \"capsule|overlay|mCurrentFocus|mFocusedApp\"|head -12|cut -c1-155; echo YB_P78B_END; echo YB_P78B_SEND_END",
+  "cmd": "echo YB_P78B_BEGIN; echo SVC; timeout 12 adb shell dumpsys activity services com.lx04.capsule 2>/dev/null|grep -i ServiceRecord|head -6|cut -c1-140; echo WIN; timeout 12 adb shell dumpsys window 2>/dev/null|grep -iE \"capsule|overlay|mCurrentFocus|mFocusedApp\"|head -12|cut -c1-155; echo YB_P78B_END; echo YB_P78B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-29T06:15:36Z",
+  "request_id": "df76279e-817b-4bda-977f-8580f4c762e0"
+}
