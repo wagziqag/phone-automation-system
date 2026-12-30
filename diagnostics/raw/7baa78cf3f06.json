@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:48:03Z",
+  "schema_version": "2",
+  "cmd_id": "7baa78cf3f06",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7baa78cf3f06",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LJ6_BEGIN\nASSESS_DEF 69837 \"def evolve_assess(share):\\n    d = _evolve_assess_core(share)\\n    try:\\n        m = load_json(os.path.join(share, \\\"state\\\", \\\"dryrun_metric.json\\\"), None)\\n        if isinstance(d, dict) and m:\\n            d[\\\"dryrun_metric\\\"] = m\\n    except Exception:\\n        pass\\n    return d\\n\\n\\n\\ndef evolve_review(share):\\n    \\\"\\\"\\\"\\u53ea\\u8bfb\\u5f85\\u590d\\u6838\\u6e05\\u5355\\uff1aassess_report.json \\u7684 NEED_R\nDISPATCH 118517 \"     self._send(200, evolve_strategy(self._share()))\\n        elif path == \\\"/api/evolve/drift\\\":\\n            self._send(200, evolve_drift(self._share()))\\n        elif path == \\\"/api/evolve/assess\\\":\\n            self._send(200, evolve_assess(self._share()))\\n        elif path == \\\"/api/evolve/review\\\":\\n            self._send(200, evolve_review(self._share()))\\n  \nEC \"            continue  # \\u5df2\\u8fc7\\u671f\\n            items.append({\\n                \\\"key\\\": key,\\n                \\\"errorClass\\\": val.get(\\\"error_class\\\", \\\"\\\"),\\n                \\\"hitCount\\\": val.get(\\\"hit_count\\\", 0),\\n   \nEC \"_n\\n        dist[m] = {\\\"total\\\": ok_n + err_n, \\\"success\\\": ok_n, \\\"error\\\": err_n}\\n        ec = (st.get(\\\"errorClass\\\") or \\\"\\\").upper()\\n        if err_n and ec:\\n            err_dist[ec] = int(err_dist.get(ec, 0)) + err_n\\n \nEC \"\\\", 0) > now_ms]\\n            risk_factors = []\\n            for i in cd:\\n                ec = (i.get(\\\"errorClass\\\") or \\\"\\\").upper()\\n                if ec in (\\\"RISK_VERIFY\\\", \\\"AUTH_DENIED\\\", \\\"REMOTE_CLOSED\\\") or \\\"risk\\\" i\nEC \"0) > now_ms]\\n            risk_factors = []\\n            for i in items:\\n                ec = (i.get(\\\"errorClass\\\") or \\\"\\\").upper()\\n                if ec in (\\\"RISK_VERIFY\\\", \\\"AUTH_DENIED\\\", \\\"REMOTE_CLOSED\\\") or \\\"risk\\\" in\nLOADJSON 7542 _SEND 91899 TOTAL 323960\nLJ6_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:47:57Z",
+    "elapsed_ms": 98,
+    "cmd_sha256": "b815eabe668bfa95",
+    "cmd_len": 608,
+    "cmd_head": "echo LJ6_BEGIN\ntimeout 30 python3 -c '\nimport re,json\np=\"/da"
+  }
+}
