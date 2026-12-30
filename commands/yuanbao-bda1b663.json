@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P108H_BEGIN; echo PT; curl -s --max-time 3 -o /dev/null -w \"%{http_code}\" http://192.168.43.103:18911/ 2>/dev/null; echo; echo D; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo CM; head -c 400 $HOME/capsule_clean_v105/CLEAN_MANIFEST.json 2>/dev/null|base64 -w0; echo; echo DR; ls $HOME/capsule_clean_v105/dropped/ 2>/dev/null|head -8|base64 -w0; echo; echo API; timeout 9 adb exec-out \"ls /data/data/com.termux/files/usr/bin/ 2>/dev/null|grep -i termux-|head -8\"|base64 -w0; echo; echo YB_P108H_END; echo YB_P108H_SEND_END",
+  "cmd": "echo YB_P108H_BEGIN; echo PT; curl -s --max-time 3 -o /dev/null -w \"%{http_code}\" http://192.168.43.103:18911/ 2>/dev/null; echo; echo D; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo CM; head -c 400 $HOME/capsule_clean_v105/CLEAN_MANIFEST.json 2>/dev/null|base64 -w0; echo; echo DR; ls $HOME/capsule_clean_v105/dropped/ 2>/dev/null|head -8|base64 -w0; echo; echo API; timeout 9 adb exec-out \"ls /data/data/com.termux/files/usr/bin/ 2>/dev/null|grep -i termux-|head -8\"|base64 -w0; echo; echo YB_P108H_END; echo YB_P108H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:29:41Z",
+  "request_id": "bda1b663-913a-46bd-9ab8-32a1fe7c00d5"
+}
