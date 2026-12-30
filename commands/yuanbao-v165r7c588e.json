@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165R_BEGIN]; echo [V165R_BEGIN]; L=$HOME/zt_build10_v165.log; grep -A22 'What went wrong' $L | head -26; echo [ERR]; grep -nE 'error:|Caused by|Could not|No cached|FAILED|Exception' $L | tail -16; echo [V165R_END]; echo [V165R_END]; echo END"
+}
