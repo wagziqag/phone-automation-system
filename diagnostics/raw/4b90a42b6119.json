@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:02:59Z",
+  "schema_version": "2",
+  "cmd_id": "4b90a42b6119",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4b90a42b6119",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "CA_BEGIN\nPAGE_BYTES 321377\nSCRIPT_BLOCKS 26 MAIN_LEN 120602\nAPI_ROUTES 178\nDATA_TAB 45 INLINE_HANDLER 193\nCONFIG_SCHEMA_N 14\nNATIVE_ALIAS_N 35\nPAGE_KW autoresearch 3\nPAGE_KW iteration 2\nPAGE_KW canary 0\nPAGE_KW gate 6\nPAGE_KW bridge 77\nPAGE_KW evidence 0\nPAGE_KW seen_delta 3\nPAGE_KW rpcObserve 0\nPAGE_KW cooldown 20\nPANE 1 dbgPane 5 PARSE 1\nPANE_ALIASES 16\nRS iteration 2596 accepted 0 inconclusive 28153 rolledBack 11 verdict deferred uid 10246\nSTATE namespace_bridge_map.json NA [Errno 2] No such file or directory: '/storage/emu\nCONTRACTS 137\nEVFILE evidence.jsonl False 0\nEVFILE evidence.log False 0\nEVFILE gate_chain_report.json True 656528\nEVFILE rollout_log.jsonl False 0\nEVFILE canary_schedule.json True 4229\nEXT_N 1\nCA_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:02:54Z",
+    "elapsed_ms": 309,
+    "cmd_sha256": "20e4b7fb8894aaa0",
+    "cmd_len": 2299,
+    "cmd_head": "echo CA_BEGIN\ntimeout 40 python3 -c '\nimport re,json,os,glob"
+  }
+}
