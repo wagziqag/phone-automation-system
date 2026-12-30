@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97H_BEGIN; echo CL; timeout 10 adb exec-out \"for p in 3144 8311 10896 10912; do printf \\\"%s \\\" \\$p; tr \\\"\\\\0\\\" \\\" \\\" < /proc/\\$p/cmdline 2>/dev/null|head -c 110; echo; done\"; echo WAKE; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/wake.req /data/data/com.termux/files/home/on_wake.sh /data/data/com.termux/files/home/kwsd2.py /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null\"|cut -c1-105; echo WW; timeout 8 adb exec-out \"cat /sdcard/MiKO/wakewatch.log 2>/dev/null|base64 -w0\"; echo; echo YB_P97H_END; echo YB_P97H_SEND_END",
+  "cmd": "echo YB_P97H_BEGIN; echo CL; timeout 10 adb exec-out \"for p in 3144 8311 10896 10912; do printf \\\"%s \\\" \\$p; tr \\\"\\\\0\\\" \\\" \\\" < /proc/\\$p/cmdline 2>/dev/null|head -c 110; echo; done\"; echo WAKE; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/wake.req /data/data/com.termux/files/home/on_wake.sh /data/data/com.termux/files/home/kwsd2.py /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null\"|cut -c1-105; echo WW; timeout 8 adb exec-out \"cat /sdcard/MiKO/wakewatch.log 2>/dev/null|base64 -w0\"; echo; echo YB_P97H_END; echo YB_P97H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:44:45Z",
+  "request_id": "28fb113e-c2a6-469a-beea-facb00c2f6eb"
+}
