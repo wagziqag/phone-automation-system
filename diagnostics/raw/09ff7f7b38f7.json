@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:46:49Z",
+  "schema_version": "2",
+  "cmd_id": "09ff7f7b38f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "09ff7f7b38f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "S3V_BEGIN\nOLD [25525]\nNEW 9176\nPING1 {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798605998, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}\nPING2 {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798606003, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"timeout: Java 侧未在 2s 内响应\"}}\nCFG 200\nPAGE_V2 1\nITER_ALIAS 1\nS3V_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:46:43Z",
+    "elapsed_ms": 17666,
+    "cmd_sha256": "2fb2814b149f4922",
+    "cmd_len": 1300,
+    "cmd_head": "echo S3V_BEGIN\ntimeout 25 python3 -c 'import os,signal,time,"
+  }
+}
