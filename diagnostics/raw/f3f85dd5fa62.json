@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:18:54Z",
+  "schema_version": "2",
+  "cmd_id": "f3f85dd5fa62",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f3f85dd5fa62",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V169G_BEGIN]\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java\nB8HEAD\n#!/data/data/com.termux/files/usr/bin/bash\n# build6.sh - LX04 capsule APK 全链路构建（d8 换用 build-tools 35.0.0 规避 8.2.2 NPE）\nset -e\nSDK=$HOME/android-sdk\nBT=$SDK/build-tools/34.0.0\nBT35=$SDK/build-tools/35.0.0\nZA=$PREFIX/bin/zipalign\n[ -x \"$ZA\" ] || ZA=$BT35/zipalign\n[ -x \"$ZA\" ] || ZA=$PREFIX/bin/zipalign\nJAR=$SDK/platforms/android-34/android.jar\nVJ=\"\"; JJ=\"\"\n[ -f /data/data/com.termux/files/home/_vosk75/vosk.jar ] && VJ=/data/data/com.termux/files/home/_vosk75/vosk.jar\n[ -f /data/data/com.termux/files/home/_vosk_classes.jar ] && VJ=/data/data/com.termux/files/home/_vosk_classes.jar\n[ -f /data/data/com.termux/files/home/_vosk_build/jna/classes.jar ] && JJ=/data/data/com.termux/files/home/_vosk_build/jna/classes.jar\nCP=\"$JAR\"; [ -n \"$VJ\" ] && CP=\"$CP:$VJ\"; [ -n \"$JJ\" ] && CP=\"$CP:$JJ\"\necho \"cp=$CP\"\nD8=$BT35/lib/d8.jar\nPROJ=${1:-$HOME/capsule}\nOUT=$PROJ/build\nKS=$HOME/capsule/debug.keystore\n[ -f \"$KS\" ] || KS=$HOME/.android/debug.keystore\nrm -rf $OUT\nmkdir -p $OUT/flat $OUT/classes $OUT/dex $OUT/gen\n\necho \"[1] aapt2 compile\"\naapt2 compile --dir $PROJ/res -o $OUT/flat/res.zip\n\necho \"[2] aapt2 link\"\naapt2 link -o $OUT/base.apk -A $PROJ/assets -I $JAR --manifest $PROJ/AndroidManifest.xml \\\n  --min-sdk-version 26 --target-sdk-version 27 --java $OUT/gen $OUT/flat/res.zip\n\necho \"[3] javac\"\nfind $PROJ/src $OUT/gen -name '*.java' > $OUT/sources.txt\nset +e\njavac -nowarn -encoding UTF-8 -source 8 -target 8 -classpath \"$CP\" -bootclasspath \"$JAR\" -d $OUT/classes @$OUT/sources.txt > $OUT/javac.log 2>&1\nRC=$?\nset -e\ngrep -E 'error:' $OUT/javac.log | head -5 || true\nif [ $RC -ne 0 ]; then echo \"COMPILE FAILED rc=$RC - abort\"; exit 2; fi\necho \"classes: $(find $OUT/classes -name '*.class' | wc -l)\"\n\necho \"[4] d8 (tools 35)\"\njava -Xmx700m -cp $D8 com.android.tools.r8.D8 --min-api 26 --lib $JAR --release \\\n  --output $OUT/dex $(find $OUT/classes -name '*.class' | tr '\\n' ' ')\n\nMF\n8\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:18:51Z",
+    "elapsed_ms": 66,
+    "cmd_sha256": "cb69b048cc20eea5",
+    "cmd_len": 222,
+    "cmd_head": "echo [V169G_BEGIN]; timeout 10 sh -c \"find \\$HOME/capsule/sr"
+  }
+}
