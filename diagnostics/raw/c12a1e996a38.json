@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:19:22Z",
+  "schema_version": "2",
+  "cmd_id": "c12a1e996a38",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c12a1e996a38",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "BDEPLOY_BEGIN\nBGEN_BEGIN confirm=True\nOLD_TOTAL                10\nOLD_ENTRIES              10\nSECTIONS                 11\nTREE_NODES               415\nTREE_SHORT_NAMES         191\nGEN_CANDIDATES           111\nGEN_ACTIVE_MATCH         13\nNEW_TOTAL                111\nBY_VIA                   {'scope.method': 7, 'field_alignment': 104}\nCLASS_DIST               {'cand': 109, 'err': 1, 'lib': 1}\nTREAT_ARM                9\nTREAT_SAMPLE             feature:AntForest:collectEnergy,feature:AntForest:combineAnimalPiece,feature:AntFarm:sendBackAnimal,feature:AntFarm:donation,feature:AntFarm:hireAnimal\nBACKUP                   namespace_bridge_map.json.bak_full_1798589955\nWROTE_BYTES              37658\nNO_APPROVE               True\nNO_RUNTIME_WRITE         True\nBGEN_END\nCHECK_AFTER\nBRIDGE_CHECK_BEGIN\nMODE readonly-bridge NO_APPROVE True NO_RUNTIME_WRITE True\nFLAT 14 POOL 681 BRIDGE 111 VIA {'scope.method': 7, 'field_alignment': 104}\nGATE_SHADOW 8 AGE 0 s\nSAMPLE ['AP-cand-antFarm-acceptGift', 'AP-cand-antFarm-feedAnimal', 'AP-cand-antFarm-harvestProduce', 'AP-cand-antFarm-receiveFarmTaskAward', 'AP-cand-antFarm-rewardFriend']\nBRIDGE_CHECK_END\nBDEPLOY_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:19:15Z",
+    "elapsed_ms": 251,
+    "cmd_sha256": "03380c7763ad0fe4",
+    "cmd_len": 5144,
+    "cmd_head": "echo BDEPLOY_BEGIN; timeout 30 python3 -c \"import base64;ope"
+  }
+}
