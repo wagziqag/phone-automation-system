@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:06:38Z",
+  "schema_version": "2",
+  "cmd_id": "afbffab21cb0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "afbffab21cb0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165O_BEGIN]\n[V165O_BEGIN]\nThu Dec 31 05:06:32 CST 2026\n[PING2]\n[18920_ERR] ConnectionRefusedError\n[LXPS]\nroot          3127     1   21908  10924 poll_schedule_timeout b605e440 S python3\nroot          3128     1   12064   5432 hrtimer_nanosleep ae84f068 S python3\nroot          3136  3128   23448   9268 hrtimer_nanosleep abdcd068 S python3\nroot          3137  3128   76044  26328 0            a9a0c068 R python3\n[LXEP]\nhealth:200 cfg:200 dev:200 desk:200 reload:200 \n[V165O_END]\n[V165O_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:06:33Z",
+    "elapsed_ms": 687,
+    "cmd_sha256": "bc76870d837af7c4",
+    "cmd_len": 574,
+    "cmd_head": "echo [V165O_BEGIN]; echo [V165O_BEGIN]; date; echo [PING2]; "
+  }
+}
