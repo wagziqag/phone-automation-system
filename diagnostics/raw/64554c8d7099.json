@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:44:02Z",
+  "schema_version": "2",
+  "cmd_id": "64554c8d7099",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "64554c8d7099",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V158G_BEGIN]\n[V158G_BEGIN]\n[INSTALL] 1 adb: failed to install /data/data/com.termux/files/home/capsule/build/capsule.apk: Failure [INSTALL_FAILED_VERSION_DOWNGRADE]\nPerforming Streamed Install\n[VER] versionCode=9999 minSdk=26 targetSdk=27\n[PATH] package:/data/app/com.lx04.capsule-gQduJ5Iyn5KEkizht7zfUQ==/base.apk\n[LX] 18917/cfg (200, 174)\n[LX] 18917/dev (200, 24)\n[LX] 18917/desk (200, 24)\n[LX] 18917/reload (200, 24)\n[LX] 18911/health ('URLError', 0)\n[LX] 18912/health ('HTTPError', 0)\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] com.termux 0\n[V158G_END]\nEND\n[V158G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:43:56Z",
+    "elapsed_ms": 7010,
+    "cmd_sha256": "0515a2866cd9bcb0",
+    "cmd_len": 1195,
+    "cmd_head": "echo [V158G_BEGIN]; echo [V158G_BEGIN]; timeout 80 python3 -"
+  }
+}
