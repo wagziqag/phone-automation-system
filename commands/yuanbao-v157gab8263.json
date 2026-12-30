@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V157G_BEGIN]; echo [V157G_BEGIN]; timeout 40 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\nK=(\"CapsuleMenu\",\"CapsuleView\",\"addView\",\"updateViewLayout\",\"WindowManager\",\"LayoutParams\",\"onTouch\",\"ACTION_MOVE\",\"setOnClickListener\",\"setOnLongClickListener\",\"toggleNavMenu\",\"MenuEdit\",\"navDo\",\"cap.nav.off\",\"boot unify\")\nfor root in (\"capsule/src\",\"capsule_clean_v105/src\"):\n S=H+\"/\"+root\n print(\"[ROOT]\",root,os.path.isdir(S))\n n=0\n for base,ds,fs in os.walk(S):\n  for f in sorted(fs):\n   if not f.endswith(\".java\"):continue\n   q=base+\"/\"+f;t=open(q,encoding=\"utf-8\",errors=\"replace\").read();v=[k for k in K if k in t]\n   if v:print(\"[J]\",f,len(t),\",\".join(v)[:130]);n+=1\n print(\"[N]\",n)\n' </dev/null; echo [V157G_END]; echo END; echo [V157G_END]; echo END"
+}
