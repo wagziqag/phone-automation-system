@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:32:53Z",
+  "schema_version": "2",
+  "cmd_id": "0d7e95f504b5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0d7e95f504b5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V170C_BEGIN]\n[PUSH_SD]\n/data/data/com.termux/files/home/capsule/build/capsule.apk: 1 file pushed, 0 skipped. 79.7 MB/s (418877 bytes in 0.005s)\n[INSTALL]\nPerforming Streamed Install\nSuccess\n[VER]\n    versionCode=60 minSdk=26 targetSdk=27\n    versionName=60-always\n    lastUpdateTime=2026-12-31 06:32:46\n[PM]\npackage:/data/app/com.lx04.capsule-UpEYa0HMhFSaDVzeRSMGpA==/base.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:32:50Z",
+    "elapsed_ms": 4050,
+    "cmd_sha256": "1d12988c18e7125e",
+    "cmd_len": 460,
+    "cmd_head": "echo [V170C_BEGIN]; echo [PUSH_SD]; timeout 20 adb push $HOM"
+  }
+}
