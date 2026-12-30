@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:58:25Z",
+  "schema_version": "2",
+  "cmd_id": "060880bc6de5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "060880bc6de5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V156E_BEGIN]\n[V156E_BEGIN]\n[P] 18920 ('TimeoutError', '')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-sma')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-')\n[P] 18917 (200, 'ok')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 6749, \"hits\": 0, \"last_rms\":')\n[P] 1883 ('RemoteDisconnected', '')\n[P] 18919 ('URLError', '')\n[P] 18911 ('URLError', '')\n[P] 18912 ('URLError', '')\n[LINKD] 2894 129779\n[K] WAKE_ASR 47 ['13:52:17 WAKE_ASR 豆豆豆包']\n[K] SAYr 8 ['13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[K] LX EV PLAY 205 ['13:52:21 LX EV PLAY 115']\n[K] ROLE PLAYER 10 ['14:46:06 ROLE PLAYER <- 192.168.43.103:54836']\n[K] pcm  438 ['14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103']\n[K] ASRPOLL err 55 ['12:30:55 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")']\n[V156E_END]\nEND\n[V156E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:58:18Z",
+    "elapsed_ms": 2219,
+    "cmd_sha256": "a075a02431010e76",
+    "cmd_len": 791,
+    "cmd_head": "echo [V156E_BEGIN]; echo [V156E_BEGIN]; timeout 45 python3 -"
+  }
+}
