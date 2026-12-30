@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:17:38Z",
+  "schema_version": "2",
+  "cmd_id": "5f675cca9532",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5f675cca9532",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V169F_BEGIN]\n[L2D]\n[CAPV]\n[BOOT]\nEND\n",
+    "stderr": "grep: /data/data/com.termux/files/home/capsule/src/L2DOverlayService.java: No such file or directory\ngrep: /data/data/com.termux/files/home/capsule/src/CapsuleView.java: No such file or directory\ngrep: /data/data/com.termux/files/home/capsule/src/BootReceiver.java: No such file or directory\n",
+    "timestamp": "2026-12-30T22:17:31Z",
+    "elapsed_ms": 74,
+    "cmd_sha256": "00079bb660341a06",
+    "cmd_len": 554,
+    "cmd_head": "echo [V169F_BEGIN]; echo [L2D]; timeout 10 grep -nE \"TYPE_|F"
+  }
+}
