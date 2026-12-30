@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "437ee97393f0",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "OPSGO_BEGIN\nP0\nP1\nP2\nB64 0\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import base64,zlib;open('/data/data/com.termux/files/home/.ops.py','wb').write(zlib.decompress(base64.b64decode(open('/data/data/com.termux/files/home/.opsb.all').read())))\nDECOMP 0\nDRY\nCONFIRM\nWEB_OPS 0\nWEB_V3 1\nWEB_BYTES 325716\nKEEP_SCRIPTS 26\nKEEP_DATATAB 45\nITEMS 2\nCFG 200\nPING \"alipay_running\": true\nOPSGO_END\n",
+  "output_b64": "T1BTR09fQkVHSU4KUDAKUDEKUDIKQjY0IDAKVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAxLCBpbiA8bW9kdWxlPgogICAgaW1wb3J0IGJhc2U2NCx6bGliO29wZW4oJy9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5vcHMucHknLCd3YicpLndyaXRlKHpsaWIuZGVjb21wcmVzcyhiYXNlNjQuYjY0ZGVjb2RlKG9wZW4oJy9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lLy5vcHNiLmFsbCcpLnJlYWQoKSkpKQpERUNPTVAgMApEUlkKQ09ORklSTQpXRUJfT1BTIDAKV0VCX1YzIDEKV0VCX0JZVEVTIDMyNTcxNgpLRUVQX1NDUklQVFMgMjYKS0VFUF9EQVRBVEFCIDQ1CklURU1TIDIKQ0ZHIDIwMApQSU5HICJhbGlwYXlfcnVubmluZyI6IHRydWUKT1BTR09fRU5ECg==",
+  "stderr": "/data/data/com.termux/files/usr/bin/sh: 3: cannot open /data/data/com.termux/files/home/.opsb.p0: No such file\n/data/data/com.termux/files/usr/bin/sh: 3: cannot open /data/data/com.termux/files/home/.opsb.p1: No such file\n/data/data/com.termux/files/usr/bin/sh: 3: cannot open /data/data/com.termux/files/home/.opsb.p2: No such file\ncat: /data/data/com.termux/files/home/.opsb.p0: No such file or directory\ncat: /data/data/com.termux/files/home/.opsb.p1: No such file or directory\ncat: /data/data/com.termux/files/home/.opsb.p2: No such file or directory\n",
+  "received_at": "2026-12-30T05:38:05Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
