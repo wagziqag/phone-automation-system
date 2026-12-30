@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:30:23Z",
+  "schema_version": "2",
+  "cmd_id": "6fb56d0d6043",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6fb56d0d6043",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V173D_BEGIN]\n[RC] 0\nclasses: 252\n[4] d8 (tools 35)\n[4b] verify classes\n  OK   RecServer\n  OK   RecProbe\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 410179\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 07:30 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\nfb9a3a6a6137cff13b4be16f124105afa27c1fff1d688a50c80a84220518dce2  build/capsule.apk\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 07:30 build/capsule.apk\n[DEX_STRINGS]\ncom.termux.RUN_COMMAND 0\nlx_boot.sh 0\nlx_boot.ping 0\nTermuxActivity 0\nrevive_skipped 0\nport_busy_yield 0\nREFACTOR_V173 0\n[SIGN]\nSigner #1 certificate DN: CN=lx04\nSigner #1 certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\nSigner #1 certificate SHA-1 digest: c1b9c80c16ad9bc46efef98cd3a5e687c97edaec\nSigner #1 certificate MD5 digest: 8989ef9a295f799e78676a0d786f9f03\n[CLASSES]\n252\n[PERM]\n7\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:30:20Z",
+    "elapsed_ms": 13242,
+    "cmd_sha256": "65de69e42d6b0e36",
+    "cmd_len": 654,
+    "cmd_head": "echo [V173D_BEGIN]\ncd $HOME/capsule\nPATH=$PREFIX/bin:$PATH t"
+  }
+}
