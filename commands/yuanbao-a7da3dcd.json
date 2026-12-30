@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169C_BEGIN]; echo [B8]; timeout 10 python3 -c \"print(open(\\\"\\$HOME/capsule/build8.sh\\\").read()[:2800])\"; echo [MF]; timeout 10 python3 -c \"\nimport re\ns=open(\\\"\\$HOME/capsule/AndroidManifest.xml\\\").read()\nprint(\\\"LEN\\\",len(s))\nfor L in s.splitlines():\n if any(k in L for k in (\\\"uses-permission\\\",\\\"<activity\\\",\\\"<service\\\",\\\"<receiver\\\",\\\"android:name\\\")):print(L.strip()[:150])\n\"; echo END",
+  "cmd": "echo [V169C_BEGIN]; echo [B8]; timeout 10 python3 -c \"print(open(\\\"\\$HOME/capsule/build8.sh\\\").read()[:2800])\"; echo [MF]; timeout 10 python3 -c \"\nimport re\ns=open(\\\"\\$HOME/capsule/AndroidManifest.xml\\\").read()\nprint(\\\"LEN\\\",len(s))\nfor L in s.splitlines():\n if any(k in L for k in (\\\"uses-permission\\\",\\\"<activity\\\",\\\"<service\\\",\\\"<receiver\\\",\\\"android:name\\\")):print(L.strip()[:150])\n\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:15:16Z",
+  "request_id": "a7da3dcd-cb61-481f-abef-26ba57c81f29"
+}
