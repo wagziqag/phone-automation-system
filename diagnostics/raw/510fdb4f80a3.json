@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:01:37Z",
+  "schema_version": "2",
+  "cmd_id": "510fdb4f80a3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "510fdb4f80a3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V152B_BEGIN]\n[V152B_BEGIN]\n[CAP] ['package:/data/app/com.lx04.capsule-lgBH4ud-VlC3lmgWGJLexA==/base.apk=com.lx04.capsule']\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] mosquitto 0\n[RES] avatar.html MISS\n[RES] world_bridge.js MISS\n[RES] desktop_v3.html MISS\n[RES] ctl.js MISS\n[RES] models.json MISS\n[RES] boot.json MISS\n[RES] pose.json MISS\n[RES] haru/ MISS\n[F] perm.json -rw-rw---- 1 u0_a56 sdcard_rw 73 2026-12-30 10:47 /sdcard/Android/data/com.lx04.capsule/files/perm.json\n[F] world.json -rw-rw---- 1 u0_a56 sdcard_rw 322 2026-12-30 13:58 /sdcard/Android/data/com.lx04.capsule/files/world.json\n[F] interact.json -rw-rw---- 1 u0_a56 sdcard_rw 164 2026-12-30 04:47 /sdcard/Android/data/com.lx04.capsule/files/interact.json\n[F] conf/SCENE_ROUTE.json ls: /sdcard/Android/data/com.lx04.capsule/files/conf/SCENE_ROUTE.json: No such file or directory\n[V152B_END]\nEND\n[V152B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:01:26Z",
+    "elapsed_ms": 2363,
+    "cmd_sha256": "ccb7fa438852bf31",
+    "cmd_len": 1075,
+    "cmd_head": "echo [V152B_BEGIN]; echo [V152B_BEGIN]; timeout 45 python3 -"
+  }
+}
