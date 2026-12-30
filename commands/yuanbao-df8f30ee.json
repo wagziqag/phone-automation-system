@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LG3_BEGIN\ntimeout 50 python3 -c '\nimport json\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\npy=open(D+\"/explore_server.py\",errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nseg=py[70800:74200]\nfor i,L in enumerate(seg.split(\"\\n\")):\n print(\"L%04d\"%i,E(L)[:190])\n' </dev/null 2>&1 | head -90\necho LG3_END",
+  "cmd": "echo LG3_BEGIN\ntimeout 50 python3 -c '\nimport json\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\npy=open(D+\"/explore_server.py\",errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nseg=py[70800:74200]\nfor i,L in enumerate(seg.split(\"\\n\")):\n print(\"L%04d\"%i,E(L)[:190])\n' </dev/null 2>&1 | head -90\necho LG3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T07:32:31Z",
+  "request_id": "df8f30ee-e82e-46b6-a780-7ccdcc5e33fc"
+}
