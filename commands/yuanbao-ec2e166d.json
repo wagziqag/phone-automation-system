@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo ALLPRE_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; for f in enable_rpc_observe.sh restore_rpc_observe.sh namespace_bridge_check.sh dual_chain_verify.sh dod_verify.sh sesame_build_probe.sh; do echo \"F_$f $([ -f $B/$f ] && echo Y || echo N)\"; done; echo CFG0 $(timeout 6 grep -oiE \".explore_rpc_observe.[^,}]*\" /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json </dev/null 2>/dev/null | head -1); echo POOL $(timeout 6 grep -c AP-cand $B/../serve-debug/state/proposals.active.json </dev/null 2>/dev/null; true); echo ALIGN $([ -f $B/feature_field_alignment.json ] && echo Y || echo N); echo FULL $([ -f $B/namespace_bridge_full.json ] && echo Y || echo N); echo UI $([ -f $B/debug_console_ui.html ] && echo Y || echo N); echo ROOT $(timeout 6 su -c \"id -u\" </dev/null 2>/dev/null); echo END",
+  "cmd": "echo ALLPRE_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; for f in enable_rpc_observe.sh restore_rpc_observe.sh namespace_bridge_check.sh dual_chain_verify.sh dod_verify.sh sesame_build_probe.sh; do echo \"F_$f $([ -f $B/$f ] && echo Y || echo N)\"; done; echo CFG0 $(timeout 6 grep -oiE \".explore_rpc_observe.[^,}]*\" /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json </dev/null 2>/dev/null | head -1); echo POOL $(timeout 6 grep -c AP-cand $B/../serve-debug/state/proposals.active.json </dev/null 2>/dev/null; true); echo ALIGN $([ -f $B/feature_field_alignment.json ] && echo Y || echo N); echo FULL $([ -f $B/namespace_bridge_full.json ] && echo Y || echo N); echo UI $([ -f $B/debug_console_ui.html ] && echo Y || echo N); echo ROOT $(timeout 6 su -c \"id -u\" </dev/null 2>/dev/null); echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:06:59Z",
+  "request_id": "ec2e166d-a8be-48c4-93cb-cc243360b6c2"
+}
