@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102L_BEGIN; echo DIRECT; grep -inE \"adb|push|18920|model|scp|tar|base64|part|recv|LX04\" $HOME/direct_model.sh 2>/dev/null|head -18|cut -c1-140|base64 -w0; echo; echo CHECK; grep -inE \"adb|model|onnx|sha|ls|LX04\" $HOME/lx04-model-check.sh 2>/dev/null|head -14|cut -c1-140|base64 -w0; echo; echo LDP; sed -n \"36,50p\" $HOME/linkd.py 2>/dev/null|base64 -w0; echo; echo YB_P102L_END; echo YB_P102L_SEND_END",
+  "cmd": "echo YB_P102L_BEGIN; echo DIRECT; grep -inE \"adb|push|18920|model|scp|tar|base64|part|recv|LX04\" $HOME/direct_model.sh 2>/dev/null|head -18|cut -c1-140|base64 -w0; echo; echo CHECK; grep -inE \"adb|model|onnx|sha|ls|LX04\" $HOME/lx04-model-check.sh 2>/dev/null|head -14|cut -c1-140|base64 -w0; echo; echo LDP; sed -n \"36,50p\" $HOME/linkd.py 2>/dev/null|base64 -w0; echo; echo YB_P102L_END; echo YB_P102L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:22:01Z",
+  "request_id": "f8aab417-abd4-4c53-9474-961e43016b3a"
+}
