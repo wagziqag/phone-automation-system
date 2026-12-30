@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:11:18Z",
+  "schema_version": "2",
+  "cmd_id": "534c1b5fbf27",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "534c1b5fbf27",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P113D_BEGIN\nP\n  File \"<string>\", line 1\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 0, \"hits\": 0, \"last_rms\": 0.0, \"vad_rms\": 600}UP\n24254.58 24048.17\nLX\n/system/bin/sh: /data/data/com.termux/files/usr/bin/python3: not found\nYB_P113D_END\nYB_P113D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:11:12Z",
+    "elapsed_ms": 563,
+    "cmd_sha256": "fd0f8c5f633276fe",
+    "cmd_len": 668,
+    "cmd_head": "echo YB_P113D_BEGIN; echo P; python3 -c \"import socket;s=soc"
+  }
+}
