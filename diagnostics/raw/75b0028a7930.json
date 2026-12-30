@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:52:01Z",
+  "schema_version": "2",
+  "cmd_id": "75b0028a7930",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "75b0028a7930",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P97L_BEGIN\nKWA\nLIB\ntotal 80\n-rw-rw-rw- 1 root   root      68 2026-12-30 09:15 kw1.txt\n-rw-r--r-- 1 u0_a44 u0_a44    36 2026-12-08 11:30 kw1.txt.bak1\n-rw-rw-rw- 1 u0_a44 u0_a44   108 2026-12-30 09:15 kw1.txt.bak_YB96_20261230\n-rw-rw-rw- 1 root   root      68 2026-12-29 14:36 kw1.txt.bak_aw\n-rw-r--r-- 1 root   root      36 2026-12-22 07:02 kw1.txt.bak_xiaoai\n-rw-rw-rw- 1 u0_a44 u0_a44    74 2026-12-01 18:27 kw2.txt\n-rw-rw-rw- 1 root   root      36 2026-12-22 09:06 kw_ai.txt\n-rw-rw-rw- 1 u0_a44 u0_a44 48949 2026-12-01 18:31 xa.log\nWT\nMTItMjkgMTk6NDM6MTQuNTAxIFcvUHJvY2Vzc0tpbGxlciggIDIxMyk6IFNlbmRpbmcgSW50ZXJydXB0IHRvIHByb2Nlc3MgMzM0OQoxMi0yOSAxOTo0MzoxNC41MDEgRS9Qcm9jZXNzS2lsbGVyKCAgMjEzKTogUHJvY2VzcyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9weXRob24zICgzMzgyKSBoYXMgb3BlbiBmaWxlIC9zdG9yYWdlL2VtdWxhdGVkLzAvTFgwNC9rd3NkX2d1YXJkLm91dAoxMi0yOSAxOTo0MzoxNC41MDEgVy9Qcm9jZXNzS2lsbGVyKCAgMjEzKTogU2VuZGluZyBJbnRlcnJ1cHQgdG8gcHJvY2VzcyAzMzgyCg==\nK90\n111\nYB_P97L_END\nYB_P97L_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:51:56Z",
+    "elapsed_ms": 691,
+    "cmd_sha256": "622fd369cd1177ff",
+    "cmd_len": 589,
+    "cmd_head": "echo YB_P97L_BEGIN; echo KWA; timeout 8 adb exec-out \"ls -l "
+  }
+}
