@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:19:28Z",
+  "schema_version": "2",
+  "cmd_id": "fdc700749acd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fdc700749acd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163C_BEGIN]\n[V163C_BEGIN]\n[BAK] 1397 sha12 a61224007afc\n[NEW] 1408 sha12 ed98c39cbc54\n[L] 3 ext.kotlin_version = '2.3.0' // FIX_V163\n[L] 18 classpath \"com.android.tools.build:gradle:8.9.3\"\n[L] 20 classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n[L] 21 classpath \"org.jetbrains.kotlin:kotlin-android-extensions:$kotlin_version\"\n[V163C_END]\n[V163C_END]\nEND\n",
+    "stderr": "<string>:10: SyntaxWarning: \"\\$\" is an invalid escape sequence. Such sequences will not work in the future. Did you mean \"\\\\$\"? A raw string is also an option.\n",
+    "timestamp": "2026-12-30T13:19:21Z",
+    "elapsed_ms": 120,
+    "cmd_sha256": "da2c4bef4dfd90a6",
+    "cmd_len": 1161,
+    "cmd_head": "echo [V163C_BEGIN]; echo [V163C_BEGIN]; python3 -c '\nimport "
+  }
+}
