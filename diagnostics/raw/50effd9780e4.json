@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:27:06Z",
+  "schema_version": "2",
+  "cmd_id": "50effd9780e4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "50effd9780e4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V151G_BEGIN]\n[V151G_BEGIN]\nls: /data/data/com.termux/files/home/LX/mosquitto.conf: No such file or directory\n-rw-r--r-- 1 u0_a44 u0_a44 615 2026-12-02 10:55 /data/data/com.termux/files/home/mqtt_launch.py\n-rwxr-xr-x 1 u0_a44 u0_a44 439 2026-12-02 12:02 /data/data/com.termux/files/home/mqtt_wake.sh\n[V151G_END]\nEND\n[V151G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:27:03Z",
+    "elapsed_ms": 515,
+    "cmd_sha256": "5e85fceff4d168ee",
+    "cmd_len": 274,
+    "cmd_head": "echo [V151G_BEGIN]; echo [V151G_BEGIN]; timeout 30 adb shell"
+  }
+}
