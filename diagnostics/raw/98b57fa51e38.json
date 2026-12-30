@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:41:28Z",
+  "schema_version": "2",
+  "cmd_id": "98b57fa51e38",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "98b57fa51e38",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SRVRE_BEGIN\nOLD_PIDS [12062]\nTERM 12062\nNEW_PID 15253\nPING {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798594881, \"alipay_running\": false, \"java\": {\"ok\": false, \"error\": \"alipay_not_running\", \"hint\":\nCFG_KEYS\nSRVRE_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:41:21Z",
+    "elapsed_ms": 8291,
+    "cmd_sha256": "2f1e150cf3f0ec18",
+    "cmd_len": 1233,
+    "cmd_head": "echo SRVRE_BEGIN; timeout 30 python3 -c \"\nimport os,signal,t"
+  }
+}
