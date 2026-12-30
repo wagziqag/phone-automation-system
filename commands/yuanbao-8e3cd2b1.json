@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P103G_BEGIN; echo CAP; timeout 12 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; head -c 160 /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|head -c 60|base64 -w0; echo; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -1\"; echo YB_P103G_END; echo YB_P103G_SEND_END",
+  "cmd": "echo YB_P103G_BEGIN; echo CAP; timeout 12 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; head -c 160 /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|head -c 60|base64 -w0; echo; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -1\"; echo YB_P103G_END; echo YB_P103G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T08:54:39Z",
+  "request_id": "8e3cd2b1-9f41-4f1d-b862-b4e0d41929fd"
+}
