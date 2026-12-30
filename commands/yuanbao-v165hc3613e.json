@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165H_BEGIN]; echo [V165H_BEGIN]; S=$HOME/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_armeabi-v7a.apk; timeout 150 adb push $S /sdcard/zt_v165_armeabi.apk 2>&1 | tail -2; echo [READBACK]; timeout 9 adb shell ls -l /sdcard/zt_v165_armeabi.apk 2>/dev/null; echo [V165H_END]; echo [V165H_END]; echo END"
+}
