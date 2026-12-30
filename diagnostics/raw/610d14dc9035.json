@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:32:35Z",
+  "schema_version": "2",
+  "cmd_id": "610d14dc9035",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "610d14dc9035",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155F_BEGIN]\n[V155F_BEGIN]\n[APPLIED] True True sha12=fc7c583b5b21\n[BAK] True 1044\n[L] 13 # FIX_V155 端口已活即跳过误判重启，堵住 Errno98 空转\n[L] 14 if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1 && ! $PREFIX/bin/python3 -c \"import urllib.request as u;u.urlopen('http:/\n[L] 18 if ! $PREFIX/bin/pgrep -f 'python3 .*edge_tts_server\\.py' > /dev/null 2>&1; then\n[V155F_END]\nEND\n[V155F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:32:25Z",
+    "elapsed_ms": 109,
+    "cmd_sha256": "ee47b85690e451a1",
+    "cmd_len": 1381,
+    "cmd_head": "echo [V155F_BEGIN]; echo [V155F_BEGIN]; timeout 45 python3 -"
+  }
+}
