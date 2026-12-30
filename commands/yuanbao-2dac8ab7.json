@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99A_BEGIN; echo MOSQ; ps -A 2>/dev/null|grep -i mosquitto|head -4|cut -c1-110; echo PORT; python3 -c \"import socket;s=socket.socket();s.settimeout(1);print(1883,s.connect_ex((\\\"127.0.0.1\\\",1883)));s.close()\"; echo CONF; grep -inE \"listener|allow_anonymous|port\" $HOME/mosquitto.conf $HOME/.config/mosquitto.conf 2>/dev/null|head -8|base64 -w0; echo; echo SCRIPTS; grep -rilE \"1883|mosquitto|GOOUUU|esp32s3-cam|mqtt\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -14|base64 -w0; echo; echo TOPICS; grep -rhoE \"[\\x27\\x22][a-zA-Z0-9_/+#-]{3,40}[\\x27\\x22]\" $HOME/*mqtt*.py 2>/dev/null|sort -u|head -18|base64 -w0; echo; echo YB_P99A_END; echo YB_P99A_SEND_END",
+  "cmd": "echo YB_P99A_BEGIN; echo MOSQ; ps -A 2>/dev/null|grep -i mosquitto|head -4|cut -c1-110; echo PORT; python3 -c \"import socket;s=socket.socket();s.settimeout(1);print(1883,s.connect_ex((\\\"127.0.0.1\\\",1883)));s.close()\"; echo CONF; grep -inE \"listener|allow_anonymous|port\" $HOME/mosquitto.conf $HOME/.config/mosquitto.conf 2>/dev/null|head -8|base64 -w0; echo; echo SCRIPTS; grep -rilE \"1883|mosquitto|GOOUUU|esp32s3-cam|mqtt\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -14|base64 -w0; echo; echo TOPICS; grep -rhoE \"[\\x27\\x22][a-zA-Z0-9_/+#-]{3,40}[\\x27\\x22]\" $HOME/*mqtt*.py 2>/dev/null|sort -u|head -18|base64 -w0; echo; echo YB_P99A_END; echo YB_P99A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:43:10Z",
+  "request_id": "2dac8ab7-51a8-4672-9aa4-d0d46f09ef52"
+}
