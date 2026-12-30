@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:46:49Z",
+  "schema_version": "2",
+  "cmd_id": "d6bbb3038f66",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d6bbb3038f66",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95L_BEGIN\nCFG\n{\"mode\": \"auto\", \"max\": 6, \"sid\": 11, \"threads\": 4}\nV24\n18\nHOOKCONF\ndjI1LmpzClYyNV9SRUFEWQo=\nEV\n-rw-rw---- 1 root sdcard_rw 981 2026-12-30 04:12 /sdcard/MiKO/v20.ev\n-rw-rw---- 1 root sdcard_rw 147 2026-12-30 04:46 /sdcard/MiKO/v21.ev\n-rw-rw---- 1 root sdcard_rw 183 2026-12-30 08:43 /sdcard/MiKO/v22.ev\n-rw-rw---- 1 root sdcard_rw 213 2026-12-30 06:09 /sdcard/MiKO/v23.ev\n-rw-rw---- 1 root sdcard_rw 243 2026-12-30 07:32 /sdcard/MiKO/v24.ev\n-rw-rw---- 1 root sdcard_rw  50 2026-12-30 08:44 /sdcard/MiKO/v25.ev\nYB_P95L_END\nYB_P95L_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:46:43Z",
+    "elapsed_ms": 372,
+    "cmd_sha256": "b7489b238f485934",
+    "cmd_len": 473,
+    "cmd_head": "echo YB_P95L_BEGIN; echo CFG; cat $HOME/tts_cfg.json 2>/dev/"
+  }
+}
