@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SW_IMPL3_BEGIN; H=/data/data/com.termux/files/home; J=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- EXT_BRANCH ---\"; timeout 12 grep -nE \"isEnabled|Enabled\\(|rpcObserve|dexProbe|registry|versionAdapter|telemetry|jshook|reward|snapshot|autoResearch|railHumanAck|case \\\"\" $J/extension/ExtensionModule.java </dev/null 2>/dev/null | head -60; echo \"--- PY_CONSUMERS ---\"; for k in featureMapping cooldownEnabled defensiveParse notificationUi webUi tuiMenu debugModeConfirmed autoPropose auditRequired versionWatchdog debugRpc captureRpc pollInterval; do echo \"$k $(timeout 10 grep -c \"$k\" $D </dev/null 2>/dev/null)\"; done; echo SW_IMPL3_END",
+  "cmd": "echo SW_IMPL3_BEGIN; H=/data/data/com.termux/files/home; J=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- EXT_BRANCH ---\"; timeout 12 grep -nE \"isEnabled|Enabled\\(|rpcObserve|dexProbe|registry|versionAdapter|telemetry|jshook|reward|snapshot|autoResearch|railHumanAck|case \\\"\" $J/extension/ExtensionModule.java </dev/null 2>/dev/null | head -60; echo \"--- PY_CONSUMERS ---\"; for k in featureMapping cooldownEnabled defensiveParse notificationUi webUi tuiMenu debugModeConfirmed autoPropose auditRequired versionWatchdog debugRpc captureRpc pollInterval; do echo \"$k $(timeout 10 grep -c \"$k\" $D </dev/null 2>/dev/null)\"; done; echo SW_IMPL3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:09:48Z",
+  "request_id": "199a6133-f3a1-4ff8-833a-de7a5d467dff"
+}
