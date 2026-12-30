@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110C_BEGIN; echo CLEAN; cat $HOME/capsule_clean_v105/CLEAN_MANIFEST.json 2>/dev/null|base64 -w0; echo; echo BASE; ls -la $HOME/v42_base.apk $HOME/cap.apk 2>/dev/null|cut -c1-110|base64 -w0; echo; echo DEXCLS; python3 -c \"\nimport zipfile;z=zipfile.ZipFile(\\\"$HOME/cap.apk\\\");d=z.read([n for n in z.namelist() if n.endswith(\\\".dex\\\")][0]);\nfor k in [b\\\"CtlServer\\\",b\\\"CapsuleMenu\\\",b\\\"L2DOverlay\\\",b\\\"/desk\\\",b\\\"unknown\\\",b\\\"nf\\\"]: print(k.decode(),d.count(k))\"; echo YB_P110C_END; echo YB_P110C_SEND_END",
+  "cmd": "echo YB_P110C_BEGIN; echo CLEAN; cat $HOME/capsule_clean_v105/CLEAN_MANIFEST.json 2>/dev/null|base64 -w0; echo; echo BASE; ls -la $HOME/v42_base.apk $HOME/cap.apk 2>/dev/null|cut -c1-110|base64 -w0; echo; echo DEXCLS; python3 -c \"\nimport zipfile;z=zipfile.ZipFile(\\\"$HOME/cap.apk\\\");d=z.read([n for n in z.namelist() if n.endswith(\\\".dex\\\")][0]);\nfor k in [b\\\"CtlServer\\\",b\\\"CapsuleMenu\\\",b\\\"L2DOverlay\\\",b\\\"/desk\\\",b\\\"unknown\\\",b\\\"nf\\\"]: print(k.decode(),d.count(k))\"; echo YB_P110C_END; echo YB_P110C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:04:40Z",
+  "request_id": "596d9697-dff5-4b9c-8b6f-bdf55354bb7b"
+}
