@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P111J_BEGIN; echo ERRCTX; grep -n -B3 -A3 \"\\\"err\\\"\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -10|cut -c1-150|base64 -w0; echo; echo ELSE; grep -n \"resp = \\\"{\\\\\\\\\\\"ok\\\\\\\\\\\":0\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -5|cut -c1-150|base64 -w0; echo; echo YB_P111J_END; echo YB_P111J_SEND_END",
+  "cmd": "echo YB_P111J_BEGIN; echo ERRCTX; grep -n -B3 -A3 \"\\\"err\\\"\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -10|cut -c1-150|base64 -w0; echo; echo ELSE; grep -n \"resp = \\\"{\\\\\\\\\\\"ok\\\\\\\\\\\":0\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -5|cut -c1-150|base64 -w0; echo; echo YB_P111J_END; echo YB_P111J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:13:32Z",
+  "request_id": "a084a661-5ec8-424f-8ad1-ce5c88c43906"
+}
