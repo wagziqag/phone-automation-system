@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114C_BEGIN; echo WAKECHAIN; for f in $HOME/kw1.txt $HOME/keywords.txt $HOME/on_wake.sh $HOME/mqtt_wake.sh $HOME/conf/mqtt_wake.sh; do [ -f \"$f\" ] && { echo F=$f; head -c 260 \"$f\"; }; done|base64 -w0; echo; echo KEEPER; grep -rlnE \"wake.req|lx04/wake|pcmd.sh|hook_keep|service.d|98-lx-hook\" $HOME/*.sh $HOME/*.py 2>/dev/null|head -14|base64 -w0; echo; echo YB_P114C_END; echo YB_P114C_SEND_END",
+  "cmd": "echo YB_P114C_BEGIN; echo WAKECHAIN; for f in $HOME/kw1.txt $HOME/keywords.txt $HOME/on_wake.sh $HOME/mqtt_wake.sh $HOME/conf/mqtt_wake.sh; do [ -f \"$f\" ] && { echo F=$f; head -c 260 \"$f\"; }; done|base64 -w0; echo; echo KEEPER; grep -rlnE \"wake.req|lx04/wake|pcmd.sh|hook_keep|service.d|98-lx-hook\" $HOME/*.sh $HOME/*.py 2>/dev/null|head -14|base64 -w0; echo; echo YB_P114C_END; echo YB_P114C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:03:08Z",
+  "request_id": "2233ce4b-e03c-4046-b25e-10372aba7159"
+}
