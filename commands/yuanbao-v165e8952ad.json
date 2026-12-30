@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165E_BEGIN]; echo [V165E_BEGIN]; echo [DEVPKG]; timeout 9 adb shell dumpsys package com.termux 2>/dev/null | grep -iE 'versionCode|versionName|Signatures|signature' | head -8; echo [KEY]; find $HOME/zt-src -maxdepth 3 \\( -name '*.jks' -o -name '*.keystore' \\) -exec ls -l {} \\; 2>/dev/null | head -10; echo [SIGNCFG]; grep -n 'signingConfig\\|storeFile\\|debug.keystore' $HOME/zt-src/app/build.gradle | head -8; echo [V165E_END]; echo [V165E_END]; echo END"
+}
