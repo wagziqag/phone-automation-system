@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo REG1_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug/explore_server.py; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo \"--- SAVECFG_CALLERS ---\"; timeout 12 grep -n \"save_config(\" $D </dev/null 2>/dev/null | head -22; echo \"--- RETURN_DEPENDENTS ---\"; timeout 12 sed -n \"6135,6145p\" $D </dev/null 2>/dev/null; echo \"--- API_SAVE_RET ---\"; timeout 12 sed -n \"3080,3090p\" $D </dev/null 2>/dev/null; echo \"--- CFG_LIVE_KEYS ---\"; timeout 12 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -oE \"\\\"(railAck|termuxBridge|featureMapping|rpcObserve|explore_feature_adapter|explore_termux_bridge|explore_rail_ack)\\\":(true|false)\" | tr \"\\n\" \",\"; echo; echo \"--- DISK0 ---\"; timeout 10 grep -oE \"explore_[a-z_]+\" $S/config/explore_config.json </dev/null 2>/dev/null | tr \"\\n\" \",\"; echo; echo \"--- EXT_JSON ---\"; timeout 10 cat $S/config/extensions.json </dev/null 2>/dev/null | head -c 700; echo REG1_END",
+  "cmd": "echo REG1_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug/explore_server.py; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo \"--- SAVECFG_CALLERS ---\"; timeout 12 grep -n \"save_config(\" $D </dev/null 2>/dev/null | head -22; echo \"--- RETURN_DEPENDENTS ---\"; timeout 12 sed -n \"6135,6145p\" $D </dev/null 2>/dev/null; echo \"--- API_SAVE_RET ---\"; timeout 12 sed -n \"3080,3090p\" $D </dev/null 2>/dev/null; echo \"--- CFG_LIVE_KEYS ---\"; timeout 12 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -oE \"\\\"(railAck|termuxBridge|featureMapping|rpcObserve|explore_feature_adapter|explore_termux_bridge|explore_rail_ack)\\\":(true|false)\" | tr \"\\n\" \",\"; echo; echo \"--- DISK0 ---\"; timeout 10 grep -oE \"explore_[a-z_]+\" $S/config/explore_config.json </dev/null 2>/dev/null | tr \"\\n\" \",\"; echo; echo \"--- EXT_JSON ---\"; timeout 10 cat $S/config/extensions.json </dev/null 2>/dev/null | head -c 700; echo REG1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T03:59:35Z",
+  "request_id": "f14f7bdb-90ec-4329-8417-fc2f39e35a29"
+}
