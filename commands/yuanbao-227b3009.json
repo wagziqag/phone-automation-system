@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P106B_BEGIN; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 90; echo D; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 90; echo S; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo P; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(40).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 125; echo L; timeout 9 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo YB_P106B_END; echo YB_P106B_SEND_END",
+  "cmd": "echo YB_P106B_BEGIN; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 90; echo D; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 90; echo S; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo P; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(40).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 125; echo L; timeout 9 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo YB_P106B_END; echo YB_P106B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T10:44:31Z",
+  "request_id": "227b3009-2da7-43e3-a229-4a639ed85301"
+}
