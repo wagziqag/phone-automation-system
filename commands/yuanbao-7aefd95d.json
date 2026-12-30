@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114D_BEGIN; echo PING; python3 -c \"import socket;s=socket.create_connection((\\x27127.0.0.1\\x27,18920),3);s.sendall(b\\x27PING\\\\n\\x27);print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo UP; timeout 9 adb exec-out cat /proc/uptime; echo WIN; timeout 12 adb exec-out \"dumpsys window|grep -E \\\"mAlertWindowSurfaces|mAppOverlaySurfaces|mResumedActivity|mNumWindow\\\"|head -6\" 2>&1|head -6; echo PKG; timeout 9 adb exec-out \"pm path com.lx04.capsule\" 2>&1|head -2; echo YB_P114D_END; echo YB_P114D_SEND_END",
+  "cmd": "echo YB_P114D_BEGIN; echo PING; python3 -c \"import socket;s=socket.create_connection((\\x27127.0.0.1\\x27,18920),3);s.sendall(b\\x27PING\\\\n\\x27);print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo UP; timeout 9 adb exec-out cat /proc/uptime; echo WIN; timeout 12 adb exec-out \"dumpsys window|grep -E \\\"mAlertWindowSurfaces|mAppOverlaySurfaces|mResumedActivity|mNumWindow\\\"|head -6\" 2>&1|head -6; echo PKG; timeout 9 adb exec-out \"pm path com.lx04.capsule\" 2>&1|head -2; echo YB_P114D_END; echo YB_P114D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:04:41Z",
+  "request_id": "7aefd95d-175d-495c-ad22-a68f4d55d533"
+}
