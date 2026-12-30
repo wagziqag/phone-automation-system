@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P111K_BEGIN; python3 -c \"import zipfile,hashlib,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print(\\x27MI9DEX\\x27,hashlib.md5(d).hexdigest()[:12],len(d));print([(k,d.count(k.encode())) for k in [\\x27/health\\x27,\\x27/desk\\x27,\\x27/world\\x27,\\x27/dev\\x27,\\x27/pass\\x27,\\x27unknown\\x27,\\x27nf\\x27,\\x27CtlServer\\x27]])\" 2>&1|head -3; echo YB_P111K_END; echo YB_P111K_SEND_END",
+  "cmd": "echo YB_P111K_BEGIN; python3 -c \"import zipfile,hashlib,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print(\\x27MI9DEX\\x27,hashlib.md5(d).hexdigest()[:12],len(d));print([(k,d.count(k.encode())) for k in [\\x27/health\\x27,\\x27/desk\\x27,\\x27/world\\x27,\\x27/dev\\x27,\\x27/pass\\x27,\\x27unknown\\x27,\\x27nf\\x27,\\x27CtlServer\\x27]])\" 2>&1|head -3; echo YB_P111K_END; echo YB_P111K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:17:15Z",
+  "request_id": "43572443-1ec9-42f0-a60a-8fa52b1b7678"
+}
