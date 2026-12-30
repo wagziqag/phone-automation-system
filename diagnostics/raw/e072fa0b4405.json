@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:53:41Z",
+  "schema_version": "2",
+  "cmd_id": "e072fa0b4405",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e072fa0b4405",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V159B_BEGIN]\n[V159B_BEGIN]\n[M] linkd.py 22467 [('mode', 9)] 'import socket, threading, time, os, sys, json, array\\nfrom collections import deque\\nimport urllib.request, urll'\n[M] kwswake.py 4129 [('mode', 1)] \"import os, subprocess, time, socket, fcntl, sys\\nimport sherpa_onnx\\n\\nHOME = os.path.expanduser('~')\\nKWS = HOME \"\n[M] reply.json 572 [('mode', 1)] '{\\n  \"mode\": \"rule\",\\n  \"default\": \"在\",\\n  \"rules\": [\\n    {\\n      \"kw\": [\\n        \"几点\",\\n        \"时间\"\\n      ],\\n   '\n[M] kws-model/keywords.txt 37 [] 'd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\\n'\n[M] sayd_lx04.py 11154 [('mode', 9)] '#!/usr/bin/env python3\\n# -*- coding: utf-8 -*-\\n\"\"\"LX04 本地语音合成网关 sayd v2.3（2026-12-22）\\n接口：\\n  GET /say?text=...&'\n[WORLD] {\"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.62, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.45, \"intent\": \"在墙上钉一块木板\"}], \"objects\": [], \"game\": {\"wins\": 0, \"target\": null}, \"note\": \"午 稳定 n=1379\", \"greet\": \"\",\n[INTERACT] {\"gravity\":1400,\"restitution\":0.78,\"friction\":2.5,\"deadzone\":500,\"vmax\":3600,\"squashX\":1.15,\"squashY\":0.62,\"squashMs\":300,\"enabled\":true,\"hitTap\":true,\"iconMax\":40}\n[BOOT] {\"page\":\"avatar.html\"}\n[V159B_END]\nEND\n[V159B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:53:34Z",
+    "elapsed_ms": 468,
+    "cmd_sha256": "8dbb6921e9fb81d5",
+    "cmd_len": 1325,
+    "cmd_head": "echo [V159B_BEGIN]; echo [V159B_BEGIN]; timeout 45 python3 -"
+  }
+}
