@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163K_BEGIN]; echo [V163K_BEGIN]; L=$HOME/zt_build4_v163.log; ls -l $L; echo [TAIL]; tail -n 24 $L; echo [FAILS]; grep -o 'No cached version of [^ ]*' $L | sort -u | head -12; echo [APK]; find $HOME/zt-src/app/build -name '*.apk' 2>/dev/null | head -8; echo [V163K_END]; echo [V163K_END]; echo END"
+}
