@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LG6_BEGIN\ntimeout 45 python3 -c '\nimport json,re,os,glob\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\npy=open(D+\"/explore_server.py\",errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nprint(\"FIX_TAIL\",E(py[73500:74000])[:900])\nfor fn in [\"_elf_files\",\"_elf_lines\"]:\n i=py.find(\"def \"+fn);print(\"DEF\",fn,i,E(py[i:i+850])[:850])\n# consumers of error_fix anywhere\nhits=[]\nfor root in [\"/data/data/com.termux/files/home/Sesame-AG\",S+\"/scripts\"]:\n for dp,dn,fs in os.walk(root):\n  for f in fs:\n   p=os.path.join(dp,f)\n   try:\n    if os.path.getsize(p)>300000:continue\n    t=open(p,errors=\"ignore\").read()\n    if \"error_fix\" in t or \"autofix_cron\" in t:hits.append(p)\n   except:pass\nprint(\"CONSUMERS\",len(hits))\nfor p in hits[:12]:print(\"  C\",E(p.replace(\"/data/data/com.termux/files/home\",\"$H\"))[:150])\n' </dev/null 2>&1 | head -40\necho LG6_END",
+  "cmd": "echo LG6_BEGIN\ntimeout 45 python3 -c '\nimport json,re,os,glob\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"\npy=open(D+\"/explore_server.py\",errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nprint(\"FIX_TAIL\",E(py[73500:74000])[:900])\nfor fn in [\"_elf_files\",\"_elf_lines\"]:\n i=py.find(\"def \"+fn);print(\"DEF\",fn,i,E(py[i:i+850])[:850])\n# consumers of error_fix anywhere\nhits=[]\nfor root in [\"/data/data/com.termux/files/home/Sesame-AG\",S+\"/scripts\"]:\n for dp,dn,fs in os.walk(root):\n  for f in fs:\n   p=os.path.join(dp,f)\n   try:\n    if os.path.getsize(p)>300000:continue\n    t=open(p,errors=\"ignore\").read()\n    if \"error_fix\" in t or \"autofix_cron\" in t:hits.append(p)\n   except:pass\nprint(\"CONSUMERS\",len(hits))\nfor p in hits[:12]:print(\"  C\",E(p.replace(\"/data/data/com.termux/files/home\",\"$H\"))[:150])\n' </dev/null 2>&1 | head -40\necho LG6_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T07:41:06Z",
+  "request_id": "8ba831ee-2430-4ee4-a965-d72d506520f3"
+}
