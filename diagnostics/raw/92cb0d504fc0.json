@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:23:48Z",
+  "schema_version": "2",
+  "cmd_id": "92cb0d504fc0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "92cb0d504fc0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P111O_BEGIN\nERRCTX\nMTA3NS0gICAgICAgICAgICByLnB1dCgibGlzdCIsIG91dCk7CjEwNzYtICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgZSkgewoxMDc3OiAgICAgICAgICAgIHRyeSB7IHIucHV0KCJvayIsIGZhbHNlKTsgci5wdXQoImVyciIsIFN0cmluZy52YWx1ZU9mKGUpKTsgfSBjYXRjaCAoVGhyb3dhYmxlIGlnKSB7IH0KMTA3OC0gICAgICAgIH0KMTA3OS0gICAgICAgIHJldHVybiByLnRvU3RyaW5nKCk7Cg==\nYB_P111O_END\nYB_P111O_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:23:44Z",
+    "elapsed_ms": 73,
+    "cmd_sha256": "f315068a1e5c6e4b",
+    "cmd_len": 189,
+    "cmd_head": "echo YB_P111O_BEGIN; echo ERRCTX; grep -n -B2 -A2 \"\\\"err\\\"\" "
+  }
+}
