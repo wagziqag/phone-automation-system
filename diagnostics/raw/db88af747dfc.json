@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T14:01:11Z",
+  "schema_version": "2",
+  "cmd_id": "db88af747dfc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "db88af747dfc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163Y_BEGIN]\n[V163Y_BEGIN]\nWed Dec 30 22:01:06 CST 2026\n[PS]\n20441       00:00 /data/data/com.termux/files/usr/bin/sh -c echo [V163Y_BEGIN]; echo [V163Y_BEGIN]; date; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -8; echo [LOG]; ls -l $HOME/zt_build6_v163.log; echo [RC]; grep -E 'B6_RC|B6_END|BUILD ' $HOME/zt_build6_v163.log | tail -4; echo [V163Y_END]; echo [V163Y_END]; echo END\n20444       00:00 grep -iE gradle|kotlin|java\n[LOG]\n-rw-------. 1 u0_a264 u0_a264 128097 Dec 30 21:46 /data/data/com.termux/files/home/zt_build6_v163.log\n[RC]\n[V163Y_END]\n[V163Y_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T14:01:06Z",
+    "elapsed_ms": 50,
+    "cmd_sha256": "2e361a88debc3c06",
+    "cmd_len": 301,
+    "cmd_head": "echo [V163Y_BEGIN]; echo [V163Y_BEGIN]; date; echo [PS]; ps "
+  }
+}
