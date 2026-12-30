@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T02:22:19Z",
+  "schema_version": "2",
+  "cmd_id": "a10a586f02aa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a10a586f02aa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "FIN_BEGIN\nSAVE_RESP\nDISK0 explore_rpc_observe,explore_rail_ack,explore_registry,explore_feature_adapter,explore_termux_bridge,\nPAGE_V2 1\nPAGE_BYTES 321365\nKEEP_SCRIPTS 26\nPING 200\nCFG 200\nWRITER0 writer_uid\":10246\nWRITER999 writer_uid\":99910246\nFIN_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T02:22:12Z",
+    "elapsed_ms": 405,
+    "cmd_sha256": "92d442908254bd8e",
+    "cmd_len": 1476,
+    "cmd_head": "echo FIN_BEGIN\necho SAVE_RESP $(timeout 12 curl -s -X POST -"
+  }
+}
