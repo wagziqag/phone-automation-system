@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V154E_BEGIN]; echo [V154E_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\nfor f in (\"kwswake.log\",\"tts_guard.out\",\"devbus_boot.out\",\"mosquitto_boot.out\",\"capsule.log\",\"wakeguard.out\",\"piper19.out\",\"lx04_utt.log\",\"mi9_utt.log\"):\n q=H+\"/\"+f\n if os.path.isfile(q):\n  L=open(q,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n  print(\"[LOG]\",f,len(L),os.path.getsize(q),[z.strip()[:96] for z in L[-2:]])\n  for k in (\"ERR\",\"err\",\"restart\",\"self_restart\",\"timed out\",\"fail\",\"conflict\",\"busy\"):\n   c=sum(1 for z in L if k in z)\n   if c:print(\"[C]\",k,c)\nprint(\"[ON]\",os.path.isfile(H+\"/wakeguard.on\"))\n' </dev/null; echo [V154E_END]; echo END; echo [V154E_END]; echo END"
+}
