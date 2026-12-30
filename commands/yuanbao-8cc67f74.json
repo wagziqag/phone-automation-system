@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P108G_BEGIN; echo OUT; find $HOME/zt-src -maxdepth 5 -type f \\( -iname \"*.apk\" -o -iname \"gradlew\" -o -iname \"build.gradle*\" \\) 2>/dev/null|head -10|base64 -w0; echo; echo GV; timeout 20 $HOME/../usr/bin/gradle -v 2>/dev/null|grep -iE \"Gradle|JVM\"|head -3|base64 -w0; echo; echo VC; timeout 9 adb exec-out \"dumpsys package com.termux 2>/dev/null|grep -m2 -E \\\"versionCode|versionName\\\";dumpsys package com.lx04.capsule 2>/dev/null|grep -m2 -E \\\"versionCode|versionName\\\"\"|cut -c1-130|base64 -w0; echo; echo YB_P108G_END; echo YB_P108G_SEND_END",
+  "cmd": "echo YB_P108G_BEGIN; echo OUT; find $HOME/zt-src -maxdepth 5 -type f \\( -iname \"*.apk\" -o -iname \"gradlew\" -o -iname \"build.gradle*\" \\) 2>/dev/null|head -10|base64 -w0; echo; echo GV; timeout 20 $HOME/../usr/bin/gradle -v 2>/dev/null|grep -iE \"Gradle|JVM\"|head -3|base64 -w0; echo; echo VC; timeout 9 adb exec-out \"dumpsys package com.termux 2>/dev/null|grep -m2 -E \\\"versionCode|versionName\\\";dumpsys package com.lx04.capsule 2>/dev/null|grep -m2 -E \\\"versionCode|versionName\\\"\"|cut -c1-130|base64 -w0; echo; echo YB_P108G_END; echo YB_P108G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:28:11Z",
+  "request_id": "8cc67f74-54c7-4baa-afd1-6fdba8e437dc"
+}
