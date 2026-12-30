@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T03:55:53Z",
+  "schema_version": "2",
+  "cmd_id": "c9b92ad732f9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c9b92ad732f9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V146B_BEGIN]\n[V146B_BEGIN]\n[KWSMODEL] kws-model/decoder.onnx 181069\n[KWSMODEL] kws-model/encoder.onnx 4777666\n[KWSMODEL] kws-model/joiner.onnx 65242\n[KWSMODEL] kws-model/keywords.txt 49\n[KWSMODEL] kws-model/keywords.txt.bak35 90\n[KWSMODEL] kws-model/keywords.txt.bak_1797883989 113\n[KWSMODEL] kws-model/keywords.txt.bak_N1797897832 97\n[KWSMODEL] kws-model/keywords.txt.bak_P1797898029 97\n[KWSMODEL] kws-model/keywords.txt.bak_kw2 90\n[KWSMODEL] kws-model/keywords.txt.bak_kwset 98\n[KWSMODEL] kws-model/keywords.txt.bak_xiaoai 121\n[KWSMODEL] kws-model/tokens.txt 1627\n[EXIST] kws-model/keywords.txt 49\n[KW] 'd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\\n'\n[EXIST] linkd.py 11272\n[EXIST] kws_server.py 9874\n[EXIST] kwswake.log 2680\n[EXIST] wakeguard.out 0\n[PORTS] {18914: (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data'), 18918: (200, 'ok'), 18920: ('BadStatusLine', ''), 19050: (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 19109, \"hits\": 0, \"last_rms\": 773.0, \"vad_rms\": 600}')}\n[LINKD_TAIL] ['11:55:48 RX Connection: close', '11:55:48 RX ', '11:55:50 WAKE_ASR 豆包豆包', '11:55:50 SAYWAKE -> 在', \"11:55:50 conn closed ('127.0.0.1', 48710)\"]\n[V146B_END]\nEND\n[V146B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T03:55:50Z",
+    "elapsed_ms": 2185,
+    "cmd_sha256": "47049da400f954c3",
+    "cmd_len": 999,
+    "cmd_head": "echo [V146B_BEGIN]; echo [V146B_BEGIN]; timeout 45 python3 -"
+  }
+}
