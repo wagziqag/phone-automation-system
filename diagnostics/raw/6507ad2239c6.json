@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:02:43Z",
+  "schema_version": "2",
+  "cmd_id": "6507ad2239c6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6507ad2239c6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165K_BEGIN]\n[V165K_BEGIN]\n[PING]\n[18920_ERR] ConnectionRefusedError\n[LINKD]\n21:24:34 conn from ('192.168.43.103', 40660)\n21:24:34 ROLE PLAYER <- 192.168.43.103:40660\n21:47:45 conn from ('127.0.0.1', 39540)\n21:47:45 conn closed ('127.0.0.1', 39540)\n[ROLE]\n13\n[PCM_LX]\n271\n[DEVPROC]\nu0_a44        3801   348 1147484  28776 SyS_epoll_wait b1ecc268 S com.termux.api\nu0_a44       27572   348 1218828  96312 SyS_epoll_wait b1ecc268 S com.termux\n[LX17]\n200\n[V165K_END]\n[V165K_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:02:39Z",
+    "elapsed_ms": 362,
+    "cmd_sha256": "f34771fef18de9c7",
+    "cmd_len": 686,
+    "cmd_head": "echo [V165K_BEGIN]; echo [V165K_BEGIN]; echo [PING]; python3"
+  }
+}
