@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ4_BEGIN\ntimeout 30 python3 -c '\nimport os,json\nD=\"/data/data/com.termux/files/home/Sesame-AG\"\nroots=[D,\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]\nfor f in [\"rpc_observations.jsonl\",\"autofix_cron.log\",\"rpc_risk_shadow.jsonl\",\"auto_research_evidence.jsonl\",\"research_history.jsonl\"]:\n p=None\n for r in roots:\n  for dp,dn,fn in os.walk(r):\n   if f in fn:p=os.path.join(dp,f);break\n  if p:break\n print(\"FILE\",f,os.path.getsize(p) if p else \"NA\")\n if p:\n  try:\n   ls=open(p,errors=\"replace\").read().splitlines()\n   print(\" LINES\",len(ls),\"LAST\",json.dumps(ls[-1][:200],ensure_ascii=True)[:220])\n   print(\" FIRST\",json.dumps(ls[0][:160],ensure_ascii=True)[:180])\n  except Exception as e:print(\" ERR\",str(e)[:60])\n' </dev/null 2>&1 | head -22\necho LJ4_END",
+  "cmd": "echo LJ4_BEGIN\ntimeout 30 python3 -c '\nimport os,json\nD=\"/data/data/com.termux/files/home/Sesame-AG\"\nroots=[D,\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]\nfor f in [\"rpc_observations.jsonl\",\"autofix_cron.log\",\"rpc_risk_shadow.jsonl\",\"auto_research_evidence.jsonl\",\"research_history.jsonl\"]:\n p=None\n for r in roots:\n  for dp,dn,fn in os.walk(r):\n   if f in fn:p=os.path.join(dp,f);break\n  if p:break\n print(\"FILE\",f,os.path.getsize(p) if p else \"NA\")\n if p:\n  try:\n   ls=open(p,errors=\"replace\").read().splitlines()\n   print(\" LINES\",len(ls),\"LAST\",json.dumps(ls[-1][:200],ensure_ascii=True)[:220])\n   print(\" FIRST\",json.dumps(ls[0][:160],ensure_ascii=True)[:180])\n  except Exception as e:print(\" ERR\",str(e)[:60])\n' </dev/null 2>&1 | head -22\necho LJ4_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:43:36Z",
+  "request_id": "87f8fe0a-7d9a-42f2-8031-04db8fb4f348"
+}
