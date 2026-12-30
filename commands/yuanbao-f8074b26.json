@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P112C_BEGIN; echo DEXCFG; python3 -c \"import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print([(k,d.count(k.encode())) for k in [\\x27/cfg\\x27,\\x27/reload\\x27,\\x27CONFIG_MANIFEST\\x27,\\x27schema_ver\\x27,\\x27unified_dir\\x27,\\x27cfg_hash\\x27,\\x27/health\\x27,\\x27AtomicJson\\x27,\\x27InteractStore\\x27,\\x27MenuStore\\x27]])\" 2>&1|head -3; echo ASSETS; python3 -c \"import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));print([n for n in z.namelist() if n.startswith(\\x27assets/\\x27)])\" 2>&1|head -3; echo YB_P112C_END; echo YB_P112C_SEND_END",
+  "cmd": "echo YB_P112C_BEGIN; echo DEXCFG; python3 -c \"import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print([(k,d.count(k.encode())) for k in [\\x27/cfg\\x27,\\x27/reload\\x27,\\x27CONFIG_MANIFEST\\x27,\\x27schema_ver\\x27,\\x27unified_dir\\x27,\\x27cfg_hash\\x27,\\x27/health\\x27,\\x27AtomicJson\\x27,\\x27InteractStore\\x27,\\x27MenuStore\\x27]])\" 2>&1|head -3; echo ASSETS; python3 -c \"import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));print([n for n in z.namelist() if n.startswith(\\x27assets/\\x27)])\" 2>&1|head -3; echo YB_P112C_END; echo YB_P112C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:44:07Z",
+  "request_id": "f8074b26-2f09-4ed9-9b44-8fd2818deb6c"
+}
