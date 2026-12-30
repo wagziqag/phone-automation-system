@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:32:56Z",
+  "schema_version": "2",
+  "cmd_id": "57827cb4ccfc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "57827cb4ccfc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V148C_BEGIN]\n[V148C_BEGIN]\n[CMD_V] ubus \n[CMD_V] pnshelper \n[CMD_V] mico_aivs_lab \n[CMD_V] mosquitto \n[CMD_V] tinymix /system/bin/tinymix\n[CMD_V] sherpa_onnx \n[PS] kwsd2 0\n[PS] mico_aivs_lab 0\n[PS] mosquitto 0\n[PS] frida 4\n[PS] micolauncher 2\n[PS] termux 2\n[XIAOMI_PKGS] ['package:/system/app/MeshGateway/MeshGateway.apk=com.xiaomi.mesh.gateway', 'package:/system/app/MicoLauncher/MicoLauncher.apk=com.xiaomi.micolauncher', 'package:/data/app/com.miui.hybrid.soundbox-GhOUswQVcMHccMhZYXv-Xw==/base.apk=com.miui.hybrid.soundbox', 'package:/system/app/mqtt.service.application/mqtt.service.application.apk=com.xiaomi.mico.mqtt.service.applica', 'package:/system/app/MiSmartHome/MiSmartHome.apk=com.xiaomi.smarthome']\n[MIKO] pcm.raw ls: /sdcard/MiKO/pcm.raw: No such file or directory\n[MIKO] wake.txt -rw-rw---- 1 root sdcard_rw 3 2026-12-30 06:08 /sdcard/MiKO/wake.txt\n[MIKO] kw1.txt ls: /sdcard/MiKO/kw1.txt: No such file or directory\n[MIKO] hb.json ls: /sdcard/MiKO/hb.json: No such file or directory\n[MIKO] v24.ev -rw-rw---- 1 root sdcard_rw 243 2026-12-30 07:32 /sdcard/MiKO/v24.ev\n[MIKO] cap.nav.off ls: /sdcard/MiKO/cap.nav.off: No such file or directory\n[LISTEN] [5037, 8022, 18912, 18940, 54322, 54323]\n[V148C_END]\nEND\n[V148C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:32:50Z",
+    "elapsed_ms": 2800,
+    "cmd_sha256": "e08f1860f9f3f219",
+    "cmd_len": 1186,
+    "cmd_head": "echo [V148C_BEGIN]; echo [V148C_BEGIN]; timeout 45 python3 -"
+  }
+}
