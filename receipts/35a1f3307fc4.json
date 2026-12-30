@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "35a1f3307fc4",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V169C_BEGIN]\n[B8]\n[MF]\nEND\n",
+  "output_b64": "W1YxNjlDX0JFR0lOXQpbQjhdCltNRl0KRU5ECg==",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(open(\"$HOME/capsule/build8.sh\").read()[:2800])\n          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$HOME/capsule/build8.sh'\nTraceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n    s=open(\"$HOME/capsule/AndroidManifest.xml\").read()\n      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$HOME/capsule/AndroidManifest.xml'\n",
+  "received_at": "2026-12-30T22:15:42Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
