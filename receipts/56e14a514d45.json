@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "56e14a514d45",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V143C_BEGIN]\n[V143C_BEGIN]\n[PORTS] {18914: (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"19'), 18918: (200, 'ok'), 19050: (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 8348, \"hits\": 0, \"last_rms\": 265.4, \"vad_rms\": 600}')}\n[WGMON] True\n[LINKDLOG] [\"08:08:40 conn closed ('192.168.43.103', 44444)\", '08:08:51 pcm 3600 frames (360s audio) from 127.0.0.1', '08:09:28 pcm 4200 frames (420s audio) from 127.0.0.1', '08:10:06 pcm 4800 frames (480s audio) from 127.0.0.1']\n[KWLOG] ['07:20:07 heartbeat n=700', \"07:20:45 ERR Command '['termux-microphone-record', '-q']' timed out after 15 seconds\"]\n[PCM_RAW] MINUS1\n[18920] 22486 /data/data/com.termux/files/usr/bin/sh -c echo [V143C_BEGIN]; echo [V143C_BEGIN]; timeout 45 python3 -u -c ' import os,subprocess,urllib.request\n[V143C_END]\nEND\n[V143C_END]\nEND\n",
+  "output_b64": "W1YxNDNDX0JFR0lOXQpbVjE0M0NfQkVHSU5dCltQT1JUU10gezE4OTE0OiAoMjAwLCAneyJvayI6IHRydWUsICJzdmMiOiAibHgwNC1hc3JkIiwgInZlciI6IDMsICJwb3J0IjogMTg5MTQsICJtb2RlbCI6ICJwYXJhZm9ybWVyLXpoLXNtYWxsIiwgInNyYyI6ICJjYXBzdWxlLXNlZyIsICJwY20iOiAiL3NkY2FyZC9BbmRyb2lkL2RhdGEvY29tLmx4MDQuY2Fwc3VsZS9maWxlcy9wY20iLCAiZGV2IjogIjE5JyksIDE4OTE4OiAoMjAwLCAnb2snKSwgMTkwNTA6ICgyMDAsICd7Im9rIjogdHJ1ZSwgInN2YyI6ICJseDA0LWt3cyIsICJtb2RlIjogImt3cyIsICJjaHVua3MiOiA4MzQ4LCAiaGl0cyI6IDAsICJsYXN0X3JtcyI6IDI2NS40LCAidmFkX3JtcyI6IDYwMH0nKX0KW1dHTU9OXSBUcnVlCltMSU5LRExPR10gWyIwODowODo0MCBjb25uIGNsb3NlZCAoJzE5Mi4xNjguNDMuMTAzJywgNDQ0NDQpIiwgJzA4OjA4OjUxIHBjbSAzNjAwIGZyYW1lcyAoMzYwcyBhdWRpbykgZnJvbSAxMjcuMC4wLjEnLCAnMDg6MDk6MjggcGNtIDQyMDAgZnJhbWVzICg0MjBzIGF1ZGlvKSBmcm9tIDEyNy4wLjAuMScsICcwODoxMDowNiBwY20gNDgwMCBmcmFtZXMgKDQ4MHMgYXVkaW8pIGZyb20gMTI3LjAuMC4xJ10KW0tXTE9HXSBbJzA3OjIwOjA3IGhlYXJ0YmVhdCBuPTcwMCcsICIwNzoyMDo0NSBFUlIgQ29tbWFuZCAnWyd0ZXJtdXgtbWljcm9waG9uZS1yZWNvcmQnLCAnLXEnXScgdGltZWQgb3V0IGFmdGVyIDE1IHNlY29uZHMiXQpbUENNX1JBV10gTUlOVVMxClsxODkyMF0gMjI0ODYgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9iaW4vc2ggLWMgZWNobyBbVjE0M0NfQkVHSU5dOyBlY2hvIFtWMTQzQ19CRUdJTl07IHRpbWVvdXQgNDUgcHl0aG9uMyAtdSAtYyAnIGltcG9ydCBvcyxzdWJwcm9jZXNzLHVybGxpYi5yZXF1ZXN0CltWMTQzQ19FTkRdCkVORApbVjE0M0NfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-30T00:10:28Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
