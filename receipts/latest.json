@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "5db59c19160f",
+  "id": "8ad868d4b55e",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "WEBUI_BEGIN\nROUTES 274: \"webUi\": {\"type\": \"bool\", \"default\": True, \"label\": \"WebUI\"},|2244: self.send_header(\"Content-Type\", \"application/json; charset=utf-8\")|2245: self.send_header(\"Content-Length\", str(len(body)))|2246: self.send_header(\"Access-Control-Allow-Origin\", \"*\")|2253: def _send_html(self, code, html):|2254: body = html.encode(\"utf-8\")|2257: self.send_header(\"Content-Type\", \"text/html; charset=utf-8\")|2258: self.send_header(\"Cache-Control\", \"no-store, no-cache, must-revalidate, max-age=0\")|2259: self.send_header(\"Content-Length\", str(len(body)))|2266: def _read_html(self):|2267: html_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), \"explore_ui.html\")|2269: with open(html_path, \"r\", encoding=\"utf-8\") as f:|\nHTMLS /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html,/data/data/com.termux/files/home/Sesame-AG/serve-debug/ui_block.html,\nGETROOT 200\nGETUI 404\nCFGWEB \"webUi\": true\nEND\n",
-  "output_b64": "V0VCVUlfQkVHSU4KUk9VVEVTIDI3NDogIndlYlVpIjogeyJ0eXBlIjogImJvb2wiLCAiZGVmYXVsdCI6IFRydWUsICJsYWJlbCI6ICJXZWJVSSJ9LHwyMjQ0OiBzZWxmLnNlbmRfaGVhZGVyKCJDb250ZW50LVR5cGUiLCAiYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCIpfDIyNDU6IHNlbGYuc2VuZF9oZWFkZXIoIkNvbnRlbnQtTGVuZ3RoIiwgc3RyKGxlbihib2R5KSkpfDIyNDY6IHNlbGYuc2VuZF9oZWFkZXIoIkFjY2Vzcy1Db250cm9sLUFsbG93LU9yaWdpbiIsICIqIil8MjI1MzogZGVmIF9zZW5kX2h0bWwoc2VsZiwgY29kZSwgaHRtbCk6fDIyNTQ6IGJvZHkgPSBodG1sLmVuY29kZSgidXRmLTgiKXwyMjU3OiBzZWxmLnNlbmRfaGVhZGVyKCJDb250ZW50LVR5cGUiLCAidGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04Iil8MjI1ODogc2VsZi5zZW5kX2hlYWRlcigiQ2FjaGUtQ29udHJvbCIsICJuby1zdG9yZSwgbm8tY2FjaGUsIG11c3QtcmV2YWxpZGF0ZSwgbWF4LWFnZT0wIil8MjI1OTogc2VsZi5zZW5kX2hlYWRlcigiQ29udGVudC1MZW5ndGgiLCBzdHIobGVuKGJvZHkpKSl8MjI2NjogZGVmIF9yZWFkX2h0bWwoc2VsZik6fDIyNjc6IGh0bWxfcGF0aCA9IG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSksICJleHBsb3JlX3VpLmh0bWwiKXwyMjY5OiB3aXRoIG9wZW4oaHRtbF9wYXRoLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6fApIVE1MUyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9TZXNhbWUtQUcvc2VydmUtZGVidWcvZXhwbG9yZV91aS5odG1sLC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRy9zZXJ2ZS1kZWJ1Zy91aV9ibG9jay5odG1sLApHRVRST09UIDIwMApHRVRVSSA0MDQKQ0ZHV0VCICJ3ZWJVaSI6IHRydWUKRU5ECg==",
+  "output": "UIPART_BEGIN\nPART_0 3400\nEND\n",
+  "output_b64": "VUlQQVJUX0JFR0lOClBBUlRfMCAzNDAwCkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-30T00:21:04Z",
+  "received_at": "2026-12-30T00:23:10Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
