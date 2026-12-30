@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97C_BEGIN; echo PORTS; for p in 18901 18914 18915 18918 18919 18920 18931 18201 18921 19050; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo KEY; head -3 $HOME/kws-model/keywords.txt 2>/dev/null|base64 -w0; echo; echo SCR; for f in _loop.py _loop2.py inject.py lnkcli.py kwset.py m9connect.py nativewatch.py wakewatch.py; do printf \"%s \" $f; stat -c \"%s\" $HOME/$f 2>/dev/null; done; echo; echo YB_P97C_END; echo YB_P97C_SEND_END",
+  "cmd": "echo YB_P97C_BEGIN; echo PORTS; for p in 18901 18914 18915 18918 18919 18920 18931 18201 18921 19050; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo KEY; head -3 $HOME/kws-model/keywords.txt 2>/dev/null|base64 -w0; echo; echo SCR; for f in _loop.py _loop2.py inject.py lnkcli.py kwset.py m9connect.py nativewatch.py wakewatch.py; do printf \"%s \" $f; stat -c \"%s\" $HOME/$f 2>/dev/null; done; echo; echo YB_P97C_END; echo YB_P97C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:36:55Z",
+  "request_id": "de2368fd-bc4e-4334-b718-40cd1ed58840"
+}
