@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:01:30Z",
+  "schema_version": "2",
+  "cmd_id": "13353c93f113",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "13353c93f113",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P98A_BEGIN\nPKG\ncGFja2FnZTpjb20ueGlhb21pLm1lc2guZ2F0ZXdheQpwYWNrYWdlOmNvbS54aWFvbWkubWljby5nYWxsZXJ5CnBhY2thZ2U6Y29tLnhpYW9taS5taWNvbGF1bmNoZXIKcGFja2FnZTpjb20ueGlhb21pLmJsYW5rCnBhY2thZ2U6Y29tLnhpYW9taS5taWNvLm1xdHQuc2VydmljZS5hcHBsaWNhdGlvbgpwYWNrYWdlOmNvbS54aWFvbWkuc21hcnRob21lCg==\nUBUS\nRC=1\nTOOLS\nHOOK\ndjI1LmpzClYyNV9SRUFEWQo=\nPS\nu0_a34        1083   348 1605192 101076 SyS_epoll_wait a6170268 S com.xiaomi.micolauncher\nu0_a34        2010   348 1220372  33324 SyS_epoll_wait a6170268 S com.xiaomi.micolauncher:miot\nroot          3707     1   35532   1792 poll_schedule_timeout a802c440 S frida16\nu0_a32       20892   348 1172392  45456 SyS_epoll_wait a6170268 S com.xiaomi.mico.mqtt.service.application\nYB_P98A_END\nYB_P98A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:01:22Z",
+    "elapsed_ms": 2007,
+    "cmd_sha256": "7da0de76c9ce70f5",
+    "cmd_len": 575,
+    "cmd_head": "echo YB_P98A_BEGIN; echo PKG; timeout 8 adb exec-out \"pm lis"
+  }
+}
