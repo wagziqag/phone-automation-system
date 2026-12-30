@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo P0C_BEGIN\ntimeout 40 python3 -c '\nimport json,re\ndef E(x):return json.dumps(x,ensure_ascii=True)\nB=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/\"\ns=open(B+\"explore_server.py\",errors=\"replace\").read();L=s.splitlines()\nprint(\"VERDICT_ROUTE\",E(\"\\n\".join(L[2843:2858]))[:700])\nv=open(B+\"_verdict.py\",errors=\"replace\").read()\nprint(\"VERDICT_PY\",E(v[:2600])[:2700])\np=open(B+\"patch_verdict.py\",errors=\"replace\").read()\nprint(\"PATCH_VERDICT\",E(p[:900])[:950])\n# 风控分级函数所在 def\nfor i in range(4857,4830,-1):\n if i<len(L) and L[i].lstrip().startswith(\"def \"):print(\"RISK_DEF\",i+1,L[i][:120]);break\nfor k in [\"def rpc_health\",\"rpc_health\",\"feed_age_s\",\"empty_response_count\",\"timeout_count\",\"def _v29_\",\"throttle_state\"]:\n print(\"FIND\",k,[j+1 for j,x in enumerate(L) if k in x][:9])\n' </dev/null 2>&1 | head -18\necho P0C_END",
+  "cmd": "echo P0C_BEGIN\ntimeout 40 python3 -c '\nimport json,re\ndef E(x):return json.dumps(x,ensure_ascii=True)\nB=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/\"\ns=open(B+\"explore_server.py\",errors=\"replace\").read();L=s.splitlines()\nprint(\"VERDICT_ROUTE\",E(\"\\n\".join(L[2843:2858]))[:700])\nv=open(B+\"_verdict.py\",errors=\"replace\").read()\nprint(\"VERDICT_PY\",E(v[:2600])[:2700])\np=open(B+\"patch_verdict.py\",errors=\"replace\").read()\nprint(\"PATCH_VERDICT\",E(p[:900])[:950])\n# 风控分级函数所在 def\nfor i in range(4857,4830,-1):\n if i<len(L) and L[i].lstrip().startswith(\"def \"):print(\"RISK_DEF\",i+1,L[i][:120]);break\nfor k in [\"def rpc_health\",\"rpc_health\",\"feed_age_s\",\"empty_response_count\",\"timeout_count\",\"def _v29_\",\"throttle_state\"]:\n print(\"FIND\",k,[j+1 for j,x in enumerate(L) if k in x][:9])\n' </dev/null 2>&1 | head -18\necho P0C_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:30:32Z",
+  "request_id": "f721861e-5623-44fe-9f96-99c69a2b3891"
+}
