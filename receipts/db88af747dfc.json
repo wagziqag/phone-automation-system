@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "db88af747dfc",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V163Y_BEGIN]\n[V163Y_BEGIN]\nWed Dec 30 22:01:06 CST 2026\n[PS]\n20441       00:00 /data/data/com.termux/files/usr/bin/sh -c echo [V163Y_BEGIN]; echo [V163Y_BEGIN]; date; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -8; echo [LOG]; ls -l $HOME/zt_build6_v163.log; echo [RC]; grep -E 'B6_RC|B6_END|BUILD ' $HOME/zt_build6_v163.log | tail -4; echo [V163Y_END]; echo [V163Y_END]; echo END\n20444       00:00 grep -iE gradle|kotlin|java\n[LOG]\n-rw-------. 1 u0_a264 u0_a264 128097 Dec 30 21:46 /data/data/com.termux/files/home/zt_build6_v163.log\n[RC]\n[V163Y_END]\n[V163Y_END]\nEND\n",
+  "output_b64": "W1YxNjNZX0JFR0lOXQpbVjE2M1lfQkVHSU5dCldlZCBEZWMgMzAgMjI6MDE6MDYgQ1NUIDIwMjYKW1BTXQoyMDQ0MSAgICAgICAwMDowMCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvdXNyL2Jpbi9zaCAtYyBlY2hvIFtWMTYzWV9CRUdJTl07IGVjaG8gW1YxNjNZX0JFR0lOXTsgZGF0ZTsgZWNobyBbUFNdOyBwcyAtQSAtbyBwaWQsZXRpbWUsYXJncyAyPi9kZXYvbnVsbCB8IGdyZXAgLWlFICdncmFkbGV8a290bGlufGphdmEnIHwgaGVhZCAtODsgZWNobyBbTE9HXTsgbHMgLWwgJEhPTUUvenRfYnVpbGQ2X3YxNjMubG9nOyBlY2hvIFtSQ107IGdyZXAgLUUgJ0I2X1JDfEI2X0VORHxCVUlMRCAnICRIT01FL3p0X2J1aWxkNl92MTYzLmxvZyB8IHRhaWwgLTQ7IGVjaG8gW1YxNjNZX0VORF07IGVjaG8gW1YxNjNZX0VORF07IGVjaG8gRU5ECjIwNDQ0ICAgICAgIDAwOjAwIGdyZXAgLWlFIGdyYWRsZXxrb3RsaW58amF2YQpbTE9HXQotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAxMjgwOTcgRGVjIDMwIDIxOjQ2IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3p0X2J1aWxkNl92MTYzLmxvZwpbUkNdCltWMTYzWV9FTkRdCltWMTYzWV9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-30T14:01:06Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
