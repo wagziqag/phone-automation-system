@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:05:17Z",
+  "schema_version": "2",
+  "cmd_id": "62c397cde84e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62c397cde84e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P114D_BEGIN\nPING\n  File \"<string>\", line 1\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 0, \"hits\": 0, \"last_rms\": 0.0, \"vad_rms\": 600}UP\n2702.81 3248.79\nWIN\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@de09009\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@476420e\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@34e942f\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@4f59a3c\n    mNumWindow=3 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Surface(name=)] mAlertWindowSurfaces=[Surface(name=), Surface(name=)] mClientDead=false mSurfaceSession=android.view.SurfaceSession@7f923c5\nPKG\npackage:/data/app/com.lx04.capsule-dqhtmeYNaKXhE2pyXyQT5w==/base.apk\nYB_P114D_END\nYB_P114D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:05:08Z",
+    "elapsed_ms": 2699,
+    "cmd_sha256": "f90ebc7d870a2300",
+    "cmd_len": 595,
+    "cmd_head": "echo YB_P114D_BEGIN; echo PING; python3 -c \"import socket;s="
+  }
+}
