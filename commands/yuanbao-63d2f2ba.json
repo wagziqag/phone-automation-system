@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169F_BEGIN]; echo [L2D]; timeout 10 grep -nE \"TYPE_|FLAG_|WindowManager|startForeground|cap.nav.off|earlyForeground|loadUrl|boot.json|files/res|SYSTEM_ALERT|updateViewLayout|addView|wake|Wake|KWS\" $HOME/capsule/src/L2DOverlayService.java | head -45; echo [CAPV]; timeout 8 grep -nE \"TYPE_|FLAG_|onTouch|ACTION_MOVE|吸边|拖动|setOnClickListener|OnLongClick\" $HOME/capsule/src/CapsuleView.java | head -25; echo [BOOT]; timeout 8 grep -nE \"unify|L2DOverlayService|VoiceService|RUN_COMMAND|lx_boot\" $HOME/capsule/src/BootReceiver.java | head -25; echo END",
+  "cmd": "echo [V169F_BEGIN]; echo [L2D]; timeout 10 grep -nE \"TYPE_|FLAG_|WindowManager|startForeground|cap.nav.off|earlyForeground|loadUrl|boot.json|files/res|SYSTEM_ALERT|updateViewLayout|addView|wake|Wake|KWS\" $HOME/capsule/src/L2DOverlayService.java | head -45; echo [CAPV]; timeout 8 grep -nE \"TYPE_|FLAG_|onTouch|ACTION_MOVE|吸边|拖动|setOnClickListener|OnLongClick\" $HOME/capsule/src/CapsuleView.java | head -25; echo [BOOT]; timeout 8 grep -nE \"unify|L2DOverlayService|VoiceService|RUN_COMMAND|lx_boot\" $HOME/capsule/src/BootReceiver.java | head -25; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:16:56Z",
+  "request_id": "63d2f2ba-7347-4387-8b35-530780c752b0"
+}
