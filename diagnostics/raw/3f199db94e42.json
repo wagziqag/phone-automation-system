@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:05:11Z",
+  "schema_version": "2",
+  "cmd_id": "3f199db94e42",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3f199db94e42",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "EXP_SW_BEGIN\n--- LIVE_CFG ---\n{\n  \"configVersion\": 4,\n  \"explore_enabled\": true,\n  \"explore_dex_probe\": false,\n  \"explore_rpc_observe\": true,\n  \"explore_rail_ack\": false,\n  \"explore_registry\": true,\n  \"explore_version_adapter\": true,\n  \"explore_telemetry\": false,\n  \"explore_jshook\": false,\n  \"explore_reward\": false,\n  \"explore_snapshot\": false,\n  \"explore_auto_research\": true,\n  \"debugMode\": false\n}--- SCHEMA_LINES ---\n274:    \"webUi\":                {\"type\": \"bool\", \"default\": True,  \"label\": \"WebUI\"},\n--- JAVA_CFG_HITS ---\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java.bak_rpcmount_1798256674\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java.bak_p60\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java.bak_v61\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java.bak_solob_1798367034\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java.bak_solob2_1798367430\nEXP_SW_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:05:06Z",
+    "elapsed_ms": 248,
+    "cmd_sha256": "309207cca13b049a",
+    "cmd_len": 711,
+    "cmd_head": "echo EXP_SW_BEGIN; H=/data/data/com.termux/files/home; S=/st"
+  }
+}
