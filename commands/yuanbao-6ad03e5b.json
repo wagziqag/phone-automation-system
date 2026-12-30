@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V173A_BEGIN]; timeout 10 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | sed -n 24,100p\"; echo [B8]; timeout 8 sh -c \"grep -nE \\\"\\[4b\\]|verify|for c in|CLASSES\\\" \\$HOME/capsule/build8.sh | head -14\"; echo END",
+  "cmd": "echo [V173A_BEGIN]; timeout 10 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | sed -n 24,100p\"; echo [B8]; timeout 8 sh -c \"grep -nE \\\"\\[4b\\]|verify|for c in|CLASSES\\\" \\$HOME/capsule/build8.sh | head -14\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:25:17Z",
+  "request_id": "6ad03e5b-8003-43ba-bc67-bac6840f6afc"
+}
