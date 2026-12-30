@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96A_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo N; timeout 8 adb exec-out \"grep -c . /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null\"; echo LINKD; stat -c \"%s %y\" $HOME/linkd.py 2>/dev/null|cut -c1-40; echo L196; sed -n \"186,200p\" $HOME/linkd.py 2>/dev/null|base64 -w0; echo; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo HC; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo YB_P96A_END; echo YB_P96A_SEND_END",
+  "cmd": "echo YB_P96A_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo N; timeout 8 adb exec-out \"grep -c . /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null\"; echo LINKD; stat -c \"%s %y\" $HOME/linkd.py 2>/dev/null|cut -c1-40; echo L196; sed -n \"186,200p\" $HOME/linkd.py 2>/dev/null|base64 -w0; echo; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo HC; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo YB_P96A_END; echo YB_P96A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:11:59Z",
+  "request_id": "29cff28b-9a16-45b4-a77c-cc1664ac7487"
+}
