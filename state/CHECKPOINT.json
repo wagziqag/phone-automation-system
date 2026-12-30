@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261230_184x_v100",
-  "updated_at": "2026-12-30 18:3x CST (v100 three shares reconcile fold)",
+  "checkpoint_id": "ckpt_20261230_190x_v101",
+  "updated_at": "2026-12-30 18:5x CST (v101 skill reconcile / N5-N6 gate split fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "THREE SHARES RECONCILE DONE (v100, see contract.shares_v100 / calibration_v100 / opensource_v100 / render_v100 / merge_v100 / next_v100 / p0_v100): doc2 anchor v98; Chrome61 stamped + mAlertWindowSurfaces=[] => doc1 R5 veto CANNOT overwrite deployed 7545B ES5 shadow page, R1 native GLES20 REMOTE not rush; opensource architecture-only matrix; FREE MERGE L1-L4 behavior stack x v99 4-layer scheduling + req_id DSL + 6-state emotion machine, lip-sync already exists parameterize into anim_spec; doc1 binary choice (GLES20 skeleton / Live2D 8MB) BOTH NOT dispatched wrong order; double unknown 3 windows + P0 gap => N1 then A0 then E1 eye-check. NEXT N1 (ONLY first) USER real shout 豆包豆包 -> NEW-mark 4-col + hb/19050/pcm.raw CANNOT be done by cloud do NOT fake via /play; A0 fix /world & /dev double unknown read-only + coordinate writers; E1 eye-check haru_joint_world.html (CHEAPER than D0); A1 register section 54 + schema_ver=2 manifest NO device; A2 extend ES5 page interpreter+arbitrator+micro-noise+stop-frame (.bak+node --check, independent file not /desk); A3 first anim_spec gate->shadow; D6 REMOTE R1/R2 after E1+P0 green. NEVER clone opensource code / torch-whisper-PySide6 / ZeroMQ-Pydantic-PIXI-Tauri-Compose / Termux-X11 / delete 105 Cubism / push big models / pub MQTT / write /dev?kind= / new port-daemon-framework. 18920 PING only; probes ULTRA-SHORT+SERIAL, no-mark NEW-mark FIRST dispatch NOT replay. Read state/CONFIG_INDEX.json sections 8-54 before ANY config work. Sole P0: shout->speak->understood and replied.",
+    "next_action": "MIKO-VOICE-CHAIN SKILL RECONCILE / N5-N6 GATE SPLIT DONE (v101, see contract.skill_v101 / six_rules_v101 / n5_v101 / n6_v101 / next_v101 / p0_v101): skill 11 files md5 0a210e9ccce8 stamped; SIX HARD RULES ALREADY LANDED in linkd.py (:291 directed SAY, :276/:301 say_end, :313 t_wake0, :16 SIL_RUN=5, :20 ASR_POLL_SEC=0.6, :28 LLM_URL=18201), log -> 1 x6; rule6 sim_rt explains v89-v96 injected-stream false results; N5 ALREADY CLOSED (think 0.00s + u2say 1.66-2.10s same turn, 自洽 pseudo-criterion); N6 STAYS 不改 (v96 baseline 7a386a19… + user self-contradiction + 19050 hits=0 + multi-var); gate N5->N6 SPLIT; 0.35 polling stays stopped; [DESIGN] none landed; sole chain P0 receipt STILL GAP. NEXT N1 (ONLY first) USER real shout 豆包豆包 -> NEW-mark 4-col + hb/19050/pcm.raw CANNOT be done by cloud do NOT fake via /play; A0 fix /world & /dev double unknown read-only + coordinate writers; E1 eye-check haru_joint_world.html (cheaper than D0); S_rt IF needed sim_rt real-rate shadow CANNOT replace N1 MUTEX; then A1 register contract, A2 extend ES5 page, A3 first anim_spec shadow. NEVER N6 recipe change / 0.35 polling / SIL_RUN adjust / clone opensource / torch-whisper-PySide6 / delete 105 Cubism / push big models / pub MQTT / write /dev?kind= / new port-daemon-framework. 18920 PING only; probes ULTRA-SHORT+SERIAL, no-mark NEW-mark FIRST dispatch NOT replay. Read state/CONFIG_INDEX.json sections 8-55 before ANY config work. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -269,7 +269,9 @@
     "v99_stamped": "12-30 17:20-17:40 CST P104 ONLY D: 18920 PONG; /world {ok:0,err:unknown} (v98 was scene=desk => drift); /dev {ok:0,err:unknown} (v98 onward); hb rms=10 peak=25 quiet=1577 state=gated; 19050 chunks=11042 hits=0 last_rms=214.0 vad_rms=600; CACHE 249; local haru_joint_world.html 7545B 19-joint JOINT_REGISTRY + 3 sources + 15fps",
     "v99_pending": "/world & /dev double unknown root (A0 prerequisite); real-human shout 4-col (N1 sole chain P0); MI9 action-script list; /desk bytes; l2d.on; drifted avatar.html; webview version; pose_spec/anim_spec first product; page eye-check",
     "v100_stamped": "12-30 18:34-18:38 CST P105 3/3: com.android.webview 61.0.3163.98; mAlertWindowSurfaces=[] mAppOverlaySurfaces=[]; foreground com.topjohnwu.magisk/.ui.MainActivity; /world & /dev unknown; /desk 24B; l2d.on=1; haru_joint_world.html 7545B; tts_cfg auto/max6/sid11; 18915=200 18919=000; 18920 PONG; 19050 chunks=11336 hits=0 last_rms=259.7; APK 6th path change",
-    "v100_pending": "real-human shout 4-col (N1 sole chain P0); /world & /dev double unknown root (A0 prerequisite); haru_joint_world.html picture eye-check (E1, cheaper than D0); pose_spec/anim_spec first product; R1 native GLES20 overlay + R2 Live2D 8MB both REMOTE after E1+P0+writers; MI9 action-script list; devbus BASE consumer"
+    "v100_pending": "real-human shout 4-col (N1 sole chain P0); /world & /dev double unknown root (A0 prerequisite); haru_joint_world.html picture eye-check (E1, cheaper than D0); pose_spec/anim_spec first product; R1 native GLES20 overlay + R2 Live2D 8MB both REMOTE after E1+P0+writers; MI9 action-script list; devbus BASE consumer",
+    "v101_stamped": "12-30 18:42-18:57 CST P106 D/E/F 3/3: miko-voice-chain 11 files SKILL.md md5 0a210e9ccce8; linkd.py :16/:20/:28/:276/:291/:301/:310/:313 six rules landed; log tail 6 -> 1; tinymix PGA Capture Volume 5 5 / Left+Right PGA Mux OPEN / AIF TX Mux Digital MIC; 18920 PONG; /world & /dev unknown; 19050 chunks=12393 hits=0 last_rms=53.2; CACHE 249",
+    "v101_pending": "real-human shout 4-col (N1 sole chain P0); /world & /dev double unknown root (A0); haru_joint_world.html eye-check (E1); sim_rt time-logic shadow (S_rt); pose_spec/anim_spec first product; N6 recipe stays 不改 (only passive A/B if real wake degrades); 0.35 polling stays stopped"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -1052,10 +1054,24 @@
       "v99_适配LX04_AI桌宠自定义动作穷举深挖.md",
       "v98_全量能力收口_工作生活双场景AI桌宠顶层设计.md",
       "state/CONFIG_INDEX.json section_54"
+    ],
+    "skill_v101": "P106 A/B/C INTERRUPTED NOT cited; NEW-MARK D/E/F FIRST dispatch NOT replay 3/3 ok. 2 user_docs (UgH67gG7umtu, d8A1RENqUHgL) full text NOT given links NOT fetched => NOT evidence. ANSWER to 要我现在就把 N5 跑掉吗: NO need separate run, D/E/F already did it; wake2say vs think 自洽 is PSEUDO-criterion (different anchors). *** MUST SPLIT gate chain N5->N6: N5 closure NOT authorization for N6; N6 per v96 STAYS 不改, recheck matches v96 and CONTRADICTS user own v96 conclusion",
+    "six_rules_v101": "miko-voice-chain 11 files, SKILL.md md5 0a210e9ccce8 verbatim, scripts askprobe.py/pcm_stream.py/pcmd.sh/prime_lx_cache.py/send_cmd.py/sim_rt.py, references ports-and-files.md/troubleshooting.md, six-rule keywords 16 hits. ALREADY LANDED in linkd.py: :16 SIL_RUN=5, :20 ASR_POLL_SEC=0.6, :28 LLM_URL=127.0.0.1:18201, :85/86+:125/126 LLM_SYS+/no_think, :94/:133 urllib.Request, :276/:301 say_end=say+max(0.8,0.20*len+0.45), :291 定向 SAY ROLE PLAYER, :310 do_reply(t_wake0=None), :313 _w0=t_wake0 or t_wake; log tail 6 lines ALL -> 1 = directed unicast evidence. Rule6 sim_rt.py 实时速率 MOST VALUABLE explains v89-v96 127.0.0.1 1.6x wav -> 192.168.43.103 1:1 injection -> SAYB fake turn polluting A/B = why NUMERIC green but P0 not green; sim_rt only reproducible human-like input BEFORE N1 but CANNOT replace real-human P0",
+    "n5_v101": "N5 ALREADY CLOSED: |0.00s = LLM/think branch CACHE HIT (18201+/no_think+v92 decision cache) => LLM did NOT participate, fast path reply.json + cached wav; wake2say 3.40-3.82s includes own speech utt 1.60-2.00s; u2say 1.66-2.10s TRUE latency (v96); -> 1 x6 directed unicast. wake2say vs think 自洽 PSEUDO (v96: 3.82s has 2s own speech, think 3.78s differs 0.04s PURE numeric coincidence). Zero-risk run possible but NO NEW INFO, caliber already CLEAN",
+    "n6_v101": "N6 STAYS 不改 (v96). TINYMIX this round: PGA Capture Volume 5 5, Left/Right PGA Mux OPEN, AIF TX Mux Digital MIC (verbatim user N6 description). 4 veto: (1) v96 baseline tinymix_20261230_DMIC_WORKING.txt 85 lines md5 7a386a19… + ~/mix.sh bidirectional A/B, conclusion DMIC 完全能干活 / 盲改回 Analog 打断已验证稳定态; (2) this round PGA Mux OPEN 直接影响唤醒率 CONTRADICTS user own v96 sentence SAME numbers; (3) 19050 hits=0 + /world & /dev double unknown => evidence face dirty, recipe change = MULTI-VAR violating one-var MUTEX + sole P0; (4) v96 trigger was PASSIVE A/B 等你哪天真觉得唤醒变迟钝了 NOT active fix schedule. 0.35 polling ALSO stays v96 按现状停 (:20 0.6, :16 SIL_RUN=5 unchanged, matches user 不建议现在动). GATE SPLIT N5->N6 into two INDEPENDENT verdicts",
+    "next_v101": "MUTEX all nod: N1 (ONLY first) REAL-HUMAN shout 豆包豆包 -> NEW-mark 4-col + hb/19050/pcm.raw CANNOT be done by cloud do NOT fake /play; A0 fix /world & /dev double unknown read-only + coordinate writers; E1 eye-check haru_joint_world.html 7545B/Chrome61/15fps cheaper than D0; S_rt IF time-logic verify needed sim_rt.py real-rate shadow CANNOT replace N1 MUTEX N1; then A1 register contract (six-rule map + timing caliber), A2 locally extend ES5 page, A3 first anim_spec shadow. STILL NOT N6 recipe / 0.35 polling / SIL_RUN / GLES20 / clone opensource / delete 105 Cubism / push big models / new port-daemon / wake2say latency",
+    "p0_v101": "THIS-CHAIN P0 NOT GREEN chain 4-col receipt STILL GAP, user-domain separately green; 19050 chunks=12393 hits=0 last_rms=53.2 constant, /world & /dev double unknown FOUR consecutive windows, CACHE 249, 18920 PONG. SKILL GREEN != TIMING CHANGE != RECIPE AUTHORIZATION != VOICE GREEN != SOLE P0",
+    "v72_hard_inherit_v101": "unchanged: explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at + default-write-readback double criterion; L2/L4 split; NO online weight mutation",
+    "guard_v101": "P106 original A/B/C INTERRUPTED => output-pending NOT cited; NEW-MARK D/E/F FIRST dispatch NOT replay 3/3 ok; ZERO device action NO tinymix,/cfg,/world?set=,/patch,/reload,/play NO MQTT pub NO /dev write NO voice NO re-inject NO replay; ultra-short+serial 18920 PING only",
+    "design_index_v101_files": [
+      "v101_两份设计分享与技能沉淀对账_六条硬规则落地_N5N6门禁拆解.md",
+      "v100_三份分享对账_开源桌宠范式_原生渲染裁决_行为栈合并.md",
+      "v96_N5计时口径_N6音频配方对账与轮询收紧裁决.md",
+      "state/CONFIG_INDEX.json section_55"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 102,
+  "ledger_offset": 103,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -1157,6 +1173,7 @@
     "v97": "P102 12 NEW-MARK read-only (B/D/E/H/I/K 6 ok; A/C/F/G/J/L no-mark -> NEW-MARK refill NOT replayed, F/G/J/L refills still MISS output-pending) + paper investigation + detailed plan + repo sync ONLY, zero device action",
     "v98": "P103 10 NEW-MARK read-only (C/H/I/J 4 ok; A/B/D/E/F/G no-mark -> NEW-MARK refill NOT replayed, F/G refills still MISS output-pending) + paper top-level design + repo sync ONLY, zero device action",
     "v99": "P104 11 NEW-MARK read-only ONLY D ok, 10 no-mark NEW-MARK FIRST dispatch refill NOT replayed still MISS output-pending + local self-check + paper deep enumeration + repo sync ONLY, zero device action",
-    "v100": "P105 3 NEW-MARK ultra-short serial read-only 3/3 ok + 3 user_docs paper reconcile + repo sync ONLY, zero device action"
+    "v100": "P105 3 NEW-MARK ultra-short serial read-only 3/3 ok + 3 user_docs paper reconcile + repo sync ONLY, zero device action",
+    "v101": "P106 A/B/C interrupted NOT cited, NEW-MARK D/E/F FIRST dispatch NOT replay 3/3 ok + 2 non-evidence user_docs paper reconcile + repo sync ONLY, zero device action"
   }
 }
