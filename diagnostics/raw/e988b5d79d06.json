@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:17:23Z",
+  "schema_version": "2",
+  "cmd_id": "e988b5d79d06",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e988b5d79d06",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P100D_BEGIN\nAPK\npackage:/data/app/com.lx04.capsule-lgBH4ud-VlC3lmgWGJLexA==/base.apk\nPERM\n{\"tier\":\"root\",\"root\":true,\"shizuku\":true,\"a11y\":true,\"ts\":1798598853979}\nL2D\n1\n\nSCREEN\nPhysical size: 800x480\nWEBV\npackage:com.android.webview\nCACHE\n249\nYB_P100D_END\nYB_P100D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:17:18Z",
+    "elapsed_ms": 4864,
+    "cmd_sha256": "5b492aa42a10eabb",
+    "cmd_len": 631,
+    "cmd_head": "echo YB_P100D_BEGIN; echo APK; timeout 10 adb exec-out \"pm p"
+  }
+}
