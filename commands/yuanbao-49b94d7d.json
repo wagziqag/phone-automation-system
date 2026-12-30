@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110A_BEGIN; echo JAVA; find $HOME/capsule $HOME/capsule_clean_v105 -type f \\( -iname \"*.java\" -o -iname \"*.kt\" \\) 2>/dev/null|head -30|base64 -w0; echo; echo CTL; find $HOME -maxdepth 4 -type f 2>/dev/null|grep -iE \"CtlServer|DesktopBridge|L2DOverlayService\"|head -12|base64 -w0; echo; echo CNT; find $HOME/capsule $HOME/capsule_clean_v105 -type f \\( -iname \"*.java\" -o -iname \"*.kt\" \\) 2>/dev/null|wc -l; echo YB_P110A_END; echo YB_P110A_SEND_END",
+  "cmd": "echo YB_P110A_BEGIN; echo JAVA; find $HOME/capsule $HOME/capsule_clean_v105 -type f \\( -iname \"*.java\" -o -iname \"*.kt\" \\) 2>/dev/null|head -30|base64 -w0; echo; echo CTL; find $HOME -maxdepth 4 -type f 2>/dev/null|grep -iE \"CtlServer|DesktopBridge|L2DOverlayService\"|head -12|base64 -w0; echo; echo CNT; find $HOME/capsule $HOME/capsule_clean_v105 -type f \\( -iname \"*.java\" -o -iname \"*.kt\" \\) 2>/dev/null|wc -l; echo YB_P110A_END; echo YB_P110A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:01:37Z",
+  "request_id": "49b94d7d-33d7-45fc-b9fc-00088c48f5c3"
+}
