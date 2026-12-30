@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RD1_BEGIN; L=/data/data/com.termux/files/home/Sesame-AG/backup/reg_probe.log; echo SIZE $(wc -c < $L); echo LINES $(wc -l < $L); timeout 10 sed -n \"1,32p\" $L </dev/null 2>/dev/null; echo RD1_END",
+  "cmd": "echo RD1_BEGIN; L=/data/data/com.termux/files/home/Sesame-AG/backup/reg_probe.log; echo SIZE $(wc -c < $L); echo LINES $(wc -l < $L); timeout 10 sed -n \"1,32p\" $L </dev/null 2>/dev/null; echo RD1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:07:35Z",
+  "request_id": "4b5b24b9-c4e9-45ab-9141-7403de7a02de"
+}
