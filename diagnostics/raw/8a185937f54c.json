@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:28:59Z",
+  "schema_version": "2",
+  "cmd_id": "8a185937f54c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8a185937f54c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V153D_BEGIN]\n[V153D_BEGIN]\n[WAKEGUARD_ON] True\n[LOG] kwswake.log 55 2680 ['07:20:07 heartbeat n=700', \"07:20:45 ERR Command '['termux-microphone-record', '-q']' timed out after 15 seconds\"]\n[LOG] tts_guard.out 2037 104925 ['[Wed Dec 30 14:27:39 CST 2026] restart sherpa 18918', '[Wed Dec 30 14:28:19 CST 2026] restart sherpa 18918']\n[LOG] devbus_boot.out 17745 338000 ['push cam self_restart', 'push cam self_restart']\n[LOG] mosquitto_boot.out 18 972 ['1798574537: Info: running mosquitto as user: u0_a264.', '1798604924: Info: running mosquitto as user: u0_a264.']\n[STAGE] hygiene_stage_v52 4\n[STAGE] hygiene_stage_v111 31\n[STAGE] fix_stage_v97 4\n[STAGE] hotstage 6\n[STAGE] lx04_stage_pack 6\n[V153D_END]\nEND\n[V153D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:28:32Z",
+    "elapsed_ms": 146,
+    "cmd_sha256": "0a88c094f19ab50f",
+    "cmd_len": 674,
+    "cmd_head": "echo [V153D_BEGIN]; echo [V153D_BEGIN]; timeout 45 python3 -"
+  }
+}
