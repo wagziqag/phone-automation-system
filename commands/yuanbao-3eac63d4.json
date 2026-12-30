@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FX2_BEGIN\ntimeout 25 python3 -c '\nimport re\nh=open(\"/data/data/com.termux/files/home/.deep_tmp.html\",errors=\"replace\").read()\nm=list(re.finditer(r\"<script([^>]*)>\",h,re.I))\nb=h[m[2].end():m[3].start()]\nprint(\"BLK2_LEN\",len(b))\nfor i,x in enumerate(re.finditer(r\"\\?\\.\",b)):\n s=max(0,x.start()-90);e=min(len(b),x.end()+90)\n print(\"OPT\",i,b[s:e].encode(\"ascii\",\"replace\").decode().replace(\"\\n\",\"|\"))\nprint(\"COUNT\",len(re.findall(r\"\\?\\.\",b)))\nfor pat in [\"=>\",\"\\\\blet\\\\s\",\"\\\\bconst\\\\s\",\"`\",\"\\\\?\\\\?\",\"async\\\\s\",\"await\\\\s\"]:\n print(\"FEAT\",pat,len(re.findall(pat,b)))\n' </dev/null 2>&1 | head -24\necho FX2_END",
+  "cmd": "echo FX2_BEGIN\ntimeout 25 python3 -c '\nimport re\nh=open(\"/data/data/com.termux/files/home/.deep_tmp.html\",errors=\"replace\").read()\nm=list(re.finditer(r\"<script([^>]*)>\",h,re.I))\nb=h[m[2].end():m[3].start()]\nprint(\"BLK2_LEN\",len(b))\nfor i,x in enumerate(re.finditer(r\"\\?\\.\",b)):\n s=max(0,x.start()-90);e=min(len(b),x.end()+90)\n print(\"OPT\",i,b[s:e].encode(\"ascii\",\"replace\").decode().replace(\"\\n\",\"|\"))\nprint(\"COUNT\",len(re.findall(r\"\\?\\.\",b)))\nfor pat in [\"=>\",\"\\\\blet\\\\s\",\"\\\\bconst\\\\s\",\"`\",\"\\\\?\\\\?\",\"async\\\\s\",\"await\\\\s\"]:\n print(\"FEAT\",pat,len(re.findall(pat,b)))\n' </dev/null 2>&1 | head -24\necho FX2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:35:28Z",
+  "request_id": "3eac63d4-1237-47b4-be48-e1ebce3eda63"
+}
