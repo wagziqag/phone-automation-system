@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165O_BEGIN]; echo [V165O_BEGIN]; date; echo [PING2]; python3 -c '\nimport socket\ntry:\n s=socket.create_connection((\"127.0.0.1\",18920),timeout=3);s.sendall(b\"PING\\n\");print(\"[18920]\",s.recv(64));s.close()\nexcept Exception as e:print(\"[18920_ERR]\",type(e).__name__)'; echo [LXPS]; timeout 8 adb shell ps -A 2>/dev/null | grep -E 'python|pcm|lxtap' | head -8; echo [LXEP]; for e in health cfg dev desk reload; do printf '%s:' $e; curl -s -o /dev/null -w '%{http_code} ' --max-time 2 http://192.168.43.103:18917/$e; done; echo; echo [V165O_END]; echo [V165O_END]; echo END"
+}
