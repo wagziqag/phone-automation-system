@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:36:05Z",
+  "schema_version": "2",
+  "cmd_id": "9348b104d113",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9348b104d113",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P97B_BEGIN\nKWPROC\nroot          3144     1  120788  78124 0            a89daf58 R python3\nroot          8311     1   21880   6264 hrtimer_nanosleep aff9e068 S python3\nroot         10896 10751  216448   2912 poll_schedule_timeout a8725440 S python3\nroot         10912 10762   20536   2408 poll_schedule_timeout a774d440 S python3\nroot         22312     1   35532   1676 poll_schedule_timeout b3916440 S frida16\nKW1\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\nKWLOG\n-rw-rw---- 1 root sdcard_rw     41 2026-12-29 21:14 /sdcard/MiKO/try.log\n-rw-rw---- 1 root sdcard_rw      8 2026-12-29 21:27 /sdcard/MiKO/try2.log\n-rw-rw---- 1 root sdcard_rw     77 2026-12-29 19:42 /sdcard/MiKO/unzip.log\n-rw-rw---- 1 root sdcard_rw   5062 2026-12-30 08:05 /sdcard/MiKO/vp.log\n-rw-rw---- 1 root sdcard_rw 988700 2026-12-29 19:43 /sdcard/MiKO/wake_trace.log\n-rw-rw---- 1 root sdcard_rw     40 2026-12-30 08:30 /sdcard/MiKO/wakewatch.log\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 11192, \"hits\": 0, \"last_rms\": 66.6, \"vad_rms\": 600}\nYB_P97B_END\nYB_P97B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:35:59Z",
+    "elapsed_ms": 552,
+    "cmd_sha256": "70b298a72021ef84",
+    "cmd_len": 483,
+    "cmd_head": "echo YB_P97B_BEGIN; echo KWPROC; timeout 8 adb shell ps -A 2"
+  }
+}
