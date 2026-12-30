@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163L_BEGIN]; echo [V163L_BEGIN]; echo [PLATFORMS]; ls $HOME/android-sdk/platforms/ 2>/dev/null; echo [BT]; ls $HOME/android-sdk/build-tools/ 2>/dev/null; echo [PROP]; grep -nE 'Sdk|sdk|ndk|Version|version' $HOME/zt-src/gradle.properties | head -20; echo [APP]; grep -nE 'compileSdk|targetSdk|buildTools|ndk' $HOME/zt-src/app/build.gradle | head -12; echo [V163L_END]; echo [V163L_END]; echo END"
+}
