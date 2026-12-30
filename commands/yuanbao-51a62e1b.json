@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo EX3_BEGIN\ntimeout 45 python3 -c '\nimport json,re\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\npy=open(D+\"/explore_server.py\",errors=\"replace\").read()\nh=open(D+\"/explore_ui.html\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\ni=h.find(\"function apiFetch\");print(\"APIFETCH_POS\",i);print(\"APIFETCH\",E(h[i:i+420])[:420])\nfor k in [\"apiFetch(\",\"CONFIG_SCHEMA\",\"configSchema\",\"renderConfig\",\"renderCfg\",\"cfgMeta\",\"FIELD_LABELS\"]:\n print(\"PAGEKW\",k,h.count(k))\nrts=sorted(set(re.findall(r\"/api/[A-Za-z0-9_/-]+\",py)))\nfor tag in [\"rpc\",\"evolve\",\"cooldown\",\"version\",\"gate\",\"canary\",\"sentinel\",\"proposal\",\"dryrun\"]:\n sub=[x for x in rts if tag in x.lower()];print(\"FULLRT\",tag,E(sub)[:700])\nj=py.find(\"CONFIG_SCHEMA\");print(\"SCHEMA_TAIL\",E(py[j+900:j+1900])[:900])\nk=h.find(\"function renderCfg\")\nif k<0:k=h.find(\"cfg-body\")\nprint(\"CFGRENDER\",E(h[k:k+700])[:700])\n' </dev/null 2>&1 | head -44\necho EX3_END",
+  "cmd": "echo EX3_BEGIN\ntimeout 45 python3 -c '\nimport json,re\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\npy=open(D+\"/explore_server.py\",errors=\"replace\").read()\nh=open(D+\"/explore_ui.html\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\ni=h.find(\"function apiFetch\");print(\"APIFETCH_POS\",i);print(\"APIFETCH\",E(h[i:i+420])[:420])\nfor k in [\"apiFetch(\",\"CONFIG_SCHEMA\",\"configSchema\",\"renderConfig\",\"renderCfg\",\"cfgMeta\",\"FIELD_LABELS\"]:\n print(\"PAGEKW\",k,h.count(k))\nrts=sorted(set(re.findall(r\"/api/[A-Za-z0-9_/-]+\",py)))\nfor tag in [\"rpc\",\"evolve\",\"cooldown\",\"version\",\"gate\",\"canary\",\"sentinel\",\"proposal\",\"dryrun\"]:\n sub=[x for x in rts if tag in x.lower()];print(\"FULLRT\",tag,E(sub)[:700])\nj=py.find(\"CONFIG_SCHEMA\");print(\"SCHEMA_TAIL\",E(py[j+900:j+1900])[:900])\nk=h.find(\"function renderCfg\")\nif k<0:k=h.find(\"cfg-body\")\nprint(\"CFGRENDER\",E(h[k:k+700])[:700])\n' </dev/null 2>&1 | head -44\necho EX3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:33:50Z",
+  "request_id": "51a62e1b-7775-4f3a-9a40-6f1b473269e7"
+}
