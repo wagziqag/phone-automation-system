@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V162I_BEGIN]; echo [V162I_BEGIN]; echo [KOTLIN]; find $HOME/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin -maxdepth 2 2>/dev/null | head -26; echo [AGP]; find $HOME/.gradle/caches/modules-2/files-2.1/com.android.tools.build -maxdepth 2 2>/dev/null | head -14; echo [ROOTBUILD]; head -n 34 $HOME/zt-src/build.gradle; echo [APPBUILD]; head -n 26 $HOME/zt-src/app/build.gradle; echo [V162I_END]; echo [V162I_END]; echo END"
+}
