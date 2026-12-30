@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V154A_BEGIN]; echo [V154A_BEGIN]; timeout 45 python3 -u -c '\nimport os,urllib.request as U\nH=os.path.expanduser(\"~\")\ndef g(u,t=2):\n try:\n  with U.urlopen(u,timeout=t) as x:return x.status,x.read(110).decode(\"utf-8\",\"ignore\")[:105]\n except Exception as e:return type(e).__name__,\"\"\nfor p in (18920,18914,18918,18201,18901,18917,19050,1883,18919,18911,18912):\n print(\"[P]\",p,g(\"http://127.0.0.1:%d/health\"%p))\np=H+\"/linkd.log\"\nif os.path.isfile(p):\n L=open(p,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"[LINKD]\",len(L),os.path.getsize(p))\n for k in (\"SAYB\",\"SAYc\",\"EV_PLAY\",\"WAKE_ASR\",\"ASRPOLL err\",\"pcm \",\"REPLY_LOCK\",\"cooldown\",\"mutex\",\"PLAYED\",\"WOKE\",\"say\",\"think\"):\n  v=[z.strip()[:104] for z in L if k in z]\n  print(\"[K]\",k,len(v),v[-2:])\n' </dev/null; echo [V154A_END]; echo END; echo [V154A_END]; echo END"
+}
