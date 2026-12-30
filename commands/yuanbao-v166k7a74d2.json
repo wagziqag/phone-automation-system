@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166K_BEGIN]; echo [V166K_BEGIN]; timeout 20 adb shell '\nH=/data/data/com.termux/files/home/.termux; B=/sdcard/zt_backup_v108/.termux; P=/sdcard/zt_pre_restore_v166;\nif [ -f $P/RESTORE_V166.done ]; then echo [SKIP] already restored; exit 0; fi;\nmkdir -p $P; cp -a $H/termux.properties $P/termux.properties.live;\necho \"[PRE] live $(md5sum $P/termux.properties.live)\" > $P/RESTORE_V166.done;\nmkdir -p $H/boot; cp $B/termux.properties $H/termux.properties; cp $B/boot/* $H/boot/;\nchown -R 10044:10044 $H; chmod 600 $H/termux.properties; chmod 644 $H/boot/*;\necho \"[BAKMD5] $(md5sum $B/termux.properties)\" >> $P/RESTORE_V166.done;\necho \"[LIVEMD5] $(md5sum $H/termux.properties)\" >> $P/RESTORE_V166.done;\necho \"[BOOTN] $(ls $H/boot | wc -l)\" >> $P/RESTORE_V166.done;\necho [DONE]; cat $P/RESTORE_V166.done; echo [LS]; ls -la $H $H/boot\n' 2>/dev/null; echo [V166K_END]; echo [V166K_END]; echo END"
+}
