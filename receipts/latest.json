@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "c5eb6f02d878",
+  "id": "a9f6ab955a6c",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "V3P1_BEGIN\nP1_BYTES 2932\nV3P1_END\n",
-  "output_b64": "VjNQMV9CRUdJTgpQMV9CWVRFUyAyOTMyClYzUDFfRU5ECg==",
+  "output": "[V151A_BEGIN]\n[V151A_BEGIN]\n[SRC] devbus.py 62\n[L] 9 BASE = \"http://192.168.43.103:18917/dev\"\n[L] 10 TOPICS = [\"cam/+/cmd\", \"cam/+/state\", \"lx04/+/cmd\", \"lx04/+/state\", \"sensor/+/state\"]\n[L] 12 MAP = [\n[L] 24 def norm(p):\n[L] 27 for k, v in MAP:\n[L] 33 def push(kind, state):\n[L] 34 u = BASE + \"?kind=\" + urllib.parse.quote(kind) + \"&state=\" + urllib.parse.quote(state)\n[L] 39 print(\"push fail\", kind, state, e, flush=True)\n[L] 43 args = [\"mosquitto_sub\", \"-h\", \"127.0.0.1\", \"-v\"]\n[L] 44 for t in TOPICS:\n[SRC] mqtt.conf 3\n[L] 1 listener 1883 0.0.0.0\n[L] 2 allow_anonymous true\n[SRC] start-gateways.sh 164\n[L] 64 \"mqtt-broker|proc|mosquitto -c|mosquitto -c $H/mqtt.conf -d|mosquitto_boot.out\"\n[L] 65 \"deskbus|proc|devbus.py|python3 $H/devbus.py|devbus_boot.out\"\n[L] 154 # 自启自检：网关 18901 / ASR 18914 / MQTT 1883 由 READBACK 覆盖；keywords.txt 需人审，不自动改\n[MISS] mqtt_launch.py\n[MISS] mqtt_wake.sh\n[V151A_END]\nEND\n[V151A_END]\nEND\n",
+  "output_b64": "W1YxNTFBX0JFR0lOXQpbVjE1MUFfQkVHSU5dCltTUkNdIGRldmJ1cy5weSA2MgpbTF0gOSBCQVNFID0gImh0dHA6Ly8xOTIuMTY4LjQzLjEwMzoxODkxNy9kZXYiCltMXSAxMCBUT1BJQ1MgPSBbImNhbS8rL2NtZCIsICJjYW0vKy9zdGF0ZSIsICJseDA0LysvY21kIiwgImx4MDQvKy9zdGF0ZSIsICJzZW5zb3IvKy9zdGF0ZSJdCltMXSAxMiBNQVAgPSBbCltMXSAyNCBkZWYgbm9ybShwKToKW0xdIDI3IGZvciBrLCB2IGluIE1BUDoKW0xdIDMzIGRlZiBwdXNoKGtpbmQsIHN0YXRlKToKW0xdIDM0IHUgPSBCQVNFICsgIj9raW5kPSIgKyB1cmxsaWIucGFyc2UucXVvdGUoa2luZCkgKyAiJnN0YXRlPSIgKyB1cmxsaWIucGFyc2UucXVvdGUoc3RhdGUpCltMXSAzOSBwcmludCgicHVzaCBmYWlsIiwga2luZCwgc3RhdGUsIGUsIGZsdXNoPVRydWUpCltMXSA0MyBhcmdzID0gWyJtb3NxdWl0dG9fc3ViIiwgIi1oIiwgIjEyNy4wLjAuMSIsICItdiJdCltMXSA0NCBmb3IgdCBpbiBUT1BJQ1M6CltTUkNdIG1xdHQuY29uZiAzCltMXSAxIGxpc3RlbmVyIDE4ODMgMC4wLjAuMApbTF0gMiBhbGxvd19hbm9ueW1vdXMgdHJ1ZQpbU1JDXSBzdGFydC1nYXRld2F5cy5zaCAxNjQKW0xdIDY0ICJtcXR0LWJyb2tlcnxwcm9jfG1vc3F1aXR0byAtY3xtb3NxdWl0dG8gLWMgJEgvbXF0dC5jb25mIC1kfG1vc3F1aXR0b19ib290Lm91dCIKW0xdIDY1ICJkZXNrYnVzfHByb2N8ZGV2YnVzLnB5fHB5dGhvbjMgJEgvZGV2YnVzLnB5fGRldmJ1c19ib290Lm91dCIKW0xdIDE1NCAjIOiHquWQr+iHquajgO+8mue9keWFsyAxODkwMSAvIEFTUiAxODkxNCAvIE1RVFQgMTg4MyDnlLEgUkVBREJBQ0sg6KaG55uW77yba2V5d29yZHMudHh0IOmcgOS6uuWuoe+8jOS4jeiHquWKqOaUuQpbTUlTU10gbXF0dF9sYXVuY2gucHkKW01JU1NdIG1xdHRfd2FrZS5zaApbVjE1MUFfRU5EXQpFTkQKW1YxNTFBX0VORF0KRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-30T05:10:56Z",
+  "received_at": "2026-12-30T05:11:55Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
