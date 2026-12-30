@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo UIV2_BEGIN; R=$(timeout 12 curl -s http://127.0.0.1:9527/ </dev/null 2>/dev/null); echo CODE $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/ </dev/null 2>/dev/null); echo BYTES $(printf \"%s\" \"$R\" | wc -c); echo MSPROBE $(printf \"%s\" \"$R\" | grep -c MS_PROBE); echo APICFG $(printf \"%s\" \"$R\" | grep -c /api/config); echo DATATAB $(printf \"%s\" \"$R\" | grep -c data-tab); echo PANE $(printf \"%s\" \"$R\" | grep -c DBG_PATCH_V1); echo DUAL $(printf \"%s\" \"$R\" | grep -c DUAL_CHAIN_LIVE); echo CFG $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/api/config </dev/null 2>/dev/null); echo UIV2_END",
+  "cmd": "echo UIV2_BEGIN; R=$(timeout 12 curl -s http://127.0.0.1:9527/ </dev/null 2>/dev/null); echo CODE $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/ </dev/null 2>/dev/null); echo BYTES $(printf \"%s\" \"$R\" | wc -c); echo MSPROBE $(printf \"%s\" \"$R\" | grep -c MS_PROBE); echo APICFG $(printf \"%s\" \"$R\" | grep -c /api/config); echo DATATAB $(printf \"%s\" \"$R\" | grep -c data-tab); echo PANE $(printf \"%s\" \"$R\" | grep -c DBG_PATCH_V1); echo DUAL $(printf \"%s\" \"$R\" | grep -c DUAL_CHAIN_LIVE); echo CFG $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/api/config </dev/null 2>/dev/null); echo UIV2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:56:06Z",
+  "request_id": "c19518ca-6902-48b1-a284-042f99e86a63"
+}
