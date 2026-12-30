@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RD1_BEGIN\ntimeout 40 python3 -c '\nimport re,json\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\nh=open(D+\"/explore_ui.html\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\ntabs=re.findall(r\"data-tab=\\\"([^\\\"]+)\\\"[^>]*>([^<]{0,40})\",h)\nprint(\"TAB_N\",len(tabs))\nfor a,b in tabs[:50]:print(\"TAB\",a,\"|\",E(b.strip())[:60])\nprint(\"V3_POS\",h.find(\"<!-- DBG_PATCH_V3 -->\"),\"OPS_POS\",h.find(\"<!-- OPSCONSOLE_V1 -->\"))\nprint(\"TOTAL\",len(h.encode(\"utf8\")))\ni=h.find(\"<!-- OPSCONSOLE_V1 -->\");f=h[i:]\nprint(\"OPS_FRAG\",len(f.encode(\"utf8\")),\"ITEMS\",f.count(\"class=\\\"it\\\"\"),\"BTNS\",f.count(\"<button\"))\nprint(\"ONCLICK_TAB\",len(re.findall(r\"data-tab\",f)))\n' </dev/null 2>&1 | head -62\necho RD1_END",
+  "cmd": "echo RD1_BEGIN\ntimeout 40 python3 -c '\nimport re,json\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\nh=open(D+\"/explore_ui.html\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\ntabs=re.findall(r\"data-tab=\\\"([^\\\"]+)\\\"[^>]*>([^<]{0,40})\",h)\nprint(\"TAB_N\",len(tabs))\nfor a,b in tabs[:50]:print(\"TAB\",a,\"|\",E(b.strip())[:60])\nprint(\"V3_POS\",h.find(\"<!-- DBG_PATCH_V3 -->\"),\"OPS_POS\",h.find(\"<!-- OPSCONSOLE_V1 -->\"))\nprint(\"TOTAL\",len(h.encode(\"utf8\")))\ni=h.find(\"<!-- OPSCONSOLE_V1 -->\");f=h[i:]\nprint(\"OPS_FRAG\",len(f.encode(\"utf8\")),\"ITEMS\",f.count(\"class=\\\"it\\\"\"),\"BTNS\",f.count(\"<button\"))\nprint(\"ONCLICK_TAB\",len(re.findall(r\"data-tab\",f)))\n' </dev/null 2>&1 | head -62\necho RD1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:14:21Z",
+  "request_id": "7c51c8a4-a487-47ec-b471-bfe7c1b5af9d"
+}
