@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99J_BEGIN; echo CROSS; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://192.168.43.103:18917/dev; echo; echo BODY; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 190; echo; echo CONF; grep -inE \"listener|allow_anonymous|port|bind\" $HOME/mqtt.conf 2>/dev/null|head -8|base64 -w0; echo; echo DBLOG; tail -6 $HOME/deskbus.out $HOME/devbus.log $HOME/devbus.out 2>/dev/null|cut -c1-130|base64 -w0; echo; echo YB_P99J_END; echo YB_P99J_SEND_END",
+  "cmd": "echo YB_P99J_BEGIN; echo CROSS; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://192.168.43.103:18917/dev; echo; echo BODY; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 190; echo; echo CONF; grep -inE \"listener|allow_anonymous|port|bind\" $HOME/mqtt.conf 2>/dev/null|head -8|base64 -w0; echo; echo DBLOG; tail -6 $HOME/deskbus.out $HOME/devbus.log $HOME/devbus.out 2>/dev/null|cut -c1-130|base64 -w0; echo; echo YB_P99J_END; echo YB_P99J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:57:49Z",
+  "request_id": "cc6c2247-fae0-48af-ac52-64bb2b48ca94"
+}
