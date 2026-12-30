@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V170C_BEGIN]; echo [PUSH_SD]; timeout 20 adb push $HOME/capsule/build/capsule.apk /sdcard/capsule_v169.apk 2>&1 | tail -2; echo [INSTALL]; timeout 120 adb install -r -d /data/data/com.termux/files/home/capsule/build/capsule.apk 2>&1 | tail -8; echo [VER]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep -E \\\"versionCode|versionName|lastUpdateTime\\\"\" 2>/dev/null; echo [PM]; timeout 8 adb shell pm path com.lx04.capsule 2>/dev/null; echo END",
+  "cmd": "echo [V170C_BEGIN]; echo [PUSH_SD]; timeout 20 adb push $HOME/capsule/build/capsule.apk /sdcard/capsule_v169.apk 2>&1 | tail -2; echo [INSTALL]; timeout 120 adb install -r -d /data/data/com.termux/files/home/capsule/build/capsule.apk 2>&1 | tail -8; echo [VER]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep -E \\\"versionCode|versionName|lastUpdateTime\\\"\" 2>/dev/null; echo [PM]; timeout 8 adb shell pm path com.lx04.capsule 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 180,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:32:23Z",
+  "request_id": "b527818d-11b8-4a1e-9d20-4bc4b5d79681"
+}
