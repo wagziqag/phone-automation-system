@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165K_BEGIN]; echo [V165K_BEGIN]; echo [PING]; python3 -c '\nimport socket\ntry:\n s=socket.create_connection((\"127.0.0.1\",18920),timeout=3);s.sendall(b\"PING\\n\");print(\"[18920]\",s.recv(64));s.close()\nexcept Exception as e:print(\"[18920_ERR]\",type(e).__name__)'; echo [LINKD]; tail -n 4 $HOME/linkd.log 2>/dev/null; echo [ROLE]; grep -c 'ROLE PLAYER' $HOME/linkd.log 2>/dev/null; echo [PCM_LX]; grep -c 'from 192.168.43.103' $HOME/linkd.log 2>/dev/null; echo [DEVPROC]; timeout 8 adb shell ps -A 2>/dev/null | grep com.termux | head -4; echo [LX17]; curl -s -o /dev/null -w '%{http_code}\\n' --max-time 3 http://192.168.43.103:18917/health; echo [V165K_END]; echo [V165K_END]; echo END"
+}
