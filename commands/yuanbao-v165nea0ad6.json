@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165N_BEGIN]; echo [V165N_BEGIN]; D=$HOME/.gradle/daemon/9.7.1/daemon-29614.out.log; ls -l $D; echo [TAIL]; tail -n 30 $D; echo [ERR]; grep -iE 'kotlin|oom|exception|error|daemon|timeout|killed' $D | tail -14; echo [V165N_END]; echo [V165N_END]; echo END"
+}
