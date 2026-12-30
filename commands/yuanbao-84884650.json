@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P109C_BEGIN; echo DEVBUS; grep -nE \"BASE|TOPICS|def push|/dev\" $HOME/devbus.py 2>/dev/null|head -8|cut -c1-130|base64 -w0; echo; echo WORLDD; grep -nE \"18917|/world|normalize|def push\" $HOME/worldd.py 2>/dev/null|head -8|cut -c1-130|base64 -w0; echo; echo LINKS; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.sendall(b\\\"PING\\n\\\");print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 70; echo V; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 70; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo YB_P109C_END; echo YB_P109C_SEND_END",
+  "cmd": "echo YB_P109C_BEGIN; echo DEVBUS; grep -nE \"BASE|TOPICS|def push|/dev\" $HOME/devbus.py 2>/dev/null|head -8|cut -c1-130|base64 -w0; echo; echo WORLDD; grep -nE \"18917|/world|normalize|def push\" $HOME/worldd.py 2>/dev/null|head -8|cut -c1-130|base64 -w0; echo; echo LINKS; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.sendall(b\\\"PING\\n\\\");print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 70; echo V; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 70; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo YB_P109C_END; echo YB_P109C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:47:00Z",
+  "request_id": "84884650-7fb5-406f-8982-e5c94643d454"
+}
