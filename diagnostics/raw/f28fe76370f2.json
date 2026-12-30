@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:58:19Z",
+  "schema_version": "2",
+  "cmd_id": "f28fe76370f2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f28fe76370f2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P103I_BEGIN\nPING\nPONG\nLINK\nMTY6NTI6NDggY29ubiBjbG9zZWQgKCcxMjcuMC4wLjEnLCA0MzA3NCkKMTY6NTU6MjIgY29ubiBmcm9tICgnMTI3LjAuMC4xJywgNDM0NTQpCjE2OjU1OjIyIGNvbm4gY2xvc2VkICgnMTI3LjAuMC4xJywgNDM0NTQpCjE2OjU4OjExIGNvbm4gZnJvbSAoJzEyNy4wLjAuMScsIDQzOTY0KQoxNjo1ODoxMSBjb25uIGNsb3NlZCAoJzEyNy4wLjAuMScsIDQzOTY0KQo=\nHB\n{\"ts\":1798621090,\"rms\":11,\"peak\":28,\"quiet\":1772,\"thr\":200,\"floor\":60,\"ring\":\"11,10,10,11,11,11,10,11\",\"state\":\"gated\",\"paused\":false}\nDEV\n{\"ok\":0,\"err\":\"unknown\"}\nJW\n7545 /sdcard/LX04/haru_joint_world.html\n\nCACHE\n249\n\nAUTO\n\nYB_P103I_END\nYB_P103I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:58:12Z",
+    "elapsed_ms": 1474,
+    "cmd_sha256": "d9d314a24dfe7255",
+    "cmd_len": 881,
+    "cmd_head": "echo YB_P103I_BEGIN; echo PING; python3 -c \"\nimport socket\ns"
+  }
+}
