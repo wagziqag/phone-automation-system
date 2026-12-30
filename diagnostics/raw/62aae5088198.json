@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:09:28Z",
+  "schema_version": "2",
+  "cmd_id": "62aae5088198",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62aae5088198",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P102D_BEGIN\nPING\nPONG\nWORLD\neyJzY2VuZSI6ICJnYXJkZW4iLCAiY2hhcnMiOiBbeyJpZCI6ICJoYXJ1IiwgIm5hbWUiOiAiSGFydSIsICJ4IjogMC42MiwgInkiOiAxLjAsICJ6b29tIjogMS4wLCAibW9vZCI6IDAuNDUsICJpbnRlbnQiOiAi5Zyo56qX6L656ZO65Zyw5p2/In1dLCAib2JqZWN0cyI6IFtdLCAiZ2FtZSI6IHsid2lucyI6IDAsICJ0\n18201\n200\n18901\n200\nIDX\nNSEC\nYB_P102D_END\nYB_P102D_SEND_END\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json;d=json.load(open(\"/data/workspace/state/CONFIG_INDEX.json\"));print([k for k in d if \"model\" in k.lower() or \"hot\" in k.lower()][:10])\n                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/workspace/state/CONFIG_INDEX.json'\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json;d=json.load(open(\"/data/workspace/state/CONFIG_INDEX.json\"));print(len([k for k in d if k.startswith(\"section_\")]))\n                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/workspace/state/CONFIG_INDEX.json'\n",
+    "timestamp": "2026-12-30T06:09:23Z",
+    "elapsed_ms": 356,
+    "cmd_sha256": "a6f670174c7f05f3",
+    "cmd_len": 883,
+    "cmd_head": "echo YB_P102D_BEGIN; echo PING; python3 -c \"\nimport socket\ns"
+  }
+}
