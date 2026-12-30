@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P109B_BEGIN; echo FILE; timeout 9 adb exec-out \"ls -l /sdcard/LX04/haru_joint_world.html 2>/dev/null; md5sum /sdcard/LX04/haru_joint_world.html 2>/dev/null|cut -c1-12\"; echo SURF; timeout 9 adb exec-out \"dumpsys window 2>/dev/null|grep -E \\\"mAlertWindowSurfaces|mAppOverlaySurfaces|mNumWindow\\\"|head -3|cut -c1-160\"; echo FOCUS; timeout 9 adb exec-out \"dumpsys activity activities 2>/dev/null|grep -m1 mResumedActivity|cut -c1-120\"; echo L2D; timeout 9 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo UP; timeout 9 adb exec-out \"cat /proc/uptime\"; echo YB_P109B_END; echo YB_P109B_SEND_END",
+  "cmd": "echo YB_P109B_BEGIN; echo FILE; timeout 9 adb exec-out \"ls -l /sdcard/LX04/haru_joint_world.html 2>/dev/null; md5sum /sdcard/LX04/haru_joint_world.html 2>/dev/null|cut -c1-12\"; echo SURF; timeout 9 adb exec-out \"dumpsys window 2>/dev/null|grep -E \\\"mAlertWindowSurfaces|mAppOverlaySurfaces|mNumWindow\\\"|head -3|cut -c1-160\"; echo FOCUS; timeout 9 adb exec-out \"dumpsys activity activities 2>/dev/null|grep -m1 mResumedActivity|cut -c1-120\"; echo L2D; timeout 9 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo UP; timeout 9 adb exec-out \"cat /proc/uptime\"; echo YB_P109B_END; echo YB_P109B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:45:32Z",
+  "request_id": "ff2874c4-4ac5-46f6-a21f-4b907804c7a3"
+}
