@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T10:54:36Z",
+  "schema_version": "2",
+  "cmd_id": "a57810e42102",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a57810e42102",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V160A_BEGIN]\n[V160A_BEGIN]\n[ROOT] /data/data/com.termux/files/home/miko-voice/miko-voice-chain True\n[FILES] 11\n[F] SKILL.md 5850\n[F] agents/doubao.yaml 222\n[F] agents/openai.yaml 46\n[F] references/ports-and-files.md 4373\n[F] references/troubleshooting.md 7372\n[F] scripts/askprobe.py 957\n[F] scripts/pcm_stream.py 4192\n[F] scripts/pcmd.sh 690\n[F] scripts/prime_lx_cache.py 2587\n[F] scripts/send_cmd.py 4754\n[F] scripts/sim_rt.py 1157\n[MD5] 0a210e9ccce848b8b70836b9d6367789 sha12 69aafc106be0\n[K] ROLE PLAYER 3\n[K] say_end 3\n[K] 0.8 1\n[K] 0.2 3\n[K] 0.45 1\n[K] 45 3\n[K] 123 1\n[K] pcmd.sh 4\n[K] sim_rt 3\n[K] 缓存 5\n[K] 铁律 1\n[K] 排障 1\n[K] 回滚 3\n[K] 端口 3\n[K] 标准 1\n[REF] references/ports-and-files.md 3239 [('18920', 2), ('18918', 2), ('18914', 0), ('19050', 1), ('linkd', 5), ('FRAME', 1), ('SIL_RUN', 1), ('SAY', 8), ('270', 0), ('sayd', 8), ('CPU', 0), ('中转', 1), ('回声', 0)]\n[REF] references/troubleshooting.md 4253 [('18920', 0), ('18918', 1), ('18914', 0), ('19050', 0), ('linkd', 2), ('FRAME', 0), ('SIL_RUN', 1), ('SAY', 8), ('270', 1), ('sayd', 2), ('CPU', 2), ('中转', 0), ('回声', 6)]\n[S] pcm_stream.py 4070 [('ROLE', 4), ('SAYB', 0), ('18920', 1), ('18918', 2), ('pcmd', 0), ('sim', 0), ('cache', 5), ('send', 5), ('PING', 1)]\n[S] pcmd.sh 602 [('ROLE', 0), ('SAYB', 0), ('18920', 0), ('18918', 0), ('pcmd', 1), ('sim', 0), ('cache', 0), ('send', 0), ('PING', 0)]\n[S] prime_lx_cache.py 2341 [('ROLE', 0), ('SAYB', 0), ('18920', 0), ('18918', 2), ('pcmd', 0), ('sim', 0), ('cache', 4), ('send', 0), ('PING', 0)]\n[S] sim_rt.py 1133 [('ROLE', 0), ('SAYB', 0), ('18920', 1), ('18918', 0), ('pcmd', 0), ('sim', 0), ('cache', 0), ('send', 2), ('PING', 0)]\n[S] askprobe.py 811 [('ROLE', 0), ('SAYB', 0), ('18920', 2), ('18918', 0), ('pcmd', 0), ('sim', 0), ('cache', 0), ('send', 1), ('PING', 0)]\n[S] send_cmd.py 4754 [('ROLE', 0), ('SAYB', 0), ('18920', 0), ('18918', 0), ('pcmd', 0), ('sim', 0), ('cache', 0), ('send', 5), ('PING', 0)]\n[V160A_END]\nEND\n[V160A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T10:54:29Z",
+    "elapsed_ms": 76,
+    "cmd_sha256": "13684f42b234b51c",
+    "cmd_len": 1371,
+    "cmd_head": "echo [V160A_BEGIN]; echo [V160A_BEGIN]; timeout 50 python3 -"
+  }
+}
