@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163H_BEGIN]; echo [V163H_BEGIN]; echo [REFLECT]; find $HOME/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect -maxdepth 3 2>/dev/null | head -14; echo [JARS]; find $HOME/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin -name '*.jar' 2>/dev/null | grep -E 'stdlib|reflect' | head -16; echo [AGPPOM]; find $HOME/.gradle/caches/modules-2/files-2.1/com.android.tools.build/gradle/8.9.3 -name '*.pom' -o -name '*.module' 2>/dev/null | head -4; echo [V163H_END]; echo [V163H_END]; echo END"
+}
