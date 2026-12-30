@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165F_BEGIN]; echo [V165F_BEGIN]; P=$(timeout 8 adb shell pm path com.termux 2>/dev/null | tr -d '\\r' | sed 's/package://'); echo [PATH] $P; T=$HOME/zt_dev_base_v165.apk; timeout 120 adb pull \"$P\" $T 2>&1 | tail -2; echo [DEVSIGN]; $PREFIX/bin/apksigner verify --print-certs $T 2>&1 | grep -E 'certificate DN|SHA-256 digest' | head -4; echo [NEWSIGN]; $PREFIX/bin/apksigner verify --print-certs $HOME/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_armeabi-v7a.apk 2>&1 | grep -E 'certificate DN|SHA-256 digest' | head -4; echo [V165F_END]; echo [V165F_END]; echo END"
+}
