@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110D_BEGIN; echo JAVA; find $HOME/capsule $HOME/capsule_clean_v105 -type f -iname \"*.java\" 2>/dev/null|head -26|base64 -w0; echo; echo CTLF; find $HOME -maxdepth 5 -type f 2>/dev/null|grep -iE \"CtlServer\\.(java|kt|smali)\"|head -6|base64 -w0; echo; echo CNT; find $HOME/capsule $HOME/capsule_clean_v105 -type f -iname \"*.java\" 2>/dev/null|wc -l; echo YB_P110D_END; echo YB_P110D_SEND_END",
+  "cmd": "echo YB_P110D_BEGIN; echo JAVA; find $HOME/capsule $HOME/capsule_clean_v105 -type f -iname \"*.java\" 2>/dev/null|head -26|base64 -w0; echo; echo CTLF; find $HOME -maxdepth 5 -type f 2>/dev/null|grep -iE \"CtlServer\\.(java|kt|smali)\"|head -6|base64 -w0; echo; echo CNT; find $HOME/capsule $HOME/capsule_clean_v105 -type f -iname \"*.java\" 2>/dev/null|wc -l; echo YB_P110D_END; echo YB_P110D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:06:29Z",
+  "request_id": "61a93eca-2de4-41f3-ba6d-0fde542b9125"
+}
