@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P107D_BEGIN; timeout 9 adb exec-out \"pm list packages|grep -i termux\"|head -8; echo Z; timeout 9 adb exec-out \"command -v termux-microphone-record;ls /data/data/com.termux/files/usr/bin/|grep -i microphone\"|head -4; echo YB_P107D_END; echo YB_P107D_SEND_END",
+  "cmd": "echo YB_P107D_BEGIN; timeout 9 adb exec-out \"pm list packages|grep -i termux\"|head -8; echo Z; timeout 9 adb exec-out \"command -v termux-microphone-record;ls /data/data/com.termux/files/usr/bin/|grep -i microphone\"|head -4; echo YB_P107D_END; echo YB_P107D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T12:34:19Z",
+  "request_id": "3d14717a-f04e-46ef-a34f-6dbc6080a8d1"
+}
