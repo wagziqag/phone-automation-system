@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:44:27Z",
+  "schema_version": "2",
+  "cmd_id": "dbf3a1690830",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dbf3a1690830",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LJ4_BEGIN\nFILE rpc_observations.jsonl 4664797\n LINES 38769 LAST \"{\\\"ts\\\": 1798612558436, \\\"method\\\": \\\"unknown\\\", \\\"resp_len\\\": 899, \\\"src\\\": \\\"hook\\\", \\\"ok\\\": true}\"\n FIRST \"{\\\"ts\\\":1792645351489,\\\"method\\\":\\\"alipay.antocean.ocean.h5.queryOceanStatus\\\",\\\"resp_len\\\":5680,\\\"errorClass\\\":\\\"EMPTY_RESPONSE\\\"}\"\nFILE autofix_cron.log 163192\n LINES 102 LAST \"{\\\"ok\\\": true, \\\"dry_run\\\": false, \\\"version\\\": \\\"15.5\\\", \\\"target\\\": \\\"evolve_chain.py\\\", \\\"applied\\\": 1, \\\"results\\\": [{\\\"id\\\": \\\"backup::bloat\\\", \\\"ok\\\": true, \\\"action\\\": \\\"archive_backups\\\", \\\"archived\\\": 2, \\\"dest\n FIRST \"{\\\"ok\\\": true, \\\"dry_run\\\": false, \\\"target\\\": \\\"evolve_chain.py\\\", \\\"applied\\\": 0, \\\"results\\\": [{\\\"id\\\": \\\"backup::bloat\\\", \\\"action\\\": \\\"report_only\\\"}, {\\\"id\\\": \\\"metric::cove\nFILE rpc_risk_shadow.jsonl 93743\n LINES 584 LAST \"{\\\"ts\\\": 1798177447, \\\"short\\\": \\\"collectmanurepot\\\", \\\"level\\\": \\\"C2_OTHER\\\", \\\"src\\\": \\\"AP-cand-antFarm-collectManurePot\\\", \\\"replayed\\\": true, \\\"live\\\": false, \\\"policy\\\": 1798176580}\"\n FIRST \"{\\\"ts\\\": 1798177447, \\\"short\\\": \\\"districtdetail\\\", \\\"level\\\": \\\"C2_OTHER\\\", \\\"src\\\": \\\"AP-cand-ancientTree-districtDetail\\\", \\\"replayed\\\": true, \\\"live\\\": false, \\\"policy\\\": 1798\nFILE auto_research_evidence.jsonl 61759\n LINES 200 LAST \"{\\\"t\\\":1798593764151,\\\"candidate\\\":\\\"rpc_probe:com.alipay.antmember.biz.rpc.invite.h5.request.InviteConfirmRequestPB:fillTagValue\\\",\\\"verdict\\\":\\\"inconclusive\\\",\\\"review\\\":\\\"supported\\\",\\\"gain\\\":0.0000,\\\"base\\\":0,\\\"trea\n FIRST \"{\\\"t\\\":1798469806679,\\\"candidate\\\":\\\"rpc_observe:com.alipay.antfarm.listActivityInfo\\\",\\\"verdict\\\":\\\"inconclusive\\\",\\\"review\\\":\\\"supported\\\",\\\"gain\\\":0.0000,\\\"base\\\":0,\\\"treat\\\":0\nFILE research_history.jsonl 88974\n LINES 833 LAST \"{\\\"ts\\\":1792277813724,\\\"candidate\\\":\\\"feature:AntSports:openTreasureBox\\\",\\\"score\\\":0.8999999999999999,\\\"status\\\":\\\"accepted\\\"}\"\n FIRST \"{\\\"ts\\\":1790943848564,\\\"candidate\\\":\\\"feature:antForest.AntForest:collectEnergy\\\",\\\"score\\\":0.5,\\\"status\\\":\\\"rolled_back\\\"}\"\nLJ4_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:44:20Z",
+    "elapsed_ms": 15374,
+    "cmd_sha256": "a4d92e8f18482f85",
+    "cmd_len": 795,
+    "cmd_head": "echo LJ4_BEGIN\ntimeout 30 python3 -c '\nimport os,json\nD=\"/da"
+  }
+}
