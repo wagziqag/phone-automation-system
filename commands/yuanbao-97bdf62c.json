@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V172C_BEGIN]; echo [BIND]; timeout 10 sh -c \"grep -rnE \\\"ServerSocket|bind\\(|0\\.0\\.0\\.0|127\\.0\\.0\\.1|1891[0-9]|18920|18990\\\" \\$HOME/capsule/src/com/lx04/capsule/CtlServer.java \\$HOME/capsule/src/com/lx04/capsule/PlayServer.java \\$HOME/capsule/src/com/lx04/capsule/RecServer.java \\$HOME/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | head -30\"; echo [BOOT]; timeout 10 sh -c \"grep -nE \\\"RUN_COMMAND|lx_boot|termux|am |startservice|allow-external|BOOT_COMPLETED|L2DOverlayService\\\" \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | head -25\"; echo [MANIFEST]; timeout 8 sh -c \"grep -n uses-permission \\$HOME/capsule/AndroidManifest.xml\"; echo END",
+  "cmd": "echo [V172C_BEGIN]; echo [BIND]; timeout 10 sh -c \"grep -rnE \\\"ServerSocket|bind\\(|0\\.0\\.0\\.0|127\\.0\\.0\\.1|1891[0-9]|18920|18990\\\" \\$HOME/capsule/src/com/lx04/capsule/CtlServer.java \\$HOME/capsule/src/com/lx04/capsule/PlayServer.java \\$HOME/capsule/src/com/lx04/capsule/RecServer.java \\$HOME/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | head -30\"; echo [BOOT]; timeout 10 sh -c \"grep -nE \\\"RUN_COMMAND|lx_boot|termux|am |startservice|allow-external|BOOT_COMPLETED|L2DOverlayService\\\" \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | head -25\"; echo [MANIFEST]; timeout 8 sh -c \"grep -n uses-permission \\$HOME/capsule/AndroidManifest.xml\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:01:25Z",
+  "request_id": "97bdf62c-84bd-44d6-ab86-804cd2fa28e8"
+}
