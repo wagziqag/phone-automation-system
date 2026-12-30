@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FINAL_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; echo DAEMON_ALIVE $([ -d /proc/7612 ] && echo Y || echo N); echo WARM_LOG $([ -f $B/warm45_verify.log ] && wc -c < $B/warm45_verify.log || echo PENDING); echo OBS_LOG_LINES $(timeout 15 su -c \"logcat -d -t 3000 </dev/null | grep -ci rpcobserve\" 2>/dev/null); echo CFG0 $(timeout 6 grep -o \"explore_rpc_observe[^,]*\" /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json </dev/null 2>/dev/null | head -1); echo APICFG $(timeout 6 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -o \".rpcObserve.:[^,}]*\" | head -1); echo UI_HIT $(timeout 8 curl -s http://127.0.0.1:9527/ </dev/null 2>/dev/null | grep -c DUAL_CHAIN_LIVE); echo BRIDGE $(timeout 30 sh $B/namespace_bridge_check.sh </dev/null 2>&1 | grep BRIDGE | head -1); echo DOD $(timeout 40 bash $B/dod_verify.sh </dev/null 2>&1 | grep -E \"seen_delta|accepted|iter\" | tr \"\\n\" \"|\"); echo FINAL_END",
+  "cmd": "echo FINAL_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; echo DAEMON_ALIVE $([ -d /proc/7612 ] && echo Y || echo N); echo WARM_LOG $([ -f $B/warm45_verify.log ] && wc -c < $B/warm45_verify.log || echo PENDING); echo OBS_LOG_LINES $(timeout 15 su -c \"logcat -d -t 3000 </dev/null | grep -ci rpcobserve\" 2>/dev/null); echo CFG0 $(timeout 6 grep -o \"explore_rpc_observe[^,]*\" /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json </dev/null 2>/dev/null | head -1); echo APICFG $(timeout 6 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -o \".rpcObserve.:[^,}]*\" | head -1); echo UI_HIT $(timeout 8 curl -s http://127.0.0.1:9527/ </dev/null 2>/dev/null | grep -c DUAL_CHAIN_LIVE); echo BRIDGE $(timeout 30 sh $B/namespace_bridge_check.sh </dev/null 2>&1 | grep BRIDGE | head -1); echo DOD $(timeout 40 bash $B/dod_verify.sh </dev/null 2>&1 | grep -E \"seen_delta|accepted|iter\" | tr \"\\n\" \"|\"); echo FINAL_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:34:34Z",
+  "request_id": "6f2ec599-e869-41bd-84bc-3e6b1e66c3c8"
+}
