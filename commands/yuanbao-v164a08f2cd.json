@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V164A_BEGIN]; echo [V164A_BEGIN]; date; ls -l $HOME/zt_build6_v163.log; echo [T]; grep -c '^> Task' $HOME/zt_build6_v163.log; grep '^> Task' $HOME/zt_build6_v163.log | tail -2; echo [M]; grep -E 'MemAvailable' /proc/meminfo; cat /proc/loadavg; echo [V164A_END]; echo [V164A_END]; echo END"
+}
