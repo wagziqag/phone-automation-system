@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163R_BEGIN]; echo [V163R_BEGIN]; for U in \"https://maven.aliyun.com/repository/public/androidx/annotation/annotation/1.9.0/annotation-1.9.0.pom\" \"https://maven.aliyun.com/repository/google/androidx/annotation/annotation/1.9.0/annotation-1.9.0.pom\" \"https://services.gradle.org/distributions/\"; do echo -n \"[URL] $U => \"; curl -s -o /dev/null -w '%{http_code} %{time_total}\\n' --max-time 6 \"$U\" || echo FAIL; done; echo [V163R_END]; echo [V163R_END]; echo END"
+}
