@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:53:10Z",
+  "schema_version": "2",
+  "cmd_id": "80219dac3f5f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "80219dac3f5f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RF1_BEGIN\nSPACE 0 EXISTS True\nDIR \"\" ERR \"[Errno 13] Permission denied: '/storage/emulated/0/Android/media/com.e\"\nDIR \"state\" ERR \"[Errno 13] Permission denied: '/storage/emulated/0/Android/media/com.e\"\nDIR \"config\" ERR \"[Errno 13] Permission denied: '/storage/emulated/0/Android/media/com.e\"\nDIR \"log\" ERR \"[Errno 13] Permission denied: '/storage/emulated/0/Android/media/com.e\"\nDIR \"scripts\" ERR \"[Errno 13] Permission denied: '/storage/emulated/0/Android/media/com.e\"\nSPACE 999 EXISTS True\nDIR \"\" ERR \"[Errno 13] Permission denied: '/storage/emulated/999/Android/media/com\"\nDIR \"state\" ERR \"[Errno 13] Permission denied: '/storage/emulated/999/Android/media/com\"\nDIR \"config\" ERR \"[Errno 13] Permission denied: '/storage/emulated/999/Android/media/com\"\nDIR \"log\" ERR \"[Errno 2] No such file or directory: '/storage/emulated/999/Android/me\"\nDIR \"scripts\" ERR \"[Errno 2] No such file or directory: '/storage/emulated/999/Android/me\"\nRF1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:53:04Z",
+    "elapsed_ms": 146,
+    "cmd_sha256": "25c2e2a4ccc659db",
+    "cmd_len": 690,
+    "cmd_head": "echo RF1_BEGIN\ntimeout 55 python3 -c '\nimport os,time,json\nE"
+  }
+}
