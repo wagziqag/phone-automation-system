@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:15:38Z",
+  "schema_version": "2",
+  "cmd_id": "aa8ea771bdfc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aa8ea771bdfc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "BSTRUCT_BEGIN\nM_KEYS ['version', 'ts', 'mode', 'replay', 'no_approve', 'no_runtime_write', 'source', 'flat_total', 'pool_total', 'bridge_total', 'by_via', 'module_section_only_no_1to1', 'gate_shadow', 'entries', 'rollback', 'note', 'gate_shadow_file', 'active_observe_window_ms', 'active_observe_short_names', 'class_dist', 'active_match_total', 'treat_arm_candidates', 'note2', 'active_cold_nodes']\nM_ENTRY0 {'ap_id': 'AP-cand-antFarm-acceptGift', 'feature_id': 'feature:AntFarm:acceptGift', 'via': 'scope.method', 'model': 'AntFarm', 'field': 'acceptGift', 'class': 'cand', 'active_observe_match': False, 'active_seen_sum': 0}\nM_GATE0\nF_TOP ['version', 'sections', 'sensitiveKeywords', 'sensitiveFields']\nF_SECT0\nTREE /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:15:33Z",
+    "elapsed_ms": 1897,
+    "cmd_sha256": "8b76d93debff9039",
+    "cmd_len": 1035,
+    "cmd_head": "echo BSTRUCT_BEGIN; H=/data/data/com.termux/files/home; B=$H"
+  }
+}
