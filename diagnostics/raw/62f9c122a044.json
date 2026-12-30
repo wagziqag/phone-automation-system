@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:03:44Z",
+  "schema_version": "2",
+  "cmd_id": "62f9c122a044",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62f9c122a044",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RF3_BEGIN\nEP /api/ping OK True ERR \"\" KEYS [\"ok\", \"pong\", \"service\", \"ts\", \"alipay_running\", \"java\"]\nEP /api/status OK None ERR \"\" KEYS [\"up\", \"nodeCount\", \"byKind\", \"stats\", \"cooldownCount\", \"config\", \"rpc_success_rate\", \"rpc_total\"]\nEP /api/config OK True ERR \"\" KEYS [\"ok\", \"config\", \"schema\"]\nEP /api/logs/analyze FAIL \"HTTP Error 500: Internal Server Error\"\nEP /api/rpc/capture/analyze OK True ERR \"\" KEYS [\"ok\", \"lines_scanned\", \"ok_n\", \"err\", \"unknown\", \"error_class\", \"top_error_methods\", \"resp_len_avg\"]\nEP /api/evolve/error_fix FAIL \"HTTP Error 500: Internal Server Error\"\nEP /api/evolve/status OK True ERR \"\" KEYS [\"ok\", \"version\", \"tick\", \"last\", \"proposals\", \"chain\", \"drift\", \"release\"]\nEP /api/evolve/assess OK False ERR \"\\u5019\\u9009\\u4e3a\\u7a7a\\uff0c\\u8bf7\\u5148\\u8fd0\\u884c evolve_strategy_p3.py\" KEYS [\"ok\", \"error\", \"out\"]\nEP /api/verdict OK None ERR \"\" KEYS [\"state\", \"score\", \"used\", \"missing\", \"reason\", \"hint\"]\nEP /api/gate/report OK True ERR \"\" KEYS [\"ok\", \"warming\", \"results\", \"note\", \"warm_error\"]\nEP /api/canary/status OK True ERR \"\" KEYS [\"ok\", \"canary\", \"generated_at\", \"ran_at\", \"targets\", \"warming\"]\nEP /api/cooldown OK None ERR \"\" KEYS [\"items\", \"cooldowns\", \"throttle\", \"total\", \"active\", \"expired\", \"active_risk\", \"risk_hits\"]\nEP /api/zt/catalog OK True ERR \"\" KEYS [\"ok\", \"version\", \"beautify\", \"features\", \"pages\", \"terminal_toolbar_hidden\", \"extensions\", \"counts\"]\nEP /api/log/rpc OK None ERR \"\" KEYS []\nEP /api/log/tail OK None ERR \"\" KEYS [\"lines\", \"total\", \"file\"]\nEP /api/rpc/topfail OK True ERR \"\" KEYS [\"ok\", \"fail_total\", \"rows\"]\n[PROCS]\n[PORTS]\n9527=200\n9528=000\n8080=000\n18901=404\nRF3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:03:37Z",
+    "elapsed_ms": 1019,
+    "cmd_sha256": "3238bc2c4ec8f9d0",
+    "cmd_len": 1055,
+    "cmd_head": "echo RF3_BEGIN\ntimeout 55 python3 -c '\nimport json,urllib.re"
+  }
+}
