@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114A_BEGIN; echo OVERLAY_SRC; grep -rnE \"TYPE_APPLICATION_OVERLAY|TYPE_PHONE|SYSTEM_ALERT_WINDOW|startForeground|WindowManager|addView|FLAG_NOT_FOCUSABLE|onBind|START_STICKY\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -26|cut -c1-160|base64 -w0; echo; echo MANIFEST; grep -nE \"uses-permission|service|receiver|activity|foregroundService\" $HOME/capsule/AndroidManifest.xml 2>/dev/null|head -30|cut -c1-140|base64 -w0; echo; echo YB_P114A_END; echo YB_P114A_SEND_END",
+  "cmd": "echo YB_P114A_BEGIN; echo OVERLAY_SRC; grep -rnE \"TYPE_APPLICATION_OVERLAY|TYPE_PHONE|SYSTEM_ALERT_WINDOW|startForeground|WindowManager|addView|FLAG_NOT_FOCUSABLE|onBind|START_STICKY\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -26|cut -c1-160|base64 -w0; echo; echo MANIFEST; grep -nE \"uses-permission|service|receiver|activity|foregroundService\" $HOME/capsule/AndroidManifest.xml 2>/dev/null|head -30|cut -c1-140|base64 -w0; echo; echo YB_P114A_END; echo YB_P114A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:00:02Z",
+  "request_id": "22f38e77-8a60-4b61-b2ce-02464fbc6611"
+}
