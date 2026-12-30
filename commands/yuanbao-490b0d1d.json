@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P112A_BEGIN; echo CTL_CFG; grep -nE \"\\\"/cfg\\\"|\\\"/reload\\\"|\\\"/ui\\\"|\\\"/nav\\\"|CONFIG|MANIFEST|loadCfg|readCfg|schema|cfg_hash|unified|conf/|files/|/sdcard\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -22|cut -c1-150|base64 -w0; echo; echo LOADERS; grep -rlnE \"CONFIG_MANIFEST|unified_dir|schema_ver|AtomicJson|loadJson|cfg_hash|/sdcard/LX04\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -20|base64 -w0; echo; echo YB_P112A_END; echo YB_P112A_SEND_END",
+  "cmd": "echo YB_P112A_BEGIN; echo CTL_CFG; grep -nE \"\\\"/cfg\\\"|\\\"/reload\\\"|\\\"/ui\\\"|\\\"/nav\\\"|CONFIG|MANIFEST|loadCfg|readCfg|schema|cfg_hash|unified|conf/|files/|/sdcard\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -22|cut -c1-150|base64 -w0; echo; echo LOADERS; grep -rlnE \"CONFIG_MANIFEST|unified_dir|schema_ver|AtomicJson|loadJson|cfg_hash|/sdcard/LX04\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -20|base64 -w0; echo; echo YB_P112A_END; echo YB_P112A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:41:06Z",
+  "request_id": "490b0d1d-023b-4c50-9dad-18441cb03aba"
+}
