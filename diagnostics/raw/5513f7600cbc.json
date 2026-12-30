@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:20:37Z",
+  "schema_version": "2",
+  "cmd_id": "5513f7600cbc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5513f7600cbc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163D_BEGIN]\n[V163D_BEGIN]\n[LINES] 45\n[L] 3 ext.kotlin_version = '2.3.0' // FIX_V163\n[L] 18 classpath \"com.android.tools.build:gradle:8.9.3\"\n[L] 20 classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n[L] 21 // FIX_V163B kotlin-android-extensions removed; zero synthetic/Parcelize usage\n[V163D_END]\n[V163D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:20:30Z",
+    "elapsed_ms": 51,
+    "cmd_sha256": "d182e5e47b478226",
+    "cmd_len": 672,
+    "cmd_head": "echo [V163D_BEGIN]; echo [V163D_BEGIN]; python3 - <<'PY'\nq=_"
+  }
+}
