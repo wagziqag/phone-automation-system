@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95A_BEGIN; echo PORTS; for p in 18901 18914 18915 18918 18919 18920 18931 18201 18921 19050; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo PS; ps -A 2>/dev/null|grep -iE \"python3|frida|linkd|kwswake|asrsrv|talkd|worldd|kws_server\"|head -20|cut -c1-120; echo FILES; for f in $HOME/linkd.py $HOME/kwswake.py $HOME/asrsrv.py $HOME/talkd.py $HOME/worldd.py $HOME/kws_server.py $HOME/reply.json; do printf \"%s \" $(basename $f); stat -c \"%s %y\" $f 2>/dev/null|cut -c1-30; done; echo YB_P95A_END; echo YB_P95A_SEND_END",
+  "cmd": "echo YB_P95A_BEGIN; echo PORTS; for p in 18901 18914 18915 18918 18919 18920 18931 18201 18921 19050; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo PS; ps -A 2>/dev/null|grep -iE \"python3|frida|linkd|kwswake|asrsrv|talkd|worldd|kws_server\"|head -20|cut -c1-120; echo FILES; for f in $HOME/linkd.py $HOME/kwswake.py $HOME/asrsrv.py $HOME/talkd.py $HOME/worldd.py $HOME/kws_server.py $HOME/reply.json; do printf \"%s \" $(basename $f); stat -c \"%s %y\" $f 2>/dev/null|cut -c1-30; done; echo YB_P95A_END; echo YB_P95A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:29:22Z",
+  "request_id": "1684b931-90f8-41e7-866b-58dbc77ada4e"
+}
