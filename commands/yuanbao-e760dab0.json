@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SW_IMPL5_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug/explore_server.py; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo \"--- SAVE_LINES ---\"; timeout 12 grep -nE \"config/save|NATIVE_ALIAS|REVERSE_ALIAS|save_config|write_config|explore_config|CONFIG_SCHEMA|default_config\" $D </dev/null 2>/dev/null | head -35; echo \"--- CFG_FIELD_CONSUMERS ---\"; for k in registryEnabled selfReportEnabled featureAdapterEnabled termuxBridgeEnabled versionAdapterEnabled railHumanAck autoResearchEnabled; do echo \"$k $(timeout 10 grep -rl \"$k\" $H/Sesame-AG/app/src/main/java --include=*.java </dev/null 2>/dev/null | wc -l)\"; done; echo SW_IMPL5_END",
+  "cmd": "echo SW_IMPL5_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug/explore_server.py; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo \"--- SAVE_LINES ---\"; timeout 12 grep -nE \"config/save|NATIVE_ALIAS|REVERSE_ALIAS|save_config|write_config|explore_config|CONFIG_SCHEMA|default_config\" $D </dev/null 2>/dev/null | head -35; echo \"--- CFG_FIELD_CONSUMERS ---\"; for k in registryEnabled selfReportEnabled featureAdapterEnabled termuxBridgeEnabled versionAdapterEnabled railHumanAck autoResearchEnabled; do echo \"$k $(timeout 10 grep -rl \"$k\" $H/Sesame-AG/app/src/main/java --include=*.java </dev/null 2>/dev/null | wc -l)\"; done; echo SW_IMPL5_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:14:42Z",
+  "request_id": "e760dab0-aa8e-40c7-9d9e-2536894e96fe"
+}
