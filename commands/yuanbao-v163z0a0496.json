@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163Z_BEGIN]; echo [V163Z_BEGIN]; date; L=$HOME/zt_build6_v163.log; ls -l $L; echo [MEM]; grep -E 'MemTotal|MemAvailable|SwapFree' /proc/meminfo; cat /proc/loadavg; echo [KILL]; grep -iE 'oom|killed|OutOfMemory|GC overhead|expired|terminated' $L | tail -6; echo [TASKS]; grep -c '^> Task' $L; echo [LASTTASK]; grep '^> Task' $L | tail -3; echo [KCLASSES]; ls $HOME/zt-src/app/build/tmp/kotlin-classes/debug 2>/dev/null | head -3; echo [V163Z_END]; echo [V163Z_END]; echo END"
+}
