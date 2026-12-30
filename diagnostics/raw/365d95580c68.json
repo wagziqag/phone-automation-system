@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:24:49Z",
+  "schema_version": "2",
+  "cmd_id": "365d95580c68",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "365d95580c68",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V144A_BEGIN]\n[V144A_BEGIN]\n[V144A_END]\nEND\n[V144A_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 6: hybrid: not found\n/data/data/com.termux/files/usr/bin/sh: 8: micolauncher\"))\nprint(\"[SB_PATH]\",x(\"adb\",\"shell\",\"pm path com.miui.hybrid.soundbox\"))\nprint(\"[SB_DUMPSYS]\",x(\"adb\",\"shell\",\"dumpsys package com.miui.hybrid.soundbox | grep -E versionName: not found\n/data/data/com.termux/files/usr/bin/sh: 8: versionCode: not found\n/data/data/com.termux/files/usr/bin/sh: 9: PersistService | head -n 12\"))\nprint(\"[SB_PROCS]\",x(\"adb\",\"shell\",\"ps -A | grep -iE soundbox: not found\n/data/data/com.termux/files/usr/bin/sh: 6: miio: not found\n/data/data/com.termux/files/usr/bin/sh: 8: codePath: not found\n/data/data/com.termux/files/usr/bin/sh: 9: hybrid: not found\n/data/data/com.termux/files/usr/bin/sh: 9: miio: not found\n/data/data/com.termux/files/usr/bin/sh: 12: persist | head -n 12\"))\nprint(\"[MICO_PATH]\",x(\"adb\",\"shell\",\"pm path com.xiaomi.micolauncher\"))\nprint(\"[MICO_SZ]\",x(\"adb\",\"shell\",\"ls -l /data/app/com.xiaomi.micolauncher*/base.apk 2>/dev/null; ls -l /system/app/*/*Mico*.apk /system/priv-app/*/*Mico*.apk 2>/dev/null\"))\nprint(\"[LOG_PERSIST]\",x(\"adb\",\"shell\",\"logcat -d -t 300 2>/dev/null | grep -aiE PersistService: not found\n/data/data/com.termux/files/usr/bin/sh: 12: soundbox: not found\n/data/data/com.termux/files/usr/bin/sh: 12: voicectrl: not found\n/data/data/com.termux/files/usr/bin/sh: 13: miio | tail -n 12\"))\n: not found\n  File \"<string>\", line 6\n    print(\"[SB_PKGS]\",x(\"adb\",\"shell\",\"pm list packages | grep -iE soundbox\n                                      ^\nSyntaxError: unterminated string literal (detected at line 6)\n",
+    "timestamp": "2026-12-30T00:24:46Z",
+    "elapsed_ms": 144,
+    "cmd_sha256": "0b8dd1d92d12ec05",
+    "cmd_len": 1163,
+    "cmd_head": "echo [V144A_BEGIN]; echo [V144A_BEGIN]; timeout 50 python3 -"
+  }
+}
