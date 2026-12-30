@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P103J_BEGIN; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|grep -oE \"\\\"scene\\\": \\\"[a-z]+\\\"|\\\"mode\\\": \\\"[a-z]+\\\"|\\\"rev\\\": [0-9]+\"|head -5; echo F; timeout 10 adb exec-out \"grep -oE \\\"\\\\\\\"mode\\\\\\\": \\\\\\\"[a-z]+\\\\\\\"|\\\\\\\"scene\\\\\\\": \\\\\\\"[a-z]+\\\\\\\"\\\" /sdcard/Android/data/com.lx04.capsule/files/world.json 2>/dev/null|head -4\"; echo C; timeout 10 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo D; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo YB_P103J_END; echo YB_P103J_SEND_END",
+  "cmd": "echo YB_P103J_BEGIN; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|grep -oE \"\\\"scene\\\": \\\"[a-z]+\\\"|\\\"mode\\\": \\\"[a-z]+\\\"|\\\"rev\\\": [0-9]+\"|head -5; echo F; timeout 10 adb exec-out \"grep -oE \\\"\\\\\\\"mode\\\\\\\": \\\\\\\"[a-z]+\\\\\\\"|\\\\\\\"scene\\\\\\\": \\\\\\\"[a-z]+\\\\\\\"\\\" /sdcard/Android/data/com.lx04.capsule/files/world.json 2>/dev/null|head -4\"; echo C; timeout 10 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo D; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo YB_P103J_END; echo YB_P103J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T08:59:23Z",
+  "request_id": "53bda87d-17ea-4219-9175-9f6b84c5351d"
+}
