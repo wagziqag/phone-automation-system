@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P109G_BEGIN; echo ENV; env|grep -iE \"github|gitee|token\"|sed \"s/=.*/=<set>/\"|head -8; echo FILES; ls -a $HOME/ 2>/dev/null|grep -iE \"token|\\.git|credential\"|head -8; echo PIL; python3 -c \"import importlib.util;print(bool(importlib.util.find_spec(\\\"PIL\\\")))\"; echo YB_P109G_END; echo YB_P109G_SEND_END",
+  "cmd": "echo YB_P109G_BEGIN; echo ENV; env|grep -iE \"github|gitee|token\"|sed \"s/=.*/=<set>/\"|head -8; echo FILES; ls -a $HOME/ 2>/dev/null|grep -iE \"token|\\.git|credential\"|head -8; echo PIL; python3 -c \"import importlib.util;print(bool(importlib.util.find_spec(\\\"PIL\\\")))\"; echo YB_P109G_END; echo YB_P109G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:51:47Z",
+  "request_id": "cab4ab96-032a-4aac-97e7-9ece6aff6272"
+}
