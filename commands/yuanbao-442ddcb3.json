@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SUM_BEGIN; timeout 25 python3 -c '\nL=\"/data/data/com.termux/files/home/Sesame-AG/backup/reg_probe.log\"\nls=open(L,errors=\"replace\").read().split(\"\\n\")\nsec={};cur=\"\"\nfor x in ls:\n    if x in (\"CALLERS\",\"SETENABLED\",\"SAVEHANDLER\",\"CFG_LIVE\",\"DISK0\",\"DISK999\",\"EXT\",\"LOGCAT\",\"WRITERS\"): cur=x;sec[cur]=[];continue\n    if cur: sec[cur].append(x)\nfor k in (\"CFG_LIVE\",\"DISK0\",\"DISK999\",\"EXT\",\"WRITERS\"):\n    v=[z.strip() for z in sec.get(k,[]) if z.strip()]\n    print(k,\"|\".join(v)[:600])\nprint(\"LOGCAT_N\",len([z for z in sec.get(\"LOGCAT\",[]) if z.strip()]))\nfor z in sec.get(\"LOGCAT\",[])[-8:]: print(\"LC\",z[:140].encode(\"ascii\",\"replace\").decode())\n' </dev/null 2>&1 | head -22; echo SUM_END",
+  "cmd": "echo SUM_BEGIN; timeout 25 python3 -c '\nL=\"/data/data/com.termux/files/home/Sesame-AG/backup/reg_probe.log\"\nls=open(L,errors=\"replace\").read().split(\"\\n\")\nsec={};cur=\"\"\nfor x in ls:\n    if x in (\"CALLERS\",\"SETENABLED\",\"SAVEHANDLER\",\"CFG_LIVE\",\"DISK0\",\"DISK999\",\"EXT\",\"LOGCAT\",\"WRITERS\"): cur=x;sec[cur]=[];continue\n    if cur: sec[cur].append(x)\nfor k in (\"CFG_LIVE\",\"DISK0\",\"DISK999\",\"EXT\",\"WRITERS\"):\n    v=[z.strip() for z in sec.get(k,[]) if z.strip()]\n    print(k,\"|\".join(v)[:600])\nprint(\"LOGCAT_N\",len([z for z in sec.get(\"LOGCAT\",[]) if z.strip()]))\nfor z in sec.get(\"LOGCAT\",[])[-8:]: print(\"LC\",z[:140].encode(\"ascii\",\"replace\").decode())\n' </dev/null 2>&1 | head -22; echo SUM_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:17:16Z",
+  "request_id": "442ddcb3-d4c4-4d3d-9271-1bb311be89cc"
+}
