@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:55:28Z",
+  "schema_version": "2",
+  "cmd_id": "609619c49fec",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "609619c49fec",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V159C_BEGIN]\n[V159C_BEGIN]\n[18920_LOCAL] (True, \"b'PONG\\\\n'\")\n[18920_LX] (False, 'ConnectionRefusedError')\n[LINKD] 2919 130733\n[K] WAKE_ASR 47 ['13:52:17 WAKE_ASR 豆豆豆包']\n[K] SAYr 8 ['13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[K] LX EV PLAY 205 ['13:52:21 LX EV PLAY 115']\n[K] ROLE PLAYER 10 ['14:46:06 ROLE PLAYER <- 192.168.43.103:54836']\n[K] pcm  438 ['14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103']\n[K] ASRPOLL err 55 ['12:30:55 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")']\n[K] WORK 0 []\n[K] LIFE 0 []\n[SRC] pcm_stream.py 3633\n[SRC] warm.py 1549\n[SRC] devbus.py 1812\n[SRC] wakeguard.py 6329\n[TCP] PermissionError\n[V159C_END]\nEND\n[V159C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:55:23Z",
+    "elapsed_ms": 242,
+    "cmd_sha256": "ea31a145ad451ab5",
+    "cmd_len": 1182,
+    "cmd_head": "echo [V159C_BEGIN]; echo [V159C_BEGIN]; timeout 45 python3 -"
+  }
+}
