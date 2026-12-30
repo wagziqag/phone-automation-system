@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ2_BEGIN\ntimeout 40 python3 -c '\nimport os,json\nD=\"/data/data/com.termux/files/home/Sesame-AG\"\npy=open(D+\"/serve-debug/explore_server.py\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\nfor f in [\"rpc_observations.jsonl\",\"autofix_cron.log\",\"auto_research_evidence.jsonl\",\"research_history.jsonl\",\"rpc_risk_shadow.jsonl\",\"evidence_ledger.jsonl\",\"fam_seed_miss.log\"]:\n r=[]\n for root in [D,\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]:\n  for dp,dn,fn in os.walk(root):\n   if f in fn:r.append(os.path.join(dp,f))\n print(\"LOC\",f,len(r),E(r[:1])[:170])\nfor k in [\"rpc_observations\",\"autofix_cron\",\"auto_research_evidence\",\"research_history\",\"evidence_ledger\",\"/api/log/rpc\",\"def api_log\",\"log_path\"]:\n print(\"CONSUME\",k,py.count(k))\ni=py.find(\"/api/log/rpc\")\nprint(\"LOGRPC_CTX\",E(py[i:i+320])[:330])\n' </dev/null 2>&1 | head -26\necho LJ2_END",
+  "cmd": "echo LJ2_BEGIN\ntimeout 40 python3 -c '\nimport os,json\nD=\"/data/data/com.termux/files/home/Sesame-AG\"\npy=open(D+\"/serve-debug/explore_server.py\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\nfor f in [\"rpc_observations.jsonl\",\"autofix_cron.log\",\"auto_research_evidence.jsonl\",\"research_history.jsonl\",\"rpc_risk_shadow.jsonl\",\"evidence_ledger.jsonl\",\"fam_seed_miss.log\"]:\n r=[]\n for root in [D,\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]:\n  for dp,dn,fn in os.walk(root):\n   if f in fn:r.append(os.path.join(dp,f))\n print(\"LOC\",f,len(r),E(r[:1])[:170])\nfor k in [\"rpc_observations\",\"autofix_cron\",\"auto_research_evidence\",\"research_history\",\"evidence_ledger\",\"/api/log/rpc\",\"def api_log\",\"log_path\"]:\n print(\"CONSUME\",k,py.count(k))\ni=py.find(\"/api/log/rpc\")\nprint(\"LOGRPC_CTX\",E(py[i:i+320])[:330])\n' </dev/null 2>&1 | head -26\necho LJ2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:38:35Z",
+  "request_id": "b5f71b71-5106-444a-8e5a-0328bcaf629c"
+}
