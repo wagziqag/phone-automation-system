@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:29:36Z",
+  "schema_version": "2",
+  "cmd_id": "e792b81afdf3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e792b81afdf3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V144D_BEGIN]\n[V144D_BEGIN]\n[SB_PATH] package:/data/app/com.miui.hybrid.soundbox-qZ8XNqfThA2RhkJYeU28-g==/base.apk\n[SB_DUMP] ['6a1478c com.miui.hybrid.soundbox/com.miui.hybrid.PersistService filter 5b9109f', 'codePath=/data/app/com.miui.hybrid.soundbox-qZ8XNqfThA2RhkJYeU28-g==', 'versionCode=2 minSdk=26 targetSdk=27', 'versionName=1.6.2.0-soundbox-vuisdk-SNAPSHOT', 'firstInstallTime=2026-12-30 08:18:05']\n[PROCS] ['u0_a57        8259   348 1137184  36520 SyS_epoll_wait a725c268 S com.miui.hybrid.soundbox', 'u0_a34        8520   348 1509104 195796 SyS_epoll_wait a725c268 S com.xiaomi.micolauncher', 'u0_a57        8734   348 1138244  36356 SyS_epoll_wait a725c268 S com.miui.hybrid.soundbox:persist', 'u0_a34        9264   348 1220500  77028 SyS_epoll_wait a725c268 S com.xiaomi.micolauncher:miot']\n[LOG] ['12-30 08:29:29.053  9264  9298 D miio_client: [D] D0: timer@a3979a20 = 1001ms, time_elapsed = 1003ms', '12-30 08:29:29.053  9264  9298 D miio_client: [D] D0: timer@a39799e0 = 643ms, time_elapsed = 2ms', '12-30 08:29:29.695  9264  9298 D miio_client: [D] D0: timer@a39799e0 = 641ms, time_elapsed = 642ms', '12-30 08:29:29.695  9264  9298 I miio_client: [I] ots: -->kplv sent.', '12-30 08:29:29.696  9264  9298 D miio_client: [D] D0: timer@a3979a20 = 360ms, time_elapsed = 1ms', '12-30 08:29:29.740  9264  9297 D miio_client: [D] ots: recvd 8Bytes', '12-30 08:29:29.741  9264  9297 I miio_client: [I] ots: <--kplv ack.', '12-30 08:29:29.741  9264  9297 D miio_client: [D] ots: event emit[id=11,txt=ots.keeplive,ext_len=0]', '12-30 08:29:29.741  9264  9297 D miio_client: [D] ots: keeplive costtime = 46', '12-30 08:29:29.742  9264  9298 D miio_client: [D] ots: ots.keeplive[11] happened!', '12-30 08:29:29.742  9264  9298 D miio_client: [D] D0: timer@a3979a20 = 359ms, time_elapsed = 48ms']\n[MICO_PATH] package:/system/app/MicoLauncher/MicoLauncher.apk\n[V144D_END]\nEND\n[V144D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:29:31Z",
+    "elapsed_ms": 3065,
+    "cmd_sha256": "a7e49211e2a83ae9",
+    "cmd_len": 1100,
+    "cmd_head": "echo [V144D_BEGIN]; echo [V144D_BEGIN]; timeout 50 python3 -"
+  }
+}
