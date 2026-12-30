@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:39:12Z",
+  "schema_version": "2",
+  "cmd_id": "01b9337b8fc5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "01b9337b8fc5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95G_BEGIN\nKW1\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQp4IGnHjm8gw6AgaSB0IMOzbmcgeCB1IMOpIEDlsI/niLHlkIzlraYK\nKEY\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gOjEuMiAjMC4xOCBA6LGG5YyF6LGG5YyFCg==\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 9216, \"hits\": 0, \"last_rms\": 65.4, \"vad_rms\": 600}\nMICCFG\nc291cmNlPTYKc3I9MTYwMDAKY2g9MQo=\nYB_P95G_END\nYB_P95G_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:39:07Z",
+    "elapsed_ms": 706,
+    "cmd_sha256": "14692ba315aa6539",
+    "cmd_len": 426,
+    "cmd_head": "echo YB_P95G_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /d"
+  }
+}
