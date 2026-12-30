@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:18:48Z",
+  "schema_version": "2",
+  "cmd_id": "3bd6b6a04bd4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3bd6b6a04bd4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "S2R_BEGIN\nexplore_enabled,explore_dex_probe,explore_rpc_observe,explore_rail_ack,explore_registry,explore_version_adapter,explore_telemetry,explore_jshook,explore_reward,explore_snapshot,explore_auto_research,explore_feature_adapter,explore_termux_bridge,\nDISK999\nexplore_enabled,explore_dex_probe,explore_rpc_observe,explore_rail_ack,explore_registry,explore_version_adapter,explore_telemetry,explore_jshook,explore_reward,explore_snapshot,explore_auto_research,explore_feature_adapter,explore_termux_bridge,\nEXT\n{\n  \"version\": 1,\n  \"timestamp\": 1798589523095,\n  \"extensions\": {\n    \"rpc_observe\": {\n      \"id\": \"rpc_observe\",\n      \"name\": \"RPC \",\n      \"category\": \"EXPLORE\",\n      \"order\": 50,\n      \"enabled\": true,\n      \"defaultEnabled\": true,\n      \"reloadable\": false,\n      \"requiresRestart\": false,\n      \"description\": \"RpcObserveAdapterhook RPC  after\"\n    },\n    \"feature_adapter\": {\n      \"id\": \"feature_adapter\",\n      \"name\": \"\",\n      \"category\": \"EXPLORE\",\n      \"order\": 55,\n      \"enabled\": true,\n      \"defaultEnabled\": true,\n      \"reloadable\": false,\n      \"requiresRestart\": false,\n      \"description\": \"FeatureAdapter\"\n    },\n    \"cooldown\": {\n      \"id\": \"cooldown\",\n      \"name\": \"\",\n      \"category\": \"FLOW\",\n      \"order\": 20,\n      \"enabled\": true,\n      \"default\nLOGCAT\nWRITERS\nwriter_uid\":10246\nwriter_uid\":99910246\nS2R_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:17:47Z",
+    "elapsed_ms": 41,
+    "cmd_sha256": "50c36047b682da5d",
+    "cmd_len": 187,
+    "cmd_head": "echo S2R_BEGIN; L=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
