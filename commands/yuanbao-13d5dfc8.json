@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SW_IMPL4_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; E=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- FIELDS ---\"; timeout 10 sed -n \"50,130p\" $F </dev/null 2>/dev/null | grep -nE \"volatile|static|public|=|PREF_KEY\" | head -60; echo \"--- SYNC ---\"; timeout 10 sed -n \"530,565p\" $E </dev/null 2>/dev/null; echo \"--- SAVE_ROUTE ---\"; timeout 10 grep -nE \"config/save|NATIVE_ALIAS|REVERSE|save_config|explore_config.json|write_config\" $D </dev/null 2>/dev/null | head -30; echo SW_IMPL4_END",
+  "cmd": "echo SW_IMPL4_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; E=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/extension/ExtensionModule.java; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- FIELDS ---\"; timeout 10 sed -n \"50,130p\" $F </dev/null 2>/dev/null | grep -nE \"volatile|static|public|=|PREF_KEY\" | head -60; echo \"--- SYNC ---\"; timeout 10 sed -n \"530,565p\" $E </dev/null 2>/dev/null; echo \"--- SAVE_ROUTE ---\"; timeout 10 grep -nE \"config/save|NATIVE_ALIAS|REVERSE|save_config|explore_config.json|write_config\" $D </dev/null 2>/dev/null | head -30; echo SW_IMPL4_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:11:34Z",
+  "request_id": "13d5dfc8-7608-4c68-ad86-68dfee0187ea"
+}
