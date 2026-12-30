@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165B_BEGIN]; echo [V165B_BEGIN]; L=$HOME/zt_build7_v165.log; ls -l $L; echo [HEAD]; head -n 12 $L; echo [TAIL]; tail -n 12 $L; echo [KCLASSES]; find $HOME/zt-src/app/build/tmp/kotlin-classes -type f 2>/dev/null | wc -l; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -6; echo [M]; grep MemAvailable /proc/meminfo; echo [V165B_END]; echo [V165B_END]; echo END"
+}
