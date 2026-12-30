@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V172H_BEGIN]; echo [DEX_STR]; timeout 10 sh -c \"grep -c \\\"revive skipped\\\" \\$HOME/capsule/build/dex/classes.dex\"; echo [SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/build/capsule.apk | head -4\"; echo [BAKS]; timeout 8 sh -c \"ls -l \\$HOME/capsule/capsule.apk.bak_v172 \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java.bak_v172b \\$HOME/capsule/build_run_v172.log \\$HOME/capsule/build_run_v172b.log\"; echo [CLASSES]; timeout 8 sh -c \"find \\$HOME/capsule/build/classes -name \\*.class | wc -l\"; echo [ID]; timeout 6 adb shell id 2>/dev/null; echo END",
+  "cmd": "echo [V172H_BEGIN]; echo [DEX_STR]; timeout 10 sh -c \"grep -c \\\"revive skipped\\\" \\$HOME/capsule/build/dex/classes.dex\"; echo [SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/build/capsule.apk | head -4\"; echo [BAKS]; timeout 8 sh -c \"ls -l \\$HOME/capsule/capsule.apk.bak_v172 \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java.bak_v172b \\$HOME/capsule/build_run_v172.log \\$HOME/capsule/build_run_v172b.log\"; echo [CLASSES]; timeout 8 sh -c \"find \\$HOME/capsule/build/classes -name \\*.class | wc -l\"; echo [ID]; timeout 6 adb shell id 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:12:36Z",
+  "request_id": "29ebeaf9-313c-4e44-9d1f-e658b121830d"
+}
