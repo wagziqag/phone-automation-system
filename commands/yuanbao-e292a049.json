@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P108D_BEGIN; echo ZT; find $HOME/zt-src -maxdepth 2 2>/dev/null|head -22|base64 -w0; echo; echo CP; ls $HOME/capsule/ 2>/dev/null|head -18|base64 -w0; echo; echo C105; ls $HOME/capsule_clean_v105/ 2>/dev/null|head -12|base64 -w0; echo; echo YB_P108D_END; echo YB_P108D_SEND_END",
+  "cmd": "echo YB_P108D_BEGIN; echo ZT; find $HOME/zt-src -maxdepth 2 2>/dev/null|head -22|base64 -w0; echo; echo CP; ls $HOME/capsule/ 2>/dev/null|head -18|base64 -w0; echo; echo C105; ls $HOME/capsule_clean_v105/ 2>/dev/null|head -12|base64 -w0; echo; echo YB_P108D_END; echo YB_P108D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:23:28Z",
+  "request_id": "e292a049-8fd9-4414-9ce8-1b1648a865ab"
+}
