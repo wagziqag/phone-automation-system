@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P104C_BEGIN; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -iE \"joint|action|pose|anim|motion|build_steps|game_spec|room_spec|world_content|phase\"|head -16|base64 -w0; echo; echo WG; grep -inE \"mood|intent|note|greet|scene|patch\" $HOME/worldgen.py 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo DEV; grep -inE \"TOPICS|MAP|norm|push\" $HOME/devbus.py 2>/dev/null|head -8|cut -c1-140|base64 -w0; echo; echo YB_P104C_END; echo YB_P104C_SEND_END",
+  "cmd": "echo YB_P104C_BEGIN; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -iE \"joint|action|pose|anim|motion|build_steps|game_spec|room_spec|world_content|phase\"|head -16|base64 -w0; echo; echo WG; grep -inE \"mood|intent|note|greet|scene|patch\" $HOME/worldgen.py 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo DEV; grep -inE \"TOPICS|MAP|norm|push\" $HOME/devbus.py 2>/dev/null|head -8|cut -c1-140|base64 -w0; echo; echo YB_P104C_END; echo YB_P104C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T09:24:00Z",
+  "request_id": "7aabb209-58e5-451c-8ed2-6d9510395285"
+}
