@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V148A_BEGIN]; echo [V148A_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\nL=open(H+\"/linkd.log\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\ndef cnt(q):return sum(1 for z in L if q in z)\nprint(\"[LOG_N]\",len(L),\"WAKE_ASR\",cnt(\"WAKE_ASR\"),\"SAYB\",cnt(\"SAYB ->\"),\"EV_PLAY\",cnt(\"LX EV PLAY\"),\"ASR\",cnt(\"ASR \"),\"THINK\",cnt(\"think \"),\"PCM_LX\",cnt(\"from 192.168.43.103\"))\nd=[z for z in L if \"LX EV PLAY\" in z]\nbig=[z for z in d if any(int(w)>=1000 for w in z.split() if w.isdigit())]\nprint(\"[BIG_PLAY]\",len(big),[z[:130] for z in big[-6:]])\nprint(\"[PAIR_12_03]\",[z[:130] for z in L if \"12:03:08\" in z][:8])\nprint(\"[THINK_LINES]\",[z[:130] for z in L if \"think \" in z][-6:])\nprint(\"[TAIL]\",[z[:130] for z in L[-5:]])\n' </dev/null; echo [V148A_END]; echo END; echo [V148A_END]; echo END"
+}
