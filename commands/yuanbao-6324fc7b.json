@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo BSTRUCT_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; M=$B/namespace_bridge_map.json; F=$H/Sesame-AG/app/src/main/assets/explore/feature_mapping.json; echo M_KEYS $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$M\\\"));print(list(d.keys()))\" </dev/null 2>/dev/null); echo M_ENTRY0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$M\\\"));print(d[\\\"entries\\\"][0])\" </dev/null 2>/dev/null | head -c 300); echo M_GATE0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$M\\\"));print(str(d[\\\"gate_shadow\\\"][:2])[:240])\" </dev/null 2>/dev/null); echo F_TOP $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));print(list(d.keys())[:8])\" </dev/null 2>/dev/null); echo F_SECT0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));s=d.get(\\\"sections\\\") or [];print(str(s[0])[:320])\" </dev/null 2>/dev/null); echo TREE $(timeout 10 find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state -name \"*tree*\" </dev/null 2>/dev/null | head -4); echo END",
+  "cmd": "echo BSTRUCT_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; M=$B/namespace_bridge_map.json; F=$H/Sesame-AG/app/src/main/assets/explore/feature_mapping.json; echo M_KEYS $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$M\\\"));print(list(d.keys()))\" </dev/null 2>/dev/null); echo M_ENTRY0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$M\\\"));print(d[\\\"entries\\\"][0])\" </dev/null 2>/dev/null | head -c 300); echo M_GATE0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$M\\\"));print(str(d[\\\"gate_shadow\\\"][:2])[:240])\" </dev/null 2>/dev/null); echo F_TOP $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));print(list(d.keys())[:8])\" </dev/null 2>/dev/null); echo F_SECT0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));s=d.get(\\\"sections\\\") or [];print(str(s[0])[:320])\" </dev/null 2>/dev/null); echo TREE $(timeout 10 find /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state -name \"*tree*\" </dev/null 2>/dev/null | head -4); echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:15:06Z",
+  "request_id": "6324fc7b-e522-44ec-b30c-dc037d3c57eb"
+}
