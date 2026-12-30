@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:34:45Z",
+  "schema_version": "2",
+  "cmd_id": "e02e124997db",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e02e124997db",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155H_BEGIN]\n[V155H_BEGIN]\n[P] 18918 (200, 'ok')\n[P] 18917 (200, 'ok')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\"')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-po')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 6700, \"h')\n[P] 18920 ('TimeoutError', '')\n[LOG] tts_guard.out 2137 110125 [Wed Dec 30 15:34:27 CST 2026] restart sherpa 18918\n[LOG] tts18.out 13596 797154 OSError: [Errno 98] Address already in use\n[LOG] kwswake.log 55 2680 07:20:45 ERR Command '['termux-microphone-record', '-q']' timed out after 15 seconds\n[LOG] linkd.log 2875 128928 15:34:35 conn closed ('127.0.0.1', 48708)\n[FIX_IN_FILE] True bak True\n[LINKD_K] WAKE_ASR 47\n[LINKD_K] SAYr 8\n[LINKD_K] LX EV PLAY 205\n[LINKD_K] ROLE PLAYER 10\n[LINKD_K] ASRPOLL err 55\n[V155H_END]\nEND\n[V155H_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:34:35Z",
+    "elapsed_ms": 2356,
+    "cmd_sha256": "5eba0a0f17cd0b3f",
+    "cmd_len": 1080,
+    "cmd_head": "echo [V155H_BEGIN]; echo [V155H_BEGIN]; timeout 45 python3 -"
+  }
+}
