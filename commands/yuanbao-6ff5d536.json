@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96K_BEGIN; echo EVW; grep -rln \"EV PLAY\" $HOME/*.py 2>/dev/null|head -6; echo NON; stat -c \"%s\" $HOME/native_say.on 2>/dev/null; echo ASR; grep -aoE \"ASR [^|]+\" $HOME/linkd.log 2>/dev/null|sort|uniq -c|sort -rn|head -5|base64 -w0; echo; echo WK; grep -acE \"WAKE 豆\" $HOME/linkd.log 2>/dev/null; echo YB_P96K_END; echo YB_P96K_SEND_END",
+  "cmd": "echo YB_P96K_BEGIN; echo EVW; grep -rln \"EV PLAY\" $HOME/*.py 2>/dev/null|head -6; echo NON; stat -c \"%s\" $HOME/native_say.on 2>/dev/null; echo ASR; grep -aoE \"ASR [^|]+\" $HOME/linkd.log 2>/dev/null|sort|uniq -c|sort -rn|head -5|base64 -w0; echo; echo WK; grep -acE \"WAKE 豆\" $HOME/linkd.log 2>/dev/null; echo YB_P96K_END; echo YB_P96K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:27:49Z",
+  "request_id": "6ff5d536-ae30-451c-b106-bb75319d66b1"
+}
