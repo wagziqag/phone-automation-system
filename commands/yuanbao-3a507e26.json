@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P98H_BEGIN; echo AR; grep -rilE \"AudioRecord|VOICE_COMMUNICATION|UNPROCESSED\" $HOME/*.py 2>/dev/null|head -8; echo MQ; grep -rilE \"1883|mosquitto\" $HOME/*.py 2>/dev/null|head -8; echo V25; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v25.js /sdcard/MiKO/hook.conf 2>/dev/null\"|cut -c1-105; echo BOOT; grep -anE \"linkd|pcm_stream|18920\" $HOME/start-gateways.sh 2>/dev/null|head -6|base64 -w0; echo; echo YB_P98H_END; echo YB_P98H_SEND_END",
+  "cmd": "echo YB_P98H_BEGIN; echo AR; grep -rilE \"AudioRecord|VOICE_COMMUNICATION|UNPROCESSED\" $HOME/*.py 2>/dev/null|head -8; echo MQ; grep -rilE \"1883|mosquitto\" $HOME/*.py 2>/dev/null|head -8; echo V25; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v25.js /sdcard/MiKO/hook.conf 2>/dev/null\"|cut -c1-105; echo BOOT; grep -anE \"linkd|pcm_stream|18920\" $HOME/start-gateways.sh 2>/dev/null|head -6|base64 -w0; echo; echo YB_P98H_END; echo YB_P98H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:11:10Z",
+  "request_id": "3a507e26-0ab2-44dc-ac19-47b71c784bcc"
+}
