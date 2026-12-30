@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V162F_BEGIN]; echo [V162F_BEGIN]; echo [DISTS]; find $HOME/.gradle/wrapper/dists -maxdepth 3 2>/dev/null | head -24; echo [CACHE]; ls $HOME/.gradle/caches 2>/dev/null | head -8; echo [GRADLE]; command -v gradle || echo NO_GRADLE; ls -l $PREFIX/bin/gradle 2>/dev/null; echo [WRAP]; cat $HOME/zt-src/gradle/wrapper/gradle-wrapper.properties 2>/dev/null; echo [OLDOUT]; ls -lt $HOME/zt-src/app/release/ 2>/dev/null | head -6; echo [SH]; ls $HOME/zt-src/*.sh $HOME/zt-src/*/*.sh 2>/dev/null | head -20; echo [LOGHEAD]; head -n 12 $HOME/zt_build_v162.log; echo [V162F_END]; echo [V162F_END]; echo END"
+}
