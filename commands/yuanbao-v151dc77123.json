@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V151D_BEGIN]; echo [V151D_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\nfor p in (\"state/CONFIG_INDEX.json\",\"CONFIG_INDEX.json\",\"devbus.py\",\"mqtt_wake.sh\",\"start-gateways.sh\"):\n q=H+\"/\"+p\n if os.path.isfile(q):\n  t=open(q,encoding=\"utf-8\",errors=\"replace\").read()\n  print(\"[IDX]\",p,len(t),\"mqtt\",t.lower().count(\"mqtt\"),\"device\",t.lower().count(\"device\"),\"topic\",t.lower().count(\"topic\"),\"section48\",(\"48\" in t))\n' </dev/null; echo [V151D_END]; echo END; echo [V151D_END]; echo END"
+}
