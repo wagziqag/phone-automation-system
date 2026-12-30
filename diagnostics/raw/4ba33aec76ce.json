@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:41:02Z",
+  "schema_version": "2",
+  "cmd_id": "4ba33aec76ce",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4ba33aec76ce",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V166I_BEGIN]\n[V166I_BEGIN]\nadb: error: cannot create file/directory '/data/workspace/zt_prop_bak_v166.txt': No such file or directory\nadb: error: cannot create file/directory '/data/workspace/zt_prop_live_v166.txt': No such file or directory\n[DIFF]\n[SHA]\n[V166I_END]\n[V166I_END]\nEND\n",
+    "stderr": "diff: /data/workspace/zt_prop_bak_v166.txt: No such file or directory\ndiff: /data/workspace/zt_prop_live_v166.txt: No such file or directory\nsha256sum: /data/workspace/zt_prop_bak_v166.txt: No such file or directory\nsha256sum: /data/workspace/zt_prop_live_v166.txt: No such file or directory\n",
+    "timestamp": "2026-12-30T21:40:57Z",
+    "elapsed_ms": 180,
+    "cmd_sha256": "92208897f112b28d",
+    "cmd_len": 559,
+    "cmd_head": "echo [V166I_BEGIN]; echo [V166I_BEGIN]; timeout 20 adb pull "
+  }
+}
