@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169A_BEGIN]; echo [TREE]; timeout 12 sh -c \"ls -la \\$HOME/capsule 2>/dev/null | head -30; echo [SRC]; find \\$HOME/capsule/src -name \\*.java 2>/dev/null | wc -l; echo [BUILD8]; ls -l \\$HOME/capsule/build8.sh \\$HOME/capsule_clean_v105/build8.sh 2>/dev/null\"; echo [4B]; timeout 12 grep -n \"4b\\|verify\\|CLASSES\\|classes\" \\$HOME/capsule/build8.sh 2>/dev/null | head -20; echo [OVERLAY_KEYS]; timeout 12 sh -c \"for k in CapsuleView CapsuleMenu toggleNavMenu cap.nav.off earlyForeground boot.json files/res loadUrl; do printf \\\"%s:\\\" \\$k; grep -rl \\\"\\$k\\\" \\$HOME/capsule/src 2>/dev/null | wc -l; done\"; echo [PKG]; timeout 8 adb shell \"pm path com.lx04.capsule; dumpsys package com.lx04.capsule | grep versionCode\" 2>/dev/null; echo END",
+  "cmd": "echo [V169A_BEGIN]; echo [TREE]; timeout 12 sh -c \"ls -la \\$HOME/capsule 2>/dev/null | head -30; echo [SRC]; find \\$HOME/capsule/src -name \\*.java 2>/dev/null | wc -l; echo [BUILD8]; ls -l \\$HOME/capsule/build8.sh \\$HOME/capsule_clean_v105/build8.sh 2>/dev/null\"; echo [4B]; timeout 12 grep -n \"4b\\|verify\\|CLASSES\\|classes\" \\$HOME/capsule/build8.sh 2>/dev/null | head -20; echo [OVERLAY_KEYS]; timeout 12 sh -c \"for k in CapsuleView CapsuleMenu toggleNavMenu cap.nav.off earlyForeground boot.json files/res loadUrl; do printf \\\"%s:\\\" \\$k; grep -rl \\\"\\$k\\\" \\$HOME/capsule/src 2>/dev/null | wc -l; done\"; echo [PKG]; timeout 8 adb shell \"pm path com.lx04.capsule; dumpsys package com.lx04.capsule | grep versionCode\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:11:41Z",
+  "request_id": "448fd54d-edc0-41cb-8670-ef768a6657f0"
+}
