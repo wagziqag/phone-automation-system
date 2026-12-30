@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114E_BEGIN; echo OV; grep -rnE \"TYPE_APPLICATION_OVERLAY|TYPE_PHONE|startForeground|START_STICKY|addView\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -20|cut -c1-150|base64 -w0; echo; echo YB_P114E_END; echo YB_P114E_SEND_END",
+  "cmd": "echo YB_P114E_BEGIN; echo OV; grep -rnE \"TYPE_APPLICATION_OVERLAY|TYPE_PHONE|startForeground|START_STICKY|addView\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -20|cut -c1-150|base64 -w0; echo; echo YB_P114E_END; echo YB_P114E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:06:25Z",
+  "request_id": "1cf33f6e-b222-452f-9b04-8d546004c9af"
+}
