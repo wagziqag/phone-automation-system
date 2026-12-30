@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "8d23d921e160",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V157F_BEGIN]\n[V157F_BEGIN]\n[B8] 39 \n[B8] 40 echo \"[4b] verify classes\"\n[B8] 41 for C in RecServer RecProbe BootReceiver CapsuleAccessibilityService NavActions MenuEditActivity; do\n[B8] 42 if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; \n[B8] 43 done\n[B8] 44 echo \"[5] package\"\n[B8] 45 python3 - \"$OUT\" <<'EOF'\n[B8] 46 import sys, zipfile, shutil, os\n[CLEAN] False stage_only 41 0 12\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] com.termux 0\n[PS] mosquitto 0\n[VER] versionCode=9999 minSdk=26 targetSdk=27\n[V157F_END]\nEND\n[V157F_END]\nEND\n",
+  "output_b64": "W1YxNTdGX0JFR0lOXQpbVjE1N0ZfQkVHSU5dCltCOF0gMzkgCltCOF0gNDAgZWNobyAiWzRiXSB2ZXJpZnkgY2xhc3NlcyIKW0I4XSA0MSBmb3IgQyBpbiBSZWNTZXJ2ZXIgUmVjUHJvYmUgQm9vdFJlY2VpdmVyIENhcHN1bGVBY2Nlc3NpYmlsaXR5U2VydmljZSBOYXZBY3Rpb25zIE1lbnVFZGl0QWN0aXZpdHk7IGRvCltCOF0gNDIgaWYgZ3JlcCAtYXEgIkxjb20vbHgwNC9jYXBzdWxlLyRDOyIgJE9VVC9kZXgvY2xhc3Nlcy5kZXg7IHRoZW4gZWNobyAiICBPSyAgICRDIjsgZWxzZSBlY2hvICIgIE1JU1MgJEMiOyBleGl0IDM7IApbQjhdIDQzIGRvbmUKW0I4XSA0NCBlY2hvICJbNV0gcGFja2FnZSIKW0I4XSA0NSBweXRob24zIC0gIiRPVVQiIDw8J0VPRicKW0I4XSA0NiBpbXBvcnQgc3lzLCB6aXBmaWxlLCBzaHV0aWwsIG9zCltDTEVBTl0gRmFsc2Ugc3RhZ2Vfb25seSA0MSAwIDEyCltQU10gY29tLmx4MDQuY2Fwc3VsZSAxCltQU10gbWljb2xhdW5jaGVyIDIKW1BTXSBjb20udGVybXV4IDAKW1BTXSBtb3NxdWl0dG8gMApbVkVSXSB2ZXJzaW9uQ29kZT05OTk5IG1pblNkaz0yNiB0YXJnZXRTZGs9MjcKW1YxNTdGX0VORF0KRU5ECltWMTU3Rl9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-30T08:24:00Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
