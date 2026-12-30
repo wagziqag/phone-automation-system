@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T03:54:28Z",
+  "schema_version": "2",
+  "cmd_id": "4ac463b0f0b7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4ac463b0f0b7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V146A_BEGIN]\n[V146A_BEGIN]\n[PROCS] ['u0_a34        1083   348 1620436  58148 SyS_epoll_wait a6170268 S com.xiaomi.micolauncher', 'u0_a44        1114   348 1258540  44108 SyS_epoll_wait a6170268 S com.termux', 'u0_a57        1541   348 1139872  24260 SyS_epoll_wait a6170268 S com.miui.hybrid.soundbox:persist', 'u0_a34        2010   348 1220372  33212 SyS_epoll_wait a6170268 S com.xiaomi.micolauncher:miot', 'root          3707     1   35532   1792 poll_schedule_timeout a802c440 S frida16', 'root          6586     1   99580   1928 poll_schedule_timeout a9d64440 S frida-inject', 'root          7441     1   99580   1948 poll_schedule_timeout ad7ed440 S frida-inject', 'root          8049     1   99580   1928 poll_schedule_timeout b23d5440 S frida-inject', 'u0_a32       20892   348 1171244  45392 SyS_epoll_wait a6170268 S com.xiaomi.mico.mqtt.service.application']\n[WHICH] ubus \n[WHICH] pnshelper \n[WHICH] mico_aivs_lab \n[WHICH] sherpa_onnx \n[WHICH] mosquitto \n[FILE] /system/bin/ubus ls: /system/bin/ubus: No such file or directory\n[FILE] /usr/bin/ubus ls: /usr/bin/ubus: No such file or directory\n[FILE] /data/adb/modules/lx04_revive total 12\n-rw-rw-rw- 1 root root    5 2026-12-30 10:06 daemon.pid\n-rw-rw-rw- 1 root root   92 2026-12-30 04:40 module.prop\n-rw-rw-rw- 1 root \n[FILE] /sdcard/MiKO/wake.txt -rw-rw---- 1 root sdcard_rw 3 2026-12-30 06:08 /sdcard/MiKO/wake.txt\n[FILE] /sdcard/MiKO/v24.ev -rw-rw---- 1 root sdcard_rw 243 2026-12-30 07:32 /sdcard/MiKO/v24.ev\n[FILE] /sdcard/MiKO/pcm.raw ls: /sdcard/MiKO/pcm.raw: No such file or directory\n[MiKO_DIR] acct.png\naidl.txt\nboot.log\nbrain.txt\ncap.pid\ncmd.txt\ncp.wav\ncq.wav\nd1.wav\nd11.wav\nd12.wav\nd13.wav\nd3.wav\nd6.wav\nd8.wav\nd9.wav\ndex.txt\ndexscan.py\ndexscan.txt\nding.wav\nfl.txt\nhk.log\nhook.conf\nhook.log\nhook.log.bak_YB87_20261229\nhook_keep.log\ninj.out\ninj7.out\nkws-model\nlg2.txt\nlg5.txt\nlg7.txt\nlive.raw\nlxapk.py\nlxcap.log\nlxgen.log\nlxhalt.py\nlxkill.py\nlxkwsd.log\nlxkwsd.out\nlxmic.log\nlxmic.wav\nlxrefresh\n[V146A_END]\nEND\n[V146A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T03:54:19Z",
+    "elapsed_ms": 3172,
+    "cmd_sha256": "8a085ad5d0c76989",
+    "cmd_len": 924,
+    "cmd_head": "echo [V146A_BEGIN]; echo [V146A_BEGIN]; timeout 45 python3 -"
+  }
+}
