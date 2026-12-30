@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:37:40Z",
+  "schema_version": "2",
+  "cmd_id": "d9cba32f5f41",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d9cba32f5f41",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V158A_BEGIN]\n[V158A_BEGIN]\n[SRC] capsule/build8.sh 68 2792 mtime 1798578300\n[L] 4 SDK=$HOME/android-sdk\n[L] 5 BT=$SDK/build-tools/34.0.0\n[L] 6 BT35=$SDK/build-tools/35.0.0\n[L] 7 ZA=$PREFIX/bin/zipalign\n[L] 8 [ -x \"$ZA\" ] || ZA=$BT35/zipalign\n[L] 9 [ -x \"$ZA\" ] || ZA=$PREFIX/bin/zipalign\n[L] 10 JAR=$SDK/platforms/android-34/android.jar\n[L] 15 CP=\"$JAR\"; [ -n \"$VJ\" ] && CP=\"$CP:$VJ\"; [ -n \"$JJ\" ] && CP=\"$CP:$JJ\"\n[L] 17 D8=$BT35/lib/d8.jar\n[L] 18 PROJ=${1:-$HOME/capsule}\n[L] 19 OUT=$PROJ/build\n[L] 20 KS=$HOME/capsule/debug.keystore\n[L] 21 [ -f \"$KS\" ] || KS=$HOME/.android/debug.keystore\n[L] 22 rm -rf $OUT\n[L] 23 mkdir -p $OUT/flat $OUT/classes $OUT/dex $OUT/gen\n[SRC] capsule_clean_v105/build8.sh 62 2358 mtime 1798537495\n[L] 4 SDK=$HOME/android-sdk\n[L] 5 BT=$SDK/build-tools/34.0.0\n[L] 6 BT35=$SDK/build-tools/35.0.0\n[L] 7 ZA=$PREFIX/bin/zipalign\n[L] 8 [ -x \"$ZA\" ] || ZA=$BT35/zipalign\n[L] 9 [ -x \"$ZA\" ] || ZA=$PREFIX/bin/zipalign\n[L] 10 JAR=$SDK/platforms/android-34/android.jar\n[L] 11 D8=$BT35/lib/d8.jar\n[L] 12 PROJ=${1:-$HOME/capsule}\n[L] 13 OUT=$PROJ/build\n[L] 14 KS=$HOME/capsule/debug.keystore\n[L] 15 [ -f \"$KS\" ] || KS=$HOME/.android/debug.keystore\n[L] 16 rm -rf $OUT\n[L] 17 mkdir -p $OUT/flat $OUT/classes $OUT/dex $OUT/gen\n[L] 20 aapt2 compile --dir $PROJ/res -o $OUT/flat/res.zip\n[L] 23 aapt2 link -o $OUT/base.apk -A $PROJ/assets -I $JAR --manifest $PROJ/AndroidManifest.xml \\\n[L] 24 --min-sdk-version 26 --target-sdk-version 27 --java $OUT/gen $OUT/flat/res.zip\n[APK] capsule/build/capsule.apk 418877 1798616876\n[APK] capsule/build/base.apk 259367 1798616864\n[VER] versionCode=9999 minSdk=26 targetSdk=27\n[PATH] package:/data/app/com.lx04.capsule-gQduJ5Iyn5KEkizht7zfUQ==/base.apk\n[V158A_END]\nEND\n[V158A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:37:35Z",
+    "elapsed_ms": 3119,
+    "cmd_sha256": "18fc3c51f242672a",
+    "cmd_len": 1407,
+    "cmd_head": "echo [V158A_BEGIN]; echo [V158A_BEGIN]; timeout 45 python3 -"
+  }
+}
