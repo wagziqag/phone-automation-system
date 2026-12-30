@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110G_BEGIN; echo TCP; timeout 9 adb exec-out \"grep -iE \\\"49E5|49DF\\\" /proc/net/tcp 2>/dev/null|head -4\"; echo HDR; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCcxMjcuMC4wLjEnLDE4OTE3LHRpbWVvdXQ9MS41KQpjLnJlcXVlc3QoJ0dFVCcsJy9oZWFsdGgnKQpyPWMuZ2V0cmVzcG9uc2UoKQpwcmludChyLnN0YXR1cyxkaWN0KHIuZ2V0aGVhZGVycygpKSxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -4; echo YB_P110G_END; echo YB_P110G_SEND_END",
+  "cmd": "echo YB_P110G_BEGIN; echo TCP; timeout 9 adb exec-out \"grep -iE \\\"49E5|49DF\\\" /proc/net/tcp 2>/dev/null|head -4\"; echo HDR; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCcxMjcuMC4wLjEnLDE4OTE3LHRpbWVvdXQ9MS41KQpjLnJlcXVlc3QoJ0dFVCcsJy9oZWFsdGgnKQpyPWMuZ2V0cmVzcG9uc2UoKQpwcmludChyLnN0YXR1cyxkaWN0KHIuZ2V0aGVhZGVycygpKSxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -4; echo YB_P110G_END; echo YB_P110G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:12:05Z",
+  "request_id": "99d82cbf-cabd-439c-a73c-122bf8e7f5ce"
+}
