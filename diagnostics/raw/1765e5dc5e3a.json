@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T02:18:55Z",
+  "schema_version": "2",
+  "cmd_id": "1765e5dc5e3a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1765e5dc5e3a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RECOVER_BEGIN\nNEW_PID 25384\nPING 200\nCFG 200\nPAGE_V2 1\nCFG_RAIL railAck\": false\nRECOVER_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T02:18:50Z",
+    "elapsed_ms": 6383,
+    "cmd_sha256": "8e93d68c49222c06",
+    "cmd_len": 852,
+    "cmd_head": "echo RECOVER_BEGIN\ntimeout 25 python3 -c 'import subprocess;"
+  }
+}
