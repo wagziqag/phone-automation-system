@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:05:47Z",
+  "schema_version": "2",
+  "cmd_id": "d7e2b5c77849",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d7e2b5c77849",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165C_BEGIN]\n[V165B_BEGIN]\n-rw-------. 1 u0_a264 u0_a264 4265 Dec 31 04:01 /data/data/com.termux/files/home/zt_build7_v165.log\n[HEAD]\n[B7_BEGIN] Thu Dec 31 04:00:47 CST 2026\nTo honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nWarning: Unable to set daemon's environment variables to match the client because: \n  There is no native integration with this operating environment.\n  If the daemon was started with a significantly different environment from the client, and your build \n  relies on environment variables, you may experience unexpected behavior.\nDaemon will be stopped at the end of the build \n\n> Configure project :app\nWARNING: The option setting 'android.overridePathCheck=true' is experimental.\nThe current default is 'false'.\nWARNING: The option setting 'android.aapt2FromMavenOverride=/data/data/com.termux/files/usr/bin/aapt2' is experimental.\n[TAIL]\n> Task :app:processDebugResources UP-TO-DATE\n> Task :terminal-emulator:javaPreCompileDebug UP-TO-DATE\n> Task :terminal-emulator:compileDebugJavaWithJavac UP-TO-DATE\n> Task :terminal-emulator:bundleLibCompileToJarDebug UP-TO-DATE\n> Task :terminal-view:javaPreCompileDebug UP-TO-DATE\n> Task :terminal-view:compileDebugJavaWithJavac UP-TO-DATE\n> Task :terminal-view:bundleLibCompileToJarDebug UP-TO-DATE\n> Task :termux-shared:javaPreCompileDebug UP-TO-DATE\n> Task :termux-shared:compileDebugJavaWithJavac UP-TO-DATE\n> Task :termux-shared:bundleLibCompileToJarDebug UP-TO-DATE\n[B7_RC] 124\n[B7_END] Thu Dec 31 04:01:57 CST 2026\n[KCLASSES]\n0\n[PS]\n25563       00:00 /data/data/com.termux/files/usr/bin/sh -c echo [V165C_BEGIN]; echo [V165B_BEGIN]; L=$HOME/zt_build7_v165.log; ls -l $L; echo [HEAD]; head -n 12 $L; echo [TAIL]; tail -n 12 $L; echo [KCLASSES]; find $HOME/zt-src/app/build/tmp/kotlin-classes -type f 2>/dev/null | wc -l; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -6; echo [M]; grep MemAvailable /proc/meminfo; echo [V165B_END]; echo [V165C_END]; echo END\n25580       00:00 grep -iE gradle|kotlin|java\n[M]\nMemAvailable:    1350400 kB\n[V165B_END]\n[V165C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:05:39Z",
+    "elapsed_ms": 86,
+    "cmd_sha256": "a9ec218276ab6cef",
+    "cmd_len": 404,
+    "cmd_head": "echo [V165C_BEGIN]; echo [V165B_BEGIN]; L=$HOME/zt_build7_v1"
+  }
+}
