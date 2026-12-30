@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LG5_BEGIN\ntimeout 40 python3 -c '\nimport json\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\"\ns=open(p,errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nfor name,a,b in [(\"LOGS\",70896,71264),(\"CAP\",71264,72425),(\"FIX\",72425,73800)]:\n print(\"FN\",name,\"LEN\",b-a)\n for L in s[a:b].split(\"\\n\")[:34]:print(\"  \",E(L)[:170])\n' </dev/null 2>&1 | head -105\necho LG5_END",
+  "cmd": "echo LG5_BEGIN\ntimeout 40 python3 -c '\nimport json\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\"\ns=open(p,errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nfor name,a,b in [(\"LOGS\",70896,71264),(\"CAP\",71264,72425),(\"FIX\",72425,73800)]:\n print(\"FN\",name,\"LEN\",b-a)\n for L in s[a:b].split(\"\\n\")[:34]:print(\"  \",E(L)[:170])\n' </dev/null 2>&1 | head -105\necho LG5_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T07:39:07Z",
+  "request_id": "ddecf954-cc99-4114-8a43-4fc363b06a66"
+}
