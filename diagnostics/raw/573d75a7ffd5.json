@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:58:27Z",
+  "schema_version": "2",
+  "cmd_id": "573d75a7ffd5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "573d75a7ffd5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P99J_BEGIN\nCROSS\n200\nBODY\n{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}\nCONF\nMTpsaXN0ZW5lciAxODgzIDAuMC4wLjAKMjphbGxvd19hbm9ueW1vdXMgdHJ1ZQo=\nDBLOG\n\nYB_P99J_END\nYB_P99J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:58:17Z",
+    "elapsed_ms": 190,
+    "cmd_sha256": "ff973742f1883d50",
+    "cmd_len": 471,
+    "cmd_head": "echo YB_P99J_BEGIN; echo CROSS; curl -s -o /dev/null -w \"%{h"
+  }
+}
