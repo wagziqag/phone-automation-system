@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169G_BEGIN]; timeout 10 sh -c \"find \\$HOME/capsule/src -name L2DOverlayService.java; echo B8HEAD; sed -n 1,45p \\$HOME/capsule/build8.sh; echo MF; grep -c uses-permission \\$HOME/capsule/AndroidManifest.xml\"; echo END",
+  "cmd": "echo [V169G_BEGIN]; timeout 10 sh -c \"find \\$HOME/capsule/src -name L2DOverlayService.java; echo B8HEAD; sed -n 1,45p \\$HOME/capsule/build8.sh; echo MF; grep -c uses-permission \\$HOME/capsule/AndroidManifest.xml\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:18:32Z",
+  "request_id": "627c0f51-48b7-4e2d-a31d-acf50d17d722"
+}
