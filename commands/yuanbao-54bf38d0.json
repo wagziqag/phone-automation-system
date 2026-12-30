@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95N_BEGIN; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null\"|cut -c1-110; echo HB; timeout 8 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"|head -c 190; echo; echo SEG; timeout 8 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/pcm/ 2>/dev/null|tail -2\"; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P95N_END; echo YB_P95N_SEND_END",
+  "cmd": "echo YB_P95N_BEGIN; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null\"|cut -c1-110; echo HB; timeout 8 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"|head -c 190; echo; echo SEG; timeout 8 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/pcm/ 2>/dev/null|tail -2\"; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P95N_END; echo YB_P95N_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:49:29Z",
+  "request_id": "54bf38d0-7068-4d9a-b36a-3d2b729a65d8"
+}
