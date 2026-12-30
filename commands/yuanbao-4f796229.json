@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo BLD_BEGIN; H=/data/data/com.termux/files/home; cd $H/Sesame-AG </dev/null; timeout 20 python3 -c \"import subprocess;p=subprocess.Popen([\\\"sh\\\",\\\"gradlew\\\",\\\"--no-daemon\\\",\\\":app:assembleDebug\\\"],stdout=open(\\\"$H/Sesame-AG/backup/swfix_build.log\\\",\\\"w\\\"),stderr=subprocess.STDOUT,start_new_session=True,cwd=\\\"$H/Sesame-AG\\\");print(\\\"BUILD_PID\\\",p.pid)\" </dev/null 2>&1 | head -5; echo SRV_PROC $(timeout 10 ps -A </dev/null 2>/dev/null | grep -c explore_server); echo SRV_CMDLINE $(timeout 10 cat /proc/$(timeout 10 pgrep -f explore_server.py </dev/null 2>/dev/null | head -1)/cmdline </dev/null 2>/dev/null | tr \"\\0\" \" \" | head -c 100); echo KEEPALIVE $(timeout 10 grep -rl \"explore_server.py\" $H/Sesame-AG/backup/*.sh </dev/null 2>/dev/null | head -4 | tr \"\\n\" \",\"); echo BLD_END",
+  "cmd": "echo BLD_BEGIN; H=/data/data/com.termux/files/home; cd $H/Sesame-AG </dev/null; timeout 20 python3 -c \"import subprocess;p=subprocess.Popen([\\\"sh\\\",\\\"gradlew\\\",\\\"--no-daemon\\\",\\\":app:assembleDebug\\\"],stdout=open(\\\"$H/Sesame-AG/backup/swfix_build.log\\\",\\\"w\\\"),stderr=subprocess.STDOUT,start_new_session=True,cwd=\\\"$H/Sesame-AG\\\");print(\\\"BUILD_PID\\\",p.pid)\" </dev/null 2>&1 | head -5; echo SRV_PROC $(timeout 10 ps -A </dev/null 2>/dev/null | grep -c explore_server); echo SRV_CMDLINE $(timeout 10 cat /proc/$(timeout 10 pgrep -f explore_server.py </dev/null 2>/dev/null | head -1)/cmdline </dev/null 2>/dev/null | tr \"\\0\" \" \" | head -c 100); echo KEEPALIVE $(timeout 10 grep -rl \"explore_server.py\" $H/Sesame-AG/backup/*.sh </dev/null 2>/dev/null | head -4 | tr \"\\n\" \",\"); echo BLD_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:35:58Z",
+  "request_id": "4f796229-fc30-490a-a92b-29b5e5944224"
+}
