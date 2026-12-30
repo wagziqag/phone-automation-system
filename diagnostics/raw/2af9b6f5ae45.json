@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:03:00Z",
+  "schema_version": "2",
+  "cmd_id": "2af9b6f5ae45",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2af9b6f5ae45",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V152C_BEGIN]\n[V152C_BEGIN]\n[ROOTS] ['capsule_clean_v105', 'capsule', 'zt-src/app/src/main/java']\n[HIT] capsule_clean_v105/src/com/lx04/capsule/MenuStore.java : MenuStore\n[HIT] capsule_clean_v105/src/com/lx04/capsule/LauncherCmd.java : MenuStore\n[HIT] capsule_clean_v105/src/com/lx04/capsule/L2DOverlayService.java : L2DOverlayService,PlayServer\n[HIT] capsule_clean_v105/src/com/lx04/capsule/MenuEditActivity.java : MenuStore\n[HIT] capsule_clean_v105/src/com/lx04/capsule/CapsuleAccessibilityService.java : CapsuleMenu,NavActions,L2DOverlayService,PlayServer\n[HIT] capsule_clean_v105/src/com/lx04/capsule/FaceActivity.java : VoiceService,PlayServer\n[HIT] capsule_clean_v105/src/com/lx04/capsule/OverlayService.java : CapsuleMenu,MenuStore,L2DOverlayService,doBuiltin\n[HIT] capsule_clean_v105/src/com/lx04/capsule/RecServer.java : VoiceService\n[HIT] capsule_clean_v105/src/com/lx04/capsule/NavActions.java : NavActions\n[HIT] capsule_clean_v105/src/com/lx04/capsule/VoiceService.java : VoiceService\n[HIT] capsule_clean_v105/src/com/lx04/capsule/CtlServer.java : NavActions,L2DOverlayService\n[HIT] capsule_clean_v105/src/com/lx04/capsule/SettingsActivity.java : L2DOverlayService,VoiceService\n[HIT] capsule_clean_v105/src/com/lx04/capsule/BootReceiver.java : L2DOverlayService,VoiceService\n[HIT] capsule_clean_v105/src/com/lx04/capsule/PlayServer.java : L2DOverlayService,VoiceService,PlayServer\n[HIT] capsule_clean_v105/src/com/lx04/capsule/CapsuleMenu.java : CapsuleMenu,MenuStore\n[HIT] capsule_clean_v105/src/com/lx04/capsule/VoiceHudActivity.java : setIntent\n[HIT] capsule_clean_v105/src/com/lx04/capsule/GuardService.java : L2DOverlayService\n[HIT] capsule/tools/patch_b4obs.py : VoiceService\n[HIT] capsule/src/com/lx04/capsule/MenuStore.java : MenuStore\n[HIT] capsule/src/com/lx04/capsule/LauncherCmd.java : MenuStore\n[HIT] capsule/src/com/lx04/capsule/L2DOverlayService.java : CapsuleMenu,navDo,L2DOverlayService,PlayServer,cap.nav.off,earlyForeground\n[HIT] capsule/src/com/lx04/capsule/MenuEditActivity.java : MenuStore\n[HITS] 22\n[V152C_END]\nEND\n[V152C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:02:56Z",
+    "elapsed_ms": 166,
+    "cmd_sha256": "15b56d49baa003b3",
+    "cmd_len": 1045,
+    "cmd_head": "echo [V152C_BEGIN]; echo [V152C_BEGIN]; timeout 45 python3 -"
+  }
+}
