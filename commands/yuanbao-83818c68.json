@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P103I_BEGIN; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo LINK; tail -5 $HOME/linkd.log 2>/dev/null|cut -c1-120|base64 -w0; echo; echo HB; timeout 10 adb exec-out \"head -c 150 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 120; echo; echo JW; timeout 12 adb exec-out \"wc -c /sdcard/LX04/haru_joint_world.html 2>/dev/null\"; echo; echo CACHE; timeout 12 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -iE \"world_content|game_spec|room_spec|build_steps|joint_spec|MODEL_MANIFEST\"|head -10|base64 -w0; echo; echo YB_P103I_END; echo YB_P103I_SEND_END",
+  "cmd": "echo YB_P103I_BEGIN; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo LINK; tail -5 $HOME/linkd.log 2>/dev/null|cut -c1-120|base64 -w0; echo; echo HB; timeout 10 adb exec-out \"head -c 150 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 120; echo; echo JW; timeout 12 adb exec-out \"wc -c /sdcard/LX04/haru_joint_world.html 2>/dev/null\"; echo; echo CACHE; timeout 12 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -iE \"world_content|game_spec|room_spec|build_steps|joint_spec|MODEL_MANIFEST\"|head -10|base64 -w0; echo; echo YB_P103I_END; echo YB_P103I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T08:57:40Z",
+  "request_id": "83818c68-270a-4df8-a0db-88f344f68d3f"
+}
