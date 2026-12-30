@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V172B_BEGIN]; echo [VERS]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep -E versionCode; dumpsys package com.termux | grep -E versionCode\" 2>/dev/null; echo [PS]; timeout 8 adb shell \"ps -A | grep -E \\\"com.lx04.capsule|com.termux|python3\\\" | grep -v grep\" 2>/dev/null | head -12; echo [HTTP]; timeout 20 sh -c \"for p in 18911 18912 18916 18917 18920 18990 19998 18099; do printf \\\"%s \\\" \\$p; curl -s -o /dev/null -w \\\"%{http_code}\\\" --max-time 1 http://192.168.43.103:\\$p/health; echo; done\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo [PROP]; timeout 8 sh -c \"grep -n allow-external-apps \\$HOME/.termux/termux.properties; ls \\$HOME/.termux/boot/ | wc -l\"; echo [LOGCAT]; timeout 10 adb shell \"logcat -d -t 400 2>/dev/null | grep -iE \\\"Address already in use|RUN_COMMAND|allow-external|EACCES|Permission denial\\\" | tail -12\" 2>/dev/null; echo END",
+  "cmd": "echo [V172B_BEGIN]; echo [VERS]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep -E versionCode; dumpsys package com.termux | grep -E versionCode\" 2>/dev/null; echo [PS]; timeout 8 adb shell \"ps -A | grep -E \\\"com.lx04.capsule|com.termux|python3\\\" | grep -v grep\" 2>/dev/null | head -12; echo [HTTP]; timeout 20 sh -c \"for p in 18911 18912 18916 18917 18920 18990 19998 18099; do printf \\\"%s \\\" \\$p; curl -s -o /dev/null -w \\\"%{http_code}\\\" --max-time 1 http://192.168.43.103:\\$p/health; echo; done\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo [PROP]; timeout 8 sh -c \"grep -n allow-external-apps \\$HOME/.termux/termux.properties; ls \\$HOME/.termux/boot/ | wc -l\"; echo [LOGCAT]; timeout 10 adb shell \"logcat -d -t 400 2>/dev/null | grep -iE \\\"Address already in use|RUN_COMMAND|allow-external|EACCES|Permission denial\\\" | tail -12\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:01:19Z",
+  "request_id": "aa2cc44a-5397-47e3-a43f-673fa438a4a4"
+}
