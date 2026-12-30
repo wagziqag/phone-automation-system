@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo ORIG_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug; B=$H/Sesame-AG/backup; echo CUR_BYTES $(wc -c < $D/explore_ui.html); echo CUR_DUAL $(grep -c DUAL_CHAIN_LIVE $D/explore_ui.html); echo BAKS $(ls -1 $B/explore_ui.html.bak_uideploy_* </dev/null 2>/dev/null | tr \"\\n\" \",\"); O=$(ls -1 $B/explore_ui.html.bak_uideploy_* </dev/null 2>/dev/null | tail -1); echo BAK_BYTES $([ -n \"$O\" ] && wc -c < \"$O\"); echo BAK_HEAD $([ -n \"$O\" ] && head -c 420 \"$O\" </dev/null | tr \"\\n\" \" \"); echo BAK_TAIL $([ -n \"$O\" ] && tail -c 300 \"$O\" </dev/null | tr \"\\n\" \" \"); echo BAK_MARKS $([ -n \"$O\" ] && grep -oiE \"id=\\\"[a-z0-9_-]+\\\"|function [a-zA-Z0-9_]+|/[a-z]+/[a-z_]+\" \"$O\" </dev/null | sort -u | head -40 | tr \"\\n\" \",\"); echo BAK_CNT $([ -n \"$O\" ] && grep -c \"<script\" \"$O\")_SCRIPTS; echo END",
+  "cmd": "echo ORIG_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug; B=$H/Sesame-AG/backup; echo CUR_BYTES $(wc -c < $D/explore_ui.html); echo CUR_DUAL $(grep -c DUAL_CHAIN_LIVE $D/explore_ui.html); echo BAKS $(ls -1 $B/explore_ui.html.bak_uideploy_* </dev/null 2>/dev/null | tr \"\\n\" \",\"); O=$(ls -1 $B/explore_ui.html.bak_uideploy_* </dev/null 2>/dev/null | tail -1); echo BAK_BYTES $([ -n \"$O\" ] && wc -c < \"$O\"); echo BAK_HEAD $([ -n \"$O\" ] && head -c 420 \"$O\" </dev/null | tr \"\\n\" \" \"); echo BAK_TAIL $([ -n \"$O\" ] && tail -c 300 \"$O\" </dev/null | tr \"\\n\" \" \"); echo BAK_MARKS $([ -n \"$O\" ] && grep -oiE \"id=\\\"[a-z0-9_-]+\\\"|function [a-zA-Z0-9_]+|/[a-z]+/[a-z_]+\" \"$O\" </dev/null | sort -u | head -40 | tr \"\\n\" \",\"); echo BAK_CNT $([ -n \"$O\" ] && grep -c \"<script\" \"$O\")_SCRIPTS; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:44:46Z",
+  "request_id": "ab6761fc-f4e8-491e-92aa-a57e4eba1e04"
+}
