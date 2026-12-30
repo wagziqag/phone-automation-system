@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P107A_BEGIN; echo PK; timeout 9 adb exec-out \"pm list packages 2>/dev/null|grep -i termux\"; echo CMD; timeout 9 adb exec-out \"command -v termux-microphone-record 2>/dev/null; command -v termux-audio-info 2>/dev/null; ls /data/data/com.termux/files/usr/bin/ 2>/dev/null|grep -i microphone|head -5\"; echo REC; timeout 9 adb exec-out \"find /sdcard -maxdepth 3 -type f \\( -iname \\\"*mic*.wav\\\" -o -iname \\\"*mic*.raw\\\" -o -iname \\\"*termux*.pcm\\\" -o -iname \\\"*record*.wav\\\" \\) 2>/dev/null|head -12|base64 -w0\"; echo; echo API; timeout 9 adb exec-out \"ls /data/data/com.termux.api/ 2>/dev/null|head -8|base64 -w0\"; echo; echo YB_P107A_END; echo YB_P107A_SEND_END",
+  "cmd": "echo YB_P107A_BEGIN; echo PK; timeout 9 adb exec-out \"pm list packages 2>/dev/null|grep -i termux\"; echo CMD; timeout 9 adb exec-out \"command -v termux-microphone-record 2>/dev/null; command -v termux-audio-info 2>/dev/null; ls /data/data/com.termux/files/usr/bin/ 2>/dev/null|grep -i microphone|head -5\"; echo REC; timeout 9 adb exec-out \"find /sdcard -maxdepth 3 -type f \\( -iname \\\"*mic*.wav\\\" -o -iname \\\"*mic*.raw\\\" -o -iname \\\"*termux*.pcm\\\" -o -iname \\\"*record*.wav\\\" \\) 2>/dev/null|head -12|base64 -w0\"; echo; echo API; timeout 9 adb exec-out \"ls /data/data/com.termux.api/ 2>/dev/null|head -8|base64 -w0\"; echo; echo YB_P107A_END; echo YB_P107A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T12:29:45Z",
+  "request_id": "ab4dbf36-cae6-4f77-9034-d4ace78e4aba"
+}
