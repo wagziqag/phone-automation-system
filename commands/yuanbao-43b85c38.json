@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97I_BEGIN; echo REPLY; stat -c \"%s\" $HOME/reply.json 2>/dev/null; echo A14; curl -s --max-time 3 http://127.0.0.1:18914/health|head -c 140; echo; echo A01; curl -s --max-time 3 http://127.0.0.1:18901/health|head -c 160; echo; echo PLAY; timeout 8 adb exec-out \"grep -aoE \\\"PLAY [a-z]+ [0-9.]+s\\\" /data/local/tmp/*.log 2>/dev/null|tail -6\"; echo YB_P97I_END; echo YB_P97I_SEND_END",
+  "cmd": "echo YB_P97I_BEGIN; echo REPLY; stat -c \"%s\" $HOME/reply.json 2>/dev/null; echo A14; curl -s --max-time 3 http://127.0.0.1:18914/health|head -c 140; echo; echo A01; curl -s --max-time 3 http://127.0.0.1:18901/health|head -c 160; echo; echo PLAY; timeout 8 adb exec-out \"grep -aoE \\\"PLAY [a-z]+ [0-9.]+s\\\" /data/local/tmp/*.log 2>/dev/null|tail -6\"; echo YB_P97I_END; echo YB_P97I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:46:13Z",
+  "request_id": "43b85c38-a47d-43cc-a7ea-8a10bac0b429"
+}
