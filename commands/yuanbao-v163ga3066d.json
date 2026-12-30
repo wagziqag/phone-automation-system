@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163G_BEGIN]; echo [V163G_BEGIN]; echo [STDLIB]; ls -d $HOME/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib*/*/ 2>/dev/null | head -20; echo [FAILS]; grep -o 'No cached version of [^ ]*' $HOME/zt_build3_v163.log | sort -u; echo [HEAD]; head -n 20 $HOME/zt_build3_v163.log; echo [V163G_END]; echo [V163G_END]; echo END"
+}
