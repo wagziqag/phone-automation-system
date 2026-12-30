@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:26:24Z",
+  "schema_version": "2",
+  "cmd_id": "7ac3ade0360b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7ac3ade0360b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163G_BEGIN]\n[V163G_BEGIN]\n[STDLIB]\n/data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/2.1.0/\n/data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/2.1.0/\n/data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.2.21/\n/data/data/com.termux/files/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.0/\n[FAILS]\nNo cached version of org.jetbrains.kotlin:kotlin-reflect:2.1.0\nNo cached version of org.jetbrains.kotlin:kotlin-stdlib:2.1.0\n[HEAD]\n[B3_BEGIN] Wed Dec 30 21:21:52 CST 2026\nTo honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nWarning: Unable to set daemon's environment variables to match the client because: \n  There is no native integration with this operating environment.\n  If the daemon was started with a significantly different environment from the client, and your build \n  relies on environment variables, you may experience unexpected behavior.\nDaemon will be stopped at the end of the build \n\n[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/zt-src/build/reports/problems/problems-report.html\n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nA problem occurred configuring root project 'zt-src'.\n> Could not resolve all artifacts for configuration 'classpath'.\n   > Could not resolve org.jetbrains.kotlin:kotlin-reflect:2.1.0.\n     Required by:\n         buildscript of root project 'zt-src' > com.android.tools.build:gradle:8.9.3 > com.android.tools:sdk-common:31.9.3\n      > No cached version of org.jetbrains.kotlin:kotlin-reflect:2.1.0 available for offline mode.\n      > No cached version of org.jetbrains.kotlin:kotlin-reflect:2.1.0 available for offline mode.\n[V163G_END]\n[V163G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:26:18Z",
+    "elapsed_ms": 49,
+    "cmd_sha256": "1859c9b87ba4c9fd",
+    "cmd_len": 346,
+    "cmd_head": "echo [V163G_BEGIN]; echo [V163G_BEGIN]; echo [STDLIB]; ls -d"
+  }
+}
