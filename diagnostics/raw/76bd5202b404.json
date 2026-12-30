@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:43:25Z",
+  "schema_version": "2",
+  "cmd_id": "76bd5202b404",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "76bd5202b404",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V166K_BEGIN]\n[V166K_BEGIN]\n[DONE]\n[PRE] live 87acb537f95981805175617038dd544e  /sdcard/zt_pre_restore_v166/termux.properties.live\n[BAKMD5] 6c0c5ef0835d5532adb7a827bfe345bb  /sdcard/zt_backup_v108/.termux/termux.properties\n[LIVEMD5] 6c0c5ef0835d5532adb7a827bfe345bb  /data/data/com.termux/files/home/.termux/termux.properties\n[BOOTN] 5\n[LS]\n/data/data/com.termux/files/home/.termux:\ntotal 20\ndrwx------ 3 u0_a44 u0_a44 4096 2026-12-31 05:43 .\ndrwx------ 6 u0_a44 u0_a44 4096 2026-12-31 05:12 ..\ndrwxrwxrwx 2 u0_a44 u0_a44 4096 2026-12-31 05:43 boot\n-rw------- 1 u0_a44 u0_a44 6060 2026-12-31 05:43 termux.properties\n\n/data/data/com.termux/files/home/.termux/boot:\ntotal 28\ndrwxrwxrwx 2 u0_a44 u0_a44 4096 2026-12-31 05:43 .\ndrwx------ 3 u0_a44 u0_a44 4096 2026-12-31 05:43 ..\n-rw-r--r-- 1 u0_a44 u0_a44  442 2026-12-31 05:43 00-mouth.sh\n-rw-r--r-- 1 u0_a44 u0_a44  133 2026-12-31 05:43 00-rootboot.sh\n-rw-r--r-- 1 u0_a44 u0_a44  217 2026-12-31 05:43 60-lx-voice.sh\n-rw-r--r-- 1 u0_a44 u0_a44  565 2026-12-31 05:43 70-lx-mqtt.sh\n-rw-r--r-- 1 u0_a44 u0_a44  565 2026-12-31 05:43 70-lx-mqtt.sh.bak_broker_20261220\n[V166K_END]\n[V166K_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:43:19Z",
+    "elapsed_ms": 527,
+    "cmd_sha256": "afe404573df8e148",
+    "cmd_len": 895,
+    "cmd_head": "echo [V166K_BEGIN]; echo [V166K_BEGIN]; timeout 20 adb shell"
+  }
+}
