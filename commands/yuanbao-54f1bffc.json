@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RD2_BEGIN\ntimeout 40 python3 -c '\nimport re,json\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\nh=open(D+\"/explore_ui.html\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\nfor k in [\"switchTab\",\"showTab\",\"activateTab\",\"data-tab\",\"closest(\\x27[data-tab]\\x27)\",\"querySelectorAll(\\x27[data-tab]\\x27)\"]:\n print(\"KW\",E(k),h.count(k))\ni=h.find(\"closest(\\x27[data-tab]\\x27)\")\nprint(\"CLICKCTX\",E(h[max(0,i-320):i+240])[:560])\nj=h.find(\"function switchTab\")\nprint(\"SWPOS\",j,E(h[j:j+300])[:300] if j>=0 else \"\")\n# V3 / OPS ids\nfor t in [\"dbgV3\",\"dbgIn\",\"dbgGo\",\"dbgFt\",\"opsC\",\"opsSt\",\"opsBody\",\"opsHd\"]:\n print(\"ID\",t,h.count(\"id=\\\"\"+t+\"\\\"\")+h.count(\"getElementById(\\x27\"+t+\"\\x27)\"))\n# OPS frag routes count\nf=h[h.find(\"<!-- OPSCONSOLE_V1 -->\"):]\nprint(\"OPS_ROUTES\",len(set(re.findall(r\"/api/[A-Za-z0-9_/-]+\",f))))\nprint(\"OPS_MENU_LINES\",f.count(\"[\\\"A \")+f.count(\"[\\\"B \")+f.count(\"[\\\"C \")+f.count(\"[\\\"D \")+f.count(\"[\\\"E \"))\n' </dev/null 2>&1 | head -34\necho RD2_END",
+  "cmd": "echo RD2_BEGIN\ntimeout 40 python3 -c '\nimport re,json\nD=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug\"\nh=open(D+\"/explore_ui.html\",errors=\"replace\").read()\nE=lambda s:json.dumps(s,ensure_ascii=True)\nfor k in [\"switchTab\",\"showTab\",\"activateTab\",\"data-tab\",\"closest(\\x27[data-tab]\\x27)\",\"querySelectorAll(\\x27[data-tab]\\x27)\"]:\n print(\"KW\",E(k),h.count(k))\ni=h.find(\"closest(\\x27[data-tab]\\x27)\")\nprint(\"CLICKCTX\",E(h[max(0,i-320):i+240])[:560])\nj=h.find(\"function switchTab\")\nprint(\"SWPOS\",j,E(h[j:j+300])[:300] if j>=0 else \"\")\n# V3 / OPS ids\nfor t in [\"dbgV3\",\"dbgIn\",\"dbgGo\",\"dbgFt\",\"opsC\",\"opsSt\",\"opsBody\",\"opsHd\"]:\n print(\"ID\",t,h.count(\"id=\\\"\"+t+\"\\\"\")+h.count(\"getElementById(\\x27\"+t+\"\\x27)\"))\n# OPS frag routes count\nf=h[h.find(\"<!-- OPSCONSOLE_V1 -->\"):]\nprint(\"OPS_ROUTES\",len(set(re.findall(r\"/api/[A-Za-z0-9_/-]+\",f))))\nprint(\"OPS_MENU_LINES\",f.count(\"[\\\"A \")+f.count(\"[\\\"B \")+f.count(\"[\\\"C \")+f.count(\"[\\\"D \")+f.count(\"[\\\"E \"))\n' </dev/null 2>&1 | head -34\necho RD2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:17:42Z",
+  "request_id": "54f1bffc-3ea8-42b6-b9f6-c99baf0c1f81"
+}
