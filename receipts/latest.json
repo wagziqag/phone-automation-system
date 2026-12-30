@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "4a8a89952e48",
+  "id": "768f223e4967",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V172F_BEGIN]\n[BAK] 4d7a548d48c1da9f\n[BUILD]\n[RC] 0\n[2] aapt2 link\n[3] javac\nclasses: 253\n[4] d8 (tools 35)\n[4b] verify classes\n  OK   RecServer\n  OK   RecProbe\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 410758\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 07:10 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\nb7fbc8ccc0897578ca8425b3d6fad1b008f2d4d922697cebb738935276e345bc  /data/data/com.termux/files/home/capsule/build/capsule.apk\n[SRC]\nEND\n",
-  "output_b64": "W1YxNzJGX0JFR0lOXQpbQkFLXSA0ZDdhNTQ4ZDQ4YzFkYTlmCltCVUlMRF0KW1JDXSAwClsyXSBhYXB0MiBsaW5rClszXSBqYXZhYwpjbGFzc2VzOiAyNTMKWzRdIGQ4ICh0b29scyAzNSkKWzRiXSB2ZXJpZnkgY2xhc3NlcwogIE9LICAgUmVjU2VydmVyCiAgT0sgICBSZWNQcm9iZQogIE9LICAgTDJET3ZlcmxheVNlcnZpY2UKICBPSyAgIFZvaWNlU2VydmljZQogIE9LICAgR3VhcmRTZXJ2aWNlCls1XSBwYWNrYWdlCnBhY2tlZCA0MTA3NTgKWzZdIGFsaWduICsgc2lnbgpLRVlTVE9SRT0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlL2RlYnVnLmtleXN0b3JlCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDQxODg3NyBEZWMgMzEgMDc6MTAgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9idWlsZC9jYXBzdWxlLmFwawpET05FCltBUEtdCmI3ZmJjOGNjYzA4OTc1NzhjYTg0MjViM2Q2ZmFkMWIwMDhmMmQ0ZDkyMjY5N2NlYmI3Mzg5MzUyNzZlMzQ1YmMgIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2NhcHN1bGUvYnVpbGQvY2Fwc3VsZS5hcGsKW1NSQ10KRU5ECg==",
-  "stderr": "  File \"<string>\", line 3\n    p=$HOME/\"capsule/src/com/lx04/capsule/BootReceiver.java\"\n      ^\nSyntaxError: invalid syntax\n",
-  "received_at": "2026-12-30T23:10:17Z",
+  "output": "[V172G_BEGIN]\n[MATCH] 1\n[CANDS] ['c.startActivity(t);']\n[RESULT] 4460\n[SRC]\n82:                    Bridge.log(c, \"boot termux revive skipped: ZT owns autostart\");\n[BUILD]\n[RC] 0\n  OK   RecProbe\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 410793\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 07:11 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\nca96d9a4e0135a0cc5f12f7bddf7df59bbf1f4e590ea2a947edb5ad1af8f5736  build/capsule.apk\nEND\n",
+  "output_b64": "W1YxNzJHX0JFR0lOXQpbTUFUQ0hdIDEKW0NBTkRTXSBbJ2Muc3RhcnRBY3Rpdml0eSh0KTsnXQpbUkVTVUxUXSA0NDYwCltTUkNdCjgyOiAgICAgICAgICAgICAgICAgICAgQnJpZGdlLmxvZyhjLCAiYm9vdCB0ZXJtdXggcmV2aXZlIHNraXBwZWQ6IFpUIG93bnMgYXV0b3N0YXJ0Iik7CltCVUlMRF0KW1JDXSAwCiAgT0sgICBSZWNQcm9iZQogIE9LICAgTDJET3ZlcmxheVNlcnZpY2UKICBPSyAgIFZvaWNlU2VydmljZQogIE9LICAgR3VhcmRTZXJ2aWNlCls1XSBwYWNrYWdlCnBhY2tlZCA0MTA3OTMKWzZdIGFsaWduICsgc2lnbgpLRVlTVE9SRT0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlL2RlYnVnLmtleXN0b3JlCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDQxODg3NyBEZWMgMzEgMDc6MTEgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9idWlsZC9jYXBzdWxlLmFwawpET05FCltBUEtdCmNhOTZkOWE0ZTAxMzVhMGNjNWYxMmY3YmRkZjdkZjU5YmJmMWY0ZTU5MGVhMmE5NDdlZGI1YWQxYWY4ZjU3MzYgIGJ1aWxkL2NhcHN1bGUuYXBrCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-30T23:11:44Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
