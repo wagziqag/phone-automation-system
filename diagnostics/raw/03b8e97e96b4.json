@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:25:18Z",
+  "schema_version": "2",
+  "cmd_id": "03b8e97e96b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "03b8e97e96b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "STEP3_BEGIN\nB64_BYTES 6480\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import base64,zlib;d=zlib.decompress(base64.b64decode(open(\"/data/data/com.termux/files/home/.ui_z.all\").read()));open(\"/data/data/com.termux/files/home/.ui_new.html\",\"wb\").write(d);print(\"DECOMP_BYTES\",len(d))\n                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nzlib.error: Error -3 while decompressing data: invalid distance too far back\nDECOMP_FAIL_SKIP_UI\nDAEMON_PID 7612\nWARM_SH Y\nSTEP3_END\n",
+    "stderr": "cat: /data/data/com.termux/files/home/.ui_z.p1: No such file or directory\n",
+    "timestamp": "2026-12-30T00:25:11Z",
+    "elapsed_ms": 269,
+    "cmd_sha256": "7714a9bb73df1357",
+    "cmd_len": 1379,
+    "cmd_head": "echo STEP3_BEGIN; H=/data/data/com.termux/files/home; D=$H/S"
+  }
+}
