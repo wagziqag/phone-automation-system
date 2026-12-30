@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:46:25Z",
+  "schema_version": "2",
+  "cmd_id": "60da7ac6ac82",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60da7ac6ac82",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "EFC_BEGIN\nCONFIRM\nEVOFIX_BEGIN confirm=True\nBACKUP                   explore_server.py.bak_evofix_1798616755\nRESULT                   PATCHED_AND_COMPILED\nEVOFIX_END\nRESTART\nTERM 29308\nNEWPID 12\nPING \"alipay_running\": true\nLOGS\n{\"ok\": true, \"total\": 55, \"by_kind\": {\"OTHER\": 34, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1}, \"capture\": [{\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"dir\": \"/state\", \"bytes\": 4664797, \"age\": 4211}], \"top\": [{\"kind\": \"ERROR\", \"file\": \"fam_seed_miss.log\", \"dir\": \"/state\", \"bytes\": 40633121, \"age\nFIX\n{\"ok\": true, \"ts\": 1798616777075, \"source_count\": 290, \"candidates\": [{\"id\": \"capture:alipay.antforest.forest.h5.queryFriendHomePage\", \"hits\": 0, \"obs_total\": 1380, \"obs_err\": 749, \"stage\": \"shadow_only\", \"action\": \"proposal_only\", \"next\": \"待人工签字 → /api/proposals（不自动改配置）\"}, {\"id\": \"capture:com.alipay.antiep.finishTask\", \"hits\": 0, \"obs_total\": 781, \"obs_err\": 333, \"stage\": \"shadow_only\", \"\nEFC_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:46:17Z",
+    "elapsed_ms": 21380,
+    "cmd_sha256": "eb4cf13a9d02cd2d",
+    "cmd_len": 1151,
+    "cmd_head": "echo EFC_BEGIN; H=/data/data/com.termux/files/home; D=$H/Ses"
+  }
+}
