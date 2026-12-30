@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:52:02Z",
+  "schema_version": "2",
+  "cmd_id": "cb52090588b3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cb52090588b3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LJ8_BEGIN\nEVOSTATUS {\"ok\": true, \"version\": \"evolve-chain-v2.6\", \"tick\": true, \"last\": {\"ts\": 1798613070, \"at\": \"2026-12-30 14:44:30\", \"probe\": {\"ok\": true, \"installed\": \"12.12.30.8000\", \"anchor\": \"12.12.30.8000\", \"version_source\": \"apk_badging\", \"local_apk_lib\": [], \"env\": {\"sdk\": \"30\", \"android\": \"11\", \"model\": \"MI 9 Transparent Edition\"}, \"drift\": null, \"sources\": {\"primary\": \"apk_badging\", \"secondary\": \"apk_profile_anchor\", \"third\": \"local_apk_lib(0)\"}, \"market_probe\": {\"supported\": true, \"market_version\": \"12.12.56.8000\", \"market_version_code\": null, \"source\": \"render.alipay.com \\u5386\\u53f2\\u7248\\u672c\\u987\nEVO auto_research_evidence.jsonl N 200 VERDICT {\"inconclusive\": 197, \"rolled_back\": 3} BASETREAT {\"0/0\": 197, \"-1/-1\": 3}\nEVO research_history.jsonl N 833 VERDICT {\"rolled_back\": 740, \"accepted\": 93} BASETREAT {\"None/None\": 833}\nRS {\"iteration\": 2596, \"accepted\": 0, \"inconclusive\": 28153, \"rolledBack\": 11, \"lastVerdict\": \"deferred\", \"writer_uid\": 10246}\nLJ8_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:51:53Z",
+    "elapsed_ms": 391,
+    "cmd_sha256": "85695684adf8124b",
+    "cmd_len": 1030,
+    "cmd_head": "echo LJ8_BEGIN\ntimeout 30 python3 -c '\nimport json,collectio"
+  }
+}
