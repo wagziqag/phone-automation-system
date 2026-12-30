@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:01:34Z",
+  "schema_version": "2",
+  "cmd_id": "ba4181ec3f81",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ba4181ec3f81",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V156G_BEGIN]\n[V156D_BEGIN]\n[TOOL] hotpush.sh 916 [('/reload', 1), ('files/res', 1)]\n[TOOL] push_page.py 678 [('boot.json', 3), ('page', 1), ('files/res', 1)]\n[TOOL] hotpub.py 1296 [('sha', 2)]\n[TOOL] capsule_clean_v105/build8.sh 2336 []\n[ASSETS] ['boot.html', 'l2d.min.js', 'live2d.min.js', 'live2dcubismcore.min.js', 'models.json', 'offline.html', 'pixi.min.js']\n[CFG] capsule_clean_v105/CLEAN_MANIFEST.json 1450 {| \"schema\": \"clean_v105.1\",| \"applied\": false,| \"op\": \"stage_only\",| \"keep\": [|  \"AtomicJson\",|  \"BootReceiver\",|  \"Bridge\",|  \"CapsuleAccessibilityService\",|  \"CapsuleMenu\",|  \"CapsuleView\",|  \"CtlServer\",|  \"DesktopActivity\",|  \"DesktopBridge\",|  \"EarGate\",|  \"FaceActivity\",| \n[CFG] boot.json 22 {\"page\":\"avatar.html\"}\n[V156D_END]\nEND\n[V156G_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:01:27Z",
+    "elapsed_ms": 80,
+    "cmd_sha256": "88aff0c8bd2b2429",
+    "cmd_len": 934,
+    "cmd_head": "echo [V156G_BEGIN]; echo [V156D_BEGIN]; timeout 45 python3 -"
+  }
+}
