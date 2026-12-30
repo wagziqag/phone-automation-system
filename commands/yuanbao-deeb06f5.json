@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100C_BEGIN; echo LINK; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo SUB; timeout 7 mosquitto_sub -h 127.0.0.1 -t \"#\" -C 2 -W 4 2>&1|head -3|base64 -w0; echo; echo LINKLOG; tail -5 $HOME/linkd.log 2>/dev/null|cut -c1-140|base64 -w0; echo; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo YB_P100C_END; echo YB_P100C_SEND_END",
+  "cmd": "echo YB_P100C_BEGIN; echo LINK; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo SUB; timeout 7 mosquitto_sub -h 127.0.0.1 -t \"#\" -C 2 -W 4 2>&1|head -3|base64 -w0; echo; echo LINKLOG; tail -5 $HOME/linkd.log 2>/dev/null|cut -c1-140|base64 -w0; echo; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo YB_P100C_END; echo YB_P100C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:15:08Z",
+  "request_id": "deeb06f5-c5f1-46dd-a816-020a4d92bd60"
+}
