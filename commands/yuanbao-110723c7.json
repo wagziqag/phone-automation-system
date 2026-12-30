@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V173G_BEGIN]; ls -l $HOME/miko-voice/miko-voice-chain/scripts/pcmd.sh $HOME/linkd.py 2>/dev/null; grep -nE \"bind\\(|18920\" $HOME/linkd.py 2>/dev/null | head -6; echo [GATE]; grep -nE \"linkd|18920\" $HOME/start-gateways.sh 2>/dev/null | head -6; echo [18920]; timeout 5 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"; echo END",
+  "cmd": "echo [V173G_BEGIN]; ls -l $HOME/miko-voice/miko-voice-chain/scripts/pcmd.sh $HOME/linkd.py 2>/dev/null; grep -nE \"bind\\(|18920\" $HOME/linkd.py 2>/dev/null | head -6; echo [GATE]; grep -nE \"linkd|18920\" $HOME/start-gateways.sh 2>/dev/null | head -6; echo [18920]; timeout 5 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:35:00Z",
+  "request_id": "110723c7-92b1-4bb1-b334-a39a8a43ee82"
+}
