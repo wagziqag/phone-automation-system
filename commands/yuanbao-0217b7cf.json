@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LFA_BEGIN; timeout 20 python3 -c '\ns=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\",errors=\"replace\").read()\na1=\"def evolve_assess(share):\"\na2=\"        elif path == \\\"/api/evolve/assess\\\":\"\nprint(\"A1\",s.count(a1),\"A2\",s.count(a2))\ni=s.find(\"/api/evolve/assess\")\nprint(\"CTX\",repr(s[i-70:i+60]))\nprint(\"A2LOOSE\",s.count(\"elif path == \\\"/api/evolve/assess\\\":\"))\n' </dev/null 2>&1 | head -8; echo LFA_END",
+  "cmd": "echo LFA_BEGIN; timeout 20 python3 -c '\ns=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\",errors=\"replace\").read()\na1=\"def evolve_assess(share):\"\na2=\"        elif path == \\\"/api/evolve/assess\\\":\"\nprint(\"A1\",s.count(a1),\"A2\",s.count(a2))\ni=s.find(\"/api/evolve/assess\")\nprint(\"CTX\",repr(s[i-70:i+60]))\nprint(\"A2LOOSE\",s.count(\"elif path == \\\"/api/evolve/assess\\\":\"))\n' </dev/null 2>&1 | head -8; echo LFA_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:59:45Z",
+  "request_id": "0217b7cf-43ed-4c46-b139-8d29bf91a4b5"
+}
