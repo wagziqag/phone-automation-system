@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo VERIFY_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo \"CFG0_HEAD $(timeout 6 head -c 240 $S/config/explore_config.json </dev/null 2>/dev/null)\"; echo \"LOGCAT_MOUNT $(timeout 15 su -c \"logcat -d -t 2000 </dev/null | grep -ci RpcObserve\" 2>/dev/null)\"; echo \"LOGCAT_OK $(timeout 15 su -c \"logcat -d -t 2000 </dev/null | grep -c 挂载成功\" 2>/dev/null)\"; echo \"PING $(timeout 6 curl -s http://127.0.0.1:9527/api/ping </dev/null 2>/dev/null | head -c 180)\"; echo \"--- BRIDGE_SRC ---\"; timeout 6 sed -n \"1,32p\" $B/namespace_bridge_check.sh </dev/null 2>/dev/null; echo \"--- POOL_FIND ---\"; timeout 8 find $H/Sesame-AG -name \"proposals.active.json\" -o -name \"feature_field_alignment.json\" -o -name \"feature_mapping.json\" </dev/null 2>/dev/null | head -8; echo END",
+  "cmd": "echo VERIFY_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo \"CFG0_HEAD $(timeout 6 head -c 240 $S/config/explore_config.json </dev/null 2>/dev/null)\"; echo \"LOGCAT_MOUNT $(timeout 15 su -c \"logcat -d -t 2000 </dev/null | grep -ci RpcObserve\" 2>/dev/null)\"; echo \"LOGCAT_OK $(timeout 15 su -c \"logcat -d -t 2000 </dev/null | grep -c 挂载成功\" 2>/dev/null)\"; echo \"PING $(timeout 6 curl -s http://127.0.0.1:9527/api/ping </dev/null 2>/dev/null | head -c 180)\"; echo \"--- BRIDGE_SRC ---\"; timeout 6 sed -n \"1,32p\" $B/namespace_bridge_check.sh </dev/null 2>/dev/null; echo \"--- POOL_FIND ---\"; timeout 8 find $H/Sesame-AG -name \"proposals.active.json\" -o -name \"feature_field_alignment.json\" -o -name \"feature_mapping.json\" </dev/null 2>/dev/null | head -8; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:13:20Z",
+  "request_id": "e732dbc7-6d04-444a-bdfa-369d473b2ae1"
+}
