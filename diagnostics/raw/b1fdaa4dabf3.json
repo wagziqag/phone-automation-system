@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:35:13Z",
+  "schema_version": "2",
+  "cmd_id": "b1fdaa4dabf3",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b1fdaa4dabf3",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V148D_BEGIN]\n[V148D_BEGIN]\n[TINYMIX_N] 85\n[MIXER] ['17\\tINT\\t2\\tPGA Capture Volume                       5 5', '73\\tENUM\\t1\\tLeft PGA Mux                             OPEN', '74\\tENUM\\t1\\tRight PGA Mux                            OPEN', '75\\tENUM\\t1\\tAIF TX Mux                               Digital MIC', '76\\tENUM\\t1\\tHPOUT Mux                                OPEN']\n[OUTBOUND] {'api.github.com': 200, 'raw.githubusercontent.com': 'TimeoutError', 'huggingface.co': 'URLError', 'dkaraush.github.io': 'HTTPError'}\n[V148D_END]\nEND\n[V148D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:35:03Z",
+    "elapsed_ms": 7900,
+    "cmd_sha256": "96599645b33eda5a",
+    "cmd_len": 852,
+    "cmd_head": "echo [V148D_BEGIN]; echo [V148D_BEGIN]; timeout 45 python3 -"
+  }
+}
