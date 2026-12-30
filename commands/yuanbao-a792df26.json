@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo P0D_BEGIN\ntimeout 40 python3 -c '\nimport json\ndef E(x):return json.dumps(x,ensure_ascii=True)\nB=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/\"\nL=open(B+\"explore_server.py\",errors=\"replace\").read().splitlines()\nfor k in [\"def rpc_health\",\"rpc_health\",\"feed_age_s\",\"empty_response_count\",\"timeout_count\",\"throttle_state\",\"MARVIS_HALT\",\"def _v29_state_file\",\"halt\",\"STOP\",\"def _cooldown\",\"degrade\"]:\n print(\"FIND\",k,[j+1 for j,x in enumerate(L) if k in x][:9])\nfor i in range(4857,4800,-1):\n if i<len(L) and L[i].lstrip().startswith(\"def \"):print(\"RISK_DEF\",i+1,L[i][:130]);break\nprint(\"THROTTLE_CTX\",E(\"\\n\".join(L[4898:4940]))[:1500])\nprint(\"ROUTE_DEF\",E(\"\\n\".join([x for x in L if \"/api/evolve/rpc_health\" in x][:3]))[:400])\n' </dev/null 2>&1 | head -20\necho P0D_END",
+  "cmd": "echo P0D_BEGIN\ntimeout 40 python3 -c '\nimport json\ndef E(x):return json.dumps(x,ensure_ascii=True)\nB=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/\"\nL=open(B+\"explore_server.py\",errors=\"replace\").read().splitlines()\nfor k in [\"def rpc_health\",\"rpc_health\",\"feed_age_s\",\"empty_response_count\",\"timeout_count\",\"throttle_state\",\"MARVIS_HALT\",\"def _v29_state_file\",\"halt\",\"STOP\",\"def _cooldown\",\"degrade\"]:\n print(\"FIND\",k,[j+1 for j,x in enumerate(L) if k in x][:9])\nfor i in range(4857,4800,-1):\n if i<len(L) and L[i].lstrip().startswith(\"def \"):print(\"RISK_DEF\",i+1,L[i][:130]);break\nprint(\"THROTTLE_CTX\",E(\"\\n\".join(L[4898:4940]))[:1500])\nprint(\"ROUTE_DEF\",E(\"\\n\".join([x for x in L if \"/api/evolve/rpc_health\" in x][:3]))[:400])\n' </dev/null 2>&1 | head -20\necho P0D_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:33:15Z",
+  "request_id": "a792df26-8f8d-4990-be78-99191455243c"
+}
