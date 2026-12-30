@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:36:43Z",
+  "schema_version": "2",
+  "cmd_id": "2c03ad4c122d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2c03ad4c122d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V148E_BEGIN]\n[V148E_BEGIN]\n[SRC] /data/data/com.termux/files/home/pcm_stream.py 121 [(3, \"HOST = '192.168.43.166'\"), (4, 'PORT = 18920'), (7, \"CACHE = '/sdcard/LX04/tts/cache'      # key = md5(text|1.00)\"), (9, \"TTS = 'http://192.168.43.166:18918/tts?text='   # MI9 端 TTS，Termux 直连\"), (22, \"return os.path.join(CACHE, hashlib.md5((text + '|1.00').encode('utf-8')).hexdigest() + '.wav')\"), (26, '\"\"\"从 MI9 18918 直接取 wav 字节（约 0.5-1.2s），完全绕开 sayd 的 synth。\"\"\"'), (45, 'os.makedirs(CACHE, exist_ok=True)'), (88, 's = socket.create_connection((HOST, PORT), timeout=5)')]\n[SRC] /data/local/tmp/pcm_stream.py 1 []\n[TOP_N] 1225\n[MIRROR_N] []\n[AGENT_VER] cat: /data/workspace/termux-agent/VERSION: No such file or d\n[V148E_END]\nEND\n[V148E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:36:39Z",
+    "elapsed_ms": 203,
+    "cmd_sha256": "6c54687ba06a8382",
+    "cmd_len": 1059,
+    "cmd_head": "echo [V148E_BEGIN]; echo [V148E_BEGIN]; timeout 45 python3 -"
+  }
+}
