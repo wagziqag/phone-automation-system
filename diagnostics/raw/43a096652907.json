@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:34:30Z",
+  "schema_version": "2",
+  "cmd_id": "43a096652907",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "43a096652907",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V170D_BEGIN]\n[PROC]\nu0_a56       18994   348 1407088 135096 SyS_epoll_wait acaed268 S com.lx04.capsule\n[LAUNCH]\ndata=\"android.intent.category.LAUNCHER\"\nEvents injected: 1\n## Network stats: elapsed time=406ms (0ms mobile, 0ms wifi, 406ms not connected)\n[PORTS]\n18911:200 18912:000 18916:200 18917:200 \n[EP17]\nhealth:200 dev:200 desk:200 reload:200 cfg:200 \n[WIN]\n23\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:34:26Z",
+    "elapsed_ms": 7648,
+    "cmd_sha256": "1d91f1cd373c508d",
+    "cmd_len": 697,
+    "cmd_head": "echo [V170D_BEGIN]; echo [PROC]; timeout 8 adb shell \"ps -A "
+  }
+}
