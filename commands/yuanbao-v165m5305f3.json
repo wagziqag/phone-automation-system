@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165M_BEGIN]; echo [V165M_BEGIN]; echo [PS]; ps -A -o pid,etime,rss,args 2>/dev/null | grep -iE 'kotlin|GradleDaemon|gradle' | head -8; echo [KLOG]; find $HOME/.gradle $HOME/.kotlin -iname '*daemon*' 2>/dev/null | head -10; echo [MEM]; grep -E 'MemAvailable|SwapFree|SwapTotal|MemFree' /proc/meminfo; echo [BUILDDIR]; ls -l $HOME/zt-src/app/build/tmp/ 2>/dev/null | head -10; echo [V165M_END]; echo [V165M_END]; echo END"
+}
