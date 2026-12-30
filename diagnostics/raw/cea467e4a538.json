@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:40:40Z",
+  "schema_version": "2",
+  "cmd_id": "cea467e4a538",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cea467e4a538",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V158D_BEGIN]\n[V158D_BEGIN]\n[BIN] android-sdk/build-tools/34.0.0/aapt2 6076216 0o711 ELF\n[EXC] version OSError \"[Errno 8] Exec format error: '/data/data/com.termux/files/home/android-sdk/build-tools/34.0.0/aapt2'\"\n[EXC] compile --help OSError \"[Errno 8] Exec format error: '/data/data/com.termux/files/home/android-sdk/build-tools/34.0.0/aapt2'\"\n[BIN] android-sdk/build-tools/35.0.0/aapt2 6299424 0o711 ELF\n[EXC] version OSError \"[Errno 8] Exec format error: '/data/data/com.termux/files/home/android-sdk/build-tools/35.0.0/aapt2'\"\n[EXC] compile --help OSError \"[Errno 8] Exec format error: '/data/data/com.termux/files/home/android-sdk/build-tools/35.0.0/aapt2'\"\n[BIN] /data/data/com.termux/files/usr/bin/aapt2 3595544 0o700 ELF\n[RUN] version 0 Android Asset Packaging Tool (aapt) 2.20-android-16.0.0_r4|\n[RUN] compile --help 1 aapt2 compile [options] -o arg files...||Options:| --help                                            Displays \n[BIN] android-sdk/build-tools/35.0.0/aapt2 6299424 0o711 ELF\n[EXC] version OSError \"[Errno 8] Exec format error: '/data/data/com.termux/files/home/android-sdk/build-tools/35.0.0/aapt2'\"\n[EXC] compile --help OSError \"[Errno 8] Exec format error: '/data/data/com.termux/files/home/android-sdk/build-tools/35.0.0/aapt2'\"\n[V158D_END]\nEND\n[V158D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:40:33Z",
+    "elapsed_ms": 154,
+    "cmd_sha256": "2ff36f50c95b5387",
+    "cmd_len": 944,
+    "cmd_head": "echo [V158D_BEGIN]; echo [V158D_BEGIN]; timeout 45 python3 -"
+  }
+}
