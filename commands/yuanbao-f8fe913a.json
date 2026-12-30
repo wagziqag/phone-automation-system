@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96D_BEGIN; echo TAIL; tail -14 $HOME/linkd.log 2>/dev/null|cut -c1-155; echo SRC; grep -acE \"from 127.0.0.1\" $HOME/linkd.log 2>/dev/null; grep -acE \"from 192.168.43.103\" $HOME/linkd.log 2>/dev/null; echo CNT; grep -acE \"WAKE 豆|ASR |SAY ->|broadcast SAY|LX EV PLAY|NATIVE_WAKE|SAYB\" $HOME/linkd.log 2>/dev/null; echo YB_P96D_END; echo YB_P96D_SEND_END",
+  "cmd": "echo YB_P96D_BEGIN; echo TAIL; tail -14 $HOME/linkd.log 2>/dev/null|cut -c1-155; echo SRC; grep -acE \"from 127.0.0.1\" $HOME/linkd.log 2>/dev/null; grep -acE \"from 192.168.43.103\" $HOME/linkd.log 2>/dev/null; echo CNT; grep -acE \"WAKE 豆|ASR |SAY ->|broadcast SAY|LX EV PLAY|NATIVE_WAKE|SAYB\" $HOME/linkd.log 2>/dev/null; echo YB_P96D_END; echo YB_P96D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:18:31Z",
+  "request_id": "f8fe913a-a776-4eef-a803-a496ac931268"
+}
