@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166H_BEGIN]; echo [V166H_BEGIN]; timeout 9 adb shell 'H=/data/data/com.termux/files/home; ls -la $H | head -45; echo [DEPS]; ls -l $H/mouthd.py $H/lx_recover.sh $H/.rootboot/root-up.sh 2>&1; echo [LX04DIR]; ls -ld /sdcard/LX04' 2>/dev/null; echo [V166H_END]; echo [V166H_END]; echo END"
+}
