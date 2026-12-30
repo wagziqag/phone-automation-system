@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:19:41Z",
+  "schema_version": "2",
+  "cmd_id": "1d59f5dfc8af",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d59f5dfc8af",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V157D_BEGIN]\n[V157D_BEGIN]\n[F] config.json ls: /sdcard/Android/data/com.lx04.capsule/files/res/config.json: No such file or directory\n[F] menu.json ls: /sdcard/Android/data/com.lx04.capsule/files/res/menu.json: No such file or directory\n[F] boot.json -rw-rw---- 1 u0_a56 sdcard_rw 22 2026-12-30 15:01 /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\n[F] avatar.json -rw-rw---- 1 u0_a56 sdcard_rw 54 2026-12-30 14:50 /sdcard/Android/data/com.lx04.capsule/files/res/avatar.json\n[F] models.json -rw-rw---- 1 u0_a56 sdcard_rw 267 2026-12-30 14:34 /sdcard/Android/data/com.lx04.capsule/files/res/models.json\n[BOOT] {\"page\":\"avatar.html\"}\n[NAVOFF] ls: /sdcard/MiKO/cap.nav.off: No such file or directory\n[LX] 18917/cfg (200, 174)\n[LX] 18917/dev (200, 24)\n[LX] 18917/desk (200, 24)\n[LX] 18917/reload (200, 24)\n[LX] 18911/health ('URLError', 0)\n[WIN] /system/bin/sh: mCanAddInternalSystemWindow: not found\n[V157D_END]\nEND\n[V157D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:19:34Z",
+    "elapsed_ms": 2140,
+    "cmd_sha256": "0d54b14548ac2a31",
+    "cmd_len": 1070,
+    "cmd_head": "echo [V157D_BEGIN]; echo [V157D_BEGIN]; timeout 45 python3 -"
+  }
+}
