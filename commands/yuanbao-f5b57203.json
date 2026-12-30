@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ3_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; for k in rpc_observations autofix_cron auto_research_evidence research_history evidence_ledger fam_seed_miss; do echo C_$k $(timeout 8 grep -c $k $P </dev/null 2>/dev/null); done; echo LJ3_END",
+  "cmd": "echo LJ3_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; for k in rpc_observations autofix_cron auto_research_evidence research_history evidence_ledger fam_seed_miss; do echo C_$k $(timeout 8 grep -c $k $P </dev/null 2>/dev/null); done; echo LJ3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:41:46Z",
+  "request_id": "f5b57203-764e-427a-a2f3-e1f682492ad9"
+}
