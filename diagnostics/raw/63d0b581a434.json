@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:09:29Z",
+  "schema_version": "2",
+  "cmd_id": "63d0b581a434",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "63d0b581a434",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V147B_BEGIN]\n[V147B_BEGIN]\n[PORTS] {18901: (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_class\": \"trusted\", \"coo'), 18914: (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", '), 18915: (200, '{\"kokoro\": true, \"cfg\": {\"mode\": \"edge\", \"max\": 6, \"sid\": 11, \"threads\": 4}, \"err\": null}'), 18918: (200, 'ok'), 19050: (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 19912, \"hits\": 0, \"last_rms\": 109.3, \"vad_rms\": 600}')}\n[EXIST] linkd.py True 14908\n[EXIST] kws_server.py True 9874\n[EXIST] kwswake.py True 4155\n[EXIST] wakeguard.py True 6329\n[EXIST] sherpa-onnx-paraformer-zh-small-2024-03-09/model.int8.onnx True 81828675\n[EXIST] kws-model/encoder.onnx True 4777666\n[LINKD_TAIL] [\"12:06:53 conn closed ('127.0.0.1', 37354)\", '12:06:53 LX EV PLAY 159', '12:07:32 pcm 1200 frames (120s audio) from 192.168.43.103', '12:08:32 pcm 1800 frames (180s audio) from 192.168.43.103']\n[P0_LINES] 17\n[V147B_END]\nEND\n[V147B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:09:22Z",
+    "elapsed_ms": 293,
+    "cmd_sha256": "01b2761738b27994",
+    "cmd_len": 881,
+    "cmd_head": "echo [V147B_BEGIN]; echo [V147B_BEGIN]; timeout 45 python3 -"
+  }
+}
