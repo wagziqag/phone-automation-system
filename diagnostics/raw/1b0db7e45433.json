@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:13:38Z",
+  "schema_version": "2",
+  "cmd_id": "1b0db7e45433",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b0db7e45433",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P114I_BEGIN\nB8TAIL\nICBpZiBncmVwIC1hcSAiTGNvbS9seDA0L2NhcHN1bGUvJEM7IiAkT1VUL2RleC9jbGFzc2VzLmRleDsgdGhlbiBlY2hvICIgIE9LICAgJEMiOyBlbHNlIGVjaG8gIiAgTUlTUyAkQyI7IGV4aXQgMzsgZmkKZG9uZQplY2hvICJbNV0gcGFja2FnZSIKcHl0aG9uMyAtICIkT1VUIiA8PCdFT0YnCmltcG9ydCBzeXMsIHppcGZpbGUsIHNodXRpbCwgb3MKb3V0ID0gc3lzLmFyZ3ZbMV0Kc3JjID0gb3MucGF0aC5qb2luKG91dCwgJ2Jhc2UuYXBrJyk7IGRzdCA9IG9zLnBhdGguam9pbihvdXQsICd1bnNpZ25lZC5hcGsnKQpzaHV0aWwuY29weShzcmMsIGRzdCkKd2l0aCB6aXBmaWxlLlppcEZpbGUoZHN0LCAnYScsIHppcGZpbGUuWklQX0RFRkxBVEVEKSBhcyB6OgogICAgei53cml0ZShvcy5wYXRoLmpvaW4ob3V0LCAnZGV4JywgJ2NsYXNzZXMuZGV4JyksICdjbGFzc2VzLmRleCcpCnByaW50KCdwYWNrZWQnLCBvcy5wYXRoLmdldHNpemUoZHN0KSkKRU9GCgplY2hvICJbNl0gYWxpZ24gKyBzaWduIgokWkEgLWYgNCAkT1VUL3Vuc2lnbmVkLmFwayAkT1VUL2FsaWduZWQuYXBrCiRCVC9hcGtzaWduZXIgc2lnbiAtLWtzICIkS1MiIC0ta3MtcGFzcyBwYXNzOmFuZHJvaWQgLS1rZXktcGFzcyBwYXNzOmFuZHJvaWQgXAogIC0tdjEtc2lnbmluZy1lbmFibGVkIHRydWUgLS12Mi1zaWduaW5nLWVuYWJsZWQgdHJ1ZSBcCiAgLS1vdXQgJE9VVC9jYXBzdWxlLmFwayAkT1VUL2FsaWduZWQuYXBrCmVjaG8gIktFWVNUT1JFPSRLUyIKbHMgLWwgJE9VVC9jYXBzdWxlLmFwawplY2hvIERPTkUK\nYB_P114I_END\nYB_P114I_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:13:33Z",
+    "elapsed_ms": 30,
+    "cmd_sha256": "a1c8ddf26450f3b8",
+    "cmd_len": 133,
+    "cmd_head": "echo YB_P114I_BEGIN; echo B8TAIL; sed -n \"48,90p\" $HOME/caps"
+  }
+}
