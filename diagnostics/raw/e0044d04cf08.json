@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:34:36Z",
+  "schema_version": "2",
+  "cmd_id": "e0044d04cf08",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e0044d04cf08",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163L_BEGIN]\n[V163L_BEGIN]\n[PLATFORMS]\nandroid-34\nandroid-36\nandroid-37.0\n[BT]\n34.0.0\n35.0.0\n[PROP]\n17:# minSdkVersion=21\n18:minSdkVersion=23\n20:targetSdkVersion=28\n21:ndkVersion=30.0.16248370\n22:compileSdkVersion=37\n24:markwonVersion=4.6.2\n[APP]\n21:    compileSdkVersion project.properties.compileSdkVersion.toInteger()\n22:    ndkVersion = System.getenv(\"JITPACK_NDK_VERSION\") ?: project.properties.ndkVersion\n124:        targetSdkVersion project.properties.targetSdkVersion.toInteger()\n[V163L_END]\n[V163L_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:34:26Z",
+    "elapsed_ms": 58,
+    "cmd_sha256": "be2ad6c0d105dc2f",
+    "cmd_len": 401,
+    "cmd_head": "echo [V163L_BEGIN]; echo [V163L_BEGIN]; echo [PLATFORMS]; ls"
+  }
+}
