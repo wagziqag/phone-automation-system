@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FX3_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\nH=/data/data/com.termux/files/home\ntimeout 12 grep -nE \"api/ping|alipay_probe|alipay_running|alipay_not_running|def .*ping\" $D </dev/null 2>/dev/null | head -24\necho P68_FILES\ntimeout 12 find $H/Sesame-AG -iname \"*alipay*probe*\" -o -iname \"*p68*\" </dev/null 2>/dev/null | head -14\necho FX3_END",
+  "cmd": "echo FX3_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\nH=/data/data/com.termux/files/home\ntimeout 12 grep -nE \"api/ping|alipay_probe|alipay_running|alipay_not_running|def .*ping\" $D </dev/null 2>/dev/null | head -24\necho P68_FILES\ntimeout 12 find $H/Sesame-AG -iname \"*alipay*probe*\" -o -iname \"*p68*\" </dev/null 2>/dev/null | head -14\necho FX3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:38:44Z",
+  "request_id": "036a281f-f14c-4744-a4c2-0f7d8dffda03"
+}
