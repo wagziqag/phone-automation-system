@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:02:42Z",
+  "schema_version": "2",
+  "cmd_id": "0817c09d0a67",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0817c09d0a67",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P115F_BEGIN\nSVC\n  * ServiceRecord{cc77efd u0 com.termux/.app.RunCommandService}\n  * ServiceRecord{a6a2da u0 com.termux/.zerocore.aidebug.ZtAiDebugService}\n  * ServiceRecord{8839d04 u0 com.android.bluetooth/.a2dpsink.mbs.A2dpMediaBrowserService}\n  * ServiceRecord{dbe34e1 u0 com.android.systemui/.keyguard.KeyguardService}\n  * ServiceRecord{f539aef u0 com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n  * ServiceRecord{81f0a8a u0 com.xiaomi.micolauncher/.common.services.MicoRemoteService}\n  * ServiceRecord{d2961de u0 com.android.bluetooth/.btservice.AdapterService}\n  * ServiceRecord{21f60eb u0 com.android.systemui/.ImageWallpaper}\n  * ServiceRecord{819247e u0 com.xiaomi.micolauncher/.skills.music.service.AudioPlayerService}\n  * ServiceRecord{bb71295 u0 com.xiaomi.mico.mqtt.service.application/com.xiaomi.mico.mqtt.service.MqttService}\n  * ServiceRecord{49d4fd u0 com.xiaomi.micolauncher/com.xiaomi.miot.host.service.MiotHostService}\n  * ServiceRecord{c1fe362 u0 com.xiaomi.micolauncher/.common.services.deviceservice.MicoDeviceService}\nA11Y\nUser state[attributes:{id=0, currentUser=true, touchExplorationEnabled=false, displayMagnificationEnabled=false, navBarMagnifica\n           services:{}]\nWIN\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Sur\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Sur\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surf\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surf\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Sur\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Sur\nPKG\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.xiaomi.micolauncher\npackage:com.lx04.capsule\npackage:com.termux.tasker\npackage:com.topjohnwu.magisk\npackage:com.termux\nYB_P115F_END\nYB_P115F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:02:34Z",
+    "elapsed_ms": 6277,
+    "cmd_sha256": "b5fb07018705d409",
+    "cmd_len": 682,
+    "cmd_head": "echo YB_P115F_BEGIN; echo SVC; timeout 10 adb exec-out \"dump"
+  }
+}
