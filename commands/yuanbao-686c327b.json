@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P104F_BEGIN; echo JW; timeout 12 adb exec-out \"wc -c /sdcard/LX04/haru_joint_world.html 2>/dev/null; grep -oE \\\"function J|joints|ANG|PHASE|FREQ|AMP|gaze|mouthOpen|walkPhase|build_steps|ACTION_TRACK|WORLD.mode|15fps\\\" /sdcard/LX04/haru_joint_world.html 2>/dev/null|sort|uniq -c|head -22|base64 -w0\"; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo YB_P104F_END; echo YB_P104F_SEND_END",
+  "cmd": "echo YB_P104F_BEGIN; echo JW; timeout 12 adb exec-out \"wc -c /sdcard/LX04/haru_joint_world.html 2>/dev/null; grep -oE \\\"function J|joints|ANG|PHASE|FREQ|AMP|gaze|mouthOpen|walkPhase|build_steps|ACTION_TRACK|WORLD.mode|15fps\\\" /sdcard/LX04/haru_joint_world.html 2>/dev/null|sort|uniq -c|head -22|base64 -w0\"; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|wc -c; echo YB_P104F_END; echo YB_P104F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T09:28:36Z",
+  "request_id": "686c327b-40c6-44f9-a220-1c5ca333ca8a"
+}
