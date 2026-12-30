@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:14:11Z",
+  "schema_version": "2",
+  "cmd_id": "503e0c733671",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "503e0c733671",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P96B_BEGIN\nTAIL\n09:11:44 pcm 600 frames (60s audio) from 192.168.43.103\n09:12:44 pcm 1200 frames (120s audio) from 192.168.43.103\n09:13:25 WAKE 豆包豆包\n09:13:26 ASR 我的知道 | 0.05s | 1.0s audio\n09:13:26 broadcast SAY to 3 conn(s)\n09:13:26 SAY -> 在 (utt 1.00s wake2say 1.05s)\n09:13:26 LX EV PLAY 72\n09:13:42 conn closed ('192.168.43.103', 47006)\nPING\nPONG\nRAW\nHB\n{\"ts\":1798593243,\"rms\":0,\"peak\":0,\"quiet\":14354,\"thr\":200,\"floor\":60,\"ring\":\"0,0,0,0,0,0,0,0\",\"state\":\"unknown\",\"paused\":false}\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 10366, \"hits\": 0, \"last_rms\": 45.2, \"vad_rms\": 600}\nYB_P96B_END\nYB_P96B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:14:04Z",
+    "elapsed_ms": 741,
+    "cmd_sha256": "cd532116c668569a",
+    "cmd_len": 615,
+    "cmd_head": "echo YB_P96B_BEGIN; echo TAIL; tail -8 $HOME/linkd.log 2>/de"
+  }
+}
