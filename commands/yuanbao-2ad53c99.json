@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P112H_BEGIN; echo P; python3 -c \"import socket;s=socket.create_connection((\\x27127.0.0.1\\x27,18920),3);s.sendall(b\\x27PING\\\\n\\x27);print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo UP; timeout 9 adb exec-out cat /proc/uptime; echo YB_P112H_END; echo YB_P112H_SEND_END",
+  "cmd": "echo YB_P112H_BEGIN; echo P; python3 -c \"import socket;s=socket.create_connection((\\x27127.0.0.1\\x27,18920),3);s.sendall(b\\x27PING\\\\n\\x27);print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo UP; timeout 9 adb exec-out cat /proc/uptime; echo YB_P112H_END; echo YB_P112H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:51:47Z",
+  "request_id": "2ad53c99-773c-4d22-aa2f-155a4cc99ffa"
+}
