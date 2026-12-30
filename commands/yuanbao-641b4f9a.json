@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ6_BEGIN\ntimeout 30 python3 -c '\nimport re,json\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\"\ns=open(p,errors=\"replace\").read();E=lambda x:json.dumps(x,ensure_ascii=True)\ni=s.find(\"def evolve_assess(\");print(\"ASSESS_DEF\",i,E(s[i:i+400])[:410])\nj=s.find(\"elif path == \\\"/api/evolve/assess\\\":\");print(\"DISPATCH\",j,E(s[j-160:j+200])[:370])\nfor m in list(re.finditer(\"errorClass\",s))[:4]:print(\"EC\",E(s[max(0,m.start()-100):m.start()+120])[:230])\nprint(\"LOADJSON\",s.find(\"def load_json(\"),\"_SEND\",s.find(\"def _send(\"),\"TOTAL\",len(s))\n' </dev/null 2>&1 | head -18\necho LJ6_END",
+  "cmd": "echo LJ6_BEGIN\ntimeout 30 python3 -c '\nimport re,json\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\"\ns=open(p,errors=\"replace\").read();E=lambda x:json.dumps(x,ensure_ascii=True)\ni=s.find(\"def evolve_assess(\");print(\"ASSESS_DEF\",i,E(s[i:i+400])[:410])\nj=s.find(\"elif path == \\\"/api/evolve/assess\\\":\");print(\"DISPATCH\",j,E(s[j-160:j+200])[:370])\nfor m in list(re.finditer(\"errorClass\",s))[:4]:print(\"EC\",E(s[max(0,m.start()-100):m.start()+120])[:230])\nprint(\"LOADJSON\",s.find(\"def load_json(\"),\"_SEND\",s.find(\"def _send(\"),\"TOTAL\",len(s))\n' </dev/null 2>&1 | head -18\necho LJ6_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:47:24Z",
+  "request_id": "641b4f9a-c10f-4634-bee0-b2de328d7b7e"
+}
