@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:39:07Z",
+  "schema_version": "2",
+  "cmd_id": "f60d25746134",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f60d25746134",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P97D_BEGIN\nLP\n18911 200\n18912 404\n18916 200\n18917 200\n18990 ConnectionRefusedError\nHB\n{\"ts\":1798594737,\"rms\":2,\"peak\":17,\"quiet\":5836,\"thr\":200,\"floor\":60,\"ring\":\"2,3,3,2,3,3,2,2\",\"state\":\"zero\",\"paused\":false}\nCACHE\n227\nRAW\nYB_P97D_END\nYB_P97D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:38:58Z",
+    "elapsed_ms": 1150,
+    "cmd_sha256": "39c44eaecfa7efa6",
+    "cmd_len": 709,
+    "cmd_head": "echo YB_P97D_BEGIN; echo LP; timeout 25 adb exec-out \"/data/"
+  }
+}
