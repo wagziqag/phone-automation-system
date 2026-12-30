@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:33:07Z",
+  "schema_version": "2",
+  "cmd_id": "07c12ae512fd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "07c12ae512fd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "AR6_BEGIN\nEXT\ncountryCode\":\"CN\",\"region\":\"JS\",\"regionName\":\"Jiangsu\",\"city\":\"Suzhou\",\"zip\":\"226200\",\"lat\":31.3093,\"lon\":120.602,\"timezone\":\"Asia/Shanghai\",\"isp\":\"China Mobile Communications Corporation\",\"org\":\"China Mobile Communications Group Co., Ltd\",\"as\":\"AS56046 China Mobile communications corporation\",\"query\":\"39.144.153.151\"}\nLOGINV\n{\"ok\": false, \"error\": \"internal_error\", \"detail\": \"PermissionError: [Errno 13] Permission denied: '/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state'\", \"path\": \"/api/logs/analyze\", \"method\": \"GET\"}\nRS\n{\"ok\": true, \"strategy\": {}, \"assess_verdict\": {}}\nAR6_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:33:03Z",
+    "elapsed_ms": 371,
+    "cmd_sha256": "baac63f362e18dc8",
+    "cmd_len": 369,
+    "cmd_head": "echo AR6_BEGIN; echo EXT; timeout 12 curl -s -m 9 http://ip-"
+  }
+}
