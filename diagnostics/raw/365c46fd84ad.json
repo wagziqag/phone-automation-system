@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T02:14:57Z",
+  "schema_version": "2",
+  "cmd_id": "365c46fd84ad",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "365c46fd84ad",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RDSAVE_BEGIN\ndef default_config():\n    return {k: v[\"default\"] for k, v in CONFIG_SCHEMA.items()}\n\n\ndef load_config(share):\n    \"\"\"读取探索配置 explore_config.json，缺省键补默认值。v19：单源化 snake 键 + 清理嵌套 config 副本。\"\"\"\n    cfg = load_json(os.path.join(share, \"config\", \"explore_config.json\"), {})\n    if cfg is None:\n        cfg = {}\n    merged = default_config()\n    merged.update(cfg)\n    # v19: 清理历史坏写入留下的顶层嵌套 \"config\" 副本\n    _nested = cfg.get(\"config\")\n    if isinstance(_nested, dict):\n        for _k, _v in _nested.items():\n            cfg.setdefault(_k, _v)\n    cfg.pop(\"config\", None)\n    merged.pop(\"config\", None)\n    # v19: 键名归一，snake 为原生单源，camel 仅面板视图，双向互补\n    for _nk, _pk in NATIVE_ALIAS.items():\n        if _nk in cfg:\n            merged[_pk] = cfg[_nk]\n            merged[_nk] = cfg[_nk]\n        elif _pk in cfg:\n            merged[_nk] = cfg[_pk]\n            merged[_pk] = cfg[_pk]\n    return merged\n\ndef save_config(share, updates):\n    \"\"\"合并写入探索配置 explore_config.json，保留 configVersion；按 schema 做类型转换。\n    v19：面板键(camel)写入时同步落原生键(snake)，消除\"面板保存不动原生配置\"的双轨。\"\"\"\n    path = os.path.join(share, \"config\", \"explore_config.json\")\n    cfg = load_json(path, {}) or {}\n    cfg.pop(\"config\", None)\n    cfg.setdefault(\"configVersion\", 2)\n    _rev = {_p: _n for _n, _p in NATIVE_ALIAS.items()}\n    for k, v in (updates or {}).items():\n        if k == \"configVersion\":\n            continue\n        meta = CONFIG_SCHEMA.get(k)\n        if meta and meta[\"type\"] == \"bool\":\n            v = (str(v).lower() in (\"1\", \"true\", \"yes\", \"on\"))\n        cfg[k] = v\n        if k in _rev:\n            cfg[_rev[k]] = v\n        elif k in NATIVE_ALIAS:\n            cfg[NATIVE_ALIAS[k]] = v\n    os.makedirs(os.path.dirname(path), exist_ok=True)\n    with open(path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(cfg, f, ensure_ascii=False, indent=2)\n    return cfg\n\ndef _v29_legacy_load_cooldown(share):\n    \"\"\"读取冷却状态，返回 {items: [...]} 格式。\"\"\"\n    raw = load_json(os.path.join(share, \"state\", \"cooldown_state.json\"), {})\nRDSAVE_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T02:14:52Z",
+    "elapsed_ms": 37,
+    "cmd_sha256": "eb896bbadc2ebee4",
+    "cmd_len": 166,
+    "cmd_head": "echo RDSAVE_BEGIN; D=/data/data/com.termux/files/home/Sesame"
+  }
+}
