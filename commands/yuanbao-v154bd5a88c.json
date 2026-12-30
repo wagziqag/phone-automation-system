@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V154B_BEGIN]; echo [V154B_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\nK=(\"REPLY_LOCK\",\"PLAYED\",\"WOKE_AT\",\"wake_mutex\",\"cooldown\",\"SIL_THR\",\"SIL_RUN\",\"MAX_SEC\",\"SAYB\",\"SAYc\",\"/play\",\"/say\",\"PLAY_START\",\"dialog_mute\",\"mute\",\"18919\",\"18920\",\"18918\",\"18912\",\"18911\",\"conn\")\nfor f in (\"linkd.py\",\"pcm_stream.py\",\"kwswake.py\",\"wakeguard.py\",\"devbus.py\",\"sayd_lx04.py\",\"warm.py\",\"99-tts.sh\",\"hotpush.sh\"):\n q=H+\"/\"+f\n if not os.path.isfile(q):print(\"[MISS]\",f);continue\n L=open(q,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"[SRC]\",f,len(L),os.path.getsize(q))\n hits=[(i+1,z.strip()[:104]) for i,z in enumerate(L) if any(k in z for k in K)]\n for a,b in hits[:22]:print(\"[L]\",a,b)\n' </dev/null; echo [V154B_END]; echo END; echo [V154B_END]; echo END"
+}
