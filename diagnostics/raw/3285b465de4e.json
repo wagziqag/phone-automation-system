@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:47:44Z",
+  "schema_version": "2",
+  "cmd_id": "3285b465de4e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3285b465de4e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "OQGO_BEGIN\nQ0 3026\nQ1 3026\nB64 6052\nDECOMP 10042\nDRY\nOPSC_BEGIN confirm=False\nRESULT                 DRY_ONLY_OK\nOPSC_END\nCONFIRM\nOPSC_BEGIN confirm=True\nBACKUP                 explore_ui.html.bak_opsconsole_1798609651\nRESULT                 APPENDED_ONLY\nOPSC_END\nWEB_OPS 1\nWEB_V3 1\nWEB_BYTES 334304\nSCRIPTS 27\nDATATAB 45\nCFG 200\nPING \"alipay_running\": true\nOQGO_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:47:34Z",
+    "elapsed_ms": 2977,
+    "cmd_sha256": "6be911e2107a98e2",
+    "cmd_len": 1340,
+    "cmd_head": "echo OQGO_BEGIN\nH=/data/data/com.termux/files/home\necho Q0 $"
+  }
+}
