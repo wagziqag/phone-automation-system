@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo PREREAD_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"=== CFG_100_230 ===\"; timeout 10 sed -n \"100,230p\" $F </dev/null 2>/dev/null; echo \"=== SRV_286_340 ===\"; timeout 10 sed -n \"286,340p\" $D </dev/null 2>/dev/null; echo PREREAD_END",
+  "cmd": "echo PREREAD_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"=== CFG_100_230 ===\"; timeout 10 sed -n \"100,230p\" $F </dev/null 2>/dev/null; echo \"=== SRV_286_340 ===\"; timeout 10 sed -n \"286,340p\" $D </dev/null 2>/dev/null; echo PREREAD_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:26:07Z",
+  "request_id": "f34750f7-93a6-4c80-ab12-3e45756ad217"
+}
