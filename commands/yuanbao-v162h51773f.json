@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V162H_BEGIN]; echo [V162H_BEGIN]; L=$HOME/zt_build2_v162.log; ls -l $L; echo [TAIL]; tail -n 30 $L; echo [APK]; find $HOME/zt-src -name '*.apk' -size +1k 2>/dev/null | head -8; echo [PS]; ps -A | grep -E 'GradleDaemon|gradle' | head -5; echo [V162H_END]; echo [V162H_END]; echo END"
+}
