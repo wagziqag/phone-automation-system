@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:31:36Z",
+  "schema_version": "2",
+  "cmd_id": "5fa1aaa56233",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5fa1aaa56233",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V148B_BEGIN]\n[V148B_BEGIN]\n[LINKD_SRC] 462\n[L] 14 FRAME = 1600          # 100ms\n[L] 15 SIL_THR = 0.010       # RMS 静音阈值\n[L] 16 SIL_RUN = 5           # 连续 5 帧(0.5s)静音判停\n[L] 28 LLM_URL = 'http://127.0.0.1:18201/v1/chat/completions'\n[L] 39 rec = sherpa_onnx.OfflineRecognizer.from_paraformer(\n[L] 43 kws = sherpa_onnx.KeywordSpotter(\n[L] 86 {'role': 'user', 'content': '/no_think ' + ck},\n[L] 94 req = urllib.request.Request(LLM_URL, data=body,\n[L] 196 NATIVE_ON = HOME + '/native_say.on'\n[L] 197 REPLY_LOCK = threading.Lock()\n[L] 220 if not REPLY_LOCK.acquire(blocking=False):\n[L] 229 log('SAY -> %s | think %.2fs | utt %.2fs wake2say %.2fs -> %d conn(s)'\n[L] 234 REPLY_LOCK.release()\n[L] 276 and i_rms(a) > SIL_THR * 1.5:\n[L] 289 if i_rms(a) > SIL_THR:\n[L] 322 while len(seg) >= FRAME and not wake:\n[L] 323 fr, seg = seg[:FRAME], seg[FRAME:]\n[L] 348 while len(seg) >= FRAME and wake:\n[L] 349 fr, seg = seg[:FRAME], seg[FRAME:]\n[L] 353 if i_rms(fr) < SIL_THR:\n[L] 362 if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n[L] 366 if sil >= SIL_RUN or dur_now >= MAX_SEC:\n[L] 390 elif line.startswith(b'SAYB '):\n[L] 402 log('SAYB -> %s to %d conn(s)' % (txt, n))\n[L] 419 if os.path.exists(NATIVE_ON) and gap_kws > 3.0 and now - SH['say'] > 60.0:\n[L] 452 srv.bind(('0.0.0.0', 18920))\n[L] 454 log('linkd up 18920 (wake->listen->llm reply)')\n[EXIST] kws-model/keywords.txt 49 'd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\\n'\n[EXIST] reply.json 594 '{\\n  \"mode\": \"rule\",\\n  \"default\": \"在\",\\n  \"rules\": [\\n    {\\n      \"kw\": [\\n        \"几点\",\\n        \"时间\"\\n  '\n[EXIST] wakeguard.on 0 \n[EXIST] linkd.log 102372 \n[PORTS] {18201: (200, '{\"status\":\"ok\"}'), 1883: ('RemoteDisconnected', ''), 18901: (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"t'), 18914: (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-z'), 18918: (200, 'ok'), 18990: ('URLError', ''), 19050: (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 166, \"hits\": 0, \"last_r')}\n[V148B_END]\nEND\n[V148B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:31:31Z",
+    "elapsed_ms": 232,
+    "cmd_sha256": "b18ad554c98789ef",
+    "cmd_len": 1128,
+    "cmd_head": "echo [V148B_BEGIN]; echo [V148B_BEGIN]; timeout 45 python3 -"
+  }
+}
