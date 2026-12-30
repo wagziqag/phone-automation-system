@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo INST0_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; INSTALL=1 timeout 180 sh $B/sesame_livetest.sh </dev/null 2>&1 | grep -E \"APK_MD5|INSTALLED_PATH|INSTALLED_MD5|MD5_MATCH|BACKUP|POST_INSTALL|Success|LIVETEST_MODE|WRITE_SIDE|RESTART\" | head -25; echo INST0_END",
+  "cmd": "echo INST0_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; INSTALL=1 timeout 180 sh $B/sesame_livetest.sh </dev/null 2>&1 | grep -E \"APK_MD5|INSTALLED_PATH|INSTALLED_MD5|MD5_MATCH|BACKUP|POST_INSTALL|Success|LIVETEST_MODE|WRITE_SIDE|RESTART\" | head -25; echo INST0_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:48:34Z",
+  "request_id": "1a33a4d3-aeea-4dda-8fab-5690ccdfc994"
+}
