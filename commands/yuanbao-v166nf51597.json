@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166N_BEGIN]; echo [V166N_BEGIN]; echo [PSCOUNT]; timeout 8 adb shell ps -A 2>/dev/null | wc -l; echo [PSTAIL]; timeout 8 adb shell ps -A 2>/dev/null | tail -6; echo [18920]; python3 -c '\nimport socket\ntry:\n s=socket.create_connection((\"127.0.0.1\",18920),timeout=2);s.sendall(b\"PING\\n\");print(s.recv(64));s.close()\nexcept Exception as e:print(type(e).__name__)'; echo [LINKDPS]; ps -A -o args 2>/dev/null | grep -c linkd; echo [V166N_END]; echo [V166N_END]; echo END"
+}
