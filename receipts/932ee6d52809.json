@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "932ee6d52809",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V163I_BEGIN]\n[V163I_BEGIN]\n[BAK] 1412 [NEW] 1779\n[L] 1 buildscript {\n[L] 2 // FIX_V163C redirect AGP transitive kotlin deps to cached versions\n[L] 3 configurations.classpath.resolutionStrategy.eachDependency { d ->\n[L] 4 if (d.requested.group == 'org.jetbrains.kotlin') {\n[L] 5 if (d.requested.name == 'kotlin-stdlib') d.useVersion '2.3.0'\n[L] 6 if (d.requested.name == 'kotlin-reflect') d.useVersion '2.2.21'\n[L] 7 }\n[L] 8 }\n[L] 9 // ZeroTermux add {@\n[L] 10 ext.kotlin_version = '2.3.0' // FIX_V163\n[L] 11 // @}\n[L] 12 repositories {\n[L] 13 mavenCentral()\n[L] 14 google()\n[V163I_END]\n[V163I_END]\nEND\n",
+  "output_b64": "W1YxNjNJX0JFR0lOXQpbVjE2M0lfQkVHSU5dCltCQUtdIDE0MTIgW05FV10gMTc3OQpbTF0gMSBidWlsZHNjcmlwdCB7CltMXSAyIC8vIEZJWF9WMTYzQyByZWRpcmVjdCBBR1AgdHJhbnNpdGl2ZSBrb3RsaW4gZGVwcyB0byBjYWNoZWQgdmVyc2lvbnMKW0xdIDMgY29uZmlndXJhdGlvbnMuY2xhc3NwYXRoLnJlc29sdXRpb25TdHJhdGVneS5lYWNoRGVwZW5kZW5jeSB7IGQgLT4KW0xdIDQgaWYgKGQucmVxdWVzdGVkLmdyb3VwID09ICdvcmcuamV0YnJhaW5zLmtvdGxpbicpIHsKW0xdIDUgaWYgKGQucmVxdWVzdGVkLm5hbWUgPT0gJ2tvdGxpbi1zdGRsaWInKSBkLnVzZVZlcnNpb24gJzIuMy4wJwpbTF0gNiBpZiAoZC5yZXF1ZXN0ZWQubmFtZSA9PSAna290bGluLXJlZmxlY3QnKSBkLnVzZVZlcnNpb24gJzIuMi4yMScKW0xdIDcgfQpbTF0gOCB9CltMXSA5IC8vIFplcm9UZXJtdXggYWRkIHtACltMXSAxMCBleHQua290bGluX3ZlcnNpb24gPSAnMi4zLjAnIC8vIEZJWF9WMTYzCltMXSAxMSAvLyBAfQpbTF0gMTIgcmVwb3NpdG9yaWVzIHsKW0xdIDEzIG1hdmVuQ2VudHJhbCgpCltMXSAxNCBnb29nbGUoKQpbVjE2M0lfRU5EXQpbVjE2M0lfRU5EXQpFTkQK",
+  "stderr": "",
+  "received_at": "2026-12-30T13:29:18Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
