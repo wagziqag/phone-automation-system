@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165J_BEGIN]; echo [V165J_BEGIN]; A=$HOME/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_armeabi-v7a.apk; timeout 240 adb install -r \"$A\" 2>&1 | tail -5; echo [VER]; timeout 9 adb shell dumpsys package com.termux 2>/dev/null | grep -iE 'versionCode|versionName|Signatures|lastUpdateTime' | head -5; echo [V165J_END]; echo [V165J_END]; echo END"
+}
