@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:37:37Z",
+  "schema_version": "2",
+  "cmd_id": "70189f4ce75c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "70189f4ce75c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95F_BEGIN\nLP\n18911 200\n18912 404\n18916 200\n18917 200\nPS\nu0_a34        8520   348 1535092  90036 SyS_epoll_wait a725c268 S com.xiaomi.micolauncher\nu0_a34        9264   348 1220372  53428 SyS_epoll_wait a725c268 S com.xiaomi.micolauncher:miot\nroot         10896 10751  216448   6684 poll_schedule_timeout a8725440 S python3\nroot         10912 10762   20536   3120 poll_schedule_timeout a774d440 S python3\nroot         11710     1   35532  16856 poll_schedule_timeout b108f440 S frida16\nYB_P95F_END\nYB_P95F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:37:31Z",
+    "elapsed_ms": 1160,
+    "cmd_sha256": "47d939056eb94f41",
+    "cmd_len": 520,
+    "cmd_head": "echo YB_P95F_BEGIN; echo LP; timeout 25 adb exec-out \"/data/"
+  }
+}
