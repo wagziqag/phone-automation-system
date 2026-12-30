@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97B_BEGIN; echo KWPROC; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"kwsd|kws|python3|frida\"|head -12|cut -c1-115; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo KWLOG; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/*.log /data/local/tmp/kws*.log 2>/dev/null|tail -6\"|cut -c1-105; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 160; echo; echo YB_P97B_END; echo YB_P97B_SEND_END",
+  "cmd": "echo YB_P97B_BEGIN; echo KWPROC; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"kwsd|kws|python3|frida\"|head -12|cut -c1-115; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo KWLOG; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/*.log /data/local/tmp/kws*.log 2>/dev/null|tail -6\"|cut -c1-105; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 160; echo; echo YB_P97B_END; echo YB_P97B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:35:26Z",
+  "request_id": "232ce55f-fe78-4654-ba7a-d7b12165ee8e"
+}
