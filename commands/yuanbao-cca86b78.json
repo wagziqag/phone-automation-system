@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P98G_BEGIN; echo HITLINES; grep -inE \"ubus|pnshelper|speaker.rs|mico_aivs_lab|open-xiaoai|nabu\" $HOME/dl_kokoro.py $HOME/ig.sh 2>/dev/null|head -8|cut -c1-130|base64 -w0; echo; echo THINK; grep -anE \"think|reply_for|18901|18201|MAP|REPLY\" $HOME/linkd.py 2>/dev/null|head -14|base64 -w0; echo; echo CTX; grep -aE \"12:02:24|12:03:0|think|45475\" $HOME/linkd.log 2>/dev/null|tail -10|cut -c1-150; echo YB_P98G_END; echo YB_P98G_SEND_END",
+  "cmd": "echo YB_P98G_BEGIN; echo HITLINES; grep -inE \"ubus|pnshelper|speaker.rs|mico_aivs_lab|open-xiaoai|nabu\" $HOME/dl_kokoro.py $HOME/ig.sh 2>/dev/null|head -8|cut -c1-130|base64 -w0; echo; echo THINK; grep -anE \"think|reply_for|18901|18201|MAP|REPLY\" $HOME/linkd.py 2>/dev/null|head -14|base64 -w0; echo; echo CTX; grep -aE \"12:02:24|12:03:0|think|45475\" $HOME/linkd.log 2>/dev/null|tail -10|cut -c1-150; echo YB_P98G_END; echo YB_P98G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:09:40Z",
+  "request_id": "cca86b78-7745-4f54-91b3-32335edf6c46"
+}
