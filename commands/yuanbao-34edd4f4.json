@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96B_BEGIN; echo TAIL; tail -8 $HOME/linkd.log 2>/dev/null|cut -c1-150; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(120).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -2; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null\"|cut -c1-100; echo HB; timeout 8 adb exec-out \"head -c 170 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 160; echo; echo YB_P96B_END; echo YB_P96B_SEND_END",
+  "cmd": "echo YB_P96B_BEGIN; echo TAIL; tail -8 $HOME/linkd.log 2>/dev/null|cut -c1-150; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(120).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -2; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null\"|cut -c1-100; echo HB; timeout 8 adb exec-out \"head -c 170 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 160; echo; echo YB_P96B_END; echo YB_P96B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:13:32Z",
+  "request_id": "34edd4f4-e276-4bd5-9bed-06f69c6f4454"
+}
