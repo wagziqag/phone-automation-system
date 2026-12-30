@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:36:17Z",
+  "schema_version": "2",
+  "cmd_id": "d535fa11daca",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d535fa11daca",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LG4_BEGIN\n=== /api/logs/analyze\n{\"ok\": true, \"total\": 47, \"by_kind\": {\"OTHER\": 26, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1}, \"capture\": [{\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"bytes\": 4664797, \"age\": 3609}], \"top\": [{\"kind\": \"ERROR\", \"file\": \"fam_seed_miss.log\", \"bytes\": 40632101, \"age\": 1272}, {\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"bytes\": 4664797, \"age\": 3609}, {\"kind\": \"EVO\", \"file\": \"a3_chain_history.jsonl\", \"bytes\":\n=== /api/rpc/capture/analyze\n{\"ok\": true, \"lines_scanned\": 38769, \"ok_n\": 30321, \"err\": 8448, \"unknown\": 1717, \"error_class\": {\"EMPTY_RESPONSE\": 6627, \"UNKNOWN\": 1461, \"RPC_UNSUPPORTED\": 13}, \"top_error_methods\": [{\"method\": \"alipay.antforest.forest.h5.queryFriendHomePage\", \"total\": 1380, \"err\": 749, \"ok\": 631}, {\"method\": \"com.alipay.antiep.finishTask\", \"total\": 781, \"err\": 333, \"ok\": 448}, {\"method\": \"com.alipay.antiep.receiveTaskAward\", \"tota\n=== /api/evolve/error_fix\n{\"ok\": true, \"ts\": 1798616168727, \"source_count\": 323, \"candidates\": [{\"id\": \"capture:alipay.antforest.forest.h5.queryFriendHomePage\", \"hits\": 0, \"obs_total\": 1380, \"obs_err\": 749, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"capture:com.alipay.antiep.finishTask\", \"hits\": 0, \"obs_total\": 781, \"obs_err\": 333, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"capture:com.alipay.antiep.receiveTaskAw\n=== /api/log/rpc\n{\"total\": 18810, \"success\": 18696, \"source\": \"v50_restore_baseline\", \"updatedAt\": 1795946361310, \"distribution\": {\"alipay.antforest.forest.h5.queryTreeItemsForExchange\": {\"total\": 71, \"success\": 71, \"error\": 0}, \"alipay.antocean.ocean.h5.queryCultivationList\": {\"total\": 160, \"success\": 160, \"error\": 0}, \"alipay.antmember.forest.h5.queryEnergyRanking\": {\"total\": 104, \"success\": 104, \"error\": 0}, \"alipay.antforest.fore\n=== /api/log/tail\n{\"lines\": [\"2026-10-19 00:43:45.137 I [VersionFp] 已采集: 12.12.30.8000@212310#4735c58850d69ad1\", \"2026-10-19 00:43:55.111 I [RpcObserve] 批量 flush: 2 条观察记录已落盘\", \"2026-10-19 00:44:01.336 I TermuxExporter: answered ping#1792307818\", \"2026-10-19 00:44:06.442 I TermuxExporter: answered ping#1792307819\", \"2026-10-19 00:44:15.170 I [VersionFp] 已采集: 12.12.30.8000@212310#4735c58850d69ad1\", \"2026-\n=== /api/evolve/assess\n{\"observations\": 50675, \"methods_observed\": 842, \"verdict_summary\": {\"NEED_REVIEW\": 469, \"AUTO_ACCEPT\": 96, \"AUTO_REJECT\": 3}, \"writeback_added\": 0, \"report\": \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/assess_report.json\", \"out\": \"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/assess_report.json\", \"dryrun_metric\": {\"lowmed_total\": 392,\nLG4_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:36:09Z",
+    "elapsed_ms": 2628,
+    "cmd_sha256": "db780e3435558268",
+    "cmd_len": 268,
+    "cmd_head": "echo LG4_BEGIN; for R in /api/logs/analyze /api/rpc/capture/"
+  }
+}
