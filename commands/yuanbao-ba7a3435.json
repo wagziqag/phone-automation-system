@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95P_BEGIN; echo PLAY; timeout 8 adb exec-out \"grep -aoE \\\"PLAY [a-z]+ [0-9.]+s\\\" /data/local/tmp/*.log 2>/dev/null|tail -6\"; echo BRAIN; timeout 8 adb exec-out \"cat /sdcard/MiKO/brain.txt 2>/dev/null|base64 -w0\"; echo; echo REPLY; stat -c \"%s\" $HOME/reply.json 2>/dev/null; echo WAV; timeout 8 adb exec-out \"ls -l /sdcard/LX04/ding.wav 2>/dev/null\"|cut -c1-110; echo YB_P95P_END; echo YB_P95P_SEND_END",
+  "cmd": "echo YB_P95P_BEGIN; echo PLAY; timeout 8 adb exec-out \"grep -aoE \\\"PLAY [a-z]+ [0-9.]+s\\\" /data/local/tmp/*.log 2>/dev/null|tail -6\"; echo BRAIN; timeout 8 adb exec-out \"cat /sdcard/MiKO/brain.txt 2>/dev/null|base64 -w0\"; echo; echo REPLY; stat -c \"%s\" $HOME/reply.json 2>/dev/null; echo WAV; timeout 8 adb exec-out \"ls -l /sdcard/LX04/ding.wav 2>/dev/null\"|cut -c1-110; echo YB_P95P_END; echo YB_P95P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:52:29Z",
+  "request_id": "ba7a3435-b4f9-402e-bb15-9f831ebc09c3"
+}
