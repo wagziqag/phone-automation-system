@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:34:53Z",
+  "schema_version": "2",
+  "cmd_id": "0bebb326ea61",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0bebb326ea61",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P97A_BEGIN\nLOG\n09:31:40 conn from ('127.0.0.1', 41012)\n09:31:40 SAYB -> 在 to 2 conn(s)\n09:31:40 conn closed ('127.0.0.1', 41012)\n09:31:41 LX EV PLAY 208\n09:32:14 conn from ('127.0.0.1', 41090)\n09:32:14 SAYB -> 在 to 2 conn(s)\n09:32:14 conn closed ('127.0.0.1', 41090)\n09:32:14 LX EV PLAY 50\n09:34:10 conn from ('127.0.0.1', 41402)\n09:34:10 SAYB -> 在 to 2 conn(s)\n09:34:10 conn closed ('127.0.0.1', 41402)\n09:34:11 LX EV PLAY 121\nCFG\n{\"mode\": \"edge\", \"max\": 6, \"sid\": 11, \"threads\": 4}\nVER\nlinkd.py 8118 2026-12-30 08:28:00.4289938\nkwswake.py 4155 2026-12-30 06:32:04.0489965\nasrsrv.py 2187 2026-12-30 06:28:56.4089966\nPING\nPONG\nYB_P97A_END\nYB_P97A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:34:49Z",
+    "elapsed_ms": 157,
+    "cmd_sha256": "5e5aa26cf4c9865e",
+    "cmd_len": 516,
+    "cmd_head": "echo YB_P97A_BEGIN; echo LOG; tail -12 $HOME/linkd.log 2>/de"
+  }
+}
