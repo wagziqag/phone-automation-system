@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ9_BEGIN; timeout 20 python3 -c '\nimport os\nfor p in os.listdir(\"/proc\"):\n if not p.isdigit():continue\n try:\n  c=open(\"/proc/\"+p+\"/cmdline\",\"rb\").read().replace(b\"\\0\",b\" \").decode(\"utf8\",\"ignore\")\n  if \"explore_server.py\" in c and \"python\" in c:print(\"PID\",p,\"CMD\",c[:280])\n except:pass\n' </dev/null 2>&1 | head -8; echo LJ9_END",
+  "cmd": "echo LJ9_BEGIN; timeout 20 python3 -c '\nimport os\nfor p in os.listdir(\"/proc\"):\n if not p.isdigit():continue\n try:\n  c=open(\"/proc/\"+p+\"/cmdline\",\"rb\").read().replace(b\"\\0\",b\" \").decode(\"utf8\",\"ignore\")\n  if \"explore_server.py\" in c and \"python\" in c:print(\"PID\",p,\"CMD\",c[:280])\n except:pass\n' </dev/null 2>&1 | head -8; echo LJ9_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:53:31Z",
+  "request_id": "2748719f-c575-4229-90a3-9fd12ac1980c"
+}
