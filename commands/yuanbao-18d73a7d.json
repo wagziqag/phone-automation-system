@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95J_BEGIN; echo LOOP; for f in _loop.py _loop2.py inject.py lnkcli.py kwset.py m9connect.py; do printf \"%s \" $f; grep -aoE \"18920|18919|127.0.0.1|192.168.43.166|sendall|sleep\\([0-9.]+\\)|wav|pcm\" $HOME/$f 2>/dev/null|tr \"\\n\" \",\"|cut -c1-100; echo; done; echo T19; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18919),3);s.settimeout(2);s.sendall(b\\\"PING\\n\\\");print(s.recv(120).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -3; echo YB_P95J_END; echo YB_P95J_SEND_END",
+  "cmd": "echo YB_P95J_BEGIN; echo LOOP; for f in _loop.py _loop2.py inject.py lnkcli.py kwset.py m9connect.py; do printf \"%s \" $f; grep -aoE \"18920|18919|127.0.0.1|192.168.43.166|sendall|sleep\\([0-9.]+\\)|wav|pcm\" $HOME/$f 2>/dev/null|tr \"\\n\" \",\"|cut -c1-100; echo; done; echo T19; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18919),3);s.settimeout(2);s.sendall(b\\\"PING\\n\\\");print(s.recv(120).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -3; echo YB_P95J_END; echo YB_P95J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:43:19Z",
+  "request_id": "18d73a7d-9dd0-425b-814c-87c5e29dc5c3"
+}
