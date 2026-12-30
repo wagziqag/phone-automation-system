@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110I_BEGIN; echo TCP6; timeout 9 adb exec-out \"grep -i 49E5 /proc/net/tcp6 2>/dev/null|head -3\"; echo SCR; timeout 12 adb exec-out \"grep -rln 18917 /data/data/com.termux/files/home/*.py /data/local/tmp/*.py 2>/dev/null|head -12\"|base64 -w0; echo; echo CMD; timeout 9 adb exec-out \"ps -A 2>/dev/null|grep -iE \\\"python|18917\\\"|head -8\"|cut -c1-140|base64 -w0; echo; echo YB_P110I_END; echo YB_P110I_SEND_END",
+  "cmd": "echo YB_P110I_BEGIN; echo TCP6; timeout 9 adb exec-out \"grep -i 49E5 /proc/net/tcp6 2>/dev/null|head -3\"; echo SCR; timeout 12 adb exec-out \"grep -rln 18917 /data/data/com.termux/files/home/*.py /data/local/tmp/*.py 2>/dev/null|head -12\"|base64 -w0; echo; echo CMD; timeout 9 adb exec-out \"ps -A 2>/dev/null|grep -iE \\\"python|18917\\\"|head -8\"|cut -c1-140|base64 -w0; echo; echo YB_P110I_END; echo YB_P110I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:15:21Z",
+  "request_id": "1abd6946-d990-429c-a67d-efc1b551ad18"
+}
