@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T10:56:49Z",
+  "schema_version": "2",
+  "cmd_id": "15d1ca83f829",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "15d1ca83f829",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P106F_BEGIN\nMIX\nMTcJSU5UCTIJUEdBIENhcHR1cmUgVm9sdW1lICAgICAgICAgICAgICAgICAgICAgICA1IDUKNzMJRU5VTQkxCUxlZnQgUEdBIE11eCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgT1BFTgo3NAlFTlVNCTEJUmlnaHQgUEdBIE11eCAgICAgICAgICAgICAgICAgICAgICAgICAgICBPUEVOCjc1CUVOVU0JMQlBSUYgVFggTXV4ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIERpZ2l0YWwgTUlDCg==\nP\nPONG\nW\n{\"ok\":0,\"err\":\"unknown\"}D\n{\"ok\":0,\"err\":\"unknown\"}K\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 12393, \"hits\": 0, \"last_rms\": 53.2, \"vad_rms\": 600}C\n249\nYB_P106F_END\nYB_P106F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T10:56:45Z",
+    "elapsed_ms": 458,
+    "cmd_sha256": "f005bf0238f1c154",
+    "cmd_len": 698,
+    "cmd_head": "echo YB_P106F_BEGIN; echo MIX; timeout 10 adb exec-out \"tiny"
+  }
+}
