@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:50:02Z",
+  "schema_version": "2",
+  "cmd_id": "bcc78722d27d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bcc78722d27d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95N_BEGIN\nRAW\nHB\n{\"ts\":1798591795,\"rms\":2,\"peak\":18,\"quiet\":5163,\"thr\":200,\"floor\":60,\"ring\":\"2,1,2,2,2,2,2,2\",\"state\":\"zero\",\"paused\":false}\nSEG\nseg_094321.pcm\nseq\nCACHE\n225\nYB_P95N_END\nYB_P95N_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:49:56Z",
+    "elapsed_ms": 478,
+    "cmd_sha256": "05d97cf3254f44ac",
+    "cmd_len": 462,
+    "cmd_head": "echo YB_P95N_BEGIN; echo RAW; timeout 8 adb exec-out \"ls -l "
+  }
+}
