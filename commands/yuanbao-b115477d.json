@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100P4_BEGIN; echo JOIN; adb exec-out \"base64 -d /sdcard/LX04/jw.b64 > /sdcard/LX04/haru_joint_world.html; wc -c /sdcard/LX04/haru_joint_world.html; md5sum /sdcard/LX04/haru_joint_world.html|cut -c1-12; head -c 50 /sdcard/LX04/haru_joint_world.html|base64 -w0\"; echo; echo YB_P100P4_END; echo YB_P100P4_SEND_END",
+  "cmd": "echo YB_P100P4_BEGIN; echo JOIN; adb exec-out \"base64 -d /sdcard/LX04/jw.b64 > /sdcard/LX04/haru_joint_world.html; wc -c /sdcard/LX04/haru_joint_world.html; md5sum /sdcard/LX04/haru_joint_world.html|cut -c1-12; head -c 50 /sdcard/LX04/haru_joint_world.html|base64 -w0\"; echo; echo YB_P100P4_END; echo YB_P100P4_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:29:02Z",
+  "request_id": "b115477d-9171-444b-b6bf-76741dd44a8f"
+}
