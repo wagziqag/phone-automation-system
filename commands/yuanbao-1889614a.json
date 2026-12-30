@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ8_BEGIN\ntimeout 30 python3 -c '\nimport json,collections,urllib.request\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"\nE=lambda x:json.dumps(x,ensure_ascii=True)\ntry:\n d=json.load(urllib.request.urlopen(\"http://127.0.0.1:9527/api/evolve/status\",timeout=5))\n print(\"EVOSTATUS\",E(d)[:600])\nexcept Exception as e:print(\"EVOSTATUS_NA\",str(e)[:60])\nfor fn in [\"auto_research_evidence.jsonl\",\"research_history.jsonl\"]:\n c=collections.Counter();g=collections.Counter();n=0\n for L in open(S+\"/\"+fn,errors=\"replace\").read().splitlines()[-3000:]:\n  try:r=json.loads(L)\n  except:continue\n  n+=1;c[str(r.get(\"verdict\") or r.get(\"status\"))]+=1\n  g[str(r.get(\"base\"))+\"/\"+str(r.get(\"treat\"))]+=1\n print(\"EVO\",fn,\"N\",n,\"VERDICT\",E(dict(c.most_common(6))),\"BASETREAT\",E(dict(g.most_common(5))))\nr=json.load(open(S+\"/research_state.json\"))\nprint(\"RS\",E({k:r.get(k) for k in [\"iteration\",\"accepted\",\"inconclusive\",\"rolledBack\",\"lastVerdict\",\"writer_uid\"]}))\n' </dev/null 2>&1 | head -12\necho LJ8_END",
+  "cmd": "echo LJ8_BEGIN\ntimeout 30 python3 -c '\nimport json,collections,urllib.request\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"\nE=lambda x:json.dumps(x,ensure_ascii=True)\ntry:\n d=json.load(urllib.request.urlopen(\"http://127.0.0.1:9527/api/evolve/status\",timeout=5))\n print(\"EVOSTATUS\",E(d)[:600])\nexcept Exception as e:print(\"EVOSTATUS_NA\",str(e)[:60])\nfor fn in [\"auto_research_evidence.jsonl\",\"research_history.jsonl\"]:\n c=collections.Counter();g=collections.Counter();n=0\n for L in open(S+\"/\"+fn,errors=\"replace\").read().splitlines()[-3000:]:\n  try:r=json.loads(L)\n  except:continue\n  n+=1;c[str(r.get(\"verdict\") or r.get(\"status\"))]+=1\n  g[str(r.get(\"base\"))+\"/\"+str(r.get(\"treat\"))]+=1\n print(\"EVO\",fn,\"N\",n,\"VERDICT\",E(dict(c.most_common(6))),\"BASETREAT\",E(dict(g.most_common(5))))\nr=json.load(open(S+\"/research_state.json\"))\nprint(\"RS\",E({k:r.get(k) for k in [\"iteration\",\"accepted\",\"inconclusive\",\"rolledBack\",\"lastVerdict\",\"writer_uid\"]}))\n' </dev/null 2>&1 | head -12\necho LJ8_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:51:25Z",
+  "request_id": "1889614a-ed89-4f0e-8ac8-b86531b6f834"
+}
