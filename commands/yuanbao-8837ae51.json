@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95C_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo M9KEY; head -5 $HOME/kws-model/keywords.txt 2>/dev/null|base64 -w0; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 200; echo; echo MICCFG; timeout 8 adb exec-out \"cat /sdcard/MiKO/mic.cfg 2>/dev/null|base64 -w0\"; echo; echo CONF; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo YB_P95C_END; echo YB_P95C_SEND_END",
+  "cmd": "echo YB_P95C_BEGIN; echo KW1; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo M9KEY; head -5 $HOME/kws-model/keywords.txt 2>/dev/null|base64 -w0; echo; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 200; echo; echo MICCFG; timeout 8 adb exec-out \"cat /sdcard/MiKO/mic.cfg 2>/dev/null|base64 -w0\"; echo; echo CONF; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo YB_P95C_END; echo YB_P95C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:32:24Z",
+  "request_id": "8837ae51-14b7-4461-9e4b-8af127ab7959"
+}
