@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99L_BEGIN; echo PS; ps -A 2>/dev/null|grep -iE \"devbus|mosquitto|mqtt\"|head -6|cut -c1-110; echo LAUNCH; timeout 10 adb exec-out \"head -c 880 /data/data/com.termux/files/home/mqtt_launch.py 2>/dev/null|base64 -w0\"; echo; echo WAKE; timeout 10 adb exec-out \"head -c 420 /data/data/com.termux/files/home/mqtt_wake.sh 2>/dev/null|base64 -w0\"; echo; echo LPORT; echo aW1wb3J0IHNvY2tldDtzPXNvY2tldC5zb2NrZXQoKTtzLnNldHRpbWVvdXQoMSk7cHJpbnQoMTg5MTcscy5jb25uZWN0X2V4KCgiMTI3LjAuMC4xIiwxODkxNykpKTtzLmNsb3NlKCk= | timeout 12 adb exec-out \"base64 -d | /data/data/com.termux/files/usr/bin/python3 -\" 2>&1|head -2; echo YB_P99L_END; echo YB_P99L_SEND_END",
+  "cmd": "echo YB_P99L_BEGIN; echo PS; ps -A 2>/dev/null|grep -iE \"devbus|mosquitto|mqtt\"|head -6|cut -c1-110; echo LAUNCH; timeout 10 adb exec-out \"head -c 880 /data/data/com.termux/files/home/mqtt_launch.py 2>/dev/null|base64 -w0\"; echo; echo WAKE; timeout 10 adb exec-out \"head -c 420 /data/data/com.termux/files/home/mqtt_wake.sh 2>/dev/null|base64 -w0\"; echo; echo LPORT; echo aW1wb3J0IHNvY2tldDtzPXNvY2tldC5zb2NrZXQoKTtzLnNldHRpbWVvdXQoMSk7cHJpbnQoMTg5MTcscy5jb25uZWN0X2V4KCgiMTI3LjAuMC4xIiwxODkxNykpKTtzLmNsb3NlKCk= | timeout 12 adb exec-out \"base64 -d | /data/data/com.termux/files/usr/bin/python3 -\" 2>&1|head -2; echo YB_P99L_END; echo YB_P99L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:00:57Z",
+  "request_id": "7450c2e9-2379-4819-b280-1148c6d55820"
+}
