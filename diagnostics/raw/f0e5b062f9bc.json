@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:44:37Z",
+  "schema_version": "2",
+  "cmd_id": "f0e5b062f9bc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f0e5b062f9bc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P109A_BEGIN\nLX_LOCAL_PORTS\n18911 / 404 b'nf'\n18911 /health 404 b'nf'\n18912 /health ERR ConnectionRefusedError\n18912 / ERR ConnectionRefusedError\n18916 / ERR ConnectionRefusedError\n18917 /desk 200 b'{\"ok\":0,\"err\":\"unknown\"}'\n18917 /world 200 b'{\"ok\":0,\"err\":\"unknown\"}'\n18917 /dev 200 b'{\"ok\":0,\"err\":\"unknown\"}'\n18917 /health 200 b'{\"ok\":0,\"err\":\"unknown\"}'\n18917 /dump 200 b'{\"ok\":0,\"err\":\"unknown\"}'\nYB_P109A_END\nYB_P109A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:44:29Z",
+    "elapsed_ms": 759,
+    "cmd_sha256": "cebf2d81d8da0613",
+    "cmd_len": 688,
+    "cmd_head": "echo YB_P109A_BEGIN; echo LX_LOCAL_PORTS; timeout 12 adb exe"
+  }
+}
