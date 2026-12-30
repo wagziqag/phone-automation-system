@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V151A_BEGIN]; echo [V151A_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\ndef src(p):\n q=H+\"/\"+p\n if not os.path.isfile(q):print(\"[MISS]\",p);return\n L=open(q,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"[SRC]\",p,len(L))\n k=[(i+1,z.strip()[:118]) for i,z in enumerate(L) if any(x in z for x in (\"BASE\",\"TOPICS\",\"MAP\",\"def norm\",\"def push\",\"push fail\",\"1883\",\"mosquitto\",\"lx04/wake\",\"wake.req\",\"deskbus\",\"mqtt-broker\",\"allow_anonymous\",\"listener\",\"--probe\",\"execv\"))]\n for a,b in k[:26]:print(\"[L]\",a,b)\nfor p in (\"devbus.py\",\"mqtt.conf\",\"start-gateways.sh\",\"mqtt_launch.py\",\"mqtt_wake.sh\"):src(p)\n' </dev/null; echo [V151A_END]; echo END; echo [V151A_END]; echo END"
+}
