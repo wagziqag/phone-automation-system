@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "f78d022f0fe3",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P95J_BEGIN\nLOOP\n_loop.py 127.0.0.1,18920,pcm,wav,wav,sleep(2.5),wav,wav,\n\n_loop2.py 127.0.0.1,18920,pcm,sleep(3),wav,\n\ninject.py wav,wav,wav,127.0.0.1,18920,sendall,sendall,sleep(0.1),sendall,sendall,sleep(0.1),sleep(5),\n\nlnkcli.py 192.168.43.166,18920,sendall,\n\nkwset.py 18920,18920,sleep(1),\n\nm9connect.py 18920,127.0.0.1,127.0.0.1,127.0.0.1,127.0.0.1,\n\nT19\nTraceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n    s=socket.create_connection((\"127.0.0.1\",18919),3);s.settimeout(2);s.sendall(b\"PING\\n\");print(s.recv(120).decode(errors=\"replace\").strip());s.close()\nYB_P95J_END\nYB_P95J_SEND_END\n",
+  "output_b64": "WUJfUDk1Sl9CRUdJTgpMT09QCl9sb29wLnB5IDEyNy4wLjAuMSwxODkyMCxwY20sd2F2LHdhdixzbGVlcCgyLjUpLHdhdix3YXYsCgpfbG9vcDIucHkgMTI3LjAuMC4xLDE4OTIwLHBjbSxzbGVlcCgzKSx3YXYsCgppbmplY3QucHkgd2F2LHdhdix3YXYsMTI3LjAuMC4xLDE4OTIwLHNlbmRhbGwsc2VuZGFsbCxzbGVlcCgwLjEpLHNlbmRhbGwsc2VuZGFsbCxzbGVlcCgwLjEpLHNsZWVwKDUpLAoKbG5rY2xpLnB5IDE5Mi4xNjguNDMuMTY2LDE4OTIwLHNlbmRhbGwsCgprd3NldC5weSAxODkyMCwxODkyMCxzbGVlcCgxKSwKCm05Y29ubmVjdC5weSAxODkyMCwxMjcuMC4wLjEsMTI3LjAuMC4xLDEyNy4wLjAuMSwxMjcuMC4wLjEsCgpUMTkKVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAzLCBpbiA8bW9kdWxlPgogICAgcz1zb2NrZXQuY3JlYXRlX2Nvbm5lY3Rpb24oKCIxMjcuMC4wLjEiLDE4OTE5KSwzKTtzLnNldHRpbWVvdXQoMik7cy5zZW5kYWxsKGIiUElOR1xuIik7cHJpbnQocy5yZWN2KDEyMCkuZGVjb2RlKGVycm9ycz0icmVwbGFjZSIpLnN0cmlwKCkpO3MuY2xvc2UoKQpZQl9QOTVKX0VORApZQl9QOTVKX1NFTkRfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-30T00:43:45Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
