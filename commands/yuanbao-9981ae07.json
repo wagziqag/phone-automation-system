@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo B2_BEGIN; timeout 20 python3 -c '\nimport re\nh=open(\"/data/data/com.termux/files/home/.deep_tmp.html\",errors=\"replace\").read()\nm=list(re.finditer(r\"<script([^>]*)>\",h,re.I))\nprint(\"TAGS\",len(m))\nfor i in [2,25]:\n if i<len(m):\n  x=m[i];body=h[x.end():m[i+1].start() if i+1<len(m) else len(h)]\n  print(\"BLOCK\",i,\"OPEN\",x.group(1)[:120].encode(\"ascii\",\"replace\").decode())\n  print(\"LEN\",len(body),\"HEAD\",body[:260].encode(\"ascii\",\"replace\").decode().replace(\"\\n\",\"|\"))\n' </dev/null 2>&1 | head -14; echo B2_END",
+  "cmd": "echo B2_BEGIN; timeout 20 python3 -c '\nimport re\nh=open(\"/data/data/com.termux/files/home/.deep_tmp.html\",errors=\"replace\").read()\nm=list(re.finditer(r\"<script([^>]*)>\",h,re.I))\nprint(\"TAGS\",len(m))\nfor i in [2,25]:\n if i<len(m):\n  x=m[i];body=h[x.end():m[i+1].start() if i+1<len(m) else len(h)]\n  print(\"BLOCK\",i,\"OPEN\",x.group(1)[:120].encode(\"ascii\",\"replace\").decode())\n  print(\"LEN\",len(body),\"HEAD\",body[:260].encode(\"ascii\",\"replace\").decode().replace(\"\\n\",\"|\"))\n' </dev/null 2>&1 | head -14; echo B2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:25:37Z",
+  "request_id": "9981ae07-3d69-4b9a-9b49-a82216e7478b"
+}
