@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:25:28Z",
+  "schema_version": "2",
+  "cmd_id": "f1df0336a914",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f1df0336a914",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V153B_BEGIN]\n[V153B_BEGIN]\n[RES_LS] total 4\ndrwxrwx--x 5 u0_a56 sdcard_rw 4096 2026-12-30 04:47 haru\n[F] res/boot.json ls: /sdcard/Android/data/com.lx04.capsule/files/res/boot.json: No such file or directory\n[F] res/avatar.html ls: /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html: No such file or directory\n[F] boot.json ls: /sdcard/Android/data/com.lx04.capsule/files/boot.json: No such file or directory\n[F] perm.json -rw-rw---- 1 u0_a56 sdcard_rw 77 2026-12-30 14:20 /sdcard/Android/data/com.lx04.capsule/files/perm.json\n[F] world.json -rw-rw---- 1 u0_a56 sdcard_rw 286 2026-12-30 14:24 /sdcard/Android/data/com.lx04.capsule/files/world.json\n[F] interact.json -rw-rw---- 1 u0_a56 sdcard_rw 164 2026-12-30 04:47 /sdcard/Android/data/com.lx04.capsule/files/interact.j\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] com.termux 1\n[LX] 18917/desk (200, '<!DOCTYPE html>\\n<html><head><meta charset=\"utf-8\"><script>\\n(function(){\\n  if(!/[?&]dbg=1/.test(location.search))ret')\n[LX] 18917/dev (200, '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}')\n[LX] 18917/cfg (200, '{\"bgHide\":true,\"ts\":1798608871900}')\n[LX] 18911/health (200, '{\"ok\":true,\"playing\":false}')\n[V153B_END]\nEND\n[V153B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:25:22Z",
+    "elapsed_ms": 1174,
+    "cmd_sha256": "9515d57720cbece5",
+    "cmd_len": 1151,
+    "cmd_head": "echo [V153B_BEGIN]; echo [V153B_BEGIN]; timeout 45 python3 -"
+  }
+}
