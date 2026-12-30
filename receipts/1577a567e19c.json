@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "1577a567e19c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "RD2_BEGIN\nKW \"switchTab\" 0\nKW \"showTab\" 0\nKW \"activateTab\" 0\nKW \"data-tab\" 45\nKW \"closest('[data-tab]')\" 2\nKW \"querySelectorAll('[data-tab]')\" 0\nCLICKCTX \"+'/'+(r.total||0);\\n  }).catch(function(){});\\n}\\nfunction refreshAll(){ try{initDryRun();}catch(e){} try{initHookSelect();}catch(e){} try{dynCN();}catch(e){} try{statsCN();}catch(e){} try{evoCN();}catch(e){} try{mcpCN();}catch(e){} }\\ndocument.addEventListener('click',function(ev){\\n  var t=ev.target;\\n  if(t&&t.closest&&t.closest('[data-tab]')) setTimeout(refreshAll,300);\\n},true);\\nsetTimeout(refreshAll,1200);\\nsetTimeout(refreshAll,3000);\\nconsole.log('[v59ui] \\u524d\\u7aef\\u589e\\u5f3a\\u5c42\\u5df2\\u88c5\\u8f7d');\\n})();\\n/* ===== MARVIS_V59UI END ====\nSWPOS -1 \nID dbgV3 2\nID dbgIn 7\nID dbgGo 3\nID dbgFt 3\nID opsC 2\nID opsSt 2\nID opsBody 2\nID opsHd 2\nOPS_ROUTES 32\nOPS_MENU_LINES 33\nRD2_END\n",
+  "output_b64": "UkQyX0JFR0lOCktXICJzd2l0Y2hUYWIiIDAKS1cgInNob3dUYWIiIDAKS1cgImFjdGl2YXRlVGFiIiAwCktXICJkYXRhLXRhYiIgNDUKS1cgImNsb3Nlc3QoJ1tkYXRhLXRhYl0nKSIgMgpLVyAicXVlcnlTZWxlY3RvckFsbCgnW2RhdGEtdGFiXScpIiAwCkNMSUNLQ1RYICIrJy8nKyhyLnRvdGFsfHwwKTtcbiAgfSkuY2F0Y2goZnVuY3Rpb24oKXt9KTtcbn1cbmZ1bmN0aW9uIHJlZnJlc2hBbGwoKXsgdHJ5e2luaXREcnlSdW4oKTt9Y2F0Y2goZSl7fSB0cnl7aW5pdEhvb2tTZWxlY3QoKTt9Y2F0Y2goZSl7fSB0cnl7ZHluQ04oKTt9Y2F0Y2goZSl7fSB0cnl7c3RhdHNDTigpO31jYXRjaChlKXt9IHRyeXtldm9DTigpO31jYXRjaChlKXt9IHRyeXttY3BDTigpO31jYXRjaChlKXt9IH1cbmRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxmdW5jdGlvbihldil7XG4gIHZhciB0PWV2LnRhcmdldDtcbiAgaWYodCYmdC5jbG9zZXN0JiZ0LmNsb3Nlc3QoJ1tkYXRhLXRhYl0nKSkgc2V0VGltZW91dChyZWZyZXNoQWxsLDMwMCk7XG59LHRydWUpO1xuc2V0VGltZW91dChyZWZyZXNoQWxsLDEyMDApO1xuc2V0VGltZW91dChyZWZyZXNoQWxsLDMwMDApO1xuY29uc29sZS5sb2coJ1t2NTl1aV0gXHU1MjRkXHU3YWVmXHU1ODllXHU1ZjNhXHU1YzQyXHU1ZGYyXHU4OGM1XHU4ZjdkJyk7XG59KSgpO1xuLyogPT09PT0gTUFSVklTX1Y1OVVJIEVORCA9PT09ClNXUE9TIC0xIApJRCBkYmdWMyAyCklEIGRiZ0luIDcKSUQgZGJnR28gMwpJRCBkYmdGdCAzCklEIG9wc0MgMgpJRCBvcHNTdCAyCklEIG9wc0JvZHkgMgpJRCBvcHNIZCAyCk9QU19ST1VURVMgMzIKT1BTX01FTlVfTElORVMgMzMKUkQyX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-30T06:18:06Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
