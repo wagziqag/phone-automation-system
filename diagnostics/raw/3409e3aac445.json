@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:13:27Z",
+  "schema_version": "2",
+  "cmd_id": "3409e3aac445",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3409e3aac445",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V151B_BEGIN]\n[V151B_BEGIN]\n[CROSS_DEV] (200, '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}')\n[P] 18990 ('URLError', '')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 2640, \"hits\": 0, \"last_rms\": 67.6, \"vad_rms\": 600}')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_cla')\n[P] 1883 ('RemoteDisconnected', '')\n[P] 18917 (200, 'ok')\n[F] hb.json -1\n[F] linkd.log 113395\n[F] devbus.log -1\n[F] wakeguard.on 0\n[F] keywords.txt.bak_xiaoai -1\n[V151B_END]\nEND\n[V151B_END]\nEND\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 14, in <module>\n    t=open(\"/proc/net/tcp\",encoding=\"utf-8\",errors=\"replace\").read()\n      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied: '/proc/net/tcp'\n",
+    "timestamp": "2026-12-30T05:13:22Z",
+    "elapsed_ms": 349,
+    "cmd_sha256": "f362d1152d4c5767",
+    "cmd_len": 896,
+    "cmd_head": "echo [V151B_BEGIN]; echo [V151B_BEGIN]; timeout 45 python3 -"
+  }
+}
