@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V173D_BEGIN]\ncd $HOME/capsule\nPATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > build_run_v173.log 2>&1\necho [RC] $?\ntail -14 build_run_v173.log\necho [APK]; sha256sum build/capsule.apk; ls -l build/capsule.apk\necho [DEX_STRINGS]\nfor k in com.termux.RUN_COMMAND lx_boot.sh lx_boot.ping TermuxActivity revive_skipped port_busy_yield REFACTOR_V173; do printf \"%s \" $k; grep -ac \"$k\" build/dex/classes.dex; done\necho [SIGN]; $HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs build/capsule.apk 2>&1 | head -4\necho [CLASSES]; find build/classes -name '*.class' | wc -l\necho [PERM]; grep -c uses-permission AndroidManifest.xml\necho END",
+  "cmd": "echo [V173D_BEGIN]\ncd $HOME/capsule\nPATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > build_run_v173.log 2>&1\necho [RC] $?\ntail -14 build_run_v173.log\necho [APK]; sha256sum build/capsule.apk; ls -l build/capsule.apk\necho [DEX_STRINGS]\nfor k in com.termux.RUN_COMMAND lx_boot.sh lx_boot.ping TermuxActivity revive_skipped port_busy_yield REFACTOR_V173; do printf \"%s \" $k; grep -ac \"$k\" build/dex/classes.dex; done\necho [SIGN]; $HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs build/capsule.apk 2>&1 | head -4\necho [CLASSES]; find build/classes -name '*.class' | wc -l\necho [PERM]; grep -c uses-permission AndroidManifest.xml\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:29:41Z",
+  "request_id": "bf7c966f-ff22-4cb1-860d-86a5c1101a0d"
+}
