@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P98F_BEGIN; echo LP; timeout 20 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nfor p in [18911,18912,18916,18917,18990]:\n try:\n  c=h.HTTPConnection(\\\\\\\"127.0.0.1\\\\\\\",p,timeout=1);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(p,r.status);c.close()\n except Exception as e: print(p,type(e).__name__)\n\\\"\" 2>&1|head -7; echo YB_P98F_END; echo YB_P98F_SEND_END",
+  "cmd": "echo YB_P98F_BEGIN; echo LP; timeout 20 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nfor p in [18911,18912,18916,18917,18990]:\n try:\n  c=h.HTTPConnection(\\\\\\\"127.0.0.1\\\\\\\",p,timeout=1);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(p,r.status);c.close()\n except Exception as e: print(p,type(e).__name__)\n\\\"\" 2>&1|head -7; echo YB_P98F_END; echo YB_P98F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:08:12Z",
+  "request_id": "7804831d-14c0-4ee2-a72e-fb96e116c701"
+}
