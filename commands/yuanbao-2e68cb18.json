@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P108A_BEGIN; echo SRC; find $HOME -maxdepth 3 2>/dev/null|grep -iE \"zerotermux|termux-app|termux_app|AndroidManifest.xml|build.gradle|gradlew|CMakeLists\"|head -12|base64 -w0; echo; echo TOOL; command -v gradle java aapt2 apksigner zipalign ndk-build cmake 2>/dev/null|base64 -w0; echo; echo KEY; find $HOME -maxdepth 3 \\( -iname \"*.jks\" -o -iname \"*.keystore\" -o -iname \"*.pem\" -o -iname \"*.pk8\" \\) 2>/dev/null|head -8|base64 -w0; echo; echo APK; ls -la $HOME/*.apk 2>/dev/null|head -8|cut -c1-100|base64 -w0; echo; echo YB_P108A_END; echo YB_P108A_SEND_END",
+  "cmd": "echo YB_P108A_BEGIN; echo SRC; find $HOME -maxdepth 3 2>/dev/null|grep -iE \"zerotermux|termux-app|termux_app|AndroidManifest.xml|build.gradle|gradlew|CMakeLists\"|head -12|base64 -w0; echo; echo TOOL; command -v gradle java aapt2 apksigner zipalign ndk-build cmake 2>/dev/null|base64 -w0; echo; echo KEY; find $HOME -maxdepth 3 \\( -iname \"*.jks\" -o -iname \"*.keystore\" -o -iname \"*.pem\" -o -iname \"*.pk8\" \\) 2>/dev/null|head -8|base64 -w0; echo; echo APK; ls -la $HOME/*.apk 2>/dev/null|head -8|cut -c1-100|base64 -w0; echo; echo YB_P108A_END; echo YB_P108A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:18:27Z",
+  "request_id": "2e68cb18-e282-4389-8d3f-1bb0fe18f3a8"
+}
