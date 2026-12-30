@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:40:25Z",
+  "schema_version": "2",
+  "cmd_id": "c9e2ff3d684b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c9e2ff3d684b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V170G_BEGIN]\nSYSTEM_ALERT_WINDOW: allow; time=+7m0s879ms ago; duration=+7m0s879ms\ncom.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\nno_nav_off\n[18920]\n111\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:40:20Z",
+    "elapsed_ms": 1037,
+    "cmd_sha256": "b681c042b0f2534d",
+    "cmd_len": 364,
+    "cmd_head": "echo [V170G_BEGIN]; timeout 6 adb shell appops get com.lx04."
+  }
+}
