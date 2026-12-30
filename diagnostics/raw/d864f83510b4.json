@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:27:23Z",
+  "schema_version": "2",
+  "cmd_id": "d864f83510b4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d864f83510b4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155B_BEGIN]\n[V155B_BEGIN]\n[HIT] 18920 35 ['kwset.py:2', 'lxasr.py:1', '_ptest.py:1', 'soundbox2_setup.py:1', 'nativewatch.py:2', '_loop2.py:1']\n[HIT] /health 209 ['kwset.py:2', '_ptest.py:1', '4.py:3', 'inst14.py:1', 'p.py:1', '_rst2.py:1']\n[HIT] ROLE PLAYER 6 ['ps2.py:1', 'linkd.py:3', 'rv.py:3', 'pcm.py:1', 'patch_tsy.py:4', 'miko-voice/miko-voice-chain/scripts/pcm_stream.py:1']\n[HIT] say.stop 3 ['sayd_lx04.py:2', 'sayd.py:2', 'hygiene_stage_v111/advance_v131/patch_ow.py:2']\n[HIT] SAY_TARGET 3 ['linkd.py:4', 'rv.py:2', 'patch_tsy.py:5']\n[HIT] urllib 432 ['c.py:2', 'down.py:2', 'kwset.py:1', 'miko_up.py:1', '_ptest.py:3', 'hstage.sh:1']\n[HIT] urlopen 368 ['c.py:1', 'down.py:1', '_ptest.py:2', 'hstage.sh:1', '4.py:5', 'probe16.py:1']\n[HIT] http.client 41 ['lat3.py:2', 'lat4.py:2', 'sayd_lx04.py:2', 'vtest5.py:2', 'lat.py:2', 'inj2.py:2']\n[LINKD] 2864 128493\n[K] RX Host 11 ['14:45:01 RX Host: 127.0.0.1:18920', '14:59:32 RX Host: 127.0.0.1:18920']\n[K] User-Agent 11 ['14:45:01 RX User-Agent: curl/8.23.0', '14:59:32 RX User-Agent: Python-urllib/3.14']\n[K] ROLE PLAYER 10 ['13:49:03 ROLE PLAYER <- 192.168.43.103:45380', '14:46:06 ROLE PLAYER <- 192.168.43.103:54836']\n[K] conn closed 235 [\"15:16:00 conn closed ('192.168.43.103', 52594)\", \"15:26:11 conn closed ('127.0.0.1', 48156)\"]\n[K] conn from 320 [\"15:16:00 conn from ('192.168.43.103', 52596)\", \"15:26:11 conn from ('127.0.0.1', 48156)\"]\n[K] LX EV PLAY 205 ['13:52:18 LX EV PLAY 103', '13:52:21 LX EV PLAY 115']\n[K] SAYr 8 ['13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1', '13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[K] dedupe 0 []\n[V155B_END]\nEND\n[V155B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:27:19Z",
+    "elapsed_ms": 3331,
+    "cmd_sha256": "f5fa3ea47a954d50",
+    "cmd_len": 1121,
+    "cmd_head": "echo [V155B_BEGIN]; echo [V155B_BEGIN]; timeout 45 python3 -"
+  }
+}
