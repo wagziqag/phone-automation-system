@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LFAA_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo A1 $(timeout 8 grep -c \"^def evolve_assess(share):\" $P </dev/null); echo A2 $(timeout 8 grep -c \"elif path == \\\"/api/evolve/assess\\\":\" $P </dev/null); echo A2LINE $(timeout 8 grep -n \"elif path == \\\"/api/evolve/assess\\\":\" $P </dev/null | head -1); echo LFAA_END",
+  "cmd": "echo LFAA_BEGIN; P=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; echo A1 $(timeout 8 grep -c \"^def evolve_assess(share):\" $P </dev/null); echo A2 $(timeout 8 grep -c \"elif path == \\\"/api/evolve/assess\\\":\" $P </dev/null); echo A2LINE $(timeout 8 grep -n \"elif path == \\\"/api/evolve/assess\\\":\" $P </dev/null | head -1); echo LFAA_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T07:02:48Z",
+  "request_id": "f09d0ad8-97a5-45a5-a9ba-28ef50103d9b"
+}
