@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T03:59:03Z",
+  "schema_version": "2",
+  "cmd_id": "4ecc1b39f917",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4ecc1b39f917",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V146D_BEGIN]\n[V146D_BEGIN]\n[MiKO_KWSMODEL] total 4920\n-rw-rw---- 1 root sdcard_rw  181069 2024-09-11 21:35 decoder.onnx\n-rw-rw---- 1 root sdcard_rw 4777666 2024-09-11 21:35 encoder.onnx\n-rw-rw---- 1 root sdcard_rw   65242 2024-09-11 21:35 joiner.onnx\n-rw-rw---- 1 root sdcard_rw      49 2026-12-30 08:05 keywords.txt\n-rw-rw---- 1 root sdcard_rw    1627 2024-03-11 21:16 tokens.txt\n[LISTEN] [5037, 8022, 18912, 18940, 54322, 54323]\n[EV_FULL] SELF_DRIVE Z290IGluc3RhbmNl\n\nSELF_DRIVE bmV3U2Vzc2lvbiBvaw==\n\nHOOK_OK U0VVX0FfU1RS\n\nHOOK_OK U0VVX0FfTkxQ\n\nHOOK_OK U0VVX0FfVFRT\n\nHOOK_OK YXNyUmVxdWVzdF9wY20=\n\nSELF_DRIVE c2V0V2FrZXVwIG9r\n\nNLP_TTS1 6K6y5Liq56yR6K-d\n\nSELF_DRIVE bmxwVHRzIHNlbnQ=\n[MICO_TCP] 6\n[V146D_END]\nEND\n[V146D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T03:58:57Z",
+    "elapsed_ms": 614,
+    "cmd_sha256": "1fc3e3c7d93b25bb",
+    "cmd_len": 745,
+    "cmd_head": "echo [V146D_BEGIN]; echo [V146D_BEGIN]; timeout 45 python3 -"
+  }
+}
