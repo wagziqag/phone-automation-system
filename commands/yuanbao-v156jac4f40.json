@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V156J_BEGIN]; echo [V156J_BEGIN]; timeout 40 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\nq=H+\"/push_page.py\"\nif os.path.isfile(q):\n for i,z in enumerate(open(q,encoding=\"utf-8\",errors=\"replace\").read().splitlines()):print(\"[PP]\",i+1,z.strip()[:112])\nq=H+\"/capsule_clean_v105/CLEAN_MANIFEST.json\"\nimport json;d=json.load(open(q,encoding=\"utf-8\"))\nprint(\"[KEEP]\",len(d[\"keep\"]),d[\"keep\"][-12:])\nq=H+\"/capsule_clean_v105/AndroidManifest.xml\"\nt=open(q,encoding=\"utf-8\",errors=\"replace\").read()\nprint(\"[MANIFEST]\",len(t),t.count(\"<activity\"),t.count(\"<service\"),t.count(\"<receiver\"))\n' </dev/null; echo [V156J_END]; echo [V156J_END]; echo END"
+}
