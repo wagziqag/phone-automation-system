@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P113H_BEGIN; echo DG; for f in $HOME/_vr.json $HOME/dg_g.json $HOME/_diag22.json; do [ -f \"$f\" ] && { echo F=$f; head -c 420 \"$f\"; }; done|base64 -w0; echo; echo MT; ls -l $HOME/_vr.json $HOME/dg_g.json 2>/dev/null|base64 -w0; echo; echo YB_P113H_END; echo YB_P113H_SEND_END",
+  "cmd": "echo YB_P113H_BEGIN; echo DG; for f in $HOME/_vr.json $HOME/dg_g.json $HOME/_diag22.json; do [ -f \"$f\" ] && { echo F=$f; head -c 420 \"$f\"; }; done|base64 -w0; echo; echo MT; ls -l $HOME/_vr.json $HOME/dg_g.json 2>/dev/null|base64 -w0; echo; echo YB_P113H_END; echo YB_P113H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:16:18Z",
+  "request_id": "ccdb22bb-a1c4-4db5-93c6-8ad76be3a7ef"
+}
