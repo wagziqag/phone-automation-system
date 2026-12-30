@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99C_BEGIN; echo SUB; timeout 7 mosquitto_sub -h 127.0.0.1 -t \"#\" -C 3 -W 5 2>&1|head -6|base64 -w0; echo; echo IDS; grep -railE \"GOOUUU-Car-858428|esp32s3-cam-dba172e0|k15|camera|clean\" $HOME/*.py $HOME/*.json 2>/dev/null|head -12|base64 -w0; echo; echo CFGSECT; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print([k for k in d if \\\"mqtt\\\" in k.lower() or \\\"device\\\" in k.lower()][:10])\"; echo YB_P99C_END; echo YB_P99C_SEND_END",
+  "cmd": "echo YB_P99C_BEGIN; echo SUB; timeout 7 mosquitto_sub -h 127.0.0.1 -t \"#\" -C 3 -W 5 2>&1|head -6|base64 -w0; echo; echo IDS; grep -railE \"GOOUUU-Car-858428|esp32s3-cam-dba172e0|k15|camera|clean\" $HOME/*.py $HOME/*.json 2>/dev/null|head -12|base64 -w0; echo; echo CFGSECT; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print([k for k in d if \\\"mqtt\\\" in k.lower() or \\\"device\\\" in k.lower()][:10])\"; echo YB_P99C_END; echo YB_P99C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:46:10Z",
+  "request_id": "89ae643f-2c28-42ae-8d5e-3570247887e8"
+}
