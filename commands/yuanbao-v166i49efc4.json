@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166I_BEGIN]; echo [V166I_BEGIN]; timeout 20 adb pull /sdcard/zt_backup_v108/.termux/termux.properties /data/workspace/zt_prop_bak_v166.txt 2>&1 | tail -1; timeout 20 adb pull /data/data/com.termux/files/home/.termux/termux.properties /data/workspace/zt_prop_live_v166.txt 2>&1 | tail -1; echo [DIFF]; diff /data/workspace/zt_prop_bak_v166.txt /data/workspace/zt_prop_live_v166.txt | head -30; echo [SHA]; sha256sum /data/workspace/zt_prop_bak_v166.txt /data/workspace/zt_prop_live_v166.txt | cut -c1-20,66-; echo [V166I_END]; echo [V166I_END]; echo END"
+}
