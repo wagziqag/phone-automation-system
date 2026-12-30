@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:02:34Z",
+  "schema_version": "2",
+  "cmd_id": "51e4201bb820",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "51e4201bb820",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V154C_BEGIN]\n[V154C_BEGIN]\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] com.termux 1\n[PS] mosquitto 0\n[PS] com.miui.hybrid.soundbox 1\n[LX] 18917/dev (200, 55)\n[LX] 18917/cfg (200, 72)\n[LX] 18917/desk (200, 111443)\n[LX] 18911/health (200, 27)\n[LX] 18912/health ('HTTPError', 0)\n[LX] 18917/reload (200, 66)\n[F] perm.json -rw-rw---- 1 u0_a56 sdcard_rw 77 2026-12-30 14:52 /sdcard/Android/data/com.lx04.capsule/files/perm.j\n[F] world.json -rw-rw---- 1 u0_a56 sdcard_rw 283 2026-12-30 14:59 /sdcard/Android/data/com.lx04.capsule/files/world\n[F] interact.json -rw-rw---- 1 u0_a56 sdcard_rw 164 2026-12-30 04:47 /sdcard/Android/data/com.lx04.capsule/files/inter\n[F] res/boot.json -rw-rw---- 1 u0_a56 sdcard_rw 22 2026-12-30 15:01 /sdcard/Android/data/com.lx04.capsule/files/res/bo\n[V154C_END]\nEND\n[V154C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:02:28Z",
+    "elapsed_ms": 1565,
+    "cmd_sha256": "f794948cd555a327",
+    "cmd_len": 1013,
+    "cmd_head": "echo [V154C_BEGIN]; echo [V154C_BEGIN]; timeout 45 python3 -"
+  }
+}
