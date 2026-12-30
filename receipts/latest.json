@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "33abd2f1534b",
+  "id": "bcf4ecbf923f",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V165G_BEGIN]\n[V165G_BEGIN]\n-rw-------. 1 u0_a264 u0_a264 4298 Dec 31 04:08 /data/data/com.termux/files/home/zt_build8_v165.log\n64\n> Task :termux-shared:bundleLibCompileToJarDebug UP-TO-DATE\n> Task :app:compileDebugKotlin\n[V165G_END]\n[V165G_END]\nEND\n",
-  "output_b64": "W1YxNjVHX0JFR0lOXQpbVjE2NUdfQkVHSU5dCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDQyOTggRGVjIDMxIDA0OjA4IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3p0X2J1aWxkOF92MTY1LmxvZwo2NAo+IFRhc2sgOnRlcm11eC1zaGFyZWQ6YnVuZGxlTGliQ29tcGlsZVRvSmFyRGVidWcgVVAtVE8tREFURQo+IFRhc2sgOmFwcDpjb21waWxlRGVidWdLb3RsaW4KW1YxNjVHX0VORF0KW1YxNjVHX0VORF0KRU5ECg==",
+  "output": "YB_P111K_BEGIN\n  File \"<string>\", line 1\n    import zipfile,hashlib,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print(\\x27MI9DEX\\x27,hashlib.md5(d).hexdigest()[:12],len(d));print([(k,d.count(k.encode())) for k in [\\x27/health\\x27,\\x27/desk\\x27,\\x27/world\\x27,\\x27/dev\\x27,\\x27/pass\\x27,\\x27unknown\\x27,\\x27nf\\x27,\\x27CtlServer\\x27]])\n                                                                    ^\nYB_P111K_END\nYB_P111K_SEND_END\n",
+  "output_b64": "WUJfUDExMUtfQkVHSU4KICBGaWxlICI8c3RyaW5nPiIsIGxpbmUgMQogICAgaW1wb3J0IHppcGZpbGUsaGFzaGxpYixvczt6PXppcGZpbGUuWmlwRmlsZShvcy5wYXRoLmV4cGFuZHVzZXIoXHgyN34vY2FwLmFwa1x4MjcpKTtkPXoucmVhZChceDI3Y2xhc3Nlcy5kZXhceDI3KTtwcmludChceDI3TUk5REVYXHgyNyxoYXNobGliLm1kNShkKS5oZXhkaWdlc3QoKVs6MTJdLGxlbihkKSk7cHJpbnQoWyhrLGQuY291bnQoay5lbmNvZGUoKSkpIGZvciBrIGluIFtceDI3L2hlYWx0aFx4MjcsXHgyNy9kZXNrXHgyNyxceDI3L3dvcmxkXHgyNyxceDI3L2Rldlx4MjcsXHgyNy9wYXNzXHgyNyxceDI3dW5rbm93blx4MjcsXHgyN25mXHgyNyxceDI3Q3RsU2VydmVyXHgyN11dKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIF4KWUJfUDExMUtfRU5ECllCX1AxMTFLX1NFTkRfRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-30T20:16:41Z",
+  "received_at": "2026-12-30T20:17:41Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
