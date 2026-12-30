@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P101F_BEGIN; echo TSFIND; find $HOME -maxdepth 3 -name \"troubleshooting.md\" 2>/dev/null|head -6|base64 -w0; echo; echo TSMD5; find $HOME -maxdepth 3 -name \"troubleshooting.md\" -exec wc -l {} \\; -exec md5sum {} \\; 2>/dev/null|head -6|cut -c1-100|base64 -w0; echo; echo IJ; grep -inE \"^#{1,3} |计时|音频路由|DMIC|u2say|SIL_RUN|轮询\" $HOME/troubleshooting.md $HOME/miko-voice/troubleshooting.md 2>/dev/null|tail -16|cut -c1-120|base64 -w0; echo; echo SKILL; find $HOME -maxdepth 4 -iname \"*skill*.md\" 2>/dev/null|head -8|base64 -w0; echo; echo YB_P101F_END; echo YB_P101F_SEND_END",
+  "cmd": "echo YB_P101F_BEGIN; echo TSFIND; find $HOME -maxdepth 3 -name \"troubleshooting.md\" 2>/dev/null|head -6|base64 -w0; echo; echo TSMD5; find $HOME -maxdepth 3 -name \"troubleshooting.md\" -exec wc -l {} \\; -exec md5sum {} \\; 2>/dev/null|head -6|cut -c1-100|base64 -w0; echo; echo IJ; grep -inE \"^#{1,3} |计时|音频路由|DMIC|u2say|SIL_RUN|轮询\" $HOME/troubleshooting.md $HOME/miko-voice/troubleshooting.md 2>/dev/null|tail -16|cut -c1-120|base64 -w0; echo; echo SKILL; find $HOME -maxdepth 4 -iname \"*skill*.md\" 2>/dev/null|head -8|base64 -w0; echo; echo YB_P101F_END; echo YB_P101F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:47:39Z",
+  "request_id": "ced02cd4-ff9c-4331-b104-f8bc43d82926"
+}
