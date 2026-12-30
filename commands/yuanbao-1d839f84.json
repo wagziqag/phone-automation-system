@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo AR6_BEGIN; echo EXT; timeout 12 curl -s -m 9 http://ip-api.com/json/ </dev/null 2>/dev/null | tail -c 320; echo; echo LOGINV; timeout 15 curl -s -m 12 http://127.0.0.1:9527/api/logs/analyze </dev/null 2>/dev/null | head -c 240; echo; echo RS; timeout 15 curl -s -m 12 http://127.0.0.1:9527/api/evolve/report </dev/null 2>/dev/null | head -c 200; echo; echo AR6_END",
+  "cmd": "echo AR6_BEGIN; echo EXT; timeout 12 curl -s -m 9 http://ip-api.com/json/ </dev/null 2>/dev/null | tail -c 320; echo; echo LOGINV; timeout 15 curl -s -m 12 http://127.0.0.1:9527/api/logs/analyze </dev/null 2>/dev/null | head -c 240; echo; echo RS; timeout 15 curl -s -m 12 http://127.0.0.1:9527/api/evolve/report </dev/null 2>/dev/null | head -c 200; echo; echo AR6_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:32:42Z",
+  "request_id": "1d839f84-3c3d-4f4c-ab6d-2a1ba2f62a34"
+}
