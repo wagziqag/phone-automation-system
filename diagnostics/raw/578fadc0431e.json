@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:16:27Z",
+  "schema_version": "2",
+  "cmd_id": "578fadc0431e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "578fadc0431e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V169D_BEGIN]\n[ID]\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\n[APPOPS]\nSYSTEM_ALERT_WINDOW: allow; time=+40m53s321ms ago; duration=+40m53s328ms\n[A11Y]\ncom.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[WIN]\n7\n[NAVOFF]\nno_nav_off\n[18920]\n111\n[PS]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:16:19Z",
+    "elapsed_ms": 1243,
+    "cmd_sha256": "d2e63c7572b37722",
+    "cmd_len": 708,
+    "cmd_head": "echo [V169D_BEGIN]; echo [ID]; timeout 6 adb shell id 2>/dev"
+  }
+}
