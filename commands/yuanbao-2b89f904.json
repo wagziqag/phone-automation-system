@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P103C_BEGIN; echo KW; cat $HOME/keywords.txt 2>/dev/null|head -8|base64 -w0; echo; echo KW1; timeout 12 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo REPLY; head -c 400 $HOME/reply.json 2>/dev/null|base64 -w0; echo; echo FAST; grep -inE \"工作|下班|回家|生活|scene|mode\" $HOME/fastpath.py 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo YB_P103C_END; echo YB_P103C_SEND_END",
+  "cmd": "echo YB_P103C_BEGIN; echo KW; cat $HOME/keywords.txt 2>/dev/null|head -8|base64 -w0; echo; echo KW1; timeout 12 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo REPLY; head -c 400 $HOME/reply.json 2>/dev/null|base64 -w0; echo; echo FAST; grep -inE \"工作|下班|回家|生活|scene|mode\" $HOME/fastpath.py 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo YB_P103C_END; echo YB_P103C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T08:48:33Z",
+  "request_id": "2b89f904-09c8-4e56-91be-09a77c7c5ced"
+}
