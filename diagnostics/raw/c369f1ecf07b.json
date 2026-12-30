@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:42:58Z",
+  "schema_version": "2",
+  "cmd_id": "c369f1ecf07b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c369f1ecf07b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V158F_BEGIN]\n[V158B_BEGIN]\n[RC] 0\n[O] cp=/data/data/com.termux/files/home/android-sdk/platforms/android-34/android.jar:/data/data/com.termux/files/home/_v\n[O] [1] aapt2 compile\n[O] [2] aapt2 link\n[O] [3] javac\n[O] classes: 253\n[O] [4] d8 (tools 35)\n[O] [4b] verify classes\n[O] OK   RecServer\n[O] OK   RecProbe\n[O] OK   L2DOverlayService\n[O] OK   VoiceService\n[O] OK   GuardService\n[O] [5] package\n[O] packed 410758\n[O] [6] align + sign\n[O] KEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n[O] -rw-------. 1 u0_a264 u0_a264 418877 Dec 30 16:42 /data/data/com.termux/files/home/capsule/build/capsule.apk\n[O] DONE\n[OUT] capsule/build/capsule.apk 418877 sha12 fb0f4f056c23\n[OUT] capsule/build/base.apk 259367 sha12 5950df822db8\n[OUT] capsule/build/dex/classes.dex 323500 sha12 778e703e5485\n[DEX] L2DOverlayService True\n[DEX] CapsuleMenu True\n[DEX] CapsuleView True\n[DEX] MenuStore True\n[DEX] NavActions True\n[DEX] MenuEditActivity True\n[DEX] CtlServer True\n[DEX] PlayServer True\n[DEX] RecServer True\n[DEX] RecProbe True\n[DEX] BootReceiver True\n[DEX] CapsuleAccessibilityService True\n[V158B_END]\nEND\n[V158F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:42:52Z",
+    "elapsed_ms": 13433,
+    "cmd_sha256": "873cdc5b806c9c0f",
+    "cmd_len": 1503,
+    "cmd_head": "echo [V158F_BEGIN]; echo [V158B_BEGIN]; timeout 85 python3 -"
+  }
+}
