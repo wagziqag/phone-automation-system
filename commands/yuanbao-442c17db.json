@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P104K_BEGIN; echo A; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -icE \"joint|action|pose|anim|motion|build_steps|game_spec|room_spec|world_content|phase\"; echo W; grep -icE \"mood|intent|note|greet|scene\" $HOME/worldgen.py 2>/dev/null; echo V; timeout 10 adb exec-out \"dumpsys package com.android.webview 2>/dev/null|grep -m1 versionName\"; echo YB_P104K_END; echo YB_P104K_SEND_END",
+  "cmd": "echo YB_P104K_BEGIN; echo A; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -icE \"joint|action|pose|anim|motion|build_steps|game_spec|room_spec|world_content|phase\"; echo W; grep -icE \"mood|intent|note|greet|scene\" $HOME/worldgen.py 2>/dev/null; echo V; timeout 10 adb exec-out \"dumpsys package com.android.webview 2>/dev/null|grep -m1 versionName\"; echo YB_P104K_END; echo YB_P104K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T09:36:10Z",
+  "request_id": "442c17db-03d5-410c-8d2f-d64a90b71329"
+}
