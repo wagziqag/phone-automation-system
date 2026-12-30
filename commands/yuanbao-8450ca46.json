@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95D_BEGIN; echo TAIL; tail -14 $HOME/linkd.log 2>/dev/null|cut -c1-160; echo CNT; grep -acE \"WAKE|ASR |SAY ->|SAYB|conn from|conn closed|vad early\" $HOME/linkd.log 2>/dev/null; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(200).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -3; echo YB_P95D_END; echo YB_P95D_SEND_END",
+  "cmd": "echo YB_P95D_BEGIN; echo TAIL; tail -14 $HOME/linkd.log 2>/dev/null|cut -c1-160; echo CNT; grep -acE \"WAKE|ASR |SAY ->|SAYB|conn from|conn closed|vad early\" $HOME/linkd.log 2>/dev/null; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(200).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -3; echo YB_P95D_END; echo YB_P95D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:33:52Z",
+  "request_id": "8450ca46-21c6-4589-8b90-2c32b4bf40ea"
+}
