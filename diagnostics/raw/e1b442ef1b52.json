@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:04:53Z",
+  "schema_version": "2",
+  "cmd_id": "e1b442ef1b52",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1b442ef1b52",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "CV2_BEGIN\nPAGE_BYTES 321377 BLOCKS 26 MAIN 120602\nROUTES 178 DATATAB 45\nPANE 1 PARSE 1\nKW autoresearch 3\nKW iteration 2\nKW canary 0\nKW gate 6\nKW bridge 77\nKW evidence 0\nKW seen_delta 3\nKW namespace 0\nRS 2596 0 28153 11 deferred 10246\nEF namespace_bridge_map.json 0\nEF rpc_param_contracts.json 0\nEF gate_chain_report.json 656528\nEF rollout_log.jsonl 0\nEF canary_schedule.json 4229\nCV2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:04:47Z",
+    "elapsed_ms": 261,
+    "cmd_sha256": "ac451016e4c634fc",
+    "cmd_len": 1241,
+    "cmd_head": "echo CV2_BEGIN\ntimeout 35 python3 -c '\nimport re,json,os\nD=\""
+  }
+}
