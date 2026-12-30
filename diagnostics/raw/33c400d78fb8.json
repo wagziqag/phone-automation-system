@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:05:37Z",
+  "schema_version": "2",
+  "cmd_id": "33c400d78fb8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "33c400d78fb8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P98D_BEGIN\nHIT\n/data/data/com.termux/files/home/dl_kokoro.py\n/data/data/com.termux/files/home/ig.sh\nSKILL\n/data/data/com.termux/files/home/crash_log_backup.md\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 19686, \"hits\": 0, \"last_rms\": 64.0, \"vad_rms\": 600}\nA14\n{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/An\nPORTS\n18901:200 18915:200 18918:200 18919:000 18931:200 18201:200 \nYB_P98D_END\nYB_P98D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:05:32Z",
+    "elapsed_ms": 2400,
+    "cmd_sha256": "c4864cebcccc985e",
+    "cmd_len": 598,
+    "cmd_head": "echo YB_P98D_BEGIN; echo HIT; grep -rilE \"ubus|pnshelper|spe"
+  }
+}
