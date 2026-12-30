@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ1_BEGIN\ntimeout 45 python3 -c '\nimport os,time,json\nH=\"/data/data/com.termux/files/home\"\nroots=[H+\"/Sesame-AG\",\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]\nE=lambda s:json.dumps(s,ensure_ascii=True)\nseen={}\nfor R in roots:\n for dp,dn,fn in os.walk(R):\n  if dp.count(\"/\")>9:dn[:]=[];continue\n  for f in fn:\n   if not f.endswith((\".log\",\".jsonl\",\".txt\",\".pcap\",\".har\",\".cap\")):continue\n   p=os.path.join(dp,f)\n   try:\n    st=os.stat(p)\n    if st.st_size<80:continue\n    low=(f+\" \"+dp).lower()\n    tag=\"CAP\" if any(k in low for k in [\"captur\",\"pcap\",\"har\",\"mitm\",\"sniff\",\"dump\"]) else (\"ERR\" if any(k in low for k in [\"err\",\"fail\",\"risk\"]) else (\"RPC\" if \"rpc\" in low else \"LOG\"))\n    key=(tag,f)\n    if key in seen:continue\n    seen[key]=(st.st_size,int(st.st_mtime),p)\n   except:pass\nprint(\"FILES\",len(seen))\nfor (tag,n),(sz,mt,p) in sorted(seen.items(),key=lambda x:-x[1][0])[:38]:\n print(\"F\",tag,n,sz,\"AGE\",int(time.time())-mt,\"|\",E(p)[:150])\n' </dev/null 2>&1 | head -46\necho LJ1_END",
+  "cmd": "echo LJ1_BEGIN\ntimeout 45 python3 -c '\nimport os,time,json\nH=\"/data/data/com.termux/files/home\"\nroots=[H+\"/Sesame-AG\",\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]\nE=lambda s:json.dumps(s,ensure_ascii=True)\nseen={}\nfor R in roots:\n for dp,dn,fn in os.walk(R):\n  if dp.count(\"/\")>9:dn[:]=[];continue\n  for f in fn:\n   if not f.endswith((\".log\",\".jsonl\",\".txt\",\".pcap\",\".har\",\".cap\")):continue\n   p=os.path.join(dp,f)\n   try:\n    st=os.stat(p)\n    if st.st_size<80:continue\n    low=(f+\" \"+dp).lower()\n    tag=\"CAP\" if any(k in low for k in [\"captur\",\"pcap\",\"har\",\"mitm\",\"sniff\",\"dump\"]) else (\"ERR\" if any(k in low for k in [\"err\",\"fail\",\"risk\"]) else (\"RPC\" if \"rpc\" in low else \"LOG\"))\n    key=(tag,f)\n    if key in seen:continue\n    seen[key]=(st.st_size,int(st.st_mtime),p)\n   except:pass\nprint(\"FILES\",len(seen))\nfor (tag,n),(sz,mt,p) in sorted(seen.items(),key=lambda x:-x[1][0])[:38]:\n print(\"F\",tag,n,sz,\"AGE\",int(time.time())-mt,\"|\",E(p)[:150])\n' </dev/null 2>&1 | head -46\necho LJ1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:35:20Z",
+  "request_id": "f7f61819-1b79-4ecc-93bd-aed715396713"
+}
