@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:12:52Z",
+  "schema_version": "2",
+  "cmd_id": "1edc58252e05",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1edc58252e05",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LFFIX_BEGIN\nQ1 1 R1 1\nBACKUP explore_server.py.bak_lffix_1798614758\nPYCOMPILE OK OK_N 1 LINES40000 1 MARK 1\nR /api/rpc/capture/analyze LEN 2979 {\"ok\": true, \"lines_scanned\": 38769, \"ok_n\": 30321, \"err\": 8448, \"unknown\": 1717, \"error_class\": {\"EMPTY_RESPONSE\": 6627, \"UNKNOWN\": 1461, \"RPC_UNSUPPORTED\": 13}, \"top_error_methods\": [{\"method\": \"alipay.antforest.forest.h5.queryFriendHomePage\", \"total\": 1380, \"err\": 749, \"ok\": 631}, {\"method\": \"com.alipay.antiep.finishTask\", \"total\": 781, \"err\": 333, \"ok\": 448}, {\"method\": \"com.alipay.antiep.receiveTaskAward\", \"total\": 563, \"\nR /api/evolve/error_fix LEN 4623 {\"ok\": true, \"ts\": 1798614764562, \"source_count\": 323, \"candidates\": [{\"id\": \"capture:alipay.antforest.forest.h5.queryFriendHomePage\", \"hits\": 0, \"obs_total\": 1380, \"obs_err\": 749, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"capture:com.alipay.antiep.finishTask\", \"hits\": 0, \"obs_total\": 781, \"obs_err\": 333, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"capture:com.alipay.antiep.receiveTaskAward\", \"hit\nR /api/logs/analyze LEN 1883 {\"ok\": true, \"total\": 47, \"by_kind\": {\"OTHER\": 26, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1}, \"capture\": [{\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"bytes\": 4664797, \"age\": 2208}], \"top\": [{\"kind\": \"ERROR\", \"file\": \"fam_seed_miss.log\", \"bytes\": 40597151, \"age\": 2599}, {\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"bytes\": 4664797, \"age\": 2208}, {\"kind\": \"EVO\", \"file\": \"a3_chain_history.jsonl\", \"bytes\": 1762464, \nCFG 200\nLFFIX_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:12:47Z",
+    "elapsed_ms": 9022,
+    "cmd_sha256": "ba9ffbbdfce76637",
+    "cmd_len": 2033,
+    "cmd_head": "echo LFFIX_BEGIN\nP=/data/data/com.termux/files/home/Sesame-A"
+  }
+}
