@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:59:44Z",
+  "schema_version": "2",
+  "cmd_id": "065adeb1710f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "065adeb1710f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V152A_BEGIN]\n[V152A_BEGIN]\n[SRC] linkd.py 627 23155\n[L] 9 M = HOME + '/sherpa-onnx-paraformer-zh-small-2024-03-09'\n[L] 15 SIL_THR = 0.010       # RMS 静音阈值\n[L] 16 SIL_RUN = 5           # 连续 5 帧(0.5s)静音判停\n[L] 18 MAX_SEC = 5.0         # 硬上限\n[L] 28 LLM_URL = 'http://127.0.0.1:18201/v1/chat/completions'\n[L] 39 rec = sherpa_onnx.OfflineRecognizer.from_paraformer(\n[L] 40 paraformer=M + '/model.int8.onnx', tokens=M + '/tokens.txt',\n[L] 43 kws = sherpa_onnx.KeywordSpotter(\n[L] 86 {'role': 'user', 'content': '/no_think ' + ck},\n[L] 94 req = urllib.request.Request(LLM_URL, data=body,\n[L] 126 {'role': 'user', 'content': '/no_think ' + text},\n[L] 133 req = urllib.request.Request(LLM_URL, data=body,\n[L] 259 REPLY_LOCK = threading.Lock()\n[L] 317 if not REPLY_LOCK.acquire(timeout=12):\n[L] 339 log('SAYc -> %s | 0.00s (cache) | utt %.2fs wake2say %.2fs u2say %.2fs -> %d'\n[L] 368 REPLY_LOCK.release()\n[L] 408 log('pcm %d frames (%.0fs audio) from %s' % (pcm_n, pcm_n * 0.1, addr[0]))\n[L] 412 and i_rms(a) > SIL_THR * 1.5:\n[L] 427 if i_rms(a) > SIL_THR:\n[L] 437 log('ASRPOLL err %r' % (_e,))\n[L] 500 if i_rms(fr) < SIL_THR:\n[L] 509 if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n[L] 513 if sil >= SIL_RUN or dur_now >= MAX_SEC:\n[L] 564 elif line.startswith(b'SAYB '):\n[SRC] pcm_stream.py 121 3633\n[L] 4 PORT = 18920\n[L] 7 CACHE = '/sdcard/LX04/tts/cache'      # key = md5(text|1.00)\n[L] 9 TTS = 'http://192.168.43.166:18918/tts?text='   # MI9 端 TTS，Termux 直连\n[L] 21 def cache_path(text):\n[L] 22 return os.path.join(CACHE, hashlib.md5((text + '|1.00').encode('utf-8')).hexdigest() + '.wav')\n[L] 26 \"\"\"从 MI9 18918 直接取 wav 字节（约 0.5-1.2s），完全绕开 sayd 的 synth。\"\"\"\n[L] 39 p = cache_path(text)\n[L] 52 log('cache write fail %r' % (e,))\n[L] 56 log('PLAY %s %.2fs %s' % ('cached' if hit else 'x', time.time() - t0, text))\n[SRC] devbus.py 62 1812\n[L] 9 BASE = \"http://192.168.43.103:18917/dev\"\n[L] 10 TOPICS = [\"cam/+/cmd\", \"cam/+/state\", \"lx04/+/cmd\", \"lx04/+/state\", \"sensor/+/state\"]\n[L] 24 def norm(p):\n[L] 33 def push(kind, state):\n[L] 44 for t in TOPICS:\n[SRC] warm.py 48 1549\n[L] 3 CACHE = '/sdcard/LX04/tts/cache'\n[L] 4 TTS = 'http://192.168.43.166:18918/tts?text='      # MI9（Termux 直连，不经 adb）\n[L] 11 return os.path.join(CACHE, hashlib.md5((t + '|1.00').encode('utf-8')).hexdigest() + '.wav')\n[L] 46 print('warm %-10s %5dms %6dB' % (t, int((time.time() - t0) * 1000), len(d)), flush=True)\n[L] 48 print('DONE hit=%d warm=%d fail=%d total=%d' % (ok, miss, fail, len(os.listdir(CACHE))), flush=True)\n[P] 18920 ('TimeoutError', '')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-sma')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-')\n[P] 18917 (200, 'ok')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 4654, \"hits\": 0, \"last_rms\":')\n[DEV] (200, '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}')\n[V152A_END]\nEND\n[V152A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:59:36Z",
+    "elapsed_ms": 2321,
+    "cmd_sha256": "f2655b7288c648a1",
+    "cmd_len": 1074,
+    "cmd_head": "echo [V152A_BEGIN]; echo [V152A_BEGIN]; timeout 45 python3 -"
+  }
+}
