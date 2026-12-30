@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P98I_BEGIN; echo AR; grep -rilE \"AudioRecord|VOICE_COMMUNICATION|UNPROCESSED\" $HOME/*.py 2>/dev/null|head -6; echo MQ; grep -rilE \"1883|mosquitto\" $HOME/*.py 2>/dev/null|head -6; echo GW; grep -anE \"linkd|pcm_stream|18920\" $HOME/start-gateways.sh 2>/dev/null|head -6|base64 -w0; echo; echo LP; timeout 20 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import socket\nH=bytes([49,50,55,46,48,46,48,46,49]).decode()\nfor p in [18911,18912,18916,18917,18990]:\n s=socket.socket();s.settimeout(1);print(p,s.connect_ex((H,p)));s.close()\\\"\" 2>&1|head -7; echo YB_P98I_END; echo YB_P98I_SEND_END",
+  "cmd": "echo YB_P98I_BEGIN; echo AR; grep -rilE \"AudioRecord|VOICE_COMMUNICATION|UNPROCESSED\" $HOME/*.py 2>/dev/null|head -6; echo MQ; grep -rilE \"1883|mosquitto\" $HOME/*.py 2>/dev/null|head -6; echo GW; grep -anE \"linkd|pcm_stream|18920\" $HOME/start-gateways.sh 2>/dev/null|head -6|base64 -w0; echo; echo LP; timeout 20 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import socket\nH=bytes([49,50,55,46,48,46,48,46,49]).decode()\nfor p in [18911,18912,18916,18917,18990]:\n s=socket.socket();s.settimeout(1);print(p,s.connect_ex((H,p)));s.close()\\\"\" 2>&1|head -7; echo YB_P98I_END; echo YB_P98I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:13:07Z",
+  "request_id": "2940a4a9-6540-4f19-9112-f8f32d02f86e"
+}
