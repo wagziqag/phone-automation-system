@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:11:50Z",
+  "schema_version": "2",
+  "cmd_id": "768f223e4967",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "768f223e4967",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V172G_BEGIN]\n[MATCH] 1\n[CANDS] ['c.startActivity(t);']\n[RESULT] 4460\n[SRC]\n82:                    Bridge.log(c, \"boot termux revive skipped: ZT owns autostart\");\n[BUILD]\n[RC] 0\n  OK   RecProbe\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 410793\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 07:11 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\nca96d9a4e0135a0cc5f12f7bddf7df59bbf1f4e590ea2a947edb5ad1af8f5736  build/capsule.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:11:44Z",
+    "elapsed_ms": 11309,
+    "cmd_sha256": "43bb1f63624322e4",
+    "cmd_len": 768,
+    "cmd_head": "echo [V172G_BEGIN]; python3 -c \"\nimport shutil\np=\\\"$HOME/cap"
+  }
+}
