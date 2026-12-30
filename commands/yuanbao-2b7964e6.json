@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100P5_BEGIN; echo AM; adb shell am start -a android.intent.action.VIEW -d file:///sdcard/LX04/haru_joint_world.html -t text/html 2>&1|head -4; echo FOCUS; adb shell dumpsys activity activities 2>/dev/null|grep -iE \"mResumedActivity|topResumed\"|head -2|cut -c1-140; echo FILE; adb exec-out \"wc -c /sdcard/LX04/haru_joint_world.html\"; echo YB_P100P5_END; echo YB_P100P5_SEND_END",
+  "cmd": "echo YB_P100P5_BEGIN; echo AM; adb shell am start -a android.intent.action.VIEW -d file:///sdcard/LX04/haru_joint_world.html -t text/html 2>&1|head -4; echo FOCUS; adb shell dumpsys activity activities 2>/dev/null|grep -iE \"mResumedActivity|topResumed\"|head -2|cut -c1-140; echo FILE; adb exec-out \"wc -c /sdcard/LX04/haru_joint_world.html\"; echo YB_P100P5_END; echo YB_P100P5_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:30:50Z",
+  "request_id": "2b7964e6-e424-4c73-bcae-dafbc171bcff"
+}
