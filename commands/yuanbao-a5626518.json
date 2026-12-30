@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P109D_BEGIN; echo START; timeout 12 adb shell \"am start -a android.intent.action.VIEW -d file:///sdcard/LX04/haru_joint_world.html -t text/html\" 2>&1|head -4; sleep 3; echo FOCUS; timeout 9 adb exec-out \"dumpsys activity activities 2>/dev/null|grep -m1 mResumedActivity|cut -c1-130\"; echo SCREEN; timeout 15 adb exec-out \"screencap -p\"|base64 -w0; echo; echo YB_P109D_END; echo YB_P109D_SEND_END",
+  "cmd": "echo YB_P109D_BEGIN; echo START; timeout 12 adb shell \"am start -a android.intent.action.VIEW -d file:///sdcard/LX04/haru_joint_world.html -t text/html\" 2>&1|head -4; sleep 3; echo FOCUS; timeout 9 adb exec-out \"dumpsys activity activities 2>/dev/null|grep -m1 mResumedActivity|cut -c1-130\"; echo SCREEN; timeout 15 adb exec-out \"screencap -p\"|base64 -w0; echo; echo YB_P109D_END; echo YB_P109D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:48:28Z",
+  "request_id": "a5626518-16ef-4a71-818d-eb69f509376b"
+}
