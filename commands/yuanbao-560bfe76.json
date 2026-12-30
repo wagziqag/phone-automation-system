@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SSTRUCT_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/assets/explore/feature_mapping.json; T=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json; echo SEC_KEYS $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));s=d[\\\"sections\\\"];print(list(s.keys())[:15])\" </dev/null 2>/dev/null); echo SEC0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));s=d[\\\"sections\\\"];k=list(s.keys())[0];print(k, str(s[k])[:420])\" </dev/null 2>/dev/null); echo TREE_KEYS $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$T\\\"));print(list(d.keys())[:10])\" </dev/null 2>/dev/null); echo TREE_SAMPLE $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$T\\\"));print(str(d)[:300])\" </dev/null 2>/dev/null); echo END",
+  "cmd": "echo SSTRUCT_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/assets/explore/feature_mapping.json; T=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/exploration_tree.json; echo SEC_KEYS $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));s=d[\\\"sections\\\"];print(list(s.keys())[:15])\" </dev/null 2>/dev/null); echo SEC0 $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$F\\\"));s=d[\\\"sections\\\"];k=list(s.keys())[0];print(k, str(s[k])[:420])\" </dev/null 2>/dev/null); echo TREE_KEYS $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$T\\\"));print(list(d.keys())[:10])\" </dev/null 2>/dev/null); echo TREE_SAMPLE $(timeout 10 python3 -c \"import json;d=json.load(open(\\\"$T\\\"));print(str(d)[:300])\" </dev/null 2>/dev/null); echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:16:50Z",
+  "request_id": "560bfe76-ed1d-412a-b41c-2385ad839901"
+}
