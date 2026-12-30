@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:18:14Z",
+  "schema_version": "2",
+  "cmd_id": "1577a567e19c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1577a567e19c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RD2_BEGIN\nKW \"switchTab\" 0\nKW \"showTab\" 0\nKW \"activateTab\" 0\nKW \"data-tab\" 45\nKW \"closest('[data-tab]')\" 2\nKW \"querySelectorAll('[data-tab]')\" 0\nCLICKCTX \"+'/'+(r.total||0);\\n  }).catch(function(){});\\n}\\nfunction refreshAll(){ try{initDryRun();}catch(e){} try{initHookSelect();}catch(e){} try{dynCN();}catch(e){} try{statsCN();}catch(e){} try{evoCN();}catch(e){} try{mcpCN();}catch(e){} }\\ndocument.addEventListener('click',function(ev){\\n  var t=ev.target;\\n  if(t&&t.closest&&t.closest('[data-tab]')) setTimeout(refreshAll,300);\\n},true);\\nsetTimeout(refreshAll,1200);\\nsetTimeout(refreshAll,3000);\\nconsole.log('[v59ui] \\u524d\\u7aef\\u589e\\u5f3a\\u5c42\\u5df2\\u88c5\\u8f7d');\\n})();\\n/* ===== MARVIS_V59UI END ====\nSWPOS -1 \nID dbgV3 2\nID dbgIn 7\nID dbgGo 3\nID dbgFt 3\nID opsC 2\nID opsSt 2\nID opsBody 2\nID opsHd 2\nOPS_ROUTES 32\nOPS_MENU_LINES 33\nRD2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:18:06Z",
+    "elapsed_ms": 145,
+    "cmd_sha256": "3fbbb863f2a9b228",
+    "cmd_len": 992,
+    "cmd_head": "echo RD2_BEGIN\ntimeout 40 python3 -c '\nimport re,json\nD=\"/da"
+  }
+}
