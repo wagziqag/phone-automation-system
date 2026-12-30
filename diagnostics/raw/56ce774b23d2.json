@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T15:03:58Z",
+  "schema_version": "2",
+  "cmd_id": "56ce774b23d2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "56ce774b23d2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V164A_BEGIN]\n[V164A_BEGIN]\nWed Dec 30 23:03:55 CST 2026\n-rw-------. 1 u0_a264 u0_a264 128097 Dec 30 21:46 /data/data/com.termux/files/home/zt_build6_v163.log\n[T]\n64\n> Task :termux-shared:bundleLibCompileToJarDebug\n> Task :app:compileDebugKotlin\n[M]\nMemAvailable:    1320444 kB\n[V164A_END]\n[V164A_END]\nEND\n",
+    "stderr": "cat: /proc/loadavg: Permission denied\n",
+    "timestamp": "2026-12-30T15:03:55Z",
+    "elapsed_ms": 101,
+    "cmd_sha256": "c58eecc7cbd9ac53",
+    "cmd_len": 294,
+    "cmd_head": "echo [V164A_BEGIN]; echo [V164A_BEGIN]; date; ls -l $HOME/zt"
+  }
+}
