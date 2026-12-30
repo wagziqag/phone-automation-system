@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99E_BEGIN; echo DEV; echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGg7Yz1oLkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLDE4OTE3LHRpbWVvdXQ9Mik7Yy5yZXF1ZXN0KCJHRVQiLCIvZGV2Iik7cHJpbnQoYy5nZXRyZXNwb25zZSgpLnJlYWQoKVs6MjIwXSkK | timeout 12 adb exec-out \"base64 -d | /data/data/com.termux/files/usr/bin/python3 -\" 2>&1|head -3; echo SCRIPTS; timeout 10 adb exec-out \"grep -rilE \\\"1883|mosquitto|GOOUUU|esp32s3|mqtt\\\" /data/data/com.termux/files/home/*.py /data/data/com.termux/files/home/*.sh 2>/dev/null|head -12|base64 -w0\"; echo; echo PKG; timeout 8 adb exec-out \"pm list packages 2>/dev/null|grep -i capsule|head -3\"; echo YB_P99E_END; echo YB_P99E_SEND_END",
+  "cmd": "echo YB_P99E_BEGIN; echo DEV; echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGg7Yz1oLkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLDE4OTE3LHRpbWVvdXQ9Mik7Yy5yZXF1ZXN0KCJHRVQiLCIvZGV2Iik7cHJpbnQoYy5nZXRyZXNwb25zZSgpLnJlYWQoKVs6MjIwXSkK | timeout 12 adb exec-out \"base64 -d | /data/data/com.termux/files/usr/bin/python3 -\" 2>&1|head -3; echo SCRIPTS; timeout 10 adb exec-out \"grep -rilE \\\"1883|mosquitto|GOOUUU|esp32s3|mqtt\\\" /data/data/com.termux/files/home/*.py /data/data/com.termux/files/home/*.sh 2>/dev/null|head -12|base64 -w0\"; echo; echo PKG; timeout 8 adb exec-out \"pm list packages 2>/dev/null|grep -i capsule|head -3\"; echo YB_P99E_END; echo YB_P99E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:49:20Z",
+  "request_id": "bd09d26e-312d-437a-a1ac-e5d8cc8f1f98"
+}
