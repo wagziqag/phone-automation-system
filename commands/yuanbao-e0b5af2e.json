@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114T_BEGIN; echo A11Y; timeout 12 adb exec-out \"dumpsys accessibility|grep -E \\\"enabled|Bound services|CapsuleAccessibility|RecognitionService\\\"|head -12\" 2>&1|head -12|base64 -w0; echo; echo SVC; timeout 12 adb exec-out \"dumpsys activity services|grep -E \\\"L2DOverlayService|GuardService|CapsuleAccessibility|ServiceRecord\\\"|head -10\" 2>&1|head -10|base64 -w0; echo; echo LXHEALTH; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCcxMjcuMC4wLjEnLDE4OTE3LHRpbWVvdXQ9MS41KQpjLnJlcXVlc3QoJ0dFVCcsJy9oZWFsdGgnKQpyPWMuZ2V0cmVzcG9uc2UoKQpwcmludChyLnN0YXR1cyxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -2; echo CAPAPK; ls -l $HOME/cap.apk; echo YB_P114T_END; echo YB_P114T_SEND_END",
+  "cmd": "echo YB_P114T_BEGIN; echo A11Y; timeout 12 adb exec-out \"dumpsys accessibility|grep -E \\\"enabled|Bound services|CapsuleAccessibility|RecognitionService\\\"|head -12\" 2>&1|head -12|base64 -w0; echo; echo SVC; timeout 12 adb exec-out \"dumpsys activity services|grep -E \\\"L2DOverlayService|GuardService|CapsuleAccessibility|ServiceRecord\\\"|head -10\" 2>&1|head -10|base64 -w0; echo; echo LXHEALTH; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCcxMjcuMC4wLjEnLDE4OTE3LHRpbWVvdXQ9MS41KQpjLnJlcXVlc3QoJ0dFVCcsJy9oZWFsdGgnKQpyPWMuZ2V0cmVzcG9uc2UoKQpwcmludChyLnN0YXR1cyxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -2; echo CAPAPK; ls -l $HOME/cap.apk; echo YB_P114T_END; echo YB_P114T_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:30:38Z",
+  "request_id": "e0b5af2e-8b2a-4ee5-9309-1a04ab449767"
+}
