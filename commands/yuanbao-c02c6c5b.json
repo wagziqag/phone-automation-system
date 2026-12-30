@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P115E_BEGIN; echo TOOLS; for x in toybox nc ss netstat curl wget python3 base64; do command -v $x >/dev/null && echo \"$x OK\" || echo \"$x MISS\"; done; echo TOYNET; toybox 2>/dev/null|tr \" \" \"\\n\"|grep -E \"^(nc|netstat|ss|curl|wget|ping)$\"; echo LISTEN; grep \" 0A \" /proc/net/tcp /proc/net/tcp6|head -30|cut -c1-118; echo PS; ps -A 2>/dev/null|grep -Ei \"termux|capsule|frida|python|micolauncher|magisk|mosquitto\"|head -22|cut -c1-128; echo YB_P115E_END; echo YB_P115E_SEND_END",
+  "cmd": "echo YB_P115E_BEGIN; echo TOOLS; for x in toybox nc ss netstat curl wget python3 base64; do command -v $x >/dev/null && echo \"$x OK\" || echo \"$x MISS\"; done; echo TOYNET; toybox 2>/dev/null|tr \" \" \"\\n\"|grep -E \"^(nc|netstat|ss|curl|wget|ping)$\"; echo LISTEN; grep \" 0A \" /proc/net/tcp /proc/net/tcp6|head -30|cut -c1-118; echo PS; ps -A 2>/dev/null|grep -Ei \"termux|capsule|frida|python|micolauncher|magisk|mosquitto\"|head -22|cut -c1-128; echo YB_P115E_END; echo YB_P115E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:00:24Z",
+  "request_id": "c02c6c5b-9a1d-4717-854d-b4e5b19dd0f1"
+}
