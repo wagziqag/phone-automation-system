@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:02:54Z",
+  "schema_version": "2",
+  "cmd_id": "6b9074946fd9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6b9074946fd9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P98B_BEGIN\nMUX\nQUlGIFRYIE11eDogQW5hbG9nIE1JQyA+RGlnaXRhbCBNSUMgQWlmIFJ4CkxlZnQgUEdBIE11eDogQ0gwIENIMSA+T1BFTgpSaWdodCBQR0EgTXV4OiBDSDAgQ0gxID5PUEVOCkFJTiBNdXg6ID5JTlQgQURDIEVYVCBBREMKUEdBIENhcHR1cmUgVm9sdW1lOiA1IDUgKGRzcmFuZ2UgMC0+NSkK\nHB\n{\"ts\":1798603362,\"rms\":2,\"peak\":18,\"quiet\":21589,\"thr\":200,\"floor\":60,\"ring\":\"2,2,2,2,2,3,2,3\",\"state\":\"zero\",\"paused\":false}\nRAW\nLP\n  File \"<string>\", line 4\n    c=h.HTTPConnection(127.0.0.1,p,timeout=1);c.request(GET,/health);r=c.getresponse();print(p,r.status);c.close()\n                       ^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\nYB_P98B_END\nYB_P98B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:02:44Z",
+    "elapsed_ms": 1451,
+    "cmd_sha256": "9316cdeb028842fd",
+    "cmd_len": 865,
+    "cmd_head": "echo YB_P98B_BEGIN; echo MUX; timeout 8 adb exec-out \"tinymi"
+  }
+}
