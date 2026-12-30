@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "ccf25bc30604",
+  "id": "1765e5dc5e3a",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "S2_BEGIN\nDRY\nSWFIX2_BEGIN confirm=False\nPY_BYTES               334092\nA1                     1\nA2                     1\nDELTA                  353\nHAS_DECL               2\nHAS_RESULT             1\nRESULT                 DRY_ONLY_OK\nSWFIX2_END\nCONFIRM\nSWFIX2_BEGIN confirm=True\nPY_BYTES               334092\nA1                     1\nA2                     1\nDELTA                  353\nHAS_DECL               2\nHAS_RESULT             1\nBACKUP                 explore_server.py.bak_swfix2_1798597008\nWROTE_BYTES            334445\nRESULT                 PATCHED\nPYCOMPILE\nRC 0\nAUDIT_FIX 0\nTraceback (most recent call last):\n  File \"<string>\", line 18, in <module>\n    p=subprocess.Popen(['python3','-u','explore_server.py'],cwd=D,start_new_session=True,stdout=open(D+'/srv_restart.log','w'),stderr=subprocess.STDOUT)\n                                                                                                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 30] Read-only file system: '/srv_restart.log'\nOLD [15253]\nPING 000\nCFG 000\nSAVE_BEFORE 0\n\nSAVE_AFTER 0\nPAGE_V2 0\nS2_END\n",
-  "output_b64": "UzJfQkVHSU4KRFJZClNXRklYMl9CRUdJTiBjb25maXJtPUZhbHNlClBZX0JZVEVTICAgICAgICAgICAgICAgMzM0MDkyCkExICAgICAgICAgICAgICAgICAgICAgMQpBMiAgICAgICAgICAgICAgICAgICAgIDEKREVMVEEgICAgICAgICAgICAgICAgICAzNTMKSEFTX0RFQ0wgICAgICAgICAgICAgICAyCkhBU19SRVNVTFQgICAgICAgICAgICAgMQpSRVNVTFQgICAgICAgICAgICAgICAgIERSWV9PTkxZX09LClNXRklYMl9FTkQKQ09ORklSTQpTV0ZJWDJfQkVHSU4gY29uZmlybT1UcnVlClBZX0JZVEVTICAgICAgICAgICAgICAgMzM0MDkyCkExICAgICAgICAgICAgICAgICAgICAgMQpBMiAgICAgICAgICAgICAgICAgICAgIDEKREVMVEEgICAgICAgICAgICAgICAgICAzNTMKSEFTX0RFQ0wgICAgICAgICAgICAgICAyCkhBU19SRVNVTFQgICAgICAgICAgICAgMQpCQUNLVVAgICAgICAgICAgICAgICAgIGV4cGxvcmVfc2VydmVyLnB5LmJha19zd2ZpeDJfMTc5ODU5NzAwOApXUk9URV9CWVRFUyAgICAgICAgICAgIDMzNDQ0NQpSRVNVTFQgICAgICAgICAgICAgICAgIFBBVENIRUQKUFlDT01QSUxFClJDIDAKQVVESVRfRklYIDAKVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAxOCwgaW4gPG1vZHVsZT4KICAgIHA9c3VicHJvY2Vzcy5Qb3BlbihbJ3B5dGhvbjMnLCctdScsJ2V4cGxvcmVfc2VydmVyLnB5J10sY3dkPUQsc3RhcnRfbmV3X3Nlc3Npb249VHJ1ZSxzdGRvdXQ9b3BlbihEKycvc3J2X3Jlc3RhcnQubG9nJywndycpLHN0ZGVycj1zdWJwcm9jZXNzLlNURE9VVCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfn5+fl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eCk9TRXJyb3I6IFtFcnJubyAzMF0gUmVhZC1vbmx5IGZpbGUgc3lzdGVtOiAnL3Nydl9yZXN0YXJ0LmxvZycKT0xEIFsxNTI1M10KUElORyAwMDAKQ0ZHIDAwMApTQVZFX0JFRk9SRSAwCgpTQVZFX0FGVEVSIDAKUEFHRV9WMiAwClMyX0VORAo=",
+  "output": "RECOVER_BEGIN\nNEW_PID 25384\nPING 200\nCFG 200\nPAGE_V2 1\nCFG_RAIL railAck\": false\nRECOVER_END\n",
+  "output_b64": "UkVDT1ZFUl9CRUdJTgpORVdfUElEIDI1Mzg0ClBJTkcgMjAwCkNGRyAyMDAKUEFHRV9WMiAxCkNGR19SQUlMIHJhaWxBY2siOiBmYWxzZQpSRUNPVkVSX0VORAo=",
   "stderr": "",
-  "received_at": "2026-12-30T02:16:57Z",
+  "received_at": "2026-12-30T02:18:50Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
