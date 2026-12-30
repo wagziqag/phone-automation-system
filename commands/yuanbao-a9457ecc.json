@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo EXP_SW_BEGIN; H=/data/data/com.termux/files/home; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; D=$H/Sesame-AG/serve-debug; J=$H/Sesame-AG/app/src/main/java; echo \"--- LIVE_CFG ---\"; timeout 10 cat $S/config/explore_config.json </dev/null 2>/dev/null | head -60; echo \"--- SCHEMA_LINES ---\"; timeout 10 grep -nE \"\\\"(explore_|webUi|canary|research|auto)[A-Za-z_]*\\\"[[:space:]]*:[[:space:]]*\\{\" $D/explore_server.py </dev/null 2>/dev/null | head -40; echo \"--- JAVA_CFG_HITS ---\"; timeout 12 grep -rlE \"explore_rpc_observe|explore_registry|explore_version_adapter|explore_telemetry|explore_dex_probe|explore_rail_ack\" $J </dev/null 2>/dev/null | head -12; echo EXP_SW_END",
+  "cmd": "echo EXP_SW_BEGIN; H=/data/data/com.termux/files/home; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; D=$H/Sesame-AG/serve-debug; J=$H/Sesame-AG/app/src/main/java; echo \"--- LIVE_CFG ---\"; timeout 10 cat $S/config/explore_config.json </dev/null 2>/dev/null | head -60; echo \"--- SCHEMA_LINES ---\"; timeout 10 grep -nE \"\\\"(explore_|webUi|canary|research|auto)[A-Za-z_]*\\\"[[:space:]]*:[[:space:]]*\\{\" $D/explore_server.py </dev/null 2>/dev/null | head -40; echo \"--- JAVA_CFG_HITS ---\"; timeout 12 grep -rlE \"explore_rpc_observe|explore_registry|explore_version_adapter|explore_telemetry|explore_dex_probe|explore_rail_ack\" $J </dev/null 2>/dev/null | head -12; echo EXP_SW_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:04:42Z",
+  "request_id": "a9457ecc-3dd9-4be8-9874-bb498dcf89c5"
+}
