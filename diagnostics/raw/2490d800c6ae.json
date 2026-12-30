@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:46:05Z",
+  "schema_version": "2",
+  "cmd_id": "2490d800c6ae",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2490d800c6ae",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P109B_BEGIN\nFILE\n-rw-rw---- 1 root sdcard_rw 7545 2026-12-30 13:29 /sdcard/LX04/haru_joint_world.html\n291a0fafe50c\nSURF\n    mNumWindow=3 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Surface(name=)] mAlertWindowSurfaces=[Surface(name=), Surface(name=)] mC\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@e\n    mNumWindow=4 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@4\nFOCUS\n    mResumedActivity: ActivityRecord{6506250 u0 com.xiaomi.micolauncher/.module.lockscreen.LockScreenActivity t7349}\nL2D\n1\nUP\n8452.30 10972.86\nYB_P109B_END\nYB_P109B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:46:00Z",
+    "elapsed_ms": 800,
+    "cmd_sha256": "4b839f1d4bd9588b",
+    "cmd_len": 637,
+    "cmd_head": "echo YB_P109B_BEGIN; echo FILE; timeout 9 adb exec-out \"ls -"
+  }
+}
