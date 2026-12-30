@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V156C_BEGIN]; echo [V156C_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\ncands=[\"capsule/src\",\"capsule_clean_v105/src\",\"capsule/app/src/main/java\",\"zt-src/app/src/main/java\",\"zt-src/terminal-emulator/src/main/java\"]\nfor c in cands:\n p=H+\"/\"+c\n if not os.path.isdir(p):continue\n js=[]\n for base,ds,fs in os.walk(p):\n  for f in fs:\n   if f.endswith(\".java\"):js.append((f,os.path.getsize(base+\"/\"+f)))\n print(\"[TREE]\",c,len(js))\n print(\"[NAMES]\",sorted(x[0] for x in js)[:60])\nK=(\"MenuStore\",\"navDo\",\"NavActions\",\"VoiceService\",\"VoiceHook\",\"VoskWakeReceiver\",\"PlayServer\",\"CtlServer\",\"L2DOverlayService\",\"PermProbe\",\"BootReceiver\",\"SettingsActivity\")\nfor f,_ in js[:200]:\n if f.replace(\".java\",\"\") in K:print(\"[KEY]\",f,_)\n' </dev/null; echo [V156C_END]; echo END; echo [V156C_END]; echo END"
+}
