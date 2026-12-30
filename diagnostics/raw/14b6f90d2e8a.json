@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:40:29Z",
+  "schema_version": "2",
+  "cmd_id": "14b6f90d2e8a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "14b6f90d2e8a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LJ2_BEGIN\nLOC rpc_observations.jsonl 1 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/rpc_observations.jsonl\"]\nLOC autofix_cron.log 1 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/autofix_cron.log\"]\nLOC auto_research_evidence.jsonl 1 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/auto_research_evidence.jsonl\"]\nLOC research_history.jsonl 1 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/research_history.jsonl\"]\nLOC rpc_risk_shadow.jsonl 1 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/rpc_risk_shadow.jsonl\"]\nLOC evidence_ledger.jsonl 2 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/evidence_ledger.jsonl\"]\nLOC fam_seed_miss.log 1 [\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/fam_seed_miss.log\"]\nCONSUME rpc_observations 9\nCONSUME autofix_cron 0\nCONSUME auto_research_evidence 0\nCONSUME research_history 0\nCONSUME evidence_ledger 3\nCONSUME /api/log/rpc 2\nCONSUME def api_log 0\nCONSUME log_path 6\nLOGRPC_CTX \"/api/log/rpc \\u975e\\u7a7a\\u3002\\\"\\\"\\\"\\n    dest = os.path.join(share, \\\"rpc\\\", \\\"rpc_stats.json\\\")\\n    cur = load_json(dest, {}) or {}\\n    if cur.get(\\\"total\\\"):\\n        return cur\\n    tel = load_json(os.path.join(share, \\\"state\\\", \\\"telemetry.json\\\"), {}) or {}\\n    per = tel.get(\\\"perMethod\\\") or tel.get(\\\"perModule\\\") or\nLJ2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:40:22Z",
+    "elapsed_ms": 37884,
+    "cmd_sha256": "d0cdc72ca8e493ec",
+    "cmd_len": 900,
+    "cmd_head": "echo LJ2_BEGIN\ntimeout 40 python3 -c '\nimport os,json\nD=\"/da"
+  }
+}
