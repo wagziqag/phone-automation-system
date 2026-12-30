@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110H_BEGIN; echo REFS; grep -rln \"18917\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -14|base64 -w0; echo; echo GW; grep -n \"18917\" $HOME/start-gateways.sh 2>/dev/null|head -5|cut -c1-140|base64 -w0; echo; echo YB_P110H_END; echo YB_P110H_SEND_END",
+  "cmd": "echo YB_P110H_BEGIN; echo REFS; grep -rln \"18917\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -14|base64 -w0; echo; echo GW; grep -n \"18917\" $HOME/start-gateways.sh 2>/dev/null|head -5|cut -c1-140|base64 -w0; echo; echo YB_P110H_END; echo YB_P110H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:13:35Z",
+  "request_id": "8f769400-fda9-44e3-a2d9-c2303e845854"
+}
