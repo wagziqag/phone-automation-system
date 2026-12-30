@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:59:37Z",
+  "schema_version": "2",
+  "cmd_id": "ec0939e39855",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ec0939e39855",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V154A_BEGIN]\n[V154A_BEGIN]\n[P] 18920 ('TimeoutError', '')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"n')\n[P] 18917 (200, 'ok')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 6155, \"hits\": 0, \"last_rms\": 158.2, \"vad_rms\": 6')\n[P] 1883 ('RemoteDisconnected', '')\n[P] 18919 ('URLError', '')\n[P] 18911 ('URLError', '')\n[P] 18912 ('URLError', '')\n[LINKD] 2856 128089\n[K] SAYB 15 ['09:38:19 SAYB -> 在 to 2 conn(s)', '09:42:19 SAYB -> 在 to 2 conn(s)']\n[K] SAYc 2 ['12:51:28 SAYc -> 为什么电脑很冷？因为它开着窗。 | 0.00s (cache) | utt 1.60s -> 2', '13:00:59 SAYc -> 地球到月球约384400千米。 | 0.00s (cache) | utt 0.00s -> 1']\n[K] EV_PLAY 0 []\n[K] WAKE_ASR 47 ['13:51:11 WAKE_ASR 豆豆豆包', '13:52:17 WAKE_ASR 豆豆豆包']\n[K] ASRPOLL err 55 ['12:30:54 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")', '12:30:55 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")']\n[K] pcm  438 ['14:50:01 pcm 600 frames (60s audio) from 192.168.43.103', '14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103']\n[K] REPLY_LOCK 0 []\n[K] cooldown 0 []\n[K] mutex 0 []\n[K] PLAYED 0 []\n[K] WOKE 0 []\n[K] say 151 ['13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1', '13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[K] think 27 ['12:36:30 SAY -> 我看不到外面哦 | think 0.00s | utt 1.80s wake2say 0.10s -> 2 conn(s)', '12:37:52 SAY -> 地球到月球约384400公里。 | think 3.53s | utt 2.20s wake2say 0.08s -> 2 conn(s)']\n[V154A_END]\nEND\n[V154A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:59:34Z",
+    "elapsed_ms": 2273,
+    "cmd_sha256": "5c1be511ccd1b3c6",
+    "cmd_len": 835,
+    "cmd_head": "echo [V154A_BEGIN]; echo [V154A_BEGIN]; timeout 45 python3 -"
+  }
+}
