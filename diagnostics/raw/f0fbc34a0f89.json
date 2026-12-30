@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:08:48Z",
+  "schema_version": "2",
+  "cmd_id": "f0fbc34a0f89",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f0fbc34a0f89",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V143A_BEGIN]\n[V143A_BEGIN]\n[KW] kws-model/keywords.txt 'd òu b āo d òu b āo :1.2 #0.18 @豆包豆包\\n'\n[KW] lx04voice/keywords.txt 'd òu b āo d òu b āo @豆包豆包\\nx iǎo d òu b āo @小豆包\\n'\n[LINKD] 221\n[L] 82 wake = False\n[L] 87 t_wake = 0.0\n[L] 105 if not wake:\n[L] 112 r = kws.get_result(st)\n[L] 114 log('WAKE %s' % r)\n[L] 116 conn.sendall(('EV WAKE %s\\n' % r).encode())\n[L] 119 wake = True\n[L] 120 t_wake = time.time()\n[L] 125 while len(seg) >= FRAME and wake:\n[L] 133 wake = False\n[L] 136 wake = False\n[L] 138 if not wake:\n[L] 158 log('SAY -> %s (utt %.2fs wake2say %.2fs)' % (rep, dur, time.time() - t_wake))\n[L] 163 elif line.startswith(b'SAYB '):\n[L] 175 log('SAYB -> %s to %d conn(s)' % (txt, n))\n[L] 186 if wake and len(buf) / SR >= MIN_SEC:\n[KWS_SRV]\n[L] 8 → capsule CtlServer /pcm → 页面 JS 每 200ms 拉取 → POST 到这里\n[L] 16 POST http://<lx04>:18917/dev?kind=wake&state=doubao\n[L] 21 ~/kws-model/{tokens.txt,encoder.onnx,decoder.onnx,joiner.onnx,keywords.txt}\n[L] 48 need = [\"tokens.txt\", \"encoder.onnx\", \"decoder.onnx\", \"joiner.onnx\", \"keywords.txt\"]\n[L] 60 keywords_file=os.path.join(model_dir, \"keywords.txt\"),\n[L] 62 keywords_score=1.0,\n[L] 63 keywords_threshold=0.25,\n[L] 76 url = \"http://%s/dev?kind=wake&state=%s\" % (lx04, state)\n[L] 89 def __init__(self, kws, lx04, vad_rms=600, vad_ms=600, cooldown=2.5):\n[L] 94 self.cooldown = cooldown\n[L] 101 self.hits = 0\n[L] 104 self.last_hit_at = 0.0\n[L] 125 r = self.kws.get_result(self.stream)\n[L] 129 self._hit(str(text).strip())\n[L] 139 self._hit(\"vad\")\n[L] 141 def _hit(self, text):\n[HEALTH] {\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 8239, \"hits\": 0, \"last_rms\": 249.4, \"vad_rms\": 600}\n[V143A_END]\nEND\n[V143A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:08:41Z",
+    "elapsed_ms": 272,
+    "cmd_sha256": "ea70b91197075641",
+    "cmd_len": 1211,
+    "cmd_head": "echo [V143A_BEGIN]; echo [V143A_BEGIN]; timeout 45 python3 -"
+  }
+}
