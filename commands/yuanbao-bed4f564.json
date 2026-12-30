@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P113I_BEGIN; echo LXASSETS; timeout 12 adb exec-out \"find /sdcard/LX04 /sdcard/Download /data/local/tmp -maxdepth 4 -type f \\( -iname \\\"*.glb\\\" -o -iname \\\"*.vrm\\\" -o -iname \\\"behaviors.json\\\" -o -iname \\\"pet.json\\\" \\) 2>/dev/null|head -12\"|base64 -w0; echo; echo LXHEALTH; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCcxMjcuMC4wLjEnLDE4OTE3LHRpbWVvdXQ9MS41KQpjLnJlcXVlc3QoJ0dFVCcsJy9oZWFsdGgnKQpyPWMuZ2V0cmVzcG9uc2UoKQpwcmludChyLnN0YXR1cyxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -2; echo YB_P113I_END; echo YB_P113I_SEND_END",
+  "cmd": "echo YB_P113I_BEGIN; echo LXASSETS; timeout 12 adb exec-out \"find /sdcard/LX04 /sdcard/Download /data/local/tmp -maxdepth 4 -type f \\( -iname \\\"*.glb\\\" -o -iname \\\"*.vrm\\\" -o -iname \\\"behaviors.json\\\" -o -iname \\\"pet.json\\\" \\) 2>/dev/null|head -12\"|base64 -w0; echo; echo LXHEALTH; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCcxMjcuMC4wLjEnLDE4OTE3LHRpbWVvdXQ9MS41KQpjLnJlcXVlc3QoJ0dFVCcsJy9oZWFsdGgnKQpyPWMuZ2V0cmVzcG9uc2UoKQpwcmludChyLnN0YXR1cyxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -2; echo YB_P113I_END; echo YB_P113I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:17:46Z",
+  "request_id": "bed4f564-93ea-48e5-b231-497c30090089"
+}
