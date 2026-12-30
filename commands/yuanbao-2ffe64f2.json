@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110B_BEGIN; echo ROUTES; grep -rnE \"/desk|/world|/dev|/dump|unknown|err|u.path|getPath\" $HOME/capsule/src $HOME/capsule_clean_v105/src 2>/dev/null|grep -iE \"ctlserver|route|path|unknown|desk|world\"|head -18|cut -c1-150|base64 -w0; echo; echo SRCSTRUCT; find $HOME/capsule_clean_v105/src -maxdepth 6 -type f 2>/dev/null|head -18|base64 -w0; echo; echo YB_P110B_END; echo YB_P110B_SEND_END",
+  "cmd": "echo YB_P110B_BEGIN; echo ROUTES; grep -rnE \"/desk|/world|/dev|/dump|unknown|err|u.path|getPath\" $HOME/capsule/src $HOME/capsule_clean_v105/src 2>/dev/null|grep -iE \"ctlserver|route|path|unknown|desk|world\"|head -18|cut -c1-150|base64 -w0; echo; echo SRCSTRUCT; find $HOME/capsule_clean_v105/src -maxdepth 6 -type f 2>/dev/null|head -18|base64 -w0; echo; echo YB_P110B_END; echo YB_P110B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:03:07Z",
+  "request_id": "2ffe64f2-a44b-479a-9352-6589f247e7de"
+}
