@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:15:10Z",
+  "schema_version": "2",
+  "cmd_id": "b3fcdd67a8bf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b3fcdd67a8bf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V147E_BEGIN]\n[V147E_BEGIN]\n[TCP_DIRECT] 171 ['12:09:32 pcm 2400 frames (240s audio) from 192.168.43.103', '12:11:19 pcm 600 frames (60s audio) from 192.168.43.103', '12:12:50 pcm 600 frames (60s audio) from 192.168.43.103', '12:13:50 pcm 1200 frames (120s audio) from 192.168.43.103']\n[WAKE_ASR] 19\n[SAYB] 15\n[EV_PLAY] 157\n[LINKD_SRC] 448\n[L] 27 # ---- MI9 本地模型（llama-server / Qwen3）----\n[L] 224 log('SAY -> %s | think %.2fs | utt %.2fs wake2say %.2fs -> %d conn(s)'\n[L] 232 def handle(conn, addr):\n[L] 233 log('conn from %s' % (addr,))\n[L] 235 CONNS.append(conn)\n[L] 236 conn.settimeout(None)\n[L] 237 rf = conn.makefile('rb')\n[L] 267 log('pcm %d frames (%.0fs audio) from %s' % (pcm_n, pcm_n * 0.1, addr[0]))\n[L] 299 conn.sendall(('EV WAKE_ASR %s\\n' % _t).encode('utf-8'))\n[L] 323 conn.sendall(('EV WAKE %s\\n' % r).encode())\n[L] 364 threading.Thread(target=do_reply,\n[L] 375 conn.sendall(b'PONG\\n')\n[L] 381 if c2 is conn:\n[L] 388 log('SAYB -> %s to %d conn(s)' % (txt, n))\n[L] 391 conn.sendall(('SAY %s\\n' % txt).encode('utf-8'))\n[L] 395 threading.Thread(target=do_reply,\n[L] 407 log('NATIVE_SAY -> %d conn(s)' % n)\n[L] 413 log('conn err ' + str(e))\n[L] 416 if conn in CONNS:\n[L] 417 CONNS.remove(conn)\n[L] 419 conn.close()\n[L] 422 log('conn closed %s' % (addr,))\n[V147E_END]\nEND\n[V147E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:15:02Z",
+    "elapsed_ms": 72,
+    "cmd_sha256": "d7e1d5db91b2dd81",
+    "cmd_len": 821,
+    "cmd_head": "echo [V147E_BEGIN]; echo [V147E_BEGIN]; timeout 45 python3 -"
+  }
+}
