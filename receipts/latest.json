@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "442c0172a569",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "[V151E_BEGIN]\n[V151E_BEGIN]\n[CROSS_DEV] (200, '{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}')\n[P] 18990 ('URLError', '')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 3021, \"hits\": 0, \"last_rms\": 50.7, \"vad_rms\": 600}')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true, \"data_cla')\n[P] 1883 ('RemoteDisconnected', '')\n[P] 18917 (200, 'ok')\n[F] hb.json -1\n[F] linkd.log 116088\n[F] devbus.log -1\n[F] wakeguard.on 0\n[F] keywords.txt.bak_xiaoai -1\n[F] devbus.py 1812\n[V151E_END]\nEND\n[V151E_END]\nEND\n",
-  "output_b64": "W1YxNTFFX0JFR0lOXQpbVjE1MUVfQkVHSU5dCltDUk9TU19ERVZdICgyMDAsICd7Im9rIjp0cnVlLCJzZXEiOjAsImtpbmQiOiJub25lIiwic3RhdGUiOiJpZGxlIiwidHMiOjB9JykKW1BdIDE4OTkwICgnVVJMRXJyb3InLCAnJykKW1BdIDE5MDUwICgyMDAsICd7Im9rIjogdHJ1ZSwgInN2YyI6ICJseDA0LWt3cyIsICJtb2RlIjogImt3cyIsICJjaHVua3MiOiAzMDIxLCAiaGl0cyI6IDAsICJsYXN0X3JtcyI6IDUwLjcsICJ2YWRfcm1zIjogNjAwfScpCltQXSAxODkxNCAoMjAwLCAneyJvayI6IHRydWUsICJzdmMiOiAibHgwNC1hc3JkIiwgInZlciI6IDMsICJwb3J0IjogMTg5MTQsICJtb2RlbCI6ICJwYXJhZm9ybWVyLXpoLXNtYWxsIiwgInNyYyI6ICJjYXBzdWxlLXNlZyIsICJwY20iOiAiL3NkY2FyZC9BbmRyb2lkL2RhdGEvY29tLmx4MDQuJykKW1BdIDE4OTE4ICgyMDAsICdvaycpCltQXSAxODIwMSAoMjAwLCAneyJzdGF0dXMiOiJvayJ9JykKW1BdIDE4OTAxICgyMDAsICd7Im9rIjogdHJ1ZSwgImFsaXZlX3RpZXJzIjogWyJ0aWVyMC1kc2giLCAidGllcjMtbGxtNyIsICJ0aWVyMy1wb2xsaW5hdGlvbnMiLCAidGllcjMtb3ZoIl0sICJ0aWVycyI6IFt7Im5hbWUiOiAidGllcjAtZHNoIiwgImVuYWJsZWQiOiB0cnVlLCAiZGF0YV9jbGEnKQpbUF0gMTg4MyAoJ1JlbW90ZURpc2Nvbm5lY3RlZCcsICcnKQpbUF0gMTg5MTcgKDIwMCwgJ29rJykKW0ZdIGhiLmpzb24gLTEKW0ZdIGxpbmtkLmxvZyAxMTYwODgKW0ZdIGRldmJ1cy5sb2cgLTEKW0ZdIHdha2VndWFyZC5vbiAwCltGXSBrZXl3b3Jkcy50eHQuYmFrX3hpYW9haSAtMQpbRl0gZGV2YnVzLnB5IDE4MTIKW1YxNTFFX0VORF0KRU5ECltWMTUxRV9FTkRdCkVORAo=",
-  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 14, in <module>\n    t=open(\"/proc/net/tcp\",encoding=\"utf-8\",errors=\"replace\").read()\n      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied: '/proc/net/tcp'\n",
-  "received_at": "2026-12-30T05:19:40Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "09ca566fe182",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-30T05:25:16Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
