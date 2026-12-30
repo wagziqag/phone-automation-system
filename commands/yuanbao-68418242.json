@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RB1_BEGIN; echo ID=$(timeout 8 id </dev/null 2>/dev/null | cut -c1-60); echo SULS=$(timeout 8 ls -l /system/bin/su /debug_ramdisk/su /sbin/su 2>/dev/null | tr \"\\n\" \";\"); echo SYSU=$(timeout 10 /system/bin/su -c \"id -u\" </dev/null 2>&1 | head -1); echo RISH=$(timeout 8 command -v rish </dev/null 2>/dev/null || echo NONE); echo RB1_END",
+  "cmd": "echo RB1_BEGIN; echo ID=$(timeout 8 id </dev/null 2>/dev/null | cut -c1-60); echo SULS=$(timeout 8 ls -l /system/bin/su /debug_ramdisk/su /sbin/su 2>/dev/null | tr \"\\n\" \";\"); echo SYSU=$(timeout 10 /system/bin/su -c \"id -u\" </dev/null 2>&1 | head -1); echo RISH=$(timeout 8 command -v rish </dev/null 2>/dev/null || echo NONE); echo RB1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:58:59Z",
+  "request_id": "68418242-5925-407c-9399-91a32e539606"
+}
