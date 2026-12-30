@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V161K_BEGIN]; echo [V161K_BEGIN]; adb -s 192.168.43.103:5555 shell \"pm list packages -3 | grep -i termux; ls -l /data/data/com.termux/files/usr/bin/termux-microphone-record; /data/data/com.termux/files/usr/bin/termux-microphone-record -f /sdcard/MiKO/k.wav -l 1; ls -l /sdcard/MiKO/k.wav\"; echo [V161K_END]; echo [V161K_END]; echo END"
+}
