@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo P0EB\ntimeout 25 python3 -c '\nL=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\",errors=\"replace\").read().splitlines()\nfor k in [\"def rpc_health\",\"feed_age_s\",\"empty_response_count\",\"throttle_state\",\"MARVIS_HALT\",\"def _v29_state_file\",\"degrade\"]:\n print(\"F\",k,[j+1 for j,x in enumerate(L) if k in x][:8])\nfor i in range(4857,4800,-1):\n if i<len(L) and L[i].lstrip().startswith(\"def \"):print(\"RISKDEF\",i+1,L[i][:110]);break\n' </dev/null 2>&1 | head -12\necho P0EE",
+  "cmd": "echo P0EB\ntimeout 25 python3 -c '\nL=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\",errors=\"replace\").read().splitlines()\nfor k in [\"def rpc_health\",\"feed_age_s\",\"empty_response_count\",\"throttle_state\",\"MARVIS_HALT\",\"def _v29_state_file\",\"degrade\"]:\n print(\"F\",k,[j+1 for j,x in enumerate(L) if k in x][:8])\nfor i in range(4857,4800,-1):\n if i<len(L) and L[i].lstrip().startswith(\"def \"):print(\"RISKDEF\",i+1,L[i][:110]);break\n' </dev/null 2>&1 | head -12\necho P0EE",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:38:21Z",
+  "request_id": "d7d92a16-f989-4997-9c41-93c0a731684d"
+}
