@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:16:15Z",
+  "schema_version": "2",
+  "cmd_id": "b6ee989348cc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b6ee989348cc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V151C_BEGIN]\n[V151C_BEGIN]\n[LX_F] /sdcard/LX04/wake.req ls: /sdcard/LX04/wake.req: No such file or directory\n[LX_F] /sdcard/LX04/mosquitto.conf ls: /sdcard/LX04/mosquitto.conf: No such file or directory\n[LX_F] /sdcard/MiKO/pcm.raw ls: /sdcard/MiKO/pcm.raw: No such file or directory\n[LX_F] /sdcard/MiKO/hb.json ls: /sdcard/MiKO/hb.json: No such file or directory\n[CAPSULE] ['package:/data/app/com.lx04.capsule-lgBH4ud-VlC3lmgWGJLexA==/base.apk=com.lx04.capsule']\n[PS] mosquitto 0\n[PS] micolauncher 2\n[PS] kwsd2 0\n[PS] mico_aivs_lab 0\n[TINYMIX] ['17\\tINT\\t2\\tPGA Capture Volume                       5 5', '73\\tENUM\\t1\\tLeft PGA Mux                             OPEN', '74\\tENUM\\t1\\tRight PGA Mux                            OPEN', '75\\tENUM\\t1\\tAIF TX Mux                               Digital MIC']\n[V151C_END]\nEND\n[V151C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:16:12Z",
+    "elapsed_ms": 2375,
+    "cmd_sha256": "77d37bc4f1556104",
+    "cmd_len": 944,
+    "cmd_head": "echo [V151C_BEGIN]; echo [V151C_BEGIN]; timeout 45 python3 -"
+  }
+}
