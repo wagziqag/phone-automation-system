@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T09:00:38Z",
+  "schema_version": "2",
+  "cmd_id": "ba4065d67f84",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ba4065d67f84",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V159F_BEGIN]\n[V159F_BEGIN]\n[ROOT] capsule/src\n[J] BootReceiver.java 4416 [('mode', 1)]\n[J] CtlServer.java 69604 [('mode', 4), ('world.json', 1)]\n[J] HookGuard.java 4752 [('MicoLauncher', 1), ('launcher', 2)]\n[J] L2DOverlayService.java 64772 [('launcher', 1), ('mode', 22), ('world.json', 4)]\n[J] L2DStage.java 33951 [('mode', 9)]\n[J] LauncherCmd.java 4339 [('MicoLauncher', 2), ('launcher', 5)]\n[J] MenuEditActivity.java 45485 [('work', 4), ('mode', 28)]\n[J] ModelPreviewActivity.java 6009 [('mode', 15)]\n[J] ModelStore.java 13179 [('mode', 11)]\n[J] PanelActivity.java 9056 [('mode', 9)]\n[J] SettingsActivity.java 49856 [('mode', 15)]\n[J] VoiceService.java 15413 [('work', 3)]\n[J] VoskBridge.java 2852 [('mode', 6)]\n[J] VoskWakeReceiver.java 1020 [('mode', 2)]\n[N] 14\n[ROOT] capsule_clean_v105/src\n[J] BootReceiver.java 4703 [('mode', 1)]\n[J] CtlServer.java 69604 [('mode', 4), ('world.json', 1)]\n[J] FaceActivity.java 51955 [('mode', 1)]\n[J] L2DOverlayService.java 58661 [('launcher', 1), ('mode', 22), ('world.json', 4)]\n[J] L2DStage.java 33951 [('mode', 9)]\n[J] LauncherCmd.java 4339 [('MicoLauncher', 2), ('launcher', 5)]\n[J] MenuEditActivity.java 45485 [('work', 4), ('mode', 28)]\n[J] ModelPreviewActivity.java 6009 [('mode', 15)]\n[J] ModelStore.java 13179 [('mode', 11)]\n[J] PanelActivity.java 9053 [('mode', 9)]\n[J] SettingsActivity.java 56693 [('mode', 24)]\n[J] VoiceHudActivity.java 30369 [('mode', 8)]\n[J] VoiceService.java 15413 [('work', 3)]\n[J] VoskWakeReceiver.java 1020 [('mode', 2)]\n[N] 14\n[B8] 46 echo \"[4b] verify classes\"\n[B8] 47 for C in RecServer RecProbe L2DOverlayService VoiceService GuardService; do\n[B8] 48 if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; \n[B8] 49 done\n[B8] 50 echo \"[5] package\"\n[B8] 51 python3 - \"$OUT\" <<'EOF'\n[B8] 52 import sys, zipfile, shutil, os\n[B8] 53 out = sys.argv[1]\n[DESK] 7189 [('drawWorld', 0), ('sceneBias', 2), ('gen', 6), ('tint', 2), ('world', 1), ('place', 1), ('HUD', 0)]\n[CORE] 3638 [('SPEC', 5), ('EXT', 2), ('weather', 3), ('changes', 5), ('applyOne', 4)]\n[V159F_END]\nEND\n[V159F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T09:00:34Z",
+    "elapsed_ms": 188,
+    "cmd_sha256": "32246bdd46f80f20",
+    "cmd_len": 1330,
+    "cmd_head": "echo [V159F_BEGIN]; echo [V159F_BEGIN]; timeout 45 python3 -"
+  }
+}
