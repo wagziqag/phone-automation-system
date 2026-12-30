@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T12:56:57Z",
+  "schema_version": "2",
+  "cmd_id": "4a0d2d36ba05",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4a0d2d36ba05",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V162J_BEGIN]\n[V162J_BEGIN]\n3:    ext.kotlin_version = '2.2.0'\n18:        classpath \"com.android.tools.build:gradle:8.13.2\"\n20:        classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n21:        classpath \"org.jetbrains.kotlin:kotlin-android-extensions:$kotlin_version\"\n[EXT]\n[APK2]\n-rw-------. 1 u0_a264 u0_a264   3584 Nov 27 13:30 /data/data/com.termux/files/home/zt-src/app/src/main/assets/x11/aisle_x11_loader.apk\n-rw-------. 1 u0_a264 u0_a264 866907 Nov 27 13:30 /data/data/com.termux/files/home/zt-src/app/src/main/assets/x11/aisle_zt_loader.apk\n[V162J_END]\n[V162J_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T12:56:32Z",
+    "elapsed_ms": 39,
+    "cmd_sha256": "595dc29ae7f4bfdb",
+    "cmd_len": 373,
+    "cmd_head": "echo [V162J_BEGIN]; echo [V162J_BEGIN]; grep -nE 'kotlin|agp"
+  }
+}
