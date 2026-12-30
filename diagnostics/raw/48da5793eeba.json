@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:53:59Z",
+  "schema_version": "2",
+  "cmd_id": "48da5793eeba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "48da5793eeba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LJ9_BEGIN\nPID 9176 CMD python3 -u explore_server.py\nPID 16203 CMD /data/data/com.termux/files/usr/bin/sh -c echo LJ9_BEGIN; timeout 20 python3 -c '\nimport os\nfor p in os.listdir(\"/proc\"):\n if not p.isdigit():continue\n try:\n  c=open(\"/proc/\"+p+\"/cmdline\",\"rb\").read().replace(b\"\\0\",b\" \").decode(\"utf8\",\"ignore\")\n  if \"explore_server.py\" in c and \"\nLJ9_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:53:53Z",
+    "elapsed_ms": 71,
+    "cmd_sha256": "2cbf6cd2d4a51ee7",
+    "cmd_len": 334,
+    "cmd_head": "echo LJ9_BEGIN; timeout 20 python3 -c '\nimport os\nfor p in o"
+  }
+}
