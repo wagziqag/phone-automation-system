@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:08:27Z",
+  "schema_version": "2",
+  "cmd_id": "33477c98a01c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "33477c98a01c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SW_IMPL2_BEGIN\n--- KEYMAP_FULL ---\n\n\n\ndef load_extensions(share):\n    \"\"\"读取扩展注册表 config/extensions.json（Java 侧落盘）。\"\"\"\n    return load_json(\n        os.path.join(share, \"config\", \"extensions.json\"),\n        {\"extensions\": [], \"enabledCount\": 0},\n    )\n\n# v18: 原生 explore_* 键 → 面板键 归一（Java 写的是 explore_* 前缀，面板读的是短键）\nNATIVE_ALIAS = {\n    \"explore_enabled\": \"enabled\",\n    \"explore_registry\": \"exploreRegistry\",\n    \"explore_dex_probe\": \"dexProbe\",\n    \"explore_rpc_observe\": \"rpcObserve\",\n    \"explore_version_adapter\": \"versionAdapter\",\n    \"explore_telemetry\": \"telemetry\",\n    \"explore_jshook\": \"jsHook\",\n    \"explore_reward\": \"reward\",\n    \"explore_snapshot\": \"snapshot\",\n    \"explore_auto_research\": \"autoResearch\",\n    \"explore_auto_propose\": \"autoPropose\",\n    \"explore_audit_required\": \"auditRequired\",\n    \"explore_version_watchdog\": \"versionWatchdog\",\n    \"explore_debug_rpc\": \"debugRpc\",\n    \"explore_capture_rpc\": \"captureRpc\",\n    \"explore_poll_interval\": \"pollInterval\",\n--- API_CFG_LIVE ---\n{\"ok\": true, \"config\": {\"enabled\": true, \"exploreRegistry\": true, \"dexProbe\": false, \"rpcObserve\": true, \"featureMapping\": true, \"cooldownEnabled\": true, \"defensiveParse\": true, \"notificationUi\": true, \"webUi\": true, \"tuiMenu\": true, \"debugMode\": false, \"debugModeConfirmed\": false, \"configVersion\": 4, \"explore_enabled\": true, \"explore_dex_probe\": false, \"explore_rpc_observe\": true, \"explore_rail_ack\": false, \"explore_registry\": true, \"explore_version_adapter\": true, \"explore_telemetry\": false, \"explore_jshook\": false, \"explore_reward\": false, \"explore_snapshot\": false, \"explore_auto_research\": true, \"versionAdapter\": true, \"telemetry\": false, \"jsHook\": false, \"reward\": false, \"snapshot\": false, \"autoResearch\": true}, \"schema\": {\"enabled\": {\"type\": \"bool\", \"default\": true, \"label\": \"启用探索层 (ExploreConfig.enabled)\"}, \"exploreRegistry\": {\"type\": \"bool\", \"default\": true, \"label\": \"自报源 (ExploreRegistry)\"}, \"dexProbe\": {\"type\": \"bool\", \"default\": true, \"label\": \"DexKit 探针 (DexProbeAdapter)\"}, \"rpcObserve\": {\"type\": \"bool\", \"default\": true, \"label\": \"RPC 观察 (RpcObserveAdapter)\"}, \"featureMapping\": {\"type\": \"bool\", \"default\": true, \"label\": \"映射翻牌 (FeatureAdapter)\"}, \"cooldownEnabled\": {\"type\": \"bool\", \"default\": true, \"label\": \"冷却拦截 (CooldownManager)\"}, \"defensiveParse\": {\"type\": \"bool\", \"default\": true, \"label\": \"防御性解析\"}, \"notificationU\n--- JAVA_CONSUMERS ---\nrpcObserveEnabled 5\ndexProbeEnabled 5\nregistryEnabled 2\nversionAdapterEnabled 2\ntelemetryEnabled 1\njshookEnabled 2\nrewardEnabled 2\nsnapshotEnabled 2\nautoResearchEnabled 3\nrailHumanAck 2\nSW_IMPL2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:08:24Z",
+    "elapsed_ms": 345,
+    "cmd_sha256": "3bc02f3c822eebcc",
+    "cmd_len": 694,
+    "cmd_head": "echo SW_IMPL2_BEGIN; H=/data/data/com.termux/files/home; D=$"
+  }
+}
