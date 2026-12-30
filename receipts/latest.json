@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "7f478cc18193",
+  "id": "a68ede4add62",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "PARTS_BEGIN\nP0 3400\nP1 MISSING\nP2 3080\nALL 6480\nDAEMON sh /data/data/com.termux/files/home/Sesame-AG/backup/warm45.\nEND\n",
-  "output_b64": "UEFSVFNfQkVHSU4KUDAgMzQwMApQMSBNSVNTSU5HClAyIDMwODAKQUxMIDY0ODAKREFFTU9OIHNoIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL1Nlc2FtZS1BRy9iYWNrdXAvd2FybTQ1LgpFTkQK",
-  "stderr": "",
-  "received_at": "2026-12-30T00:27:12Z",
+  "output": "[V144C_BEGIN]\n[V144C_BEGIN]\n[V144C_END]\nEND\n[V144C_END]\nEND\n",
+  "output_b64": "W1YxNDRDX0JFR0lOXQpbVjE0NENfQkVHSU5dCltWMTQ0Q19FTkRdCkVORApbVjE0NENfRU5EXQpFTkQK",
+  "stderr": "/data/data/com.termux/files/usr/bin/sh: 6: soundbox: not found\n/data/data/com.termux/files/usr/bin/sh: 6: persist: not found\n/data/data/com.termux/files/usr/bin/sh: 8: hybrid | head -n 10\"],stdout=subprocess.PIPE,timeout=10).stdout.decode()[:350])\nprint(\"[TCP]\",subprocess.run([\"adb\",\"shell\",\"cat /proc/net/tcp | tail -n 12\"],stdout=subprocess.PIPE,timeout=10).stdout.decode()[:600])\n: not found\n  File \"<string>\", line 6\n    print(\"[MIIO_PROCS]\",subprocess.run([\"adb\",\"shell\",\"ps -A | grep -iE miio\n                                                       ^\nSyntaxError: unterminated string literal (detected at line 6)\n",
+  "received_at": "2026-12-30T00:27:54Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
