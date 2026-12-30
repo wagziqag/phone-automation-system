@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:30:25Z",
+  "schema_version": "2",
+  "cmd_id": "80d60fdd1341",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "80d60fdd1341",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V148A_BEGIN]\n[V148A_BEGIN]\n[LOG_N] 2241 WAKE_ASR 19 SAYB 15 EV_PLAY 157 ASR 152 THINK 15 PCM_LX 180\n[BIG_PLAY] 15 ['11:58:26 LX EV PLAY 1154', '12:00:08 LX EV PLAY 45547', '12:03:08 LX EV PLAY 45475', '12:06:05 LX EV PLAY 3067', '12:06:40 LX EV PLAY 1167', '12:12:33 LX EV PLAY 1074']\n[PAIR_12_03] ['12:03:08 LX EV PLAY 45475', '12:03:08 LX EV PLAY 168']\n[THINK_LINES] ['12:06:39 SAY -> 地球到月球大约38万公里。 | think 0.00s | utt 2.20s wake2say 0.07s -> 2 conn(s)', '12:06:53 SAY -> 哈哈 | think 0.00s | utt 1.60s wake2say 0.05s -> 2 conn(s)', '12:12:32 SAY -> 在 | think 0.00s | utt 0.80s wake2say 0.03s -> 2 conn(s)', '12:12:35 SAY -> 地球到月球大约38万公里。 | think 2.79s | utt 2.20s wake2say 0.08s -> 2 conn(s)', '12:12:47 SAY -> 在 | think 0.00s | utt 0.80s wake2say 0.03s -> 2 conn(s)', '12:12:50 SAY -> 为什么电脑很冷？因为它开着窗。 | think 2.53s | utt 1.60s wake2say 0.05s -> 2 conn(s)']\n[TAIL] ['12:30:10 linkd up 18920 (wake->listen->llm reply)', \"12:30:11 conn from ('192.168.43.103', 43552)\", \"12:30:11 conn from ('192.168.43.103', 43556)\", '12:30:12 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")', '12:30:13 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")']\n[V148A_END]\nEND\n[V148A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:30:13Z",
+    "elapsed_ms": 99,
+    "cmd_sha256": "1e6080fff850f31c",
+    "cmd_len": 814,
+    "cmd_head": "echo [V148A_BEGIN]; echo [V148A_BEGIN]; timeout 45 python3 -"
+  }
+}
