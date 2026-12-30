@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163Y_BEGIN]; echo [V163Y_BEGIN]; date; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -8; echo [LOG]; ls -l $HOME/zt_build6_v163.log; echo [RC]; grep -E 'B6_RC|B6_END|BUILD ' $HOME/zt_build6_v163.log | tail -4; echo [V163Y_END]; echo [V163Y_END]; echo END"
+}
