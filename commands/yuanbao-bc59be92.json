@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P106D_BEGIN; echo SK; find $HOME/miko-voice/miko-voice-chain -type f 2>/dev/null|wc -l; echo MD; md5sum $HOME/miko-voice/miko-voice-chain/SKILL.md 2>/dev/null|cut -c1-12; echo SC; ls $HOME/miko-voice/miko-voice-chain/scripts/ 2>/dev/null|base64 -w0; echo; echo RF; ls $HOME/miko-voice/miko-voice-chain/references/ 2>/dev/null|base64 -w0; echo; echo R6; grep -icE \"ROLE PLAYER|say_end|sayd|pcmd|sim_rt|实时速率|定向\" $HOME/miko-voice/miko-voice-chain/SKILL.md 2>/dev/null; echo YB_P106D_END; echo YB_P106D_SEND_END",
+  "cmd": "echo YB_P106D_BEGIN; echo SK; find $HOME/miko-voice/miko-voice-chain -type f 2>/dev/null|wc -l; echo MD; md5sum $HOME/miko-voice/miko-voice-chain/SKILL.md 2>/dev/null|cut -c1-12; echo SC; ls $HOME/miko-voice/miko-voice-chain/scripts/ 2>/dev/null|base64 -w0; echo; echo RF; ls $HOME/miko-voice/miko-voice-chain/references/ 2>/dev/null|base64 -w0; echo; echo R6; grep -icE \"ROLE PLAYER|say_end|sayd|pcmd|sim_rt|实时速率|定向\" $HOME/miko-voice/miko-voice-chain/SKILL.md 2>/dev/null; echo YB_P106D_END; echo YB_P106D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T10:53:07Z",
+  "request_id": "bc59be92-862e-4ae8-a8f8-61c59ee12989"
+}
