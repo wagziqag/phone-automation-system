@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96G_BEGIN; echo WRITERS; for f in nativewatch.py soundbox2_setup.py soundbox3_setup.py wakewatch.py linkd.py; do printf \"%s \" $f; stat -c \"%s %y\" $HOME/$f 2>/dev/null|cut -c1-32; done; echo SCRIPTS; for f in _loop.py _loop2.py inject.py lnkcli.py kwset.py m9connect.py; do printf \"%s \" $f; stat -c \"%s %y\" $HOME/$f 2>/dev/null|cut -c1-32; done; echo NATIVEON; grep -anE \"NATIVE_ON\" $HOME/linkd.py 2>/dev/null|head -3; echo YB_P96G_END; echo YB_P96G_SEND_END",
+  "cmd": "echo YB_P96G_BEGIN; echo WRITERS; for f in nativewatch.py soundbox2_setup.py soundbox3_setup.py wakewatch.py linkd.py; do printf \"%s \" $f; stat -c \"%s %y\" $HOME/$f 2>/dev/null|cut -c1-32; done; echo SCRIPTS; for f in _loop.py _loop2.py inject.py lnkcli.py kwset.py m9connect.py; do printf \"%s \" $f; stat -c \"%s %y\" $HOME/$f 2>/dev/null|cut -c1-32; done; echo NATIVEON; grep -anE \"NATIVE_ON\" $HOME/linkd.py 2>/dev/null|head -3; echo YB_P96G_END; echo YB_P96G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:21:32Z",
+  "request_id": "3ab82c10-0daa-4545-8424-7cc04278eeea"
+}
