@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114F_BEGIN; echo MF; grep -nE \"uses-permission|<service|<receiver|foregroundService\" $HOME/capsule/AndroidManifest.xml 2>/dev/null|head -24|cut -c1-130|base64 -w0; echo; echo YB_P114F_END; echo YB_P114F_SEND_END",
+  "cmd": "echo YB_P114F_BEGIN; echo MF; grep -nE \"uses-permission|<service|<receiver|foregroundService\" $HOME/capsule/AndroidManifest.xml 2>/dev/null|head -24|cut -c1-130|base64 -w0; echo; echo YB_P114F_END; echo YB_P114F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:07:55Z",
+  "request_id": "beb7331d-24e6-436f-a799-a49374b5927a"
+}
