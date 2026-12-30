@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99H_BEGIN; echo SUB; timeout 7 mosquitto_sub -h 127.0.0.1 -t \"#\" -C 3 -W 5 2>&1|head -6|base64 -w0; echo; echo IDS; grep -railE \"GOOUUU-Car-858428|esp32s3-cam-dba172e0|k15|camera|clean\" $HOME/*.py $HOME/*.json 2>/dev/null|head -12|base64 -w0; echo; echo CFGSECT; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print([k for k in d if \\\"mqtt\\\" in k.lower() or \\\"device\\\" in k.lower()][:10])\"; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo HB; timeout 8 adb exec-out \"head -c 165 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo LINK; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P99H_END; echo YB_P99H_SEND_END",
+  "cmd": "echo YB_P99H_BEGIN; echo SUB; timeout 7 mosquitto_sub -h 127.0.0.1 -t \"#\" -C 3 -W 5 2>&1|head -6|base64 -w0; echo; echo IDS; grep -railE \"GOOUUU-Car-858428|esp32s3-cam-dba172e0|k15|camera|clean\" $HOME/*.py $HOME/*.json 2>/dev/null|head -12|base64 -w0; echo; echo CFGSECT; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print([k for k in d if \\\"mqtt\\\" in k.lower() or \\\"device\\\" in k.lower()][:10])\"; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo HB; timeout 8 adb exec-out \"head -c 165 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo LINK; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P99H_END; echo YB_P99H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:54:22Z",
+  "request_id": "bd645250-ff69-435c-ad12-9fb1448d8802"
+}
