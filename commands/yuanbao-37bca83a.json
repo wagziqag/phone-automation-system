@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102D_BEGIN; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo WORLD; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 180|base64 -w0; echo; echo 18201; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18201/health; echo; echo 18901; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18901/health; echo; echo IDX; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print([k for k in d if \\\"model\\\" in k.lower() or \\\"hot\\\" in k.lower()][:10])\"; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo YB_P102D_END; echo YB_P102D_SEND_END",
+  "cmd": "echo YB_P102D_BEGIN; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo WORLD; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 180|base64 -w0; echo; echo 18201; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18201/health; echo; echo 18901; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18901/health; echo; echo IDX; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print([k for k in d if \\\"model\\\" in k.lower() or \\\"hot\\\" in k.lower()][:10])\"; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo YB_P102D_END; echo YB_P102D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:08:57Z",
+  "request_id": "37bca83a-644f-47bf-8583-79c2fa4789d3"
+}
