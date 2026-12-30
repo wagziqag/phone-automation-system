@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RF2_BEGIN\necho \"[ID] $(timeout 8 id </dev/null 2>/dev/null)\"\necho \"[SU_PATHS]\"; timeout 12 ls -l /system/bin/su /debug_ramdisk/su /sbin/su /data/adb/magisk/magisk 2>/dev/null | head -6; echo \"[TERMUX_SU] $(timeout 8 command -v su </dev/null 2>/dev/null)\"\necho \"[SYS_SU] $(timeout 10 /system/bin/su -c 'id -u' </dev/null 2>&1 | head -2)\"\necho \"[RISH] $(timeout 8 command -v rish </dev/null 2>/dev/null || echo NO_RISH)\"\necho \"[TERMUX_APK] $(timeout 12 pm path com.termux </dev/null 2>/dev/null | head -2)\"\necho \"[ROOTLIST]\"; timeout 15 /system/bin/su -c 'ls -la /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/ /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/ /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/' </dev/null 2>&1 | head -55\necho RF2_END",
+  "cmd": "echo RF2_BEGIN\necho \"[ID] $(timeout 8 id </dev/null 2>/dev/null)\"\necho \"[SU_PATHS]\"; timeout 12 ls -l /system/bin/su /debug_ramdisk/su /sbin/su /data/adb/magisk/magisk 2>/dev/null | head -6; echo \"[TERMUX_SU] $(timeout 8 command -v su </dev/null 2>/dev/null)\"\necho \"[SYS_SU] $(timeout 10 /system/bin/su -c 'id -u' </dev/null 2>&1 | head -2)\"\necho \"[RISH] $(timeout 8 command -v rish </dev/null 2>/dev/null || echo NO_RISH)\"\necho \"[TERMUX_APK] $(timeout 12 pm path com.termux </dev/null 2>/dev/null | head -2)\"\necho \"[ROOTLIST]\"; timeout 15 /system/bin/su -c 'ls -la /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/ /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state/ /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/' </dev/null 2>&1 | head -55\necho RF2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:55:39Z",
+  "request_id": "2abf54e2-aea0-491e-a994-bc7342bb3c71"
+}
