@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:31:34Z",
+  "schema_version": "2",
+  "cmd_id": "aaa16d0995c4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aaa16d0995c4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165M_BEGIN]\n[V165M_BEGIN]\n[PS]\n13124       00:00  2800 /data/data/com.termux/files/usr/bin/sh -c echo [V165M_BEGIN]; echo [V165M_BEGIN]; echo [PS]; ps -A -o pid,etime,rss,args 2>/dev/null | grep -iE 'kotlin|GradleDaemon|gradle' | head -8; echo [KLOG]; find $HOME/.gradle $HOME/.kotlin -iname '*daemon*' 2>/dev/null | head -10; echo [MEM]; grep -E 'MemAvailable|SwapFree|SwapTotal|MemFree' /proc/meminfo; echo [BUILDDIR]; ls -l $HOME/zt-src/app/build/tmp/ 2>/dev/null | head -10; echo [V165M_END]; echo [V165M_END]; echo END\n13126       00:00  3032 grep -iE kotlin|GradleDaemon|gradle\n[KLOG]\n/data/data/com.termux/files/home/.gradle/daemon\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-26539.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-15533.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-23538.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-20996.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-22324.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-27750.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-32456.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-29614.out.log\n/data/data/com.termux/files/home/.gradle/daemon/9.7.1/daemon-18052.out.log\n[MEM]\nMemFree:          669412 kB\nMemAvailable:    2184952 kB\nSwapTotal:       4145148 kB\nSwapFree:         918300 kB\n[BUILDDIR]\ntotal 4\ndrwx------. 3 u0_a264 u0_a264 4096 Dec 31 04:19 kotlin-classes\n[V165M_END]\n[V165M_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:31:30Z",
+    "elapsed_ms": 5620,
+    "cmd_sha256": "967db5ecad153983",
+    "cmd_len": 426,
+    "cmd_head": "echo [V165M_BEGIN]; echo [V165M_BEGIN]; echo [PS]; ps -A -o "
+  }
+}
