@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "2cb3e3ec0b4c",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "LFGO_BEGIN\nDECOMP 6300\nDRY\nELOGFIX_BEGIN confirm=False\nRESULT                 ANCHOR_FAIL\nELOGFIX_END\nCONFIRM\nELOGFIX_BEGIN confirm=True\nRESULT                 ANCHOR_FAIL\nELOGFIX_END\nOLD_PIDS 9176\nNEW_PIDS 19363\nR /api/logs/analyze ERR HTTP Error 404: Not Found\nR /api/rpc/capture/analyze ERR HTTP Error 404: Not Found\nR /api/evolve/error_fix ERR HTTP Error 404: Not Found\nCFG 200\nLFGO_END\n",
+  "output_b64": "TEZHT19CRUdJTgpERUNPTVAgNjMwMApEUlkKRUxPR0ZJWF9CRUdJTiBjb25maXJtPUZhbHNlClJFU1VMVCAgICAgICAgICAgICAgICAgQU5DSE9SX0ZBSUwKRUxPR0ZJWF9FTkQKQ09ORklSTQpFTE9HRklYX0JFR0lOIGNvbmZpcm09VHJ1ZQpSRVNVTFQgICAgICAgICAgICAgICAgIEFOQ0hPUl9GQUlMCkVMT0dGSVhfRU5ECk9MRF9QSURTIDkxNzYKTkVXX1BJRFMgMTkzNjMKUiAvYXBpL2xvZ3MvYW5hbHl6ZSBFUlIgSFRUUCBFcnJvciA0MDQ6IE5vdCBGb3VuZApSIC9hcGkvcnBjL2NhcHR1cmUvYW5hbHl6ZSBFUlIgSFRUUCBFcnJvciA0MDQ6IE5vdCBGb3VuZApSIC9hcGkvZXZvbHZlL2Vycm9yX2ZpeCBFUlIgSFRUUCBFcnJvciA0MDQ6IE5vdCBGb3VuZApDRkcgMjAwCkxGR09fRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-30T06:58:36Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
