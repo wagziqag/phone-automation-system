@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:31:53Z",
+  "schema_version": "2",
+  "cmd_id": "d275c6dcc93a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d275c6dcc93a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V144E_BEGIN]\n[V144E_BEGIN]\n[SETUP] soundbox_setup.py lines 238\n[L] 5 P = HOME + '/soundbox'\n[L] 6 os.makedirs(P + '/src/com/miui/hybrid/soundbox', exist_ok=True)\n[L] 10 <manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n[L] 11 package=\"com.miui.hybrid.soundbox\"\n[L] 13 android:versionName=\"1.6.2.0-soundbox-vuisdk-SNAPSHOT\">\n[L] 20 <application android:label=\"soundbox\" android:persistent=\"true\">\n[L] 28 android:name=\".PersistService\"\n[L] 32 <action android:name=\"com.miui.hybrid.soundbox.PERSIST\" />\n[L] 40 <action android:name=\"com.miui.hybrid.soundbox.VOICECTRL\" />\n[L] 41 <action android:name=\"com.miui.hybrid.voicectrl\" />\n[L] 42 <action android:name=\"miui.hybrid.soundbox.voicectrl_start\" />\n[L] 49 SERVICE = '''package com.miui.hybrid.soundbox;\n[L] 51 import android.app.Service;\n[L] 61 public class PersistService extends Service {\n[L] 62 static final String LOG = \"/sdcard/MiKO/soundbox.log\";\n[L] 86 (android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE);\n[L] 89 \"sb\", \"soundbox\", android.app.NotificationManager.IMPORTANCE_MIN));\n[L] 92 .setContentTitle(\"soundbox\")\n[L] 97 w(\"foreground started\");\n[L] 99 w(\"foreground fail \" + t);\n[L] 103 String pkgOf(int uid) {\n[L] 105 String[] ps = getPackageManager().getPackagesForUid(uid);\n[SETUP] soundbox2_setup.py lines 297\n[L] 5 P = HOME + '/soundbox'\n[L] 6 for d in ['src/com/miui/hybrid', 'src/com/miui/hybrid/soundbox', 'res/values']:\n[L] 9 for old in ['src/com/miui/hybrid/soundbox/PersistService.java',\n[L] 10 'src/com/miui/hybrid/soundbox/ProbeReceiver.java']:\n[L] 16 <manifest xmlns:android=\"http://schemas.android.com/apk/res/android\"\n[L] 17 package=\"com.miui.hybrid.soundbox\"\n[L] 19 android:versionName=\"1.6.2.0-soundbox-vuisdk-SNAPSHOT\">\n[L] 26 <application android:label=\"soundbox\">\n[L] 27 <activity android:name=\"com.miui.hybrid.soundbox.MainActivity\"\n[L] 37 android:name=\"com.miui.hybrid.PersistService\"\n[L] 41 <action android:name=\"com.miui.hybrid.soundbox.PERSIST\" />\n[L] 45 <receiver android:name=\"com.miui.hybrid.soundbox.ProbeReceiver\" android:exported=\"true\">\n[L] 47 <action android:name=\"com.miui.hybrid.soundbox.VOICECTRL\" />\n[L] 48 <action android:name=\"com.miui.hybrid.voicectrl\" />\n[L] 55 SBLOG = '''package com.miui.hybrid;\n[L] 64 public static final String FILE = \"/sdcard/MiKO/soundbox.log\";\n[L] 119 SERVICE = '''package com.miui.hybrid;\n[L] 124 import android.app.Service;\n[L] 129 public class PersistService extends Service {\n[L] 131 String pkgOf(int uid) {\n[L] 133 String[] ps = getPackageManager().getPackagesForUid(uid);\n[L] 143 SbLog.w(\"PersistService onCreate pid=\" + android.os.Process.myPid());\n[TOOL] **/d8 []\n[TOOL] **/apksigner []\n[TOOL] **/aapt2 []\n[V144E_END]\nEND\n[V144E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:31:47Z",
+    "elapsed_ms": 50074,
+    "cmd_sha256": "a217734c5ad6c1d4",
+    "cmd_len": 938,
+    "cmd_head": "echo [V144E_BEGIN]; echo [V144E_BEGIN]; timeout 50 python3 -"
+  }
+}
