@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:25:39Z",
+  "schema_version": "2",
+  "cmd_id": "8e1a7001c170",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8e1a7001c170",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "AR3_BEGIN\nEP /api/ping {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798662333, \"alipay_running\": true, \"java\": {\"ok\": false, \"error\": \"ping_write_fail: PermissionError(1, 'Operation not permitted')\"}}\nEP /api/status/version {\"entries\": [], \"version\": \"\\u672a\\u77e5\", \"installed\": \"\\u672a\\u77e5\", \"market\": {\"supported\": false, \"note\": \"\\u672a\\u914d\\u7f6e\\u5916\\u90e8\\u5e02\\u573a\\u6e90\\uff0c\\u907f\\u514d\\u7f16\\u9020\\u7248\\u672c\\u53f7\\uff1b\\u5199\\u5165 state/market_source.json \\u540e\\u5373\\u53ef\\u63d0\\u524d\\u9884\\u8b66\", \"ex\nEP /api/evolve/rpc_health {\"ok\": true, \"version\": \"v57\", \"checked_at\": 1798662333, \"feed_age_s\": 960, \"window\": 0, \"ok_count\": 0, \"empty_response_count\": 0, \"timeout_count\": 0}\nEP /api/gate/report {\"ok\": true, \"warming\": true, \"results\": [], \"note\": \"P0-O: \\u95e8\\u7981\\u9884\\u70ed\\u4e2d\\uff0c\\u8bf7 5s \\u540e\\u91cd\\u8bd5\", \"warm_error\": null}\nEP /api/canary/status {\"ok\": true, \"canary\": [], \"generated_at\": null, \"ran_at\": null, \"targets\": null, \"warming\": true}\nEP /api/cooldown {\"items\": [], \"cooldowns\": {}, \"throttle\": {}, \"total\": 0, \"active\": 0, \"expired\": 0, \"active_risk\": 0, \"risk_hits\": 0}\nCAP 0 0 0 0 {}\nHOT []\nNA [Errno 13] Permission denied: '/storage/\nNA [Errno 13] Permission denied: '/storage/\nNA [Errno 13] Permission denied: '/storage/\nCFGNA 0 [Errno 2] No such file or directory\nCFGNA 999 [Errno 2] No such file or directory\nAR3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:25:33Z",
+    "elapsed_ms": 1905,
+    "cmd_sha256": "c44bdaec9f73f8f8",
+    "cmd_len": 1467,
+    "cmd_head": "echo AR3_BEGIN\ntimeout 55 python3 -c '\nimport json,urllib.re"
+  }
+}
