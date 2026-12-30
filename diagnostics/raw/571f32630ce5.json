@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:52:53Z",
+  "schema_version": "2",
+  "cmd_id": "571f32630ce5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "571f32630ce5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P103E_BEGIN\nPING\nPONG\nLINK\nMTY6Mjk6MjAgY29ubiBjbG9zZWQgKCcxMjcuMC4wLjEnLCAzOTI0OCkKMTY6NDM6MDMgY29ubiBmcm9tICgnMTI3LjAuMC4xJywgNDE1OTApCjE2OjQzOjAzIGNvbm4gY2xvc2VkICgnMTI3LjAuMC4xJywgNDE1OTApCjE2OjUyOjQ4IGNvbm4gZnJvbSAoJzEyNy4wLjAuMScsIDQzMDc0KQoxNjo1Mjo0OCBjb25uIGNsb3NlZCAoJzEyNy4wLjAuMScsIDQzMDc0KQo=\nHB\n{\"ts\":1798620768,\"rms\":9,\"peak\":27,\"quiet\":19,\"thr\":200,\"floor\":60,\"ring\":\"9,10,11,10,5,5,5,6\",\"state\":\"gated\",\"paused\":false}\n19050\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 9032, \"hits\": 0, \"last_rms\": 149.0, \"vad_rms\": 600}\nJW\n7545 /sdcard/LX04/haru_joint_world.html\n\nCACHE\n249\nYB_P103E_END\nYB_P103E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:52:49Z",
+    "elapsed_ms": 588,
+    "cmd_sha256": "29e93c77dd9d2e02",
+    "cmd_len": 711,
+    "cmd_head": "echo YB_P103E_BEGIN; echo PING; python3 -c \"\nimport socket\ns"
+  }
+}
