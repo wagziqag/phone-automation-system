@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163B_BEGIN]; echo [V163B_BEGIN]; R=$HOME/zt-src; echo [SYNTH]; grep -rIl 'kotlinx.android.synthetic' $R --include=*.java --include=*.kt --include=*.gradle 2>/dev/null | head -20; echo [PARCEL]; grep -rIl 'kotlinx.android.parcel' $R --include=*.java --include=*.kt 2>/dev/null | head -10; echo [KOTLINSRC]; find $R -name '*.kt' | head -12; echo [KOTLINCOUNT]; find $R -name '*.kt' | wc -l; echo [AGPCACHE]; ls $HOME/.gradle/caches/modules-2/files-2.1/com.android.tools.build/gradle/8.9.3/*/ 2>/dev/null | head -8; echo [KGP]; ls $HOME/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-gradle-plugin/2.3.0/*/ 2>/dev/null | head -8; echo [OTHERBUILD]; grep -rn 'kotlin_version\\|kotlin-gradle-plugin\\|kotlin-android' $R --include=*.gradle | head -20; echo [V163B_END]; echo [V163B_END]; echo END"
+}
