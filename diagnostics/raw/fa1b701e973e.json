@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:09:04Z",
+  "schema_version": "2",
+  "cmd_id": "fa1b701e973e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fa1b701e973e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V154H_BEGIN]\n[V154H_BEGIN]\n[K] broadcast SAY 38 ['11:32:27 broadcast SAY to 2 conn(s)', '11:32:31 broadcast SAY to 2 conn(s)']\n[K] SAY_TARGET 0 []\n[K] ROLE 10 ['13:49:03 ROLE PLAYER <- 192.168.43.103:45380', '14:46:06 ROLE PLAYER <- 192.168.43.103:54836']\n[K] PLAYER 10 ['13:49:03 ROLE PLAYER <- 192.168.43.103:45380', '14:46:06 ROLE PLAYER <- 192.168.43.103:54836']\n[K] SAYr 8 ['13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1', '13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[K] SAY -> 143 ['12:36:30 SAY -> 我看不到外面哦 | think 0.00s | utt 1.80s wake2say 0.10s -> 2 conn(s)', '12:37:52 SAY -> 地球到月球约384400公里。 | think 3.53s | utt 2.20s wake2say 0.08s -> 2 conn(s)']\n[K] SAYB 15 ['09:38:19 SAYB -> 在 to 2 conn(s)', '09:42:19 SAYB -> 在 to 2 conn(s)']\n[K] SAYc 2 ['12:51:28 SAYc -> 为什么电脑很冷？因为它开着窗。 | 0.00s (cache) | utt 1.60s -> 2', '13:00:59 SAYc -> 地球到月球约384400千米。 | 0.00s (cache) | utt 0.00s -> 1']\n[K] RX  62 ['14:59:32 RX Connection: close', '14:59:32 RX']\n[K] EV  205 ['13:52:18 LX EV PLAY 103', '13:52:21 LX EV PLAY 115']\n[K] WAKE 141 ['14:35:36 NATIVE_WAKE #6 小爱同学 1798596059386 (kws 2598.5s ago)', '14:51:52 NATIVE_WAKE #7 小爱同学 1798596059386 (kws 3574.5s ago)']\n[K] conn from 317 [\"14:51:52 conn from ('192.168.43.103', 51342)\", \"14:59:32 conn from ('127.0.0.1', 46358)\"]\n[SAY_TOTAL] 251\n[SAY_TAIL] ['13:36:05 SAYWAKE -> 在', '13:36:09 SAYr -> 该休息啦 | 0.00s | utt 2.00s wake2say 3.82s u2say 2.10s -> 1', '13:49:31 SAYWAKE -> 在', '13:49:34 SAYr -> 该休息啦 | 0.00s | utt 1.60s wake2say 3.40s u2say 1.66s -> 1', '13:51:11 SAYWAKE -> 在', '13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1', '13:52:17 SAYWAKE -> 在', '13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[PCM] ROLE 0\n[PCM] PLAYER 0\n[PCM] sendall 4\n[PCM] EV  1\n[PCM] SAY 3\n[PCM] PLAY= 0\n[PCM] play= 1\n[PCM] say.stop 0\n[V154H_END]\nEND\n[V154H_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:08:58Z",
+    "elapsed_ms": 110,
+    "cmd_sha256": "3315a08fa21dc88a",
+    "cmd_len": 856,
+    "cmd_head": "echo [V154H_BEGIN]; echo [V154H_BEGIN]; timeout 45 python3 -"
+  }
+}
