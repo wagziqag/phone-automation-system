@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166C_BEGIN]; echo [V166B_BEGIN]; timeout 8 adb shell id 2>/dev/null; echo [BAK]; timeout 9 adb shell 'ls -la /sdcard/zt_backup_v108/.termux; du -sh /sdcard/zt_backup_v108/.termux' 2>/dev/null; echo [HOME]; timeout 9 adb shell 'ls -la /data/data/com.termux/files/home | head -40' 2>/dev/null; echo [V166B_END]; echo [V166C_END]; echo END"
+}
