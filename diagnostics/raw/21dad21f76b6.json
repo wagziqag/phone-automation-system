@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:18:53Z",
+  "schema_version": "2",
+  "cmd_id": "21dad21f76b6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "21dad21f76b6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "AR1_BEGIN\n[A] PROXY_PROPS\n[log.tag.AudioFlinger::DeviceEffectProxy]: [D]\n[log.tag.AudioFlinger::DeviceEffectProxy::ProxyCallback]: [D]\n[tunnel.audio.encode]: [true]\n[vendor.audio.feature.afe_proxy.enable]: [true]\n[vendor.audio.tunnel.encode]: [false]\n[B] GLOBAL_SETTINGS\nhttp_proxy=\nglobal_http_proxy_host=\nglobal_http_proxy_port=\nairplane_mode_on=\ndevelopment_settings_enabled=\npointer_location=\n[C] LINKS\nROUTE\n[D] PKGS\npackage:moe.shizuku.privileged.api\npackage:com.miui.vpnsdkmanager\npackage:com.android.proxyhandler\npackage:com.android.vpndialogs\n[E] PROCS\n[F] IPT\n[G] ALIPAY_VER\n[H] ROOT_DEBUGGABLE\nmodel=MI 9 Transparent Edition debuggable=0\nAR1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:18:47Z",
+    "elapsed_ms": 740,
+    "cmd_sha256": "2bd17ceadbc5f72f",
+    "cmd_len": 1386,
+    "cmd_head": "echo AR1_BEGIN\necho \"[A] PROXY_PROPS\"; timeout 15 getprop </"
+  }
+}
