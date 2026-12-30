@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P104I_BEGIN; echo WV; timeout 12 adb exec-out \"dumpsys package com.android.webview 2>/dev/null|grep -m1 versionName\"; echo FO; timeout 12 adb exec-out \"dumpsys activity activities 2>/dev/null|grep -m1 mResumedActivity|cut -c1-120\"; echo SU; timeout 12 adb exec-out \"dumpsys window 2>/dev/null|grep -m1 mAlertWindowSurfaces|cut -c1-120\"; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -1\"; echo YB_P104I_END; echo YB_P104I_SEND_END",
+  "cmd": "echo YB_P104I_BEGIN; echo WV; timeout 12 adb exec-out \"dumpsys package com.android.webview 2>/dev/null|grep -m1 versionName\"; echo FO; timeout 12 adb exec-out \"dumpsys activity activities 2>/dev/null|grep -m1 mResumedActivity|cut -c1-120\"; echo SU; timeout 12 adb exec-out \"dumpsys window 2>/dev/null|grep -m1 mAlertWindowSurfaces|cut -c1-120\"; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -1\"; echo YB_P104I_END; echo YB_P104I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T09:33:03Z",
+  "request_id": "56dbc202-a185-4e85-9ae4-ed9311e1d9ba"
+}
