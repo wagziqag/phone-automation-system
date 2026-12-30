@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T11:00:31Z",
+  "schema_version": "2",
+  "cmd_id": "4682d76e0a90",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4682d76e0a90",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V160E_BEGIN]\n[V160E_BEGIN]\n[BASE] 4887 85\n[B] 17\tINT\t2\tPGA Capture Volume                       5 5\n[B] 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[B] 74\tENUM\t1\tRight PGA Mux                            OPEN\n[B] 75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[B] 76\tENUM\t1\tHPOUT Mux                                OPEN\n[TS] 117\n[T] 32 **关键认知**：本机采音走 ALSA 硬件旁路（`AIF TX Mux: Digital MIC → Analog MIC`），绕开 Android VPM，**这条路上没有任何回声消除**。所以\"用自己播放做回环测试会静\n[T] 98 | 项 | v78 盖章配方 | 2026-12-30 实测 |\n[T] 100 | `AIF TX Mux` | Analog MIC | **Digital MIC** |\n[T] 101 | `Left/Right PGA Mux` | 非 OPEN（指向 AMIC） | **OPEN** |\n[T] 102 | `PGA Capture Volume` | 恢复为 5 5 | 5 5 |\n[T] 104 - 现状：v78 配方**已被整体覆盖**，但采音与唤醒**实测正常**（DMIC 路径可用，自播回声照样会被采回，回声丢帧逻辑仍然必需）。\n[T] 105 - 基线快照：MI9 `~/miko-voice/baseline/tinymix_20261230_DMIC_WORKING.txt`（85 行，md5 `7a386a1986d0a3c3b260df1f440e4f61`\n[T] 106 - 纪律：**P0 正常时不动音频路由**。只有在唤醒率明显下降时才做 A/B：\n[T] 109 # 切 v78 配方（需耳验，改完立刻复测唤醒）\n[T] 110 su -c \"tinymix 'AIF TX Mux' 'Analog MIC'\"\n[T] 111 su -c \"tinymix 'Left PGA Mux' 'AMIC0'\"\n[T] 112 su -c \"tinymix 'Right PGA Mux' 'AMIC1'\"\n[T] 114 su -c \"tinymix 'AIF TX Mux' 'Digital MIC'\"\n[T] 115 su -c \"tinymix 'Left PGA Mux' 'OPEN'\"\n[T] 116 su -c \"tinymix 'Right PGA Mux' 'OPEN'\"\n[K] LLM warm 22 [\"13:15:33 LLM warm 5.60s -> '音箱在唱歌。'\", \"13:34:58 LLM warm 7.72s -> '音箱在唱歌呢。'\", \"13:35:46 LLM warm 1.11s -> '音箱在唱歌。'\"]\n[K] SAYs 6 [\"13:06:55 SAYs -> '今天星期四。' | 1句 first 2.54s total 4.13s | utt 2.40s -> 1\", \"13:13:06 SAYs -> '音箱没声音。' | 1句 first 1.46s total 3.76s | utt 0.80s -> 1\", \"13:13:25 SAYs -> '豆包豆包' | 1句 first 1.57s total 1.57s | utt 1.30s -> 1\"]\n[K] SAYc 2 ['12:51:28 SAYc -> 为什么电脑很冷？因为它开着窗。 | 0.00s (cache) | utt 1.60s -> 2', '13:00:59 SAYc -> 地球到月球约384400千米。 | 0.00s (cache) | utt 0.00s -> 1']\n[K] SAYf 0 []\n[K] ASR  212 ['13:51:15 ASR 现在几点了 | 0.07s | 1.8s audio', '13:52:17 WAKE_ASR 豆豆豆包', '13:52:21 ASR 现在几点了 | 0.09s | 1.8s audio']\n[K] VAD 0 []\n[K] wake 179 ['13:49:34 SAYr -> 该休息啦 | 0.00s | utt 1.60s wake2say 3.40s u2say 1.66s -> 1', '13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1', '13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1']\n[P] 14 FRAME = 1600          # 100ms\n[P] 16 SIL_RUN = 5           # 连续 5 帧(0.5s)静音判停\n[P] 24 LISTEN_TIMEOUT = 6.0  # 唤醒后等待开口的超时\n[P] 25 FOLLOW_SEC = 8.0      # 回复后追问窗口\n[P] 36 LLM_CACHE = {}\n[P] 37 LLM_FAIL = {'n': 0, 'until': 0.0}\n[P] 79 hit = LLM_CACHE.get(ck)\n[P] 101 LLM_FAIL['n'] += 1\n[P] 102 if LLM_FAIL['n'] >= 3:\n[P] 103 LLM_FAIL['until'] = time.time() + 60\n[P] 108 LLM_FAIL['n'] = 0\n[P] 109 LLM_CACHE[ck] = (time.time(), out)\n[P] 336 hit = LLM_CACHE.get(txt.strip())\n[P] 353 LLM_CACHE[txt.strip()] = (time.time(), full)\n[P] 461 while len(seg) >= FRAME and not wake:\n[P] 462 fr, seg = seg[:FRAME], seg[FRAME:]\n[P] 488 while len(seg) >= FRAME and wake:\n[P] 489 fr, seg = seg[:FRAME], seg[FRAME:]\n[P] 513 if sil >= SIL_RUN or dur_now >= MAX_SEC:\n[P] 542 follow_until = time.time() + FOLLOW_SEC\n[V160E_END]\nEND\n[V160E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T11:00:25Z",
+    "elapsed_ms": 84,
+    "cmd_sha256": "ff5af653337fc7fb",
+    "cmd_len": 1325,
+    "cmd_head": "echo [V160E_BEGIN]; echo [V160E_BEGIN]; timeout 50 python3 -"
+  }
+}
