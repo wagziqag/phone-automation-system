@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FXV_BEGIN; timeout 25 python3 -c '\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\"\ns=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V1 -->\");f=s[i:]\nprint(\"FRAG\",len(f),\"OLD_MODE\",f.count(\"mode===chr(39)+shadow\") if False else f.count(\"mode===\"+\"shadow\"),\"FIX\",f.count(\"M[j][5]===\"+\"shadow\"),\"BTNS\",f.count(\"影子运行\"),f.count(\"一键检测\"))\n' </dev/null 2>&1 | head -6; echo FXV_END",
+  "cmd": "echo FXV_BEGIN; timeout 25 python3 -c '\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\"\ns=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V1 -->\");f=s[i:]\nprint(\"FRAG\",len(f),\"OLD_MODE\",f.count(\"mode===chr(39)+shadow\") if False else f.count(\"mode===\"+\"shadow\"),\"FIX\",f.count(\"M[j][5]===\"+\"shadow\"),\"BTNS\",f.count(\"影子运行\"),f.count(\"一键检测\"))\n' </dev/null 2>&1 | head -6; echo FXV_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:59:10Z",
+  "request_id": "dc0b963d-6984-4e53-af26-f3943b27b9f3"
+}
