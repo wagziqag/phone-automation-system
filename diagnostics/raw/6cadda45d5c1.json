@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:38:47Z",
+  "schema_version": "2",
+  "cmd_id": "6cadda45d5c1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6cadda45d5c1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155J_BEGIN]\n[V155J_BEGIN]\n[LOG] tts_guard.out 2141 110359 [Wed Dec 30 15:36:53 CST 2026] guard start (piper removed, edge-tts fallback)\n[LOG] tts18.out 13635 799437 OSError: [Errno 98] Address already in use\n[LOG] edge17.out 3 150 EDGE_TTS up port=18917 voice=zh-CN-XiaoxiaoNeural\n[RESTART_AFTER_FIX] 2129 tail_restart 11\n[GUARD_PIDS] [19722]\n[PORTS] [(18918, 200), (18917, 200), (18914, 200), (18201, 200), (19050, 200)]\n[P0] [('WAKE_ASR', 47), ('SAYr', 8), ('LX EV PLAY', 205), ('ROLE PLAYER', 10)]\n[V155J_END]\nEND\n[V155J_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:38:43Z",
+    "elapsed_ms": 50219,
+    "cmd_sha256": "497ed14e1f48082e",
+    "cmd_len": 1400,
+    "cmd_head": "echo [V155J_BEGIN]; echo [V155J_BEGIN]; timeout 80 python3 -"
+  }
+}
