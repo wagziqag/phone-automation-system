@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:52:17Z",
+  "schema_version": "2",
+  "cmd_id": "552c088abdc5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "552c088abdc5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V159A_BEGIN]\n[V159A_BEGIN]\n[PROBE] t0 [('18917/cfg', (200, 175)), ('18917/dev', (200, 24)), ('18917/desk', (200, 24)), ('18917/reload', (200, 24)), ('18911/health', ('URLError', 0)), ('18912/health', ('HTTPError', 0))]\n[PROBE] t7 [('18917/cfg', (200, 175)), ('18917/dev', (200, 24)), ('18917/desk', (200, 24)), ('18917/reload', (200, 24)), ('18911/health', ('URLError', 0)), ('18912/health', ('HTTPError', 0))]\n[MONKEY] 252 bash arg: -p\n  bash arg: com.lx04.capsule\n  bash arg: -c\n  bash arg: android.intent.category.LAUNCHER\n  bash arg: 1\nargs: [-p, com.lx04.capsule, -c, android.intent.category.LAUNCHER, 1]\n arg: \"-p\"\n ar\n[PROBE] after_monkey [('18917/cfg', (200, 175)), ('18917/dev', (200, 24)), ('18917/desk', (200, 24)), ('18917/reload', (200, 24)), ('18911/health', ('URLError', 0)), ('18912/health', ('HTTPError', 0))]\n[LOG] nav capsule 0 []\n[LOG] boot unify 0 []\n[LOG] L2DOverlay 0 []\n[LOG] PermProbe 0 []\n[LOG] CtlServer 0 []\n[LOG] PlayServer 0 []\n[LOG] Application Error 0 []\n[LOG] earlyForeground 0 []\n[LOG] toggleNavMenu 0 []\n[VER] ['versionCode=9999 minSdk=26 targetSdk=27']\n[V159A_END]\nEND\n[V159A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:52:10Z",
+    "elapsed_ms": 19973,
+    "cmd_sha256": "fc021cd14652bbfc",
+    "cmd_len": 1459,
+    "cmd_head": "echo [V159A_BEGIN]; echo [V159A_BEGIN]; timeout 60 python3 -"
+  }
+}
