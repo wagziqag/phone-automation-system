@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:35:25Z",
+  "schema_version": "2",
+  "cmd_id": "505f2080778a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "505f2080778a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SWFIX_DEPLOY_BEGIN\nDRY\nSWFIX_BEGIN confirm=False\nJAVA_BYTES             18910\nPY_BYTES               333727\nA1                     1\nA2                     1\nA3                     1\nA4                     1\nA5                     1\nJAVA_HAS_SELFREPORT    0\nPY_HAS_RAILACK         0\nJAVA_DELTA             638\nPY_DELTA               365\nJAVA_KEYS              6\nPY_ALIAS               1\nRESULT                 DRY_ONLY_OK\nSWFIX_END\nCONFIRM\nSWFIX_BEGIN confirm=True\nJAVA_BYTES             18910\nPY_BYTES               333727\nA1                     1\nA2                     1\nA3                     1\nA4                     1\nA5                     1\nJAVA_HAS_SELFREPORT    0\nPY_HAS_RAILACK         0\nJAVA_DELTA             638\nPY_DELTA               365\nJAVA_KEYS              6\nPY_ALIAS               1\nBACKUP                 ExploreConfig.java.bak_swfix_1798594518\nBACKUP                 explore_server.py.bak_swfix_1798594518\nJAVA_WROTE             19548\nPY_WROTE               334092\nPY_COMPILE_TODO        run py_compile after\nRESULT                 PATCHED\nSWFIX_END\nPYCOMPILE_RC 0\nSWFIX_DEPLOY_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:35:18Z",
+    "elapsed_ms": 638,
+    "cmd_sha256": "297da3346e310523",
+    "cmd_len": 2584,
+    "cmd_head": "echo SWFIX_DEPLOY_BEGIN; H=/data/data/com.termux/files/home;"
+  }
+}
