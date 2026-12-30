@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SW_IMPL6_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- CAMEL_ONLY_HITS ---\"; for k in featureMapping cooldownEnabled defensiveParse notificationUi webUi tuiMenu debugModeConfirmed; do echo \"$k : $(timeout 10 grep -n \"cfg.get(\\\"$k\\\"\\|cfg\\[\\\"$k\\\"\\]\\|\\\"$k\\\"\\]\\|get(\\\"$k\\\"\" $D </dev/null 2>/dev/null | tr \"\\n\" \"|\")\"; done; echo \"--- JAVA_NATIVE_ONLY ---\"; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo \"LOAD_ASSIGN $(timeout 10 grep -cE \"Enabled = json.optBoolean|railHumanAck = json.optBoolean|debugMode = json.optBoolean\" $F </dev/null 2>/dev/null)\"; echo \"MISSING_SELFREPORT $(timeout 10 grep -c \"selfReportEnabled = json\" $F </dev/null 2>/dev/null)\"; echo \"MISSING_FEATURE $(timeout 10 grep -c \"featureAdapterEnabled = json\" $F </dev/null 2>/dev/null)\"; echo \"MISSING_TERMUX $(timeout 10 grep -c \"termuxBridgeEnabled = json\" $F </dev/null 2>/dev/null)\"; echo SW_IMPL6_END",
+  "cmd": "echo SW_IMPL6_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- CAMEL_ONLY_HITS ---\"; for k in featureMapping cooldownEnabled defensiveParse notificationUi webUi tuiMenu debugModeConfirmed; do echo \"$k : $(timeout 10 grep -n \"cfg.get(\\\"$k\\\"\\|cfg\\[\\\"$k\\\"\\]\\|\\\"$k\\\"\\]\\|get(\\\"$k\\\"\" $D </dev/null 2>/dev/null | tr \"\\n\" \"|\")\"; done; echo \"--- JAVA_NATIVE_ONLY ---\"; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; echo \"LOAD_ASSIGN $(timeout 10 grep -cE \"Enabled = json.optBoolean|railHumanAck = json.optBoolean|debugMode = json.optBoolean\" $F </dev/null 2>/dev/null)\"; echo \"MISSING_SELFREPORT $(timeout 10 grep -c \"selfReportEnabled = json\" $F </dev/null 2>/dev/null)\"; echo \"MISSING_FEATURE $(timeout 10 grep -c \"featureAdapterEnabled = json\" $F </dev/null 2>/dev/null)\"; echo \"MISSING_TERMUX $(timeout 10 grep -c \"termuxBridgeEnabled = json\" $F </dev/null 2>/dev/null)\"; echo SW_IMPL6_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:17:49Z",
+  "request_id": "6f54a025-4234-44f3-a7bc-b3a32ef64670"
+}
