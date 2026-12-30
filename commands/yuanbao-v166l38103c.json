@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166L_BEGIN]; echo [V166L_BEGIN]; echo [IDEMP]; timeout 8 adb shell 'test -f /sdcard/zt_pre_restore_v166/RESTORE_V166.done && echo applied_ok; grep -n allow-external-apps /data/data/com.termux/files/home/.termux/termux.properties' 2>/dev/null; echo [PROC]; timeout 8 adb shell ps -A 2>/dev/null | grep -E 'com.termux|python3' | head -8; echo [EP]; for e in health cfg dev desk reload; do printf '%s:' $e; curl -s -o /dev/null -w '%{http_code} ' --max-time 2 http://192.168.43.103:18917/$e; done; echo; echo [V166L_END]; echo [V166L_END]; echo END"
+}
