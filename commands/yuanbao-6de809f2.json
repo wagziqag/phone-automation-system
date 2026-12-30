@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99I_BEGIN; echo DEVBUS; timeout 15 python3 -c \"import base64;print(base64.b64encode(open(\\\"/data/data/com.termux/files/home/devbus.py\\\",\\\"rb\\\").read()[:2600]).decode())\" 2>&1|head -1|cut -c1-3600; echo GW; grep -inE \"mosquitto|1883|devbus|mqtt|car|cam\" $HOME/start-gateways.sh 2>/dev/null|head -10|base64 -w0; echo; echo YB_P99I_END; echo YB_P99I_SEND_END",
+  "cmd": "echo YB_P99I_BEGIN; echo DEVBUS; timeout 15 python3 -c \"import base64;print(base64.b64encode(open(\\\"/data/data/com.termux/files/home/devbus.py\\\",\\\"rb\\\").read()[:2600]).decode())\" 2>&1|head -1|cut -c1-3600; echo GW; grep -inE \"mosquitto|1883|devbus|mqtt|car|cam\" $HOME/start-gateways.sh 2>/dev/null|head -10|base64 -w0; echo; echo YB_P99I_END; echo YB_P99I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:55:50Z",
+  "request_id": "6de809f2-eb3d-48f3-b758-94954d8234e3"
+}
