@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:41:39Z",
+  "schema_version": "2",
+  "cmd_id": "3b9983d98814",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3b9983d98814",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LG6_BEGIN\nFIX_TAIL \".append({\\\"id\\\": k, \\\"hits\\\": v.get(\\\"hits\\\", 0),\\n                    \\\"obs_total\\\": v.get(\\\"total\\\", 0), \\\"obs_err\\\": v.get(\\\"err\\\", 0),\\n                    \\\"stage\\\": \\\"shadow_only\\\", \\\"action\\\": \\\"report_only\\\"})\\n    res = {\\\"ok\\\": True, \\\"ts\\\": int(time.time() * 1000), \\\"source_count\\\": len(sig),\\n           \\\"candidates\\\": out,\\n           \\\"capture_summary\\\": {\\\"lines\\\": cap[\\\"lines_scanned\\\"], \\\"err\\\": cap[\\\"err\\\"],\\n                              \\\"unknown\\\": cap[\\\"unknown\\\"]},\\n           \\\"gate\\\": \\\"no approve / no config write / no run\"\nDEF _elf_files 69929 \"def _elf_files(share):\\n    d = os.path.join(share, \\\"state\\\")\\n    out = []\\n    if not os.path.isdir(d): return out\\n    for f in os.listdir(d):\\n        if not f.endswith((\\\".log\\\", \\\".jsonl\\\")): continue\\n        p = os.path.join(d, f)\\n        try:\\n            st = os.stat(p)\\n            if st.st_size < 50: continue\\n            n = f.lower()\\n            if \\\"rpc_observations\\\" in n: k = \\\"CAPTURE\\\"\\n            elif any(x in n for x in (\\\"err\\\", \\\"fail\\\", \\\"miss\\\", \\\"risk\\\", \\\"autofix\\\")): k = \\\"ERROR\\\"\\n            elif any(x in n for x in (\\\"evidence\\\", \\\"research\\\", \\\"history\\\", \\\"canary\\\", \\\"gate\\\", \\\"trial\\\", \\\"audit\\\")): k = \\\"EVO\\\"\\n            else: k = \\\"OTHER\\\"\\n            out.append({\\\"kind\\\": k, \\\"file\\\": f, \\\"bytes\\\": st.st_size,\\n                        \\\"age\\\": int(time.time() - st.st_mtime)})\\n        except Exc\nDEF _elf_lines 70741 \"def _elf_lines(p, limit=6000):\\n    try:\\n        with open(p, errors=\\\"replace\\\") as f: return f.read().splitlines()[-limit:]\\n    except Exception: return []\\ndef logs_analyze(share):\\n    fs = _elf_files(share)\\n    by = {}\\n    for x in fs: by[x[\\\"kind\\\"]] = by.get(x[\\\"kind\\\"], 0) + 1\\n    return {\\\"ok\\\": True, \\\"total\\\": len(fs), \\\"by_kind\\\": by,\\n            \\\"capture\\\": [x for x in fs if x[\\\"kind\\\"] == \\\"CAPTURE\\\"],\\n            \\\"top\\\": sorted(fs, key=lambda x: -x[\\\"bytes\\\"])[:20],\\n            \\\"mode\\\": \\\"read_only_no_approve_no_config_write\\\"}\\ndef rpc_capture_analyze(share):\\n    p = os.path.join(share, \\\"state\\\", \\\"rpc_observations.jsonl\\\")\\n    ls = _elf_lines(p, 40000)\\n    per = {}; ec = {}; unk = 0; err = 0; ok = 0; resp = []\\n    for L in ls:\\n        try: r = json.loads(L)\\n        except Exception: continue\\n        m \nCONSUMERS 5\n  C \"$H/Sesame-AG/serve-debug/add_rule_remote.py\"\n  C \"$H/Sesame-AG/serve-debug/autoloop/rules.json.bak_extra_20261123_000725\"\n  C \"$H/Sesame-AG/serve-debug/autoloop/retro.py\"\n  C \"$H/Sesame-AG/serve-debug/autoloop/rules.json\"\n  C \"$H/Sesame-AG/serve-debug/autoloop/rules.json.bak.retro_20261122_015556\"\nLG6_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:41:34Z",
+    "elapsed_ms": 3894,
+    "cmd_sha256": "ba2674cf1f3a685b",
+    "cmd_len": 959,
+    "cmd_head": "echo LG6_BEGIN\ntimeout 45 python3 -c '\nimport json,re,os,glo"
+  }
+}
