@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165C_BEGIN]; echo [V165B_BEGIN]; cd $HOME/zt-src; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build8_v165.log; echo \"[B8_BEGIN] $(date)\" > $L; timeout 1500 $PREFIX/bin/gradle assembleDebug --no-daemon --max-workers=1 --no-parallel >> $L 2>&1; echo \"[B8_RC] $?\" >> $L; echo \"[B8_END] $(date)\" >> $L; echo [TAIL]; tail -n 14 $L; echo [APK]; find $HOME/zt-src/app/build -name '*.apk' -exec ls -l {} \\; 2>/dev/null | head -6; echo [V165B_END]; echo [V165C_END]; echo END"
+}
