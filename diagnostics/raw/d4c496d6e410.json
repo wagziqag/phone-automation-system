@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:55:57Z",
+  "schema_version": "2",
+  "cmd_id": "d4c496d6e410",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d4c496d6e410",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "FQGO_BEGIN\nB64 6200\nDECOMP 10321\nDRY\nOPSC_BEGIN confirm=False\nRESULT                 PRESENT_USE_CONFIRM_TO_REPLACE\nOPSC_END\nCONFIRM\nOPSC_BEGIN confirm=True\nREPLACE_OLD_BYTES      6743\nBACKUP                 explore_ui.html.bak_opsconsole_1798610150\nRESULT                 PANE_REPLACED\nOPSC_END\nWEB_OPS 0\nWEB_V3 0\nWEB_BYTES 0\nSCRIPTS 0\nDATATAB 0\nMODE_BUG 0\nMODE_FIX 0\nCFG 200\nPING \"alipay_running\": true\nFQGO_END\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 9: 12: not found\n",
+    "timestamp": "2026-12-30T05:55:52Z",
+    "elapsed_ms": 2805,
+    "cmd_sha256": "089d2444478efd61",
+    "cmd_len": 1258,
+    "cmd_head": "echo FQGO_BEGIN\nH=/data/data/com.termux/files/home\ncat $H/.o"
+  }
+}
