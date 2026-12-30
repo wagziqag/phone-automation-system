@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261230_130x_v94",
-  "updated_at": "2026-12-30 13:0x CST (v94 MQTT device linkage stamped fold)",
+  "checkpoint_id": "ckpt_20261230_133x_v95",
+  "updated_at": "2026-12-30 13:3x CST (v95 real-device joint/world test fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "MQTT DEVICE LINKAGE STAMPED + DESIGN COMPLETION DONE (v94, see contract.linkage_v94 / dual_broker_v94 / mqtt_wake_v94 / governance_v94 / matrix_v94 / p0_v94 / next_v94): 能联动 UPGRADED to 已落地·部分 (devbus.py bridge + dual broker + mqtt_wake.sh + autostart); FLIP v34 CROSS 200; two linkage chains; governance section 48. Sole P0 STILL NOT GREEN. NEXT MUTEX all nod: N1 (ONLY first) USER real shout 豆包豆包 -> NEW-mark 4-col + hb/19050/pcm.raw = sole P0 acceptance cloud CANNOT shout do NOT fake via /play; N2 T1 cache-prewarm zero-source; N3 T2 directed SAY; N4 READ-ONLY shadow cam/x/state NEVER pub topic; N5 */cmd publisher + broker forwarding + animation wiring; N6 push() trail + observed_at + CONFIG_MANIFEST L4; N7 drift governance -> foreground world eye-check. NEVER pub MQTT topic / write /dev?kind= / audio-over-MQTT. 18920 raw TCP PING only NEVER curl/HTTP; probes ULTRA-SHORT+SERIAL, base64 -w0, no-mark NEW-mark refill NOT replay, 403 NOT-landed then NEW-MARK first dispatch after reset. Read state/CONFIG_INDEX.json sections 8-48 before ANY config work. Sole P0: shout->speak->understood and replied.",
+    "next_action": "LX04 REAL-DEVICE TEST + JOINT/WORLD DESIGN DONE (v95, see contract.design_v95 / flip_v95 / deploy_v95 / governance_v95 / p0_v95 / next_v95): 19-joint ES5 Canvas2D page DEPLOYED to /sdcard/LX04/haru_joint_world.html byte-stamped 7545B/291a0fafe50c, am start VIEW dispatched, picture eye-check pending; FLIP /desk 41B (was 11514B); world.json mode=world held, endpoint scene=desk. Sole P0 STILL NOT GREEN. NEXT MUTEX all nod: N1 (ONLY first) USER real shout 豆包豆包 -> NEW-mark 4-col + hb/19050/pcm.raw = sole P0 acceptance cloud CANNOT shout do NOT fake via /play; N2 USER eye-check page (19 joints, mute, keys); N3 read-only locate /desk 41B host + drifted avatar.html; N4 T1 cache-prewarm; N5 T2 directed SAY; N6 joint_spec.json gate; N7 cam/x/state shadow NEVER pub; N8 drift governance + foreground world eye-check. NEVER edit desktop_v3.html or /desk / pub MQTT / write /dev?kind= / audio-over-MQTT. ROLLBACK rm -f /sdcard/LX04/jw.b64 /sdcard/LX04/haru_joint_world.html. 18920 PING only; probes ULTRA-SHORT+SERIAL, base64 -w0, no-mark NEW-mark refill NOT replay. Read state/CONFIG_INDEX.json sections 8-49 before ANY config work. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -257,7 +257,9 @@
     "v93_base": "Ground = v92/P98 stamped: 18920 PING->PONG, 18919=000, 19050 hits=0, CACHE 232 wav, hb rms=2 peak=18 quiet=21589 state=zero, pcm.raw ABSENT, AIF TX Mux Analog MIC, PGA Mux OPEN + Volume 5 5, kw1.txt 2 lines, hook.conf v25.js/V25_READY, 6 xiaomi pkgs present, ubus RC=1, tts_cfg edge/max6/sid11; 12:03:08 LX EV PLAY 45475 vs 168 = 270x; 12:06:02 think 3.78s / 12:06:39 same text think 0.00s decision cache",
     "v93_pending": "real-human shout + 4-col readback (N1 sole P0); foreground world frame eye-check; 2 conns identity + 8 scripts resident; 45475ms iflytek fallback root; think/wake2say timing anchor; termux-agent named service existence; v78 PGA regression confirm; dual-char/dual-voice/minigame/build wiring [设计态]",
     "v94_stamped": "12-30 12:43-13:02 CST P99: MI9 1883 connect_ex=0; mqtt.conf listener 1883 0.0.0.0 / allow_anonymous true; mosquitto_sub -t # got online/on/armed; CROSS http://192.168.43.103:18917/dev -> 200 {ok:true,seq:0,kind:none,state:idle,ts:0}; start-gateways.sh :64 mqtt-broker :65 deskbus; com.lx04.capsule PRESENT (flip v80); hb ts=1798606486 rms=3 peak=18 quiet=40259 state=gated; 18920 PONG; CACHE 242 wav (+10); CONFIG_INDEX mqtt/device section 0 HIT; devbus.py + mqtt_launch.py + mqtt_wake.sh full decode",
-    "v94_pending": "real-human shout + 4-col readback (N1 sole P0); devbus consumption via cam/x/state read-only shadow; */cmd publisher identity; cross-machine broker forwarding; /dev kind -> capsule animation wiring; deskbus log filename / devbus process (ps empty = permission shrink); foreground world frame eye-check; v78 PGA regression confirm"
+    "v94_pending": "real-human shout + 4-col readback (N1 sole P0); devbus consumption via cam/x/state read-only shadow; */cmd publisher identity; cross-machine broker forwarding; /dev kind -> capsule animation wiring; deskbus log filename / devbus process (ps empty = permission shrink); foreground world frame eye-check; v78 PGA regression confirm",
+    "v95_stamped": "12-30 13:12-13:31 CST P100: /desk 41B (flip v74 11514B), /world endpoint scene=desk n=1339 rev=1798607926 greet empty, world.json FILE scene=garden mode=world v=2 n=1338 rev=1798607625 greet 你要不要也梳一会儿。 chars=[haru], /dev seq=0 kind=none; perm a11y true (flip), l2d.on=1, 800x480, com.android.webview, CACHE 249 wav, APK lgBH4ud- fifth path, hb rms=3 peak=26 quiet=46770 state=gated, 18920 PONG, mosquitto online/on, linkd ROLE PLAYER <- 192.168.43.103:44648; DEPLOY /sdcard/LX04/haru_joint_world.html 7545B md5 291a0fafe50c byte-equal, am start VIEW dispatched",
+    "v95_pending": "USER picture eye-check of deployed page; real-human shout + 4-col readback (N1 sole P0); /desk 41B new host face content (F/G output-pending); drifted res/avatar.html real path; /dev-kind -> capsule animation wiring; foreground world frame eye-check; v78 PGA regression confirm"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -955,10 +957,24 @@
       "v94_MQTT设备联动_能联动真机盖章与桌宠设计补全.md",
       "v93_全量能力真机地基_AI桌宠顶层设计_治理编排与进化闭环.md",
       "state/CONFIG_INDEX.json section_48"
+    ],
+    "design_v95": "JOINT_REGISTRY 19 joints each INDEPENDENT 6 params, parent-chain cumulative cos/sin transform = real skeleton. 3 drive sources all MI9-config/LX04-interpret: world config, voice (rms->mouthOpen 3tier, leg x0.35 arm x1.15, dialog_turns 180f), devbus /dev kind (read-only shadow). Contralateral phase pi, freq x2, bob 2x, PHASE-INTEGRATED displacement. Dual gaze, dialog_mute only TTS. Virtual world 7-color scenes+day-night+sine hills+objects[] slots+build_steps+GEN HUD. ES5/var/function/NO eval/NO network/Canvas2D/15fps = Chrome61+1GB+ARM32 only viable",
+    "flip_v95": "18917 /desk 41B joint-grep 0 => v74/v55 byte-equal desktop_v3.html 11514B NO LONGER TRUE; res/ only haru/ subdir, res/avatar.html probe 0 hit = drift NOT deletion. /world endpoint scene=desk n=1339 rev=1798607926 vs world.json FILE scene=garden mode=world n=1338 rev=1798607625 => endpoint!=file RESTAMPED, v72 whitelist fix HELD",
+    "deploy_v95": "ONE real device action: 3 idempotent b64 parts -> 10060 -> /sdcard/LX04/haru_joint_world.html 7545B md5[0:12] 291a0fafe50c == LOCAL BYTE-EQUAL, DOCTYPE correct, am start VIEW Intent dispatched NO error, FOCUS EMPTY => foreground picture eye-check STILL NEEDS USER (v63 family). node --check RC=0, banned-word 0 hit. ROLLBACK rm -f /sdcard/LX04/jw.b64 /sdcard/LX04/haru_joint_world.html, /desk & desktop_v3.html NOT touched, shadow run no autostart change",
+    "governance_v95": "Joint params/scene board/objects slots/build fps = L2 auto; REGISTRY structure/norm/topic whitelist = L4 human; NO online weight mutation; v72 sha12+size_gate+schema_ver/cfg_hash/observed_at+unknown-key PRESERVE; one-var-per-batch MUTEX",
+    "p0_v95": "STILL NOT GREEN: hb rms=3 state=gated, pcm.raw ABSENT, 19050 hits=0, 18990 refused, NO kwsd2 proc, PGA Mux OPEN + Volume 5 5. Page rms = keyboard/click simulation NOT real capture; mqtt_wake.sh message-trigger != real shout. JOINT/WORLD GREEN != P0 GREEN",
+    "next_v95": "MUTEX all nod: N1 (ONLY first) REAL-HUMAN shout 豆包豆包 -> NEW-mark 4-col + hb/19050/pcm.raw = SOLE P0 acceptance CANNOT be done by cloud do NOT fake via /play; N2 USER eye-check /sdcard/LX04/haru_joint_world.html (19 joints, mute, keys); N3 read-only locate /desk 41B new host + drifted res/avatar.html path; N4 T1 cache-prewarm; N5 T2 directed SAY; N6 joint_spec.json gate; N7 cam/x/state shadow NEVER pub topic; N8 drift governance + foreground world eye-check. DO NOT edit desktop_v3.html or /desk / pub MQTT / write /dev?kind= / new port/daemon/framework/recompile / boot-Magisk / audio-over-MQTT",
+    "v72_hard_inherit_v95": "unchanged: explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at + default-write-readback double criterion; L2/L4 split; NO online weight mutation",
+    "guard_v95": "P100 5 read-only (all ok) + 2 output-pending (NEW-MARK refill NOT replayed) + 5 deploy/load (4 ok) + ONE real device action (byte-verified + rollback) + repo sync; ultra-short+serial, base64 -w0, idempotent part ordered concat, 18920 PING only",
+    "design_index_v95_files": [
+      "v95_LX04真机测试_关节人物与虚拟世界设计.md",
+      "haru_joint_world.html (7545B)",
+      "v94_MQTT设备联动_能联动真机盖章与桌宠设计补全.md",
+      "state/CONFIG_INDEX.json section_49"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 96,
+  "ledger_offset": 97,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -1054,6 +1070,7 @@
     "v91": "P97 A-I 9/9 ok (J-L interrupted NOT cited), pure paper + repo sync ONLY, zero device action",
     "v92": "P98 8 NEW-MARK read-only (B/C/D/E/G ok, A/F/H MISS -> E/G refill NOT replay, I interrupted NOT cited) + pure paper + repo sync ONLY, zero device action; v91 repo sync confirmed PUT200x3 offset93 rows93 match True",
     "v93": "PURE PAPER top-level design + repo sync ONLY, zero device action; all [设计态] NOT landed",
-    "v94": "P99 11 NEW-MARK read-only (A/E/H/I/J/L 6 ok; B/C/D/K MISS -> NEW-MARK refill NOT replay; F/G + first E-rescan 403 NOT-landed -> NEW-MARK H/I FIRST dispatch; E delayed-rescan HIT) + paper design + repo sync ONLY, zero device action"
+    "v94": "P99 11 NEW-MARK read-only (A/E/H/I/J/L 6 ok; B/C/D/K MISS -> NEW-MARK refill NOT replay; F/G + first E-rescan 403 NOT-landed -> NEW-MARK H/I FIRST dispatch; E delayed-rescan HIT) + paper design + repo sync ONLY, zero device action",
+    "v95": "P100 5 read-only all ok + F/G NEW-MARK refill output-pending NOT replayed + 5 deploy/load (P2/P3/P4/P5 ok, P1 no-mark but P2 6800 counter-proves landed) + ONE real device action byte-verified + rollback + repo sync; local node --check RC=0 banned-word 0 hit"
   }
 }
