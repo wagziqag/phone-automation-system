@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T03:57:19Z",
+  "schema_version": "2",
+  "cmd_id": "90856764e959",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "90856764e959",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V146C_BEGIN]\n[V146C_BEGIN]\n[V24JS] 278\n[L] 33 NM.wakeupHandle.overload().implementation = function () {\n[L] 34 WOKE_AT = Date.now();\n[L] 35 ev('WAKEUP_HANDLE', 'hit t=' + WOKE_AT);\n[L] 36 var r0 = this.wakeupHandle();\n[L] 38 var wr0 = readFile('/sdcard/MiKO/wake.txt');\n[L] 41 try { var i9 = SM.getInstance(); i9.ttsRequest(wr0); ev('WAKE_REPLY', wr0); }\n[L] 42 catch (e9) { ev('WAKE_REPLY_FAIL', '' + e9); }\n[L] 44 } else { ev('WAKE_REPLY_NONE', 'no wake.txt'); }\n[L] 45 } catch (e8) { ev('WAKE_REPLY_ERR', '' + e8); }\n[L] 48 lg('OK', 'wakeupHandle+wakeReply');\n[L] 56 if (rep && rep.length > 0 && rep !== ts && (Date.now() - WOKE_AT) < 60000) {\n[L] 57 PLAYED = false;\n[L] 59 if (!PLAYED) {\n[L] 61 try { var i2 = SM.getInstance(); i2.ttsRequest(rep); ev('LOCAL_SAY', rep); }\n[L] 62 catch (e7) { ev('LOCAL_SAY_FAIL', '' + e7); }\n[L] 64 } else { ev('LOCAL_SAY_SKIP', 'cloud played'); }\n[L] 65 }, 1800);\n[L] 114 PLAYED = true; ev('PLAY_START', 'id=' + x);\n[L] 123 PLAYED = true; ev('PLAY_START2', 'id=' + x + ' s=' + s);\n[L] 133 var WOKE_AT = 0, PLAYED = false;\n[L] 146 try { SM.ttsRequest.overload('java.lang.String', 'boolean').implementation = function (t, x) { lg('HIT', 'tts2')\n[L] 147 try { SM.ttsRequest.overload('java.lang.String').implementation = function (t) { lg('HIT', 'tts1'); return this.\n[WAKE] 在\n[EV_TAIL] NLP_TTS1 6K6y5Liq56yR6K-d\n\nSELF_DRIVE bmxwVHRzIHNlbnQ=\n[TCP] /system/bin/sh: syntax error: unexpected 'lambda'\n[V146C_END]\nEND\n[V146C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T03:57:15Z",
+    "elapsed_ms": 466,
+    "cmd_sha256": "61f48acc7268281b",
+    "cmd_len": 1065,
+    "cmd_head": "echo [V146C_BEGIN]; echo [V146C_BEGIN]; timeout 45 python3 -"
+  }
+}
