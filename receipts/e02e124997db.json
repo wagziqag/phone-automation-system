@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e02e124997db",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V155H_BEGIN]\n[V155H_BEGIN]\n[P] 18918 (200, 'ok')\n[P] 18917 (200, 'ok')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\"')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-po')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 6700, \"h')\n[P] 18920 ('TimeoutError', '')\n[LOG] tts_guard.out 2137 110125 [Wed Dec 30 15:34:27 CST 2026] restart sherpa 18918\n[LOG] tts18.out 13596 797154 OSError: [Errno 98] Address already in use\n[LOG] kwswake.log 55 2680 07:20:45 ERR Command '['termux-microphone-record', '-q']' timed out after 15 seconds\n[LOG] linkd.log 2875 128928 15:34:35 conn closed ('127.0.0.1', 48708)\n[FIX_IN_FILE] True bak True\n[LINKD_K] WAKE_ASR 47\n[LINKD_K] SAYr 8\n[LINKD_K] LX EV PLAY 205\n[LINKD_K] ROLE PLAYER 10\n[LINKD_K] ASRPOLL err 55\n[V155H_END]\nEND\n[V155H_END]\nEND\n",
+  "output_b64": "W1YxNTVIX0JFR0lOXQpbVjE1NUhfQkVHSU5dCltQXSAxODkxOCAoMjAwLCAnb2snKQpbUF0gMTg5MTcgKDIwMCwgJ29rJykKW1BdIDE4OTE0ICgyMDAsICd7Im9rIjogdHJ1ZSwgInN2YyI6ICJseDA0LWFzcmQiLCAidmVyIjogMywgInBvcnQiOiAxODkxNCwgIm1vZGVsIicpCltQXSAxODIwMSAoMjAwLCAneyJzdGF0dXMiOiJvayJ9JykKW1BdIDE4OTAxICgyMDAsICd7Im9rIjogdHJ1ZSwgImFsaXZlX3RpZXJzIjogWyJ0aWVyMC1kc2giLCAidGllcjMtbGxtNyIsICJ0aWVyMy1wbycpCltQXSAxOTA1MCAoMjAwLCAneyJvayI6IHRydWUsICJzdmMiOiAibHgwNC1rd3MiLCAibW9kZSI6ICJrd3MiLCAiY2h1bmtzIjogNjcwMCwgImgnKQpbUF0gMTg5MjAgKCdUaW1lb3V0RXJyb3InLCAnJykKW0xPR10gdHRzX2d1YXJkLm91dCAyMTM3IDExMDEyNSBbV2VkIERlYyAzMCAxNTozNDoyNyBDU1QgMjAyNl0gcmVzdGFydCBzaGVycGEgMTg5MTgKW0xPR10gdHRzMTgub3V0IDEzNTk2IDc5NzE1NCBPU0Vycm9yOiBbRXJybm8gOThdIEFkZHJlc3MgYWxyZWFkeSBpbiB1c2UKW0xPR10ga3dzd2FrZS5sb2cgNTUgMjY4MCAwNzoyMDo0NSBFUlIgQ29tbWFuZCAnWyd0ZXJtdXgtbWljcm9waG9uZS1yZWNvcmQnLCAnLXEnXScgdGltZWQgb3V0IGFmdGVyIDE1IHNlY29uZHMKW0xPR10gbGlua2QubG9nIDI4NzUgMTI4OTI4IDE1OjM0OjM1IGNvbm4gY2xvc2VkICgnMTI3LjAuMC4xJywgNDg3MDgpCltGSVhfSU5fRklMRV0gVHJ1ZSBiYWsgVHJ1ZQpbTElOS0RfS10gV0FLRV9BU1IgNDcKW0xJTktEX0tdIFNBWXIgOApbTElOS0RfS10gTFggRVYgUExBWSAyMDUKW0xJTktEX0tdIFJPTEUgUExBWUVSIDEwCltMSU5LRF9LXSBBU1JQT0xMIGVyciA1NQpbVjE1NUhfRU5EXQpFTkQKW1YxNTVIX0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-30T07:34:35Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
