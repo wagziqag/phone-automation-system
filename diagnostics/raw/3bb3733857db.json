@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:04:09Z",
+  "schema_version": "2",
+  "cmd_id": "3bb3733857db",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3bb3733857db",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V154D_BEGIN]\n[V154D_BEGIN]\n[SEC_GE3] 356 [(49875, 3), (49941, 3), (50374, 7), (51852, 7), (53101, 6), (53972, 7)]\n[DIST] SAYB 15 same_sec 0 min_gap 6 max_gap 8434\n[DIST] SAYc 2 same_sec 0 min_gap 571 max_gap 571\n[DIST] EV_PLAY 0 same_sec 0 min_gap -1 max_gap -1\n[DIST] WAKE_ASR 47 same_sec 0 min_gap 4 max_gap 1614\n[DIST] pcm  438 same_sec 0 min_gap 3 max_gap 2590\n[WAKE_LT3S] 0 of 46\n[TAIL] ['14:59:32 RX Accept-Encoding: identity', '14:59:32 RX Host: 127.0.0.1:18920', '14:59:32 RX User-Agent: Python-urllib/3.14', '14:59:32 RX Connection: close', '14:59:32 RX', \"14:59:34 conn closed ('127.0.0.1', 46358)\"]\n[V154D_END]\nEND\n[V154D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:04:05Z",
+    "elapsed_ms": 143,
+    "cmd_sha256": "f10d5f5b286752b7",
+    "cmd_len": 1118,
+    "cmd_head": "echo [V154D_BEGIN]; echo [V154D_BEGIN]; timeout 45 python3 -"
+  }
+}
