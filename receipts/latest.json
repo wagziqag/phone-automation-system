@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "42909f164033",
+  "id": "94a916a78bcc",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "BRIDGE_GATE_BEGIN\nFULL_JSON N\nFULL_CAND\nCHECK_SRC 10:print(\"FLAT\",d[\"flat_total\"],\"POOL\",d[\"pool_total\"],\"BRIDGE\",d[\"bridge_total\"],\"VIA\",d[\"by_via\"])|\nGATE_AGE 1798586993\nE999 {\"t\":1798584631686,\"candidate\":\"rpc_observe:alipay.antdodo.rpc.h5.propList\",\"verdict\":\"inconclusive\",\"review\":\"supported\",\"gain\":0.0000,\"base\":0,\"trea|{\"t\":1798584704010,\"candidate\":\"rpc_observe:alipay.antocean.ocean.h5.queryMiscInfo\",\"verdict\":\"inconclusive\",\"review\":\"supported\",\"gain\":0.0000,\"base\"|\nEND\n",
-  "output_b64": "QlJJREdFX0dBVEVfQkVHSU4KRlVMTF9KU09OIE4KRlVMTF9DQU5ECkNIRUNLX1NSQyAxMDpwcmludCgiRkxBVCIsZFsiZmxhdF90b3RhbCJdLCJQT09MIixkWyJwb29sX3RvdGFsIl0sIkJSSURHRSIsZFsiYnJpZGdlX3RvdGFsIl0sIlZJQSIsZFsiYnlfdmlhIl0pfApHQVRFX0FHRSAxNzk4NTg2OTkzCkU5OTkgeyJ0IjoxNzk4NTg0NjMxNjg2LCJjYW5kaWRhdGUiOiJycGNfb2JzZXJ2ZTphbGlwYXkuYW50ZG9kby5ycGMuaDUucHJvcExpc3QiLCJ2ZXJkaWN0IjoiaW5jb25jbHVzaXZlIiwicmV2aWV3Ijoic3VwcG9ydGVkIiwiZ2FpbiI6MC4wMDAwLCJiYXNlIjowLCJ0cmVhfHsidCI6MTc5ODU4NDcwNDAxMCwiY2FuZGlkYXRlIjoicnBjX29ic2VydmU6YWxpcGF5LmFudG9jZWFuLm9jZWFuLmg1LnF1ZXJ5TWlzY0luZm8iLCJ2ZXJkaWN0IjoiaW5jb25jbHVzaXZlIiwicmV2aWV3Ijoic3VwcG9ydGVkIiwiZ2FpbiI6MC4wMDAwLCJiYXNlInwKRU5ECg==",
+  "output": "ALLPRE_BEGIN\nF_enable_rpc_observe.sh Y\nF_restore_rpc_observe.sh Y\nF_namespace_bridge_check.sh Y\nF_dual_chain_verify.sh Y\nF_dod_verify.sh Y\nF_sesame_build_probe.sh N\nCFG0 \"explore_rpc_observe\": false\nPOOL\nALIGN N\nFULL N\nUI N\nROOT 0\nEND\n",
+  "output_b64": "QUxMUFJFX0JFR0lOCkZfZW5hYmxlX3JwY19vYnNlcnZlLnNoIFkKRl9yZXN0b3JlX3JwY19vYnNlcnZlLnNoIFkKRl9uYW1lc3BhY2VfYnJpZGdlX2NoZWNrLnNoIFkKRl9kdWFsX2NoYWluX3ZlcmlmeS5zaCBZCkZfZG9kX3ZlcmlmeS5zaCBZCkZfc2VzYW1lX2J1aWxkX3Byb2JlLnNoIE4KQ0ZHMCAiZXhwbG9yZV9ycGNfb2JzZXJ2ZSI6IGZhbHNlClBPT0wKQUxJR04gTgpGVUxMIE4KVUkgTgpST09UIDAKRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-29T23:29:53Z",
+  "received_at": "2026-12-30T00:07:22Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
