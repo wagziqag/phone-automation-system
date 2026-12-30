@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "4daf2fc1881d",
+  "id": "365d95580c68",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "UIPART_BEGIN\nPART_2 3080\nEND\n",
-  "output_b64": "VUlQQVJUX0JFR0lOClBBUlRfMiAzMDgwCkVORAo=",
-  "stderr": "",
-  "received_at": "2026-12-30T00:23:44Z",
+  "output": "[V144A_BEGIN]\n[V144A_BEGIN]\n[V144A_END]\nEND\n[V144A_END]\nEND\n",
+  "output_b64": "W1YxNDRBX0JFR0lOXQpbVjE0NEFfQkVHSU5dCltWMTQ0QV9FTkRdCkVORApbVjE0NEFfRU5EXQpFTkQK",
+  "stderr": "/data/data/com.termux/files/usr/bin/sh: 6: hybrid: not found\n/data/data/com.termux/files/usr/bin/sh: 8: micolauncher\"))\nprint(\"[SB_PATH]\",x(\"adb\",\"shell\",\"pm path com.miui.hybrid.soundbox\"))\nprint(\"[SB_DUMPSYS]\",x(\"adb\",\"shell\",\"dumpsys package com.miui.hybrid.soundbox | grep -E versionName: not found\n/data/data/com.termux/files/usr/bin/sh: 8: versionCode: not found\n/data/data/com.termux/files/usr/bin/sh: 9: PersistService | head -n 12\"))\nprint(\"[SB_PROCS]\",x(\"adb\",\"shell\",\"ps -A | grep -iE soundbox: not found\n/data/data/com.termux/files/usr/bin/sh: 6: miio: not found\n/data/data/com.termux/files/usr/bin/sh: 8: codePath: not found\n/data/data/com.termux/files/usr/bin/sh: 9: hybrid: not found\n/data/data/com.termux/files/usr/bin/sh: 9: miio: not found\n/data/data/com.termux/files/usr/bin/sh: 12: persist | head -n 12\"))\nprint(\"[MICO_PATH]\",x(\"adb\",\"shell\",\"pm path com.xiaomi.micolauncher\"))\nprint(\"[MICO_SZ]\",x(\"adb\",\"shell\",\"ls -l /data/app/com.xiaomi.micolauncher*/base.apk 2>/dev/null; ls -",
+  "received_at": "2026-12-30T00:24:46Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
