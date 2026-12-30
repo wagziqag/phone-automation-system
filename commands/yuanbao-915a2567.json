@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114P_BEGIN; echo VWR; sed -n \"1,30p\" $HOME/capsule_framework_v109/src/com/lx04/capsule/VoskWakeReceiver.java|base64 -w0; echo; echo MF71; sed -n \"68,80p\" $HOME/capsule_framework_v109/AndroidManifest.xml|base64 -w0; echo; echo DROPPED; ls -l $HOME/capsule_framework_v109/dropped/ 2>/dev/null|base64 -w0; echo; echo YB_P114P_END; echo YB_P114P_SEND_END",
+  "cmd": "echo YB_P114P_BEGIN; echo VWR; sed -n \"1,30p\" $HOME/capsule_framework_v109/src/com/lx04/capsule/VoskWakeReceiver.java|base64 -w0; echo; echo MF71; sed -n \"68,80p\" $HOME/capsule_framework_v109/AndroidManifest.xml|base64 -w0; echo; echo DROPPED; ls -l $HOME/capsule_framework_v109/dropped/ 2>/dev/null|base64 -w0; echo; echo YB_P114P_END; echo YB_P114P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:24:03Z",
+  "request_id": "915a2567-f150-4d04-a694-4fb982b2bea6"
+}
