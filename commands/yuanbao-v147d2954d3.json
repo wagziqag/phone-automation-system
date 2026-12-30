@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V147D_BEGIN]; echo [V147D_BEGIN]; timeout 45 python3 -u -c '\nimport os,glob\nH=os.path.expanduser(\"~\")\nfor pat in (\"*tinyasr*\",\"*xiaomihub*\",\"*esphome*\",\"*bluetooth_proxy*\",\"*TINYASR*\"):\n g=[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(H+\"/**/\"+pat,recursive=True) if os.path.isfile(p)]\n print(\"[MI9_FILES]\",pat,g[:8])\nfor f in (\"lib/advance_lint.py\",\"scripts/evolution_gate_v30.py\",\"facts.json\",\"VERSION\"):\n p=H+\"/termux-agent/\"+f if os.path.isdir(H+\"/termux-agent\") else \"/data/workspace/termux-agent/\"+f\n print(\"[AGENT]\",f,os.path.exists(p),os.path.getsize(p) if os.path.isfile(p) else 0)\n' </dev/null; echo [V147D_END]; echo END; echo [V147D_END]; echo END"
+}
