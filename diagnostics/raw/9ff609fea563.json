@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:33:55Z",
+  "schema_version": "2",
+  "cmd_id": "9ff609fea563",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9ff609fea563",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165O_BEGIN]\n[V165O_BEGIN]\n[BAK] 1303 [NEW] 1479\n[L] org.gradle.workers.max=1\n[L] org.gradle.daemon=false\n[L] \n[L] # FIX_V165E single small-heap JVM to avoid swap thrashing\n[L] org.gradle.jvmargs=-Xmx768m -XX:MaxMetaspaceSize=256m -XX:+UseSerialGC\n[L] kotlin.compiler.execution.strategy=in-process\n[V165O_END]\n[V165O_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:33:49Z",
+    "elapsed_ms": 93,
+    "cmd_sha256": "36cb2d8fe662f53d",
+    "cmd_len": 682,
+    "cmd_head": "echo [V165O_BEGIN]; echo [V165O_BEGIN]; python3 - <<'PY'\nimp"
+  }
+}
