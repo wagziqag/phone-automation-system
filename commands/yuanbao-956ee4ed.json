@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97J_BEGIN; echo PS; timeout 8 adb exec-out \"sed -n \\\"1,36p\\\" /data/local/tmp/pcm_stream.py 2>/dev/null|base64 -w0\"; echo; echo YB_P97J_END; echo YB_P97J_SEND_END",
+  "cmd": "echo YB_P97J_BEGIN; echo PS; timeout 8 adb exec-out \"sed -n \\\"1,36p\\\" /data/local/tmp/pcm_stream.py 2>/dev/null|base64 -w0\"; echo; echo YB_P97J_END; echo YB_P97J_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:47:59Z",
+  "request_id": "956ee4ed-182f-41d6-a4d0-2795f115d220"
+}
