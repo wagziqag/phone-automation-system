@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V162C_BEGIN]; echo [V162C_BEGIN]; cd ~/zt-src; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build_v162.log; echo \"[ENTRY] gradlew=$(test -x ./gradlew && echo Y || echo N) wrapper=$(test -f gradle/wrapper/gradle-wrapper.jar && echo Y || echo N) java=$(command -v java || echo N) aapt2=$(command -v aapt2 || echo N)\"; setsid bash -c 'cd ~/zt-src; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build_v162.log; echo \"[BUILD_BEGIN] $(date)\" > $L; if [ -x ./gradlew ]; then ./gradlew assembleDebug --offline --no-daemon >> $L 2>&1; R=$?; else echo NO_GRADLEW >> $L; R=127; fi; echo \"[BUILD_RC] $R\" >> $L; echo \"[BUILD_END] $(date)\" >> $L' >/dev/null 2>&1 </dev/null & echo \"[LAUNCHED] pid=$!\"; sleep 2; ls -l $L 2>/dev/null; tail -n 6 $L 2>/dev/null; echo [V162C_END]; echo [V162C_END]; echo END"
+}
