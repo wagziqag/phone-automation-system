@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:40:04Z",
+  "schema_version": "2",
+  "cmd_id": "fc9c730b1f50",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fc9c730b1f50",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V166H_BEGIN]\n[V166H_BEGIN]\ntotal 28\ndrwx------ 6 u0_a44 u0_a44 4096 2026-12-31 05:12 .\ndrwxrwx--x 7 u0_a44 u0_a44 4096 2026-12-31 05:13 ..\ndrwx------ 2 u0_a44 u0_a44 4096 2026-12-31 05:12 .termux\ndrwx------ 3 u0_a44 u0_a44 4096 2026-12-31 05:11 .timerdir\ndrwx------ 3 u0_a44 u0_a44 4096 2026-12-31 05:12 ZtInfo\n-rw-rw-rw- 1 root   root   2106 2026-12-31 05:19 pcm.log\ndrwx------ 2 u0_a44 u0_a44 4096 2026-12-31 05:11 ztlink\n[DEPS]\nls: /data/data/com.termux/files/home/mouthd.py: No such file or directory\nls: /data/data/com.termux/files/home/lx_recover.sh: No such file or directory\nls: /data/data/com.termux/files/home/.rootboot/root-up.sh: No such file or directory\n[LX04DIR]\n[V166H_END]\n[V166H_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:39:59Z",
+    "elapsed_ms": 366,
+    "cmd_sha256": "6938390d6f75da4e",
+    "cmd_len": 292,
+    "cmd_head": "echo [V166H_BEGIN]; echo [V166H_BEGIN]; timeout 9 adb shell "
+  }
+}
