@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:10:31Z",
+  "schema_version": "2",
+  "cmd_id": "56e14a514d45",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "56e14a514d45",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V143C_BEGIN]\n[V143C_BEGIN]\n[PORTS] {18914: (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data/com.lx04.capsule/files/pcm\", \"dev\": \"19'), 18918: (200, 'ok'), 19050: (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 8348, \"hits\": 0, \"last_rms\": 265.4, \"vad_rms\": 600}')}\n[WGMON] True\n[LINKDLOG] [\"08:08:40 conn closed ('192.168.43.103', 44444)\", '08:08:51 pcm 3600 frames (360s audio) from 127.0.0.1', '08:09:28 pcm 4200 frames (420s audio) from 127.0.0.1', '08:10:06 pcm 4800 frames (480s audio) from 127.0.0.1']\n[KWLOG] ['07:20:07 heartbeat n=700', \"07:20:45 ERR Command '['termux-microphone-record', '-q']' timed out after 15 seconds\"]\n[PCM_RAW] MINUS1\n[18920] 22486 /data/data/com.termux/files/usr/bin/sh -c echo [V143C_BEGIN]; echo [V143C_BEGIN]; timeout 45 python3 -u -c ' import os,subprocess,urllib.request\n[V143C_END]\nEND\n[V143C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:10:28Z",
+    "elapsed_ms": 358,
+    "cmd_sha256": "77caafce447617fa",
+    "cmd_len": 1070,
+    "cmd_head": "echo [V143C_BEGIN]; echo [V143C_BEGIN]; timeout 45 python3 -"
+  }
+}
