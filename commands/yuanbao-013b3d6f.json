@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102F_BEGIN; echo DIRECT; timeout 15 python3 -c \"import base64;print(base64.b64encode(open(\\\"/data/data/com.termux/files/home/direct_model.sh\\\",\\\"rb\\\").read()[:2400]).decode())\" 2>&1|head -1|cut -c1-3400; echo CHECK; timeout 12 python3 -c \"import base64;print(base64.b64encode(open(\\\"/data/data/com.termux/files/home/lx04-model-check.sh\\\",\\\"rb\\\").read()[:1400]).decode())\" 2>&1|head -1|cut -c1-2000; echo YB_P102F_END; echo YB_P102F_SEND_END",
+  "cmd": "echo YB_P102F_BEGIN; echo DIRECT; timeout 15 python3 -c \"import base64;print(base64.b64encode(open(\\\"/data/data/com.termux/files/home/direct_model.sh\\\",\\\"rb\\\").read()[:2400]).decode())\" 2>&1|head -1|cut -c1-3400; echo CHECK; timeout 12 python3 -c \"import base64;print(base64.b64encode(open(\\\"/data/data/com.termux/files/home/lx04-model-check.sh\\\",\\\"rb\\\").read()[:1400]).decode())\" 2>&1|head -1|cut -c1-2000; echo YB_P102F_END; echo YB_P102F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:12:13Z",
+  "request_id": "013b3d6f-357f-4d42-b937-612dfb4df054"
+}
