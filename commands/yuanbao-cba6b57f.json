@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96FIX_BEGIN; K=/data/data/com.termux/files/home/asr/kw/kw1.txt; B=$K.bak_YB96_20261230; timeout 10 adb exec-out \"cp -p $K $B\"; echo BAK; timeout 8 adb exec-out \"ls -l $B\"|cut -c1-110; echo BEFORE; timeout 8 adb exec-out \"grep -c . $K\"; echo OLD; timeout 8 adb exec-out \"cat $K|base64 -w0\"; echo; timeout 10 adb exec-out \"head -2 $K > /data/local/tmp/kw1.tmp && mv /data/local/tmp/kw1.tmp $K\"; echo AFTER; timeout 8 adb exec-out \"grep -c . $K\"; echo NEW; timeout 8 adb exec-out \"cat $K|base64 -w0\"; echo; echo XIAOAI; timeout 8 adb exec-out \"grep -ac xiaoai $K\"; echo BAKN; timeout 8 adb exec-out \"grep -ac xiaoai $B\"; echo YB_P96FIX_END; echo YB_P96FIX_SEND_END",
+  "cmd": "echo YB_P96FIX_BEGIN; K=/data/data/com.termux/files/home/asr/kw/kw1.txt; B=$K.bak_YB96_20261230; timeout 10 adb exec-out \"cp -p $K $B\"; echo BAK; timeout 8 adb exec-out \"ls -l $B\"|cut -c1-110; echo BEFORE; timeout 8 adb exec-out \"grep -c . $K\"; echo OLD; timeout 8 adb exec-out \"cat $K|base64 -w0\"; echo; timeout 10 adb exec-out \"head -2 $K > /data/local/tmp/kw1.tmp && mv /data/local/tmp/kw1.tmp $K\"; echo AFTER; timeout 8 adb exec-out \"grep -c . $K\"; echo NEW; timeout 8 adb exec-out \"cat $K|base64 -w0\"; echo; echo XIAOAI; timeout 8 adb exec-out \"grep -ac xiaoai $K\"; echo BAKN; timeout 8 adb exec-out \"grep -ac xiaoai $B\"; echo YB_P96FIX_END; echo YB_P96FIX_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:15:17Z",
+  "request_id": "cba6b57f-125b-483c-9593-b72ac595aa13"
+}
