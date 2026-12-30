@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:38:09Z",
+  "schema_version": "2",
+  "cmd_id": "437ee97393f0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "437ee97393f0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "OPSGO_BEGIN\nP0\nP1\nP2\nB64 0\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import base64,zlib;open('/data/data/com.termux/files/home/.ops.py','wb').write(zlib.decompress(base64.b64decode(open('/data/data/com.termux/files/home/.opsb.all').read())))\nDECOMP 0\nDRY\nCONFIRM\nWEB_OPS 0\nWEB_V3 1\nWEB_BYTES 325716\nKEEP_SCRIPTS 26\nKEEP_DATATAB 45\nITEMS 2\nCFG 200\nPING \"alipay_running\": true\nOPSGO_END\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 3: cannot open /data/data/com.termux/files/home/.opsb.p0: No such file\n/data/data/com.termux/files/usr/bin/sh: 3: cannot open /data/data/com.termux/files/home/.opsb.p1: No such file\n/data/data/com.termux/files/usr/bin/sh: 3: cannot open /data/data/com.termux/files/home/.opsb.p2: No such file\ncat: /data/data/com.termux/files/home/.opsb.p0: No such file or directory\ncat: /data/data/com.termux/files/home/.opsb.p1: No such file or directory\ncat: /data/data/com.termux/files/home/.opsb.p2: No such file or directory\n",
+    "timestamp": "2026-12-30T05:38:05Z",
+    "elapsed_ms": 3089,
+    "cmd_sha256": "1730bf1c78c8d5d2",
+    "cmd_len": 1457,
+    "cmd_head": "echo OPSGO_BEGIN\nH=/data/data/com.termux/files/home\nfor k in"
+  }
+}
