@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:45:29Z",
+  "schema_version": "2",
+  "cmd_id": "0071d319a85a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0071d319a85a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P97H_BEGIN\nCL\n3144 /system/bin/sh: can't open /proc/3144/cmdline: No such file or directory\n\n8311 /data/data/com.termux/files/usr/bin/python3 /data/local/tmp/pcm_stream.py \n10896 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/sayd.py \n10912 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/mouthd.py \nWAKE\n-rw-rw-rw- 1 root   root      68 2026-12-30 09:15 /data/data/com.termux/files/home/asr/kw/kw1.txt\n-rwxr-xr-x 1 u0_a44 u0_a44 15879 2026-12-29 15:09 /data/data/com.termux/files/home/kwsd2.py\n-rwxr-xr-x 1 u0_a44 u0_a44   905 2026-12-29 11:38 /data/data/com.termux/files/home/on_wake.sh\nWW\nMDg6MzA6MDUgd2FrZXdhdGNoIHVwIGRyeT1UcnVlIHBpZD05NzQxCg==\nYB_P97H_END\nYB_P97H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:45:19Z",
+    "elapsed_ms": 734,
+    "cmd_sha256": "7145252eb41d6f5e",
+    "cmd_len": 561,
+    "cmd_head": "echo YB_P97H_BEGIN; echo CL; timeout 10 adb exec-out \"for p "
+  }
+}
