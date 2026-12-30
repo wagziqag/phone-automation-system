@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:37:04Z",
+  "schema_version": "2",
+  "cmd_id": "133f19e3ad9c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "133f19e3ad9c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155I_BEGIN]\n[V155I_BEGIN]\n[EDGE_GATE] True\n[OLD_PIDS] [(25289, 'sh /data/data/com.termux/files/home/99-tts.sh')]\n[KILL] 25289\n[NEW_PIDS] [(19722, '/system/bin/sh /data/data/com.termux/files/home/99-tts.sh')]\n[18918] 200\n[LOG] tts_guard.out 2141 110359 [Wed Dec 30 15:36:53 CST 2026] guard start (piper removed, edge-tts fallback)\n[LOG] tts18.out 13635 799437 OSError: [Errno 98] Address already in use\n[SHA12] 1a48d09f5b0a\n[V155I_END]\nEND\n[V155I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:36:56Z",
+    "elapsed_ms": 4219,
+    "cmd_sha256": "1895a884e516099c",
+    "cmd_len": 2407,
+    "cmd_head": "echo [V155I_BEGIN]; echo [V155I_BEGIN]; timeout 50 python3 -"
+  }
+}
