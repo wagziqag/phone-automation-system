@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "7d223ba3ac49",
+  "id": "35a1f3307fc4",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P114J_BEGIN\nSDK\nLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMTY2MTQ3NDAgU2VwICA1IDEzOjU4IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2FuZHJvaWQtc2RrL2J1aWxkLXRvb2xzLzM1LjAuMC9saWIvZDguamFyCi1yd3gtLXgtLXguIDEgdTBfYTI2NCB1MF9hMjY0ICAgMjczMDMyIFNlcCAgNSAxMzo1OCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9hbmRyb2lkLXNkay9idWlsZC10b29scy8zNS4wLjAvemlwYWxpZ24KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMjYzNjE4MDggU2VwICA1IDEzOjUyIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2FuZHJvaWQtc2RrL3BsYXRmb3Jtcy9hbmRyb2lkLTM0L2FuZHJvaWQuamFyCg==\nTOOLS\nYWFwdDIgT0sKamF2YWMgT0sKamF2YSBPSwp6aXBhbGlnbiBPSwphcGtzaWduZXIgT0sK\nYB_P114J_END\nYB_P114J_SEND_END\n",
-  "output_b64": "WUJfUDExNEpfQkVHSU4KU0RLCkxYSjNMUzB0TFMwdExTNGdNU0IxTUY5aE1qWTBJSFV3WDJFeU5qUWdNVFkyTVRRM05EQWdVMlZ3SUNBMUlERXpPalU0SUM5a1lYUmhMMlJoZEdFdlkyOXRMblJsY20xMWVDOW1hV3hsY3k5b2IyMWxMMkZ1WkhKdmFXUXRjMlJyTDJKMWFXeGtMWFJ2YjJ4ekx6TTFMakF1TUM5c2FXSXZaRGd1YW1GeUNpMXlkM2d0TFhndExYZ3VJREVnZFRCZllUSTJOQ0IxTUY5aE1qWTBJQ0FnTWpjek1ETXlJRk5sY0NBZ05TQXhNem8xT0NBdlpHRjBZUzlrWVhSaEwyTnZiUzUwWlhKdGRYZ3ZabWxzWlhNdmFHOXRaUzloYm1SeWIybGtMWE5rYXk5aWRXbHNaQzEwYjI5c2N5OHpOUzR3TGpBdmVtbHdZV3hwWjI0S0xYSjNMUzB0TFMwdExTNGdNU0IxTUY5aE1qWTBJSFV3WDJFeU5qUWdNall6TmpFNE1EZ2dVMlZ3SUNBMUlERXpPalV5SUM5a1lYUmhMMlJoZEdFdlkyOXRMblJsY20xMWVDOW1hV3hsY3k5b2IyMWxMMkZ1WkhKdmFXUXRjMlJyTDNCc1lYUm1iM0p0Y3k5aGJtUnliMmxrTFRNMEwyRnVaSEp2YVdRdWFtRnlDZz09ClRPT0xTCllXRndkRElnVDBzS2FtRjJZV01nVDBzS2FtRjJZU0JQU3dwNmFYQmhiR2xuYmlCUFN3cGhjR3R6YVdkdVpYSWdUMHNLCllCX1AxMTRKX0VORApZQl9QMTE0Sl9TRU5EX0VORAo=",
-  "stderr": "",
-  "received_at": "2026-12-30T22:15:03Z",
+  "output": "[V169C_BEGIN]\n[B8]\n[MF]\nEND\n",
+  "output_b64": "W1YxNjlDX0JFR0lOXQpbQjhdCltNRl0KRU5ECg==",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    print(open(\"$HOME/capsule/build8.sh\").read()[:2800])\n          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$HOME/capsule/build8.sh'\nTraceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n    s=open(\"$HOME/capsule/AndroidManifest.xml\").read()\n      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$HOME/capsule/AndroidManifest.xml'\n",
+  "received_at": "2026-12-30T22:15:42Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
