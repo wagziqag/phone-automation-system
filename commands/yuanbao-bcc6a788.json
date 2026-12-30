@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95M_BEGIN; echo CORE; grep -anE \"accept|threading|conns|clients|create_stream|global|lock|NATIVE_WAKE|SAYB|reply_for\" $HOME/linkd.py 2>/dev/null|head -20|base64 -w0; echo; echo WRITER; grep -rln \"NATIVE_WAKE\" $HOME/*.py 2>/dev/null|head -6; echo YB_P95M_END; echo YB_P95M_SEND_END",
+  "cmd": "echo YB_P95M_BEGIN; echo CORE; grep -anE \"accept|threading|conns|clients|create_stream|global|lock|NATIVE_WAKE|SAYB|reply_for\" $HOME/linkd.py 2>/dev/null|head -20|base64 -w0; echo; echo WRITER; grep -rln \"NATIVE_WAKE\" $HOME/*.py 2>/dev/null|head -6; echo YB_P95M_END; echo YB_P95M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:48:00Z",
+  "request_id": "bcc6a788-4dac-4cc6-91a2-d88e0dc7c5ef"
+}
