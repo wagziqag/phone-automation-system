@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97L_BEGIN; echo KWA; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/kws-model/ 2>/dev/null|head -8\"|cut -c1-105; echo LIB; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/asr/kw/ 2>/dev/null\"|cut -c1-105; echo WT; timeout 8 adb exec-out \"tail -3 /sdcard/MiKO/wake_trace.log 2>/dev/null|base64 -w0\"; echo; echo K90; timeout 8 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import socket\ns=socket.socket();s.settimeout(1);print(s.connect_ex((\\\\\\\"127.0.0.1\\\\\\\",18990)));s.close()\\\"\" 2>&1|head -2; echo YB_P97L_END; echo YB_P97L_SEND_END",
+  "cmd": "echo YB_P97L_BEGIN; echo KWA; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/kws-model/ 2>/dev/null|head -8\"|cut -c1-105; echo LIB; timeout 8 adb exec-out \"ls -l /data/data/com.termux/files/home/asr/kw/ 2>/dev/null\"|cut -c1-105; echo WT; timeout 8 adb exec-out \"tail -3 /sdcard/MiKO/wake_trace.log 2>/dev/null|base64 -w0\"; echo; echo K90; timeout 8 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import socket\ns=socket.socket();s.settimeout(1);print(s.connect_ex((\\\\\\\"127.0.0.1\\\\\\\",18990)));s.close()\\\"\" 2>&1|head -2; echo YB_P97L_END; echo YB_P97L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:50:55Z",
+  "request_id": "f92b73ef-e992-4ead-b411-398df3307a48"
+}
