@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:29:56Z",
+  "schema_version": "2",
+  "cmd_id": "02241c393e44",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "02241c393e44",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "AR5_BEGIN\n[ID] uid=10264(u0_a264) gid=10264(u0_a264) groups=10264(u0_a264),1079(ext_obb_rw),3003(inet),9997(everybody),20264(u0_a264_cache),50264(all_a264),99909997 context=u:r:untrusted_app_25:s0:c512,c768\n[SU] NO_SU\n[STORAGE]\ndrwxrwx---. 228 root    everybody 24576 Dec 30 02:34 /storage/emulated/0\ndrwxrwx---.  12 root    everybody  4096 Nov 22 02:52 /storage/emulated/0/Android\ndrwxrwx---.  62 root    everybody  4096 Sep  5 16:52 /storage/emulated/0/Android/media\ndrwxrwx---.   4 u0_a246 everybody  4096 Sep  6 21:08 /storage/emulated/0/Android/media/com.eg.android.AlipayGphone\n[TERMUX_STORAGE]\ndrwx------. 2 u0_a264 u0_a264 4096 Oct 30 17:09 /data/data/com.termux/files/home/storage\nlrwxrwxrwx. 1 u0_a264 u0_a264   19 Oct 30 17:09 /data/data/com.termux/files/home/storage/shared -> /storage/emulated/0\n[EXTIP]\n{\"status\":\"success\",\"country\":\"China\",\"countryCode\":\"CN\",\"region\":\"JS\",\"regionName\":\"Jiangsu\",\"city\":\"Suzhou\",\"zip\":\"226200\",\"lat\":31.3093,\"lon\":120.602,\"timezone\":\"Asia/Shanghai\",\"isp\":\"China Mobile Communications Corporation\",\"org\":\"China Mobile Communications Group Co., Ltd\",\"\n[WIFI]\n[PANEL]\n/api/config {\"ok\": true, \"config\": {\"enabled\": true, \"exploreRegistry\": true, \"dexProbe\": true, \"rpcObserve\": true, \"featureMapping\": true, \"cooldownEnabled\": true, \"defensiveParse\": true, \"notificationUi\": true, \"webUi\": true, \"railAck\": false, \"termuxBridge\": true, \"tuiMenu\": true, \"debugMode\": false, \"debugModeConfirmed\": false}, \"schema\": {\"enabled\": {\"type\": \"bool\", \"default\": true, \"label\": \"\\u542f\\u7528\\u63a2\\u7d22\\u5c42 \n/api/status {\"up\": true, \"nodeCount\": 0, \"byKind\": {\"feature\": 0, \"rpc_observe\": 0, \"rpc_probe\": 0}, \"stats\": {\"total\": 0, \"FEATURE\": 0, \"CANDIDATE\": 0, \"PROBING\": 0, \"UNKNOWN\": 0, \"RPC_OBSERVE\": 0, \"RPC_PROBE\": 0, \"sensitive\": 0, \"registered\": 0}, \"cooldownCount\": 0, \"config\": {\"enabled\": true, \"exploreRegistry\": true, \"dexProbe\": true, \"rpcObserve\": true, \"featureMapping\": true, \"cooldownEnabled\": true, \"defensiveParse\": true,\n/api/evolve/status {\"ok\": true, \"version\": \"evolve-chain-v2.6\", \"tick\": true, \"last\": {}, \"proposals\": 0, \"chain\": null, \"drift\": null, \"release\": {\"entries\": 0, \"source\": \"none\", \"enabled\": 0, \"revision\": null}}\nAR5_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:29:51Z",
+    "elapsed_ms": 833,
+    "cmd_sha256": "fed37d5a6de3b949",
+    "cmd_len": 1019,
+    "cmd_head": "echo AR5_BEGIN\necho \"[ID] $(timeout 8 id </dev/null 2>/dev/n"
+  }
+}
