@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P112I_BEGIN; echo CFGBODY; sed -n \"1489,1530p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|base64 -w0; echo; echo RELOADBODY; sed -n \"1584,1603p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|base64 -w0; echo; echo YB_P112I_END; echo YB_P112I_SEND_END",
+  "cmd": "echo YB_P112I_BEGIN; echo CFGBODY; sed -n \"1489,1530p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|base64 -w0; echo; echo RELOADBODY; sed -n \"1584,1603p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|base64 -w0; echo; echo YB_P112I_END; echo YB_P112I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:53:24Z",
+  "request_id": "61057b61-b54a-48f6-a7d6-e182b72c7038"
+}
