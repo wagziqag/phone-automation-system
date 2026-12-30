@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:12:10Z",
+  "schema_version": "2",
+  "cmd_id": "e06cbcca6a76",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e06cbcca6a76",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "STEP1_BEGIN\nOBS_BEGIN\nBACKUP_OK\nZ_CFG_NOW\nRPC_OBSERVE False ENABLED True\nZ_FLIP\n{\"ok\": true, \"config\": {\"configVersion\": 4, \"explore_enabled\": true, \"explore_dex_probe\": false, \"explore_rpc_observe\": true, \"explore_rail_ack\": false, \"explor\nZ_RESTART_HOST\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_VERIFY\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798589523, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798574548\"}}\n12-30 08:12:02.986 25090 25090 W Explore : [ExtRegistry] 跳过类 fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter: Didn't find class \"fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter\" on path: DexPathList[[zip file \"/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8XllOBS_END\nSTEP1_AFTER\nCFG0\nAPICFG \"rpcObserve\": true\nSTEP1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:12:03Z",
+    "elapsed_ms": 7993,
+    "cmd_sha256": "1a8b0963309a1dd0",
+    "cmd_len": 516,
+    "cmd_head": "echo STEP1_BEGIN; B=/data/data/com.termux/files/home/Sesame-"
+  }
+}
