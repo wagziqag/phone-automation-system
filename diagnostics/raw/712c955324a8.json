@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:46:38Z",
+  "schema_version": "2",
+  "cmd_id": "712c955324a8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "712c955324a8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "DH3_BEGIN\nCAP lines 39029 ok 30572 err 8457 unknown 1748\nEC {\"EMPTY_RESPONSE\": 6627, \"UNKNOWN\": 1461, \"RPC_UNSUPPORTED\": 13}\nHOT [[\"alipay.antforest.forest.h5.queryFriendHomePage\", 751, 1392], [\"com.alipay.antiep.finishTask\", 333, 781], [\"com.alipay.antiep.receiveTaskAward\", 213, 564], [\"alipay.antforest.forest.h5.takeLook\", 174, 593]]\nFIX src 286 cands 30 degraded False gate no approve / no config write / no run / proposal_only\nPLAN {\"sources\": 20, \"lines_scanned\": 3878, \"candidates\": 30, \"top\": [\"capture:alipay.antforest.forest.h5.queryFriendHomePage\", \"capture:com.alipay.antiep.finishTask\", \"capture:com.alipay.antiep.receiveTaskAward\", \"capture:al\nINV {\"total\": 55, \"by_kind\": {\"OTHER\": 34, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1}, \"capture_files\": 1}\nLOGS 55 {\"OTHER\": 34, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1} deg False\nVERDICT not_measured None no_signal_present\nHEALTH 432 50 0 20\nCOOL 3 0 0 3\nSPACE 0 {\"state\": true, \"config\": true, \"log\": true, \"scripts\": true}\nSPACE 999 {\"state\": true, \"config\": true, \"log\": false, \"scripts\": false}\nID=uid=10264(u0_a264) gid=10264(u0_a264) groups=\nDH3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:46:34Z",
+    "elapsed_ms": 6336,
+    "cmd_sha256": "bbcdbaf6ef5328d0",
+    "cmd_len": 1563,
+    "cmd_head": "echo DH3_BEGIN\ntimeout 50 python3 -c '\nimport json,urllib.re"
+  }
+}
