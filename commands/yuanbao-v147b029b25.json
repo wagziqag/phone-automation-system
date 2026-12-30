@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V147B_BEGIN]; echo [V147B_BEGIN]; timeout 45 python3 -u -c '\nimport os,urllib.request as U\nH=os.path.expanduser(\"~\")\ndef g(u):\n try:\n  with U.urlopen(u,timeout=2) as x:return (x.status,x.read(200).decode(\"utf-8\",\"ignore\")[:170])\n except Exception as e:return (type(e).__name__,\"\")\nprint(\"[PORTS]\",{p:g(\"http://127.0.0.1:%d/health\"%p) for p in (18901,18914,18915,18918,19050)})\nfor f in (\"linkd.py\",\"kws_server.py\",\"kwswake.py\",\"wakeguard.py\",\"sherpa-onnx-paraformer-zh-small-2024-03-09/model.int8.onnx\",\"kws-model/encoder.onnx\"):\n p=H+\"/\"+f;print(\"[EXIST]\",f,os.path.exists(p),os.path.getsize(p) if os.path.isfile(p) else 0)\nL=open(H+\"/linkd.log\",encoding=\"utf-8\",errors=\"replace\").read().splitlines()\nprint(\"[LINKD_TAIL]\",[z[:120] for z in L[-4:]])\nprint(\"[P0_LINES]\",sum(1 for z in L if \"WAKE_ASR\" in z))\n' </dev/null; echo [V147B_END]; echo END; echo [V147B_END]; echo END"
+}
