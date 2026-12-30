@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:09:57Z",
+  "schema_version": "2",
+  "cmd_id": "d94d0dcf4611",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d94d0dcf4611",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V143B_BEGIN]\n[V143B_BEGIN]\n[V24JS_HEAD]\n[L] 33 NM.wakeupHandle.overload().implementation = function () {\n[L] 34 WOKE_AT = Date.now();\n[L] 35 ev('WAKEUP_HANDLE', 'hit t=' + WOKE_AT);\n[L] 36 var r0 = this.wakeupHandle();\n[L] 38 var wr0 = readFile('/sdcard/MiKO/wake.txt');\n[L] 41 try { var i9 = SM.getInstance(); i9.ttsRequest(wr0); ev('WAKE_REPLY', wr0); }\n[L] 42 catch (e9) { ev('WAKE_REPLY_FAIL', '' + e9); }\n[L] 44 } else { ev('WAKE_REPLY_NONE', 'no wake.txt'); }\n[L] 45 } catch (e8) { ev('WAKE_REPLY_ERR', '' + e8); }\n[L] 48 lg('OK', 'wakeupHandle+wakeReply');\n[L] 56 if (rep && rep.length > 0 && rep !== ts && (Date.now() - WOKE_AT) < 60000) {\n[L] 57 PLAYED = false;\n[L] 59 if (!PLAYED) {\n[L] 61 try { var i2 = SM.getInstance(); i2.ttsRequest(rep); ev('LOCAL_SAY', rep); }\n[L] 62 catch (e7) { ev('LOCAL_SAY_FAIL', '' + e7); }\n[L] 64 } else { ev('LOCAL_SAY_SKIP', 'cloud played'); }\n[L] 65 }, 1800);\n[WAKE_TXT] 在\n[DEV_ROUTE] \n[V24EV] 18 /sdcard/MiKO/v24.ev\n\nSELF_DRIVE bmxwVHRzIHNlbnQ=\n[V143B_END]\nEND\n[V143B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:09:52Z",
+    "elapsed_ms": 727,
+    "cmd_sha256": "f2fd8c53e3f2de17",
+    "cmd_len": 1217,
+    "cmd_head": "echo [V143B_BEGIN]; echo [V143B_BEGIN]; timeout 45 python3 -"
+  }
+}
