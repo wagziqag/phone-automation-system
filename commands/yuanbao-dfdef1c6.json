@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169D_BEGIN]; echo [ID]; timeout 6 adb shell id 2>/dev/null; echo [APPOPS]; timeout 8 adb shell \"appops get com.lx04.capsule SYSTEM_ALERT_WINDOW\" 2>/dev/null; echo [A11Y]; timeout 8 adb shell \"settings get secure enabled_accessibility_services\" 2>/dev/null; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo [NAVOFF]; timeout 8 adb shell \"ls -l /sdcard/MiKO/cap.nav.off 2>/dev/null || echo no_nav_off\" 2>/dev/null; echo [18920]; timeout 6 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"; echo [PS]; timeout 8 sh -c \"ps -A -o args 2>/dev/null | grep -E \\\"linkd|pcm_stream|wakeguard\\\" | grep -v grep | head -6\"; echo END",
+  "cmd": "echo [V169D_BEGIN]; echo [ID]; timeout 6 adb shell id 2>/dev/null; echo [APPOPS]; timeout 8 adb shell \"appops get com.lx04.capsule SYSTEM_ALERT_WINDOW\" 2>/dev/null; echo [A11Y]; timeout 8 adb shell \"settings get secure enabled_accessibility_services\" 2>/dev/null; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo [NAVOFF]; timeout 8 adb shell \"ls -l /sdcard/MiKO/cap.nav.off 2>/dev/null || echo no_nav_off\" 2>/dev/null; echo [18920]; timeout 6 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"; echo [PS]; timeout 8 sh -c \"ps -A -o args 2>/dev/null | grep -E \\\"linkd|pcm_stream|wakeguard\\\" | grep -v grep | head -6\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:15:23Z",
+  "request_id": "dfdef1c6-bbbb-40cd-8f1a-704eb4a1c564"
+}
