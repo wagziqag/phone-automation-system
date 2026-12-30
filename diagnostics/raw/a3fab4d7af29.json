@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T14:00:19Z",
+  "schema_version": "2",
+  "cmd_id": "a3fab4d7af29",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a3fab4d7af29",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163X_BEGIN]\n[V163X_BEGIN]\n-rw-------. 1 u0_a264 u0_a264 128097 Dec 30 21:46 /data/data/com.termux/files/home/zt_build6_v163.log\n    1. [Recommended] Use Java toolchain with a lower language version\n    2. Set a higher source/target version\n    3. Use a lower version of the JDK running the build (if you're not using Java toolchain)\nFor more details on how to configure these settings, see https://developer.android.com/build/jdks.\nTo suppress this warning, set android.javaCompile.suppressSourceTargetDeprecationWarning=true in gradle.properties.\nwarning: [options] source value 8 is obsolete and will be removed in a future release\nwarning: [options] target value 8 is obsolete and will be removed in a future release\nwarning: [options] To suppress warnings about obsolete options, use -Xlint:-options.\nNote: Some input files use or override a deprecated API.\nNote: Recompile with -Xlint:deprecation for details.\n3 warnings\n\n> Task :termux-shared:bundleLibCompileToJarDebug\n> Task :app:compileDebugKotlin\n[APK]\n[V163X_END]\n[V163X_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T14:00:15Z",
+    "elapsed_ms": 69,
+    "cmd_sha256": "4bcc5d419d6fa726",
+    "cmd_len": 232,
+    "cmd_head": "echo [V163X_BEGIN]; echo [V163X_BEGIN]; L=$HOME/zt_build6_v1"
+  }
+}
