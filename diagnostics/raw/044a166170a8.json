@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:00:44Z",
+  "schema_version": "2",
+  "cmd_id": "044a166170a8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "044a166170a8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V172A_BEGIN]\n[ZT_PKG]\n[CAP_PROC]\n[SHARED]\n-rw-rw---- 1 u0_a56 sdcard_rw 22 2026-12-30 15:01 /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\n0\n[LOG]\n    versionCode=118 minSdk=23 targetSdk=28\n[ZT_PROC]\n[PORTS]\n18911:000 18912:000 18916:000 18917:000 18920:000 18990:000 18995:u0_a44       23023   348 1248576  51404 SyS_epoll_wait acaed268 S com.termux\n[ZT_HOME]\n000 19998:00-ask.sh\n10-lx04-deskbus.sh\n10-miko.sh\n15-mi9-agent-ai.sh\n20-llm-warm.sh\n30-marvis-keeper.sh\n80-marvis-up.sh\n90-lx04-unified-autostart.sh\n90-miko.sh\nexplore-autostart.sh\nmarvis_boot.sh\nmount-sesame.sh\nretired\n21:# allow-external-apps = true\n-rwxr-xr-x. 1 u0_a264 u0_a264  699 Dec 24 14:00 /data/data/com.termux/files/home/lx_boot.sh\n-rwx------. 1 u0_a264 u0_a264 7339 Dec 28 11:46 /data/data/com.termux/files/home/start-gateways.sh\n200 18099:000 8022:000 \n[WIN]\n0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:00:38Z",
+    "elapsed_ms": 2287,
+    "cmd_sha256": "1ecba97e215e0973",
+    "cmd_len": 1231,
+    "cmd_head": "echo [V172A_BEGIN]; ( echo [ZT_PKG]; timeout 8 adb shell \"du"
+  }
+}
