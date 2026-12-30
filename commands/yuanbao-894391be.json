@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P99D_BEGIN; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo HB; timeout 8 adb exec-out \"head -c 165 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo LINK; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P99D_END; echo YB_P99D_SEND_END",
+  "cmd": "echo YB_P99D_BEGIN; echo NSEC; python3 -c \"import json;d=json.load(open(\\\"/data/workspace/state/CONFIG_INDEX.json\\\"));print(len([k for k in d if k.startswith(\\\"section_\\\")]))\"; echo HB; timeout 8 adb exec-out \"head -c 165 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo LINK; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(80).decode().strip());s.close()\" 2>&1|head -2; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P99D_END; echo YB_P99D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:47:38Z",
+  "request_id": "894391be-8328-4126-859e-ed51d306cdc2"
+}
