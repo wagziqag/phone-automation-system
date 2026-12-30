@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:31:50Z",
+  "schema_version": "2",
+  "cmd_id": "47d52d4272d2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "47d52d4272d2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V173E_BEGIN]\n[INSTALL]\nPerforming Streamed Install\nSuccess\n[VER]\n    versionCode=60 minSdk=26 targetSdk=27\n    versionCode=118 minSdk=23 targetSdk=28\n[LAUNCH]\ndata=\"android.intent.category.LAUNCHER\"\nEvents injected: 1\n## Network stats: elapsed time=41ms (0ms mobile, 0ms wifi, 41ms not connected)\n[PS]\nu0_a56       19220   349 1188432  91824 futex_wait_queue_me a9afed9c S com.lx04.capsule\n[PORTS]\n18911 200\n18912 000\n18916 200\n18917 200\n18920 000\n19998 000\n[EP17]\nhealth 200\ndev 200\ndesk 200\nreload 200\ncfg 200\n[WIN]\n20\n[APPOPS]\nSYSTEM_ALERT_WINDOW: allow; time=+38m54s548ms ago; duration=+59s640ms\n[A11Y]\ncom.lx04.capsule/com.lx04.capsule.CapsuleAccessibilityService\n[18920_MI9]\n111\n[HUBPS]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:31:45Z",
+    "elapsed_ms": 7987,
+    "cmd_sha256": "2fd43f0c68536f48",
+    "cmd_len": 1435,
+    "cmd_head": "echo [V173E_BEGIN]\necho [INSTALL]; timeout 120 adb install -"
+  }
+}
