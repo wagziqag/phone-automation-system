@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:12:17Z",
+  "schema_version": "2",
+  "cmd_id": "23670115a25e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "23670115a25e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P98H_BEGIN\nAR\n/data/data/com.termux/files/home/kwsd2.py\n/data/data/com.termux/files/home/mic_gain_gate.py\n/data/data/com.termux/files/home/patch_rec.py\n/data/data/com.termux/files/home/patch_rec2.py\n/data/data/com.termux/files/home/vs.py\nMQ\n/data/data/com.termux/files/home/_fix_i.py\n/data/data/com.termux/files/home/_fix_u.py\n/data/data/com.termux/files/home/devbus.py\n/data/data/com.termux/files/home/find_adb.py\n/data/data/com.termux/files/home/m9connect.py\nV25\n-rw-rw---- 1 root sdcard_rw 17 2026-12-30 08:40 /sdcard/MiKO/hook.conf\nBOOT\n\nYB_P98H_END\nYB_P98H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:12:06Z",
+    "elapsed_ms": 313,
+    "cmd_sha256": "1b7a440c72ab6ff4",
+    "cmd_len": 443,
+    "cmd_head": "echo YB_P98H_BEGIN; echo AR; grep -rilE \"AudioRecord|VOICE_C"
+  }
+}
