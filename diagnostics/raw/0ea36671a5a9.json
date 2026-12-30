@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:14:56Z",
+  "schema_version": "2",
+  "cmd_id": "0ea36671a5a9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0ea36671a5a9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RD1_BEGIN\nTAB_N 31\nTAB overview | \"\\ud83d\\udcca \\u6982\\u89c8\"\nTAB selfevo | \"\\ud83e\\uddec \\u81ea\\u8fdb\\u5316\\u8bca\\u65ad\"\nTAB extensions | \"\\ud83e\\udde9 \\u6269\\u5c55\\u7ba1\\u7406\"\nTAB modules | \"\\ud83c\\udfaf \\u4e1a\\u52a1\\u6a21\\u5757\"\nTAB dryrun | \"\\ud83e\\uddea RPC DryRun\"\nTAB rpcdebug | \"\\ud83d\\udee0 RPC \\u8c03\\u8bd5\"\nTAB observe | \"\\ud83d\\udc41 \\u89c2\\u5bdf\\u8bb0\\u5f55\"\nTAB assertions | \"\\u2705 \\u65ad\\u8a00\"\nTAB cooldown | \"\\u23f1 \\u51b7\\u5374/\\u98ce\\u63a7\"\nTAB stats | \"\\ud83d\\udcc8 \\u7edf\\u8ba1\"\nTAB collections | \"\\ud83d\\udcc1 \\u96c6\\u5408\\u7ba1\\u7406\"\nTAB telemetry | \"\\ud83d\\udce1 \\u8bbe\\u5907\\u9065\\u6d4b\"\nTAB mcp | \"\\ud83d\\udd0c MCP\"\nTAB proposals | \"\\ud83e\\udd16 AI \\u63d0\\u8bae\"\nTAB console | \"\\ud83d\\udda5 \\u65e5\\u5fd7\\u7ec8\\u7aef\"\nTAB dynconfig | \"\\ud83d\\udccb \\u52a8\\u6001\\u914d\\u7f6e\"\nTAB settings | \"\\u2699 \\u8bbe\\u7f6e\"\nTAB hook | \"\\ud83c\\udfa3 RPC Hook\"\nTAB shizuku | \"\\ud83e\\uddf5 Shizuku \\u8c03\\u8bd5\"\nTAB ledger | \"\\ud83d\\udc8e \\u6c89\\u6dc0\\u53f0\\u8d26\"\nTAB zt | \"\\ud83d\\udda5 ZeroTermux\"\nTAB selfevo | \"{\\n        const div=document.createEleme\"\nTAB dryrun | \"document.getElementById(id);\\n  const ca\"\nTAB observe | \"' + esc(name) + '\"\nTAB ledger | \"\"\nTAB '+key+' | \"\"\nTAB zt | \"\"\nTAB selfevo | \"\"\nTAB selfevo | \"\"\nTAB p3 | \"=20);\\n      chk('all_group_panels_exist'\"\nTAB '+t+' | \"\"\nV3_POS 301033 OPS_POS 309768\nTOTAL 334309\nOPS_FRAG 8591 ITEMS 0 BTNS 0\nONCLICK_TAB 0\nRD1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:14:47Z",
+    "elapsed_ms": 84,
+    "cmd_sha256": "540d345593965459",
+    "cmd_len": 716,
+    "cmd_head": "echo RD1_BEGIN\ntimeout 40 python3 -c '\nimport re,json\nD=\"/da"
+  }
+}
