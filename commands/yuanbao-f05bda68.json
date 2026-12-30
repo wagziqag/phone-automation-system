@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102H_BEGIN; echo LM; timeout 14 adb exec-out \"find /data/data/com.termux/files/home -maxdepth 3 -type f 2>/dev/null|grep -iE \\\"\\.onnx$|\\.bin$|\\.gguf$\\\"|head -18|base64 -w0\"; echo; echo LDIR; timeout 12 adb exec-out \"find /data/data/com.termux/files/home -maxdepth 2 -type d 2>/dev/null|grep -iE \\\"sherpa|model|asr|kws|onnx\\\"|head -14|base64 -w0\"; echo; echo RECV; timeout 12 adb exec-out \"grep -rilE \\\"model.*recv|recv.*model|part|base64 -d|18920\\\" /data/data/com.termux/files/home/*.py /data/data/com.termux/files/home/*.sh 2>/dev/null|head -12|base64 -w0\"; echo; echo YB_P102H_END; echo YB_P102H_SEND_END",
+  "cmd": "echo YB_P102H_BEGIN; echo LM; timeout 14 adb exec-out \"find /data/data/com.termux/files/home -maxdepth 3 -type f 2>/dev/null|grep -iE \\\"\\.onnx$|\\.bin$|\\.gguf$\\\"|head -18|base64 -w0\"; echo; echo LDIR; timeout 12 adb exec-out \"find /data/data/com.termux/files/home -maxdepth 2 -type d 2>/dev/null|grep -iE \\\"sherpa|model|asr|kws|onnx\\\"|head -14|base64 -w0\"; echo; echo RECV; timeout 12 adb exec-out \"grep -rilE \\\"model.*recv|recv.*model|part|base64 -d|18920\\\" /data/data/com.termux/files/home/*.py /data/data/com.termux/files/home/*.sh 2>/dev/null|head -12|base64 -w0\"; echo; echo YB_P102H_END; echo YB_P102H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:15:10Z",
+  "request_id": "f05bda68-032c-458f-8689-0a9397114882"
+}
