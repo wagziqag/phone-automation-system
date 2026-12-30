@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:01:13Z",
+  "schema_version": "2",
+  "cmd_id": "ae906d7c1a4f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ae906d7c1a4f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V154B_BEGIN]\n[V154B_BEGIN]\n[SRC] linkd.py 627 23155\n[L] 15 SIL_THR = 0.010       # RMS 静音阈值\n[L] 16 SIL_RUN = 5           # 连续 5 帧(0.5s)静音判停\n[L] 18 MAX_SEC = 5.0         # 硬上限\n[L] 259 REPLY_LOCK = threading.Lock()\n[L] 282 SAY_TARGET = {'conn': None, 't': 0.0}\n[L] 286 SAY_TARGET['conn'] = c\n[L] 291 \"\"\"定向 SAY：只发给声明过 ROLE PLAYER 的 conn，避免多路重复消费。\"\"\"\n[L] 293 c = SAY_TARGET['conn']\n[L] 317 if not REPLY_LOCK.acquire(timeout=12):\n[L] 339 log('SAYc -> %s | 0.00s (cache) | utt %.2fs wake2say %.2fs u2say %.2fs -> %d'\n[L] 368 REPLY_LOCK.release()\n[L] 371 def handle(conn, addr):\n[L] 372 log('conn from %s' % (addr,))\n[L] 374 CONNS.append(conn)\n[L] 375 conn.settimeout(None)\n[L] 376 rf = conn.makefile('rb')\n[L] 412 and i_rms(a) > SIL_THR * 1.5:\n[L] 427 if i_rms(a) > SIL_THR:\n[L] 444 conn.sendall(('EV WAKE_ASR %s\\n' % _t).encode('utf-8'))\n[L] 470 conn.sendall(('EV WAKE %s\\n' % r).encode())\n[L] 500 if i_rms(fr) < SIL_THR:\n[L] 509 if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n[SRC] pcm_stream.py 121 3633\n[L] 4 PORT = 18920\n[L] 8 PLAY = 'http://127.0.0.1:18911/play?path='\n[L] 9 TTS = 'http://192.168.43.166:18918/tts?text='   # MI9 端 TTS，Termux 直连\n[L] 10 SAY = 'http://127.0.0.1:18912/say?text='\n[L] 26 \"\"\"从 MI9 18918 直接取 wav 字节（约 0.5-1.2s），完全绕开 sayd 的 synth。\"\"\"\n[L] 88 s = socket.create_connection((HOST, PORT), timeout=5)\n[L] 90 log('=== pcm_stream connected ===')\n[SRC] kwswake.py 143 4155\n[L] 48 s = socket.create_connection(('127.0.0.1', 18919), timeout=30)\n[L] 74 u = 'http://192.168.43.103:18912/say?text=' + urllib.parse.quote(t) + '&play=1'\n[SRC] wakeguard.py 211 6329\n[SRC] devbus.py 62 1812\n[SRC] sayd_lx04.py 353 11804\n[L] 5 GET /say?text=...&speed=1.0&engine=auto|api|sherpa&play=1\n[L] 11 2. 可打断：/sdcard/LX04/say.stop 存在即中断当前句（借鉴 LiveKit/Pipecat 的 cancel 链）\n[L] 17 capsule 自带 127.0.0.1:18911/play?path=<绝对路径> 正常出声。\n[L] 37 LOG = '/sdcard/LX04/sayd.log'\n[L] 39 STOP = '/sdcard/LX04/say.stop'\n[L] 40 PORT = int(os.environ.get('SAYD_PORT', '18912'))\n[L] 42 CAPSULE = 'http://127.0.0.1:18911'\n[L] 165 url = CAPSULE + '/play?path=' + urllib.parse.quote(path, safe='')\n[L] 311 if u.path == '/say':\n[L] 340 return self._send('sayd v2.3 /say?text= /stop /stat')\n[SRC] warm.py 48 1549\n[L] 4 TTS = 'http://192.168.43.166:18918/tts?text='      # MI9（Termux 直连，不经 adb）\n[SRC] 99-tts.sh 22 1044\n[L] 3 #   18918 sherpa 本地 VITS（主）\n[L] 14 echo \"[$(date)] restart sherpa 18918\" >> $LOG\n[SRC] hotpush.sh 26 994\n[V154B_END]\nEND\n[V154B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:01:08Z",
+    "elapsed_ms": 105,
+    "cmd_sha256": "8357cd5866accfc4",
+    "cmd_len": 792,
+    "cmd_head": "echo [V154B_BEGIN]; echo [V154B_BEGIN]; timeout 45 python3 -"
+  }
+}
