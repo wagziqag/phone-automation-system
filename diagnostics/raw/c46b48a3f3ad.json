@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:49:16Z",
+  "schema_version": "2",
+  "cmd_id": "c46b48a3f3ad",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c46b48a3f3ad",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "UIFIX_DEPLOY_BEGIN\nDRY\nUIFIX_BEGIN\nBAKS                   1\nORIG                   explore_ui.html.bak_uideploy_1798590609\nORIG_BYTES             317347\nCUR_BYTES              18100\nORIG_SCRIPTS           25\nORIG_MSPROBE           1\nORIG_APICONFIG         12\nORIG_DATATAB           45\nHAS_BODY_CLOSE         True\nALREADY_PATCHED        False\nPANE_BYTES             2913\nNEW_BYTES              320261\nDELTA                  2914\nRESULT                 DRY_ONLY_OK\nUIFIX_END\nCONFIRM\nUIFIX_BEGIN\nBAKS                   1\nORIG                   explore_ui.html.bak_uideploy_1798590609\nORIG_BYTES             317347\nCUR_BYTES              18100\nORIG_SCRIPTS           25\nORIG_MSPROBE           1\nORIG_APICONFIG         12\nORIG_DATATAB           45\nHAS_BODY_CLOSE         True\nALREADY_PATCHED        False\nPANE_BYTES             2913\nNEW_BYTES              320261\nDELTA                  2914\nBACKUP_CURRENT         explore_ui.html.bak_replaced_1798591750\nWROTE_BYTES            320261\nKEEP_SCRIPTS           26\nKEEP_MSPROBE           1\nKEEP_APICONFIG         12\nKEEP_DATATAB           45\nNEW_PANE               1\nNO_AUTO_FETCH          False\nUIFIX_DEPLOY_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:49:10Z",
+    "elapsed_ms": 286,
+    "cmd_sha256": "36f351a903de1bfb",
+    "cmd_len": 3767,
+    "cmd_head": "echo UIFIX_DEPLOY_BEGIN; H=/data/data/com.termux/files/home;"
+  }
+}
