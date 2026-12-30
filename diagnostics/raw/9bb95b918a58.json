@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:04:14Z",
+  "schema_version": "2",
+  "cmd_id": "9bb95b918a58",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9bb95b918a58",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165M_BEGIN]\n[V165L_BEGIN]\n[PS]\n24849       00:00 /data/data/com.termux/files/usr/bin/sh -c echo [V165M_BEGIN]; echo [V165L_BEGIN]; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -E 'linkd|wakeguard|kwswake|pcm_stream' | head -8; echo [LOG]; ls -l $HOME/linkd.log; echo [PORTS]; for p in 18914 18918 19050 18901 18915; do printf '%s:' $p; curl -s -o /dev/null -w '%{http_code} ' --max-time 2 http://127.0.0.1:$p/health; done; echo; echo [GATE]; grep -n 'linkd\\|18920' $HOME/start-gateways.sh 2>/dev/null | head -8; echo [V165L_END]; echo [V165M_END]; echo END\n24851       00:00 grep -E linkd|wakeguard|kwswake|pcm_stream\n[LOG]\n-rw-------. 1 u0_a264 u0_a264 133126 Dec 30 21:47 /data/data/com.termux/files/home/linkd.log\n[PORTS]\n18914:200 18918:200 19050:200 18901:200 18915:200 \n[GATE]\n[V165L_END]\n[V165M_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:04:09Z",
+    "elapsed_ms": 193,
+    "cmd_sha256": "3da6245d300c1186",
+    "cmd_len": 474,
+    "cmd_head": "echo [V165M_BEGIN]; echo [V165L_BEGIN]; echo [PS]; ps -A -o "
+  }
+}
