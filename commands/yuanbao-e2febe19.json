@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ5_BEGIN\ntimeout 30 python3 -c '\nimport re,json\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\"\ns=open(p,errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nn=0\nfor m in re.finditer(\"rpc_observations\",s):\n n+=1\n if n<=5:print(\"CTX\",n,E(s[max(0,m.start()-100):m.start()+120])[:230])\nprint(\"ERRCLASS\",s.count(\"errorClass\"),\"EMPTY_RESPONSE\",s.count(\"EMPTY_RESPONSE\"))\nfor r in [\"/api/log/rpc\",\"/api/log/tail\",\"/api/evolve/assess\"]:\n i=s.find(r);print(\"ROUTE\",r,i,E(s[i:i+240])[:250] if i>=0 else \"\")\n' </dev/null 2>&1 | head -22\necho LJ5_END",
+  "cmd": "echo LJ5_BEGIN\ntimeout 30 python3 -c '\nimport re,json\np=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\"\ns=open(p,errors=\"replace\").read()\nE=lambda x:json.dumps(x,ensure_ascii=True)\nn=0\nfor m in re.finditer(\"rpc_observations\",s):\n n+=1\n if n<=5:print(\"CTX\",n,E(s[max(0,m.start()-100):m.start()+120])[:230])\nprint(\"ERRCLASS\",s.count(\"errorClass\"),\"EMPTY_RESPONSE\",s.count(\"EMPTY_RESPONSE\"))\nfor r in [\"/api/log/rpc\",\"/api/log/tail\",\"/api/evolve/assess\"]:\n i=s.find(r);print(\"ROUTE\",r,i,E(s[i:i+240])[:250] if i>=0 else \"\")\n' </dev/null 2>&1 | head -22\necho LJ5_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:45:26Z",
+  "request_id": "e2febe19-9b7f-4417-a877-470c283f1588"
+}
