@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "037c59ef72a0",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V165N_BEGIN]\n[V165N_BEGIN]\n[SKILL]\n20:| 18920 | MI9 | linkd 双向单通道：上行 PCM 字节、下行 `SAY <文本>` |\n26:进程：LX04 侧 `lxtap.py` 只上行、`pcm_stream.py` 只下行且是 **SAY 的唯一消费者**（由 `pcmd.sh` 守护）；MI9 侧 `linkd.py` 是唯一编排者。\n35:4. **播放器必须有守护**。`pcmd.sh`：pid 文件 + `kill -0` 判活 + 5s 轮询 + `setsid` 拉起；开机脚本只调守护，不裸起播放器（裸起挂了就整链失声）。\n55:H=/data/data/com.termux/files/home; tail -n 20 $H/linkd.log\n70:| `linkd.py` | 反向脚本还原并核对字节数，或用带时间戳的 `.bak_<标签>_<HHMMSS>` |\n72:| `90-pcm.sh` | 改回裸起播放器；`pcmd.sh` 留着无害 |\n82:- `scripts/pcmd.sh` — 播放器自愈守护\n85:- `scripts/askprobe.py` — 绕过麦克风直接向 linkd 发 ASK，验证回复与出声\n[PY]\n-rw-------. 1 u0_a264 u0_a264 23155 Dec 30 13:34 /data/data/com.termux/files/home/linkd.py\n[V165N_END]\n[V165N_END]\nEND\n",
+  "output_b64": "W1YxNjVOX0JFR0lOXQpbVjE2NU5fQkVHSU5dCltTS0lMTF0KMjA6fCAxODkyMCB8IE1JOSB8IGxpbmtkIOWPjOWQkeWNlemAmumBk++8muS4iuihjCBQQ00g5a2X6IqC44CB5LiL6KGMIGBTQVkgPOaWh+acrD5gIHwKMjY66L+b56iL77yaTFgwNCDkvqcgYGx4dGFwLnB5YCDlj6rkuIrooYzjgIFgcGNtX3N0cmVhbS5weWAg5Y+q5LiL6KGM5LiU5pivICoqU0FZIOeahOWUr+S4gOa2iOi0ueiAhSoq77yI55SxIGBwY21kLnNoYCDlrojmiqTvvInvvJtNSTkg5L6nIGBsaW5rZC5weWAg5piv5ZSv5LiA57yW5o6S6ICF44CCCjM1OjQuICoq5pKt5pS+5Zmo5b+F6aG75pyJ5a6I5oqkKirjgIJgcGNtZC5zaGDvvJpwaWQg5paH5Lu2ICsgYGtpbGwgLTBgIOWIpOa0uyArIDVzIOi9ruivoiArIGBzZXRzaWRgIOaLiei1t++8m+W8gOacuuiEmuacrOWPquiwg+WuiOaKpO+8jOS4jeijuOi1t+aSreaUvuWZqO+8iOijuOi1t+aMguS6huWwseaVtOmTvuWkseWjsO+8ieOAggo1NTpIPS9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lOyB0YWlsIC1uIDIwICRIL2xpbmtkLmxvZwo3MDp8IGBsaW5rZC5weWAgfCDlj43lkJHohJrmnKzov5jljp/lubbmoLjlr7nlrZfoioLmlbDvvIzmiJbnlKjluKbml7bpl7TmiLPnmoQgYC5iYWtfPOagh+etvj5fPEhITU1TUz5gIHwKNzI6fCBgOTAtcGNtLnNoYCB8IOaUueWbnuijuOi1t+aSreaUvuWZqO+8m2BwY21kLnNoYCDnlZnnnYDml6DlrrMgfAo4MjotIGBzY3JpcHRzL3BjbWQuc2hgIOKAlCDmkq3mlL7lmajoh6rmhIjlrojmiqQKODU6LSBgc2NyaXB0cy9hc2twcm9iZS5weWAg4oCUIOe7lei/h+m6puWFi+mjjuebtOaOpeWQkSBsaW5rZCDlj5EgQVNL77yM6aqM6K+B5Zue5aSN5LiO5Ye65aOwCltQWV0KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMjMxNTUgRGVjIDMwIDEzOjM0IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2xpbmtkLnB5CltWMTY1Tl9FTkRdCltWMTY1Tl9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-30T21:04:57Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
