@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo STEP1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 60 sh $B/enable_rpc_observe.sh --confirm </dev/null 2>&1 | head -30; echo STEP1_AFTER; echo CFG0 $(timeout 6 grep -oiE \".explore_rpc_observe.[^,}]*\" /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json </dev/null 2>/dev/null | head -1); echo APICFG $(timeout 6 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -o \".rpcObserve.:[^,}]*\" | head -1); echo STEP1_END",
+  "cmd": "echo STEP1_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; timeout 60 sh $B/enable_rpc_observe.sh --confirm </dev/null 2>&1 | head -30; echo STEP1_AFTER; echo CFG0 $(timeout 6 grep -oiE \".explore_rpc_observe.[^,}]*\" /storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/config/explore_config.json </dev/null 2>/dev/null | head -1); echo APICFG $(timeout 6 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -o \".rpcObserve.:[^,}]*\" | head -1); echo STEP1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:11:30Z",
+  "request_id": "6fabef13-833a-48d5-9463-32dee87ac8d2"
+}
