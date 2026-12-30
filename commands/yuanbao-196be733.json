@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo DGV_BEGIN; for R in logs/analyze rpc/capture/analyze evolve/error_fix; do echo -n \"$R = \"; timeout 15 curl -s -m 12 -w \" [%{http_code}]\" http://127.0.0.1:9527/api/$R </dev/null 2>/dev/null | head -c 230; echo; done; echo SRV $(timeout 8 grep -c degrade_reason /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py </dev/null 2>/dev/null); echo DGV_END",
+  "cmd": "echo DGV_BEGIN; for R in logs/analyze rpc/capture/analyze evolve/error_fix; do echo -n \"$R = \"; timeout 15 curl -s -m 12 -w \" [%{http_code}]\" http://127.0.0.1:9527/api/$R </dev/null 2>/dev/null | head -c 230; echo; done; echo SRV $(timeout 8 grep -c degrade_reason /data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py </dev/null 2>/dev/null); echo DGV_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:13:20Z",
+  "request_id": "196be733-19e5-4390-97ec-1067014d8125"
+}
