@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97D_BEGIN; echo LP; timeout 25 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nfor p in [18911,18912,18916,18917,18990]:\n try:\n  c=h.HTTPConnection(\\\\\\\"127.0.0.1\\\\\\\",p,timeout=1);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(p,r.status);c.close()\n except Exception as e: print(p,type(e).__name__)\n\\\"\" 2>&1|head -7; echo HB; timeout 8 adb exec-out \"head -c 175 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null\"|cut -c1-95; echo YB_P97D_END; echo YB_P97D_SEND_END",
+  "cmd": "echo YB_P97D_BEGIN; echo LP; timeout 25 adb exec-out \"/data/data/com.termux/files/usr/bin/python3 -c \\\"import http.client as h\nfor p in [18911,18912,18916,18917,18990]:\n try:\n  c=h.HTTPConnection(\\\\\\\"127.0.0.1\\\\\\\",p,timeout=1);c.request(\\\\\\\"GET\\\\\\\",\\\\\\\"/health\\\\\\\");r=c.getresponse();print(p,r.status);c.close()\n except Exception as e: print(p,type(e).__name__)\n\\\"\" 2>&1|head -7; echo HB; timeout 8 adb exec-out \"head -c 175 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo CACHE; timeout 8 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo RAW; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null\"|cut -c1-95; echo YB_P97D_END; echo YB_P97D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:38:24Z",
+  "request_id": "244891a0-2c91-4476-a39f-ba3def7f7427"
+}
