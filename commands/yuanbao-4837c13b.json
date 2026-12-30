@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo AR5_BEGIN\necho \"[ID] $(timeout 8 id </dev/null 2>/dev/null)\"\necho \"[SU] $(timeout 8 command -v su </dev/null 2>/dev/null || echo NO_SU)\"\necho \"[STORAGE]\"; timeout 12 ls -ld /storage/emulated/0 /storage/emulated/0/Android /storage/emulated/0/Android/media /storage/emulated/0/Android/media/com.eg.android.AlipayGphone </dev/null 2>&1 | head -6\necho \"[TERMUX_STORAGE]\"; timeout 8 ls -ld $HOME/storage/shared $HOME/storage </dev/null 2>&1 | head -4\necho \"[EXTIP]\"; timeout 12 curl -s -m 9 http://ip-api.com/json </dev/null 2>/dev/null | head -c 280; echo\necho \"[WIFI]\"; timeout 12 ip addr </dev/null 2>/dev/null | grep -E 'inet |wlan' | head -8\necho \"[PANEL]\"; timeout 20 python3 -c '\nimport json,urllib.request\nU=\"http://127.0.0.1:9527\"\nfor p in [\"/api/config\",\"/api/status\",\"/api/evolve/status\"]:\n try:\n  with urllib.request.urlopen(U+p,timeout=8) as r:d=json.loads(r.read())\n  print(p,json.dumps(d,ensure_ascii=True)[:420])\n except Exception as e:print(p,\"ERR\",str(e)[:60])\n' </dev/null 2>&1 | head -6\necho AR5_END",
+  "cmd": "echo AR5_BEGIN\necho \"[ID] $(timeout 8 id </dev/null 2>/dev/null)\"\necho \"[SU] $(timeout 8 command -v su </dev/null 2>/dev/null || echo NO_SU)\"\necho \"[STORAGE]\"; timeout 12 ls -ld /storage/emulated/0 /storage/emulated/0/Android /storage/emulated/0/Android/media /storage/emulated/0/Android/media/com.eg.android.AlipayGphone </dev/null 2>&1 | head -6\necho \"[TERMUX_STORAGE]\"; timeout 8 ls -ld $HOME/storage/shared $HOME/storage </dev/null 2>&1 | head -4\necho \"[EXTIP]\"; timeout 12 curl -s -m 9 http://ip-api.com/json </dev/null 2>/dev/null | head -c 280; echo\necho \"[WIFI]\"; timeout 12 ip addr </dev/null 2>/dev/null | grep -E 'inet |wlan' | head -8\necho \"[PANEL]\"; timeout 20 python3 -c '\nimport json,urllib.request\nU=\"http://127.0.0.1:9527\"\nfor p in [\"/api/config\",\"/api/status\",\"/api/evolve/status\"]:\n try:\n  with urllib.request.urlopen(U+p,timeout=8) as r:d=json.loads(r.read())\n  print(p,json.dumps(d,ensure_ascii=True)[:420])\n except Exception as e:print(p,\"ERR\",str(e)[:60])\n' </dev/null 2>&1 | head -6\necho AR5_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:29:17Z",
+  "request_id": "4837c13b-62b2-4b4d-a298-29c1b0d94e06"
+}
