@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RF1_BEGIN\ntimeout 55 python3 -c '\nimport os,time,json\nE=lambda x:json.dumps(x,ensure_ascii=True)\nfor u in (0,999):\n S=\"/storage/emulated/%d/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"%u\n print(\"SPACE\",u,\"EXISTS\",os.path.isdir(S))\n if not os.path.isdir(S):continue\n for d in (\"\",\"state\",\"config\",\"log\",\"scripts\"):\n  p=os.path.join(S,d)\n  try:\n   fs=[(f,os.stat(os.path.join(p,f))) for f in os.listdir(p)]\n   print(\"DIR\",E(d or \"/\"),\"N\",len(fs))\n   for f,st in sorted(fs,key=lambda x:-x[1].st_size)[:10]:\n    print(\" F\",E(f),st.st_size,int(time.time()-st.st_mtime))\n  except Exception as e:print(\"DIR\",E(d),\"ERR\",E(str(e)[:70]))\n' </dev/null 2>&1 | head -95\necho RF1_END",
+  "cmd": "echo RF1_BEGIN\ntimeout 55 python3 -c '\nimport os,time,json\nE=lambda x:json.dumps(x,ensure_ascii=True)\nfor u in (0,999):\n S=\"/storage/emulated/%d/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"%u\n print(\"SPACE\",u,\"EXISTS\",os.path.isdir(S))\n if not os.path.isdir(S):continue\n for d in (\"\",\"state\",\"config\",\"log\",\"scripts\"):\n  p=os.path.join(S,d)\n  try:\n   fs=[(f,os.stat(os.path.join(p,f))) for f in os.listdir(p)]\n   print(\"DIR\",E(d or \"/\"),\"N\",len(fs))\n   for f,st in sorted(fs,key=lambda x:-x[1].st_size)[:10]:\n    print(\" F\",E(f),st.st_size,int(time.time()-st.st_mtime))\n  except Exception as e:print(\"DIR\",E(d),\"ERR\",E(str(e)[:70]))\n' </dev/null 2>&1 | head -95\necho RF1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:52:13Z",
+  "request_id": "ed478977-c9c5-497e-b35a-a1d4ee939fc5"
+}
