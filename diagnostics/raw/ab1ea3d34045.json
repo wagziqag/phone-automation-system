@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:34:21Z",
+  "schema_version": "2",
+  "cmd_id": "ab1ea3d34045",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ab1ea3d34045",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "EX3_BEGIN\nAPIFETCH_POS 79032\nAPIFETCH \"function apiFetch(path, opts={}){\\n  var _hrRisk = _hrNeed(path, opts);\\n  if(_hrRisk){\\n    var _ok = await hrConfirm(_hrRisk, path, _hrBodyText(opts));\\n    if(!_ok) throw new Error('\\u5df2\\u53d6\\u6d88\\uff1a\\u9ad8\\u98ce\\u9669\\u64cd\\u4f5c\\u672a\\u786e\\u8ba4');\\n  }\\n  try{\\n    /* MARVIS_V21: \\u771f\\u673a\\u4e0a\\u9762\\u677f\\u670d\\u52a1(9527)\\u662f\\u552f\\u4e00\\u771f\\u5b9e\\u6570\\u636e\\u6e90\\uff0cHTTP \\u4f18\\u5148\\uff0c\nPAGEKW apiFetch( 93\nPAGEKW CONFIG_SCHEMA 0\nPAGEKW configSchema 0\nPAGEKW renderConfig 0\nPAGEKW renderCfg 0\nPAGEKW cfgMeta 0\nPAGEKW FIELD_LABELS 0\nFULLRT rpc [\"/api/evolve/rpc_health\", \"/api/log/rpc\", \"/api/proposals/approved_rpc\", \"/api/rpc/browse\", \"/api/rpc/cn_names\", \"/api/rpc/cncheck\", \"/api/rpc/debug\", \"/api/rpc/dryrun/history\", \"/api/rpc/ledger\", \"/api/rpc/modstats\", \"/api/rpc/modules\", \"/api/rpc/overview\", \"/api/rpc/stats\", \"/api/rpc/topfail\", \"/api/rpc/unused\", \"/api/rpc/whitelist\"]\nFULLRT evolve [\"/api/evolve/\", \"/api/evolve/assess\", \"/api/evolve/drift\", \"/api/evolve/env\", \"/api/evolve/env/accept\", \"/api/evolve/env/proposals\", \"/api/evolve/history\", \"/api/evolve/merge_methods\", \"/api/evolve/probe_methods\", \"/api/evolve/report\", \"/api/evolve/review\", \"/api/evolve/review/verdict\", \"/api/evolve/rollback\", \"/api/evolve/rpc_health\", \"/api/evolve/run\", \"/api/evolve/status\", \"/api/evolve/strategy\", \"/api/evolve/trials\", \"/api/evolve/v2\", \"/api/evolve/v2/\", \"/api/evolve/v2/gray\", \"/api/evolve/v2/pending/approve\", \"/api/evolve/v2/pending/auto\", \"/api/evolve/v2/summary\", \"/api/evolve/v2/zh/extend\"]\nFULLRT cooldown [\"/api/cooldown\", \"/api/cooldown/audit\", \"/api/cooldown/reset\", \"/api/cooldown/reset_all\", \"/api/status/cooldowns\"]\nFULLRT version [\"/api/sentinel/version\", \"/api/status/version\", \"/api/version_diff\"]\nFULLRT gate [\"/api/capsule/live/aggregate\", \"/api/gate/report\"]\nFULLRT canary [\"/api/canary/status\"]\nFULLRT sentinel [\"/api/sentinel/version\"]\nFULLRT proposal [\"/api/evolve/env/proposals\", \"/api/proposals\", \"/api/proposals/approve\", \"/api/proposals/approved_rpc\", \"/api/proposals/create\", \"/api/proposals/defer\", \"/api/proposals/pending\", \"/api/proposals/reject\"]\nFULLRT dryrun [\"/api/dryrun/execute\", \"/api/dryrun/whitelist\", \"/api/rpc/dryrun/history\"]\nSCHEMA_TAIL \"\\\"type\\\": \\\"bool\\\", \\\"default\\\": False, \\\"label\\\": \\\"\\u4eba\\u5de5\\u786e\\u8ba4\\u95f8 (railHumanAck)\\\"},\\n    \\\"termuxBridge\\\":        {\\\"type\\\": \\\"bool\\\", \\\"default\\\": True,  \\\"label\\\": \\\"Termux \\u6865 (termuxBridgeEnabled)\\\"},\\n    \\\"tuiMenu\\\":              {\\\"type\\\": \\\"bool\\\", \\\"default\\\": True,  \\\"label\\\": \\\"TUI \\u83dc\\u5355\\\"},\\n    \\\"debugMode\\\":            {\\\"type\\\": \\\"bool\\\", \\\"default\\\": False, \\\"label\\\": \\\"\\u8c03\\u8bd5\\u6a21\\u5f0f\\\"},\\n    \\\"debugModeConfirmed\\\":   {\\\"type\\\": \\\"bool\\\", \\\"default\\\": False, \\\"label\\\": \\\"\\u8c03\\u8bd5\\u6a21\\u5f0f\\u5df2\\u786e\\u8ba4\\\"},\\n}\\n\\n\\ndef default_config():\\n    return {k: v[\\\"default\\\"] for k, v in CONFIG_SCHEMA.items()}\\n\\n\\ndef load_config(share):\\n    \\\"\\\"\\\"\\u8bfb\\u53d6\\u63a2\\u7d22\\u914d\\u7f6e explore_config.json\\uff0c\\u7f3a\\u7701\\u952e\\u8865\\u9ed8\\u8ba4\\u503c\\u3002v19\\uff1a\\u5355\\u6e90\\u5316 snake \\u952e + \\u6e05\\u7406\\u5d4c\\u5957 config\nCFGRENDER \"\"\nEX3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:34:16Z",
+    "elapsed_ms": 94,
+    "cmd_sha256": "549a064f562ae119",
+    "cmd_len": 935,
+    "cmd_head": "echo EX3_BEGIN\ntimeout 45 python3 -c '\nimport json,re\nD=\"/da"
+  }
+}
