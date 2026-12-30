@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:15:04Z",
+  "schema_version": "2",
+  "cmd_id": "1f820565d6fb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1f820565d6fb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P111J_BEGIN\nERRCTX\nMTA3NC0gICAgICAgICAgICB9CjEwNzUtICAgICAgICAgICAgci5wdXQoImxpc3QiLCBvdXQpOwoxMDc2LSAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIGUpIHsKMTA3NzogICAgICAgICAgICB0cnkgeyByLnB1dCgib2siLCBmYWxzZSk7IHIucHV0KCJlcnIiLCBTdHJpbmcudmFsdWVPZihlKSk7IH0gY2F0Y2ggKFRocm93YWJsZSBpZykgeyB9CjEwNzgtICAgICAgICB9CjEwNzktICAgICAgICByZXR1cm4gci50b1N0cmluZygpOwoxMDgwLSAgICB9Cg==\nELSE\n\nYB_P111J_END\nYB_P111J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:14:55Z",
+    "elapsed_ms": 84,
+    "cmd_sha256": "4a8fbccb1aada080",
+    "cmd_len": 326,
+    "cmd_head": "echo YB_P111J_BEGIN; echo ERRCTX; grep -n -B3 -A3 \"\\\"err\\\"\" "
+  }
+}
