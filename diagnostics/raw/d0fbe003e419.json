@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:41:45Z",
+  "schema_version": "2",
+  "cmd_id": "d0fbe003e419",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d0fbe003e419",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V158E_BEGIN]\n[V158E_BEGIN]\n[BIN] /data/data/com.termux/files/usr/bin/apksigner 118 script\n[BIN] /data/data/com.termux/files/usr/bin/zipalign 218680 ELF\n[BIN] android-sdk/build-tools/34.0.0/apksigner 2959 script\n[BIN] android-sdk/build-tools/34.0.0/zipalign 267320 ELF\n[BIN] android-sdk/build-tools/35.0.0/zipalign 273032 ELF\n[AAPT2_OK] 0 Android Asset Packaging Tool (aapt) 2.20-android-16.0.0_r4|\n[SIGNER] /data/data/com.termux/files/usr/bin/apksigner 0 0.9|\n[SIGNER] android-sdk/build-tools/34.0.0/apksigner 0 0.9|\n[V158E_END]\nEND\n[V158E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:41:41Z",
+    "elapsed_ms": 779,
+    "cmd_sha256": "6ae893384035d018",
+    "cmd_len": 1215,
+    "cmd_head": "echo [V158E_BEGIN]; echo [V158E_BEGIN]; timeout 45 python3 -"
+  }
+}
