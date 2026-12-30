@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:15:43Z",
+  "schema_version": "2",
+  "cmd_id": "3e28961ef695",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3e28961ef695",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P100C_BEGIN\nLINK\nPONG\nSUB\nb25saW5lCm9uCg==\nLINKLOG\nMTM6MTU6MjYgY29ubiBmcm9tICgnMTkyLjE2OC40My4xMDMnLCA0NDY0NCkKMTM6MTU6MjcgY29ubiBmcm9tICgnMTkyLjE2OC40My4xMDMnLCA0NDY0OCkKMTM6MTU6MjcgUk9MRSBQTEFZRVIgPC0gMTkyLjE2OC40My4xMDM6NDQ2NDgKMTM6MTU6MzMgY29ubiBmcm9tICgnMTI3LjAuMC4xJywgNDczOTApCjEzOjE1OjMzIGNvbm4gY2xvc2VkICgnMTI3LjAuMC4xJywgNDczOTApCg==\nNSEC\nYB_P100C_END\nYB_P100C_SEND_END\n",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json;d=json.load(open(\"/data/workspace/state/CONFIG_INDEX.json\"));print(len([k for k in d if k.startswith(\"section_\")]))\n                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/workspace/state/CONFIG_INDEX.json'\n",
+    "timestamp": "2026-12-30T05:15:33Z",
+    "elapsed_ms": 528,
+    "cmd_sha256": "a9cc14ea154d8a1e",
+    "cmd_len": 583,
+    "cmd_head": "echo YB_P100C_BEGIN; echo LINK; python3 -c \"\nimport socket\ns"
+  }
+}
