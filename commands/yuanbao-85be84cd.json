@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P105C_BEGIN; echo T; cat $HOME/tts_cfg.json 2>/dev/null|head -c 120; echo H15; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18915/health; echo H19; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18919/health; echo P; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(40).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo YB_P105C_END; echo YB_P105C_SEND_END",
+  "cmd": "echo YB_P105C_BEGIN; echo T; cat $HOME/tts_cfg.json 2>/dev/null|head -c 120; echo H15; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18915/health; echo H19; curl -s -o /dev/null -w \"%{http_code}\" --max-time 3 http://127.0.0.1:18919/health; echo P; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(40).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo YB_P105C_END; echo YB_P105C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T10:37:19Z",
+  "request_id": "85be84cd-a337-43fe-a557-49146e97fcfa"
+}
