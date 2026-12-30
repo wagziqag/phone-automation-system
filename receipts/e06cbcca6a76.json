@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "e06cbcca6a76",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "STEP1_BEGIN\nOBS_BEGIN\nBACKUP_OK\nZ_CFG_NOW\nRPC_OBSERVE False ENABLED True\nZ_FLIP\n{\"ok\": true, \"config\": {\"configVersion\": 4, \"explore_enabled\": true, \"explore_dex_probe\": false, \"explore_rpc_observe\": true, \"explore_rail_ack\": false, \"explor\nZ_RESTART_HOST\nStarting: Intent { cmp=com.eg.android.AlipayGphone/.AlipayLogin }\n\nZ_VERIFY\n{\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798589523, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798574548\"}}\n12-30 08:12:02.986 25090 25090 W Explore : [ExtRegistry] 跳过类 fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter: Didn't find class \"fansirsqi.xposed.sesame.hook.rpc.RpcObserveAdapter\" on path: DexPathList[[zip file \"/data/app/~~Vw6hk2r0qtUvqVpVhhRbXg==/com.eg.android.AlipayGphone-F6hTFtuLn8XllOBS_END\nSTEP1_AFTER\nCFG0\nAPICFG \"rpcObserve\": true\nSTEP1_END\n",
+  "output_b64": "U1RFUDFfQkVHSU4KT0JTX0JFR0lOCkJBQ0tVUF9PSwpaX0NGR19OT1cKUlBDX09CU0VSVkUgRmFsc2UgRU5BQkxFRCBUcnVlClpfRkxJUAp7Im9rIjogdHJ1ZSwgImNvbmZpZyI6IHsiY29uZmlnVmVyc2lvbiI6IDQsICJleHBsb3JlX2VuYWJsZWQiOiB0cnVlLCAiZXhwbG9yZV9kZXhfcHJvYmUiOiBmYWxzZSwgImV4cGxvcmVfcnBjX29ic2VydmUiOiB0cnVlLCAiZXhwbG9yZV9yYWlsX2FjayI6IGZhbHNlLCAiZXhwbG9yClpfUkVTVEFSVF9IT1NUClN0YXJ0aW5nOiBJbnRlbnQgeyBjbXA9Y29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lLy5BbGlwYXlMb2dpbiB9CgpaX1ZFUklGWQp7Im9rIjogdHJ1ZSwgInBvbmciOiB0cnVlLCAic2VydmljZSI6ICJleHBsb3JlX3NlcnZlciIsICJ0cyI6IDE3OTg1ODk1MjMsICJhbGlwYXlfcnVubmluZyI6IHRydWUsICJqYXZhIjogeyJvayI6IHRydWUsICJwb25nIjogdHJ1ZSwgImlkIjogIjE3OTg1NzQ1NDgifX0KMTItMzAgMDg6MTI6MDIuOTg2IDI1MDkwIDI1MDkwIFcgRXhwbG9yZSA6IFtFeHRSZWdpc3RyeV0g6Lez6L+H57G7IGZhbnNpcnNxaS54cG9zZWQuc2VzYW1lLmhvb2sucnBjLlJwY09ic2VydmVBZGFwdGVyOiBEaWRuJ3QgZmluZCBjbGFzcyAiZmFuc2lyc3FpLnhwb3NlZC5zZXNhbWUuaG9vay5ycGMuUnBjT2JzZXJ2ZUFkYXB0ZXIiIG9uIHBhdGg6IERleFBhdGhMaXN0W1t6aXAgZmlsZSAiL2RhdGEvYXBwL35+Vnc2aGsycjBxdFV2cVZwVmhoUmJYZz09L2NvbS5lZy5hbmRyb2lkLkFsaXBheUdwaG9uZS1GNmhURnR1TG44WGxsT0JTX0VORApTVEVQMV9BRlRFUgpDRkcwCkFQSUNGRyAicnBjT2JzZXJ2ZSI6IHRydWUKU1RFUDFfRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-30T00:12:03Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
