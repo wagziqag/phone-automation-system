@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95H_BEGIN; echo LOG; grep -anE \"pcm [0-9]+ frames|conn from|WAKE|ASR |SAY ->|SAYB|linkd up\" $HOME/linkd.log 2>/dev/null|tail -16|cut -c1-160; echo SRC; grep -anE \"18920|127.0.0.1|create_connection|replay|pcm.raw|wav|sendall|sleep|0.06|FRAME\" $HOME/kwswake.py 2>/dev/null|head -16|base64 -w0; echo; echo CONNS; grep -acE \"18920|create_connection\" $HOME/*.py 2>/dev/null|grep -v \":0\"|head -12; echo YB_P95H_END; echo YB_P95H_SEND_END",
+  "cmd": "echo YB_P95H_BEGIN; echo LOG; grep -anE \"pcm [0-9]+ frames|conn from|WAKE|ASR |SAY ->|SAYB|linkd up\" $HOME/linkd.log 2>/dev/null|tail -16|cut -c1-160; echo SRC; grep -anE \"18920|127.0.0.1|create_connection|replay|pcm.raw|wav|sendall|sleep|0.06|FRAME\" $HOME/kwswake.py 2>/dev/null|head -16|base64 -w0; echo; echo CONNS; grep -acE \"18920|create_connection\" $HOME/*.py 2>/dev/null|grep -v \":0\"|head -12; echo YB_P95H_END; echo YB_P95H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:40:03Z",
+  "request_id": "3534dfbb-1719-45ca-8e6d-f02ec23b2e4c"
+}
