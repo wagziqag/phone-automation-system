@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:18:56Z",
+  "schema_version": "2",
+  "cmd_id": "8fcd39a117b5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8fcd39a117b5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P96D_BEGIN\nTAIL\n09:13:26 LX EV PLAY 72\n09:13:42 conn closed ('192.168.43.103', 47006)\n09:14:04 conn from ('127.0.0.1', 39314)\n09:14:04 conn closed ('127.0.0.1', 39314)\n09:14:43 conn from ('192.168.43.103', 47108)\n09:15:40 pcm 600 frames (60s audio) from 192.168.43.103\n09:15:55 WAKE 豆包豆包\n09:15:55 ASR 我的知道 | 0.05s | 1.0s audio\n09:15:55 broadcast SAY to 3 conn(s)\n09:15:55 SAY -> 在 (utt 1.00s wake2say 0.83s)\n09:15:55 LX EV PLAY 59\n09:16:40 pcm 1200 frames (120s audio) from 192.168.43.103\n09:17:40 pcm 1800 frames (180s audio) from 192.168.43.103\n09:18:40 pcm 2400 frames (240s audio) from 192.168.43.103\nSRC\n161\n6\nCNT\n114\nYB_P96D_END\nYB_P96D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:18:53Z",
+    "elapsed_ms": 39,
+    "cmd_sha256": "89ed968ce91623ef",
+    "cmd_len": 359,
+    "cmd_head": "echo YB_P96D_BEGIN; echo TAIL; tail -14 $HOME/linkd.log 2>/d"
+  }
+}
