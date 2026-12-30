@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:46:59Z",
+  "schema_version": "2",
+  "cmd_id": "13107843bb23",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "13107843bb23",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163T_BEGIN]\n[V163T_BEGIN]\n-rw-------. 1 u0_a264 u0_a264 128066 Dec 30 21:46 /data/data/com.termux/files/home/zt_build6_v163.log\n[TAIL]\n> Task :termux-shared:javaPreCompileDebug\n\n> Task :termux-shared:compileDebugJavaWithJavac\nJava compiler version 21 has deprecated support for compiling with source/target version 8.\nTry one of the following options:\n    1. [Recommended] Use Java toolchain with a lower language version\n    2. Set a higher source/target version\n    3. Use a lower version of the JDK running the build (if you're not using Java toolchain)\nFor more details on how to configure these settings, see https://developer.android.com/build/jdks.\nTo suppress this warning, set android.javaCompile.suppressSourceTargetDeprecationWarning=true in gradle.properties.\nwarning: [options] source value 8 is obsolete and will be removed in a future release\nwarning: [options] target value 8 is obsolete and will be removed in a future release\nwarning: [options] To suppress warnings about obsolete options, use -Xlint:-options.\nNote: Some input files use or override a deprecated API.\nNote: Recompile with -Xlint:deprecation for details.\n3 warnings\n\n> Task :termux-shared:bundleLibCompileToJarDebug\n[APK]\n[PS]\n[V163T_END]\n[V163T_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:46:49Z",
+    "elapsed_ms": 160,
+    "cmd_sha256": "b551ac4372f8ef85",
+    "cmd_len": 272,
+    "cmd_head": "echo [V163T_BEGIN]; echo [V163T_BEGIN]; L=$HOME/zt_build6_v1"
+  }
+}
