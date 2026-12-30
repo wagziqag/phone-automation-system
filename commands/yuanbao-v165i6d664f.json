@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165I_BEGIN]; echo [V165I_BEGIN]; L=$HOME/zt_build9_v165.log; ls -l $L; echo [T]; grep -c '^> Task' $L; grep '^> Task' $L | tail -3; echo [RC]; grep -E 'B9_RC|B9_END|BUILD |FAILURE|error:' $L | tail -6; echo [APK]; find $HOME/zt-src/app/build -name '*.apk' -exec ls -l {} \\; 2>/dev/null | head -4; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -6; echo [V165I_END]; echo [V165I_END]; echo END"
+}
