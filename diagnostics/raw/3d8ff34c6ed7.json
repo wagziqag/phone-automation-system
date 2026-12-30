@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:52:08Z",
+  "schema_version": "2",
+  "cmd_id": "3d8ff34c6ed7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3d8ff34c6ed7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V156B_BEGIN]\n[V156B_BEGIN]\n[RES] total 1040\n-rw-rw---- 1 u0_a56 sdcard_rw 111861 2026-12-30 15:15 avatar.html\n-rw-rw---- 1 u0_a56 sdcard_rw     54 2026-12-30 14:50 avatar.json\n-rw-rw---- 1 u0_a56 sdcard_rw     22 2026-12-30 15:01 boot.json\ndrwxrwx--x 5 u0_a56 sdcard_rw   4096 2026-12-30 04:47 haru\n-rw-rw---- 1 u0_a56 sdcard_rw 126855 2026-12-30 14:34 l2d.min.js\n-rw-rw---- 1 u0_a56 sdcard_rw 129055 2026-12-30 14:34 live2d.min.js\n-rw-rw---- 1 u0_a56 sdcard_rw 207155 2026-12-30 14:34 live2dcubismcore.min.js\n-rw-rw---- 1 u0_a56 sdcard_rw    267 2026-12-30 14:34 models.json\n-rw-rw---- 1 u0_a56 sdcard_rw     44 2026-12-30 15:49 pai\n[F] res/boot.json -rw-rw---- 1 u0_a56 sdcard_rw 22 2026-12-30 15:01 /sdcard/Android/data/com.lx04.capsule/files/re\n[F] res/avatar.json -rw-rw---- 1 u0_a56 sdcard_rw 54 2026-12-30 14:50 /sdcard/Android/data/com.lx04.capsule/files/re\n[F] res/models.json -rw-rw---- 1 u0_a56 sdcard_rw 267 2026-12-30 14:34 /sdcard/Android/data/com.lx04.capsule/files/r\n[F] res/config.json ls: /sdcard/Android/data/com.lx04.capsule/files/res/config.json: No such file or directory\n[F] res/menu.json ls: /sdcard/Android/data/com.lx04.capsule/files/res/menu.json: No such file or directory\n[F] boot.json ls: /sdcard/Android/data/com.lx04.capsule/files/boot.json: No such file or directory\n[F] perm.json -rw-rw---- 1 u0_a56 sdcard_rw 73 2026-12-30 15:48 /sdcard/Android/data/com.lx04.capsule/files/pe\n[F] world.json -rw-rw---- 1 u0_a56 sdcard_rw 312 2026-12-30 15:49 /sdcard/Android/data/com.lx04.capsule/files/w\n[F] interact.json -rw-rw---- 1 u0_a56 sdcard_rw 164 2026-12-30 04:47 /sdcard/Android/data/com.lx04.capsule/files/i\n[BOOT] {\"page\":\"avatar.html\"}\n[AVATAR_JSON] bgHide:true ts:1798613009999 zoomMax:4.0 fit:fill bg:\n[VER] /system/bin/sh: versionName: not found\n[LX] 18917/cfg (200, 115)\n[LX] 18917/dev (200, 55)\n[LX] 18917/desk (200, 111443)\n[LX] 18917/reload (200, 66)\n[LX] 18911/health (200, 27)\n[LX] 18912/health ('HTTPError', 0)\n[V156B_END]\nEND\n[V156B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:51:59Z",
+    "elapsed_ms": 2523,
+    "cmd_sha256": "2fc8f3a9c571c90d",
+    "cmd_len": 1202,
+    "cmd_head": "echo [V156B_BEGIN]; echo [V156B_BEGIN]; timeout 45 python3 -"
+  }
+}
