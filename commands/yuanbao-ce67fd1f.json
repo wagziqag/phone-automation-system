@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FXW_BEGIN; timeout 25 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\";s=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V1 -->\");f=s[i:];q=chr(39);print(\"FRAG\",len(f),\"OLD\",f.count(\"mode==\"+q+\"shadow\"+q),\"FIX\",f.count(\"M[j][5]==\"+q+\"shadow\"+q),\"SHADOW_TXT\",f.count(\"影子运行\"))' </dev/null 2>&1 | head -4; echo FXW_END",
+  "cmd": "echo FXW_BEGIN; timeout 25 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\";s=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V1 -->\");f=s[i:];q=chr(39);print(\"FRAG\",len(f),\"OLD\",f.count(\"mode==\"+q+\"shadow\"+q),\"FIX\",f.count(\"M[j][5]==\"+q+\"shadow\"+q),\"SHADOW_TXT\",f.count(\"影子运行\"))' </dev/null 2>&1 | head -4; echo FXW_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:00:57Z",
+  "request_id": "ce67fd1f-2eff-4b6b-a127-0c2b9cee0b11"
+}
