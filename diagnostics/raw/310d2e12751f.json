@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:40:36Z",
+  "schema_version": "2",
+  "cmd_id": "310d2e12751f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "310d2e12751f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95H_BEGIN\nLOG\n252:08:34:20 conn from ('127.0.0.1', 46866)\n254:08:34:57 pcm 6600 frames (660s audio) from 127.0.0.1\n255:08:35:34 pcm 7200 frames (720s audio) from 127.0.0.1\n256:08:35:59 conn from ('127.0.0.1', 47128)\n263:08:36:12 pcm 7800 frames (780s audio) from 127.0.0.1\n264:08:36:49 pcm 8400 frames (840s audio) from 127.0.0.1\n265:08:37:27 pcm 9000 frames (900s audio) from 127.0.0.1\n266:08:37:37 WAKE 豆包豆包\n267:08:37:38 ASR 不同意 | 0.05s | 1.0s audio\n269:08:37:38 SAY -> 在 (utt 1.00s wake2say 0.91s)\n270:08:38:02 conn from ('192.168.43.103', 43338)\n271:08:38:02 NATIVE_WAKE #1 xiaoai-test (kws 24.4s ago)\n272:08:38:04 pcm 9600 frames (960s audio) from 127.0.0.1\n273:08:38:42 pcm 10200 frames (1020s audio) from 127.0.0.1\n274:08:39:19 pcm 10800 frames (1080s audio) from 127.0.0.1\n275:08:39:57 pcm 11400 frames (1140s audio) from 127.0.0.1\nSRC\nNzpDSFcgPSBIT01FICsgJy9rd19jaHVuay53YXYnCjk6VVRXID0gSE9NRSArICcva3dfdXR0LndhdicKMjk6ICAgIHRpbWUuc2xlZXAoc2VjcyArIDAuOCkKMzI6ZGVmIHRvX3dhdihzcmMsIGRzdCk6CjM3OmRlZiByZWFkX3dhdihwYXRoKToKMzg6ICAgIGltcG9ydCB3YXZlLCBhcnJheQozOTogICAgdyA9IHdhdmUub3BlbihwYXRoKQo0ODogICAgICAgIHMgPSBzb2NrZXQuY3JlYXRlX2Nvbm5lY3Rpb24oKCcxMjcuMC4wLjEnLCAxODkxOSksIHRpbWVvdXQ9MzApCjQ5OiAgICAgICAgcy5zZW5kYWxsKCgnQVNSICcgKyBwYXRoICsgJ1xuJykuZW5jb2RlKCkpCjExMjogICAgICAgICAgICB0aW1lLnNsZWVwKDMpCjExNzogICAgICAgICAgICB0b193YXYoQ0gsIENIVykKMTE4OiAgICAgICAgICAgIHNyLCB4cyA9IHJlYWRfd2F2KENIVykKMTIwOiAgICAgICAgICAgIHN0LmFjY2VwdF93YXZlZm9ybShzciwgeHMpCjEyNzogICAgICAgICAgICAgICAgdG9fd2F2KFVULCBVVFcpCjE0MDogICAgICAgICAgICB0aW1lLnNsZWVwKDEpCg==\nCONNS\n/data/data/com.termux/files/home/_loop.py:1\n/data/data/com.termux/files/home/_loop2.py:1\n/data/data/com.termux/files/home/_ptest.py:1\n/data/data/com.termux/files/home/_pv.py:1\n/data/data/com.termux/files/home/cprobe.py:1\n/data/data/com.termux/files/home/inject.py:1\n/data/data/com.termux/files/home/inject2.py:1\n/data/data/com.termux/files/home/kwset.py:2\n/data/data/com.termux/files/home/kwswake.py:1\n/data/data/com.termux/files/home/linkd.py:2\n/data/data/com.termux/files/home/lnkcli.py:1\n/data/data/com.termux/files/home/m9connect.py:1\nYB_P95H_END\nYB_P95H_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:40:29Z",
+    "elapsed_ms": 199,
+    "cmd_sha256": "8b569fa80a3cd849",
+    "cmd_len": 440,
+    "cmd_head": "echo YB_P95H_BEGIN; echo LOG; grep -anE \"pcm [0-9]+ frames|c"
+  }
+}
