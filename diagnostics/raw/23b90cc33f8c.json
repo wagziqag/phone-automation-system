@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:00:19Z",
+  "schema_version": "2",
+  "cmd_id": "23b90cc33f8c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "23b90cc33f8c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RB1_BEGIN\nID=uid=10264(u0_a264) gid=10264(u0_a264) groups=10264(u0_a264),\nSULS=\nSYSU=timeout: failed to run command ‘/system/bin/su’: No such file or directory\nRISH=NONE\nRB1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:00:09Z",
+    "elapsed_ms": 83,
+    "cmd_sha256": "c92f5a950b48458c",
+    "cmd_len": 340,
+    "cmd_head": "echo RB1_BEGIN; echo ID=$(timeout 8 id </dev/null 2>/dev/nul"
+  }
+}
