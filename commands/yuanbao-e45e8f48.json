@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P111D_BEGIN; echo P; python3 -c \"\nimport socket;s=socket.create_connection(('127.0.0.1',18920),3);s.sendall(b'PING\\n');print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo LX; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLDE4OTE3LHRpbWVvdXQ9MS41KTtjLnJlcXVlc3QoIkdFVCIsIi9oZWFsdGgiKTtyPWMuZ2V0cmVzcG9uc2UoKTtwcmludChyLnN0YXR1cyxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -2; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo UP; timeout 9 adb exec-out cat /proc/uptime; echo YB_P111D_END; echo YB_P111D_SEND_END",
+  "cmd": "echo YB_P111D_BEGIN; echo P; python3 -c \"\nimport socket;s=socket.create_connection(('127.0.0.1',18920),3);s.sendall(b'PING\\n');print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo LX; timeout 9 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLDE4OTE3LHRpbWVvdXQ9MS41KTtjLnJlcXVlc3QoIkdFVCIsIi9oZWFsdGgiKTtyPWMuZ2V0cmVzcG9uc2UoKTtwcmludChyLnN0YXR1cyxyLnJlYWQoNjApKQ==|base64 -d|/data/data/com.termux/files/usr/bin/python3\" 2>&1|head -2; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo UP; timeout 9 adb exec-out cat /proc/uptime; echo YB_P111D_END; echo YB_P111D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:04:01Z",
+  "request_id": "e45e8f48-7629-437e-87fc-84e335a01073"
+}
