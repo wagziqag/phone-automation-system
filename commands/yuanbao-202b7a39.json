@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97K_BEGIN; echo REPLY; cat $HOME/reply.json 2>/dev/null|base64 -w0; echo; echo NOW; cat $HOME/reply_now.txt 2>/dev/null|base64 -w0; echo; echo LAST; grep -aE \"WAKE 豆|ASR |SAY ->|LX EV PLAY\" $HOME/linkd.log 2>/dev/null|tail -8|cut -c1-130; echo YB_P97K_END; echo YB_P97K_SEND_END",
+  "cmd": "echo YB_P97K_BEGIN; echo REPLY; cat $HOME/reply.json 2>/dev/null|base64 -w0; echo; echo NOW; cat $HOME/reply_now.txt 2>/dev/null|base64 -w0; echo; echo LAST; grep -aE \"WAKE 豆|ASR |SAY ->|LX EV PLAY\" $HOME/linkd.log 2>/dev/null|tail -8|cut -c1-130; echo YB_P97K_END; echo YB_P97K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:49:26Z",
+  "request_id": "202b7a39-3f67-47b2-b5e3-ee467aa0827e"
+}
