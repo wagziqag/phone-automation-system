@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:46:46Z",
+  "schema_version": "2",
+  "cmd_id": "93cd41b94ec7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "93cd41b94ec7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P101E_BEGIN\nDEV\n{\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}\nWORLD\neyJzY2VuZSI6ICJkZXNrIiwgImNoYXJzIjogW3siaWQiOiAiaGFydSIsICJuYW1lIjogIkhhcnUiLCAieCI6IDAuNjIsICJ5IjogMS4wLCAiem9vbSI6IDEuMCwgIm1vb2QiOiAwLjYsICJpbnRlbnQiOiAi5oOz5oqK5Lmm5p6256uL6LW35p2lIn1dLCAib2JqZWN0cyI6IFtdLCAiZ2FtZSI6IHsid2lucyI6IDAsICJ0YXJnZXQiOiBudWxsfSwgIm5vdGU=\nHB\n{\"ts\":1798609598,\"rms\":2,\"peak\":24,\"quiet\":57969,\"thr\":200,\"floor\":60,\"ring\":\"2,3,2,2,3,3,2,2\",\"state\":\"zero\",\"paused\":false}\n19050\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 4640, \"hits\": 0, \"last_rms\": 47.0, \"vad_rms\": 600}\nYB_P101E_END\nYB_P101E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:46:39Z",
+    "elapsed_ms": 291,
+    "cmd_sha256": "edb2289da197a123",
+    "cmd_len": 445,
+    "cmd_head": "echo YB_P101E_BEGIN; echo DEV; curl -s --max-time 3 http://1"
+  }
+}
