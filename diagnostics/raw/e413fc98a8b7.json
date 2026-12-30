@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:06:34Z",
+  "schema_version": "2",
+  "cmd_id": "e413fc98a8b7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e413fc98a8b7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V156J_BEGIN]\n[V156J_BEGIN]\n[PP] 1 #!/usr/bin/env python3\n[PP] 2 # MI9 -> LX04 热更页面推送：推页面 + 写 boot.json，框架 3 秒内自动 reload\n[PP] 3 import subprocess, time, json, sys\n[PP] 4 A=[\"adb\",\"-s\",\"192.168.43.103:5555\"]\n[PP] 5 R=\"/sdcard/Android/data/com.lx04.capsule/files/res\"\n[PP] 6 src=sys.argv[1] if len(sys.argv)>1 else \"/data/data/com.termux/files/home/hot_avatar.html\"\n[PP] 7 name=sys.argv[2] if len(sys.argv)>2 else \"avatar.html\"\n[PP] 8 print(\"PUSH\", src, \"->\", name)\n[PP] 9 subprocess.run(A+[\"push\",src,R+\"/\"+name],check=True)\n[PP] 10 bj='{\"page\":\"%s\",\"v\":%d}'%(name,int(time.time()))\n[PP] 11 subprocess.run(A+[\"shell\",\"printf '%%s' '\"+bj+\"' > \"+R+\"/boot.json\"],check=True)\n[PP] 12 r=subprocess.run(A+[\"shell\",\"cat \"+R+\"/boot.json\"],capture_output=True,text=True)\n[PP] 13 print(\"BOOT\", r.stdout.strip())\n[KEEP] 41 ['R', 'RecProbe', 'RecServer', 'RootExec', 'SelfHeal', 'SettingsActivity', 'VersionStore', 'VoiceHook', 'VoiceHudActivity', 'VoiceService', 'VoskBridge', 'VoskWakeReceiver']\n[MANIFEST] 4576 4 6 2\n[V156J_END]\n[V156J_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:06:30Z",
+    "elapsed_ms": 72,
+    "cmd_sha256": "47196256cc0b33fa",
+    "cmd_len": 651,
+    "cmd_head": "echo [V156J_BEGIN]; echo [V156J_BEGIN]; timeout 40 python3 -"
+  }
+}
