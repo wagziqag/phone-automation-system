@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:22:18Z",
+  "schema_version": "2",
+  "cmd_id": "25d916fcffec",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "25d916fcffec",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V169I_BEGIN]\n[DEX]\n     3330  1980-01-01 00:00   assets/offline.html\n   460333  1980-01-01 00:00   assets/pixi.min.js\n   323500  2026-12-31 06:21   classes.dex\n     1362  2026-12-31 06:21   META-INF/LX04.SF\n     1101  2026-12-31 06:21   META-INF/LX04.RSA\n     1235  2026-12-31 06:21   META-INF/MANIFEST.MF\n---------                     -------\n  1267075                     16 files\nKLASS\nCapsuleAccessibilityService:1\nCapsuleView:1\nCapsuleMenu:1\nL2DOverlayService:1\nCtlServer:1\nPlayServer:1\nBootReceiver:1\nNavActions:1\nMenuStore:1\nWebShell:1\nVoiceService:1\n[CONFIG]\nno_config\n[SIGN]\nSigner #1 certificate DN: CN=lx04\nSigner #1 certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\nSigner #1 certificate SHA-1 digest: c1b9c80c16ad9bc46efef98cd3a5e687c97edaec\nSigner #1 certificate MD5 digest: 8989ef9a295f799e78676a0d786f9f03\n[WIN]\n7\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:22:10Z",
+    "elapsed_ms": 909,
+    "cmd_sha256": "49c7f8214a4ffeec",
+    "cmd_len": 726,
+    "cmd_head": "echo [V169I_BEGIN]; echo [DEX]; timeout 12 sh -c \"cd \\$HOME/"
+  }
+}
