@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V144B_BEGIN]; echo [V144B_BEGIN]; timeout 50 python3 -u -c '\nimport os,glob,subprocess\nH=os.path.expanduser(\"~\")\nfor pat in (\"*soundbox*\",\"*hybrid*\",\"*miio*\",\"*PersistService*\"):\n g=[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(H+\"/\"+pat) if os.path.isfile(p)]\n if g:print(\"[MI9_FILES]\",pat,g[:12])\nfor f in (\"aapt2\",\"javac\",\"d8\",\"apksigner\",\"zip\"):\n p=H+\"/../usr/bin/\"+f\n print(\"[TOOL]\",f,os.path.exists(p))\nprint(\"[MI9_SMALL_APK]\",[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(H+\"/**/*.apk\",recursive=True) if os.path.isfile(p) and os.path.getsize(p)<30000][:10])\nprint(\"[SNAP]\",subprocess.run([\"adb\",\"shell\",\"grep -a 1.6.2.0-soundbox-vuisdk-SNAPSHOT /data/app/com.miui.hybrid.soundbox*/base.apk 2>/dev/null | wc -c\"],stdout=subprocess.PIPE,timeout=10).stdout.decode().strip())\n' </dev/null; echo [V144B_END]; echo END; echo [V144B_END]; echo END"
+}
