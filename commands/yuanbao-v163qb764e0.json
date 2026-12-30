@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163Q_BEGIN]; echo [V163Q_BEGIN]; L=$HOME/zt_build5_v163.log; echo [UNIQ]; grep -o 'No cached version of [^ ]*' $L | sort -u; echo [COUNT]; grep -o 'No cached version of [^ ]*' $L | sort -u | wc -l; echo [REQ]; grep -A2 'Could not resolve ' $L | head -30; echo [V163Q_END]; echo [V163Q_END]; echo END"
+}
