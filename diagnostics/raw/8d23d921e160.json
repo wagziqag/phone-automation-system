@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:24:04Z",
+  "schema_version": "2",
+  "cmd_id": "8d23d921e160",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8d23d921e160",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V157F_BEGIN]\n[V157F_BEGIN]\n[B8] 39 \n[B8] 40 echo \"[4b] verify classes\"\n[B8] 41 for C in RecServer RecProbe BootReceiver CapsuleAccessibilityService NavActions MenuEditActivity; do\n[B8] 42 if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; \n[B8] 43 done\n[B8] 44 echo \"[5] package\"\n[B8] 45 python3 - \"$OUT\" <<'EOF'\n[B8] 46 import sys, zipfile, shutil, os\n[CLEAN] False stage_only 41 0 12\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] com.termux 0\n[PS] mosquitto 0\n[VER] versionCode=9999 minSdk=26 targetSdk=27\n[V157F_END]\nEND\n[V157F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:24:00Z",
+    "elapsed_ms": 737,
+    "cmd_sha256": "6eca9cded4147440",
+    "cmd_len": 1023,
+    "cmd_head": "echo [V157F_BEGIN]; echo [V157F_BEGIN]; timeout 45 python3 -"
+  }
+}
