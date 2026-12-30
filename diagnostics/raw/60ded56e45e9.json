@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:44:38Z",
+  "schema_version": "2",
+  "cmd_id": "60ded56e45e9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "60ded56e45e9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P112C_BEGIN\nDEXCFG\n  File \"<string>\", line 1\n    import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print([(k,d.count(k.encode())) for k in [\\x27/cfg\\x27,\\x27/reload\\x27,\\x27CONFIG_MANIFEST\\x27,\\x27schema_ver\\x27,\\x27unified_dir\\x27,\\x27cfg_hash\\x27,\\x27/health\\x27,\\x27AtomicJson\\x27,\\x27InteractStore\\x27,\\x27MenuStore\\x27]])\n                                                            ^\nASSETS\n  File \"<string>\", line 1\n    import zipfile,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));print([n for n in z.namelist() if n.startswith(\\x27assets/\\x27)])\n                                                            ^\nYB_P112C_END\nYB_P112C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:44:31Z",
+    "elapsed_ms": 361,
+    "cmd_sha256": "45784e721208a3e9",
+    "cmd_len": 616,
+    "cmd_head": "echo YB_P112C_BEGIN; echo DEXCFG; python3 -c \"import zipfile"
+  }
+}
