@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P98A_BEGIN; echo PKG; timeout 8 adb exec-out \"pm list packages 2>/dev/null|grep -iE \\\"mico|xiaomi|mijia|mihome\\\"|base64 -w0\"; echo; echo UBUS; timeout 8 adb exec-out \"command -v ubus; ls /usr/bin/ubus /sbin/ubus 2>/dev/null; echo RC=\\$?\"; echo TOOLS; ls $HOME | grep -iE \"speaker.rs|pnshelper|open-xiaoai|nabu|xiaoai-plus|ubus\"|head -10; echo HOOK; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"mico|aivs|frida16\"|head -8|cut -c1-110; echo YB_P98A_END; echo YB_P98A_SEND_END",
+  "cmd": "echo YB_P98A_BEGIN; echo PKG; timeout 8 adb exec-out \"pm list packages 2>/dev/null|grep -iE \\\"mico|xiaomi|mijia|mihome\\\"|base64 -w0\"; echo; echo UBUS; timeout 8 adb exec-out \"command -v ubus; ls /usr/bin/ubus /sbin/ubus 2>/dev/null; echo RC=\\$?\"; echo TOOLS; ls $HOME | grep -iE \"speaker.rs|pnshelper|open-xiaoai|nabu|xiaoai-plus|ubus\"|head -10; echo HOOK; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"mico|aivs|frida16\"|head -8|cut -c1-110; echo YB_P98A_END; echo YB_P98A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:00:23Z",
+  "request_id": "bededcf2-571c-4c48-9e2b-6f1c091d27fd"
+}
