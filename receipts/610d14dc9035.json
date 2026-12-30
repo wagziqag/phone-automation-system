@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "610d14dc9035",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V155F_BEGIN]\n[V155F_BEGIN]\n[APPLIED] True True sha12=fc7c583b5b21\n[BAK] True 1044\n[L] 13 # FIX_V155 端口已活即跳过误判重启，堵住 Errno98 空转\n[L] 14 if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1 && ! $PREFIX/bin/python3 -c \"import urllib.request as u;u.urlopen('http:/\n[L] 18 if ! $PREFIX/bin/pgrep -f 'python3 .*edge_tts_server\\.py' > /dev/null 2>&1; then\n[V155F_END]\nEND\n[V155F_END]\nEND\n",
+  "output_b64": "W1YxNTVGX0JFR0lOXQpbVjE1NUZfQkVHSU5dCltBUFBMSUVEXSBUcnVlIFRydWUgc2hhMTI9ZmM3YzU4M2I1YjIxCltCQUtdIFRydWUgMTA0NApbTF0gMTMgIyBGSVhfVjE1NSDnq6/lj6Plt7LmtLvljbPot7Pov4for6/liKTph43lkK/vvIzloLXkvY8gRXJybm85OCDnqbrovawKW0xdIDE0IGlmICEgJFBSRUZJWC9iaW4vcGdyZXAgLWYgJ3B5dGhvbjMgLipzaGVycGFfdHRzX3NlcnZlclwucHknID4gL2Rldi9udWxsIDI+JjEgJiYgISAkUFJFRklYL2Jpbi9weXRob24zIC1jICJpbXBvcnQgdXJsbGliLnJlcXVlc3QgYXMgdTt1LnVybG9wZW4oJ2h0dHA6LwpbTF0gMTggaWYgISAkUFJFRklYL2Jpbi9wZ3JlcCAtZiAncHl0aG9uMyAuKmVkZ2VfdHRzX3NlcnZlclwucHknID4gL2Rldi9udWxsIDI+JjE7IHRoZW4KW1YxNTVGX0VORF0KRU5ECltWMTU1Rl9FTkRdCkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-30T07:32:25Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
