@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SW_IMPL1_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- CFG_KEY_LINES ---\"; timeout 12 grep -nE \"explore_|debugMode|loadFromDisk|saveToDisk|getBoolean|optBoolean|SHARE_DIR|isPrimaryWriter\" $F </dev/null 2>/dev/null | head -70; echo \"--- SCHEMA_AREA ---\"; timeout 12 sed -n \"255,305p\" $D </dev/null 2>/dev/null; echo SW_IMPL1_END",
+  "cmd": "echo SW_IMPL1_BEGIN; H=/data/data/com.termux/files/home; F=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame/data/state/ExploreConfig.java; D=$H/Sesame-AG/serve-debug/explore_server.py; echo \"--- CFG_KEY_LINES ---\"; timeout 12 grep -nE \"explore_|debugMode|loadFromDisk|saveToDisk|getBoolean|optBoolean|SHARE_DIR|isPrimaryWriter\" $F </dev/null 2>/dev/null | head -70; echo \"--- SCHEMA_AREA ---\"; timeout 12 sed -n \"255,305p\" $D </dev/null 2>/dev/null; echo SW_IMPL1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:06:20Z",
+  "request_id": "5ce6e206-0ed3-46ff-bfdc-b303538b7f1c"
+}
