@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:39:19Z",
+  "schema_version": "2",
+  "cmd_id": "86b5a320756d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "86b5a320756d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "FX3_BEGIN\n230:def load_mapping(share):\n1812:def _alipay_running(ttl=5):\n1834:        found = _alipay_running_cached()\n1841:_ALIPAY_PROBE_FILE = \"state/alipay_probe.json\"\n1844:def _alipay_running_cached(ttl=180):\n1845:    \"\"\"读低频探针（p68_alipay_probe.py 经 root pidof 写入）的结论。\n1861:def _alipay_running_root(timeout=2.5, ttl=30):\n1863:    无 root 时 _alipay_running 会对运行中的支付宝假阴性。su 必须以 argv[0]=su 直调\n1882:def _java_ping_quick(share, timeout=2.0):\n1993:    if _alipay_running():\n1999:        out[\"java\"] = {\"ok\": False, \"skipped\": \"alipay_not_running\"}\n2600:        elif path == \"/api/ping\":\n2604:            _jr = _alipay_running()\n2608:                _j = {\"ok\": False, \"error\": \"alipay_not_running\",\n2611:                             \"ts\": int(time.time()), \"alipay_running\": _jr, \"java\": _j})\n2749:                    _ar = _alipay_running()\n2753:                self._send(200, _preflight(alipay_running=_ar, java_ping=_jp))\nP68_FILES\n/data/data/com.termux/files/home/Sesame-AG/backup/p68_keep.sh\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_patch2.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_patch1.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_patch3.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_patch6.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_stub2.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_pos2.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_pos3.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_stub.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_dex2.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_pos.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_fill.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_patch4.py\n/data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py\nFX3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:39:13Z",
+    "elapsed_ms": 577,
+    "cmd_sha256": "1a1c025b363d87c0",
+    "cmd_len": 383,
+    "cmd_head": "echo FX3_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
