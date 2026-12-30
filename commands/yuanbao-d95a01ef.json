@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo WEBUI_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug; echo ROUTES $(timeout 8 grep -nE \"do_GET|/ui|html|webUi|send_head|SimpleHTTP\" $D/explore_server.py </dev/null 2>/dev/null | head -12 | tr \"\\n\" \"|\"); echo HTMLS $(timeout 8 ls -1 $D/*.html </dev/null 2>/dev/null | tr \"\\n\" \",\"); echo GETROOT $(timeout 8 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/ </dev/null 2>/dev/null); echo GETUI $(timeout 8 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/explore_ui.html </dev/null 2>/dev/null); echo CFGWEB $(timeout 8 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -o \".webUi.:[^,}]*\" | head -1); echo END",
+  "cmd": "echo WEBUI_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug; echo ROUTES $(timeout 8 grep -nE \"do_GET|/ui|html|webUi|send_head|SimpleHTTP\" $D/explore_server.py </dev/null 2>/dev/null | head -12 | tr \"\\n\" \"|\"); echo HTMLS $(timeout 8 ls -1 $D/*.html </dev/null 2>/dev/null | tr \"\\n\" \",\"); echo GETROOT $(timeout 8 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/ </dev/null 2>/dev/null); echo GETUI $(timeout 8 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/explore_ui.html </dev/null 2>/dev/null); echo CFGWEB $(timeout 8 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -o \".webUi.:[^,}]*\" | head -1); echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:20:44Z",
+  "request_id": "d95a01ef-db53-4615-98b9-a10907b79dbf"
+}
