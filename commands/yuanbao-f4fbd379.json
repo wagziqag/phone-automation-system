@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V170D_BEGIN]; echo [PROC]; timeout 8 adb shell \"ps -A | grep com.lx04.capsule\" 2>/dev/null; echo [LAUNCH]; timeout 12 adb shell \"monkey -p com.lx04.capsule -c android.intent.category.LAUNCHER 1\" 2>&1 | tail -3; echo [PORTS]; timeout 20 sh -c \"for p in 18911 18912 18916 18917; do printf \\\"%s:\\\" \\$p; curl -s -o /dev/null -w \\\"%{http_code} \\\" --max-time 2 http://192.168.43.103:\\$p/health; done; echo\"; echo [EP17]; timeout 20 sh -c \"for e in health dev desk reload cfg; do printf \\\"%s:\\\" \\$e; curl -s -o /dev/null -w \\\"%{http_code} \\\" --max-time 2 http://192.168.43.103:18917/\\$e; done; echo\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo END",
+  "cmd": "echo [V170D_BEGIN]; echo [PROC]; timeout 8 adb shell \"ps -A | grep com.lx04.capsule\" 2>/dev/null; echo [LAUNCH]; timeout 12 adb shell \"monkey -p com.lx04.capsule -c android.intent.category.LAUNCHER 1\" 2>&1 | tail -3; echo [PORTS]; timeout 20 sh -c \"for p in 18911 18912 18916 18917; do printf \\\"%s:\\\" \\$p; curl -s -o /dev/null -w \\\"%{http_code} \\\" --max-time 2 http://192.168.43.103:\\$p/health; done; echo\"; echo [EP17]; timeout 20 sh -c \"for e in health dev desk reload cfg; do printf \\\"%s:\\\" \\$e; curl -s -o /dev/null -w \\\"%{http_code} \\\" --max-time 2 http://192.168.43.103:18917/\\$e; done; echo\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:33:48Z",
+  "request_id": "f4fbd379-3b98-49eb-a10a-cae52cf81080"
+}
