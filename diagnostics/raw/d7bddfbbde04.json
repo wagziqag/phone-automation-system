@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:20:18Z",
+  "schema_version": "2",
+  "cmd_id": "d7bddfbbde04",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d7bddfbbde04",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SUM_BEGIN\nCFG_LIVE \nDISK0 explore_enabled,explore_dex_probe,explore_rpc_observe,explore_rail_ack,explore_registry,explore_version_adapter,explore_telemetry,explore_jshook,explore_reward,explore_snapshot,explore_auto_research,explore_feature_adapter,explore_termux_bridge,\nDISK999 explore_enabled,explore_dex_probe,explore_rpc_observe,explore_rail_ack,explore_registry,explore_version_adapter,explore_telemetry,explore_jshook,explore_reward,explore_snapshot,explore_auto_research,explore_feature_adapter,explore_termux_bridge,\nEXT {|\"version\": 1,|\"timestamp\": 1798589523095,|\"extensions\": {|\"rpc_observe\": {|\"id\": \"rpc_observe\",|\"name\": \"RPC 观察\",|\"category\": \"EXPLORE\",|\"order\": 50,|\"enabled\": true,|\"defaultEnabled\": true,|\"reloadable\": false,|\"requiresRestart\": false,|\"description\": \"RpcObserveAdapter：hook RPC 桥 after，中→高置信度\"|},|\"feature_adapter\": {|\"id\": \"feature_adapter\",|\"name\": \"特征翻牌\",|\"category\": \"EXPLORE\",|\"order\": 55,|\"enabled\": true,|\"defaultEnabled\": true,|\"reloadable\": false,|\"requiresRestart\": false,|\"description\": \"FeatureAdapter：人工批准后自动翻牌，打开支付宝隐藏功能\"|},|\"cooldown\": {|\"id\": \"cooldown\",|\"name\": \"冷却管理器\",|\"categor\nWRITERS writer_uid\":10246|writer_uid\":99910246\nLOGCAT_N 0\nSUM_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:19:50Z",
+    "elapsed_ms": 84,
+    "cmd_sha256": "cdbcbe6a7b57bb60",
+    "cmd_len": 691,
+    "cmd_head": "echo SUM_BEGIN; timeout 25 python3 -c '\nL=\"/data/data/com.te"
+  }
+}
