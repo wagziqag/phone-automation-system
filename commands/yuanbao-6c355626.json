@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97E_BEGIN; echo LINK; grep -anE \"FRAME|MIN_SEC|MAX_SEC|SR =|SILTHR|SILRUN|bcast|accept|reply_for|NATIVE_ON|EV PLAY|create_stream\" $HOME/linkd.py 2>/dev/null|head -20|base64 -w0; echo; echo PS; timeout 8 adb exec-out \"grep -anE \\\"18920|SAY|18912|18911|pcm.raw|CACHE|150|CONNECT|wake|EV PLAY|cache_path\\\" /data/local/tmp/pcm_stream.py 2>/dev/null|head -18|base64 -w0\"; echo; echo YB_P97E_END; echo YB_P97E_SEND_END",
+  "cmd": "echo YB_P97E_BEGIN; echo LINK; grep -anE \"FRAME|MIN_SEC|MAX_SEC|SR =|SILTHR|SILRUN|bcast|accept|reply_for|NATIVE_ON|EV PLAY|create_stream\" $HOME/linkd.py 2>/dev/null|head -20|base64 -w0; echo; echo PS; timeout 8 adb exec-out \"grep -anE \\\"18920|SAY|18912|18911|pcm.raw|CACHE|150|CONNECT|wake|EV PLAY|cache_path\\\" /data/local/tmp/pcm_stream.py 2>/dev/null|head -18|base64 -w0\"; echo; echo YB_P97E_END; echo YB_P97E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:39:56Z",
+  "request_id": "6c355626-eaf4-4482-a486-d64859519a65"
+}
