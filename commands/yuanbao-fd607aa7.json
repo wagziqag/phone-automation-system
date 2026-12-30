@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SW_IMPL2_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug; J=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo \"--- KEYMAP_FULL ---\"; timeout 10 sed -n \"235,262p\" $D/explore_server.py </dev/null 2>/dev/null; echo \"--- API_CFG_LIVE ---\"; timeout 10 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | head -c 1400; echo; echo \"--- JAVA_CONSUMERS ---\"; for k in rpcObserveEnabled dexProbeEnabled registryEnabled versionAdapterEnabled telemetryEnabled jshookEnabled rewardEnabled snapshotEnabled autoResearchEnabled railHumanAck; do echo \"$k $(timeout 10 grep -rl \"$k\" $J --include=*.java </dev/null 2>/dev/null | wc -l)\"; done; echo SW_IMPL2_END",
+  "cmd": "echo SW_IMPL2_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesame-AG/serve-debug; J=$H/Sesame-AG/app/src/main/java/fansirsqi/xposed/sesame; echo \"--- KEYMAP_FULL ---\"; timeout 10 sed -n \"235,262p\" $D/explore_server.py </dev/null 2>/dev/null; echo \"--- API_CFG_LIVE ---\"; timeout 10 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | head -c 1400; echo; echo \"--- JAVA_CONSUMERS ---\"; for k in rpcObserveEnabled dexProbeEnabled registryEnabled versionAdapterEnabled telemetryEnabled jshookEnabled rewardEnabled snapshotEnabled autoResearchEnabled railHumanAck; do echo \"$k $(timeout 10 grep -rl \"$k\" $J --include=*.java </dev/null 2>/dev/null | wc -l)\"; done; echo SW_IMPL2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:08:00Z",
+  "request_id": "fd607aa7-ad2e-4005-ad58-d8b744020d9b"
+}
