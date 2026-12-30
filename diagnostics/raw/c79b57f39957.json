@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:10:17Z",
+  "schema_version": "2",
+  "cmd_id": "c79b57f39957",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c79b57f39957",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LFGO2_BEGIN\nDECOMP 7096\nDRY\nELOGFIX_BEGIN confirm=False\nFILE_BYTES             334543\nANCHOR_FN              1\nANCHOR_ALL             2\nMARK                   0\nDISPATCH_POS           118509\nINDENT                 8\nCODE_BYTES             4595\nROUTES_BYTES           319\nDELTA                  4914\nCONFIRM\nELOGFIX_BEGIN confirm=True\nFILE_BYTES             334543\nANCHOR_FN              1\nANCHOR_ALL             2\nMARK                   0\nDISPATCH_POS           118509\nINDENT                 8\nCODE_BYTES             4595\nROUTES_BYTES           319\nDELTA                  4914\nOLDPATH /proc/19363/cmdline /proc/27754/cmdline /proc/27773/cmdline\nNEW_PIDS 27798\nR /api/logs/analyze {\"ok\": true, \"total\": 47, \"by_kind\": {\"OTHER\": 26, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1}, \"capture\": [{\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"bytes\": 4664797, \"age\": 2052}], \"top\": [{\"kind\": \"ERROR\", \"file\": \"fam_seed_miss.log\", \"bytes\": 40579461, \"age\": 2443}, {\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"bytes\": 4664797, \"age\": 2052}, {\"kind\": \"EVO\", \"file\": \"a3_chain_history.jsonl\", \"bytes\": 1762464, \"age\": 582}, {\"kind\": \"EVO\", \"file\": \"evidence_ledger.jsonl\", \"bytes\": 1584403, \"age\": 40536}, {\"kind\": \"OTHER\", \"file\": \"fam_sticky_pierce.log\", \"bytes\": 487541, \"age\": 2734202}, {\"kind\": \"OTHER\", \"file\": \"skill_trail.jsonl\", \"bytes\": 191092, \"age\": 42409}, {\"kind\": \"E\nR /api/rpc/capture/analyze {\"ok\": 5935, \"lines_scanned\": 6000, \"err\": 65, \"unknown\": 341, \"error_class\": {}, \"top_error_methods\": [{\"method\": \"com.alipay.antfarm.enterFarm\", \"total\": 124, \"err\": 15, \"ok\": 109}, {\"method\": \"alipay.merchant.kmdk.query.activity\", \"total\": 32, \"err\": 13, \"ok\": 19}, {\"method\": \"com.alipay.antfarm.cook\", \"total\": 19, \"err\": 9, \"ok\": 10}, {\"method\": \"alipay.mrchservbase.task.more.query\", \"total\": 27, \"err\": 7, \"ok\": 20}, {\"method\": \"alipay.antforest.forest.h5.takeLook\", \"total\": 82, \"err\": 5, \"ok\": 77}, {\"method\": \"com.alipay.antfarm.useFarmFood\", \"total\": 23, \"err\": 5, \"ok\": 18}, {\"method\": \"alipay.antforest.forest.h5.queryTopEnergyChallengeRanking\", \"total\": 65, \"err\": 3, \"ok\": 62}, {\"meth\nR /api/evolve/error_fix {\"ok\": true, \"ts\": 1798614611221, \"source_count\": 323, \"candidates\": [{\"id\": \"capture:com.alipay.antfarm.enterFarm\", \"hits\": 0, \"obs_total\": 124, \"obs_err\": 15, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"capture:alipay.merchant.kmdk.query.activity\", \"hits\": 0, \"obs_total\": 32, \"obs_err\": 13, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"history:feature:antForest.AntForest:ecoLifeOpen\", \"hits\": 13, \"obs_total\": 0, \"obs_err\": 0, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"capture:com.alipay.antfarm.cook\", \"hits\": 0, \"obs_total\": 19, \"obs_err\": 9, \"stage\": \"shadow_only\", \"action\": \"report_only\"}, {\"id\": \"history:feature:antForest.AntForest:collectEnergy\"\nCFG 200\nLFGO2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:10:11Z",
+    "elapsed_ms": 9427,
+    "cmd_sha256": "e61d6a61b99851d8",
+    "cmd_len": 1814,
+    "cmd_head": "echo LFGO2_BEGIN\nH=/data/data/com.termux/files/home\nD=$H/Ses"
+  }
+}
