@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:43:45Z",
+  "schema_version": "2",
+  "cmd_id": "4bfba5928157",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4bfba5928157",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P115B_BEGIN\nSVC\n  * ServiceRecord{cc77efd u0 com.termux/.app.RunCommandService}\n  * ServiceRecord{a6a2da u0 com.termux/.zerocore.aidebug.ZtAiDebugService}\n  * ServiceRecord{8839d04 u0 com.android.bluetooth/.a2dpsink.mbs.A2dpMediaBrowserService}\n  * ServiceRecord{dbe34e1 u0 com.android.systemui/.keyguard.KeyguardService}\n  * ServiceRecord{f539aef u0 com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n  * ServiceRecord{81f0a8a u0 com.xiaomi.micolauncher/.common.services.MicoRemoteService}\n  * ServiceRecord{d2961de u0 com.android.bluetooth/.btservice.AdapterService}\n  * ServiceRecord{21f60eb u0 com.android.systemui/.ImageWallpaper}\n  * ServiceRecord{c00f128 u0 com.lx04.capsule/.VoiceService}\n    intent={cmp=com.lx04.capsule/.VoiceService}\n  * ServiceRecord{819247e u0 com.xiaomi.micolauncher/.skills.music.service.AudioPlayerService}\n  * ServiceRecord{bb71295 u0 com.xiaomi.mico.mqtt.service.application/com.xiaomi.mico.mqtt.service.MqttService}\n  * ServiceRecord{49d4fd u0 com.xiaomi.micolauncher/com.xiaomi.miot.host.service.MiotHostService}\n  * ServiceRecord{c1fe362 u0 com.xiaomi.micolauncher/.common.services.deviceservice.MicoDeviceService}\nA11Y\nUser state[attributes:{id=0, currentUser=true, touchExplorationEnabled=false, displayMagnificationEnabled=false, navBarMagnificati\n           services:{Service[label=LX04 胶囊导航, feedbackType[FEEDBACK_GENERIC], capabilities=33, eventTypes=TYPE_WINDOW_STATE_CHANGE\nWindow[AccessibilityWindowInfo[title=nullid=7, type=TYPE_SYSTEM, layer=181000, bounds=Rect(0, 0 - 800, 36), focused=false, active=\nWindow[AccessibilityWindowInfo[title=nullid=15, type=TYPE_SYSTEM, layer=121010, bounds=Rect(6, 336 - 75, 414), focused=false, acti\nWindow[AccessibilityWindowInfo[title=nullid=14, type=TYPE_SYSTEM, layer=121005, bounds=Rect(581, 219 - 800, 516), focused=false, a\nWindow[AccessibilityWindowInfo[title=nullid=13, type=TYPE_SYSTEM, layer=121000, bounds=Rect(0, -36 - 800, 480), focused=false, act\nWindow[AccessibilityWindowInfo[title=Fennecid=17, type=TYPE_APPLICATION, layer=21030, bounds=Rect(0, 0 - 800, 480), focused=true, \nWIN\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surfa\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surfac\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surfac\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surfa\n    mNumWindow=6 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Surface(name=), Surface(name=)] mAlertWindowSurfaces=[Surface(\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surfa\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.Surfa\nPKG\nYB_P115B_END\nYB_P115B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:43:41Z",
+    "elapsed_ms": 10782,
+    "cmd_sha256": "186aab84b07893d2",
+    "cmd_len": 683,
+    "cmd_head": "echo YB_P115B_BEGIN; echo SVC; timeout 12 adb exec-out \"dump"
+  }
+}
