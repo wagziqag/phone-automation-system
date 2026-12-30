@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163A_BEGIN]; echo [V163A_BEGIN]; R=$HOME/zt-src; echo [ROOTBUILD]; cat $R/build.gradle; echo [APPBUILD_HEAD]; head -n 40 $R/app/build.gradle; echo [SETTINGS]; cat $R/settings.gradle; echo [GRADLEPROP]; cat $R/gradle.properties 2>/dev/null | head -20; echo [V163A_END]; echo [V163A_END]; echo END"
+}
