@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LJ7_BEGIN; timeout 20 python3 -c '\nimport os\nK=(\"rpc_observations.jsonl\",\"autofix_cron.log\",\"rpc_risk_shadow.jsonl\",\"auto_research_evidence.jsonl\",\"research_history.jsonl\",\"evidence_ledger.jsonl\")\nfor root in [\"/data/data/com.termux/files/home/Sesame-AG\",\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]:\n for dp,dn,fn in os.walk(root):\n  for f in fn:\n   if f in K:print(\"P\",f,\"|\",dp)\n' </dev/null 2>&1 | head -16; echo LJ7_END",
+  "cmd": "echo LJ7_BEGIN; timeout 20 python3 -c '\nimport os\nK=(\"rpc_observations.jsonl\",\"autofix_cron.log\",\"rpc_risk_shadow.jsonl\",\"auto_research_evidence.jsonl\",\"research_history.jsonl\",\"evidence_ledger.jsonl\")\nfor root in [\"/data/data/com.termux/files/home/Sesame-AG\",\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore\"]:\n for dp,dn,fn in os.walk(root):\n  for f in fn:\n   if f in K:print(\"P\",f,\"|\",dp)\n' </dev/null 2>&1 | head -16; echo LJ7_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:49:28Z",
+  "request_id": "7cd518e7-a7e8-4ff8-a5f2-11f58ee6c8e8"
+}
