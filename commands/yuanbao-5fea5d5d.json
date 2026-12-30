@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo PROC_BEGIN; timeout 20 python3 -c \"\nimport os\nfor d in os.listdir(\\\"/proc\\\"):\n    if not d.isdigit(): continue\n    try:\n        a=open(\\\"/proc/\\\"+d+\\\"/cmdline\\\",\\\"rb\\\").read().decode(\\\"utf8\\\",\\\"ignore\\\").split(chr(0))\n        a=[x for x in a if x]\n        if not a: continue\n        if any(x.endswith(\\\"explore_server.py\\\") for x in a) and \\\"python\\\" in a[0]:\n            print(\\\"PID\\\",d,\\\"CMD\\\",\\\" \\\".join(a)[:160])\n    except Exception: pass\n\" </dev/null 2>&1 | head -12; echo BUILD_TAIL $(timeout 10 tail -c 300 /data/data/com.termux/files/home/Sesame-AG/backup/swfix_build.log </dev/null 2>/dev/null | tr \"\\n\" \"|\"); echo PROC_END",
+  "cmd": "echo PROC_BEGIN; timeout 20 python3 -c \"\nimport os\nfor d in os.listdir(\\\"/proc\\\"):\n    if not d.isdigit(): continue\n    try:\n        a=open(\\\"/proc/\\\"+d+\\\"/cmdline\\\",\\\"rb\\\").read().decode(\\\"utf8\\\",\\\"ignore\\\").split(chr(0))\n        a=[x for x in a if x]\n        if not a: continue\n        if any(x.endswith(\\\"explore_server.py\\\") for x in a) and \\\"python\\\" in a[0]:\n            print(\\\"PID\\\",d,\\\"CMD\\\",\\\" \\\".join(a)[:160])\n    except Exception: pass\n\" </dev/null 2>&1 | head -12; echo BUILD_TAIL $(timeout 10 tail -c 300 /data/data/com.termux/files/home/Sesame-AG/backup/swfix_build.log </dev/null 2>/dev/null | tr \"\\n\" \"|\"); echo PROC_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:37:37Z",
+  "request_id": "5fea5d5d-3c4b-4199-af3c-9895b5964031"
+}
