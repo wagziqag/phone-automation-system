@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:20:06Z",
+  "schema_version": "2",
+  "cmd_id": "20439e06ff56",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "20439e06ff56",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "P0BEGIN\n[ID] uid=10264(u0_a264) gid=10264(u0_a264) groups=10264(u0_a\n[SU] 0\nEP /api/ping {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798669202, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798666343\"}}\nEP /api/verdict {\"state\": \"not_measured\", \"score\": null, \"used\": [], \"missing\": [\"hook_result\", \"ui_state\", \"log_keyword\", \"point_delta\", \"screenshot_ocr\"], \"reason\": \"no_signal_present\", \"hint\": \"\\u6240\\u6709\\u4fe1\\u53f7\\u7f3a\\u5931\\uff0c\\u4e0d\\u5141\\u8bb8\\u731c\\u7ed3\\u8bba\"}\nEP /api/evolve/rpc_health {\"ok\": true, \"version\": \"v57\", \"checked_at\": 1798669202, \"feed_age_s\": 2441, \"window\": 50, \"ok_count\": 0, \"empty_response_count\": 20, \"timeout_count\": 20, \"other_error_count\": 10, \"feed_tail\": [\"alipay.antdodo.rpc.h5.taskList\", \"alipay.antforest.forest.h5.queryFriendHomePage\", \"alipay.antforest.forest.h5.queryFriendHomePage\"], \"\nEP /api/cooldown {\"items\": [{\"key\": \"method:com.alipay.antfarm.useFarmFood\", \"errorClass\": \"RISK_VERIFY\", \"hitCount\": 1, \"expireAt\": 1798664981217, \"remainingMs\": 0, \"remaining\": 0.0, \"triggerCount\": 1, \"permanent\": false, \"expired\": true, \"active\": false, \"reason\": \"\", \"riskClass\": true, \"source\": \"dict\"}, {\"key\": \"method:com.alipay.antfarm.coo\nSRCSIZE 330111 LINES 8095\nKEY no_signal_present N 0 LN []\nKEY def verdict N 0 LN []\nKEY risk_hits N 7 LN [4865, 4866, 4872, 4874, 4891, 4893, 4898]\nKEY empty_response_count N 0 LN []\nKEY not_measured N 1 LN [2879]\nKEY EMPTY_RESPONSE N 0 LN []\nKEY 代理软件 N 0 LN []\nKEY Access Denied N 0 LN []\nKEY blocked N 0 LN []\nKEY degrade_reason N 3 LN [1729, 1755, 1800]\nP0END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:20:02Z",
+    "elapsed_ms": 875,
+    "cmd_sha256": "df19fa4f5908ec6a",
+    "cmd_len": 1269,
+    "cmd_head": "echo P0BEGIN\necho \"[ID] $(timeout 6 id </dev/null 2>/dev/nul"
+  }
+}
