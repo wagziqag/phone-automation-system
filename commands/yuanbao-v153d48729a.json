@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V153D_BEGIN]; echo [V153D_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\")\np=H+\"/wakeguard.on\";print(\"[WAKEGUARD_ON]\",os.path.isfile(p))\nfor f in (\"kwswake.log\",\"tts_guard.out\",\"capsule.log\",\"devbus_boot.out\",\"mosquitto_boot.out\"):\n q=H+\"/\"+f\n if os.path.isfile(q):\n  L=open(q,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n  print(\"[LOG]\",f,len(L),os.path.getsize(q),[z.strip()[:88] for z in L[-2:]])\nfor d in (\"hygiene_stage_v52\",\"hygiene_stage_v111\",\"fix_stage_v97\",\"hotstage\",\"lx04_stage_pack\"):\n q=H+\"/\"+d\n if os.path.isdir(q):print(\"[STAGE]\",d,len(os.listdir(q)))\n' </dev/null; echo [V153D_END]; echo END; echo [V153D_END]; echo END"
+}
