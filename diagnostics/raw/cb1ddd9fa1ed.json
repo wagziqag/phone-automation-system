@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:19:27Z",
+  "schema_version": "2",
+  "cmd_id": "cb1ddd9fa1ed",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cb1ddd9fa1ed",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P111L_BEGIN\nLXDEX 425f07c6d7b9 74960\n[('/health', 1), ('/desk', 0), ('/world', 0), ('/dev', 0), ('/pass', 0), ('unknown', 3), ('nf', 9), ('CtlServer', 0)]\nYB_P111L_END\nYB_P111L_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:19:22Z",
+    "elapsed_ms": 639,
+    "cmd_sha256": "8f7e42d8b18ae42f",
+    "cmd_len": 554,
+    "cmd_head": "echo YB_P111L_BEGIN; timeout 12 adb exec-out \"echo aW1wb3J0I"
+  }
+}
