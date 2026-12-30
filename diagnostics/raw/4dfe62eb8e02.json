@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:15:01Z",
+  "schema_version": "2",
+  "cmd_id": "4dfe62eb8e02",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4dfe62eb8e02",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "V3GO_BEGIN\nB64_BYTES 5864\nDECOMP 9575\nDRY\nPANEV3_BEGIN confirm=False\nPAGE_BYTES             321377\nRESULT                 DRY_ONLY_OK\nPANEV3_END\nCONFIRM\nPANEV3_BEGIN confirm=True\nPAGE_BYTES             321377\nBACKUP                 explore_ui.html.bak_panev3_1798607692\nRESULT                 PANE_REPLACED_ONLY\nPANEV3_END\nWEB_V3 1\nWEB_V2 0\nWEB_BYTES 325716\nKEEP_SCRIPTS 26\nKEEP_DATATAB 45\nEVO_CARD 1\nCFG 200\nPING \"alipay_running\": true\nV3GO_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:14:55Z",
+    "elapsed_ms": 3022,
+    "cmd_sha256": "694212d73852c116",
+    "cmd_len": 1352,
+    "cmd_head": "echo V3GO_BEGIN\nH=/data/data/com.termux/files/home\ncat $H/.v"
+  }
+}
