@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102B_BEGIN; echo PUSH; grep -rilE \"adb push|hot.?update|model.*push|push.*model|part[0-9]|b64\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -14|base64 -w0; echo; echo CFGM; grep -inE \"model|onnx|sha12|size_gate|schema_ver\" $HOME/CONFIG_MANIFEST.json $HOME/conf/CONFIG_MANIFEST.json 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo BK; ls $HOME/frida_backup/ 2>/dev/null|head -20|base64 -w0; echo; echo GWM; grep -inE \"model|onnx|18201|18901|asr|tts\" $HOME/start-gateways.sh 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo YB_P102B_END; echo YB_P102B_SEND_END",
+  "cmd": "echo YB_P102B_BEGIN; echo PUSH; grep -rilE \"adb push|hot.?update|model.*push|push.*model|part[0-9]|b64\" $HOME/*.py $HOME/*.sh 2>/dev/null|head -14|base64 -w0; echo; echo CFGM; grep -inE \"model|onnx|sha12|size_gate|schema_ver\" $HOME/CONFIG_MANIFEST.json $HOME/conf/CONFIG_MANIFEST.json 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo BK; ls $HOME/frida_backup/ 2>/dev/null|head -20|base64 -w0; echo; echo GWM; grep -inE \"model|onnx|18201|18901|asr|tts\" $HOME/start-gateways.sh 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo YB_P102B_END; echo YB_P102B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:06:02Z",
+  "request_id": "740dab1b-7cd4-46f6-88c0-7c9d3628670a"
+}
