@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P112F_BEGIN; echo CFGSEG; sed -n \"296,320p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|base64 -w0; echo; echo CFGFN; grep -nE \"static String cfg|String cfg\\(|String reload\\(|String ui\\(|String nav\\(\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -8|cut -c1-140|base64 -w0; echo; echo YB_P112F_END; echo YB_P112F_SEND_END",
+  "cmd": "echo YB_P112F_BEGIN; echo CFGSEG; sed -n \"296,320p\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|base64 -w0; echo; echo CFGFN; grep -nE \"static String cfg|String cfg\\(|String reload\\(|String ui\\(|String nav\\(\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -8|cut -c1-140|base64 -w0; echo; echo YB_P112F_END; echo YB_P112F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:48:46Z",
+  "request_id": "538fae3c-a862-41ec-a2a9-2c1dfede3a25"
+}
