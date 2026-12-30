@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102A_BEGIN; echo MODELS; find $HOME -maxdepth 3 -type f 2>/dev/null|grep -iE \"\\.onnx$|\\.bin$|\\.gguf$|\\.tflite$\"|head -20|base64 -w0; echo; echo DIRS; find $HOME -maxdepth 2 -type d 2>/dev/null|grep -iE \"sherpa|model|asr|tts|llama|onnx|kws|paraformer|kokoro|piper|vits\"|head -20|base64 -w0; echo; echo LINKDM; grep -inE \"model|\\.onnx|tokens|encoder|decoder|joiner|sherpa\" $HOME/linkd.py 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo YB_P102A_END; echo YB_P102A_SEND_END",
+  "cmd": "echo YB_P102A_BEGIN; echo MODELS; find $HOME -maxdepth 3 -type f 2>/dev/null|grep -iE \"\\.onnx$|\\.bin$|\\.gguf$|\\.tflite$\"|head -20|base64 -w0; echo; echo DIRS; find $HOME -maxdepth 2 -type d 2>/dev/null|grep -iE \"sherpa|model|asr|tts|llama|onnx|kws|paraformer|kokoro|piper|vits\"|head -20|base64 -w0; echo; echo LINKDM; grep -inE \"model|\\.onnx|tokens|encoder|decoder|joiner|sherpa\" $HOME/linkd.py 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo YB_P102A_END; echo YB_P102A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:04:32Z",
+  "request_id": "12d436d1-6ffe-444b-914f-f16b71569552"
+}
