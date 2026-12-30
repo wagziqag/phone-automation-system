@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100A_BEGIN; echo AVATAR; timeout 12 adb exec-out \"wc -c /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null; wc -l /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null; grep -oE \\\"walkPhase|legF|legB|armF|armB|gazeTX|gazeTY|mouthOpen|speakStart|bob|joint|bone|limb|JOINT\\\" /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null|sort|uniq -c|base64 -w0\"; echo; echo DESK; timeout 12 adb exec-out \"wc -c /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html 2>/dev/null; grep -oE \\\"drawWorld|world.json|mode|poll|bubble|canvas|wcv\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html 2>/dev/null|sort|uniq -c|base64 -w0\"; echo; echo FILES; timeout 12 adb exec-out \"ls /sdcard/LX04/ 2>/dev/null|head -30|base64 -w0\"; echo; echo YB_P100A_END; echo YB_P100A_SEND_END",
+  "cmd": "echo YB_P100A_BEGIN; echo AVATAR; timeout 12 adb exec-out \"wc -c /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null; wc -l /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null; grep -oE \\\"walkPhase|legF|legB|armF|armB|gazeTX|gazeTY|mouthOpen|speakStart|bob|joint|bone|limb|JOINT\\\" /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html 2>/dev/null|sort|uniq -c|base64 -w0\"; echo; echo DESK; timeout 12 adb exec-out \"wc -c /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html 2>/dev/null; grep -oE \\\"drawWorld|world.json|mode|poll|bubble|canvas|wcv\\\" /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html 2>/dev/null|sort|uniq -c|base64 -w0\"; echo; echo FILES; timeout 12 adb exec-out \"ls /sdcard/LX04/ 2>/dev/null|head -30|base64 -w0\"; echo; echo YB_P100A_END; echo YB_P100A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:12:03Z",
+  "request_id": "fcba3540-043c-4344-8f72-d8fac46d8412"
+}
