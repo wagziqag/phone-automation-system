@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>主动探索·调试台（本地交互稿 / 未部署）</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:#0b1018;color:#dde5f2;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;line-height:1.55;padding:10px}
+.wrap{max-width:960px;margin:0 auto}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;border:1px solid #25334a;background:#111a28;border-radius:10px;padding:8px 10px;margin-bottom:10px}
+.bar h1{font-size:15px;font-weight:600}
+.badge{display:inline-block;border-radius:6px;padding:2px 7px;margin-left:5px;font-size:11px;background:#1b2b40;color:#8fb6d8}
+.badge.ro{background:#173527;color:#4fdd96}
+.badge.ns{background:#3a2029;color:#ff8a9b}
+.note{color:#8291aa;font-size:11px;margin-bottom:10px}
+.slot{border:1px solid #25334a;background:#101827;border-radius:10px;margin-bottom:10px;overflow:hidden}
+.slot > h2{font-size:13px;font-weight:600;background:#16233a;padding:7px 10px;cursor:pointer;display:flex;justify-content:space-between}
+.slot > h2 span{color:#7f8fa8;font-weight:400;font-size:11px}
+.body{padding:10px}
+.body.hide{display:none}
+textarea{width:100%;min-height:74px;background:#0a1220;color:#cfe0f2;border:1px solid #2b3c58;border-radius:8px;padding:8px;font-family:monospace;font-size:11px;resize:vertical}
+button{background:#1d3a5c;color:#dcebfa;border:1px solid #315780;border-radius:7px;padding:6px 11px;margin:4px 5px 4px 0;font-size:12px;cursor:pointer}
+button:hover{background:#2a5480}
+button.ghost{background:transparent;border-color:#3a4a63;color:#93a6c0}
+.cards{display:flex;flex-wrap:wrap;margin-top:8px}
+.card{border:1px solid #2a3a54;background:#0e1726;border-radius:8px;padding:6px 9px;margin:4px 6px 4px 0;min-width:132px}
+.card .k{color:#7f90aa;font-size:10px}
+.card .v{color:#e8f1ff;font-size:14px;font-weight:600;font-family:monospace;word-break:break-all}
+.lamp{display:inline-block;width:9px;height:9px;border-radius:50%;background:#6b7a90;margin-right:6px}
+.lamp.ok{background:#42d98d}
+.lamp.bad{background:#ff6276}
+.lamp.pend{background:#e0b34d}
+.row{border-bottom:1px solid #1e2c42;padding:5px 0}
+.row:last-child{border-bottom:0}
+.kvline{font-family:monospace;font-size:11px;color:#a9bed8;word-break:break-all}
+.tag{display:inline-block;border-radius:5px;padding:1px 6px;font-size:10px;background:#20304a;color:#9fc4e8;margin-right:5px}
+.tag.pass{background:#173527;color:#4fdd96}
+.tag.hold{background:#3a3120;color:#e0b34d}
+.tag.stop{background:#3a2029;color:#ff8a9b}
+pre.cmd{background:#08101c;border:1px solid #2b3c58;border-radius:8px;padding:9px;color:#b9d8f5;font-family:monospace;font-size:11px;white-space:pre-wrap;word-break:break-all;margin-top:7px;min-height:34px}
+table{width:100%;border-collapse:collapse;font-family:monospace;font-size:11px;margin-top:7px}
+th,td{text-align:left;border-bottom:1px solid #1e2c42;padding:4px 6px;vertical-align:top}
+th{color:#7f90aa;font-weight:400}
+.foot{color:#6f7f96;font-size:11px;border-top:1px solid #1e2c42;padding-top:9px;margin-top:4px}
+.ck{color:#9fc4e8}
+@media (max-width:620px){.card{min-width:118px}.bar h1{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="bar">
+  <h1>主动探索·调试台 <span class="badge">六槽位</span><span class="badge ro">READ_ONLY</span><span class="badge ns">NO_SEND</span></h1>
+  <div class="note" id="ts">本地稿</div>
+</div>
+<div class="note">
+  交互口径：<b>粘贴 → 本地解析 → 查表 → 生成可粘贴命令（不执行）</b>。
+  网页不发起任何网络请求、不自动探测 URL、不存任何凭据；一切事实以 relay 回执与真机命令输出为准。
+  <b>本页是本地设计稿，未部署、未发车、未实测设备侧渲染。</b>
+</div>
+
+<div class="slot" id="slot-s1"><h2>S1 实然读取 <span>点击折叠</span></h2><div class="body">
+  <div class="note">粘贴 mi9_recon.py / mi9_cmd_read.py / mi9_receipt_full.py 的输出（KEY VALUE 行）。</div>
+  <textarea id="inS1" placeholder="RECEIPTS_TOTAL 894&#10;COMMANDS_TOTAL 965&#10;LATEST_ID f7c205c5d0fd&#10;LATEST_STATUS ok&#10;RUN 52614270493 push ... in_progress"></textarea>
+  <button onclick="renderS1()">本地解析</button><button class="ghost" onclick="document.getElementById('inS1').value='';renderS1()">清空</button>
+  <div class="cards" id="s1cards"></div>
+</div></div>
+
+<div class="slot" id="slot-s2"><h2>S2 契约校验 <span>点击折叠</span></h2><div class="body">
+  <div class="note">粘贴 preflight_check.sh 输出。六灯全绿才允许进入 S3；任一 FAIL = STOP_SEND_FIX_PAYLOAD。</div>
+  <textarea id="inS2" placeholder="LIMIT_4000 OK&#10;NONASCII_LINES 0&#10;END 1&#10;DEVNULL 13&#10;BASH_N OK&#10;BANNED 0"></textarea>
+  <button onclick="renderS2()">点亮契约灯</button>
+  <div id="s2lamps" style="margin-top:8px"></div>
+</div></div>
+
+<div class="slot" id="slot-s3"><h2>S3 发车（唯一入口） <span>点击折叠</span></h2><div class="body">
+  <div class="note">六个模式均对应既有载荷。按钮<b>只生成</b>可粘贴命令，不执行、不写 commands/、不触发 workflow_dispatch。凭据文件缺失时一律 NO_SEND。</div>
+  <div id="s3btns"></div>
+  <pre class="cmd" id="cmdOut">（命令生成区）</pre>
+  <button class="ghost" onclick="copyCmd()">复制命令文本</button>
+  <span class="note" id="copyHint"></span>
+</div></div>
+
+<div class="slot" id="slot-s4"><h2>S4 取回执原件 <span>点击折叠</span></h2><div class="body">
+  <div class="note">粘贴 mi9_receipt_scan.py 输出（R 行）。latest.json 被并发覆盖时，按 catcher-batch 标记扫全量取原件。</div>
+  <textarea id="inS4" placeholder="R ac7ac619e7b6 ok 0 | P91,YB_ | YB_P91R_BEGIN ...&#10;R 01b76a7775fa ok 0 |  | [V136A_BEGIN] ..."></textarea>
+  <button onclick="renderS4()">表格化原件</button>
+  <div id="s4tbl"></div>
+</div></div>
+
+<div class="slot" id="slot-s5"><h2>S5 分支判据 <span>点击折叠</span></h2><div class="body">
+  <div class="note">粘贴 truetest / clone / console / takeover 任一只读载荷输出的 kv 行。逐层查表，只给「下一动作」，不自动动作。</div>
+  <textarea id="inS5" placeholder="ROOT_UID 0&#10;SU_QUEUE 0&#10;ALIPAY_U0 1&#10;ALIPAY_U999 1&#10;SCOPE_U0 1&#10;SCOPE_U999 1&#10;USER_0 writer=10246 fresh45=6&#10;USER_999 writer=99910246 fresh45=3&#10;RISK_ERR 0&#10;C3_HIT 0&#10;NORMALIZATION_ERR 0"></textarea>
+  <button onclick="renderS5()">走分支树</button>
+  <div id="s5tree" style="margin-top:8px"></div>
+</div></div>
+
+<div class="slot" id="slot-s6"><h2>S6 签字与回滚 <span>点击折叠</span></h2><div class="body">
+  <div class="note">人工只在晋升那一步签字。勾选后<b>仅显示</b>命令模板与备份路径，仍不执行。撤回只对去程命令走 DELETE（带 sha），不动 Gitee 队列。</div>
+  <label><input type="checkbox" id="ackChk" onchange="renderS6()"> 我已在设备侧核验分支树结论，仅查看模板</label>
+  <div id="s6out"></div>
+</div></div>
+
+<div class="foot">
+  证据边界：全部 user_doc 链接「资源解析服务请求失败」，<b>未作证据</b>；status=timeout / unknown <b>一律不重放</b>；
+  禁 workflow_dispatch / git 二进制 / Gitee 直连 / raw 域名 / Frida 注入；芝麻域主线不下发 LX04。
+  Chrome 61 兼容：ES5、无 CDN、无框架、无 fetch、无可选链、无 aspect-ratio / inset / flex gap。
+</div>
+</div>
+
+<script>
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function kv(text){
+  var o={}, L=String(text||'').split(/\r?\n/), i, m;
+  for(i=0;i<L.length;i++){
+    m=/^\s*(\S+)\s+(.+?)\s*$/.exec(L[i]);
+    if(m){ o[m[1]] = (o[m[1]]===undefined?'':o[m[1]]+' | ')+m[2]; }
+  }
+  return o;
+}
+function card(k,v){
+  return '<div class="card"><div class="k">'+esc(k)+'</div><div class="v">'+esc(v===undefined?'NA':v)+'</div></div>';
+}
+function lamp(name,state){
+  var c=state===true?'ok':(state===false?'bad':'pend');
+  return '<div class="row"><span class="lamp '+c+'"></span>'+esc(name)+'</div>';
+}
+function stamp(){
+  var d=new Date(), p=function(n){return (n<10?'0':'')+n;};
+  $('ts').textContent='本地稿 '+d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());
+}
+function renderS1(){
+  var o=kv($('inS1').value), ks=['RECEIPTS_TOTAL','COMMANDS_TOTAL','LATEST_ID','LATEST_STATUS','LATEST_EXIT','RUN','COMMIT','CATCHER','SCHEMA'],h='',i;
+  for(i=0;i<ks.length;i++) h+=card(ks[i],o[ks[i]]);
+  if(!h) h='<div class="note">无 KEY VALUE 行可解析（空粘贴 = 待取证，不是失败）。</div>';
+  $('s1cards').innerHTML=h;
+}
+function renderS2(){
+  var L=String($('inS2').value||'').split(/\r?\n/), o={}, i, m;
+  for(i=0;i<L.length;i++){ m=/^\s*(\S+)\s+(.+?)\s*$/.exec(L[i]); if(m) o[m[1]]=m[2]; }
+  function good(names,want){
+    var i,k,v;
+    for(i=0;i<names.length;i++){
+      for(k in o){ if(!Object.prototype.hasOwnProperty.call(o,k)) continue;
+        if(k.indexOf(names[i])>=0){ v=o[k];
+          if(want==='OK') return v==='OK';
+          if(want==='ZERO') return v==='0';
+          if(want==='ONE') return v==='1';
+          if(want==='POS') return parseFloat(v)>0;
+        }
+      }
+    }
+    return null;
+  }
+  var h='';
+  h+=lamp('LIMIT_4000 <= 4000',good(['LIMIT_4000'],'OK'));
+  h+=lamp('NONASCII = 0',good(['NONASCII'],'ZERO'));
+  h+=lamp('END = 1',good(['END'],'ONE'));
+  h+=lamp('DEVNULL >= 1',good(['DEVNULL'],'POS'));
+  h+=lamp('BASH_N OK',good(['BASH_N'],'OK'));
+  var bad=false;
+  for(i=0;i<L.length;i++){ if(/BANNED/.test(L[i]) && !/\s0\s*$/.test(L[i])) bad=true; }
+  h+=lamp('BANNED = 0',String($('inS2').value||'').trim()?(!bad):null);
+  h+='<div class="note" style="margin-top:7px">任一红灯 = STOP_SEND_FIX_PAYLOAD；全绿仅代表载荷契约合规，<b>不代表已发车</b>。</div>';
+  $('s2lamps').innerHTML=h;
+}
+var MODES=[
+ ['probe','轻探针 / relay 存活'],['verify','通用六段重启后验收'],['clone','双开域八段'],
+ ['mi9','MI9 主控五段'],['console','调试台 S5 状态盘点'],['truetest','MI9 真机测试八段'],
+ ['web','网页交互接线前实然态探针']
+];
+function renderS3(){
+  var h='',i;
+  for(i=0;i<MODES.length;i++) h+='<button onclick="genCmd(\''+MODES[i][0]+'\')">'+MODES[i][0]+'</button>';
+  $('s3btns').innerHTML=h+'<div class="note" style="margin-top:5px">'+esc(MODES.map(function(x){return x[0]+' = '+x[1];}).join(' | '))+'</div>';
+}
+function genCmd(mode){
+  var c='bash /data/workspace/preflight_check.sh </dev/null\n'+
+        'bash /data/workspace/bootstrap_and_go.sh '+mode+' </dev/null\n'+
+        'bash /data/workspace/bootstrap_and_go.sh wait <id> </dev/null\n'+
+        'python3 /data/workspace/mi9_receipt_scan.py </dev/null';
+  $('cmdOut').textContent=c;
+  $('copyHint').textContent='已生成 '+mode+' 模板（未执行）';
+}
+function copyCmd(){
+  var t=$('cmdOut'); t.focus(); t.select();
+  try{ document.execCommand('copy'); $('copyHint').textContent='已复制（仅文本，未执行）'; }
+  catch(e){ $('copyHint').textContent='复制失败，请手动选中'; }
+}
+function renderS4(){
+  var L=String($('inS4').value||'').split(/\r?\n/),h='<table><tr><th>ID</th><th>STATUS</th><th>MARKS</th><th>HEAD</th></tr>',n=0,i,p,parts,marks,head;
+  for(i=0;i<L.length;i++){
+    if(L[i].indexOf('R ')!==0) continue;
+    p=L[i].split('|'); parts=/^R\s+(\S+)\s+(\S+)\s+(\S+)/.exec(p[0]);
+    marks=p.length>1?p[1].trim():''; head=p.length>2?p.slice(2).join('|').trim():'';
+    h+='<tr><td>'+esc(parts?parts[1]:'?')+'</td><td>'+esc(parts?parts[2]+' rc='+parts[3]:'?')+'</td><td>'+esc(marks)+'</td><td>'+esc(head.slice(0,110))+'</td></tr>';
+    n++;
+  }
+  h+='</table><div class="note">原件行数 '+n+'；空表 = 待取证，不是失败。</div>';
+  $('s4tbl').innerHTML=h;
+}
+function pick(o,keys){var i,k,v;for(i=0;i<keys.length;i++){v=o[keys[i]];if(v!==undefined)return v;}
+for(i=0;i<keys.length;i++){for(k in o){if(!Object.prototype.hasOwnProperty.call(o,k))continue;
+if(k.indexOf(keys[i])===0)return o[k];}}return undefined;}
+function nv(v){if(v===undefined)return null;var m=/^([0-9.]+)/.exec(String(v));return m?parseFloat(m[1]):null;}
+function wr(s){var m=/writer=([0-9]+)/.exec(String(s||''));if(m)return m[1];
+m=/UID\s+([0-9]+)/.exec(String(s||''));return m?m[1]:'';}
+function fr(s){var m=/fresh45=([0-9]+)/.exec(String(s||''));if(m)return parseFloat(m[1]);
+var n=/^([0-9.]+)/.exec(String(s||''));return n?parseFloat(n[1]):null;}
+function md5v(s){var m=/md5=([0-9a-fA-F]+)/.exec(String(s||''));if(m)return m[1];
+m=/^([0-9a-fA-F]{8,})/.exec(String(s||''));return m?m[1]:'';}
+function num(o,k){ var v=o[k]; if(v===undefined) return null; var m=/^([0-9.]+)/.exec(v); return m?parseFloat(m[1]):null; }
+function renderS5(){
+  var o=kv($('inS5').value), rows=[], i;
+  function add(name,state,act){
+    rows.push('<div class="row"><span class="tag '+state+'">'+(state==='pass'?'已通过':(state==='hold'?'待取证':'阻断'))+'</span><b>'+esc(name)+'</b> <span class="kvline">'+esc(act)+'</span></div>');
+  }
+  var root=num(o,'ROOT_UID'), q=num(o,'SU_QUEUE');
+  if(root===null){ add('ROOT / 队列','hold','待取证：粘贴 ROOT_UID / SU_QUEUE'); $('s5tree').innerHTML=rows.join(''); return; }
+  if(root!==0 || (q!==null && q>=50)){ add('ROOT / 队列','stop','QUEUE_OR_AUTH_BLOCKED：清孤儿或 Magisk 永久授权，不再发 su'); $('s5tree').innerHTML=rows.join(''); return; }
+  add('ROOT / 队列','pass','ROOT_UID=0 SU_QUEUE='+q);
+  var a0=num(o,'ALIPAY_U0'), a9=num(o,'ALIPAY_U999');
+  if(a0===0 || a9===0){ add('宿主进程','stop','HOST_COLD：只拉起宿主，不碰配置'); $('s5tree').innerHTML=rows.join(''); return; }
+  if(a0===null||a9===null){ add('宿主进程','hold','HOST_COLD 待取证：粘贴 ALIPAY_U0 / ALIPAY_U999'); $('s5tree').innerHTML=rows.join(''); return; }
+  add('宿主进程','pass','两空间支付宝在跑');
+  var m0=md5v(pick(o,['U0_MOD_MD5','USER_0'])), m9=md5v(pick(o,['U999_MOD_MD5','USER_999']));
+  if(!m0||!m9){ add('双开 APK','hold','待取证：粘贴 USER_0 / USER_999 的 md5= 字段'); $('s5tree').innerHTML=rows.join(''); return; }
+  if(m0!==m9){ add('双开 APK','stop','CLONE_APK_STALE：双开空间升包需点头'); $('s5tree').innerHTML=rows.join(''); return; }
+  add('双开 APK','pass','两空间 md5 一致');
+  var s9=nv(pick(o,['SCOPE_999','SCOPE_USER999','SCOPE_U999'])), s0=nv(pick(o,['SCOPE_USER0','SCOPE_U0']));
+  if(s9===0||s0===0){ add('LSPOSED scope','stop','LSPOSED_SCOPE_MISSING：分身标签页勾选'); $('s5tree').innerHTML=rows.join(''); return; }
+  if(s9===null){ add('LSPOSED scope','hold','待取证：粘贴 SCOPE_999 / SCOPE_USER999'); $('s5tree').innerHTML=rows.join(''); return; }
+  add('LSPOSED scope','pass','scope@999 命中'+(s0!==null?'，@0='+s0:''));
+  var w0=wr(pick(o,['U0','USER_0'])), w9=wr(pick(o,['U999','USER_999']));
+  if(!w0||!w9){ add('单写者闸','hold','待取证：粘贴 U0 / U999 的 writer= 字段'); $('s5tree').innerHTML=rows.join(''); return; }
+  if(w0!=='10246' || w9!=='99910246'){
+    add('单写者闸','stop','SOLO_WRITER_BROKEN：查 isPrimaryWriter / SHARE_DIR');
+    $('s5tree').innerHTML=rows.join(''); return;
+  }
+  add('单写者闸','pass','各写各目录');
+  var f=fr(pick(o,['U999_FRESH45','U999','USER_999']));
+  if(f===null){ add('热窗','hold','待取证：粘贴 U999 fresh45= 或 U999_FRESH45'); $('s5tree').innerHTML=rows.join(''); return; }
+  if(f===0){ add('热窗','hold','WARM_PENDING：保持前台 >=45min，不放宽阈值'); $('s5tree').innerHTML=rows.join(''); return; }
+  var re=num(o,'RISK_ERR'), c3=num(o,'C3_HIT');
+  if(re!==null&&re>0){ add('风控','stop','RISK_ELEVATED：走冷却/冻结，不调阈值'); $('s5tree').innerHTML=rows.join(''); return; }
+  var ne=num(o,'NORMALIZATION_ERR');
+  if(ne!==null&&ne>0){ add('归一','hold','NAMESPACE_DRIFT：归一/白名单问题，非风控事件'); $('s5tree').innerHTML=rows.join(''); return; }
+  add('风控与归一','pass','RISK_ERR 0 / NORMALIZATION_ERR 0；C3_HIT='+(c3===null?'NA':c3)+' 为 C3 闸主动拦截计数，非风控事件');
+  add('双链点火','pass','DUAL_CHAIN_LIVE：U0 writer=10246 / U999 writer=99910246 / fresh45='+f+'；ACCT999 ITER 与 RPC_OBS 见 dual_chain_verify 输出');
+  var ro0=pick(o,['ACCT0_RPC_OBS','RPC_OBS_0']);
+  if(ro0!==undefined && /false/i.test(String(ro0))) add('口径待核','hold','ACCT0 RPC_OBS False 但 0 侧树仍在写；登记待核，不判阻断、不擅改配置');
+  add('treat 臂','hold','EVALUATE_TREAT_ARM_ONLY_WITH_HUMAN_SIGN：仅当 treat_arm_candidates 非空才评估方案 3，且需单独点头');
+  $('s5tree').innerHTML=rows.join('')+'<div class="note" style="margin-top:7px">每层先取证再动作；仪表盘 / 三率一律后置。</div>';
+}
+function renderS6(){
+  var h='';
+  if($('ackChk').checked){
+    h='<pre class="cmd"># 人工签字（仅模板，不执行）\n'+
+      'bash /data/workspace/bootstrap_and_go.sh verify </dev/null\n'+
+      '# 回滚：.bak_* / restore_*.sh；撤回去程命令仅对 commands/yuanbao-&lt;8位&gt;.json 走 Contents API DELETE（带 sha）\n'+
+      '# 禁止：不动 Gitee 队列、不重放 timeout/unknown、不清 MARVIS_HALT</pre>'+
+      '<div class="note">备份锚点：modules_config.db.bak_solo_* / ExploreConfig.java.bak_dualuid_* / base.apk.pre_mountfix_*</div>';
+  } else { h='<div class="note">未勾选：只显示说明，不显示模板。</div>'; }
+  $('s6out').innerHTML=h;
+}
+function bindFold(){
+  var hs=document.getElementsByTagName('h2'), i;
+  for(i=0;i<hs.length;i++){
+    (function(h){ h.onclick=function(){ var b=h.parentNode.getElementsByTagName('div')[0];
+      if(b.className.indexOf('hide')>=0) b.className='body'; else b.className='body hide'; }; })(hs[i]);
+  }
+}
+stamp(); renderS1(); renderS2(); renderS3(); renderS4(); renderS5(); renderS6(); bindFold();
+
+</script>
+</body>
+</html>
