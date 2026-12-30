@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:04:12Z",
+  "schema_version": "2",
+  "cmd_id": "44e6a2ede413",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "44e6a2ede413",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P98C_BEGIN\nPING\nPONG\nKEY\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gOjEuMiAjMC4xOCBA6LGG5YyF6LGG5YyFCg==\nKW1\nZCDDsnUgYiDEgW8gZCDDsnUgYiDEgW8gQOixhuWMheixhuWMhQp4IGnHjm8gZCDDsnUgYiDEgW8gQOWwj+ixhuWMhQo=\nCFG\n{\"mode\": \"edge\", \"max\": 6, \"sid\": 11, \"threads\": 4}\nLOG\n12:02:24 SAY -> 外面看不出，你查查 | think 0.00s | utt 1.70s wake2say 1.75s -> 2 conn(s)\n12:03:08 LX EV PLAY 45475\n12:03:08 LX EV PLAY 168\n12:03:16 pcm 1200 frames (120s audio) from 192.168.43.103\n12:04:07 conn from ('127.0.0.1', 49940)\n12:04:07 conn closed ('127.0.0.1', 49940)\nCACHE\n232\nYB_P98C_END\nYB_P98C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:04:07Z",
+    "elapsed_ms": 485,
+    "cmd_sha256": "b600c7a3aa5e0d9f",
+    "cmd_len": 667,
+    "cmd_head": "echo YB_P98C_BEGIN; echo PING; python3 -c \"\nimport socket\ns="
+  }
+}
