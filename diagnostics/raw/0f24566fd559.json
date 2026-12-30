@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:02:38Z",
+  "schema_version": "2",
+  "cmd_id": "0f24566fd559",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0f24566fd559",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V156H_BEGIN]\n[V156H_BEGIN]\n[CLEAN] schema clean_v105.1\n[CLEAN] applied False\n[CLEAN] op stage_only\n[CLEAN] keep ['AtomicJson', 'BootReceiver', 'Bridge', 'CapsuleAccessibilityService', 'CapsuleMenu', 'CapsuleView', 'CtlServer', 'DesktopActivity', 'DesktopBridge', 'EarGate', 'FaceActivity', 'GuardService', 'IconScanner', 'InteractStore', 'L2DOverlayService', 'L2DStage', 'LauncherCmd', 'MemStore', 'MenuEditActivity', 'MenuStore', 'ModelPreviewActivity', 'ModelStore', 'MsgStore', 'NavActions', 'Obs', 'OverlayService', 'PanelActivi\n[CLEAN] drop []\n[CLEAN] drop_components ['FaceActivity', 'ModelPreviewActivity', 'PanelActivity']\n[CLEAN] src_before 40\n[CLEAN] src_after 40\n[CLEAN] dropped []\n[CLEAN] declared_before 15\n[CLEAN] declared_after 12\n[CLEAN] remain ['SettingsActivity', 'MenuEditActivity', 'OverlayService', 'L2DOverlayService', 'CapsuleAccessibilityService', 'RecProbe', 'VoiceService', 'VoiceHudActivity', 'GuardService', 'DesktopActivity', 'VoskWakeReceiver', 'BootReceiver']\n[CLEAN] verify_patched True\n[CLEAN] manifest_sha12 54db4be29536\n[CLEAN] ref_top {'Bridge': 19, 'ModelStore': 9, 'CtlServer': 8, 'L2DStage': 8, 'OverlayService': 8, 'FaceActivity': 7}\n[B8] 33 if [ $RC -ne 0 ]; then echo \"COMPILE FAILED rc=$RC - abort\"; exit 2; fi\n[B8] 34 echo \"classes: $(find $OUT/classes -name '*.class' | wc -l)\"\n[B8] 35 \n[B8] 36 echo \"[4] d8 (tools 35)\"\n[B8] 37 java -Xmx700m -cp $D8 com.android.tools.r8.D8 --min-api 26 --lib $JAR --release \\\n[B8] 38 --output $OUT/dex $(find $OUT/classes -name '*.class' | tr '\\n' ' ')\n[B8] 39 \n[B8] 40 echo \"[4b] verify classes\"\n[B8] 41 for C in RecServer RecProbe BootReceiver CapsuleAccessibilityService NavActions MenuEditActivity; do\n[B8] 42 if grep -aq \"Lcom/lx04/capsule/$C;\" $OUT/dex/classes.dex; then echo \"  OK   $C\"; else echo \"  MISS $C\"; exit 3; fi\n[B8] 43 done\n[B8] 44 echo \"[5] package\"\n[B8] 45 python3 - \"$OUT\" <<'EOF'\n[B8] 46 import sys, zipfile, shutil, os\n[B8] 47 out = sys.argv[1]\n[B8] 48 src = os.path.join(out, 'base.apk'); dst = os.path.join(out, 'unsigned.apk')\n[B8] 49 shutil.copy(src, dst)\n[B8] 50 with zipfile.ZipFile(dst, 'a', zipfile.ZIP_DEFLATED) as z:\n[B8] 51 z.write(os.path.join(out, 'dex', 'classes.dex'), 'classes.dex')\n[B8] 52 print('packed', os.path.getsize(dst))\n[B8] 53 EOF\n[B8] 54 \n[B8] 55 echo \"[6] align + sign\"\n[B8] 56 $ZA -f 4 $OUT/unsigned.apk $OUT/aligned.apk\n[B8] 57 $BT/apksigner sign --ks \"$KS\" --ks-pass pass:android --key-pass pass:android \\\n[B8] 58 --v1-signing-enabled true --v2-signing-enabled true \\\n[B8] 59 --out $OUT/capsule.apk $OUT/aligned.apk\n[B8] 60 echo \"KEYSTORE=$KS\"\n[B8] 61 ls -l $OUT/capsule.apk\n[B8] 62 echo DONE\n[ASSETS] ['boot.html', 'l2d.min.js', 'live2d.min.js', 'live2dcubismcore.min.js', 'models.json', 'offline.html', 'pixi.min.js']\n[V156H_END]\nEND\n[V156H_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:02:32Z",
+    "elapsed_ms": 104,
+    "cmd_sha256": "fca7551d57f2ceb2",
+    "cmd_len": 1098,
+    "cmd_head": "echo [V156H_BEGIN]; echo [V156H_BEGIN]; timeout 45 python3 -"
+  }
+}
