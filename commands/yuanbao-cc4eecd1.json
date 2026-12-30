@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FV_BEGIN; U=http://127.0.0.1:9527/; echo WEB_OPS $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c OPSCONSOLE_V1); echo WEB_V3 $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c DBG_PATCH_V3); echo WEB_BYTES $(timeout 12 curl -s $U </dev/null 2>/dev/null | wc -c); echo SCRIPTS $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"<script\"); echo DATATAB $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c data-tab); echo MODE_BUG $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"mode==\"); echo MODE_FIX $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"M\\[j\\]\\[5\\]\"); echo MENU_HINT $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"版本指纹\"); echo CFG $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/api/config </dev/null 2>/dev/null); echo FV_END",
+  "cmd": "echo FV_BEGIN; U=http://127.0.0.1:9527/; echo WEB_OPS $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c OPSCONSOLE_V1); echo WEB_V3 $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c DBG_PATCH_V3); echo WEB_BYTES $(timeout 12 curl -s $U </dev/null 2>/dev/null | wc -c); echo SCRIPTS $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"<script\"); echo DATATAB $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c data-tab); echo MODE_BUG $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"mode==\"); echo MODE_FIX $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"M\\[j\\]\\[5\\]\"); echo MENU_HINT $(timeout 12 curl -s $U </dev/null 2>/dev/null | grep -c \"版本指纹\"); echo CFG $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/api/config </dev/null 2>/dev/null); echo FV_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:57:24Z",
+  "request_id": "cc4eecd1-4767-4e4b-9ab2-a4ca423546ce"
+}
