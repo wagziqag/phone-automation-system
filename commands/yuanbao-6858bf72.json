@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114R_BEGIN; echo LOGTAIL; tail -20 $HOME/cfw_v109_build.log|base64 -w0; echo; echo OUT; ls -l $HOME/capsule_framework_v109/build/capsule.apk $HOME/capsule_framework_v109/build/dex/classes.dex 2>/dev/null|base64 -w0; echo; echo YB_P114R_END; echo YB_P114R_SEND_END",
+  "cmd": "echo YB_P114R_BEGIN; echo LOGTAIL; tail -20 $HOME/cfw_v109_build.log|base64 -w0; echo; echo OUT; ls -l $HOME/capsule_framework_v109/build/capsule.apk $HOME/capsule_framework_v109/build/dex/classes.dex 2>/dev/null|base64 -w0; echo; echo YB_P114R_END; echo YB_P114R_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:27:16Z",
+  "request_id": "6858bf72-ba64-4981-ac19-c6ee0a62943a"
+}
