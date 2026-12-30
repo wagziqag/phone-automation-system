@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RF3_BEGIN\ntimeout 55 python3 -c '\nimport json,urllib.request\nU=\"http://127.0.0.1:9527\"\nE=lambda x:json.dumps(x,ensure_ascii=True)\nps=[\"/api/ping\",\"/api/status\",\"/api/config\",\"/api/logs/analyze\",\"/api/rpc/capture/analyze\",\"/api/evolve/error_fix\",\"/api/evolve/status\",\"/api/evolve/assess\",\"/api/verdict\",\"/api/gate/report\",\"/api/canary/status\",\"/api/cooldown\",\"/api/zt/catalog\",\"/api/log/rpc\",\"/api/log/tail\",\"/api/rpc/topfail\"]\nfor p in ps:\n try:\n  with urllib.request.urlopen(U+p,timeout=7) as r:d=json.loads(r.read())\n  ks=list(d.keys())[:8]\n  print(\"EP\",p,\"OK\",str(d.get(\"ok\"))[:6],\"ERR\",E(str(d.get(\"error\") or d.get(\"detail\") or \"\"))[:110],\"KEYS\",E(ks)[:150])\n except Exception as e:print(\"EP\",p,\"FAIL\",E(str(e)[:80]))\n' </dev/null 2>&1 | head -24\necho \"[PROCS]\"; timeout 12 ps -A </dev/null 2>/dev/null | grep -iE 'alipay|explore_server|4.py|termux|sesame' | head -12\necho \"[PORTS]\"; for p in 9527 9528 8080 18901; do echo \"$p=$(timeout 6 curl -s -m 4 -o /dev/null -w %{http_code} http://127.0.0.1:$p/ </dev/null 2>/dev/null)\"; done\necho RF3_END",
+  "cmd": "echo RF3_BEGIN\ntimeout 55 python3 -c '\nimport json,urllib.request\nU=\"http://127.0.0.1:9527\"\nE=lambda x:json.dumps(x,ensure_ascii=True)\nps=[\"/api/ping\",\"/api/status\",\"/api/config\",\"/api/logs/analyze\",\"/api/rpc/capture/analyze\",\"/api/evolve/error_fix\",\"/api/evolve/status\",\"/api/evolve/assess\",\"/api/verdict\",\"/api/gate/report\",\"/api/canary/status\",\"/api/cooldown\",\"/api/zt/catalog\",\"/api/log/rpc\",\"/api/log/tail\",\"/api/rpc/topfail\"]\nfor p in ps:\n try:\n  with urllib.request.urlopen(U+p,timeout=7) as r:d=json.loads(r.read())\n  ks=list(d.keys())[:8]\n  print(\"EP\",p,\"OK\",str(d.get(\"ok\"))[:6],\"ERR\",E(str(d.get(\"error\") or d.get(\"detail\") or \"\"))[:110],\"KEYS\",E(ks)[:150])\n except Exception as e:print(\"EP\",p,\"FAIL\",E(str(e)[:80]))\n' </dev/null 2>&1 | head -24\necho \"[PROCS]\"; timeout 12 ps -A </dev/null 2>/dev/null | grep -iE 'alipay|explore_server|4.py|termux|sesame' | head -12\necho \"[PORTS]\"; for p in 9527 9528 8080 18901; do echo \"$p=$(timeout 6 curl -s -m 4 -o /dev/null -w %{http_code} http://127.0.0.1:$p/ </dev/null 2>/dev/null)\"; done\necho RF3_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:03:02Z",
+  "request_id": "f962512c-9e52-4c1d-9039-da1d7515201b"
+}
