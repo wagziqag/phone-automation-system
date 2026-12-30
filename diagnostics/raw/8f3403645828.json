@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T09:25:46Z",
+  "schema_version": "2",
+  "cmd_id": "8f3403645828",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8f3403645828",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V160B_BEGIN]\n[V160B_BEGIN]\n[DOC] physics3.json 99 cat: /sdcard/Android/data/com.lx04.capsule/files/res/haru/physics3.json: No such file or directory|\n[PARSE] physics3.json JSONDecodeError\n[DOC] pose3.json 96 cat: /sdcard/Android/data/com.lx04.capsule/files/res/haru/pose3.json: No such file or directory|\n[PARSE] pose3.json JSONDecodeError\n[EXP_N] 8\n[EXP] F01.exp3.json 108 JSONDecodeError\n[EXP] F02.exp3.json 108 JSONDecodeError\n[EXP] F03.exp3.json 108 JSONDecodeError\n[EXP] f00.exp3.json 108 JSONDecodeError\n[EXP] f04.exp3.json 108 JSONDecodeError\n[EXP] f05.exp3.json 108 JSONDecodeError\n[EXP] f06.exp3.json 108 JSONDecodeError\n[EXP] f07.exp3.json 108 JSONDecodeError\n[V160B_END]\nEND\n[V160B_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T09:25:42Z",
+    "elapsed_ms": 3315,
+    "cmd_sha256": "79a69b87bb809618",
+    "cmd_len": 1145,
+    "cmd_head": "echo [V160B_BEGIN]; echo [V160B_BEGIN]; timeout 50 python3 -"
+  }
+}
