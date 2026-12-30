@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P115B_BEGIN; echo SVC; timeout 12 adb exec-out \"dumpsys activity services\" 2>/dev/null|grep -E \"ServiceRecord|L2DOverlay|GuardService|CapsuleAccessibility|VoiceService|CtlServer|WebShell\"|head -14|cut -c1-140; echo A11Y; timeout 12 adb exec-out \"dumpsys accessibility\" 2>/dev/null|grep -Ei \"enabled|bound|Capsule|service\"|head -10|cut -c1-130; echo WIN; timeout 12 adb exec-out \"dumpsys window\" 2>/dev/null|grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces|mResumedActivity|mNumWindow=3\"|head -8|cut -c1-150; echo PKG; timeout 9 adb exec-out \"pm list packages\" 2>/dev/null|grep -Ei \"termux|lx04|capsule|micolauncher|magisk\"|head -14; echo YB_P115B_END; echo YB_P115B_SEND_END",
+  "cmd": "echo YB_P115B_BEGIN; echo SVC; timeout 12 adb exec-out \"dumpsys activity services\" 2>/dev/null|grep -E \"ServiceRecord|L2DOverlay|GuardService|CapsuleAccessibility|VoiceService|CtlServer|WebShell\"|head -14|cut -c1-140; echo A11Y; timeout 12 adb exec-out \"dumpsys accessibility\" 2>/dev/null|grep -Ei \"enabled|bound|Capsule|service\"|head -10|cut -c1-130; echo WIN; timeout 12 adb exec-out \"dumpsys window\" 2>/dev/null|grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces|mResumedActivity|mNumWindow=3\"|head -8|cut -c1-150; echo PKG; timeout 9 adb exec-out \"pm list packages\" 2>/dev/null|grep -Ei \"termux|lx04|capsule|micolauncher|magisk\"|head -14; echo YB_P115B_END; echo YB_P115B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:43:03Z",
+  "request_id": "5490549e-0dae-4291-af06-0f8112590d70"
+}
