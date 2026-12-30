@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96H_BEGIN; echo EV; timeout 8 adb exec-out \"tail -8 /sdcard/MiKO/v25.ev 2>/dev/null|base64 -w0\"; echo; echo HB; timeout 8 adb exec-out \"head -c 170 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"kwsd2|python3|frida\"|head -10|cut -c1-110; echo YB_P96H_END; echo YB_P96H_SEND_END",
+  "cmd": "echo YB_P96H_BEGIN; echo EV; timeout 8 adb exec-out \"tail -8 /sdcard/MiKO/v25.ev 2>/dev/null|base64 -w0\"; echo; echo HB; timeout 8 adb exec-out \"head -c 170 /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\"; echo; echo PS; timeout 8 adb shell ps -A 2>/dev/null|grep -iE \"kwsd2|python3|frida\"|head -10|cut -c1-110; echo YB_P96H_END; echo YB_P96H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:23:16Z",
+  "request_id": "9305a334-6792-4316-9568-7c5896643a4c"
+}
