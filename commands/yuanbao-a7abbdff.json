@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V172D_BEGIN]; echo [VER]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep versionCode; dumpsys package com.termux | grep versionCode\" 2>/dev/null; echo [PS]; timeout 8 adb shell \"ps -A | grep -E \\\"capsule|termux\\\" | grep -v grep\" 2>/dev/null | head -8; echo [HTTP]; timeout 16 sh -c \"for p in 18911 18916 18917 18920 19998; do printf \\\"%s \\\" \\$p; curl -s -o /dev/null -w \\\"%{http_code}\\\" --max-time 1 http://192.168.43.103:\\$p/health; echo; done\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo [PROP]; timeout 8 sh -c \"grep -n allow-external-apps \\$HOME/.termux/termux.properties\"; echo [SVC]; timeout 10 adb shell \"dumpsys package com.termux | grep -A3 RunCommandService | head -8\" 2>/dev/null; echo [REVIVE]; timeout 8 adb shell \"logcat -d -t 500 2>/dev/null | grep -iE \\\"boot termux|revive|RUN_COMMAND\\\" | tail -10\" 2>/dev/null; echo END",
+  "cmd": "echo [V172D_BEGIN]; echo [VER]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep versionCode; dumpsys package com.termux | grep versionCode\" 2>/dev/null; echo [PS]; timeout 8 adb shell \"ps -A | grep -E \\\"capsule|termux\\\" | grep -v grep\" 2>/dev/null | head -8; echo [HTTP]; timeout 16 sh -c \"for p in 18911 18916 18917 18920 19998; do printf \\\"%s \\\" \\$p; curl -s -o /dev/null -w \\\"%{http_code}\\\" --max-time 1 http://192.168.43.103:\\$p/health; echo; done\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo [PROP]; timeout 8 sh -c \"grep -n allow-external-apps \\$HOME/.termux/termux.properties\"; echo [SVC]; timeout 10 adb shell \"dumpsys package com.termux | grep -A3 RunCommandService | head -8\" 2>/dev/null; echo [REVIVE]; timeout 8 adb shell \"logcat -d -t 500 2>/dev/null | grep -iE \\\"boot termux|revive|RUN_COMMAND\\\" | tail -10\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:03:58Z",
+  "request_id": "a7abbdff-2ebe-4f3a-a821-2c7b36ac11fd"
+}
