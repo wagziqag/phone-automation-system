@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:42:00Z",
+  "schema_version": "2",
+  "cmd_id": "356d67988c2e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "356d67988c2e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V166J_BEGIN]\n[V166J_BEGIN]\n/sdcard/zt_backup_v108/.termux/termux.properties: 1 file pulled, 0 skipped. 0.1 MB/s (6060 bytes in 0.068s)\n/data/data/com.termux/files/home/.termux/termux.properties: 1 file pulled, 0 skipped. 0.4 MB/s (6037 bytes in 0.014s)\n[DIFF]\n21c21\n< allow-external-apps = true\n---\n> # allow-external-apps = true\n191d190\n< allow-external-apps=true\n[SHA]\neca1cd7f0cef zt_prop_bak_v166.txt\n89094537f495 zt_prop_live_v166.txt\n[V166J_END]\n[V166J_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:41:55Z",
+    "elapsed_ms": 285,
+    "cmd_sha256": "e4088cd55c1097ef",
+    "cmd_len": 531,
+    "cmd_head": "echo [V166J_BEGIN]; echo [V166J_BEGIN]; timeout 20 adb pull "
+  }
+}
