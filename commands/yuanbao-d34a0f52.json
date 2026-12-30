@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P103A_BEGIN; echo MODE; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 320|base64 -w0; echo; echo WFILE; timeout 12 adb exec-out \"head -c 320 /sdcard/Android/data/com.lx04.capsule/files/world.json 2>/dev/null|base64 -w0\"; echo; echo SCENE; grep -rinE \"GO_HOME|GO_WORK|工作|下班|生活|mode.*desk|mode.*world|_scene\" $HOME/fastpath.py $HOME/parse_intent.js $HOME/www/parse_intent.js 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo WORLDGEN; grep -inE \"mode|patch|macro|scene|intent|mood|worldd|18931\" $HOME/worldgen.py 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo YB_P103A_END; echo YB_P103A_SEND_END",
+  "cmd": "echo YB_P103A_BEGIN; echo MODE; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 320|base64 -w0; echo; echo WFILE; timeout 12 adb exec-out \"head -c 320 /sdcard/Android/data/com.lx04.capsule/files/world.json 2>/dev/null|base64 -w0\"; echo; echo SCENE; grep -rinE \"GO_HOME|GO_WORK|工作|下班|生活|mode.*desk|mode.*world|_scene\" $HOME/fastpath.py $HOME/parse_intent.js $HOME/www/parse_intent.js 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo WORLDGEN; grep -inE \"mode|patch|macro|scene|intent|mood|worldd|18931\" $HOME/worldgen.py 2>/dev/null|head -14|cut -c1-150|base64 -w0; echo; echo YB_P103A_END; echo YB_P103A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T08:45:36Z",
+  "request_id": "d34a0f52-c065-4b3f-8140-93896fe156a6"
+}
