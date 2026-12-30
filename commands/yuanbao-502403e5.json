@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P102K_BEGIN; echo LDLOAD; grep -inE \"sherpa_onnx|OnlineRecognizer|KeywordSpotter|from_|create_stream|reload\" $HOME/linkd.py 2>/dev/null|head -18|cut -c1-150|base64 -w0; echo; echo MODELDIR; ls $HOME/models/ 2>/dev/null|head -14|base64 -w0; echo; echo PCMS; timeout 12 adb exec-out \"find /data/local/tmp /data/data/com.termux/files/home -maxdepth 2 -name \\\"pcm_stream.py\\\" 2>/dev/null|base64 -w0\"; echo; echo PHEAD; timeout 12 adb exec-out \"head -c 680 /data/local/tmp/pcm_stream.py 2>/dev/null|base64 -w0\"; echo; echo YB_P102K_END; echo YB_P102K_SEND_END",
+  "cmd": "echo YB_P102K_BEGIN; echo LDLOAD; grep -inE \"sherpa_onnx|OnlineRecognizer|KeywordSpotter|from_|create_stream|reload\" $HOME/linkd.py 2>/dev/null|head -18|cut -c1-150|base64 -w0; echo; echo MODELDIR; ls $HOME/models/ 2>/dev/null|head -14|base64 -w0; echo; echo PCMS; timeout 12 adb exec-out \"find /data/local/tmp /data/data/com.termux/files/home -maxdepth 2 -name \\\"pcm_stream.py\\\" 2>/dev/null|base64 -w0\"; echo; echo PHEAD; timeout 12 adb exec-out \"head -c 680 /data/local/tmp/pcm_stream.py 2>/dev/null|base64 -w0\"; echo; echo YB_P102K_END; echo YB_P102K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:20:22Z",
+  "request_id": "502403e5-55fc-4ef6-852e-7b55a85240c2"
+}
