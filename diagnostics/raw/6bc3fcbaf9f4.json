@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:42:59Z",
+  "schema_version": "2",
+  "cmd_id": "6bc3fcbaf9f4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6bc3fcbaf9f4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "S3_BEGIN\nDRY\nSWFIX3_BEGIN confirm=False\nPY_BYTES               334445\nHTML_BYTES             321365\nA1                     1\nA2                     1\nROOT_FN_DEFINED        1\nROOT_FN_CALLED_BEFORE  -1\nPANE_V2                1\nPY_DELTA               98\nHTML_DELTA             12\nRESULT                 DRY_ONLY_OK\nSWFIX3_END\nCONFIRM\nSWFIX3_BEGIN confirm=True\nPY_BYTES               334445\nHTML_BYTES             321365\nA1                     1\nA2                     1\nROOT_FN_DEFINED        1\nROOT_FN_CALLED_BEFORE  -1\nPANE_V2                1\nPY_DELTA               98\nHTML_DELTA             12\nBACKUP                 explore_server.py.bak_swfix3_1798605774\nBACKUP                 explore_ui.html.bak_swfix3_1798605774\nPY_WROTE               334543\nHTML_WROTE             321377\nPYCOMPILE\nRC 0\nV3_IN_PY 1\nV3_IN_HTML 1\nS3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:42:54Z",
+    "elapsed_ms": 671,
+    "cmd_sha256": "73dde78b74cbb2e8",
+    "cmd_len": 2057,
+    "cmd_head": "echo S3_BEGIN; H=/data/data/com.termux/files/home; D=$H/Sesa"
+  }
+}
