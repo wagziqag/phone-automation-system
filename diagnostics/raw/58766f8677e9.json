@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:46:05Z",
+  "schema_version": "2",
+  "cmd_id": "58766f8677e9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "58766f8677e9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "RDINST_BEGIN\n4:# INSTALL=1 sh sesame_livetest.sh  -> root install + host restart (explicit switch).\n13:printf '=== LIVETEST ts=%s INSTALL=%s ===\\n' \"$(date +%s)\" \"${INSTALL:-0}\"\n23:A=$(find \"$P/app/build/outputs/apk\" -type f -name '*.apk' </dev/null 2>/dev/null | head -1)\n26:kv APK_MD5 \"$BM\"\n27:# FIX: md5 must be read back from the SESAME MODULE apk, not Alipay host base.apk\n28:INST=$(timeout $T su -c 'pm path fansirsqi.xposed.sesame' </dev/null 2>/dev/null | sed 's/package://' | head -1)\n29:kv INSTALLED_PATH \"${INST:-NA}\"\n30:kv INSTALLED_MD5 \"$([ -n \"$INST\" ] && timeout $T su -c \"md5sum $INST\" </dev/null 2>/dev/null | cut -c1-12 || echo NA)\"\n31:kv MD5_MATCH \"$([ -n \"$A\" ] && [ -n \"$INST\" ] && [ \"$(timeout 25 md5sum \"$A\" </dev/null 2>/dev/null | cut -c1-12)\" = \"$(timeout $T su -c \"md5sum $INST\" </dev/null 2>/dev/null | cut -c1-12)\" ] && echo YES || echo NO_OR_NA)\"\n33:hr; echo '[2] OPTIONAL_INSTALL'\n34:if [ \"${INSTALL:-0}\" = 1 ] && [ -n \"$A\" ]; then\n36:  timeout $T su -c \"cp ${INST:-/none} $B/base.apk.pre_livetest_${TS}\" </dev/null 2>/dev/null\n37:  kv BACKUP \"base.apk.pre_livetest_${TS}\"\n38:  timeout 90 su -c \"cmd package install -r --user 0 $A\" </dev/null 2>&1 | head -3 | sed 's/^/  /'\n39:  PM=$(timeout $T su -c 'md5sum $(pm path fansirsqi.xposed.sesame | sed \"s/package://\" | head -1)' </dev/null 2>/dev/null | cut -c1-12)\n40:  kv POST_INSTALL_MD5 \"${PM:-NA}\"\n41:  kv POST_INSTALL_MATCH \"$([ -n \"$PM\" ] && [ \"$PM\" = \"$BM\" ] && echo YES || echo NO_OR_NA)\"\n42:  kv INSTALL_RC \"see above + POST_INSTALL_MATCH\"\n44:  kv INSTALL_STEP \"SKIPPED_DEFAULT_READ_ONLY\"\n63:kv LIVETEST_MODE \"${INSTALL:-0}\"\n64:kv WRITE_SIDE \"$([ \"${INSTALL:-0}\" = 1 ] && echo INSTALL_PLUS_RESTART || echo READ_ONLY)\"\nRDINST_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:46:02Z",
+    "elapsed_ms": 42,
+    "cmd_sha256": "719be1b14b0549c0",
+    "cmd_len": 211,
+    "cmd_head": "echo RDINST_BEGIN; B=/data/data/com.termux/files/home/Sesame"
+  }
+}
