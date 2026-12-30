@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T10:36:36Z",
+  "schema_version": "2",
+  "cmd_id": "d1272ed7ae24",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d1272ed7ae24",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P105B_BEGIN\nWV\n    versionName=61.0.3163.98\nSU\n    mNumWindow=9 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=f\nFO\n    mResumedActivity: ActivityRecord{f6dce4a u0 com.topjohnwu.magisk/.ui.MainActivity t7335}\nAPK\npackage:/data/app/com.lx04.capsule-5mHzsqfjqtVN6ryD_obUcQ==/base.apk\nYB_P105B_END\nYB_P105B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T10:36:31Z",
+    "elapsed_ms": 7965,
+    "cmd_sha256": "94dcd5163ad2697e",
+    "cmd_len": 467,
+    "cmd_head": "echo YB_P105B_BEGIN; echo WV; timeout 10 adb exec-out \"dumps"
+  }
+}
