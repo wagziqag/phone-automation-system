@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P103B_BEGIN; echo CAP; timeout 12 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; head -c 200 /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo; echo MENU; timeout 12 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null|grep -iE \\\"menu|btn|button|work|life|home\\\"|head -12|base64 -w0\"; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|head -c 80|base64 -w0; echo; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -1\"; echo YB_P103B_END; echo YB_P103B_SEND_END",
+  "cmd": "echo YB_P103B_BEGIN; echo CAP; timeout 12 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null; head -c 200 /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo; echo MENU; timeout 12 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null|grep -iE \\\"menu|btn|button|work|life|home\\\"|head -12|base64 -w0\"; echo; echo DESK; curl -s --max-time 3 http://192.168.43.103:18917/desk|head -c 80|base64 -w0; echo; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -1\"; echo YB_P103B_END; echo YB_P103B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T08:47:06Z",
+  "request_id": "de4f377a-4aa6-4d44-a483-e6fb358546ce"
+}
