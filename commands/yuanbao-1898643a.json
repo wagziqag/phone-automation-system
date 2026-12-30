@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V170B_BEGIN]; echo [DEV_SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/device_base_pre_v170.apk 2>&1 | head -6\"; echo [NEW_SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/build/capsule.apk 2>&1 | head -6\"; echo [DEV_DEX]; timeout 10 sh -c \"unzip -l \\$HOME/capsule/device_base_pre_v170.apk | tail -12\"; echo END",
+  "cmd": "echo [V170B_BEGIN]; echo [DEV_SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/device_base_pre_v170.apk 2>&1 | head -6\"; echo [NEW_SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/build/capsule.apk 2>&1 | head -6\"; echo [DEV_DEX]; timeout 10 sh -c \"unzip -l \\$HOME/capsule/device_base_pre_v170.apk | tail -12\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:31:23Z",
+  "request_id": "1898643a-795d-44a7-99a4-30b145b41610"
+}
