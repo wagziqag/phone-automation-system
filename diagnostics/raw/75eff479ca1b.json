@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:27:43Z",
+  "schema_version": "2",
+  "cmd_id": "75eff479ca1b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "75eff479ca1b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V157I_BEGIN]\n[V157E_BEGIN]\n[P] 18920 ('TimeoutError', '')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\"')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-po')\n[P] 18917 (200, 'ok')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 7570, \"h')\n[P] 1883 ('RemoteDisconnected', '')\n[P] 18919 ('URLError', '')\n[P] 18911 ('URLError', '')\n[P] 18912 ('URLError', '')\n[LINKD] 2905 130214\n[K] WAKE_ASR 47\n[K] SAYr 8\n[K] LX EV PLAY 205\n[K] ROLE PLAYER 10\n[K] ASRPOLL err 55\n[SRC] 99-tts.sh 1419 True\n[SRC] kwswake.py 4155 False\n[SRC] linkd.py 23155 False\n[SRC] pcm_stream.py 3633 False\n[SRC] wakeguard.on 0 False\n[V157E_END]\nEND\n[V157I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:27:36Z",
+    "elapsed_ms": 2229,
+    "cmd_sha256": "ba11935bb15f6c3c",
+    "cmd_len": 982,
+    "cmd_head": "echo [V157I_BEGIN]; echo [V157E_BEGIN]; timeout 45 python3 -"
+  }
+}
