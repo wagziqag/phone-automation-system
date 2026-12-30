@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:26:17Z",
+  "schema_version": "2",
+  "cmd_id": "e79533f2fe67",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e79533f2fe67",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155A_BEGIN]\n[V155A_BEGIN]\n[SRC] kwswake.py 143 4155\n[L] 1 import os, subprocess, time, socket, fcntl, sys\n[L] 2 import sherpa_onnx\n[L] 10 LOG = HOME + '/kwswake.log'\n[L] 18 with open(LOG, 'a', encoding='utf-8') as f:\n[L] 20 except Exception:\n[L] 26 subprocess.run(['termux-microphone-record', '-q'], capture_output=True, timeout=15)\n[L] 27 subprocess.run(['termux-microphone-record', '-f', path, '-l', str(secs),\n[L] 48 s = socket.create_connection(('127.0.0.1', 18919), timeout=30)\n[L] 54 except Exception as e:\n[L] 66 except Exception as e:\n[L] 74 u = 'http://192.168.43.103:18912/say?text=' + urllib.parse.quote(t) + '&play=1'\n[L] 75 urllib.request.urlopen(u, timeout=40)\n[L] 77 except Exception as e:\n[L] 86 except Exception:\n[L] 90 kws = None\n[L] 92 kws = sherpa_onnx.KeywordSpotter(\n[L] 94 encoder=KWS + '/encoder.onnx',\n[L] 95 decoder=KWS + '/decoder.onnx',\n[L] 96 joiner=KWS + '/joiner.onnx',\n[L] 106 except Exception as e:\n[L] 113 continue\n[L] 138 except Exception as e:\n[SRC] 99-tts.sh 22 1044\n[L] 4 #   18917 edge-tts 云端兜底（次）\n[L] 7 export LD_LIBRARY_PATH=$PREFIX/lib/python3.14/site-packages/sherpa_onnx/lib:$PREFIX/lib\n[L] 10 LOG=$HOME/tts_guard.out\n[L] 11 echo \"[$(date)] guard start (piper removed, edge-tts fallback)\" >> $LOG\n[L] 13 if ! $PREFIX/bin/pgrep -f 'python3 .*sherpa_tts_server\\.py' > /dev/null 2>&1; then\n[L] 14 echo \"[$(date)] restart sherpa 18918\" >> $LOG\n[L] 15 ( cd $HOME && setsid nohup $PREFIX/bin/python3 $HOME/sherpa_tts_server.py >> $HOME/tts18.out 2>&1 < /dev/nul\n[L] 17 if ! $PREFIX/bin/pgrep -f 'python3 .*edge_tts_server\\.py' > /dev/null 2>&1; then\n[L] 18 echo \"[$(date)] restart edge 18917\" >> $LOG\n[L] 19 ( cd $HOME && PORT=18917 setsid nohup $PREFIX/bin/python3 $HOME/edge_tts_server.py >> $HOME/edge17.out 2>&1 \n[L] 22 done\n[SRC] wakeguard.py 211 6329\n[L] 4 PY = '/data/data/com.termux/files/usr/bin/python3'\n[L] 6 LOG = HOME + '/wakeguard.log'\n[L] 7 ON = HOME + '/wakeguard.on'\n[L] 13 with open(LOG, 'a', encoding='utf-8') as f:\n[L] 15 except Exception:\n[L] 23 except Exception as e:\n[L] 43 log('HEAL restart micolauncher (pid=%s)' % pid)\n[L] 46 sh('am start -a android.intent.action.MAIN -c android.intent.category.HOME')\n[L] 56 except Exception:\n[L] 64 except Exception as e:\n[L] 73 except Exception:\n[L] 77 except Exception:\n[L] 86 except Exception:\n[L] 94 except Exception:\n[L] 102 except Exception:\n[L] 110 except Exception:\n[L] 115 loc(\"kill -9 $(pgrep -f 'micpump[.]py') 2>/dev/null\")\n[L] 119 loc(\"setsid nohup python3 $HOME/micpump.py > $HOME/micpump.out 2>&1 < /dev/null &\")\n[L] 124 last_pcm = None\n[L] 126 last_sz = None\n[L] 127 log('wakeguard2 up (mode=%s, bad_rounds=%d)' % ('auto' if os.path.exists(ON) else 'monitor', BAD_ROUNDS))\n[L] 156 log('local mic -> restart lxlocal')\n[L] 177 log('LX mic bad -> restart lxmic')\n[L] 188 except Exception as e:\n[L] 193 log('LX pcm_stream count=0 -> restart')\n[L] 197 elif n > 1 and last_pcm is not None and last_pcm > 1:\n[L] 206 except Exception as e:\n[PS] kwswake []\n[PS] tts_guard []\n[PS] 99-tts []\n[PS] wakeguard []\n[PS] linkd []\n[PS] pcm_stream []\n[PS] piper []\n[TCP] 18919 ConnectionRefusedError\n[TCP] 18920 OPEN\n[TCP] 18918 OPEN\n[TCP] 18912 ConnectionRefusedError\n[TCP] 18911 ConnectionRefusedError\n[V155A_END]\nEND\n[V155A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:26:11Z",
+    "elapsed_ms": 176,
+    "cmd_sha256": "9b624bcd7c52a6d7",
+    "cmd_len": 1214,
+    "cmd_head": "echo [V155A_BEGIN]; echo [V155A_BEGIN]; timeout 45 python3 -"
+  }
+}
