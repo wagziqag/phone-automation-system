@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:57:17Z",
+  "schema_version": "2",
+  "cmd_id": "e12434f76aab",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e12434f76aab",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "UIV2_BEGIN\nCODE 200\nBYTES 320260\nMSPROBE 1\nAPICFG 12\nDATATAB 45\nPANE 1\nDUAL 1\nCFG 200\nUIV2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:57:11Z",
+    "elapsed_ms": 199,
+    "cmd_sha256": "93f07a7536f79ab9",
+    "cmd_len": 638,
+    "cmd_head": "echo UIV2_BEGIN; R=$(timeout 12 curl -s http://127.0.0.1:952"
+  }
+}
