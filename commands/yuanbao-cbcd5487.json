@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P107E_BEGIN; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 70; echo D; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 70; echo P; python3 -c \"\nimport socket;s=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.sendall(b\\\"PING\\n\\\");print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo YB_P107E_END; echo YB_P107E_SEND_END",
+  "cmd": "echo YB_P107E_BEGIN; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 70; echo D; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 70; echo P; python3 -c \"\nimport socket;s=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.sendall(b\\\"PING\\n\\\");print(s.recv(20).decode().strip());s.close()\" 2>&1|head -1; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 120; echo YB_P107E_END; echo YB_P107E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T12:35:48Z",
+  "request_id": "cbcd5487-720b-41a3-89ab-a1aeebc97035"
+}
