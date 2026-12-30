@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "2c03ad4c122d",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V148E_BEGIN]\n[V148E_BEGIN]\n[SRC] /data/data/com.termux/files/home/pcm_stream.py 121 [(3, \"HOST = '192.168.43.166'\"), (4, 'PORT = 18920'), (7, \"CACHE = '/sdcard/LX04/tts/cache'      # key = md5(text|1.00)\"), (9, \"TTS = 'http://192.168.43.166:18918/tts?text='   # MI9 端 TTS，Termux 直连\"), (22, \"return os.path.join(CACHE, hashlib.md5((text + '|1.00').encode('utf-8')).hexdigest() + '.wav')\"), (26, '\"\"\"从 MI9 18918 直接取 wav 字节（约 0.5-1.2s），完全绕开 sayd 的 synth。\"\"\"'), (45, 'os.makedirs(CACHE, exist_ok=True)'), (88, 's = socket.create_connection((HOST, PORT), timeout=5)')]\n[SRC] /data/local/tmp/pcm_stream.py 1 []\n[TOP_N] 1225\n[MIRROR_N] []\n[AGENT_VER] cat: /data/workspace/termux-agent/VERSION: No such file or d\n[V148E_END]\nEND\n[V148E_END]\nEND\n",
+  "output_b64": "W1YxNDhFX0JFR0lOXQpbVjE0OEVfQkVHSU5dCltTUkNdIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3BjbV9zdHJlYW0ucHkgMTIxIFsoMywgIkhPU1QgPSAnMTkyLjE2OC40My4xNjYnIiksICg0LCAnUE9SVCA9IDE4OTIwJyksICg3LCAiQ0FDSEUgPSAnL3NkY2FyZC9MWDA0L3R0cy9jYWNoZScgICAgICAjIGtleSA9IG1kNSh0ZXh0fDEuMDApIiksICg5LCAiVFRTID0gJ2h0dHA6Ly8xOTIuMTY4LjQzLjE2NjoxODkxOC90dHM/dGV4dD0nICAgIyBNSTkg56uvIFRUU++8jFRlcm11eCDnm7Tov54iKSwgKDIyLCAicmV0dXJuIG9zLnBhdGguam9pbihDQUNIRSwgaGFzaGxpYi5tZDUoKHRleHQgKyAnfDEuMDAnKS5lbmNvZGUoJ3V0Zi04JykpLmhleGRpZ2VzdCgpICsgJy53YXYnKSIpLCAoMjYsICciIiLku44gTUk5IDE4OTE4IOebtOaOpeWPliB3YXYg5a2X6IqC77yI57qmIDAuNS0xLjJz77yJ77yM5a6M5YWo57uV5byAIHNheWQg55qEIHN5bnRo44CCIiIiJyksICg0NSwgJ29zLm1ha2VkaXJzKENBQ0hFLCBleGlzdF9vaz1UcnVlKScpLCAoODgsICdzID0gc29ja2V0LmNyZWF0ZV9jb25uZWN0aW9uKChIT1NULCBQT1JUKSwgdGltZW91dD01KScpXQpbU1JDXSAvZGF0YS9sb2NhbC90bXAvcGNtX3N0cmVhbS5weSAxIFtdCltUT1BfTl0gMTIyNQpbTUlSUk9SX05dIFtdCltBR0VOVF9WRVJdIGNhdDogL2RhdGEvd29ya3NwYWNlL3Rlcm11eC1hZ2VudC9WRVJTSU9OOiBObyBzdWNoIGZpbGUgb3IgZApbVjE0OEVfRU5EXQpFTkQKW1YxNDhFX0VORF0KRU5ECg==",
+  "stderr": "",
+  "received_at": "2026-12-30T04:36:39Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
