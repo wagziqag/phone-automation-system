@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V166G_BEGIN]; echo [V166G_BEGIN]; timeout 8 adb shell 'for f in /sdcard/zt_backup_v108/.termux/boot/*; do echo \"== $f\"; cat $f; done' 2>/dev/null; echo [V166G_END]; echo [V166G_END]; echo END"
+}
