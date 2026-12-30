@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P108E_BEGIN; echo CAP; python3 -c \"\nimport zipfile;z=zipfile.ZipFile(\\\"$HOME/cap.apk\\\");n=z.namelist();print(\\\"N\\\",len(n));print(\\\"ASSETS\\\",sum(1 for x in n if x.startswith(\\\"assets/\\\")));print(\\\"DEX\\\",sum(1 for x in n if x.endswith(\\\".dex\\\")));print(\\\"CLS\\\",sum(1 for x in n if \\\"CapsuleMenu\\\" in x or \\\"Overlay\\\" in x or \\\"WebView\\\" in x));print(\\\";\\\".join(n[:8]))\"; echo MF; grep -oE \"package=\\\"[^\\\"]+\\\"|versionCode=\\\"[^\\\"]+\\\"\" $HOME/capsule/AndroidManifest.xml 2>/dev/null|base64 -w0; echo; echo YB_P108E_END; echo YB_P108E_SEND_END",
+  "cmd": "echo YB_P108E_BEGIN; echo CAP; python3 -c \"\nimport zipfile;z=zipfile.ZipFile(\\\"$HOME/cap.apk\\\");n=z.namelist();print(\\\"N\\\",len(n));print(\\\"ASSETS\\\",sum(1 for x in n if x.startswith(\\\"assets/\\\")));print(\\\"DEX\\\",sum(1 for x in n if x.endswith(\\\".dex\\\")));print(\\\"CLS\\\",sum(1 for x in n if \\\"CapsuleMenu\\\" in x or \\\"Overlay\\\" in x or \\\"WebView\\\" in x));print(\\\";\\\".join(n[:8]))\"; echo MF; grep -oE \"package=\\\"[^\\\"]+\\\"|versionCode=\\\"[^\\\"]+\\\"\" $HOME/capsule/AndroidManifest.xml 2>/dev/null|base64 -w0; echo; echo YB_P108E_END; echo YB_P108E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T13:24:57Z",
+  "request_id": "3cd5e5cd-1772-42f3-9d56-12b0503c2a32"
+}
