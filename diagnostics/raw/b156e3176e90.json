@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:45:58Z",
+  "schema_version": "2",
+  "cmd_id": "b156e3176e90",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b156e3176e90",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LJ5_BEGIN\nCTX 1 \"                        _obs[\\\"err\\\"] = 1\\n                    with open(os.path.join(share, \\\"state\\\", \\\"rpc_observations.jsonl\\\"), \\\"a\\\", encoding=\\\"utf-8\\\") as _f:\\n                        _f.write(json.dumps(_obs, ensure_asci\nCTX 2 \"\\n        if rec.get(\\\"err\\\"):\\n            _o5[\\\"err\\\"] = 1\\n        _op5 = os.path.join(share, \\\"state\\\", \\\"rpc_observations.jsonl\\\")\\n        os.makedirs(os.path.dirname(_op5), exist_ok=True)\\n        with open(_op5, \\\"a\\\", en\nCTX 3 \"fill_telemetry(share, force=False):\\n    \\\"\\\"\\\"v135: telemetry \\u89c2\\u6d4b\\u901a\\u9053\\u56de\\u586b \\u2014\\u2014 \\u4e09\\u6e90\\u5e76\\u96c6(\\u5386\\u53f2telemetry + rpc_stats + rpc_observations)\\u3002\\n\\n    \\u539f v33b \\u5b9e\\u73b0\nCTX 4 \"pc_stats_p = os.path.join(share, \\\"rpc\\\", \\\"rpc_stats.json\\\")\\n    obs_p = os.path.join(share, \\\"state\\\", \\\"rpc_observations.jsonl\\\")\\n    tel_p = os.path.join(share, \\\"state\\\", \\\"telemetry.json\\\")\\n    tel = load_json(tel_p, {})\nCTX 5 \"            _put(m, a[\\\"total\\\"], a[\\\"ok\\\"], a[\\\"err\\\"])\\n            if obs:\\n                srcs.append(\\\"rpc_observations\\\")\\n        except Exception:\\n            pass\\n\\n    if not per_method:\\n        return {\\\"ok\\\": Fals\nERRCLASS 15 EMPTY_RESPONSE 0\nROUTE /api/log/rpc 19520 \"/api/log/rpc \\u975e\\u7a7a\\u3002\\\"\\\"\\\"\\n    dest = os.path.join(share, \\\"rpc\\\", \\\"rpc_stats.json\\\")\\n    cur = load_json(dest, {}) or {}\\n    if cur.get(\\\"total\\\"):\\n        return cur\\n    tel = load_json(os.path.join(share, \\\"state\\\", \\\"telemetry.j\nROUTE /api/log/tail 98771 \"/api/log/tail\\\": \\\"/api/log\\\",\\n            \\\"/api/proposals/pending\\\": \\\"/api/proposals\\\",\\n            \\\"/api/observations/recent\\\": \\\"/api/observations\\\",\\n            \\\"/api/mcp/status\\\": \\\"/api/mcp\\\",\\n            \\\"/api/telemetry/collect\\\": \\\"\nROUTE /api/evolve/assess 118531 \"/api/evolve/assess\\\":\\n            self._send(200, evolve_assess(self._share()))\\n        elif path == \\\"/api/evolve/review\\\":\\n            self._send(200, evolve_review(self._share()))\\n        elif path == \\\"/api/evolve/review/verdict\\\":\\n        \nLJ5_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:45:52Z",
+    "elapsed_ms": 84,
+    "cmd_sha256": "9e53eb86e2c3063c",
+    "cmd_len": 589,
+    "cmd_head": "echo LJ5_BEGIN\ntimeout 30 python3 -c '\nimport re,json\np=\"/da"
+  }
+}
