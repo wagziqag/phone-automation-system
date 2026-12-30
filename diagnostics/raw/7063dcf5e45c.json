@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:27:05Z",
+  "schema_version": "2",
+  "cmd_id": "7063dcf5e45c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7063dcf5e45c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V153C_BEGIN]\n[V153C_BEGIN]\n[LINKD] 2826 126815\n[K] WAKE_ASR 47 ['13:51:11 WAKE_ASR 豆豆豆包', '13:52:17 WAKE_ASR 豆豆豆包']\n[K] SAYB 15 ['09:38:19 SAYB -> 在 to 2 conn(s)', '09:42:19 SAYB -> 在 to 2 conn(s)']\n[K] EV_PLAY 0 []\n[K] ASRPOLL err 55 ['12:30:54 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")', '12:30:55 ASRPOLL err AttributeError(\"\\'collections.deque\\' object has no attribute \\'tobytes\\'\")']\n[K] pcm  436 ['14:05:51 pcm 4200 frames (420s audio) from 192.168.43.103', '14:06:51 pcm 4800 frames (480s audio) from 192.168.43.103']\n[K] SAYc 2 ['12:51:28 SAYc -> 为什么电脑很冷？因为它开着窗。 | 0.00s (cache) | utt 1.60s -> 2', '13:00:59 SAYc -> 地球到月球约384400千米。 | 0.00s (cache) | utt 0.00s -> 1']\n[K] 0.00s (cache) 2 ['12:51:28 SAYc -> 为什么电脑很冷？因为它开着窗。 | 0.00s (cache) | utt 1.60s -> 2', '13:00:59 SAYc -> 地球到月球约384400千米。 | 0.00s (cache) | utt 0.00s -> 1']\n[TOOL] hotpush.sh 26 994\n[L] 3 DEV=192.168.43.103:5555\n[L] 4 ADB=adb\n[L] 5 D=/sdcard/Android/data/com.lx04.capsule/files/res\n[L] 12 if $ADB -s $DEV push \"$f\" \"$D/$rel\" >/dev/null 2>&1; then n=$((n+1)); else echo \"FAIL $rel\"; fail=$((fail+1)); f\n[L] 14 echo \"pushed=$n fail=$fail\"\n[L] 19 r = urllib.request.urlopen('http://192.168.43.103:18917/reload', timeout=15).read()\n[TOOL] hotpub.py 36 1296\n[L] 3 PORT = 18922\n[L] 10 if f.startswith('.') or f.endswith('.tmp'):\n[L] 22 if self.path.startswith('/manifest.json'):\n[TOOL] push_page.py 13 714\n[L] 4 A=[\"adb\",\"-s\",\"192.168.43.103:5555\"]\n[L] 5 R=\"/sdcard/Android/data/com.lx04.capsule/files/res\"\n[L] 6 src=sys.argv[1] if len(sys.argv)>1 else \"/data/data/com.termux/files/home/hot_avatar.html\"\n[L] 7 name=sys.argv[2] if len(sys.argv)>2 else \"avatar.html\"\n[L] 9 subprocess.run(A+[\"push\",src,R+\"/\"+name],check=True)\n[TOOL] vpush.py 29 985\n[L] 6 c = http.client.HTTPConnection(\"127.0.0.1\", 18920, timeout=25)\n[V153C_END]\nEND\n[V153C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:26:58Z",
+    "elapsed_ms": 133,
+    "cmd_sha256": "bbec28f9d6705e4d",
+    "cmd_len": 860,
+    "cmd_head": "echo [V153C_BEGIN]; echo [V153C_BEGIN]; timeout 45 python3 -"
+  }
+}
