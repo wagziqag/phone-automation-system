@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "4ba33aec76ce",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V166I_BEGIN]\n[V166I_BEGIN]\nadb: error: cannot create file/directory '/data/workspace/zt_prop_bak_v166.txt': No such file or directory\nadb: error: cannot create file/directory '/data/workspace/zt_prop_live_v166.txt': No such file or directory\n[DIFF]\n[SHA]\n[V166I_END]\n[V166I_END]\nEND\n",
+  "output_b64": "W1YxNjZJX0JFR0lOXQpbVjE2NklfQkVHSU5dCmFkYjogZXJyb3I6IGNhbm5vdCBjcmVhdGUgZmlsZS9kaXJlY3RvcnkgJy9kYXRhL3dvcmtzcGFjZS96dF9wcm9wX2Jha192MTY2LnR4dCc6IE5vIHN1Y2ggZmlsZSBvciBkaXJlY3RvcnkKYWRiOiBlcnJvcjogY2Fubm90IGNyZWF0ZSBmaWxlL2RpcmVjdG9yeSAnL2RhdGEvd29ya3NwYWNlL3p0X3Byb3BfbGl2ZV92MTY2LnR4dCc6IE5vIHN1Y2ggZmlsZSBvciBkaXJlY3RvcnkKW0RJRkZdCltTSEFdCltWMTY2SV9FTkRdCltWMTY2SV9FTkRdCkVORAo=",
+  "stderr": "diff: /data/workspace/zt_prop_bak_v166.txt: No such file or directory\ndiff: /data/workspace/zt_prop_live_v166.txt: No such file or directory\nsha256sum: /data/workspace/zt_prop_bak_v166.txt: No such file or directory\nsha256sum: /data/workspace/zt_prop_live_v166.txt: No such file or directory\n",
+  "received_at": "2026-12-30T21:40:57Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
