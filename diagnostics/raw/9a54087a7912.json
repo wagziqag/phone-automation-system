@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:53:47Z",
+  "schema_version": "2",
+  "cmd_id": "9a54087a7912",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9a54087a7912",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165E_BEGIN]\n[V165E_BEGIN]\n[DEVPKG]\n    uid=10044 gids=null type=0 prot=signature\n    versionCode=118 minSdk=23 targetSdk=28\n    versionName=0.118.3.64\n    signatures=PackageSignatures{960978e [8aac902]}\n      com.termux.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED\n[KEY]\n-rw-------. 1 u0_a264 u0_a264 2103 Nov 27 13:30 /data/data/com.termux/files/home/zt-src/phone.jks\n-rw-------. 1 u0_a264 u0_a264 2097 Nov 27 13:30 /data/data/com.termux/files/home/zt-src/app/dev_keystore.jks\n[SIGNCFG]\n185:    /*signingConfigs {\n187:            storeFile file('testkey_untrusted.jks')\n193:    signingConfigs {\n197:            storeFile rootProject.file(\"phone.jks\")\n203:            storeFile rootProject.file(\"phone.jks\")\n215:            signingConfig signingConfigs.release\n219:            signingConfig signingConfigs.debug\n[V165E_END]\n[V165E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:53:41Z",
+    "elapsed_ms": 218,
+    "cmd_sha256": "25ab72257b91e056",
+    "cmd_len": 461,
+    "cmd_head": "echo [V165E_BEGIN]; echo [V165E_BEGIN]; echo [DEVPKG]; timeo"
+  }
+}
