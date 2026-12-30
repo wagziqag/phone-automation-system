@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "fa452bfa7862",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_P99D_BEGIN\nNSEC\nHB\n{\"ts\":1798606123,\"rms\":3,\"peak\":21,\"quiet\":38329,\"thr\":200,\"floor\":60,\"ring\":\"3,3,4,4,3,4,3,2\",\"state\":\"gated\",\"paused\":false}\nLINK\nPONG\nCACHE\n241\nYB_P99D_END\nYB_P99D_SEND_END\n",
+  "output_b64": "WUJfUDk5RF9CRUdJTgpOU0VDCkhCCnsidHMiOjE3OTg2MDYxMjMsInJtcyI6MywicGVhayI6MjEsInF1aWV0IjozODMyOSwidGhyIjoyMDAsImZsb29yIjo2MCwicmluZyI6IjMsMyw0LDQsMyw0LDMsMiIsInN0YXRlIjoiZ2F0ZWQiLCJwYXVzZWQiOmZhbHNlfQpMSU5LClBPTkcKQ0FDSEUKMjQxCllCX1A5OURfRU5ECllCX1A5OURfU0VORF9FTkQK",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json;d=json.load(open(\"/data/workspace/state/CONFIG_INDEX.json\"));print(len([k for k in d if k.startswith(\"section_\")]))\n                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/data/workspace/state/CONFIG_INDEX.json'\n",
+  "received_at": "2026-12-30T04:48:45Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
