@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "03b8e97e96b4",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "STEP3_BEGIN\nB64_BYTES 6480\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import base64,zlib;d=zlib.decompress(base64.b64decode(open(\"/data/data/com.termux/files/home/.ui_z.all\").read()));open(\"/data/data/com.termux/files/home/.ui_new.html\",\"wb\").write(d);print(\"DECOMP_BYTES\",len(d))\n                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nzlib.error: Error -3 while decompressing data: invalid distance too far back\nDECOMP_FAIL_SKIP_UI\nDAEMON_PID 7612\nWARM_SH Y\nSTEP3_END\n",
+  "output_b64": "U1RFUDNfQkVHSU4KQjY0X0JZVEVTIDY0ODAKVHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOgogIEZpbGUgIjxzdHJpbmc+IiwgbGluZSAxLCBpbiA8bW9kdWxlPgogICAgaW1wb3J0IGJhc2U2NCx6bGliO2Q9emxpYi5kZWNvbXByZXNzKGJhc2U2NC5iNjRkZWNvZGUob3BlbigiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLnVpX3ouYWxsIikucmVhZCgpKSk7b3BlbigiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvLnVpX25ldy5odG1sIiwid2IiKS53cml0ZShkKTtwcmludCgiREVDT01QX0JZVEVTIixsZW4oZCkpCiAgICAgICAgICAgICAgICAgICAgICAgICB+fn5+fn5+fn5+fn5+fn5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXl5eXgp6bGliLmVycm9yOiBFcnJvciAtMyB3aGlsZSBkZWNvbXByZXNzaW5nIGRhdGE6IGludmFsaWQgZGlzdGFuY2UgdG9vIGZhciBiYWNrCkRFQ09NUF9GQUlMX1NLSVBfVUkKREFFTU9OX1BJRCA3NjEyCldBUk1fU0ggWQpTVEVQM19FTkQK",
+  "stderr": "cat: /data/data/com.termux/files/home/.ui_z.p1: No such file or directory\n",
+  "received_at": "2026-12-30T00:25:11Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
