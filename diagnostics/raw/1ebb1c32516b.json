@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T09:26:26Z",
+  "schema_version": "2",
+  "cmd_id": "1ebb1c32516b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1ebb1c32516b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P104D_BEGIN\nPING\nPONG\nWORLD\neyJvayI6MCwiZXJyIjoidW5rbm93biJ9\nDEV\n{\"ok\":0,\"err\":\"unknown\"}\nHB\n{\"ts\":1798622778,\"rms\":10,\"peak\":25,\"quiet\":1577,\"thr\":200,\"floor\":60,\"ring\":\"10,11,9,9,8,11,10,10\",\"state\":\"gated\",\"paused\":false}\n19050\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 11042, \"hits\": 0, \"last_rms\": 214.0, \"vad_rms\": 600}\nCACHE\n249\nYB_P104D_END\nYB_P104D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T09:26:19Z",
+    "elapsed_ms": 857,
+    "cmd_sha256": "27126b0bf2d003f9",
+    "cmd_len": 718,
+    "cmd_head": "echo YB_P104D_BEGIN; echo PING; python3 -c \"\nimport socket\ns"
+  }
+}
