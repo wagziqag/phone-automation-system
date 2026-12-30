@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "e0044d04cf08",
+  "id": "3a66bc69a8b6",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V163L_BEGIN]\n[V163L_BEGIN]\n[PLATFORMS]\nandroid-34\nandroid-36\nandroid-37.0\n[BT]\n34.0.0\n35.0.0\n[PROP]\n17:# minSdkVersion=21\n18:minSdkVersion=23\n20:targetSdkVersion=28\n21:ndkVersion=30.0.16248370\n22:compileSdkVersion=37\n24:markwonVersion=4.6.2\n[APP]\n21:    compileSdkVersion project.properties.compileSdkVersion.toInteger()\n22:    ndkVersion = System.getenv(\"JITPACK_NDK_VERSION\") ?: project.properties.ndkVersion\n124:        targetSdkVersion project.properties.targetSdkVersion.toInteger()\n[V163L_END]\n[V163L_END]\nEND\n",
-  "output_b64": "W1YxNjNMX0JFR0lOXQpbVjE2M0xfQkVHSU5dCltQTEFURk9STVNdCmFuZHJvaWQtMzQKYW5kcm9pZC0zNgphbmRyb2lkLTM3LjAKW0JUXQozNC4wLjAKMzUuMC4wCltQUk9QXQoxNzojIG1pblNka1ZlcnNpb249MjEKMTg6bWluU2RrVmVyc2lvbj0yMwoyMDp0YXJnZXRTZGtWZXJzaW9uPTI4CjIxOm5ka1ZlcnNpb249MzAuMC4xNjI0ODM3MAoyMjpjb21waWxlU2RrVmVyc2lvbj0zNwoyNDptYXJrd29uVmVyc2lvbj00LjYuMgpbQVBQXQoyMTogICAgY29tcGlsZVNka1ZlcnNpb24gcHJvamVjdC5wcm9wZXJ0aWVzLmNvbXBpbGVTZGtWZXJzaW9uLnRvSW50ZWdlcigpCjIyOiAgICBuZGtWZXJzaW9uID0gU3lzdGVtLmdldGVudigiSklUUEFDS19OREtfVkVSU0lPTiIpID86IHByb2plY3QucHJvcGVydGllcy5uZGtWZXJzaW9uCjEyNDogICAgICAgIHRhcmdldFNka1ZlcnNpb24gcHJvamVjdC5wcm9wZXJ0aWVzLnRhcmdldFNka1ZlcnNpb24udG9JbnRlZ2VyKCkKW1YxNjNMX0VORF0KW1YxNjNMX0VORF0KRU5ECg==",
+  "output": "[V163M_BEGIN]\n[V163M_BEGIN]\n[BAK] 1259 [NEW] 1272\n[L] # minSdkVersion=21\n[L] minSdkVersion=23\n[L] targetSdkVersion=28\n[L] compileSdkVersion=36 // FIX_V163D\n[V163M_END]\n[V163M_END]\nEND\n",
+  "output_b64": "W1YxNjNNX0JFR0lOXQpbVjE2M01fQkVHSU5dCltCQUtdIDEyNTkgW05FV10gMTI3MgpbTF0gIyBtaW5TZGtWZXJzaW9uPTIxCltMXSBtaW5TZGtWZXJzaW9uPTIzCltMXSB0YXJnZXRTZGtWZXJzaW9uPTI4CltMXSBjb21waWxlU2RrVmVyc2lvbj0zNiAvLyBGSVhfVjE2M0QKW1YxNjNNX0VORF0KW1YxNjNNX0VORF0KRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-30T13:34:26Z",
+  "received_at": "2026-12-30T13:35:33Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
