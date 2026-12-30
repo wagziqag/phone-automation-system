@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114B_BEGIN; echo BUILDSH; cat $HOME/capsule/build8.sh 2>/dev/null|head -60|base64 -w0; echo; echo BUILDLS; ls -l $HOME/capsule/build8.sh $HOME/capsule/debug.keystore $HOME/capsule/AndroidManifest.xml $HOME/capsule_clean_v105/CLEAN_MANIFEST.json 2>/dev/null|base64 -w0; echo; echo GRADLE; ls -l $HOME/capsule/build.gradle $HOME/capsule/gradlew $HOME/zt-src/gradlew 2>/dev/null|base64 -w0; echo; echo YB_P114B_END; echo YB_P114B_SEND_END",
+  "cmd": "echo YB_P114B_BEGIN; echo BUILDSH; cat $HOME/capsule/build8.sh 2>/dev/null|head -60|base64 -w0; echo; echo BUILDLS; ls -l $HOME/capsule/build8.sh $HOME/capsule/debug.keystore $HOME/capsule/AndroidManifest.xml $HOME/capsule_clean_v105/CLEAN_MANIFEST.json 2>/dev/null|base64 -w0; echo; echo GRADLE; ls -l $HOME/capsule/build.gradle $HOME/capsule/gradlew $HOME/zt-src/gradlew 2>/dev/null|base64 -w0; echo; echo YB_P114B_END; echo YB_P114B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:01:38Z",
+  "request_id": "57e73dfe-ef81-428c-aed5-8e5fb3457120"
+}
