@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:31:24Z",
+  "schema_version": "2",
+  "cmd_id": "d1162cdb53c5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d1162cdb53c5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P100P5_BEGIN\nAM\nStarting: Intent { act=android.intent.action.VIEW dat=file:///sdcard/LX04/haru_joint_world.html typ=text/html }\nFOCUS\nFILE\n7545 /sdcard/LX04/haru_joint_world.html\nYB_P100P5_END\nYB_P100P5_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:31:19Z",
+    "elapsed_ms": 608,
+    "cmd_sha256": "4cb30de7477bc7f9",
+    "cmd_len": 385,
+    "cmd_head": "echo YB_P100P5_BEGIN; echo AM; adb shell am start -a android"
+  }
+}
