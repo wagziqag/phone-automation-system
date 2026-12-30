@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:00:51Z",
+  "schema_version": "2",
+  "cmd_id": "a9a236f00115",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a9a236f00115",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V146E_BEGIN]\n[V146E_BEGIN]\n[LINKD_WAKE_LINES] 1144\n[L] 2044 11:59:18 WAKE_ASR 豆包豆包\n[L] 2045 11:59:18 SAYWAKE -> 在\n[L] 2046 11:59:18 ASR 给我讲个笑话 | 0.05s | 1.6s audio\n[L] 2048 11:59:19 LX EV PLAY 692\n[L] 2051 11:59:28 WAKE_ASR 豆包豆包\n[L] 2052 11:59:28 SAYWAKE -> 在\n[L] 2053 11:59:28 ASR 地球到月球有多远 | 0.05s | 2.2s audio\n[L] 2057 12:00:08 LX EV PLAY 45547\n[L] 2058 12:00:08 LX EV PLAY 155\n[L] 2064 12:00:33 WAKE_ASR 豆包豆包\n[L] 2065 12:00:33 SAYWAKE -> 在\n[L] 2066 12:00:33 LX EV PLAY 96\n[L] 2067 12:00:33 ASR 地球到月球有多远 | 0.14s | 2.2s audio\n[L] 2069 12:00:33 ASR 给我讲个笑话 | 0.14s | 1.6s audio\n[LINKD_SRC] 417\n[L] 7 M = HOME + '/sherpa-onnx-paraformer-zh-small-2024-03-09'\n[L] 12 FRAME = 1600          # 100ms\n[L] 13 SIL_THR = 0.010       # RMS 静音阈值\n[L] 14 SIL_RUN = 5           # 连续 5 帧(0.5s)静音判停\n[L] 37 rec = sherpa_onnx.OfflineRecognizer.from_paraformer(\n[L] 38 paraformer=M + '/model.int8.onnx', tokens=M + '/tokens.txt',\n[L] 40 kws = sherpa_onnx.KeywordSpotter(\n[L] 155 def asr(xs):\n[L] 207 log('SAY -> %s | think %.2fs | utt %.2fs wake2say %.2fs -> %d conn(s)'\n[L] 252 and rms(xs) > SIL_THR * 1.5:\n[L] 270 _t, _ms = asr(ASRW)\n[L] 276 log('WAKE_ASR %s' % _t)\n[L] 278 conn.sendall(('EV WAKE_ASR %s\\n' % _t).encode('utf-8'))\n[L] 288 log('SAYWAKE -> %s' % rep)\n[L] 290 while len(seg) >= FRAME and not wake:\n[L] 291 fr, seg = seg[:FRAME], seg[FRAME:]\n[L] 295 r = kws.get_result(st)\n[L] 308 log('SAYWAKE -> %s' % rep)\n[L] 311 while len(seg) >= FRAME and wake:\n[L] 312 fr, seg = seg[:FRAME], seg[FRAME:]\n[L] 314 if rms(fr) < SIL_THR:\n[L] 323 if dur_now >= MIN_SEC and rms(fr) < SIL_THR:\n[L] 327 if sil >= SIL_RUN or dur_now >= MAX_SEC:\n[L] 335 txt, ms = asr(buf)\n[L] 345 elif line.startswith(b'SAYB '):\n[L] 357 log('SAYB -> %s to %d conn(s)' % (txt, n))\n[19050] (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 19401, \"hits\": 0, \"last_rms\": 712.8, \"vad_rms\": 600}')\n[V146E_END]\nEND\n[V146E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:00:43Z",
+    "elapsed_ms": 392,
+    "cmd_sha256": "12ce49eba14e51b6",
+    "cmd_len": 1025,
+    "cmd_head": "echo [V146E_BEGIN]; echo [V146E_BEGIN]; timeout 45 python3 -"
+  }
+}
