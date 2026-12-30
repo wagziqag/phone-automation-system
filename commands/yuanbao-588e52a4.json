@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo MIDCAP_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; echo CAPSULE $(timeout 10 find $H -maxdepth 4 -iname \"*capsule*\" </dev/null 2>/dev/null | head -6 | tr \"\\n\" \",\"); echo DESKSTR $(timeout 10 grep -rl \"no desktop page\" $H --include=*.java --include=*.py --include=*.html --include=*.js </dev/null 2>/dev/null | head -4 | tr \"\\n\" \",\"); echo \"--- MID_VERIFY ---\"; timeout 40 sh $B/dual_chain_verify.sh </dev/null 2>&1 | tail -12; timeout 40 bash $B/dod_verify.sh </dev/null 2>&1 | tail -8; echo WARM_LOG $([ -f $B/warm45_verify.log ] && wc -c < $B/warm45_verify.log || echo PENDING); echo MIDCAP_END",
+  "cmd": "echo MIDCAP_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesame-AG/backup; echo CAPSULE $(timeout 10 find $H -maxdepth 4 -iname \"*capsule*\" </dev/null 2>/dev/null | head -6 | tr \"\\n\" \",\"); echo DESKSTR $(timeout 10 grep -rl \"no desktop page\" $H --include=*.java --include=*.py --include=*.html --include=*.js </dev/null 2>/dev/null | head -4 | tr \"\\n\" \",\"); echo \"--- MID_VERIFY ---\"; timeout 40 sh $B/dual_chain_verify.sh </dev/null 2>&1 | tail -12; timeout 40 bash $B/dod_verify.sh </dev/null 2>&1 | tail -8; echo WARM_LOG $([ -f $B/warm45_verify.log ] && wc -c < $B/warm45_verify.log || echo PENDING); echo MIDCAP_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:31:20Z",
+  "request_id": "588e52a4-17a2-4bc1-8f83-82ad933e16ba"
+}
