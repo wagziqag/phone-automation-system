@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165M_BEGIN]; echo [V165L_BEGIN]; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -E 'linkd|wakeguard|kwswake|pcm_stream' | head -8; echo [LOG]; ls -l $HOME/linkd.log; echo [PORTS]; for p in 18914 18918 19050 18901 18915; do printf '%s:' $p; curl -s -o /dev/null -w '%{http_code} ' --max-time 2 http://127.0.0.1:$p/health; done; echo; echo [GATE]; grep -n 'linkd\\|18920' $HOME/start-gateways.sh 2>/dev/null | head -8; echo [V165L_END]; echo [V165M_END]; echo END"
+}
