@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165I_BEGIN]; echo [V165I_BEGIN]; timeout 240 adb install -r /sdcard/zt_v165_armeabi.apk 2>&1 | tail -4; echo [VER]; timeout 9 adb shell dumpsys package com.termux 2>/dev/null | grep -iE 'versionCode|versionName|Signatures' | head -4; echo [V165I_END]; echo [V165I_END]; echo END"
+}
