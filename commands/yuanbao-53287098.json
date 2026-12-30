@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P98D_BEGIN; echo HIT; grep -rilE \"ubus|pnshelper|speaker.rs|mico_aivs_lab|open-xiaoai|nabu\" $HOME/*.py $HOME/*.sh $HOME/*.md 2>/dev/null|head -10; echo SKILL; ls $HOME/skill.md $HOME/*.md 2>/dev/null|head -8; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 165; echo; echo A14; curl -s --max-time 3 http://127.0.0.1:18914/health|head -c 130; echo; echo PORTS; for p in 18901 18915 18918 18919 18931 18201; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo YB_P98D_END; echo YB_P98D_SEND_END",
+  "cmd": "echo YB_P98D_BEGIN; echo HIT; grep -rilE \"ubus|pnshelper|speaker.rs|mico_aivs_lab|open-xiaoai|nabu\" $HOME/*.py $HOME/*.sh $HOME/*.md 2>/dev/null|head -10; echo SKILL; ls $HOME/skill.md $HOME/*.md 2>/dev/null|head -8; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 165; echo; echo A14; curl -s --max-time 3 http://127.0.0.1:18914/health|head -c 130; echo; echo PORTS; for p in 18901 18915 18918 18919 18931 18201; do printf \"%s:\" $p; curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://127.0.0.1:$p/health; printf \" \"; done; echo; echo YB_P98D_END; echo YB_P98D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:04:49Z",
+  "request_id": "53287098-1ae1-4bb4-b3fc-c9891b6fa1bc"
+}
