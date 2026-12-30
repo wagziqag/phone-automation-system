@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:33:45Z",
+  "schema_version": "2",
+  "cmd_id": "bbae11a7e44c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bbae11a7e44c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "P0D_BEGIN\nFIND def rpc_health []\nFIND rpc_health [2967]\nFIND feed_age_s []\nFIND empty_response_count []\nFIND timeout_count []\nFIND throttle_state [4879]\nFIND MARVIS_HALT []\nFIND def _v29_state_file [4769]\nFIND halt []\nFIND STOP []\nFIND def _cooldown []\nFIND degrade [935, 937, 1727, 1728, 1729, 1754, 1755, 1799, 1800]\nRISK_DEF 4814 def v29_load_cooldown(share):\nTHROTTLE_CTX \"        \\\"risk_level\\\": level, \\\"risk_score\\\": score, \\\"risk_factors\\\": factors[:5],\\n        \\\"risk_level_reason\\\": reason,\\n        \\\"source\\\": \\\"state/cooldown_state.json\\\", \\\"updatedAt\\\": now,\\n        \\\"normalized_keys\\\": [\\\"camelCase\\\", \\\"snake_case\\\"],\\n    }\\n\\n\\ndef v29_cooldown_reset(share, key=None, all_=False, reason=\\\"panel\\\"):\\n    \\\"\\\"\\\"V29\\uff1a\\u89e3\\u9664\\u51b7\\u5374\\uff08\\u5199\\u5ba1\\u8ba1\\uff0c\\u4e0d\\u518d\\u65e0\\u75d5\\u6e05\\u7a7a\\uff09\\u3002\\\"\\\"\\\"\\n    p = _v29_state_file(share, \\\"cooldown_state.json\\\")\\n    cd = load_json(p, {}) or {}\\n    if not isinstance(cd, dict):\\n        cd = {}\\n    removed = []\\n    if all_:\\n        removed = list(cd.keys())\\n        cd = {}\\n    elif key and key in cd:\\n        removed = [key]\\n        cd.pop(key, None)\\n    elif key:\\n        _v29_append_audit(share, {\\\"ts\\\": _v29_now_ms(), \\\"action\\\": \\\"reset_miss\\\", \\\"keys\\\": [key], \\\"reason\\\": reason})\\n        return {\\\"ok\\\": False, \\\"error\\\": \\\"key not found: \\\" + str(key), \\\"remaining\\\": len(cd)}\\n    try:\\n        with open(p, \\\"w\\\", encoding=\\\"utf-8\\\") as f:\\n            json.dump(cd, f, ensure_ascii=False, indent=2)\\n    except Exception as e:\\n        return {\\\"ok\\\": False, \\\"error\\\": str(e)}\\n    _v29_append_audit(share, {\\\"ts\\\": _v29_now_ms(), \\\"action\\\": \\\"reset_all\\\" if all_ else \\\"reset\\\",\\n                              \\\"keys\\\": removed, \\\"reason\\\": reason})\\n    return {\\\"ok\\\": True, \\\"removed\\\": removed, \\\"remaining\\\": len(cd), \\\"audit\\\": \\\"state/cooldown_aud\nROUTE_DEF \"        elif path == \\\"/api/evolve/rpc_health\\\":\"\nP0D_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:33:40Z",
+    "elapsed_ms": 129,
+    "cmd_sha256": "37688bfab49abdc9",
+    "cmd_len": 781,
+    "cmd_head": "echo P0D_BEGIN\ntimeout 40 python3 -c '\nimport json\ndef E(x):"
+  }
+}
