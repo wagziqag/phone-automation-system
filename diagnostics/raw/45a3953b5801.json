@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:07:48Z",
+  "schema_version": "2",
+  "cmd_id": "45a3953b5801",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "45a3953b5801",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V152E_BEGIN]\n[V152E_BEGIN]\n[TOOL] push ['_bub_push.txt', 'hotpush.sh', 'push_page.py', 'vpush.py', 'w_push.json']\n[TOOL] stage ['L2DStage.java', 'agent_world_stage', 'fix_stage_v97', 'hotstage', 'hygiene_stage_v111', 'hygiene_stage_v52', 'lx04_stage_pack', 'lx04_stage_probe', 'stage_deploy_audit.jsonl', 'v71_inject_stage']\n[TOOL] hot ['.shot_tmp', 'archive_plan_snapshot.json', 'haru_hot.tgz', 'hot.tgz', 'hot_av.html', 'hot_avatar.html', 'hot_test.html', 'hotpub', 'hotpub.py', 'hotpub_off']\n[TOOL] recover ['recover.py']\n[TOOL] manifest ['peek_manifest.py']\n[TOOL] warm ['warm.py', 'warm_tts.sh']\n[TOOL] tts ['99-tts.new', '99-tts.sh', '_tts_local.wav', 'edge_tts_cache', 'edge_tts_server.py', 'fix_ttsd.py', 'lx04tts', 'sherpa_tts_server.py', 'tts1.py', 'tts18.out']\n[TOOL] wake ['inj_wake.wav', 'kwswake.lock', 'kwswake.log', 'kwswake.out', 'kwswake.py', 'on_wake_new.sh', 'st_wake.wav', 'wake1.py', 'wake16k.wav', 'wake2.py']\n[J] AtomicJson.java L2D\n[J] BootReceiver.java L2D\n[J] CapsuleAccessibilityService.java L2D\n[J] CtlServer.java page,files/res,res/,WebView,L2D,moc3\n[J] GuardService.java L2D\n[J] L2DOverlayService.java boot.json,page,files/res,res/,getAssets,file:///android_asset,WebView,loadUrl,L2D\n[J] L2DStage.java page,getAssets,file:///android_asset,WebView,loadUrl,L2D\n[J] MenuEditActivity.java WebView,L2D\n[J] ModelPreviewActivity.java file:///android_asset,WebView,loadUrl,L2D\n[J] ModelStore.java getAssets,L2D\n[J] OverlayService.java L2D\n[J] PanelActivity.java getAssets,WebView,loadUrl,L2D\n[J] PlayServer.java L2D\n[J] SettingsActivity.java files/res,res/,L2D\n[LXHOME] ['boot_manual', 'chkboot.py', 'hygiene_stage_v52', 'kws_boot.err', 'lx_boot.sh', 'rec.pcm', 'regression_wake.py', 't_tts.py', 'watch_boot.err', 'ztlink']\n[LXDIR] drwxrwx--x 6 u0_a56 sdcard_rw  4096 2026-12-30 14:07 /sdcard/Android/data/com.lx04.capsule/files/\ndrwxrwx--x 2 root   sdcard_rw 36864 2026-12-30 13:03 /sdcard/LX04/tts/cache/\n[V152E_END]\nEND\n[V152E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:07:40Z",
+    "elapsed_ms": 612,
+    "cmd_sha256": "601f26939f7fe3b1",
+    "cmd_len": 1230,
+    "cmd_head": "echo [V152E_BEGIN]; echo [V152E_BEGIN]; timeout 45 python3 -"
+  }
+}
