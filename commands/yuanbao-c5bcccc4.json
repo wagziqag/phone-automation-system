@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V170G_BEGIN]; timeout 6 adb shell appops get com.lx04.capsule SYSTEM_ALERT_WINDOW; timeout 6 adb shell settings get secure enabled_accessibility_services; timeout 6 adb shell \"ls /sdcard/MiKO/cap.nav.off 2>/dev/null || echo no_nav_off\"; echo [18920]; timeout 5 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"; echo END",
+  "cmd": "echo [V170G_BEGIN]; timeout 6 adb shell appops get com.lx04.capsule SYSTEM_ALERT_WINDOW; timeout 6 adb shell settings get secure enabled_accessibility_services; timeout 6 adb shell \"ls /sdcard/MiKO/cap.nav.off 2>/dev/null || echo no_nav_off\"; echo [18920]; timeout 5 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:38:33Z",
+  "request_id": "c5bcccc4-b049-4186-8a64-955ace0bd585"
+}
