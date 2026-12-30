@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:51:30Z",
+  "schema_version": "2",
+  "cmd_id": "0d67b6231e61",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0d67b6231e61",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95O_BEGIN\nV25\n-rw-rw-rw- 1 root root 1209 2026-12-30 08:44 /data/local/tmp/v25.js\nH\n\nEV\nT0sgMjAyNi0xMi0zMFQwMDo0NDoyOS42MDRaIHdha2V1cEhhbmRsZSB0YXAtb25seQpXQUtFVVBfVEFQIDIwMjYtMTItMzBUMDA6NDY6NTguMTYzWiBwYXNzLXRocm91Z2gKU0VMRl9EUklWRSBaMjkwSUdsdWMzUmhibU5sCgpTRUxGX0RSSVZFIGJtVjNVMlZ6YzJsdmJpQnZhdz09CgpIT09LX09LIFUwVlZYMEZmVTFSUwoKSE9PS19PSyBVMFZWWDBGZlRreFEKCkhPT0tfT0sgVTBWVlgwRmZWRlJUCgpIT09LX09LIFlYTnlVbVZ4ZFdWemRGOXdZMjA9CgpTRUxGX0RSSVZFIGMyVjBWMkZyWlhWd0lHOXIKCk5MUF9UVFMxIDZLNnk1TGlxNTZ5UjZLLWQKClNFTEZfRFJJVkUgYm14d1ZIUnpJSE5sYm5RPQoK\nFPID\n22312\nYB_P95O_END\nYB_P95O_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:51:24Z",
+    "elapsed_ms": 754,
+    "cmd_sha256": "dafe3635b0c19ec2",
+    "cmd_len": 542,
+    "cmd_head": "echo YB_P95O_BEGIN; echo V25; timeout 8 adb exec-out \"ls -l "
+  }
+}
