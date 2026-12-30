@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:29:18Z",
+  "schema_version": "2",
+  "cmd_id": "1f737d4757f0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1f737d4757f0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "B2_BEGIN\nTAGS 26\nBLOCK 2 OPEN \nLEN 122336 HEAD |/* ===================== ???? ===================== */|let CFG = { apiBase: location.origin, javaBase: 'http://127.0.0.1:9527', hookFeed: 'http://127.0.0.1:9527/hook' }; /* MARVIS_V21 */|/* MARVIS_V29: AI??????????? / P3 ??????? / MCP ????+10???? / ???? camel\nBLOCK 25 OPEN \nLEN 498 HEAD |/* v61: ?? ?tab=xxx ???????????????? */|(function(){|  function go(){|    try{|      var t=new URLSearchParams(location.search).get('tab');|      if(!t) return;|      var b=document.querySelector('[data-tab=\"'+t+'\"]');|      if(b){ b.click(); try{ b.scrollInt\nB2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:29:10Z",
+    "elapsed_ms": 178,
+    "cmd_sha256": "137c2e8e1132cab3",
+    "cmd_len": 511,
+    "cmd_head": "echo B2_BEGIN; timeout 20 python3 -c '\nimport re\nh=open(\"/da"
+  }
+}
