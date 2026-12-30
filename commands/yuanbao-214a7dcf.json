@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P110E_BEGIN; echo HANDLER; for f in $(find $HOME/capsule $HOME/capsule_clean_v105 -type f -iname \"CtlServer.java\" 2>/dev/null|head -2); do echo F=$f|base64 -w0; echo; grep -nE \"desk|world|dev|dump|health|unknown|nf|path|startsWith|equals|return\" \"$f\"|head -22|cut -c1-140|base64 -w0; echo; done; echo YB_P110E_END; echo YB_P110E_SEND_END",
+  "cmd": "echo YB_P110E_BEGIN; echo HANDLER; for f in $(find $HOME/capsule $HOME/capsule_clean_v105 -type f -iname \"CtlServer.java\" 2>/dev/null|head -2); do echo F=$f|base64 -w0; echo; grep -nE \"desk|world|dev|dump|health|unknown|nf|path|startsWith|equals|return\" \"$f\"|head -22|cut -c1-140|base64 -w0; echo; done; echo YB_P110E_END; echo YB_P110E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T14:08:01Z",
+  "request_id": "214a7dcf-0329-47e8-944d-87b543a4e767"
+}
