@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo JV_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\ntimeout 10 sed -n '1882,1912p' $D </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'\necho HTTP8080 $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:8080/debugHandler </dev/null 2>/dev/null)\necho HTTP8080BODY $(timeout 10 curl -s http://127.0.0.1:8080/debugHandler </dev/null 2>/dev/null | head -c 120)\necho HTTP9527HOOK $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/hook </dev/null 2>/dev/null)\necho SRVLOG $(timeout 10 tail -c 300 /data/data/com.termux/files/home/Sesame-AG/serve-debug/srv_restart.log </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176' | tail -c 240)\necho JV_END",
+  "cmd": "echo JV_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\ntimeout 10 sed -n '1882,1912p' $D </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'\necho HTTP8080 $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:8080/debugHandler </dev/null 2>/dev/null)\necho HTTP8080BODY $(timeout 10 curl -s http://127.0.0.1:8080/debugHandler </dev/null 2>/dev/null | head -c 120)\necho HTTP9527HOOK $(timeout 10 curl -s -o /dev/null -w %{http_code} http://127.0.0.1:9527/hook </dev/null 2>/dev/null)\necho SRVLOG $(timeout 10 tail -c 300 /data/data/com.termux/files/home/Sesame-AG/serve-debug/srv_restart.log </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176' | tail -c 240)\necho JV_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:47:30Z",
+  "request_id": "afa0a9b3-73b8-4f8b-8a86-a7688c2da97c"
+}
