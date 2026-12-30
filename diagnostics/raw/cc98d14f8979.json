@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:46:50Z",
+  "schema_version": "2",
+  "cmd_id": "cc98d14f8979",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "cc98d14f8979",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165A_BEGIN]\n[V165A_BEGIN]\n[HEAD]\n[B7_BEGIN] Thu Dec 31 04:45:26 CST 2026\nTo honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nWarning: Unable to set daemon's environment variables to match the client because: \n  There is no native integration with this operating environment.\n[TAIL]\n\nDeprecated Gradle features were used in this build, making it incompatible with Gradle 10.\n\nYou can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.\n\nFor more on this, please refer to https://docs.gradle.org/9.7.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.\n\nBUILD SUCCESSFUL in 1m 17s\n54 actionable tasks: 54 up-to-date\nConsider enabling configuration cache to speed up this build: https://docs.gradle.org/9.7.1/userguide/configuration_cache_enabling.html\n[B7_RC] 0\n[B7_END] Thu Dec 31 04:46:44 CST 2026\n[V165A_END]\n[V165A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:46:44Z",
+    "elapsed_ms": 78397,
+    "cmd_sha256": "6b848b498fae39f2",
+    "cmd_len": 412,
+    "cmd_head": "echo [V165A_BEGIN]; echo [V165A_BEGIN]; cd $HOME/zt-src; exp"
+  }
+}
