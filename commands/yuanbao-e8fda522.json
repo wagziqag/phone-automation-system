@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P107C_BEGIN; echo SRC; find $HOME -maxdepth 2 2>/dev/null|grep -iE \"zerotermux|termux-app|termux_app|terminal-app|TerminalHost|termux/src\"|head -12|base64 -w0; echo; echo APK; ls -la $HOME/*.apk $HOME/*/*.apk 2>/dev/null|head -10|cut -c1-110|base64 -w0; echo; echo GW; grep -inE \"18920|18914|18912|18911|18201|linkd|pcm_stream|tts|asr|kws|mosquitto\" $HOME/start-gateways.sh 2>/dev/null|wc -l; echo PS; ps -eo pid,comm,args 2>/dev/null|grep -cE \"linkd.py|pcm_stream.py|frida16\"; echo YB_P107C_END; echo YB_P107C_SEND_END",
+  "cmd": "echo YB_P107C_BEGIN; echo SRC; find $HOME -maxdepth 2 2>/dev/null|grep -iE \"zerotermux|termux-app|termux_app|terminal-app|TerminalHost|termux/src\"|head -12|base64 -w0; echo; echo APK; ls -la $HOME/*.apk $HOME/*/*.apk 2>/dev/null|head -10|cut -c1-110|base64 -w0; echo; echo GW; grep -inE \"18920|18914|18912|18911|18201|linkd|pcm_stream|tts|asr|kws|mosquitto\" $HOME/start-gateways.sh 2>/dev/null|wc -l; echo PS; ps -eo pid,comm,args 2>/dev/null|grep -cE \"linkd.py|pcm_stream.py|frida16\"; echo YB_P107C_END; echo YB_P107C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T12:32:42Z",
+  "request_id": "e8fda522-ce88-4782-85a5-4cd9fe0991b3"
+}
