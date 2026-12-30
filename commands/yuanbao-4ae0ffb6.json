@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P104B_BEGIN; echo AV; timeout 12 adb exec-out \"find /sdcard -maxdepth 7 -name \\\"avatar.html\\\" -o -name \\\"models.json\\\" -o -name \\\"avatar.json\\\" 2>/dev/null|head -12|base64 -w0\"; echo; echo CFG; timeout 12 adb exec-out \"for f in l2d.on avatar.json interact.json voices.json perm.json; do echo -n \\$f=; cat /sdcard/Android/data/com.lx04.capsule/files/\\$f 2>/dev/null|head -c 160; echo; done|base64 -w0\"; echo; echo MODELS; timeout 12 adb exec-out \"head -c 400 /sdcard/Android/data/com.lx04.capsule/files/res/models.json 2>/dev/null|base64 -w0\"; echo; echo YB_P104B_END; echo YB_P104B_SEND_END",
+  "cmd": "echo YB_P104B_BEGIN; echo AV; timeout 12 adb exec-out \"find /sdcard -maxdepth 7 -name \\\"avatar.html\\\" -o -name \\\"models.json\\\" -o -name \\\"avatar.json\\\" 2>/dev/null|head -12|base64 -w0\"; echo; echo CFG; timeout 12 adb exec-out \"for f in l2d.on avatar.json interact.json voices.json perm.json; do echo -n \\$f=; cat /sdcard/Android/data/com.lx04.capsule/files/\\$f 2>/dev/null|head -c 160; echo; done|base64 -w0\"; echo; echo MODELS; timeout 12 adb exec-out \"head -c 400 /sdcard/Android/data/com.lx04.capsule/files/res/models.json 2>/dev/null|base64 -w0\"; echo; echo YB_P104B_END; echo YB_P104B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T09:22:33Z",
+  "request_id": "4ae0ffb6-130c-42fb-89b4-ad32d846bbf8"
+}
