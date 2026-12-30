@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:24:20Z",
+  "schema_version": "2",
+  "cmd_id": "c90c8a0a3b16",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c90c8a0a3b16",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V153A_BEGIN]\n[V153A_BEGIN]\n[GEN] avatar.html 9 ['./avatar.html', './hotstage/avatar.html']\n[GEN] boot.json 0 []\n[GEN] ctl.js 0 []\n[GEN] world_bridge.js 1 ['./phone-automation-system/world/world_bridge.js']\n[GEN] world_core.js 1 ['./phone-automation-system/world/world_core.js']\n[GEN] parse_intent.js 1 ['./phone-automation-system/world/parse_intent.js']\n[GEN] desktop_v3.html 1 ['./hygiene_stage_v111/advance_v131/desktop_v3.html']\n[GEN] world_desk.png 0 []\n[GEN] world_garden.png 0 []\n[GEN] world_home.png 0 []\n[GEN] scene.json 1 ['./scene.json']\n[GEN] interact.json 0 []\n[P] 18920 ('TimeoutError', '')\n[P] 18914 (200, '{\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-sma')\n[P] 18918 (200, 'ok')\n[P] 18201 (200, '{\"status\":\"ok\"}')\n[P] 18901 (200, '{\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-')\n[P] 18917 (200, 'ok')\n[P] 19050 (200, '{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 5034, \"hits\": 0, \"last_rms\":')\n[P] 1883 ('RemoteDisconnected', '')\n[V153A_END]\nEND\n[V153A_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:24:14Z",
+    "elapsed_ms": 3164,
+    "cmd_sha256": "09b796a67e419cb1",
+    "cmd_len": 1248,
+    "cmd_head": "echo [V153A_BEGIN]; echo [V153A_BEGIN]; timeout 45 python3 -"
+  }
+}
