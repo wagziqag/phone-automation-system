@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "48da5793eeba",
+  "id": "29370567e082",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "LJ9_BEGIN\nPID 9176 CMD python3 -u explore_server.py\nPID 16203 CMD /data/data/com.termux/files/usr/bin/sh -c echo LJ9_BEGIN; timeout 20 python3 -c '\nimport os\nfor p in os.listdir(\"/proc\"):\n if not p.isdigit():continue\n try:\n  c=open(\"/proc/\"+p+\"/cmdline\",\"rb\").read().replace(b\"\\0\",b\" \").decode(\"utf8\",\"ignore\")\n  if \"explore_server.py\" in c and \"\nLJ9_END\n",
-  "output_b64": "TEo5X0JFR0lOClBJRCA5MTc2IENNRCBweXRob24zIC11IGV4cGxvcmVfc2VydmVyLnB5ClBJRCAxNjIwMyBDTUQgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9iaW4vc2ggLWMgZWNobyBMSjlfQkVHSU47IHRpbWVvdXQgMjAgcHl0aG9uMyAtYyAnCmltcG9ydCBvcwpmb3IgcCBpbiBvcy5saXN0ZGlyKCIvcHJvYyIpOgogaWYgbm90IHAuaXNkaWdpdCgpOmNvbnRpbnVlCiB0cnk6CiAgYz1vcGVuKCIvcHJvYy8iK3ArIi9jbWRsaW5lIiwicmIiKS5yZWFkKCkucmVwbGFjZShiIlwwIixiIiAiKS5kZWNvZGUoInV0ZjgiLCJpZ25vcmUiKQogIGlmICJleHBsb3JlX3NlcnZlci5weSIgaW4gYyBhbmQgIgpMSjlfRU5ECg==",
+  "output": "LFONE_BEGIN\nB64_BYTES 3144\nLFONE_END\n",
+  "output_b64": "TEZPTkVfQkVHSU4KQjY0X0JZVEVTIDMxNDQKTEZPTkVfRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-30T06:53:53Z",
+  "received_at": "2026-12-30T06:56:13Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
