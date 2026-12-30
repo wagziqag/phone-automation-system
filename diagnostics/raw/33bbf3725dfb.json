@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:13:06Z",
+  "schema_version": "2",
+  "cmd_id": "33bbf3725dfb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "33bbf3725dfb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V172H_BEGIN]\n[DEX_STR]\n1\n[SIGN]\nSigner #1 certificate DN: CN=lx04\nSigner #1 certificate SHA-256 digest: 184d34ece6dc5e1acdf77062396a9f1aa8e58351c56780a900f5fd285d07a596\nSigner #1 certificate SHA-1 digest: c1b9c80c16ad9bc46efef98cd3a5e687c97edaec\nSigner #1 certificate MD5 digest: 8989ef9a295f799e78676a0d786f9f03\n[BAKS]\n-rw-------. 1 u0_a264 u0_a264    607 Dec 31 07:10 /data/data/com.termux/files/home/capsule/build_run_v172.log\n-rw-------. 1 u0_a264 u0_a264    607 Dec 31 07:11 /data/data/com.termux/files/home/capsule/build_run_v172b.log\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 07:10 /data/data/com.termux/files/home/capsule/capsule.apk.bak_v172\n-rw-------. 1 u0_a264 u0_a264   4726 Dec 31 07:11 /data/data/com.termux/files/home/capsule/src/com/lx04/capsule/BootReceiver.java.bak_v172b\n[CLASSES]\n253\n[ID]\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:13:02Z",
+    "elapsed_ms": 1237,
+    "cmd_sha256": "8949636c5e5bb3dd",
+    "cmd_len": 619,
+    "cmd_head": "echo [V172H_BEGIN]; echo [DEX_STR]; timeout 10 sh -c \"grep -"
+  }
+}
