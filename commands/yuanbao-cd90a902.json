@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P104H_BEGIN; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -iE \"joint|action|pose|anim|motion|build_steps|game_spec|room_spec|world_content|phase\"|head -14|base64 -w0; echo; echo WG; grep -inE \"mood|intent|note|greet|scene|patch\" $HOME/worldgen.py 2>/dev/null|head -10|cut -c1-130|base64 -w0; echo; echo YB_P104H_END; echo YB_P104H_SEND_END",
+  "cmd": "echo YB_P104H_BEGIN; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -iE \"joint|action|pose|anim|motion|build_steps|game_spec|room_spec|world_content|phase\"|head -14|base64 -w0; echo; echo WG; grep -inE \"mood|intent|note|greet|scene|patch\" $HOME/worldgen.py 2>/dev/null|head -10|cut -c1-130|base64 -w0; echo; echo YB_P104H_END; echo YB_P104H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T09:31:34Z",
+  "request_id": "cd90a902-1302-4802-9434-be01dfbd0a63"
+}
