@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo PARTS_BEGIN; H=/data/data/com.termux/files/home; for i in 0 1 2; do echo \"P$i $([ -f $H/.ui_z.p$i ] && wc -c < $H/.ui_z.p$i || echo MISSING)\"; done; echo ALL $([ -f $H/.ui_z.all ] && wc -c < $H/.ui_z.all || echo MISSING); echo DAEMON $(timeout 8 cat /proc/7612/cmdline </dev/null 2>/dev/null | tr \"\\0\" \" \" | head -c 60); echo END",
+  "cmd": "echo PARTS_BEGIN; H=/data/data/com.termux/files/home; for i in 0 1 2; do echo \"P$i $([ -f $H/.ui_z.p$i ] && wc -c < $H/.ui_z.p$i || echo MISSING)\"; done; echo ALL $([ -f $H/.ui_z.all ] && wc -c < $H/.ui_z.all || echo MISSING); echo DAEMON $(timeout 8 cat /proc/7612/cmdline </dev/null 2>/dev/null | tr \"\\0\" \" \" | head -c 60); echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:26:22Z",
+  "request_id": "e408e3c4-39b7-43fe-9d5a-a65ab35fb593"
+}
