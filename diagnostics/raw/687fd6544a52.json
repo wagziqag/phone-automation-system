@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T10:57:53Z",
+  "schema_version": "2",
+  "cmd_id": "687fd6544a52",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "687fd6544a52",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V160C_BEGIN]\n[V160C_BEGIN]\n[TINYMIX_RC] 0 bytes 4887\n[LINES] 84\n[MIX] 17\tINT\t2\tPGA Capture Volume                       5 5\n[MIX] 23\tENUM\t1\tCodec_Loopback_Select                    CODEC_LOOPBACK_NONE\n[MIX] 73\tENUM\t1\tLeft PGA Mux                             OPEN\n[MIX] 74\tENUM\t1\tRight PGA Mux                            OPEN\n[MIX] 75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[MIX] 76\tENUM\t1\tHPOUT Mux                                OPEN\n[SKILL_MIX] SKILL.md [('tinymix', 0), ('PGA', 0), ('AIF TX', 0), ('v78', 0), ('音量', 0), ('配方', 0), ('唤醒率', 0)]\n[SKILL_MIX] references/ports-and-files.md [('tinymix', 0), ('PGA', 0), ('AIF TX', 0), ('v78', 0), ('音量', 0), ('配方', 0), ('唤醒率', 0)]\n[SKILL_MIX] references/troubleshooting.md [('tinymix', 7), ('PGA', 6), ('AIF TX', 4), ('v78', 3), ('音量', 0), ('配方', 3), ('唤醒率', 1)]\n[V78_FILES] ['freellmapi/node_modules/simple-icons/icons/appgallery.svg', 'miko-voice/baseline/tinymix_20261230_DMIC_WORKING.txt', 'lx04voice/ab_pga.py', 'lx04voice/pga_on.wav', 'lx04voice/pga_on2.wav', 'lx04voice/pga_off.wav', 'hygiene_stage_v52/root_old/pz_pga24_9749.wav', 'hygiene_stage_v52/root_old/pz_pga24_76cb.wav', 'hygiene_stage_v52/root_old/pz_pgaOpen_27e0.wav', 'hygiene_stage_v52/root_old/pz_pgaOpen_10e5.wav']\n[NAVOFF] ls: /sdcard/MiKO/cap.nav.off: No such file or directory\n[V160C_END]\nEND\n[V160C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T10:57:47Z",
+    "elapsed_ms": 1441,
+    "cmd_sha256": "4e5c277f7bab3add",
+    "cmd_len": 1423,
+    "cmd_head": "echo [V160C_BEGIN]; echo [V160C_BEGIN]; timeout 50 python3 -"
+  }
+}
