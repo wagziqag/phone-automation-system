@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P96C_BEGIN; echo KW; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo N; timeout 8 adb exec-out \"grep -c . /data/data/com.termux/files/home/asr/kw/kw1.txt\"; echo SH; grep -anE \"NATIVE_ON|SH =|SH\\[|bcast|def log|CLOCK|conns|broadcast SAY|LX EV PLAY\" $HOME/linkd.py 2>/dev/null|head -20|base64 -w0; echo; echo YB_P96C_END; echo YB_P96C_SEND_END",
+  "cmd": "echo YB_P96C_BEGIN; echo KW; timeout 8 adb exec-out \"cat /data/data/com.termux/files/home/asr/kw/kw1.txt 2>/dev/null|base64 -w0\"; echo; echo N; timeout 8 adb exec-out \"grep -c . /data/data/com.termux/files/home/asr/kw/kw1.txt\"; echo SH; grep -anE \"NATIVE_ON|SH =|SH\\[|bcast|def log|CLOCK|conns|broadcast SAY|LX EV PLAY\" $HOME/linkd.py 2>/dev/null|head -20|base64 -w0; echo; echo YB_P96C_END; echo YB_P96C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:17:03Z",
+  "request_id": "6e9d7114-aac8-47ce-aa00-b760c696d616"
+}
