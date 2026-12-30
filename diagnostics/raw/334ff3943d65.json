@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:30:49Z",
+  "schema_version": "2",
+  "cmd_id": "334ff3943d65",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "334ff3943d65",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V155E_BEGIN]\n[V155D_BEGIN]\n[PG_SHERPA] 14017 /data/data/com.termux/files/usr/bin/sh -c echo [V155E_BEGIN]; echo [V155D_BEGIN]; timeout 40 python3 -u -c ' import os,subprocess,urllib.request as U H=os.path.expanduser(\"~\") def r(a,t=8):  try:return subprocess.r\n[PG_EDGE] 14017 /data/data/com.termux/files/usr/bin/sh -c echo [V155E_BEGIN]; echo [V155D_BEGIN]; timeout 40 python3 -u -c ' import os,subprocess,urllib.request as U H=os.path.expanduser(\"~\"\n[18918] (200, 'ok')\n[LOG] tts_guard.out 2131 109813 [Wed Dec 30 15:30:27 CST 2026] restart sherpa 18918\n[LOG] kwswake.log 55 2680 07:20:45 ERR Command '['termux-microphone-record', '-q']' timed out after 15 seconds\n[LOG] tts18.out 13518 792588 OSError: [Errno 98] Address already in use\n[V155D_END]\nEND\n[V155E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:30:41Z",
+    "elapsed_ms": 293,
+    "cmd_sha256": "05e7b50b2986ab19",
+    "cmd_len": 1002,
+    "cmd_head": "echo [V155E_BEGIN]; echo [V155D_BEGIN]; timeout 40 python3 -"
+  }
+}
