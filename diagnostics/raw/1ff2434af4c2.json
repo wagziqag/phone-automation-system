@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:37:53Z",
+  "schema_version": "2",
+  "cmd_id": "1ff2434af4c2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1ff2434af4c2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V166F_BEGIN]\n[V166F_BEGIN]\n/sdcard/zt_backup_v108/.termux/boot:\ntotal 28\ndrwxrwx--x 2 root sdcard_rw 4096 2026-12-29 19:06 .\ndrwxrwx--x 3 root sdcard_rw 4096 2026-12-29 19:06 ..\n-rw-rw---- 1 root sdcard_rw  442 2026-12-29 19:06 00-mouth.sh\n-rw-rw---- 1 root sdcard_rw  133 2026-12-29 19:06 00-rootboot.sh\n-rw-rw---- 1 root sdcard_rw  217 2026-12-29 19:06 60-lx-voice.sh\n-rw-rw---- 1 root sdcard_rw  565 2026-12-29 19:06 70-lx-mqtt.sh\n-rw-rw---- 1 root sdcard_rw  565 2026-12-29 19:06 70-lx-mqtt.sh.bak_broker_20261220\n[LIVE]\ntotal 16\ndrwx------ 2 u0_a44 u0_a44 4096 2026-12-31 05:12 .\ndrwx------ 6 u0_a44 u0_a44 4096 2026-12-31 05:12 ..\n-rw------- 1 u0_a44 u0_a44 6037 2026-12-31 05:12 termux.properties\n[V166F_END]\n[V166F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:37:48Z",
+    "elapsed_ms": 250,
+    "cmd_sha256": "0596080a4b0c13a6",
+    "cmd_len": 225,
+    "cmd_head": "echo [V166F_BEGIN]; echo [V166F_BEGIN]; timeout 8 adb shell "
+  }
+}
