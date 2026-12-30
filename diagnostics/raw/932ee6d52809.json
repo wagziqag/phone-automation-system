@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:29:26Z",
+  "schema_version": "2",
+  "cmd_id": "932ee6d52809",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "932ee6d52809",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163I_BEGIN]\n[V163I_BEGIN]\n[BAK] 1412 [NEW] 1779\n[L] 1 buildscript {\n[L] 2 // FIX_V163C redirect AGP transitive kotlin deps to cached versions\n[L] 3 configurations.classpath.resolutionStrategy.eachDependency { d ->\n[L] 4 if (d.requested.group == 'org.jetbrains.kotlin') {\n[L] 5 if (d.requested.name == 'kotlin-stdlib') d.useVersion '2.3.0'\n[L] 6 if (d.requested.name == 'kotlin-reflect') d.useVersion '2.2.21'\n[L] 7 }\n[L] 8 }\n[L] 9 // ZeroTermux add {@\n[L] 10 ext.kotlin_version = '2.3.0' // FIX_V163\n[L] 11 // @}\n[L] 12 repositories {\n[L] 13 mavenCentral()\n[L] 14 google()\n[V163I_END]\n[V163I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:29:18Z",
+    "elapsed_ms": 80,
+    "cmd_sha256": "57652b0de17c5ee9",
+    "cmd_len": 966,
+    "cmd_head": "echo [V163I_BEGIN]; echo [V163I_BEGIN]; python3 - <<'PY'\nimp"
+  }
+}
