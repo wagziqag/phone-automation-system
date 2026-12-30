@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:21:22Z",
+  "schema_version": "2",
+  "cmd_id": "130fe275dfe1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "130fe275dfe1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165I_BEGIN]\n[V165I_BEGIN]\n-rw-------. 1 u0_a264 u0_a264 4298 Dec 31 04:19 /data/data/com.termux/files/home/zt_build9_v165.log\n[T]\n64\n> Task :termux-shared:compileDebugJavaWithJavac UP-TO-DATE\n> Task :termux-shared:bundleLibCompileToJarDebug UP-TO-DATE\n> Task :app:compileDebugKotlin\n[RC]\n[APK]\n[PS]\n 4142       00:00 /data/data/com.termux/files/usr/bin/sh -c echo [V165I_BEGIN]; echo [V165I_BEGIN]; L=$HOME/zt_build9_v165.log; ls -l $L; echo [T]; grep -c '^> Task' $L; grep '^> Task' $L | tail -3; echo [RC]; grep -E 'B9_RC|B9_END|BUILD |FAILURE|error:' $L | tail -6; echo [APK]; find $HOME/zt-src/app/build -name '*.apk' -exec ls -l {} \\; 2>/dev/null | head -4; echo [PS]; ps -A -o pid,etime,args 2>/dev/null | grep -iE 'gradle|kotlin|java' | head -6; echo [V165I_END]; echo [V165I_END]; echo END\n 4159       00:00 grep -iE gradle|kotlin|java\n29556       03:01 bash -c cd $HOME/zt-src; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build9_v165.log; echo \"[B9_BEGIN] $(date)\" > $L; timeout 600 $PREFIX/bin/gradle assembleDebug --offline --no-daemon --max-workers=1 --no-parallel -Dkotlin.daemon.jvm.options=-Xmx384m >> $L 2>&1; echo \"[B9_RC] $?\" >> $L; echo \"[B9_END] $(date)\" >> $L\n29559       03:01 timeout 600 /data/data/com.termux/files/usr/bin/gradle assembleDebug --offline --no-daemon --max-workers=1 --no-parallel -Dkotlin.daemon.jvm.options=-Xmx384m\n29560       03:01 /data/data/com.termux/files/usr/lib/jvm/java-21-openjdk/bin/java -Xmx64m -Xms64m -javaagent:/data/data/com.termux/files/usr/opt/gradle/lib/agents/gradle-instrumentation-agent-9.7.1.jar -Dorg.gradle.appname=gradle -jar /data/data/com.termux/files/usr/opt/gradle/lib/gradle-gradle-cli-main-9.7.1.jar assembleDebug --offline --no-daemon --max-workers=1 --no-parallel -Dkotlin.daemon.jvm.options=-Xmx384m\n29614       02:59 /data/data/com.termux/files/usr/lib/jvm/java-21-openjdk/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -XX:MaxMetaspaceSize=512m -XX:+UseSerialGC -Xmx2048m -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /data/data/com.termux/files/usr/opt/gradle/lib/gradle-daemon-main-9.7.1.jar -javaagent:/data/data/com.termux/files/usr/opt/gradle/lib/agents/gradle-instrumentation-agent-9.7.1.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.7.1\n[V165I_END]\n[V165I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:21:16Z",
+    "elapsed_ms": 483,
+    "cmd_sha256": "07df09841ea736b0",
+    "cmd_len": 438,
+    "cmd_head": "echo [V165I_BEGIN]; echo [V165I_BEGIN]; L=$HOME/zt_build9_v1"
+  }
+}
