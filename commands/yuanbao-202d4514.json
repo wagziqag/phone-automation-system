@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo RG2_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo CALLERS $(timeout 10 grep -c \"save_config(\" $D </dev/null 2>/dev/null); echo CFG $(timeout 10 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -oE \"\\\"(railAck|termuxBridge|featureMapping|rpcObserve)\\\":(true|false)\" | tr \"\\n\" \",\"); echo DISK $(timeout 10 grep -oE \"explore_(rail_ack|feature_adapter|termux_bridge|registry|rpc_observe)\" $S/config/explore_config.json </dev/null 2>/dev/null | tr \"\\n\" \",\"); echo EXT $(timeout 10 cat $S/config/extensions.json </dev/null 2>/dev/null | grep -oE \"\\\"(id|enabled)\\\"\" | wc -l); echo RG2_END",
+  "cmd": "echo RG2_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py; S=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore; echo CALLERS $(timeout 10 grep -c \"save_config(\" $D </dev/null 2>/dev/null); echo CFG $(timeout 10 curl -s http://127.0.0.1:9527/api/config </dev/null 2>/dev/null | grep -oE \"\\\"(railAck|termuxBridge|featureMapping|rpcObserve)\\\":(true|false)\" | tr \"\\n\" \",\"); echo DISK $(timeout 10 grep -oE \"explore_(rail_ack|feature_adapter|termux_bridge|registry|rpc_observe)\" $S/config/explore_config.json </dev/null 2>/dev/null | tr \"\\n\" \",\"); echo EXT $(timeout 10 cat $S/config/extensions.json </dev/null 2>/dev/null | grep -oE \"\\\"(id|enabled)\\\"\" | wc -l); echo RG2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:02:41Z",
+  "request_id": "202d4514-014b-4aac-a543-0658956f8386"
+}
