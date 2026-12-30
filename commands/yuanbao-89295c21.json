@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169B_BEGIN]; echo [BUILD8]; timeout 10 cat \\$HOME/capsule/build8.sh; echo [MANIFEST]; timeout 10 grep -n \"uses-permission\\|activity\\|service\\|receiver\\|android:name\" \\$HOME/capsule/AndroidManifest.xml | head -60; echo [CLASSES]; timeout 10 sh -c \"find \\$HOME/capsule/src -name \\*.java -printf \\\"%f \\n\\\" | sort\"; echo [BUILD]; timeout 10 sh -c \"ls -laR \\$HOME/capsule/build | head -40\"; echo END",
+  "cmd": "echo [V169B_BEGIN]; echo [BUILD8]; timeout 10 cat \\$HOME/capsule/build8.sh; echo [MANIFEST]; timeout 10 grep -n \"uses-permission\\|activity\\|service\\|receiver\\|android:name\" \\$HOME/capsule/AndroidManifest.xml | head -60; echo [CLASSES]; timeout 10 sh -c \"find \\$HOME/capsule/src -name \\*.java -printf \\\"%f \\n\\\" | sort\"; echo [BUILD]; timeout 10 sh -c \"ls -laR \\$HOME/capsule/build | head -40\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:13:10Z",
+  "request_id": "89295c21-977d-4f19-83b1-f3a162d5924a"
+}
