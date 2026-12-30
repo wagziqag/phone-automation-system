@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V157C_BEGIN]; echo [V157C_BEGIN]; timeout 45 python3 -u -c '\nimport os\nH=os.path.expanduser(\"~\");q=H+\"/capsule/src/L2DOverlayService.java\"\nif not os.path.isfile(q):print(\"[MISS]\")\nelse:\n L=open(q,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"[SRC]\",len(L),os.path.getsize(q))\n for i,z in enumerate(L):\n  s=z.strip()\n  if any(k in s for k in (\"nav capsule\",\"onTap\",\"onLongPress\",\"toggleNavMenu\",\"navDo\",\"cap.nav.off\",\"earlyForeground\",\"updateViewLayout\",\"addView\",\"LayoutParams\",\"46\",\"52\",\"x=\",\"y=\",\"density\",\"MenuEdit\",\"SAY\",\"18911\",\"/reload\",\"WebView\",\"boot.json\")):\n   print(\"[L]\",i+1,s[:110])\n' </dev/null; echo [V157C_END]; echo END; echo [V157C_END]; echo END"
+}
