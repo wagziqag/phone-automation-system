@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V172F_BEGIN]; cp $HOME/capsule/build/capsule.apk $HOME/capsule/capsule.apk.bak_v172; echo [BAK] $(md5sum $HOME/capsule/capsule.apk.bak_v172 | cut -c1-16); python3 -c \"\nimport shutil\np=\\$HOME/\\\"capsule/src/com/lx04/capsule/BootReceiver.java\\\"\nshutil.copy(p,p+\\\".bak_v172\\\")\ns=open(p).read()\nold=\\\"c.startActivity(t);\\\"\nnew=\\\"Bridge.log(c, \\\\\\\"boot termux revive skipped: ZT owns autostart\\\\\\\");\\\"\nn=s.count(old)\nprint(\\\"[MATCH]\\\",n)\nprint(\\\"[CANDS]\\\",[L.strip()[:100] for L in s.splitlines() if \\\"startActivity\\\" in L][:5])\nprint(\\\"[RESULT]\\\", open(p,\\\"w\\\").write(s.replace(old,new)) if n==1 else \\\"SKIP_NO_DIFF\\\")\n\"; echo [BUILD]; cd $HOME/capsule; PATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > $HOME/capsule/build_run_v172.log 2>&1; echo [RC] $?; tail -16 $HOME/capsule/build_run_v172.log; echo [APK]; sha256sum $HOME/capsule/build/capsule.apk; echo [SRC]; grep -n \"revive skipped\" $HOME/capsule/src/com/lx04/capsule/BootReceiver.java; echo END",
+  "cmd": "echo [V172F_BEGIN]; cp $HOME/capsule/build/capsule.apk $HOME/capsule/capsule.apk.bak_v172; echo [BAK] $(md5sum $HOME/capsule/capsule.apk.bak_v172 | cut -c1-16); python3 -c \"\nimport shutil\np=\\$HOME/\\\"capsule/src/com/lx04/capsule/BootReceiver.java\\\"\nshutil.copy(p,p+\\\".bak_v172\\\")\ns=open(p).read()\nold=\\\"c.startActivity(t);\\\"\nnew=\\\"Bridge.log(c, \\\\\\\"boot termux revive skipped: ZT owns autostart\\\\\\\");\\\"\nn=s.count(old)\nprint(\\\"[MATCH]\\\",n)\nprint(\\\"[CANDS]\\\",[L.strip()[:100] for L in s.splitlines() if \\\"startActivity\\\" in L][:5])\nprint(\\\"[RESULT]\\\", open(p,\\\"w\\\").write(s.replace(old,new)) if n==1 else \\\"SKIP_NO_DIFF\\\")\n\"; echo [BUILD]; cd $HOME/capsule; PATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > $HOME/capsule/build_run_v172.log 2>&1; echo [RC] $?; tail -16 $HOME/capsule/build_run_v172.log; echo [APK]; sha256sum $HOME/capsule/build/capsule.apk; echo [SRC]; grep -n \"revive skipped\" $HOME/capsule/src/com/lx04/capsule/BootReceiver.java; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 180,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:07:45Z",
+  "request_id": "93bd91bf-10f9-4abc-bfda-ba32ab01a8c6"
+}
