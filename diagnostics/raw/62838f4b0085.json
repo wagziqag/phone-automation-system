@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:59:03Z",
+  "schema_version": "2",
+  "cmd_id": "62838f4b0085",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "62838f4b0085",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V159E_BEGIN]\n[V159E_BEGIN]\n[SRC] devbus.py 1812\n[SRC] mqtt.conf 61\n[SRC] mqtt_wake.sh MISS\n[SRC] 99-tts.sh 1419\n[SRC] kwswake.py 4155\n[SRC] wakeguard.on 0\n[OUT] capsule/build/capsule.apk 418877 fb0f4f056c23\n[OUT] capsule/build/dex/classes.dex 323500 778e703e5485\n[B8] 39 if [ $RC -ne 0 ]; then echo \"COMPILE FAILED rc=$RC - abort\"; exit 2; fi\n[B8] 40 echo \"classes: $(find $OUT/classes -name '*.class' | wc -l)\"\n[B8] 41 \n[B8] 42 echo \"[4] d8 (tools 35)\"\n[B8] 43 java -Xmx700m -cp $D8 com.android.tools.r8.D8 --min-api 26 --lib $JAR --release \\\n[B8] 44 --output $OUT/dex $(find $OUT/classes -name '*.class' | tr '\\n' ' ')\n[B8] 45 \n[B8] 46 echo \"[4b] verify classes\"\n[P] 18914 (200, 199)\n[P] 18918 (200, 2)\n[P] 18201 (200, 15)\n[P] 18901 (200, 944)\n[P] 18917 (200, 2)\n[P] 19050 (200, 108)\n[P] 1883 ('RemoteDisconnected', 0)\n[P] 18919 ('URLError', 0)\n[P] 18911 ('URLError', 0)\n[P] 18912 ('URLError', 0)\n[PS] com.lx04.capsule 1\n[PS] micolauncher 2\n[PS] com.termux 0\n[PS] mosquitto 0\n[V159E_END]\nEND\n[V159E_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:58:56Z",
+    "elapsed_ms": 656,
+    "cmd_sha256": "efdf549e8d0ce07f",
+    "cmd_len": 1307,
+    "cmd_head": "echo [V159E_BEGIN]; echo [V159E_BEGIN]; timeout 45 python3 -"
+  }
+}
