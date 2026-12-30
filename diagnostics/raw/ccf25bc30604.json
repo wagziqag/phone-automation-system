@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T02:17:00Z",
+  "schema_version": "2",
+  "cmd_id": "ccf25bc30604",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ccf25bc30604",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "S2_BEGIN\nDRY\nSWFIX2_BEGIN confirm=False\nPY_BYTES               334092\nA1                     1\nA2                     1\nDELTA                  353\nHAS_DECL               2\nHAS_RESULT             1\nRESULT                 DRY_ONLY_OK\nSWFIX2_END\nCONFIRM\nSWFIX2_BEGIN confirm=True\nPY_BYTES               334092\nA1                     1\nA2                     1\nDELTA                  353\nHAS_DECL               2\nHAS_RESULT             1\nBACKUP                 explore_server.py.bak_swfix2_1798597008\nWROTE_BYTES            334445\nRESULT                 PATCHED\nPYCOMPILE\nRC 0\nAUDIT_FIX 0\nTraceback (most recent call last):\n  File \"<string>\", line 18, in <module>\n    p=subprocess.Popen(['python3','-u','explore_server.py'],cwd=D,start_new_session=True,stdout=open(D+'/srv_restart.log','w'),stderr=subprocess.STDOUT)\n                                                                                                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 30] Read-only file system: '/srv_restart.log'\nOLD [15253]\nPING 000\nCFG 000\nSAVE_BEFORE 0\n\nSAVE_AFTER 0\nPAGE_V2 0\nS2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T02:16:57Z",
+    "elapsed_ms": 8981,
+    "cmd_sha256": "3ca61a3572c27305",
+    "cmd_len": 3890,
+    "cmd_head": "echo S2_BEGIN; H=/data/data/com.termux/files/home; B=$H/Sesa"
+  }
+}
