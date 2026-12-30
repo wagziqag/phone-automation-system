@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114L_BEGIN; echo MENUACT; grep -nE \"wake|Wake|KWS|唤醒|豆包|RUN_COMMAND|Termux|ITEMS|items|work|life\" $HOME/capsule/src/com/lx04/capsule/CapsuleMenu.java 2>/dev/null|head -18|cut -c1-140|base64 -w0; echo; echo A11Y; grep -nE \"wm.addView|TYPE_|START_STICKY|su |RUN_COMMAND|Guard\" $HOME/capsule/src/com/lx04/capsule/CapsuleAccessibilityService.java 2>/dev/null|head -12|cut -c1-130|base64 -w0; echo; echo YB_P114L_END; echo YB_P114L_SEND_END",
+  "cmd": "echo YB_P114L_BEGIN; echo MENUACT; grep -nE \"wake|Wake|KWS|唤醒|豆包|RUN_COMMAND|Termux|ITEMS|items|work|life\" $HOME/capsule/src/com/lx04/capsule/CapsuleMenu.java 2>/dev/null|head -18|cut -c1-140|base64 -w0; echo; echo A11Y; grep -nE \"wm.addView|TYPE_|START_STICKY|su |RUN_COMMAND|Guard\" $HOME/capsule/src/com/lx04/capsule/CapsuleAccessibilityService.java 2>/dev/null|head -12|cut -c1-130|base64 -w0; echo; echo YB_P114L_END; echo YB_P114L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:17:33Z",
+  "request_id": "f5ef597d-62a4-436e-89fe-0d2c9163bd65"
+}
