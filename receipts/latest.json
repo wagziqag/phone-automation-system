@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "6b9074946fd9",
+  "id": "ee0a9fd3e60c",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P98B_BEGIN\nMUX\nQUlGIFRYIE11eDogQW5hbG9nIE1JQyA+RGlnaXRhbCBNSUMgQWlmIFJ4CkxlZnQgUEdBIE11eDogQ0gwIENIMSA+T1BFTgpSaWdodCBQR0EgTXV4OiBDSDAgQ0gxID5PUEVOCkFJTiBNdXg6ID5JTlQgQURDIEVYVCBBREMKUEdBIENhcHR1cmUgVm9sdW1lOiA1IDUgKGRzcmFuZ2UgMC0+NSkK\nHB\n{\"ts\":1798603362,\"rms\":2,\"peak\":18,\"quiet\":21589,\"thr\":200,\"floor\":60,\"ring\":\"2,2,2,2,2,3,2,3\",\"state\":\"zero\",\"paused\":false}\nRAW\nLP\n  File \"<string>\", line 4\n    c=h.HTTPConnection(127.0.0.1,p,timeout=1);c.request(GET,/health);r=c.getresponse();print(p,r.status);c.close()\n                       ^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\nYB_P98B_END\nYB_P98B_SEND_END\n",
-  "output_b64": "WUJfUDk4Ql9CRUdJTgpNVVgKUVVsR0lGUllJRTExZURvZ1FXNWhiRzluSUUxSlF5QStSR2xuYVhSaGJDQk5TVU1nUVdsbUlGSjRDa3hsWm5RZ1VFZEJJRTExZURvZ1EwZ3dJRU5JTVNBK1QxQkZUZ3BTYVdkb2RDQlFSMEVnVFhWNE9pQkRTREFnUTBneElENVBVRVZPQ2tGSlRpQk5kWGc2SUQ1SlRsUWdRVVJESUVWWVZDQkJSRU1LVUVkQklFTmhjSFIxY21VZ1ZtOXNkVzFsT2lBMUlEVWdLR1J6Y21GdVoyVWdNQzArTlNrSwpIQgp7InRzIjoxNzk4NjAzMzYyLCJybXMiOjIsInBlYWsiOjE4LCJxdWlldCI6MjE1ODksInRociI6MjAwLCJmbG9vciI6NjAsInJpbmciOiIyLDIsMiwyLDIsMywyLDMiLCJzdGF0ZSI6Inplcm8iLCJwYXVzZWQiOmZhbHNlfQpSQVcKTFAKICBGaWxlICI8c3RyaW5nPiIsIGxpbmUgNAogICAgYz1oLkhUVFBDb25uZWN0aW9uKDEyNy4wLjAuMSxwLHRpbWVvdXQ9MSk7Yy5yZXF1ZXN0KEdFVCwvaGVhbHRoKTtyPWMuZ2V0cmVzcG9uc2UoKTtwcmludChwLHIuc3RhdHVzKTtjLmNsb3NlKCkKICAgICAgICAgICAgICAgICAgICAgICBeXl5eXl5eClN5bnRheEVycm9yOiBpbnZhbGlkIHN5bnRheC4gUGVyaGFwcyB5b3UgZm9yZ290IGEgY29tbWE/CllCX1A5OEJfRU5ECllCX1A5OEJfU0VORF9FTkQK",
+  "output": "RG2_BEGIN\nCALLERS 12\nCFG\nDISK explore_rpc_observe,explore_rail_ack,explore_registry,explore_feature_adapter,explore_termux_bridge,\nEXT 12\nRG2_END\n",
+  "output_b64": "UkcyX0JFR0lOCkNBTExFUlMgMTIKQ0ZHCkRJU0sgZXhwbG9yZV9ycGNfb2JzZXJ2ZSxleHBsb3JlX3JhaWxfYWNrLGV4cGxvcmVfcmVnaXN0cnksZXhwbG9yZV9mZWF0dXJlX2FkYXB0ZXIsZXhwbG9yZV90ZXJtdXhfYnJpZGdlLApFWFQgMTIKUkcyX0VORAo=",
   "stderr": "",
-  "received_at": "2026-12-30T04:02:44Z",
+  "received_at": "2026-12-30T04:03:30Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
