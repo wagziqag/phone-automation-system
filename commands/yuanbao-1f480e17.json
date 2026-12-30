@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V173B_BEGIN]; echo [BR_HEAD]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | sed -n 1,23p\"; echo [BR_TAIL]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | sed -n 100,125p\"; echo [CTL]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/CtlServer.java | sed -n 88,116p\"; echo [PLAY]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/PlayServer.java | sed -n 48,72p\"; echo [REC]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/RecServer.java | sed -n 55,78p\"; echo [B8]; timeout 8 sh -c \"sed -n 44,60p \\$HOME/capsule/build8.sh\"; echo END",
+  "cmd": "echo [V173B_BEGIN]; echo [BR_HEAD]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | sed -n 1,23p\"; echo [BR_TAIL]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/BootReceiver.java | sed -n 100,125p\"; echo [CTL]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/CtlServer.java | sed -n 88,116p\"; echo [PLAY]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/PlayServer.java | sed -n 48,72p\"; echo [REC]; timeout 8 sh -c \"nl -ba \\$HOME/capsule/src/com/lx04/capsule/RecServer.java | sed -n 55,78p\"; echo [B8]; timeout 8 sh -c \"sed -n 44,60p \\$HOME/capsule/build8.sh\"; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:26:31Z",
+  "request_id": "1f480e17-4ebd-44ff-8cf4-eb58bf1da6a9"
+}
