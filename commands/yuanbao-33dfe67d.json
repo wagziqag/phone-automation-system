@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95L_BEGIN; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo V24; timeout 8 adb exec-out \"grep -acE \\\"setWakeup|setNewSession|asrRequest|ttsRequest|stopTts|TTS_OVERRIDE|brain.txt|18901\\\" /data/local/tmp/v24.js 2>/dev/null\"; echo HOOKCONF; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev 2>/dev/null\"|cut -c1-110; echo YB_P95L_END; echo YB_P95L_SEND_END",
+  "cmd": "echo YB_P95L_BEGIN; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 130; echo; echo V24; timeout 8 adb exec-out \"grep -acE \\\"setWakeup|setNewSession|asrRequest|ttsRequest|stopTts|TTS_OVERRIDE|brain.txt|18901\\\" /data/local/tmp/v24.js 2>/dev/null\"; echo HOOKCONF; timeout 8 adb exec-out \"cat /sdcard/MiKO/hook.conf 2>/dev/null|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"ls -l /sdcard/MiKO/v2*.ev 2>/dev/null\"|cut -c1-110; echo YB_P95L_END; echo YB_P95L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:46:19Z",
+  "request_id": "33dfe67d-3a34-4a31-a447-a9fa15b57141"
+}
