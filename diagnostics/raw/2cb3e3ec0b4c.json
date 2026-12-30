@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T06:58:42Z",
+  "schema_version": "2",
+  "cmd_id": "2cb3e3ec0b4c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2cb3e3ec0b4c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LFGO_BEGIN\nDECOMP 6300\nDRY\nELOGFIX_BEGIN confirm=False\nRESULT                 ANCHOR_FAIL\nELOGFIX_END\nCONFIRM\nELOGFIX_BEGIN confirm=True\nRESULT                 ANCHOR_FAIL\nELOGFIX_END\nOLD_PIDS 9176\nNEW_PIDS 19363\nR /api/logs/analyze ERR HTTP Error 404: Not Found\nR /api/rpc/capture/analyze ERR HTTP Error 404: Not Found\nR /api/evolve/error_fix ERR HTTP Error 404: Not Found\nCFG 200\nLFGO_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T06:58:36Z",
+    "elapsed_ms": 5690,
+    "cmd_sha256": "b521958f5577db44",
+    "cmd_len": 1778,
+    "cmd_head": "echo LFGO_BEGIN\nH=/data/data/com.termux/files/home\nD=$H/Sesa"
+  }
+}
