@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:26:48Z",
+  "schema_version": "2",
+  "cmd_id": "714e0d7f0cc2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "714e0d7f0cc2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "P0B_BEGIN\nCTX NOT_MEASURED L 2872 2892 \"                self._send(200, _preflight(alipay_running=_ar, java_ping=_jp))\\n            except Exception as _pfe:\\n                self._send(500, {\\\"ok\\\": False,\\n                                 \\\"error\\\": {\\\"reason\\\": \\\"preflight_error\\\",\\n                                           \\\"detail\\\": \\\"%s: %s\\\" % (type(_pfe).__name__, _pfe)}})\\n\\n        elif path == \\\"/api/anchors/contract\\\":\\n            # P1-1 \\u951a\\u70b9\\u6267\\u884c\\u5951\\u7ea6: verified/unverified/not_measured + \\u7a33\\u5b9a\\u9519\\u8bef\\u7801 + dry_run\\n            try:\\n                from _anchor_contract import contract as _anchor_contract\\n                _dr = str((qs.get(\\\"dry_run\\\", [\\\"0\\\"])[0] or \\\"0\\\")).lower() in (\\\"1\\\", \\\"true\\\", \\\"yes\\\")\\n                self._send(200, _anchor_contract(dry_run=_dr))\\n            except Exception as _ace:\\n                self._send(500, {\\\"ok\\\": False,\\n                                 \\\"error\\\": {\\\"reason\\\": \\\"anchor_contract_error\\\",\\n                                           \\\"detail\\\": \\\"%s: %s\\\" % (type(_ace).__name__, _ace)},\\n                                 \\\"hint\\\": \\\"_anchor_contract.py must live beside explore_server.py\\\"})\\n\\n        elif path == \\\"/api/rpc/cn_names\\\":\\n            self._send(200, _marvis_rpc_cn_names(self._share()))\\n        elif path == \\\"/api/rpc/modules\\\":\"\nCTX RISK_HITS L 4858 4902 \"        if entry[\\\"riskClass\\\"]:\\n            short = (key.split(\\\":\\\")[-1] or key)\\n            if short not in seen:\\n                seen.add(short)\\n                factors.append(short)\\n    items.sort(key=lambda x: (0 if x[\\\"active\\\"] else 1, -x[\\\"remainingMs\\\"]))\\n    active_risk = sum(1 for i in items if i[\\\"active\\\"] and i[\\\"riskClass\\\"])\\n    risk_hits = sum(i[\\\"hitCount\\\"] for i in items if i[\\\"riskClass\\\"])\\n    score = min(100, 40 * active_risk + 5 * risk_hits)\\n    # \\u5206\\u7ea7\\uff08\\u4e0e\\u65e7\\u89c4\\u5219\\u300c\\u56e0\\u5b50\\u22653\\u4e3a\\u9ad8\\u3001\\u5426\\u5219\\u4e2d/\\u4f4e\\u300d\\u5bf9\\u9f50\\u5e76\\u663e\\u5f0f\\u5316\\uff09\\uff1a\\n    #   \\u9ad8 = \\u22652 \\u9879\\u6d3b\\u8dc3\\u98ce\\u63a7 / \\u6d3b\\u8dc3\\u4e14\\u547d\\u4e2d\\u22653 / \\u5206\\u6570\\u226560\\n    #   \\u4e2d = \\u5b58\\u5728\\u6d3b\\u8dc3\\u98ce\\u63a7 \\u6216 \\u5b58\\u5728\\u5386\\u53f2\\u98ce\\u63a7\\u547d\\u4e2d\\n    #   \\u4f4e = \\u65e0\\u98ce\\u63a7\\u7c7b\\u8bb0\\u5f55\\n    stale_risk = max(0, len(factors) - active_risk)\\n    if active_risk >= 2 or (active_risk >= 1 and risk_hits >= 3) or score >= 60:\\n        level = \\\"\\u9ad8\\\"\\n    elif active_risk >= 1 or risk_hits >= 1:\\n        level = \\\"\\u4e2d\\\"\\n    else:\\n        level = \\\"\\u4f4e\\\"\\n    throttle = {}\\n    th_raw = load_json(_v29_state_file(share, \\\"throttle_state.json\\\"), {}) or {}\\n    if isinstance(th_raw, dict):\\n        for k, v in th_raw.items():\\n            if isinstance(v, dict):\\n                throttle[k] = {\\n                    \\\"executed\\\": int(v.ge\nFIND /api/verdict [2846]\nFIND api_verdict []\nFIND def _verdict []\nFIND hook_result [2850]\nFIND screenshot_ocr [2851]\nFIND no_signal []\nOTHER patch_verdict.py 1359\nOTHER _verdict.py 3958\nP0B_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:26:44Z",
+    "elapsed_ms": 295,
+    "cmd_sha256": "4a9bcafce22a9ad6",
+    "cmd_len": 832,
+    "cmd_head": "echo P0B_BEGIN\ntimeout 40 python3 -c '\nimport json\ndef E(x):"
+  }
+}
