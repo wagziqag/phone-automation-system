@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100D_BEGIN; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -2\"; echo PERM; timeout 10 adb exec-out \"head -c 200 /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo; echo L2D; timeout 10 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo; echo SCREEN; timeout 10 adb exec-out \"wm size 2>/dev/null|head -2\"; echo WEBV; timeout 10 adb exec-out \"pm list packages 2>/dev/null|grep -iE \\\"webview|chrome\\\"|head -4\"; echo CACHE; timeout 10 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P100D_END; echo YB_P100D_SEND_END",
+  "cmd": "echo YB_P100D_BEGIN; echo APK; timeout 10 adb exec-out \"pm path com.lx04.capsule 2>/dev/null|head -2\"; echo PERM; timeout 10 adb exec-out \"head -c 200 /sdcard/Android/data/com.lx04.capsule/files/perm.json 2>/dev/null\"; echo; echo L2D; timeout 10 adb exec-out \"cat /sdcard/Android/data/com.lx04.capsule/files/l2d.on 2>/dev/null\"; echo; echo SCREEN; timeout 10 adb exec-out \"wm size 2>/dev/null|head -2\"; echo WEBV; timeout 10 adb exec-out \"pm list packages 2>/dev/null|grep -iE \\\"webview|chrome\\\"|head -4\"; echo CACHE; timeout 10 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P100D_END; echo YB_P100D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:16:36Z",
+  "request_id": "63cbee06-8f14-45c6-bddf-8872f88c8516"
+}
