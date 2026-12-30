@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100G_BEGIN; echo DESKBODY; curl -s --max-time 3 http://192.168.43.103:18917/desk|base64 -w0; echo; echo WORLDTAIL; curl -s --max-time 3 http://192.168.43.103:18917/world|tail -c 180|base64 -w0; echo; echo HARURES; timeout 12 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/res/haru/ 2>/dev/null|head -20|base64 -w0\"; echo; echo HTMLS; timeout 12 adb exec-out \"ls /sdcard/LX04/*.html 2>/dev/null|base64 -w0\"; echo; echo YB_P100G_END; echo YB_P100G_SEND_END",
+  "cmd": "echo YB_P100G_BEGIN; echo DESKBODY; curl -s --max-time 3 http://192.168.43.103:18917/desk|base64 -w0; echo; echo WORLDTAIL; curl -s --max-time 3 http://192.168.43.103:18917/world|tail -c 180|base64 -w0; echo; echo HARURES; timeout 12 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/res/haru/ 2>/dev/null|head -20|base64 -w0\"; echo; echo HTMLS; timeout 12 adb exec-out \"ls /sdcard/LX04/*.html 2>/dev/null|base64 -w0\"; echo; echo YB_P100G_END; echo YB_P100G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:21:43Z",
+  "request_id": "00ed0a65-afcb-4ec7-acc1-e347c1e88f31"
+}
