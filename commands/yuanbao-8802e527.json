@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P106F_BEGIN; echo MIX; timeout 10 adb exec-out \"tinymix 2>/dev/null|grep -E \\\"AIF TX Mux|Left PGA Mux|Right PGA Mux|PGA Capture Volume\\\"|head -6|base64 -w0\"; echo; echo P; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(40).decode().strip());s.close()\" 2>&1|head -1; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 80; echo D; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 80; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 125; echo C; timeout 9 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P106F_END; echo YB_P106F_SEND_END",
+  "cmd": "echo YB_P106F_BEGIN; echo MIX; timeout 10 adb exec-out \"tinymix 2>/dev/null|grep -E \\\"AIF TX Mux|Left PGA Mux|Right PGA Mux|PGA Capture Volume\\\"|head -6|base64 -w0\"; echo; echo P; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(40).decode().strip());s.close()\" 2>&1|head -1; echo W; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 80; echo D; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 80; echo K; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 125; echo C; timeout 9 adb exec-out \"ls /sdcard/LX04/tts/cache/ 2>/dev/null|wc -l\"; echo YB_P106F_END; echo YB_P106F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T10:56:05Z",
+  "request_id": "8802e527-011d-48e7-903b-2284baf92394"
+}
