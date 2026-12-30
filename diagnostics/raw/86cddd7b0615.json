@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T23:04:33Z",
+  "schema_version": "2",
+  "cmd_id": "86cddd7b0615",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "86cddd7b0615",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V172D_BEGIN]\n[VER]\n    versionCode=60 minSdk=26 targetSdk=27\n    versionCode=118 minSdk=23 targetSdk=28\n[PS]\nu0_a44       23023   348 1248576  42952 SyS_epoll_wait acaed268 S com.termux\n[HTTP]\n18911 000\n18916 000\n18917 000\n18920 000\n19998 200\n[WIN]\n0\n[PROP]\n21:# allow-external-apps = true\n[SVC]\n        452553f com.termux/.app.RunCommandService filter cf4ed3f\n          Action: \"com.termux.RUN_COMMAND\"\n      android.accessibilityservice.AccessibilityService:\n        ac1ae0c com.termux/.x11.utils.KeyInterceptor filter 24c660c\n[REVIVE]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T23:04:26Z",
+    "elapsed_ms": 4065,
+    "cmd_sha256": "0c0139cb9b05a7ec",
+    "cmd_len": 907,
+    "cmd_head": "echo [V172D_BEGIN]; echo [VER]; timeout 8 adb shell \"dumpsys"
+  }
+}
