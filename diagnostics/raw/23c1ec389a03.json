@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:07:47Z",
+  "schema_version": "2",
+  "cmd_id": "23c1ec389a03",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "23c1ec389a03",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P111F_BEGIN\nMI9_CAP_DEX\n  File \"<stdin>\", line 4\n    for k in [\"/health\",\"/desk\",\"/world\",\"/dev\",\"/pass\",\"unknown\",\"nf\",\"ok\":true\"]:\n                                                                                ^\nSyntaxError: unterminated string literal (detected at line 4)\nYB_P111F_END\nYB_P111F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:07:39Z",
+    "elapsed_ms": 175,
+    "cmd_sha256": "da8d440cd85787ed",
+    "cmd_len": 483,
+    "cmd_head": "echo YB_P111F_BEGIN; echo MI9_CAP_DEX; echo aW1wb3J0IHppcGZp"
+  }
+}
