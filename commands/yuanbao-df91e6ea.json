@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P106A_BEGIN; echo PG; timeout 9 adb exec-out \"grep -c \\\"function J\\\" /sdcard/LX04/haru_joint_world.html 2>/dev/null; grep -c \\\"function drawWorld\\\" /sdcard/LX04/haru_joint_world.html 2>/dev/null; wc -c /sdcard/LX04/haru_joint_world.html 2>/dev/null\"; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -icE \"world_content|build_steps|joint_spec|game_spec|room_spec|pose_spec|anim_spec|world_render\"; echo ASR; grep -ril \"asrok\" $HOME --include=\"*.py\" --include=\"*.json\" --include=\"*.md\" 2>/dev/null|head -6|base64 -w0; echo; echo YB_P106A_END; echo YB_P106A_SEND_END",
+  "cmd": "echo YB_P106A_BEGIN; echo PG; timeout 9 adb exec-out \"grep -c \\\"function J\\\" /sdcard/LX04/haru_joint_world.html 2>/dev/null; grep -c \\\"function drawWorld\\\" /sdcard/LX04/haru_joint_world.html 2>/dev/null; wc -c /sdcard/LX04/haru_joint_world.html 2>/dev/null\"; echo AUTO; find $HOME -maxdepth 2 -type f 2>/dev/null|grep -icE \"world_content|build_steps|joint_spec|game_spec|room_spec|pose_spec|anim_spec|world_render\"; echo ASR; grep -ril \"asrok\" $HOME --include=\"*.py\" --include=\"*.json\" --include=\"*.md\" 2>/dev/null|head -6|base64 -w0; echo; echo YB_P106A_END; echo YB_P106A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T10:43:00Z",
+  "request_id": "df91e6ea-9b97-411a-b005-212a61b4c197"
+}
