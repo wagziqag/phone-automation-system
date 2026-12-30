@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:00:12Z",
+  "schema_version": "2",
+  "cmd_id": "e16cd8a8ec0d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e16cd8a8ec0d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "LFA_BEGIN\nA1 1 A2 2\nCTX '   self._send(200, evolve_drift(self._share()))\\n        elif path == \"/api/evolve/assess\":\\n            self._send(200, evolve_asse'\nA2LOOSE 2\nLFA_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:00:07Z",
+    "elapsed_ms": 81,
+    "cmd_sha256": "61a96c6c5bda5300",
+    "cmd_len": 438,
+    "cmd_head": "echo LFA_BEGIN; timeout 20 python3 -c '\ns=open(\"/data/data/c"
+  }
+}
