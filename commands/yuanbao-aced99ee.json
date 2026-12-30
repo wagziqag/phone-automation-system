@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P111M_BEGIN; echo ERRCTX; grep -n -B2 -A2 \"\\\"err\\\"\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -8|cut -c1-150|base64 -w0; echo; echo YB_P111M_END; echo YB_P111M_SEND_END",
+  "cmd": "echo YB_P111M_BEGIN; echo ERRCTX; grep -n -B2 -A2 \"\\\"err\\\"\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java|head -8|cut -c1-150|base64 -w0; echo; echo YB_P111M_END; echo YB_P111M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T20:20:12Z",
+  "request_id": "aced99ee-28e4-4517-b9c7-c611f9163a3e"
+}
