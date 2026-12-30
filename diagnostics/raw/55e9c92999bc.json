@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T07:16:53Z",
+  "schema_version": "2",
+  "cmd_id": "55e9c92999bc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "55e9c92999bc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "UIFIX2_BEGIN\n  File \"<string>\", line 13\n    ins=\",\"+ \"[\"\\u65e5\\u5fd7\\u5168\\u666f\",\"\\u5217\\u51fa 47 \\u4efd\\u65e5\\u5fd7\\u5e76\\u5206\\u7c7b\\uff1a\\u6293\\u5305/\\u9519\\u8bef/EVO/\\u5176\\u5b83\",\"/api/logs/analyze\",\"read\",\"\\u770b\\u65e5\\u5fd7\"],[\"\\u6293\\u5305 RPC \\u5206\\u6790\",\"\\u5168\\u91cf\\u626b rpc_observations\\uff0c\\u6309\\u65b9\\u6cd5\\u805a\\u5408\\u9519\\u8bef\\u3001errorClass\\u3001unknown\",\"/api/rpc/capture/analyze\",\"read\",\"\\u6790\\u6293\\u5305\"],[\"\\u9519\\u8bef\\u8fdb\\u5316\\u5019\\u9009\",\"\\u9519\\u8bef\\u65e5\\u5fd7\\u5f52\\u56e0\\u51fa\\u5019\\u9009\\u5e76\\u5e26\\u771f\\u5b9e\\u89c2\\u6d4b\\u91cf\\uff0c\\u53ea\\u4ea7\\u51fa\\u4e0d\\u6279\\u51c6\",\"/api/evolve/error_fix\",\"shadow\",\"\\u51fa\\u5019\\u9009\"]\"\n                 ^\nSyntaxError: unexpected character after line continuation character\nWEB_LOGS 0\nWEB_CAPTURE 0\nWEB_EVOFIX 0\nWEB_BYTES 334468\nSCRIPTS 27\nV2 1\nCFG 200\nUIFIX2_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T07:16:48Z",
+    "elapsed_ms": 378,
+    "cmd_sha256": "0d0c2540dbb4b4f1",
+    "cmd_len": 2083,
+    "cmd_head": "echo UIFIX2_BEGIN\ntimeout 25 python3 -c '\nimport shutil,time"
+  }
+}
