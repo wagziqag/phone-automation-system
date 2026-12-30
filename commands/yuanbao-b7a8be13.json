@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LFV_BEGIN; timeout 25 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\";s=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V2\");j=s.find(\"</script>\",i);f=s[i:j];print(\"OPS_FRAG\",len(f),\"FETCH\",f.count(\"fetch(\"),\"ARROW\",f.count(\"=>\"),\"LET\",f.count(\"let \"),\"CONST\",f.count(\"const \"));print(\"ENDPOINTS\",f.count(\"/api/logs/analyze\"),f.count(\"/api/rpc/capture/analyze\"),f.count(\"/api/evolve/error_fix\"));print(\"SEG3\",f.count(\"id=\\\"o2c\\\"\"),\"COMBO3\",f.count(\"combo3\"));q=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\",errors=\"replace\").read();print(\"SRV proposal_only\",q.count(\"proposal_only\"),\"report_only\",q.count(\"report_only\"),\"roots\",q.count(\"os.path.join(share, \\\"scripts\\\")\"))' </dev/null 2>&1 | head -8; echo CAPV ; echo LFV_END",
+  "cmd": "echo LFV_BEGIN; timeout 25 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\";s=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V2\");j=s.find(\"</script>\",i);f=s[i:j];print(\"OPS_FRAG\",len(f),\"FETCH\",f.count(\"fetch(\"),\"ARROW\",f.count(\"=>\"),\"LET\",f.count(\"let \"),\"CONST\",f.count(\"const \"));print(\"ENDPOINTS\",f.count(\"/api/logs/analyze\"),f.count(\"/api/rpc/capture/analyze\"),f.count(\"/api/evolve/error_fix\"));print(\"SEG3\",f.count(\"id=\\\"o2c\\\"\"),\"COMBO3\",f.count(\"combo3\"));q=open(\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\",errors=\"replace\").read();print(\"SRV proposal_only\",q.count(\"proposal_only\"),\"report_only\",q.count(\"report_only\"),\"roots\",q.count(\"os.path.join(share, \\\"scripts\\\")\"))' </dev/null 2>&1 | head -8; echo CAPV ; echo LFV_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T07:58:38Z",
+  "request_id": "b7a8be13-a913-48cd-a8cf-627a40ec2fb7"
+}
