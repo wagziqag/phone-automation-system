@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:10:18Z",
+  "schema_version": "2",
+  "cmd_id": "d3df74845274",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d3df74845274",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SW_IMPL3_BEGIN\n--- EXT_BRANCH ---\n24:import fansirsqi.xposed.sesame.extension.registry.Category;\n25:import fansirsqi.xposed.sesame.extension.registry.ExtensionComponent;\n26:import fansirsqi.xposed.sesame.extension.registry.ExtensionMeta;\n27:import fansirsqi.xposed.sesame.extension.registry.ExtensionRegistry;\n65:    private static final ExtensionRegistry registry = new ExtensionRegistry();\n81:        ExploreLog.i(TAG + \" ExploreConfig loaded, enabled=\" + fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled());\n85:            fansirsqi.xposed.sesame.extension.jshook.JsHookAdapter.install(ctx);\n90:            fansirsqi.xposed.sesame.extension.jshook.JshookProbes.bootstrap();\n98:            List<ExtensionMeta> scanned = fansirsqi.xposed.sesame.extension.registry.AnnotationScanner.scan(loader);\n120:            if (!meta.isEnabled()) {\n133:        if (ExploreConfig.versionAdapterEnabled) {\n136:                ExploreLog.i(TAG + \" ✓ versionAdapter (VersionDiff v\" + VersionDiff.VERSION + \")\");\n138:                ExploreLog.e(TAG + \" ✗ versionAdapter 初始化失败: \" + t.getMessage(), t);\n142:        // 注入 registry 供已注册扩展查询\n143:        ExtensionRegistry.setInstance(registry);\n152:            if (fansirsqi.xposed.sesame.data.state.ExploreConfig.isEnabled()) {\n176:                    \"explore_registry\",\n188:        if (ExploreConfig.dexProbeEnabled) {\n202:        if (ExploreConfig.rpcObserveEnabled) {\n318:            case \"explore_registry\":\n321:            case \"dex_probe\":\n324:            case \"rpc_observe\":\n327:            case \"feature_adapter\":\n330:            case \"cooldown\":\n340:            case \"throttle\":\n344:            case \"termux_bridge\":\n354:                        registry.add(meta, component);\n411:            if (!meta.isEnabled()) continue;\n415:                case \"termux_bridge\":\n418:                case \"rpc_observe\":\n421:                case \"throttle\":\n425:                case \"cooldown\":\n519:            if (meta.isEnabled()) count++;\n536:            case \"explore_registry\":\n537:                meta.setEnabled(ExploreConfig.selfReportEnabled);\n539:            case \"dex_probe\":\n540:                meta.setEnabled(ExploreConfig.dexProbeEnabled);\n542:            case \"rpc_observe\":\n543:                meta.setEnabled(ExploreConfig.rpcObserveEnabled);\n545:            case \"feature_adapter\":\n546:                meta.setEnabled(ExploreConfig.featureAdapterEnabled);\n548:            case \"cooldown\":\n549:                meta.setEnabled(true); // 始终启用\n551:            case \"throttle\":\n552:                meta.setEnabled(true); // 始终启用\n554:            case \"termux_bridge\":\n555:                meta.setEnabled(ExploreConfig.termuxBridgeEnabled);\n560:                meta.setEnabled(loadEnabledFromConfig(id));\n608:        return registry;\n643:                extObj.put(\"enabled\", meta.isEnabled());\n--- PY_CONSUMERS ---\nfeatureMapping 2\ncooldownEnabled 3\ndefensiveParse 2\nnotificationUi 2\nwebUi 2\ntuiMenu 2\ndebugModeConfirmed 1\nautoPropose 1\nauditRequired 1\nversionWatchdog 1\ndebugRpc 1\ncaptureRpc 1\npollInterval 1\nSW_IMPL3_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:10:13Z",
+    "elapsed_ms": 237,
+    "cmd_sha256": "2a26d08b559d10c9",
+    "cmd_len": 708,
+    "cmd_head": "echo SW_IMPL3_BEGIN; H=/data/data/com.termux/files/home; J=$"
+  }
+}
