@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P95O_BEGIN; echo V25; timeout 8 adb exec-out \"ls -l /data/local/tmp/v25.js 2>/dev/null\"|cut -c1-110; echo H; timeout 8 adb exec-out \"grep -anE \\\"setWakeup|setNewSession|asrRequest|addAsrAudioData|ttsRequest|stopTts|TTS_OVERRIDE|brain.txt|18901|pcm.raw|NATIVE\\\" /data/local/tmp/v25.js 2>/dev/null|head -18|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"cat /sdcard/MiKO/v25.ev /sdcard/MiKO/v24.ev 2>/dev/null|base64 -w0\"; echo; echo FPID; timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"; echo YB_P95O_END; echo YB_P95O_SEND_END",
+  "cmd": "echo YB_P95O_BEGIN; echo V25; timeout 8 adb exec-out \"ls -l /data/local/tmp/v25.js 2>/dev/null\"|cut -c1-110; echo H; timeout 8 adb exec-out \"grep -anE \\\"setWakeup|setNewSession|asrRequest|addAsrAudioData|ttsRequest|stopTts|TTS_OVERRIDE|brain.txt|18901|pcm.raw|NATIVE\\\" /data/local/tmp/v25.js 2>/dev/null|head -18|base64 -w0\"; echo; echo EV; timeout 8 adb exec-out \"cat /sdcard/MiKO/v25.ev /sdcard/MiKO/v24.ev 2>/dev/null|base64 -w0\"; echo; echo FPID; timeout 8 adb exec-out \"pidof frida16 2>/dev/null\"; echo YB_P95O_END; echo YB_P95O_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:51:00Z",
+  "request_id": "5ba5a79c-0952-4462-a3f1-247f63705615"
+}
