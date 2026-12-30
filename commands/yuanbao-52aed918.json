@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P97A_BEGIN; echo LOG; tail -12 $HOME/linkd.log 2>/dev/null|cut -c1-150; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 120; echo; echo VER; for f in linkd.py kwswake.py asrsrv.py; do printf \"%s \" $f; stat -c \"%s %y\" $HOME/$f 2>/dev/null|cut -c1-32; done; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(120).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -2; echo YB_P97A_END; echo YB_P97A_SEND_END",
+  "cmd": "echo YB_P97A_BEGIN; echo LOG; tail -12 $HOME/linkd.log 2>/dev/null|cut -c1-150; echo CFG; cat $HOME/tts_cfg.json 2>/dev/null|head -c 120; echo; echo VER; for f in linkd.py kwswake.py asrsrv.py; do printf \"%s \" $f; stat -c \"%s %y\" $HOME/$f 2>/dev/null|cut -c1-32; done; echo PING; python3 -c \"\nimport socket\ns=socket.create_connection((\\\"127.0.0.1\\\",18920),3);s.settimeout(3);s.sendall(b\\\"PING\\n\\\");print(s.recv(120).decode(errors=\\\"replace\\\").strip());s.close()\" 2>&1|head -2; echo YB_P97A_END; echo YB_P97A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T01:33:56Z",
+  "request_id": "52aed918-bc77-4d51-afb8-515b33eb8ce9"
+}
