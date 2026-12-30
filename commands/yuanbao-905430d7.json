@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V173F_BEGIN]\necho [SKILL]; ls -l $HOME/miko-voice/miko-voice-chain/scripts/pcmd.sh 2>/dev/null; head -24 $HOME/miko-voice/miko-voice-chain/scripts/pcmd.sh 2>/dev/null\necho [LINKD]; ls -l $HOME/linkd.py $HOME/miko-voice/miko-voice-chain/scripts/linkd.py 2>/dev/null; grep -nE \"bind\\(|18920|PORT|def main|__main__\" $HOME/linkd.py 2>/dev/null | head -10\necho [GATE]; grep -nE \"linkd|18920|pcm_stream|wakeguard\" $HOME/start-gateways.sh 2>/dev/null | head -10; echo [GATE_END]\necho [18920]; timeout 5 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"\necho [ZT_PS]; timeout 8 sh -c \"ps -A -o args 2>/dev/null | grep -E \\\"linkd|pcm_stream|wakeguard|kwswake\\\" | grep -v grep | head -6\"\necho [LX_PS]; timeout 8 adb shell \"ps -A | grep -E \\\"com.termux|python3\\\" | grep -v grep\" 2>/dev/null | head -8\necho END",
+  "cmd": "echo [V173F_BEGIN]\necho [SKILL]; ls -l $HOME/miko-voice/miko-voice-chain/scripts/pcmd.sh 2>/dev/null; head -24 $HOME/miko-voice/miko-voice-chain/scripts/pcmd.sh 2>/dev/null\necho [LINKD]; ls -l $HOME/linkd.py $HOME/miko-voice/miko-voice-chain/scripts/linkd.py 2>/dev/null; grep -nE \"bind\\(|18920|PORT|def main|__main__\" $HOME/linkd.py 2>/dev/null | head -10\necho [GATE]; grep -nE \"linkd|18920|pcm_stream|wakeguard\" $HOME/start-gateways.sh 2>/dev/null | head -10; echo [GATE_END]\necho [18920]; timeout 5 python3 -c \"import socket;s=socket.socket();print(s.connect_ex((\\\"127.0.0.1\\\",18920)))\"\necho [ZT_PS]; timeout 8 sh -c \"ps -A -o args 2>/dev/null | grep -E \\\"linkd|pcm_stream|wakeguard|kwswake\\\" | grep -v grep | head -6\"\necho [LX_PS]; timeout 8 adb shell \"ps -A | grep -E \\\"com.termux|python3\\\" | grep -v grep\" 2>/dev/null | head -8\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:32:45Z",
+  "request_id": "905430d7-6ddf-4c47-a34e-aa292277128c"
+}
