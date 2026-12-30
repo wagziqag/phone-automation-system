@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo ENREAD_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo \"--- SCRIPT ---\"; timeout 6 sed -n \"1,60p\" $B/enable_rpc_observe.sh </dev/null 2>/dev/null; echo \"--- DRY ---\"; timeout 20 sh $B/enable_rpc_observe.sh </dev/null 2>&1 | head -20; echo END",
+  "cmd": "echo ENREAD_BEGIN; B=/data/data/com.termux/files/home/Sesame-AG/backup; echo \"--- SCRIPT ---\"; timeout 6 sed -n \"1,60p\" $B/enable_rpc_observe.sh </dev/null 2>/dev/null; echo \"--- DRY ---\"; timeout 20 sh $B/enable_rpc_observe.sh </dev/null 2>&1 | head -20; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T00:08:33Z",
+  "request_id": "7e9a7c30-fd6d-4ede-ab2d-6532d75ab558"
+}
