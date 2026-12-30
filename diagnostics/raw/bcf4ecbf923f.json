@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T20:17:46Z",
+  "schema_version": "2",
+  "cmd_id": "bcf4ecbf923f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bcf4ecbf923f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P111K_BEGIN\n  File \"<string>\", line 1\n    import zipfile,hashlib,os;z=zipfile.ZipFile(os.path.expanduser(\\x27~/cap.apk\\x27));d=z.read(\\x27classes.dex\\x27);print(\\x27MI9DEX\\x27,hashlib.md5(d).hexdigest()[:12],len(d));print([(k,d.count(k.encode())) for k in [\\x27/health\\x27,\\x27/desk\\x27,\\x27/world\\x27,\\x27/dev\\x27,\\x27/pass\\x27,\\x27unknown\\x27,\\x27nf\\x27,\\x27CtlServer\\x27]])\n                                                                    ^\nYB_P111K_END\nYB_P111K_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T20:17:41Z",
+    "elapsed_ms": 214,
+    "cmd_sha256": "0c3dcd6dbbb85303",
+    "cmd_len": 424,
+    "cmd_head": "echo YB_P111K_BEGIN; python3 -c \"import zipfile,hashlib,os;z"
+  }
+}
