@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:22:30Z",
+  "schema_version": "2",
+  "cmd_id": "7e4e1608252f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7e4e1608252f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P108C_BEGIN\nP\nPONG\nW\n{\"ok\":0,\"err\":\"unknown\"}V\n{\"ok\":0,\"err\":\"unknown\"}K\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 15128, \"hits\": 0, \"last_rms\": 218.1, \"vad_rms\": 600}C\n7038.17 8873.15\nYB_P108C_END\nYB_P108C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:22:26Z",
+    "elapsed_ms": 310,
+    "cmd_sha256": "f18fde71fe7dd0df",
+    "cmd_len": 526,
+    "cmd_head": "echo YB_P108C_BEGIN; echo P; python3 -c \"\nimport socket;s=so"
+  }
+}
