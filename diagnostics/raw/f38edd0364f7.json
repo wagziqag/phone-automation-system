@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:41:04Z",
+  "schema_version": "2",
+  "cmd_id": "f38edd0364f7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f38edd0364f7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "FX4_BEGIN\nSEG_A\ndef _alipay_running(ttl=5):\n    \"\"\"5s  Java \"\"\"\n    now = time.time()\n    if now - _ALIPAY_CACHE[\"ts\"] < ttl:\n        return _ALIPAY_CACHE[\"v\"]\n    found = False\n    try:\n        for p in os.listdir(\"/proc\"):\n            if not p.isdigit():\n                continue\n            try:\n                with open(\"/proc/%s/cmdline\" % p, \"rb\") as f:\n                    argv0 = f.read(512).split(b\"\\x00\", 1)[0]\n                if argv0 == b\"com.eg.android.AlipayGphone\" or \\\n                        argv0.startswith(b\"com.eg.android.AlipayGphone:\"):\n                    found = True\n                    break\n            except Exception:\n                continue\n    except Exception:\n        found = False\n    if not found:\n        found = _alipay_running_cached()\n    _ALIPAY_CACHE[\"ts\"] = now\n    _ALIPAY_CACHE[\"v\"] = found\n    return found\n\n\n_ALIPAY_ROOT_CACHE = {\"ts\": 0, \"v\": False}\n_ALIPAY_PROBE_FILE = \"state/alipay_probe.json\"\n\n\ndef _alipay_running_cached(ttl=180):\n    \"\"\"p68_alipay_probe.py  root pidof \n    /proc  SELinux  uid  su  2s\n     ping \"\"\"\n    try:\n        share = (globals().get(\"SHARE\") or os.environ.get(\"SESAME_SHARE\")\n                 or globals().get(\"DEFAULT_SHARE\") or \"\")\n        p = os.path.join(share, _ALIPAY_PROBE_FILE)\n        d = json.load(open(p, encoding=\"utf-8\"))\n        if int(time.time()) - int(d.get(\"ts\") or 0) <= ttl:\n            return bool(d.get(\"running\"))\n    except Exception:\n        pass\n    return False\n\n\n\ndef _alipay_running_root(timeout=2.5, ttl=30):\n    \"\"\"root  pidof Android 11 SELinux  uid  /proc/<pid>/cmdline\n     root  _alipay_running su  argv[0]=su \n    magisk/bin/su  ELF \"\"\"\n    now = time.time()\n    if now - _ALIPAY_ROOT_CACHE[\"ts\"] < ttl:\n        return _ALIPAY_ROOT_CACHE[\"v\"]\n    v = False\n    try:\n        import subprocess\n        exe = \"/system/bin/magisk\" if os.path.exists(\"/system/bin/magisk\") else None\n        r = subprocess.run([\"su\", \"-c\", \"pidof com.eg.android.AlipayGphone\"],\n                           executable=exe, capture_output=True, text=True, timeout=timeout)\n        v = bool((r.stdout or \"\").strip())\n    except Exception:\n        v = False\n    _ALIPAY_ROOT_CACHE[\"ts\"] = now\n    _ALIPAY_ROOT_CACHE[\"v\"] = v\n    return v\n\n\ndef _java_ping_quick(share, timeout=2.0):\n    \"\"\" Java  12s \"\"\"\n    global REQUEST_ID_SEQ\n    REQUEST_ID_SEQ += 1\nSEG_B\n        elif path == \"/api/ping\":\n            # P65: Java \n            #  12s  Java  pong=false \n            _sh = self._share()\n            _jr = _alipay_running()\n            if _jr:\n                _j = _java_ping_quick(_sh, timeout=2.0)\n            else:\n                _j = {\"ok\": False, \"error\": \"alipay_not_running\",\n                      \"hint\": \"Java \"}\n            self._send(200, {\"ok\": True, \"pong\": True, \"service\": \"explore_server\",\n                             \"ts\": int(time.time()), \"alipay_running\": _jr, \"java\": _j})\n\n        elif path == \"/api/status\":\n            summary = build_summary(self._share())\n            cfg = load_config(self._share())\nFX4_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:40:55Z",
+    "elapsed_ms": 75,
+    "cmd_sha256": "f5451196a910489e",
+    "cmd_len": 314,
+    "cmd_head": "echo FX4_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/"
+  }
+}
