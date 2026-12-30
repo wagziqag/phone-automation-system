@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169I_BEGIN]; echo [DEX]; timeout 12 sh -c \"cd \\$HOME/capsule; unzip -l build/capsule.apk | tail -8; echo KLASS; for k in CapsuleAccessibilityService CapsuleView CapsuleMenu L2DOverlayService CtlServer PlayServer BootReceiver NavActions MenuStore WebShell VoiceService; do printf \\\"%s:\\\" \\$k; grep -al \\\"\\$k\\\" build/dex/classes.dex | wc -l; done\"; echo [CONFIG]; timeout 8 sh -c \"ls -l \\$HOME/capsule/res/config.json \\$HOME/capsule/res/boot.json 2>/dev/null || echo no_config\"; echo [SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/build/capsule.apk | head -6\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo END",
+  "cmd": "echo [V169I_BEGIN]; echo [DEX]; timeout 12 sh -c \"cd \\$HOME/capsule; unzip -l build/capsule.apk | tail -8; echo KLASS; for k in CapsuleAccessibilityService CapsuleView CapsuleMenu L2DOverlayService CtlServer PlayServer BootReceiver NavActions MenuStore WebShell VoiceService; do printf \\\"%s:\\\" \\$k; grep -al \\\"\\$k\\\" build/dex/classes.dex | wc -l; done\"; echo [CONFIG]; timeout 8 sh -c \"ls -l \\$HOME/capsule/res/config.json \\$HOME/capsule/res/boot.json 2>/dev/null || echo no_config\"; echo [SIGN]; timeout 12 sh -c \"\\$HOME/android-sdk/build-tools/35.0.0/apksigner verify --print-certs \\$HOME/capsule/build/capsule.apk | head -6\"; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:21:35Z",
+  "request_id": "9a1e99c4-1bc9-4e1d-872a-8a03ea301438"
+}
