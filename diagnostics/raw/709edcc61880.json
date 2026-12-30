@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T12:51:03Z",
+  "schema_version": "2",
+  "cmd_id": "709edcc61880",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "709edcc61880",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V162F_BEGIN]\n[V162F_BEGIN]\n[DISTS]\n/data/data/com.termux/files/home/.gradle/wrapper/dists\n/data/data/com.termux/files/home/.gradle/wrapper/dists/CACHEDIR.TAG\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.0-milestone-5-bin\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.0-milestone-5-bin/5e0iqn7pl8jvxnvf8mag41kws\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.0-milestone-5-bin/5e0iqn7pl8jvxnvf8mag41kws/gradle-9.0-milestone-5-bin.zip.lck\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.0-milestone-5-bin/5e0iqn7pl8jvxnvf8mag41kws/gradle-9.0-milestone-5-bin.zip.part\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.4.0-milestone-3-bin\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.4.0-milestone-3-bin/elbi6gaunxat3rkvj6y1tm6q4\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.4.0-milestone-3-bin/elbi6gaunxat3rkvj6y1tm6q4/gradle-9.4.0-milestone-3-bin.zip.ok\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.4.0-milestone-3-bin/elbi6gaunxat3rkvj6y1tm6q4/gradle-9.4.0-milestone-3-bin.zip.lck\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.4.0-milestone-3-bin/elbi6gaunxat3rkvj6y1tm6q4/gradle-9.4.0-milestone-3\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.2.1-bin\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1-bin.zip.lck\n/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1-bin.zip.part\n[CACHE]\n9.4.0-milestone-3\n9.7.1\nCACHEDIR.TAG\nbuild-cache-1\njars-9\njournal-1\nmodules-2\n[GRADLE]\n/data/data/com.termux/files/usr/bin/gradle\nlrwxrwxrwx. 1 u0_a264 u0_a264 24 Sep 17 07:45 /data/data/com.termux/files/usr/bin/gradle -> ../opt/gradle/bin/gradle\n[WRAP]\ndistributionBase=GRADLE_USER_HOME\ndistributionPath=wrapper/dists\ndistributionUrl=https\\://services.gradle.org/distributions/gradle-9.2.1-bin.zip\nnetworkTimeout=10000\nvalidateDistributionUrl=true\nzipStoreBase=GRADLE_USER_HOME\nzipStorePath=wrapper/dists\n[OLDOUT]\ntotal 4\n-rw-------. 1 u0_a264 u0_a264 2562 Nov 27 13:30 output-metadata.json\n[SH]\n/data/data/com.termux/files/home/zt-src/art/copy-to-other-apps.sh\n/data/data/com.termux/files/home/zt-src/art/generate-big-icon.sh\n/data/data/com.termux/files/home/zt-src/art/generate-feature-graphic.sh\n/data/data/com.termux/files/home/zt-src/art/generate-launcher-images.sh\n/data/data/com.termux/files/home/zt-src/art/generate-tv-banner.sh\n[LOGHEAD]\n[BUILD_BEGIN] Wed Dec 30 20:49:08 CST 2026\nDownloading https://services.gradle.org/distributions/gradle-9.2.1-bin.zip\n\nException in thread \"main\" java.io.IOException: Downloading from https://services.gradle.org/distributions/gradle-9.2.1-bin.zip failed: timeout\n\tat org.gradle.wrapper.Download.downloadInternal(Download.java:110)\n\tat org.gradle.wrapper.Download.download(Download.java:67)\n\tat org.gradle.wrapper.Install$1.call(Install.java:68)\n\tat org.gradle.wrapper.Install$1.call(Install.java:48)\n\tat org.gradle.wrapper.ExclusiveFileAccessManager.access(ExclusiveFileAccessManager.java:69)\n\tat org.gradle.wrapper.Install.createDist(Install.java:48)\n\tat org.gradle.wrapper.WrapperExecutor.execute(WrapperExecutor.java:107)\n\tat org.gradle.wrapper.GradleWrapperMain.main(GradleWrapperMain.java:63)\n[V162F_END]\n[V162F_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T12:50:44Z",
+    "elapsed_ms": 134,
+    "cmd_sha256": "b1f09e49f6a6b060",
+    "cmd_len": 601,
+    "cmd_head": "echo [V162F_BEGIN]; echo [V162F_BEGIN]; echo [DISTS]; find $"
+  }
+}
