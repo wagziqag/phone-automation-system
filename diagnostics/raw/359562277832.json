@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:34:28Z",
+  "schema_version": "2",
+  "cmd_id": "359562277832",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "359562277832",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P95D_BEGIN\nTAIL\n08:27:31 conn closed ('192.168.43.103', 42852)\n08:27:31 pcm 1800 frames (180s audio) from 127.0.0.1\n08:28:04 linkd up 18920 (kws+asr resident, vad early-stop)\n08:28:04 conn from ('127.0.0.1', 46402)\n08:28:42 pcm 600 frames (60s audio) from 127.0.0.1\n08:29:19 pcm 1200 frames (120s audio) from 127.0.0.1\n08:29:57 pcm 1800 frames (180s audio) from 127.0.0.1\n08:30:34 pcm 2400 frames (240s audio) from 127.0.0.1\n08:31:12 pcm 3000 frames (300s audio) from 127.0.0.1\n08:31:49 pcm 3600 frames (360s audio) from 127.0.0.1\n08:32:27 pcm 4200 frames (420s audio) from 127.0.0.1\n08:33:04 pcm 4800 frames (480s audio) from 127.0.0.1\n08:33:42 pcm 5400 frames (540s audio) from 127.0.0.1\n08:34:19 pcm 6000 frames (600s audio) from 127.0.0.1\nCNT\n102\nPING\nPONG\nYB_P95D_END\nYB_P95D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:34:21Z",
+    "elapsed_ms": 110,
+    "cmd_sha256": "3a0e5547077a8f7e",
+    "cmd_len": 433,
+    "cmd_head": "echo YB_P95D_BEGIN; echo TAIL; tail -14 $HOME/linkd.log 2>/d"
+  }
+}
