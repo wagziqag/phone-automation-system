@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LG4_BEGIN; for R in /api/logs/analyze /api/rpc/capture/analyze /api/evolve/error_fix /api/log/rpc /api/log/tail /api/evolve/assess; do echo \"=== $R\"; timeout 20 curl -s -m 15 \"http://127.0.0.1:9527$R\" </dev/null 2>/dev/null | head -c 420; echo; done; echo LG4_END",
+  "cmd": "echo LG4_BEGIN; for R in /api/logs/analyze /api/rpc/capture/analyze /api/evolve/error_fix /api/log/rpc /api/log/tail /api/evolve/assess; do echo \"=== $R\"; timeout 20 curl -s -m 15 \"http://127.0.0.1:9527$R\" </dev/null 2>/dev/null | head -c 420; echo; done; echo LG4_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T07:35:43Z",
+  "request_id": "8831acc8-5701-41fe-b38c-be2b9d98198a"
+}
