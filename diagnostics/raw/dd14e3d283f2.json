@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T01:15:26Z",
+  "schema_version": "2",
+  "cmd_id": "dd14e3d283f2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dd14e3d283f2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "SW_IMPL5_BEGIN\n--- SAVE_LINES ---\n246:NATIVE_ALIAS = {\n265:CONFIG_SCHEMA = {\n281:def default_config():\n282:    return {k: v[\"default\"] for k, v in CONFIG_SCHEMA.items()}\n286:    \"\"\"读取探索配置 explore_config.json，缺省键补默认值。v19：单源化 snake 键 + 清理嵌套 config 副本。\"\"\"\n287:    cfg = load_json(os.path.join(share, \"config\", \"explore_config.json\"), {})\n290:    merged = default_config()\n300:    for _nk, _pk in NATIVE_ALIAS.items():\n309:def save_config(share, updates):\n310:    \"\"\"合并写入探索配置 explore_config.json，保留 configVersion；按 schema 做类型转换。\n312:    path = os.path.join(share, \"config\", \"explore_config.json\")\n316:    _rev = {_p: _n for _n, _p in NATIVE_ALIAS.items()}\n320:        meta = CONFIG_SCHEMA.get(k)\n326:        elif k in NATIVE_ALIAS:\n327:            cfg[NATIVE_ALIAS[k]] = v\n2582:            self._send(200, {\"ok\": True, \"config\": load_config(self._share()), \"schema\": CONFIG_SCHEMA})\n2986:        if path == \"/api/config/save\":\n3084:            cfg = save_config(self._share(), updates)\n3113:        elif path == \"/api/config/save\":\n3114:            cfg = save_config(self._share(), data)\n4533:    cfg = save_config(share, upd)\n4550:    save_config(share, {\"schedule\": clean})\n4887:        if key not in CONFIG_SCHEMA:\n4891:                cfg = save_config(share, {key: val})\n4899:        if cfg_key and cfg_key in CONFIG_SCHEMA:\n4901:                save_config(share, {cfg_key: bool(val)})\n5982:    save_config(share, {\"schedule\": slots})\n6034:            save_config(self._share(), {\"evolve_schedule_enabled\": bool(body.get(\"enabled\", True))})\n6055:    {\"name\": \"set_explore_config\", \"description\": \"写探索配置 explore_config.json（写），updates 为键值对\",\n6057:     \"fn\": lambda share, args: {\"ok\": True, \"config\": save_config(share, args.get(\"updates\") or {})}},\n6060:     \"fn\": lambda share, args: {\"ok\": True, \"enabled\": bool(save_config(share, {\"enabled\": bool(args.get(\"enabled\"))}).get(\"enabled\"))}},\n6140:    cfg = save_config(share, {\"enabled\": en})\n6141:    return {\"ok\": True, \"enabled\": bool(cfg.get(\"enabled\")), \"applied\": \"explore_config.json#enabled\"}\n7590: \"set_explore_config\":\"保存探索层配置\",\n--- CFG_FIELD_CONSUMERS ---\nregistryEnabled 2\nselfReportEnabled 2\nfeatureAdapterEnabled 2\ntermuxBridgeEnabled 2\nversionAdapterEnabled 2\nrailHumanAck 2\nautoResearchEnabled 3\nSW_IMPL5_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T01:15:12Z",
+    "elapsed_ms": 366,
+    "cmd_sha256": "0109989c0c075aad",
+    "cmd_len": 707,
+    "cmd_head": "echo SW_IMPL5_BEGIN; H=/data/data/com.termux/files/home; D=$"
+  }
+}
