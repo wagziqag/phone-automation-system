@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163N_BEGIN]; echo [V163N_BEGIN]; python3 - <<'PY'\nimport os\nq=os.path.expanduser(\"~\")+\"/zt-src/gradle.properties\"\ns=open(q,encoding=\"utf-8\").read()\ns2=s.replace(\"compileSdkVersion=36 // FIX_V163D\",\"# FIX_V163D aligned to installed android-36\\ncompileSdkVersion=36\")\nopen(q,\"w\",encoding=\"utf-8\").write(s2)\nprint(\"[NEW]\",os.path.getsize(q))\nfor z in s2.splitlines():\n if \"SdkVersion\" in z or \"FIX_V163D\" in z:print(\"[L]\",z.strip())\nPY\necho [V163N_END]; echo [V163N_END]; echo END"
+}
