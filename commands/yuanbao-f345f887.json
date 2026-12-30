@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V172G_BEGIN]; python3 -c \"\nimport shutil\np=\\\"$HOME/capsule/src/com/lx04/capsule/BootReceiver.java\\\"\nshutil.copy(p,p+\\\".bak_v172b\\\")\ns=open(p).read()\nold=\\\"c.startActivity(t);\\\"\nnew=\\\"Bridge.log(c, \\\\\\\"boot termux revive skipped: ZT owns autostart\\\\\\\");\\\"\nn=s.count(old)\nprint(\\\"[MATCH]\\\",n)\nprint(\\\"[CANDS]\\\",[L.strip()[:100] for L in s.splitlines() if \\\"startActivity\\\" in L][:5])\nprint(\\\"[RESULT]\\\", open(p,\\\"w\\\").write(s.replace(old,new)) if n==1 else \\\"SKIP\\\")\n\"; echo [SRC]; grep -n \"revive skipped\" $HOME/capsule/src/com/lx04/capsule/BootReceiver.java; echo [BUILD]; cd $HOME/capsule; PATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > build_run_v172b.log 2>&1; echo [RC] $?; tail -10 build_run_v172b.log; echo [APK]; sha256sum build/capsule.apk; echo END",
+  "cmd": "echo [V172G_BEGIN]; python3 -c \"\nimport shutil\np=\\\"$HOME/capsule/src/com/lx04/capsule/BootReceiver.java\\\"\nshutil.copy(p,p+\\\".bak_v172b\\\")\ns=open(p).read()\nold=\\\"c.startActivity(t);\\\"\nnew=\\\"Bridge.log(c, \\\\\\\"boot termux revive skipped: ZT owns autostart\\\\\\\");\\\"\nn=s.count(old)\nprint(\\\"[MATCH]\\\",n)\nprint(\\\"[CANDS]\\\",[L.strip()[:100] for L in s.splitlines() if \\\"startActivity\\\" in L][:5])\nprint(\\\"[RESULT]\\\", open(p,\\\"w\\\").write(s.replace(old,new)) if n==1 else \\\"SKIP\\\")\n\"; echo [SRC]; grep -n \"revive skipped\" $HOME/capsule/src/com/lx04/capsule/BootReceiver.java; echo [BUILD]; cd $HOME/capsule; PATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > build_run_v172b.log 2>&1; echo [RC] $?; tail -10 build_run_v172b.log; echo [APK]; sha256sum build/capsule.apk; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 180,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T23:10:58Z",
+  "request_id": "f345f887-2fe8-4124-abc2-8de0c1bc3f08"
+}
