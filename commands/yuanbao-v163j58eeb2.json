@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163J_BEGIN]; echo [V163J_BEGIN]; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build4_v163.log; setsid bash -c 'cd $HOME/zt-src; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build4_v163.log; echo \"[B4_BEGIN] $(date)\" > $L; $PREFIX/bin/gradle assembleDebug --offline --no-daemon >> $L 2>&1; echo \"[B4_RC] $?\" >> $L; echo \"[B4_END] $(date)\" >> $L' >/dev/null 2>&1 </dev/null & echo \"[LAUNCHED] pid=$!\"; sleep 3; tail -n 6 $L 2>/dev/null; echo [V163J_END]; echo [V163J_END]; echo END"
+}
