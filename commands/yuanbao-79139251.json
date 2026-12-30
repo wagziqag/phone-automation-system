@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V169E_BEGIN]; echo [B8]; timeout 8 sed -n 1,60p $HOME/capsule/build8.sh; echo [MF]; timeout 8 grep -nE \"uses-permission|activity|service|receiver\" $HOME/capsule/AndroidManifest.xml | head -35; echo END",
+  "cmd": "echo [V169E_BEGIN]; echo [B8]; timeout 8 sed -n 1,60p $HOME/capsule/build8.sh; echo [MF]; timeout 8 grep -nE \"uses-permission|activity|service|receiver\" $HOME/capsule/AndroidManifest.xml | head -35; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:16:50Z",
+  "request_id": "79139251-19b3-4e0f-8b39-051b5ebec972"
+}
