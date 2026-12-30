@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo S2R_BEGIN; L=/data/data/com.termux/files/home/Sesame-AG/backup/reg_probe.log; timeout 10 sed -n \"46,86p\" $L </dev/null 2>/dev/null | LC_ALL=C tr -cd \"\\11\\12\\15\\40-\\176\"; echo S2R_END",
+  "cmd": "echo S2R_BEGIN; L=/data/data/com.termux/files/home/Sesame-AG/backup/reg_probe.log; timeout 10 sed -n \"46,86p\" $L </dev/null 2>/dev/null | LC_ALL=C tr -cd \"\\11\\12\\15\\40-\\176\"; echo S2R_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:15:31Z",
+  "request_id": "c93c8e31-0a14-4ef8-bab6-5aaf0307b8c9"
+}
