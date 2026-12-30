@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:21:07Z",
+  "schema_version": "2",
+  "cmd_id": "6a0b0005dad7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6a0b0005dad7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V169H_BEGIN]\n[BAK]\ne49e0af8770c5870b2ba9863e4c67de0  /data/data/com.termux/files/home/capsule/capsule.apk.bak_v169\n[BUILD]\n[RC] 0\n[TAIL]\ncp=/data/data/com.termux/files/home/android-sdk/platforms/android-34/android.jar:/data/data/com.termux/files/home/_vosk_classes.jar:/data/data/com.termux/files/home/_vosk_build/jna/classes.jar\n[1] aapt2 compile\n[2] aapt2 link\n[3] javac\nclasses: 253\n[4] d8 (tools 35)\n[4b] verify classes\n  OK   RecServer\n  OK   RecProbe\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 410758\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 06:21 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\n-rw-------. 1 u0_a264 u0_a264 418877 Dec 31 06:21 /data/data/com.termux/files/home/capsule/build/capsule.apk\n[SHA]\n7fdac73bbd4a6ae50dc25225eee85079f4610353396836bb2868cb83925e21d6  /data/data/com.termux/files/home/capsule/build/capsule.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:21:02Z",
+    "elapsed_ms": 12819,
+    "cmd_sha256": "0a2415a802a59b79",
+    "cmd_len": 453,
+    "cmd_head": "echo [V169H_BEGIN]; cp $HOME/capsule/build/capsule.apk $HOME"
+  }
+}
