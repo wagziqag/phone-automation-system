@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo V2CHK_BEGIN; timeout 25 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\";s=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V2 -->\");f=s[i:];q=chr(92)+\"n\";print(\"JOIN_NL\",f.count(\"join(\"+chr(39)+q+chr(39)+\")\"),\"JOIN_LIT\",f.count(\"join(\"+chr(39)+q+q+chr(39)+\")\"));print(\"LABELS\",f.count(\"查版本\"),f.count(\"一键体检\"),f.count(\"影子探测\"));print(\"SEG\",f.count(\"快捷操作\"),f.count(\"原页功能\"));print(\"COMBO\",f.count(\"combo(6)\"));print(\"QUERYSEL\",f.count(\"[data-tab=\"))' </dev/null 2>&1 | head -8; echo V2CHK_END",
+  "cmd": "echo V2CHK_BEGIN; timeout 25 python3 -c 'p=\"/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_ui.html\";s=open(p,errors=\"replace\").read();i=s.find(\"<!-- OPSCONSOLE_V2 -->\");f=s[i:];q=chr(92)+\"n\";print(\"JOIN_NL\",f.count(\"join(\"+chr(39)+q+chr(39)+\")\"),\"JOIN_LIT\",f.count(\"join(\"+chr(39)+q+q+chr(39)+\")\"));print(\"LABELS\",f.count(\"查版本\"),f.count(\"一键体检\"),f.count(\"影子探测\"));print(\"SEG\",f.count(\"快捷操作\"),f.count(\"原页功能\"));print(\"COMBO\",f.count(\"combo(6)\"));print(\"QUERYSEL\",f.count(\"[data-tab=\"))' </dev/null 2>&1 | head -8; echo V2CHK_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T06:29:10Z",
+  "request_id": "fea80d74-41bc-4c6c-ba4d-add3e79c3ce0"
+}
