@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V162J_BEGIN]; echo [V162J_BEGIN]; grep -nE 'kotlin|agp|classpath|plugins|version' $HOME/zt-src/build.gradle | head -18; echo [EXT]; find $HOME/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin -maxdepth 1 -name 'kotlin-android*' 2>/dev/null; echo [APK2]; ls -l $HOME/zt-src/app/src/main/assets/x11/*.apk 2>/dev/null; echo [V162J_END]; echo [V162J_END]; echo END"
+}
