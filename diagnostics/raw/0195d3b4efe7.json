@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T09:27:13Z",
+  "schema_version": "2",
+  "cmd_id": "0195d3b4efe7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0195d3b4efe7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V160C_BEGIN]\n[V160C_BEGIN]\n[MOT_N] 16 ['haru_g_idle.motion3.json', 'haru_g_m01.motion3.json', 'haru_g_m02.motion3.json', 'haru_g_m03.motion3.json', 'haru_g_m04.motion3.json', 'haru_g_m05.motion3.json', 'haru_g_m06.motion3.json', 'haru_g_m07.motion3.json', 'haru_g_m08.motion3.json', 'haru_g_m09.motion3.json', 'haru_g_m10.motion3.json', 'haru_g_m11.motion3.json', 'haru_g_m12.motion3.json', 'haru_g_m13.motion3.json', 'haru_g_m14.motion3.json', 'haru_g_m15.motion3.json']\n[MOT] haru_g_idle.motion3.json 21246 dur 10 fade None None curves 63 ids ['Opacity', 'ParamAngleX', 'ParamAngleY', 'ParamAngleZ', 'ParamArmLA', 'ParamArmLB', 'ParamArmRA']\n[MOT] haru_g_m01.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m02.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m03.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m04.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m05.motion3.json 14246 dur 2.03 fade 0.499 0.499 curves 63 ids ['Opacity', 'ParamAngleX', 'ParamAngleY', 'ParamAngleZ', 'ParamArmLA', 'ParamArmLB', 'ParamArmRA']\n[MOT] haru_g_m06.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m07.motion3.json 14821 dur 3.93 fade None None curves 63 ids ['Opacity', 'ParamAngleX', 'ParamAngleY', 'ParamAngleZ', 'ParamArmLA', 'ParamArmLB', 'ParamArmRA']\n[MOT] haru_g_m08.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m09.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m10.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m11.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m12.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m13.motion3.json 113 JSONDecodeError\n[MOT] haru_g_m14.motion3.json 20625 dur 3.03 fade None None curves 63 ids ['Opacity', 'ParamAngleX', 'ParamAngleY', 'ParamAngleZ', 'ParamArmLA', 'ParamArmLB', 'ParamArmRA']\n[MOT] haru_g_m15.motion3.json 13540 dur 5.33 fade None None curves 63 ids ['Opacity', 'ParamAngleX', 'ParamAngleY', 'ParamAngleZ', 'ParamArmLA', 'ParamArmLB', 'ParamArmRA']\n[V160C_END]\nEND\n[V160C_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T09:27:08Z",
+    "elapsed_ms": 5060,
+    "cmd_sha256": "cfb9cb133f2dd038",
+    "cmd_len": 941,
+    "cmd_head": "echo [V160C_BEGIN]; echo [V160C_BEGIN]; timeout 55 python3 -"
+  }
+}
