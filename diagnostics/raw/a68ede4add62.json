@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:27:58Z",
+  "schema_version": "2",
+  "cmd_id": "a68ede4add62",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a68ede4add62",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V144C_BEGIN]\n[V144C_BEGIN]\n[V144C_END]\nEND\n[V144C_END]\nEND\n",
+    "stderr": "/data/data/com.termux/files/usr/bin/sh: 6: soundbox: not found\n/data/data/com.termux/files/usr/bin/sh: 6: persist: not found\n/data/data/com.termux/files/usr/bin/sh: 8: hybrid | head -n 10\"],stdout=subprocess.PIPE,timeout=10).stdout.decode()[:350])\nprint(\"[TCP]\",subprocess.run([\"adb\",\"shell\",\"cat /proc/net/tcp | tail -n 12\"],stdout=subprocess.PIPE,timeout=10).stdout.decode()[:600])\n: not found\n  File \"<string>\", line 6\n    print(\"[MIIO_PROCS]\",subprocess.run([\"adb\",\"shell\",\"ps -A | grep -iE miio\n                                                       ^\nSyntaxError: unterminated string literal (detected at line 6)\n",
+    "timestamp": "2026-12-30T00:27:54Z",
+    "elapsed_ms": 115,
+    "cmd_sha256": "50fac083dd250d76",
+    "cmd_len": 1235,
+    "cmd_head": "echo [V144C_BEGIN]; echo [V144C_BEGIN]; timeout 50 python3 -"
+  }
+}
