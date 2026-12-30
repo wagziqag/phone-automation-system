@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo DH1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo SRVDEG=$(timeout 8 grep -c degrade_reason $D/explore_server.py </dev/null 2>/dev/null); for R in logs/analyze rpc/capture/analyze evolve/error_fix; do echo -n \"$R = \"; timeout 15 curl -s -m 12 -w \" [%{http_code}]\" http://127.0.0.1:9527/api/$R </dev/null 2>/dev/null | head -c 230; echo; done; echo SU=$(timeout 8 id </dev/null 2>/dev/null | cut -c1-40); echo S9LOG=$(timeout 8 ls -d /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/log 2>/dev/null || echo MISSING); echo S9SCR=$(timeout 8 ls -d /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/scripts 2>/dev/null || echo MISSING); echo DH1_END",
+  "cmd": "echo DH1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG/serve-debug; echo SRVDEG=$(timeout 8 grep -c degrade_reason $D/explore_server.py </dev/null 2>/dev/null); for R in logs/analyze rpc/capture/analyze evolve/error_fix; do echo -n \"$R = \"; timeout 15 curl -s -m 12 -w \" [%{http_code}]\" http://127.0.0.1:9527/api/$R </dev/null 2>/dev/null | head -c 230; echo; done; echo SU=$(timeout 8 id </dev/null 2>/dev/null | cut -c1-40); echo S9LOG=$(timeout 8 ls -d /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/log 2>/dev/null || echo MISSING); echo S9SCR=$(timeout 8 ls -d /storage/emulated/999/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/scripts 2>/dev/null || echo MISSING); echo DH1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:38:54Z",
+  "request_id": "c2c485c5-9f32-4e47-9694-5f7e42d3beeb"
+}
