@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P114M_BEGIN; echo ASSETS; ls -l $HOME/capsule/assets/ 2>/dev/null|head -20|base64 -w0; echo; echo CNT; find $HOME/capsule/assets -type f 2>/dev/null|wc -l; echo CLEAN; ls -l $HOME/capsule_clean_v105/ 2>/dev/null|head -10|base64 -w0; echo; echo YB_P114M_END; echo YB_P114M_SEND_END",
+  "cmd": "echo YB_P114M_BEGIN; echo ASSETS; ls -l $HOME/capsule/assets/ 2>/dev/null|head -20|base64 -w0; echo; echo CNT; find $HOME/capsule/assets -type f 2>/dev/null|wc -l; echo CLEAN; ls -l $HOME/capsule_clean_v105/ 2>/dev/null|head -10|base64 -w0; echo; echo YB_P114M_END; echo YB_P114M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:19:03Z",
+  "request_id": "ccfc6479-54cb-4852-aeba-7a263aaa0ac7"
+}
