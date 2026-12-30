@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V170A_BEGIN]; echo [DEV]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep -E \\\"versionCode|versionName|firstInstallTime|lastUpdateTime\\\"\" 2>/dev/null; echo [SIGN_DEV]; timeout 10 sh -c \"adb pull /data/app/com.lx04.capsule-dqhtmeYNaKXhE2pyXyQT5w==/base.apk \\$HOME/capsule/device_base_pre_v170.apk 2>&1 | tail -2\"; echo [ROLLBACK]; timeout 8 sh -c \"ls -l \\$HOME/capsule/device_base_pre_v170.apk\"; echo [NEW]; timeout 8 sh -c \"ls -l \\$HOME/capsule/build/capsule.apk; sha256sum \\$HOME/capsule/build/capsule.apk\"; echo [ID]; timeout 6 adb shell id 2>/dev/null; echo END",
+  "cmd": "echo [V170A_BEGIN]; echo [DEV]; timeout 8 adb shell \"dumpsys package com.lx04.capsule | grep -E \\\"versionCode|versionName|firstInstallTime|lastUpdateTime\\\"\" 2>/dev/null; echo [SIGN_DEV]; timeout 10 sh -c \"adb pull /data/app/com.lx04.capsule-dqhtmeYNaKXhE2pyXyQT5w==/base.apk \\$HOME/capsule/device_base_pre_v170.apk 2>&1 | tail -2\"; echo [ROLLBACK]; timeout 8 sh -c \"ls -l \\$HOME/capsule/device_base_pre_v170.apk\"; echo [NEW]; timeout 8 sh -c \"ls -l \\$HOME/capsule/build/capsule.apk; sha256sum \\$HOME/capsule/build/capsule.apk\"; echo [ID]; timeout 6 adb shell id 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T22:29:14Z",
+  "request_id": "0a74bc77-e6b0-4d96-b9fe-f4ce8b5b0548"
+}
