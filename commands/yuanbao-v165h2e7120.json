@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165H_BEGIN]; echo [V165H_BEGIN]; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build9_v165.log; setsid bash -c 'cd $HOME/zt-src; export PATH=$PREFIX/bin:$PATH; L=$HOME/zt_build9_v165.log; echo \"[B9_BEGIN] $(date)\" > $L; timeout 600 $PREFIX/bin/gradle assembleDebug --offline --no-daemon --max-workers=1 --no-parallel -Dkotlin.daemon.jvm.options=-Xmx384m >> $L 2>&1; echo \"[B9_RC] $?\" >> $L; echo \"[B9_END] $(date)\" >> $L' >/dev/null 2>&1 </dev/null & echo \"[LAUNCHED] pid=$!\"; sleep 2; tail -n 3 $L 2>/dev/null; echo [V165H_END]; echo [V165H_END]; echo END"
+}
