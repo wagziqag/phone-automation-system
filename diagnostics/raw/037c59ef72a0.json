@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:05:03Z",
+  "schema_version": "2",
+  "cmd_id": "037c59ef72a0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "037c59ef72a0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V165N_BEGIN]\n[V165N_BEGIN]\n[SKILL]\n20:| 18920 | MI9 | linkd 双向单通道：上行 PCM 字节、下行 `SAY <文本>` |\n26:进程：LX04 侧 `lxtap.py` 只上行、`pcm_stream.py` 只下行且是 **SAY 的唯一消费者**（由 `pcmd.sh` 守护）；MI9 侧 `linkd.py` 是唯一编排者。\n35:4. **播放器必须有守护**。`pcmd.sh`：pid 文件 + `kill -0` 判活 + 5s 轮询 + `setsid` 拉起；开机脚本只调守护，不裸起播放器（裸起挂了就整链失声）。\n55:H=/data/data/com.termux/files/home; tail -n 20 $H/linkd.log\n70:| `linkd.py` | 反向脚本还原并核对字节数，或用带时间戳的 `.bak_<标签>_<HHMMSS>` |\n72:| `90-pcm.sh` | 改回裸起播放器；`pcmd.sh` 留着无害 |\n82:- `scripts/pcmd.sh` — 播放器自愈守护\n85:- `scripts/askprobe.py` — 绕过麦克风直接向 linkd 发 ASK，验证回复与出声\n[PY]\n-rw-------. 1 u0_a264 u0_a264 23155 Dec 30 13:34 /data/data/com.termux/files/home/linkd.py\n[V165N_END]\n[V165N_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:04:57Z",
+    "elapsed_ms": 58,
+    "cmd_sha256": "c13c86484b9d50b2",
+    "cmd_len": 301,
+    "cmd_head": "echo [V165N_BEGIN]; echo [V165N_BEGIN]; echo [SKILL]; grep -"
+  }
+}
