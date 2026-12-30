@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V163M_BEGIN]; echo [V163M_BEGIN]; python3 - <<'PY'\nimport os,shutil\nq=os.path.expanduser(\"~\")+\"/zt-src/gradle.properties\"\ns=open(q,encoding=\"utf-8\").read()\nif \"FIX_V163D\" in s:print(\"[SKIP] applied\");raise SystemExit\nb=q+\".bak_v163d\"\nif not os.path.isfile(b):shutil.copy2(q,b)\ns2=s.replace(\"compileSdkVersion=37\",\"compileSdkVersion=36 // FIX_V163D\")\nif s2==s:print(\"[NOOP]\");raise SystemExit(2)\nopen(q,\"w\",encoding=\"utf-8\").write(s2)\nprint(\"[BAK]\",os.path.getsize(b),\"[NEW]\",os.path.getsize(q))\nfor z in s2.splitlines():\n if \"SdkVersion\" in z:print(\"[L]\",z.strip())\nPY\necho [V163M_END]; echo [V163M_END]; echo END"
+}
