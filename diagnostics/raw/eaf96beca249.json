@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T21:39:27Z",
+  "schema_version": "2",
+  "cmd_id": "eaf96beca249",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eaf96beca249",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "DH1_BEGIN\nSRVDEG=3\nlogs/analyze = {\"ok\": true, \"degraded\": false, \"degrade_roots\": [], \"degrade_reason\": \"\", \"total\": 55, \"by_kind\": {\"OTHER\": 34, \"EVO\": 16, \"ERROR\": 4, \"CAPTURE\": 1}, \"capture\": [{\"kind\": \"CAPTURE\", \"file\": \"rpc_observations.jsonl\", \"dir\": \"/stat\nrpc/capture/analyze = {\"ok\": true, \"readable\": true, \"degraded\": false, \"degrade_reason\": \"\", \"lines_scanned\": 39029, \"ok_n\": 30572, \"err\": 8457, \"unknown\": 1748, \"error_class\": {\"EMPTY_RESPONSE\": 6627, \"UNKNOWN\": 1461, \"RPC_UNSUPPORTED\": 13}, \"top_err\nevolve/error_fix = {\"ok\": true, \"ts\": 1798666764239, \"source_count\": 287, \"candidates\": [{\"id\": \"capture:alipay.antforest.forest.h5.queryFriendHomePage\", \"hits\": 0, \"obs_total\": 1392, \"obs_err\": 751, \"stage\": \"shadow_only\", \"action\": \"proposal_only\"\nSU=uid=10264(u0_a264) gid=10264(u0_a264) gr\nS9LOG=MISSING\nS9SCR=MISSING\nDH1_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T21:39:24Z",
+    "elapsed_ms": 4141,
+    "cmd_sha256": "4c21b32fe7cc7e33",
+    "cmd_len": 739,
+    "cmd_head": "echo DH1_BEGIN; D=/data/data/com.termux/files/home/Sesame-AG"
+  }
+}
