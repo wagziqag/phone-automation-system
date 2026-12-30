@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FX4_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\necho SEG_A\ntimeout 10 sed -n '1812,1885p' $D </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'\necho SEG_B\ntimeout 10 sed -n '2600,2615p' $D </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'\necho FX4_END",
+  "cmd": "echo FX4_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/serve-debug/explore_server.py\necho SEG_A\ntimeout 10 sed -n '1812,1885p' $D </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'\necho SEG_B\ntimeout 10 sed -n '2600,2615p' $D </dev/null 2>/dev/null | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'\necho FX4_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:40:26Z",
+  "request_id": "2a057ef6-8756-4c81-9bac-934fe1f0c21f"
+}
