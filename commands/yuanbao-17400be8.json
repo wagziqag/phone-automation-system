@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P100E_BEGIN; echo DESKC; curl -s --max-time 4 http://192.168.43.103:18917/desk|wc -c; echo JOINTS; curl -s --max-time 4 http://192.168.43.103:18917/desk|grep -oE \"walkPhase|legF|legB|armF|armB|gazeTX|gazeTY|mouthOpen|speakStart|bob|joint|bone|limb|drawWorld|world.json|mode|poll|bubble|canvas\"|sort|uniq -c|base64 -w0; echo; echo WORLDE; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 260|base64 -w0; echo; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 150; echo; echo PATHS; timeout 12 adb exec-out \"ls /sdcard/LX04/*.html /sdcard/Android/data/com.lx04.capsule/files/*.html /data/data/com.lx04.capsule/files/*.html 2>/dev/null|base64 -w0\"; echo; echo RES; timeout 12 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null|head -12|base64 -w0\"; echo; echo YB_P100E_END; echo YB_P100E_SEND_END",
+  "cmd": "echo YB_P100E_BEGIN; echo DESKC; curl -s --max-time 4 http://192.168.43.103:18917/desk|wc -c; echo JOINTS; curl -s --max-time 4 http://192.168.43.103:18917/desk|grep -oE \"walkPhase|legF|legB|armF|armB|gazeTX|gazeTY|mouthOpen|speakStart|bob|joint|bone|limb|drawWorld|world.json|mode|poll|bubble|canvas\"|sort|uniq -c|base64 -w0; echo; echo WORLDE; curl -s --max-time 3 http://192.168.43.103:18917/world|head -c 260|base64 -w0; echo; echo DEV; curl -s --max-time 3 http://192.168.43.103:18917/dev|head -c 150; echo; echo PATHS; timeout 12 adb exec-out \"ls /sdcard/LX04/*.html /sdcard/Android/data/com.lx04.capsule/files/*.html /data/data/com.lx04.capsule/files/*.html 2>/dev/null|base64 -w0\"; echo; echo RES; timeout 12 adb exec-out \"ls /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null|head -12|base64 -w0\"; echo; echo YB_P100E_END; echo YB_P100E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:18:31Z",
+  "request_id": "17400be8-8be4-4d53-906b-d5d681dcfcb0"
+}
