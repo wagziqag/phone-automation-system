@@ -1,7 +1,7 @@
 {
   "schema_ver": 2,
-  "checkpoint_id": "ckpt_20261230_085x_v89",
-  "updated_at": "2026-12-30 08:5x CST (v89 dual-device voice conflict fold)",
+  "checkpoint_id": "ckpt_20261230_092x_v90",
+  "updated_at": "2026-12-30 09:2x CST (v90 kw1 fix + voice conflict followup fold)",
   "updated_by": "yuanbao (single-writer fold)",
   "authority": "MI9 thinks/generates/stores; LX04 only collects/renders/executes/reports. GitHub is Yuanbao's only read-write surface; Gitee is relayed by Actions runner; MI9 only touches Gitee.",
   "pointer_note": "This file is the SINGLE authoritative resume point. Any model/session MUST read it first and continue from step_index, never restart from zero.",
@@ -14,7 +14,7 @@
   "resume": {
     "step_index": 10,
     "resume_from": "S1 呈现层（补 LXVoice / 关 AUTO_MUTE / learn.on=true / l2d.on=1）",
-    "next_action": "DUAL-DEVICE CONFLICT ATLAS STAMPED (v89, see contract.conflict_v89 / conflict_atlas_v89 / next_v89): FIRST full-chain wake2say 0.91s is REPLAY-DRIVEN (MI9 local 127.0.0.1 accelerated wav, pcm N frames 600/37s) NOT real human => SOLE P0 STILL NOT GREEN; chain physically proven to run. 4 ear sets / 4 mouth faces / 5 NATIVE_WAKE writers / 10 injection scripts contend ONE 18920 (global CLOCK + per-conn KWS stream, EV NATIVE_WAKE unconditionally bcasts empty-text reply stealing play face). Drift #10: v25.js tap-only + hook.conf retarget + tts_cfg max6/sid11 in 40min. 18920 raw TCP line NEVER curl/HTTP; LX04 ports absolute python3+http.client; mic.cfg source=6 [pending] do NOT change ALSA. NEXT MUTEX one-var-per-batch all need nod: N1 (ONLY first) USER real shout 小爱同学/豆包豆包 -> NEW-mark 4-column readback (WAKE / ASR ...|...s / SAY -> wake2say / PLAY cached / pcm.raw growth / 19050 hits) = sole P0 acceptance, cloud CANNOT shout, do NOT fake via /play; N2 converge injection sources; N3 unify KWS; N4 NATIVE_WAKE single writer + guard empty bcast; N5 self-drive/real-human lease; N6 play single-writer priority; N7 drift governance (v25 MANIFEST, pid+script_sha12, observed_at, schema_ver=2 preserve). Probes ULTRA-SHORT+SERIAL, base64 -w0, line-based head -N, no-mark NEW-mark refill NOT replay. Read state/CONFIG_INDEX.json sections 8-43 before ANY config work. Sole P0: shout->speak->understood and replied.",
+    "next_action": "KW1 FILE-STATE FIXED + CONFLICT FOLLOWUP (v90, see contract.fix_v90 / flip_v90 / hard_conflict_v90 / drift_v90 / next_v90): v89 headline NATIVE_WAKE unconditional empty-bcast BUG was ALREADY FIXED by concurrent domain (triple guard in linkd.py 8118B), so this round fixed the OTHER case: kw1.txt @小爱同学 3->2 lines with .bak_YB96_20261230 rollback, independently rechecked. FILE FIX != RUNTIME (kwsd2 reload unconfirmed). Conflict UPGRADED to bcast->3 conns + LX EV PLAY real playback; \"ASR 我的知道\" identical twice => injected stream, sole P0 STILL NOT GREEN. Injection migrated 127.0.0.1->192.168.43.103 1:1; drift #11 tts_cfg edge/max6/sid11. NEXT MUTEX one-var-per-batch all need nod: N1 (ONLY first) USER real shout -> NEW-mark 4-col readback (WAKE/ASR/SAY wake2say/LX EV PLAY + hb active + 19050 hits + pcm.raw) = sole P0 acceptance, cloud CANNOT shout, do NOT fake via /play; N2 bcast->DIRECTED; N3 identify 3 conns + 10 injection scripts; N4 converge 5 NATIVE_WAKE writers; N5 kw1 runtime recheck; N6 drift governance. 18920 raw TCP PING only NEVER curl/HTTP; probes ULTRA-SHORT+SERIAL, base64 -w0, line-based head -N, no-mark NEW-mark refill NOT replay. Read state/CONFIG_INDEX.json sections 8-44 before ANY config work. Sole P0: shout->speak->understood and replied.",
     "do_not_replay": "timeout != not-executed; unknown never replay; any already-executed command must not be resent",
     "p0": "喊一声 → 有声应答 → 听懂并回应，可复现稳定；任何优化不得挤占",
     "p0_physical_precondition": "ALREADY SATISFIED (see real_state.audio_route)"
@@ -247,7 +247,9 @@
     "v88_stamped": "12-30 06:56-07:15 CST: 18920 raw TCP PING->PONG (curl /health 000 = criterion error); linkd.py 3780B@06:51 resident KWS+ASR, 07:02:29 vad early-stop (FRAME 1600/100ms MIN_SEC .7 MAX_SEC 5.0), wake2say timer; linkd.log conn from 192.168.43.103:53256 + repeated reconnects + SAYB -> 我在听/在; pcm_stream.py /data/local/tmp/ 3633B@07:05 CACHE=/sdcard/LX04/tts/cache 224 wav 9292KB (12-28 17:31..12-30 07:02), PLAY=18911/play?path= SAY=18912/say?text=; /sdcard/MiKO/cache/ absent, /sdcard/MiKO/pcm.raw absent; v24.js 14953B@06:27, hook.conf v24.js/V24_READY; LX04 local 18911 200/18912 404/18916 200/18917 200; kwswake.py 4155B@06:32 asrsrv.py 2187B@06:28; MI9 18919/health 000; reply.json MISS; 19050 hits=0",
     "v88_pending": "real-human shout + 4-column readback (N1); wake2say / PLAY cached measured values; <1s hit-branch verification; reply.json path; 18919 raw TCP face; steady-connection long-run; sole P0 real wake/reply",
     "v89_stamped": "12-30 08:29-08:52 CST: linkd.log WAKE 豆包豆包 / ASR 不同意|0.05s / SAY -> 在 wake2say 0.91s / NATIVE_WAKE #1 xiaoai-test / pcm 11400 frames(1140s audio) from 127.0.0.1; linkd 08:28:04 restart; MI9 ports 18901/18914/18915/18918/18931/18201/18921/19050=200, 18919=000, 18920=000(raw TCP PING->PONG), 15 python3; LX04 18911 200/18912 404/18916 200/18917 200, hb rms=2 state=zero, seg_094321.pcm, pcm.raw ABSENT, cache 225 wav; 19050 chunks=9216 hits=0; kw1.txt 3 lines @小爱同学; keywords.txt clean 豆包; hook.conf v25.js/V25_READY, v25.js 1209B@08:44, frida16 22312; tts_cfg auto/max6/sid11",
-    "v89_pending": "real-human shout + 4-column readback (N1); 18919 raw TCP face vs kwswake.py; mic.cfg source=6 vs v78 Analog MIC; which of 10 injection scripts are resident; steady-connection long-run; PLAY cached measured on real turn; sole P0 real wake/reply"
+    "v89_pending": "real-human shout + 4-column readback (N1); 18919 raw TCP face vs kwswake.py; mic.cfg source=6 vs v78 Analog MIC; which of 10 injection scripts are resident; steady-connection long-run; PLAY cached measured on real turn; sole P0 real wake/reply",
+    "v90_stamped": "12-30 09:11-09:22 CST: kw1.txt 2 lines (bak_YB96_20261230 108B); linkd.py 8118B@08:28:00 with triple guard; linkd.log WAKE 豆包豆包 x2 / ASR 我的知道 0.05s x2 / broadcast SAY to 3 conn(s) x2 / SAY -> 在 wake2say 1.05s&0.83s / LX EV PLAY 72&59 / pcm 2400 frames(240s audio) from 192.168.43.103 1:1 / SRC 161 vs 6 / CNT 114; hb rms=0 peak=0 state=unknown quiet=14354; pcm.raw ABSENT; 19050 chunks=10366 hits=0 last_rms=45.2; 18920 PING->PONG; tts_cfg edge/max6/sid11; hook.conf v25.js/V25_READY",
+    "v90_pending": "real-human shout + 4-column readback (N1); kw1 runtime effect (kwsd2 reload); LX EV PLAY numeric meaning; 3 conns identity; which of 10 injection scripts resident; native_say.on existence; 18919 raw TCP face; mic.cfg source=6 vs v78; sole P0 real wake/reply"
   },
   "ledger": {
     "tier": "[盖章] true-device receipts / [已翻案] overturned / [他源待核] unverified / [设计态] not landed / [目标形态] not wired",
@@ -880,10 +882,22 @@
       "v88_双端Termux直连链路核实与预缓存早停裁决.md",
       "三链唤醒穷举与极速实时语音交互深度研究报告.md",
       "state/CONFIG_INDEX.json section_43"
+    ],
+    "fix_v90": "ONE device action: kw1.txt 3->2 lines by head -2, backup /data/data/com.termux/files/home/asr/kw/kw1.txt.bak_YB96_20261230 108B, independent NEW-mark recheck (7e427cb8e5c5) N=2 + identical b64; ROLLBACK cp -p bak kw1.txt. grep -ac xiaoai = FALSE NEGATIVE on both (pinyin-token spaced); valid evidence = 3->2 + full b64 diff. FILE-STATE FIX != RUNTIME (10th instance): kwsd2 reload unconfirmed; MI9 keywords.txt / 19050 D3c / NATIVE_WAKE xiaoai-test untouched",
+    "flip_v90": "v89 headline BUG ALREADY FIXED by concurrent domain: linkd.py 8118B@08:28:00 (was 3780B), :195 triple guard os.path.exists(NATIVE_ON=HOME+\"/native_say.on\") and gap_kws>3.0 and now-SH[\"say\"]>60.0 before :196 bcast(SAY reply_for(\"\")); bcast :77 with CLOCK :86 sets SH[\"say\"]; SH :73 {kws,native,say,native_n}. v89 N4 guard part AUTO-CLOSED, only 5 NATIVE_WAKE writers convergence left. Do NOT re-fix",
+    "hard_conflict_v90": "bcast is BROADCAST not directed, two paths :164 and :207; linkd.log 09:13:26 + 09:15:55 \"broadcast SAY to 3 conn(s)\" + \"LX EV PLAY 72/59\" => 3 conns receive SAME reply, LX04 REALLY executed playback (beyond v89 wake2say-only). wake2say 0.91/1.05/0.83s all <1.5s but NOT promise values. \"ASR 我的知道\" IDENTICAL twice, \"WAKE 豆包豆包\" repeated, hb rms=0 state=unknown, pcm.raw absent, 19050 hits=0 => injected stream NOT real human, sole P0 STILL NOT GREEN",
+    "drift_v90": "DRIFT #11 within 10min: tts_cfg auto/max6/sid11 -> edge/max6/sid11 (09:12); linkd.py 3780->8118B guard version; pcm source from 127.0.0.1 (161 history lines, 1.6x accelerated) -> 192.168.43.103 (6 lines, current 1:1 600 frames/60s); hook.conf v25.js/V25_READY unchanged. 18920 PING->PONG 3x; /health=000 criterion error #9 strictly not used",
+    "next_v90": "MUTEX one-var-per-batch all nod: N1 (ONLY first) REAL-HUMAN shout -> NEW-mark 4-col readback (WAKE / ASR / SAY wake2say / LX EV PLAY) + hb active? + 19050 hits + pcm.raw = SOLE P0 acceptance, CANNOT be done by cloud, do NOT fake via /play; N2 bcast->DIRECTED (SAY only owning conn, .bak+compile+precise restart) MUTEX N1; N3 read-only identify 3 conns + which of 10 _loop*/inject* scripts resident, no killing; N4 converge 5 NATIVE_WAKE writers to 1 (guard done, single-writer left); N5 kw1 runtime recheck kwsd2 loaded 2-line table; N6 drift governance (edge observed_at, v25 MANIFEST, pid+script_sha12) inherits v72. DO NOT new port/daemon/framework/recompile/boot/Magisk/ALSA gain (mic.cfg source=6 pending)/audio-over-MQTT/curl-18920",
+    "v72_hard_inherit_v90": "config/manifest MUST explicit whitelist + unknown-key PRESERVE + schema_ver/cfg_hash/observed_at; L2/L4 split; unchanged",
+    "guard_v90": "P96 10 batches (6/6 content ok, no-mark refilled NOT replayed), EXACTLY ONE device action (kw1 fix), all else read-only; ultra-short+serial, base64 -w0, line-based head -N, 18920 raw socket PING only; evidence-first-nod-later active",
+    "design_index_v90_files": [
+      "v90_修复kw1回归项与语音冲突续排查.md",
+      "v89_MI9与LX04语音交互冲突排查报告.md",
+      "state/CONFIG_INDEX.json section_44"
     ]
   },
   "ledger_path": "state/EVENTS.jsonl",
-  "ledger_offset": 91,
+  "ledger_offset": 92,
   "expected_sha": "<fill from Contents API GET on write; never hardcode>",
   "resource_parser": "ENTIRE channel unavailable (private + public + share pages + tokenized git URL all fail). No URL parse result is evidence.",
   "verify": {
@@ -974,6 +988,7 @@
     "v86": "21 READ-ONLY batches 19 ok + 1 no-mark refill, repo sync ONLY; probe criterion self-corrected H->M; no voice no replay",
     "v87": "16 batches 12 ok + 4 no-mark pending refills, 2 real landings with sha verify/rollback, repo sync ONLY; no voice no brain.txt write no replay of write commands",
     "v88": "13/13 ok, zero device action, repo sync ONLY, no replay of write commands",
-    "v89": "12/12 ok (4 no-mark pending NOT replayed), zero device action, repo sync ONLY"
+    "v89": "12/12 ok (4 no-mark pending NOT replayed), zero device action, repo sync ONLY",
+    "v90": "6/6 content ok (no-mark refilled NOT replayed), 1 device action (kw1 fix), repo sync ONLY"
   }
 }
