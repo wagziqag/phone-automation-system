@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T05:18:08Z",
+  "schema_version": "2",
+  "cmd_id": "6eba70e2d2d0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6eba70e2d2d0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V151D_BEGIN]\n[V151D_BEGIN]\n[IDX] devbus.py 1750 mqtt 1 device 0 topic 4 section48 False\n[IDX] start-gateways.sh 6179 mqtt 3 device 0 topic 0 section48 True\n[V151D_END]\nEND\n[V151D_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T05:18:01Z",
+    "elapsed_ms": 77,
+    "cmd_sha256": "5f500fa0f62b7154",
+    "cmd_len": 512,
+    "cmd_head": "echo [V151D_BEGIN]; echo [V151D_BEGIN]; timeout 45 python3 -"
+  }
+}
