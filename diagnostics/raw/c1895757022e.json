@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T10:45:31Z",
+  "schema_version": "2",
+  "cmd_id": "c1895757022e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c1895757022e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P106B_BEGIN\nW\nD\nS\n0\nP\nPONG\nK\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 11813, \"hits\": 0, \"last_rms\": 267.1, \"vad_rms\": 600}L\n1\nYB_P106B_END\nYB_P106B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T10:45:24Z",
+    "elapsed_ms": 278,
+    "cmd_sha256": "6677d46e6413e184",
+    "cmd_len": 638,
+    "cmd_head": "echo YB_P106B_BEGIN; echo W; curl -s --max-time 3 http://192"
+  }
+}
