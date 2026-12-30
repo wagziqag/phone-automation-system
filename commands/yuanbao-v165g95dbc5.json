@@ -1,0 +1,4 @@
+{
+  "schema_version": "2",
+  "command": "echo [V165G_BEGIN]; echo [V165G_BEGIN]; ls -l $HOME/zt_build8_v165.log; grep -c '^> Task' $HOME/zt_build8_v165.log; grep '^> Task' $HOME/zt_build8_v165.log | tail -2; grep -E 'B8_RC|B8_END|BUILD ' $HOME/zt_build8_v165.log | tail -3; find $HOME/zt-src/app/build -name '*.apk' -exec ls -l {} \\; 2>/dev/null | head -4; echo [V165G_END]; echo [V165G_END]; echo END"
+}
