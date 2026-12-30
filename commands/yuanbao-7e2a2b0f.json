@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo FX1_BEGIN\ntimeout 25 python3 -c '\nimport re,json\nH=\"/data/data/com.termux/files/home\"\nh=open(H+\"/.deep_tmp.html\",errors=\"replace\").read()\nm=list(re.finditer(r\"<script([^>]*)>\",h,re.I))\nprint(\"TAGS\",len(m))\nfor i in [2,25]:\n if i<len(m):\n  x=m[i];b=h[x.end():m[i+1].start() if i+1<len(m) else len(h)]\n  print(\"BLK\",i,\"OPEN\",x.group(1).strip().encode(\"ascii\",\"replace\").decode()[:150])\n  print(\"LEN\",len(b),\"HEAD\",b[:180].encode(\"ascii\",\"replace\").decode().replace(\"\\n\",\"|\"))\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"\ntry:\n r=json.load(open(S+\"/research_state.json\"))\n print(\"RSKEYS\",\",\".join(sorted(r.keys()))[:500])\nexcept Exception as e:print(\"RS\",\"NA\",str(e)[:60])\nprint(\"P68\",__import__(\"os\").path.exists(H+\"/Sesame-AG/serve-debug/state/alipay_probe.json\"))\n' </dev/null 2>&1 | head -16\necho FX1_END",
+  "cmd": "echo FX1_BEGIN\ntimeout 25 python3 -c '\nimport re,json\nH=\"/data/data/com.termux/files/home\"\nh=open(H+\"/.deep_tmp.html\",errors=\"replace\").read()\nm=list(re.finditer(r\"<script([^>]*)>\",h,re.I))\nprint(\"TAGS\",len(m))\nfor i in [2,25]:\n if i<len(m):\n  x=m[i];b=h[x.end():m[i+1].start() if i+1<len(m) else len(h)]\n  print(\"BLK\",i,\"OPEN\",x.group(1).strip().encode(\"ascii\",\"replace\").decode()[:150])\n  print(\"LEN\",len(b),\"HEAD\",b[:180].encode(\"ascii\",\"replace\").decode().replace(\"\\n\",\"|\"))\nS=\"/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore/state\"\ntry:\n r=json.load(open(S+\"/research_state.json\"))\n print(\"RSKEYS\",\",\".join(sorted(r.keys()))[:500])\nexcept Exception as e:print(\"RS\",\"NA\",str(e)[:60])\nprint(\"P68\",__import__(\"os\").path.exists(H+\"/Sesame-AG/serve-debug/state/alipay_probe.json\"))\n' </dev/null 2>&1 | head -16\necho FX1_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T04:33:38Z",
+  "request_id": "7e2a2b0f-5e9f-4a7e-a958-68c112ee865c"
+}
