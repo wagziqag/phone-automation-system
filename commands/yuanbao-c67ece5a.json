@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P101G_BEGIN; echo AB; grep -rinE \"Analog MIC|Digital MIC|tinymix.*AIF|tinymix.*BPRY|tinymix.*PGA|DMIC_WORKING\" $HOME --include=*.md --include=*.sh 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo POLLSRC; sed -n \"14,24p\" $HOME/linkd.py 2>/dev/null|base64 -w0; echo; echo YB_P101G_END; echo YB_P101G_SEND_END",
+  "cmd": "echo YB_P101G_BEGIN; echo AB; grep -rinE \"Analog MIC|Digital MIC|tinymix.*AIF|tinymix.*BPRY|tinymix.*PGA|DMIC_WORKING\" $HOME --include=*.md --include=*.sh 2>/dev/null|head -12|cut -c1-140|base64 -w0; echo; echo POLLSRC; sed -n \"14,24p\" $HOME/linkd.py 2>/dev/null|base64 -w0; echo; echo YB_P101G_END; echo YB_P101G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T05:49:06Z",
+  "request_id": "c67ece5a-8011-4e6f-b651-b7b57fd44564"
+}
