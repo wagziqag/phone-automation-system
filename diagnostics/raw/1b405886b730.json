@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T00:13:56Z",
+  "schema_version": "2",
+  "cmd_id": "1b405886b730",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b405886b730",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "VERIFY_BEGIN\nCFG0_HEAD {\n  \"configVersion\": 4,\n  \"explore_enabled\": true,\n  \"explore_dex_probe\": false,\n  \"explore_rpc_observe\": true,\n  \"explore_rail_ack\": false,\n  \"explore_registry\": true,\n  \"explore_version_adapter\": true,\n  \"explore_telemetry\": false,\n  \"exp\nLOGCAT_MOUNT 11\nLOGCAT_OK 0\nPING {\"ok\": true, \"pong\": true, \"service\": \"explore_server\", \"ts\": 1798589630, \"alipay_running\": true, \"java\": {\"ok\": true, \"pong\": true, \"id\": \"1798574549\"}}\n--- BRIDGE_SRC ---\n#!/bin/sh\n# namespace bridge dry check: READ ONLY, never approves / never writes runtime state\nB=/data/data/com.termux/files/home/Sesame-AG/backup\necho BRIDGE_CHECK_BEGIN\ntimeout 20 python3 -c '\nimport json,os,time,collections\np=\"'$B'/namespace_bridge_map.json\"\nd=json.load(open(p))\nprint(\"MODE\",d[\"mode\"],\"NO_APPROVE\",d[\"no_approve\"],\"NO_RUNTIME_WRITE\",d[\"no_runtime_write\"])\nprint(\"FLAT\",d[\"flat_total\"],\"POOL\",d[\"pool_total\"],\"BRIDGE\",d[\"bridge_total\"],\"VIA\",d[\"by_via\"])\nprint(\"GATE_SHADOW\",len(d[\"gate_shadow\"]),\"AGE\",int(time.time()-os.path.getmtime(p)),\"s\")\nprint(\"SAMPLE\",[e[\"ap_id\"] for e in d[\"entries\"][:5]])\n'\necho BRIDGE_CHECK_END\n--- POOL_FIND ---\n/data/data/com.termux/files/home/Sesame-AG/app/src/main/assets/explore/feature_mapping.json\n/data/data/com.termux/files/home/Sesame-AG/app/build/intermediates/assets/debug/mergeDebugAssets/explore/feature_mapping.json\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T00:13:50Z",
+    "elapsed_ms": 2440,
+    "cmd_sha256": "561cd2eb4de84fcb",
+    "cmd_len": 864,
+    "cmd_head": "echo VERIFY_BEGIN; H=/data/data/com.termux/files/home; B=$H/"
+  }
+}
