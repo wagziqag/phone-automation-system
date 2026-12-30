@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T08:46:35Z",
+  "schema_version": "2",
+  "cmd_id": "4d8524178328",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4d8524178328",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V158I_BEGIN]\n[V158I_BEGIN]\n[INSTALL_D] 0 Performing Streamed Install\nSuccess\n[VER] versionCode=60 minSdk=26 targetSdk=27\n[LX] 18917/cfg ('URLError', 0)\n[LX] 18917/dev ('URLError', 0)\n[LX] 18917/desk ('URLError', 0)\n[LX] 18917/reload ('URLError', 0)\n[LX] 18911/health ('URLError', 0)\n[PS] 1\n[V158I_END]\nEND\n[V158I_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T08:46:20Z",
+    "elapsed_ms": 4686,
+    "cmd_sha256": "2938c0779cc2de59",
+    "cmd_len": 1076,
+    "cmd_head": "echo [V158I_BEGIN]; echo [V158I_BEGIN]; timeout 75 python3 -"
+  }
+}
