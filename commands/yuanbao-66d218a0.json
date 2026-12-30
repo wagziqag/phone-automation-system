@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P113F_BEGIN; echo KW; grep -rlnE \"walkmeter|bodySpeed|1\\.44|Quaternius|VRM|blendShape|behaviors.json|pet.json|RobotExpressive\" $HOME/*.py $HOME/*.json $HOME/*.sh 2>/dev/null|head -20|base64 -w0; echo; echo NEWDIR; ls -ld $HOME/pet_assets $HOME/capsule_assets $HOME/avatar_assets $HOME/frida_backup 2>/dev/null|base64 -w0; echo; echo YB_P113F_END; echo YB_P113F_SEND_END",
+  "cmd": "echo YB_P113F_BEGIN; echo KW; grep -rlnE \"walkmeter|bodySpeed|1\\.44|Quaternius|VRM|blendShape|behaviors.json|pet.json|RobotExpressive\" $HOME/*.py $HOME/*.json $HOME/*.sh 2>/dev/null|head -20|base64 -w0; echo; echo NEWDIR; ls -ld $HOME/pet_assets $HOME/capsule_assets $HOME/avatar_assets $HOME/frida_backup 2>/dev/null|base64 -w0; echo; echo YB_P113F_END; echo YB_P113F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:13:06Z",
+  "request_id": "66d218a0-59d3-457c-b113-7cf8277cf73d"
+}
