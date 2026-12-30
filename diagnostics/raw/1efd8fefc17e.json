@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:56:36Z",
+  "schema_version": "2",
+  "cmd_id": "1efd8fefc17e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1efd8fefc17e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V163W_BEGIN]\n[V163W_BEGIN]\nwarning: [options] target value 8 is obsolete and will be removed in a future release\nwarning: [options] To suppress warnings about obsolete options, use -Xlint:-options.\nNote: Some input files use or override a deprecated API.\nNote: Recompile with -Xlint:deprecation for details.\n3 warnings\n\n> Task :termux-shared:bundleLibCompileToJarDebug\n> Task :app:compileDebugKotlin\n[APK]\n[V163W_END]\n[V163W_END]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:56:31Z",
+    "elapsed_ms": 164,
+    "cmd_sha256": "c2b26265fc845f19",
+    "cmd_len": 215,
+    "cmd_head": "echo [V163W_BEGIN]; echo [V163W_BEGIN]; tail -n 8 $HOME/zt_b"
+  }
+}
