@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "133f19e3ad9c",
+  "id": "6cadda45d5c1",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V155I_BEGIN]\n[V155I_BEGIN]\n[EDGE_GATE] True\n[OLD_PIDS] [(25289, 'sh /data/data/com.termux/files/home/99-tts.sh')]\n[KILL] 25289\n[NEW_PIDS] [(19722, '/system/bin/sh /data/data/com.termux/files/home/99-tts.sh')]\n[18918] 200\n[LOG] tts_guard.out 2141 110359 [Wed Dec 30 15:36:53 CST 2026] guard start (piper removed, edge-tts fallback)\n[LOG] tts18.out 13635 799437 OSError: [Errno 98] Address already in use\n[SHA12] 1a48d09f5b0a\n[V155I_END]\nEND\n[V155I_END]\nEND\n",
-  "output_b64": "W1YxNTVJX0JFR0lOXQpbVjE1NUlfQkVHSU5dCltFREdFX0dBVEVdIFRydWUKW09MRF9QSURTXSBbKDI1Mjg5LCAnc2ggL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvOTktdHRzLnNoJyldCltLSUxMXSAyNTI4OQpbTkVXX1BJRFNdIFsoMTk3MjIsICcvc3lzdGVtL2Jpbi9zaCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS85OS10dHMuc2gnKV0KWzE4OTE4XSAyMDAKW0xPR10gdHRzX2d1YXJkLm91dCAyMTQxIDExMDM1OSBbV2VkIERlYyAzMCAxNTozNjo1MyBDU1QgMjAyNl0gZ3VhcmQgc3RhcnQgKHBpcGVyIHJlbW92ZWQsIGVkZ2UtdHRzIGZhbGxiYWNrKQpbTE9HXSB0dHMxOC5vdXQgMTM2MzUgNzk5NDM3IE9TRXJyb3I6IFtFcnJubyA5OF0gQWRkcmVzcyBhbHJlYWR5IGluIHVzZQpbU0hBMTJdIDFhNDhkMDlmNWIwYQpbVjE1NUlfRU5EXQpFTkQKW1YxNTVJX0VORF0KRU5ECg==",
+  "output": "[V155J_BEGIN]\n[V155J_BEGIN]\n[LOG] tts_guard.out 2141 110359 [Wed Dec 30 15:36:53 CST 2026] guard start (piper removed, edge-tts fallback)\n[LOG] tts18.out 13635 799437 OSError: [Errno 98] Address already in use\n[LOG] edge17.out 3 150 EDGE_TTS up port=18917 voice=zh-CN-XiaoxiaoNeural\n[RESTART_AFTER_FIX] 2129 tail_restart 11\n[GUARD_PIDS] [19722]\n[PORTS] [(18918, 200), (18917, 200), (18914, 200), (18201, 200), (19050, 200)]\n[P0] [('WAKE_ASR', 47), ('SAYr', 8), ('LX EV PLAY', 205), ('ROLE PLAYER', 10)]\n[V155J_END]\nEND\n[V155J_END]\nEND\n",
+  "output_b64": "W1YxNTVKX0JFR0lOXQpbVjE1NUpfQkVHSU5dCltMT0ddIHR0c19ndWFyZC5vdXQgMjE0MSAxMTAzNTkgW1dlZCBEZWMgMzAgMTU6MzY6NTMgQ1NUIDIwMjZdIGd1YXJkIHN0YXJ0IChwaXBlciByZW1vdmVkLCBlZGdlLXR0cyBmYWxsYmFjaykKW0xPR10gdHRzMTgub3V0IDEzNjM1IDc5OTQzNyBPU0Vycm9yOiBbRXJybm8gOThdIEFkZHJlc3MgYWxyZWFkeSBpbiB1c2UKW0xPR10gZWRnZTE3Lm91dCAzIDE1MCBFREdFX1RUUyB1cCBwb3J0PTE4OTE3IHZvaWNlPXpoLUNOLVhpYW94aWFvTmV1cmFsCltSRVNUQVJUX0FGVEVSX0ZJWF0gMjEyOSB0YWlsX3Jlc3RhcnQgMTEKW0dVQVJEX1BJRFNdIFsxOTcyMl0KW1BPUlRTXSBbKDE4OTE4LCAyMDApLCAoMTg5MTcsIDIwMCksICgxODkxNCwgMjAwKSwgKDE4MjAxLCAyMDApLCAoMTkwNTAsIDIwMCldCltQMF0gWygnV0FLRV9BU1InLCA0NyksICgnU0FZcicsIDgpLCAoJ0xYIEVWIFBMQVknLCAyMDUpLCAoJ1JPTEUgUExBWUVSJywgMTApXQpbVjE1NUpfRU5EXQpFTkQKW1YxNTVKX0VORF0KRU5ECg==",
   "stderr": "",
-  "received_at": "2026-12-30T07:36:56Z",
+  "received_at": "2026-12-30T07:38:43Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
