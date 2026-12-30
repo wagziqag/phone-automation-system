@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T22:12:44Z",
+  "schema_version": "2",
+  "cmd_id": "70ff4abebacd",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "70ff4abebacd",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V169A_BEGIN]\n[TREE]\ntotal 3444\ndrwx------.  12 u0_a264 u0_a264    4096 Dec 30 16:42 .\ndrwx------. 181 u0_a264 u0_a264  147456 Dec 31 06:12 ..\n-rw-------.   1 u0_a264 u0_a264    4572 Dec 30 15:40 AndroidManifest.xml\n-rw-------.   1 u0_a264 u0_a264    4917 Dec 22 09:37 AndroidManifest.xml.bak_VOSK_1797903463\n-rw-------.   1 u0_a264 u0_a264    4866 Dec 30 15:28 AndroidManifest.xml.bak_clean\n-rw-------.   1 u0_a264 u0_a264    4866 Dec 30 05:17 AndroidManifest.xml.bak_p59\n-rw-------.   1 u0_a264 u0_a264    5801 Dec 25 15:09 AndroidManifest.xml.bak_p75\n-rw-------.   1 u0_a264 u0_a264    5801 Dec 25 15:10 AndroidManifest.xml.bak_p76\n-rw-------.   1 u0_a264 u0_a264    4502 Dec 30 15:40 AndroidManifest.xml.bak_webshell\n-rw-------.   1 u0_a264 u0_a264   48123 Dec 22 15:20 MenuEditActivity.java.bak_cmd_1797924034\ndrwx------.   2 u0_a264 u0_a264    4096 Dec 24 14:21 _cleanup\ndrwx------.   2 u0_a264 u0_a264    4096 Dec 28 18:34 asset_disabled\ndrwx------.   6 u0_a264 u0_a264    4096 Dec 29 10:58 asset_disabled2\ndrwx------.   2 u0_a264 u0_a264    4096 Dec 29 10:58 assets\n-rw-------.   1 u0_a264 u0_a264   60119 Dec 17 10:40 av.json\ndrwx------.   6 u0_a264 u0_a264    4096 Dec 30 16:42 build\n-rw-------.   1 u0_a264 u0_a264    2792 Dec 30 05:05 build8.sh\n-rw-------.   1 u0_a264 u0_a264    2002 Dec 15 18:43 build_l2dt1.sh\n-rw-------.   1 u0_a264 u0_a264     607 Dec 30 15:17 build_run.log\n-rwx------.   1 u0_a264 u0_a264    2405 Dec 17 14:14 build_verify.sh\n-rwx------.   1 u0_a264 u0_a264    2851 Dec 22 09:52 build_vosk.sh\n-rw-------.   1 u0_a264 u0_a264    2548 Nov 28 00:55 debug.keystore\n-rw-------.   1 u0_a264 u0_a264    4920 Dec 15 10:27 face4.py\n-rw-------.   1 u0_a264 u0_a264     797 Dec  3 14:50 patch_manifest.py\n-rw-------.   1 u0_a264 u0_a264   22238 Dec 16 16:41 pkg_desk.tgz\n-rw-------.   1 u0_a264 u0_a264     259 Dec 15 11:30 probe.py\n-rw-------.   1 u0_a264 u0_a264    1265 Dec 15 10:21 r_error.out\n-rw-------.   1 u0_a264 u0_a264    1265 Dec 15 10:21 r_happy.out\n-rw-------.   1 u0_a264 u0_a264    1251 Dec 15 10:21 r_say.out\n[SRC]\n39\n[BUILD8]\n-rw-------. 1 u0_a264 u0_a264 2792 Dec 30 05:05 /data/data/com.termux/files/home/capsule/build8.sh\n-rw-------. 1 u0_a264 u0_a264 2358 Dec 29 17:44 /data/data/com.termux/files/home/capsule_clean_v105/build8.sh\n[4B]\n[OVERLAY_KEYS]\nCapsuleView:8\nCapsuleMenu:9\ntoggleNavMenu:2\ncap.nav.off:2\nearlyForeground:2\nboot.json:4\nfiles/res:9\nloadUrl:8\n[PKG]\npackage:/data/app/com.lx04.capsule-dqhtmeYNaKXhE2pyXyQT5w==/base.apk\n    versionCode=9999 minSdk=26 targetSdk=27\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T22:12:38Z",
+    "elapsed_ms": 2392,
+    "cmd_sha256": "c5f75c1b4f2c2629",
+    "cmd_len": 737,
+    "cmd_head": "echo [V169A_BEGIN]; echo [TREE]; timeout 12 sh -c \"ls -la \\$"
+  }
+}
