@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T13:21:25Z",
+  "schema_version": "2",
+  "cmd_id": "f7151f1a70a6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f7151f1a70a6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P108B_BEGIN\nPK\npackage:/data/app/com.lx04.capsule-1IxhpyKlDjlEm1Cs9NG2lg==/base.apk\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.termux.tasker\npackage:com.termux\nSU\n    mNumWindow=3 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Su\nL\n1\nD\n24\nYB_P108B_END\nYB_P108B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T13:21:21Z",
+    "elapsed_ms": 4056,
+    "cmd_sha256": "88c51596abfd1ced",
+    "cmd_len": 440,
+    "cmd_head": "echo YB_P108B_BEGIN; echo PK; timeout 9 adb exec-out \"pm pat"
+  }
+}
