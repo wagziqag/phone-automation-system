@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P113E_BEGIN; echo WIDE; find $HOME /sdcard/LX04 /sdcard/Download -type f \\( -iname \"*.glb\" -o -iname \"*.vrm\" -o -iname \"*.vrma\" -o -iname \"walkmeter*\" -o -iname \"behaviors.json\" -o -iname \"pet.json\" -o -iname \"*Anime*\" -o -iname \"RobotExpressive*\" \\) 2>/dev/null|head -24|base64 -w0; echo; echo WCNT; find $HOME -type f \\( -iname \"*.glb\" -o -iname \"*.vrm\" \\) 2>/dev/null|wc -l; echo YB_P113E_END; echo YB_P113E_SEND_END",
+  "cmd": "echo YB_P113E_BEGIN; echo WIDE; find $HOME /sdcard/LX04 /sdcard/Download -type f \\( -iname \"*.glb\" -o -iname \"*.vrm\" -o -iname \"*.vrma\" -o -iname \"walkmeter*\" -o -iname \"behaviors.json\" -o -iname \"pet.json\" -o -iname \"*Anime*\" -o -iname \"RobotExpressive*\" \\) 2>/dev/null|head -24|base64 -w0; echo; echo WCNT; find $HOME -type f \\( -iname \"*.glb\" -o -iname \"*.vrm\" \\) 2>/dev/null|wc -l; echo YB_P113E_END; echo YB_P113E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-30T21:11:38Z",
+  "request_id": "77823d96-59b4-4702-9fea-f7833536df83"
+}
