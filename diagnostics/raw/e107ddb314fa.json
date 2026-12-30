@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-30T04:48:12Z",
+  "schema_version": "2",
+  "cmd_id": "e107ddb314fa",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e107ddb314fa",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "JV_BEGIN\n\n\ndef _java_ping_quick(share, timeout=2.0):\n    \"\"\" Java  12s \"\"\"\n    global REQUEST_ID_SEQ\n    REQUEST_ID_SEQ += 1\n    rid = str(REQUEST_ID_SEQ)\n    try:\n        clear_responses(share)\n        write_request(share, rid, {\"action\": \"ping\"})\n    except Exception as e:\n        return {\"ok\": False, \"error\": \"ping_write_fail: %r\" % e}\n    r = read_response(share, rid, timeout=timeout)\n    return r if r else {\"ok\": False, \"error\": \"timeout: Java  %.0fs \" % timeout}\n\n\n#  HTTP Handler \n\n#  Marvis v22 + Shizuku/ \n\nROOT_EXEC_ALLOW = (\"am start\",\"am force-stop\",\"monkey\",\n    \"screencap\", \"input tap\", \"input swipe\", \"input keyevent\", \"input text\",\n    \"input press\", \"dumpsys\", \"uiautomator dump\", \"wm size\", \"wm density\",\n    \"getevent\", \"settings get\", \"pm list\", \"pm path\", \"ls \", \"cat \",\n    \"pidof \", \"wc \", \"grep \", \"stat \", \"date\", \"id\", \"getprop \",\n)\nROOT_EXEC_DENY = (\"rm \", \"mv \", \"dd \", \"mkfs\", \"reboot\", \"shutdown\",\n                  \"pm uninstall\", \"pm clear\", \"pm disable\", \"am force-stop\",\n                  \"setprop \", \"chmod \", \"chown \", \"wipe\", \"format\",\n                  \"kill \", \">\", \"<\", \"|\", \";\", \"&&\", \"`\", \"$(\")\n\nHTTP8080 401\nHTTP8080BODY {\"status\":\"unauthorized\"}\nHTTP9527HOOK 200\nSRVLOG sule_boot_ok evolve_tick_boot_ok telemetry_backfill_boot_ok 841 telemetry+rpc_stats+rpc_observations [info] : 415 [info] WebUI : http://0.0.0.0:9527/ (share=/storage/emulated/0/Android/media/com.eg.android.AlipayGphone/sesame-TK/explore)\nJV_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-30T04:48:05Z",
+    "elapsed_ms": 517,
+    "cmd_sha256": "8c3c12537362cbbd",
+    "cmd_len": 733,
+    "cmd_head": "echo JV_BEGIN\nD=/data/data/com.termux/files/home/Sesame-AG/s"
+  }
+}
