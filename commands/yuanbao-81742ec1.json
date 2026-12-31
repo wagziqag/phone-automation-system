@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo V188G; P=/data/data/com.termux/files/usr; timeout 20 adb push $HOME/voiced.py /data/local/tmp/voiced.py 2>&1 | tail -1; timeout 8 adb shell \"setsid sh -c \\\"LD_LIBRARY_PATH=$P/lib $P/bin/python3 /data/local/tmp/voiced.py >> /sdcard/MiKO/voiced_run.out 2>&1 < /dev/null\\\" &\"; sleep 6; timeout 6 adb shell \"tail -n 3 /sdcard/MiKO/voiced.log 2>/dev/null; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-180; echo END",
+  "cmd": "echo V188G; P=/data/data/com.termux/files/usr; timeout 20 adb push $HOME/voiced.py /data/local/tmp/voiced.py 2>&1 | tail -1; timeout 8 adb shell \"setsid sh -c \\\"LD_LIBRARY_PATH=$P/lib $P/bin/python3 /data/local/tmp/voiced.py >> /sdcard/MiKO/voiced_run.out 2>&1 < /dev/null\\\" &\"; sleep 6; timeout 6 adb shell \"tail -n 3 /sdcard/MiKO/voiced.log 2>/dev/null; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-180; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:03:53Z",
+  "request_id": "81742ec1-8a9b-4258-9e8b-89fa0ad00d25"
+}
