@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116F_BEGIN; echo SVC; timeout 10 adb exec-out \"dumpsys activity services\" 2>/dev/null|grep -E \"L2DOverlay|GuardService|CapsuleAccessibility|ServiceRecord\"|head -8|cut -c1-128; echo WIN; timeout 10 adb exec-out \"dumpsys window\" 2>/dev/null|grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces|mResumedActivity\"|head -6|cut -c1-140; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 130; echo UP; timeout 8 adb exec-out cat /proc/uptime; echo YB_P116F_END; echo YB_P116F_SEND_END",
+  "cmd": "echo YB_P116F_BEGIN; echo SVC; timeout 10 adb exec-out \"dumpsys activity services\" 2>/dev/null|grep -E \"L2DOverlay|GuardService|CapsuleAccessibility|ServiceRecord\"|head -8|cut -c1-128; echo WIN; timeout 10 adb exec-out \"dumpsys window\" 2>/dev/null|grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces|mResumedActivity\"|head -6|cut -c1-140; echo KWS; curl -s --max-time 3 http://127.0.0.1:19050/health|head -c 130; echo UP; timeout 8 adb exec-out cat /proc/uptime; echo YB_P116F_END; echo YB_P116F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:07:29Z",
+  "request_id": "de1ed956-6c70-414b-9cdd-78989616d0b5"
+}
