@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116M_BEGIN; echo FENNEC; timeout 10 adb exec-out \"pm list packages|grep -iE \\\"fennec|firefox|chrom\\\"; echo ---; dumpsys package org.mozilla.fennec* 2>/dev/null|grep -E \\\"versionName|versionCode|targetSdk\\\"|head -5\"; echo FAPK; ls -l $HOME/fennec.apk 2>/dev/null; echo MOD; timeout 10 adb exec-out \"ls /data/adb/modules/miko-fennec-full/ 2>/dev/null\"; echo YB_P116M_END; echo YB_P116M_SEND_END",
+  "cmd": "echo YB_P116M_BEGIN; echo FENNEC; timeout 10 adb exec-out \"pm list packages|grep -iE \\\"fennec|firefox|chrom\\\"; echo ---; dumpsys package org.mozilla.fennec* 2>/dev/null|grep -E \\\"versionName|versionCode|targetSdk\\\"|head -5\"; echo FAPK; ls -l $HOME/fennec.apk 2>/dev/null; echo MOD; timeout 10 adb exec-out \"ls /data/adb/modules/miko-fennec-full/ 2>/dev/null\"; echo YB_P116M_END; echo YB_P116M_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:19:00Z",
+  "request_id": "f7d11a25-fc9a-4c00-b060-6f129eee07a5"
+}
