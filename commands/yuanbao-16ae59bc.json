@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S2C_BEGIN; echo MIPORT; echo aW1wb3J0IGh0dHAuY2xpZW50CmZvciBwLHBhdGggaW4gWygxOTA1MCwiLyIpLCgxODkwMSwiL2hlYWx0aCIpLCgxODIwMSwiL2hlYWx0aCIpLCgxODkzMSwiL2hlYWx0aCIpLCgxODkxNSwiL2hlYWx0aCIpLCgxODkxNCwiL2hlYWx0aCIpLCgxODkxOSwiL2hlYWx0aCIpXToKICAgIHRyeToKICAgICAgICBjPWh0dHAuY2xpZW50LkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLHAsdGltZW91dD0yKTsgYy5yZXF1ZXN0KCJHRVQiLHBhdGgpCiAgICAgICAgcj1jLmdldHJlc3BvbnNlKCk7IGI9ci5yZWFkKDE2MCkKICAgICAgICBwcmludChwLHBhdGgsci5zdGF0dXMsYi5kZWNvZGUoInV0Zi04IiwicmVwbGFjZSIpWzoxNDBdLnJlcGxhY2UoY2hyKDEwKSwiICIpKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludChwLHBhdGgsIkVSUiIsdHlwZShlKS5fX25hbWVfXyxzdHIoZSlbOjYwXSk= | base64 -d | python3; echo LOGS; ls -lt $HOME/*.log 2>/dev/null | head -15 | base64 -w0; echo; echo LINKDTAIL; tail -12 $HOME/linkd.log 2>/dev/null | base64 -w0; echo; echo DEVBUS; grep -n 'push_fail_n\\|unknown_key_policy\\|preserve' $HOME/devbus.py $HOME/linkd.py 2>/dev/null | head -10 | base64 -w0; echo; echo YB_S2C_END; echo YB_S2C_SEND_END",
+  "cmd": "echo YB_S2C_BEGIN; echo MIPORT; echo aW1wb3J0IGh0dHAuY2xpZW50CmZvciBwLHBhdGggaW4gWygxOTA1MCwiLyIpLCgxODkwMSwiL2hlYWx0aCIpLCgxODIwMSwiL2hlYWx0aCIpLCgxODkzMSwiL2hlYWx0aCIpLCgxODkxNSwiL2hlYWx0aCIpLCgxODkxNCwiL2hlYWx0aCIpLCgxODkxOSwiL2hlYWx0aCIpXToKICAgIHRyeToKICAgICAgICBjPWh0dHAuY2xpZW50LkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLHAsdGltZW91dD0yKTsgYy5yZXF1ZXN0KCJHRVQiLHBhdGgpCiAgICAgICAgcj1jLmdldHJlc3BvbnNlKCk7IGI9ci5yZWFkKDE2MCkKICAgICAgICBwcmludChwLHBhdGgsci5zdGF0dXMsYi5kZWNvZGUoInV0Zi04IiwicmVwbGFjZSIpWzoxNDBdLnJlcGxhY2UoY2hyKDEwKSwiICIpKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludChwLHBhdGgsIkVSUiIsdHlwZShlKS5fX25hbWVfXyxzdHIoZSlbOjYwXSk= | base64 -d | python3; echo LOGS; ls -lt $HOME/*.log 2>/dev/null | head -15 | base64 -w0; echo; echo LINKDTAIL; tail -12 $HOME/linkd.log 2>/dev/null | base64 -w0; echo; echo DEVBUS; grep -n 'push_fail_n\\|unknown_key_policy\\|preserve' $HOME/devbus.py $HOME/linkd.py 2>/dev/null | head -10 | base64 -w0; echo; echo YB_S2C_END; echo YB_S2C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:34:56Z",
+  "request_id": "16ae59bc-0184-426a-9341-a6cbf1ece50e"
+}
