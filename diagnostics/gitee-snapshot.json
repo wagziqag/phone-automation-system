@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-31T00:21:27Z",
-  "target_id": "v174s1",
+  "ts": "2026-12-31T01:42:06Z",
+  "target_id": "v177diag",
   "contract": {
     "schema_version": "2",
-    "queue_items": 5,
-    "invalid_items": 0,
-    "invalid_keys_sample": [],
+    "queue_items": 1,
+    "invalid_items": 1,
+    "invalid_keys_sample": [
+      "cmd",
+      "cmd_id",
+      "ts"
+    ],
     "expired_items": [
       {
-        "cmd_id": "243cb44df7e0",
-        "age_s": 2903
-      },
-      {
-        "cmd_id": "759eeadcfb79",
-        "age_s": 2596
+        "cmd_id": "ae5c0f9946",
+        "age_s": 1798681323
       }
     ],
     "single_file_receipt_present": false,
@@ -26,58 +26,18 @@
       "updated"
     ],
     "list_fields": {
-      "queue": 5
+      "queue": 1
     },
-    "count": 5,
+    "count": 1,
     "last": [
       {
-        "cmd_id": "243cb44df7e0",
-        "_ts": "1798673582",
-        "command_len": 842,
+        "cmd_id": "ae5c0f9946",
+        "ts": "1798681284",
+        "cmd_len": 776,
         "_keys": [
           "cmd_id",
-          "command",
-          "_ts"
-        ]
-      },
-      {
-        "cmd_id": "759eeadcfb79",
-        "_ts": "1798673889",
-        "command_len": 370,
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
-        ]
-      },
-      {
-        "cmd_id": "5d9b5a860a4b",
-        "_ts": "1798675418",
-        "command_len": 1104,
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
-        ]
-      },
-      {
-        "cmd_id": "f8293074f7b7",
-        "_ts": "1798675721",
-        "command_len": 500,
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
-        ]
-      },
-      {
-        "cmd_id": "6765cbba681a",
-        "_ts": "1798676186",
-        "command_len": 86,
-        "_keys": [
-          "cmd_id",
-          "command",
-          "_ts"
+          "cmd",
+          "ts"
         ]
       }
     ]
@@ -95,11 +55,11 @@
     "count": 10,
     "last": [
       {
-        "cmd_id": "497506303cc9",
+        "cmd_id": "57853db80be7",
         "rc": "0",
         "method": "auto",
-        "timestamp": "2026-12-30T23:25:54Z",
-        "stdout_len": 4214,
+        "timestamp": "2026-12-31T01:16:01Z",
+        "stdout_len": 4985,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -117,11 +77,11 @@
         ]
       },
       {
-        "cmd_id": "9f3d64d9ca65",
+        "cmd_id": "144f05121528",
         "rc": "0",
         "method": "auto",
-        "timestamp": "2026-12-30T23:27:02Z",
-        "stdout_len": 4958,
+        "timestamp": "2026-12-31T01:17:24Z",
+        "stdout_len": 381,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -139,11 +99,11 @@
         ]
       },
       {
-        "cmd_id": "f38e6bdc3a35",
+        "cmd_id": "7beaa98b66f9",
         "rc": "0",
         "method": "auto",
-        "timestamp": "2026-12-30T23:28:56Z",
-        "stdout_len": 209,
+        "timestamp": "2026-12-31T01:19:13Z",
+        "stdout_len": 567,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -161,11 +121,11 @@
         ]
       },
       {
-        "cmd_id": "6fb56d0d6043",
+        "cmd_id": "5a3abb19ab42",
         "rc": "0",
         "method": "auto",
-        "timestamp": "2026-12-30T23:30:20Z",
-        "stdout_len": 1000,
+        "timestamp": "2026-12-31T01:20:44Z",
+        "stdout_len": 303,
         "stderr_len": 0,
         "cmd_head_len": 60,
         "_keys": [
@@ -183,13 +143,13 @@
         ]
       },
       {
-        "cmd_id": "47d52d4272d2",
+        "cmd_id": "01846f1817",
         "rc": "0",
         "method": "auto",
-        "timestamp": "2026-12-30T23:31:45Z",
-        "stdout_len": 698,
+        "timestamp": "2026-12-31T01:41:17Z",
+        "stdout_len": 10,
         "stderr_len": 0,
-        "cmd_head_len": 60,
+        "cmd_head_len": 14,
         "_keys": [
           "cmd_id",
           "method",
