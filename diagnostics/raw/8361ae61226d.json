@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:42:17Z",
+  "schema_version": "2",
+  "cmd_id": "8361ae61226d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8361ae61226d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB10_BEGIN\nSRC\n197:            } else if (\"/desk\".equals(route)) {\n198:                resp = deskHtml();\n202:            } else if (route.startsWith(\"/res/\")) {\n507:    // ===== 静态资源伺服（Fennec/WebView 共用，读 files/res/）=====\n603:    private static final String DESK_PATH =\n604:            \"/sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html\";\n605:    private static final String DESK_LOG =\n606:            \"/sdcard/Android/data/com.lx04.capsule/files/desk.log\";\n622:    private static String deskHtml() {\n623:        String h = readText(DESK_PATH);\n632:                o = new java.io.FileOutputStream(DESK_LOG, true);\nCFGJSON\n{\"v\":4,\"page\":\"avatar.html\",\"override_menu\":1,\"actions\":[{\"l\":\"返回\",\"t\":\"builtin\",\"g\":\"back\"},{\"l\":\"桌面\",\"t\":\"builtin\",\"g\":\"home\"},{\"l\":\"最近\",\"t\":\"builtin\",\"g\":\"recents\"},{\"l\":\"编辑\",\"t\":\"edit\",\"g\":\"edit\"},{\"l\":\"预览\",\"t\":\"builtin\",\"g\":\"preview\"},{\"l\":\"世界\",\"t\":\"builtin\",\"g\":\"world\"}],\"mi9_hot_url\":\"http://192.168.43.166:18922/\",\"hot_res\":\"/sdcard/Android/data/com.lx04.capsule/files/res/\",\"hot_dir_file\":\"/sdcard/MiKO/hot_dir\",\"hint\":\"push page and config.json to HOT_RES from MI9\",\"win\":{\"w\":0,\"h\":0,\"autofit\":0,\"orientation\":\"auto\",\"fullscreen\":0,\"transparent\":1,\"click_through\":0,\"webview_layer\":\"hardware\"}}ROUTEDATA\nworld b'{\"scene\": \"desk\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.62, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.45, \"intent\": \"\\xe5\\x9c\\xa8\\xe7\\xaa\\x97\\xe8\\xbe\\xb9\\xe9\\x93\\xba\\xe5\\x9c\\xb0\\xe6\\x9d\\xbf\"}], \"objects\": [], \"game\": {\"wins\": 0, \"target\": null}, \"note\": \"\\xe6\\x97\\xa9 \\xe7\\xa8\\xb3\\xe5\\xae\\x9a n=1725\", \"greet\": \"\\xe6\\x88\\x91\\xe5\\x87\\xba\\xe5\\x8e\\xbb\\xe8\\xbd\\xac\\xe4\\xba\\x86\\xe4\\xb8\\x80\\xe5\\x9c\\x88\\xef\\xbc\\x8c\\xe8\\x84\\x91\\xe5\\xad\\x90\\xe6\\xb8\\x85\\xe6\\xa5\\x9a\\xe5\\xa4\\x9a\\xe4\\xba\\x86\\xe3\\x80\\x82\", \"rev\": 1798756735, \"mode\": \"world\", \"v\": 2}'\ncfg b'{\"fs\":1,\"touch\":2,\"cap\":0,\"at_in\":0}'\ndesk b'<html><body>no desktop page</body></html>'\nDESKFILE\n-rw-rw---- 1 u0_a54 sdcard_rw 5724795 2027-01-01 06:21 /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw   14037 2027-01-01 06:40 /sdcard/Android/data/com.lx04.capsule/files/res/mili_sandbox_live.html\n-rw-rw---- 1 u0_a54 sdcard_rw    1137 2026-12-31 13:29 /sdcard/Android/data/com.lx04.capsule/files/res/probe2.html\nYB_SB10_END\nYB_SB10_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:42:01Z",
+    "elapsed_ms": 1541,
+    "cmd_sha256": "8eae99a8774bb4a6",
+    "cmd_len": 894,
+    "cmd_head": "echo YB_SB10_BEGIN; echo SRC; grep -n 'deskHtml\\|DESK\\|deskt"
+  }
+}
