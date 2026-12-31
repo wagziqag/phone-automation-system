@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V193E_BEGIN]\nH=/data/data/com.termux/files/home\necho [ENUM_PGA1]; timeout 8 adb shell \"tinymix 'Audio_PGA1_Setting' 2>/dev/null\" | cut -c1-200\necho [ENUM_PGA2]; timeout 8 adb shell \"tinymix 'Audio_PGA2_Setting' 2>/dev/null\" | cut -c1-200\necho [ENUM_VOL]; timeout 8 adb shell \"tinymix 'PGA Capture Volume' 2>/dev/null\" | cut -c1-200\necho [ENUM_AIF]; timeout 8 adb shell \"tinymix 'AIF TX Mux' 2>/dev/null\" | cut -c1-200\necho [VS_ASRC]; sed -n '28,46p' $H/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | cut -c1-110\necho [VS_175]; sed -n '170,192p' $H/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | cut -c1-110\necho [VS_370]; sed -n '366,382p' $H/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | cut -c1-110\necho [CFG_ASRC]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null\" | cut -c1-200; timeout 6 adb shell \"cat /sdcard/MiKO/hot/config.json 2>/dev/null\" | cut -c1-200\necho [HB]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-200\necho END",
+  "cmd": "echo [V193E_BEGIN]\nH=/data/data/com.termux/files/home\necho [ENUM_PGA1]; timeout 8 adb shell \"tinymix 'Audio_PGA1_Setting' 2>/dev/null\" | cut -c1-200\necho [ENUM_PGA2]; timeout 8 adb shell \"tinymix 'Audio_PGA2_Setting' 2>/dev/null\" | cut -c1-200\necho [ENUM_VOL]; timeout 8 adb shell \"tinymix 'PGA Capture Volume' 2>/dev/null\" | cut -c1-200\necho [ENUM_AIF]; timeout 8 adb shell \"tinymix 'AIF TX Mux' 2>/dev/null\" | cut -c1-200\necho [VS_ASRC]; sed -n '28,46p' $H/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | cut -c1-110\necho [VS_175]; sed -n '170,192p' $H/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | cut -c1-110\necho [VS_370]; sed -n '366,382p' $H/capsule/src/com/lx04/capsule/VoiceService.java 2>/dev/null | cut -c1-110\necho [CFG_ASRC]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null\" | cut -c1-200; timeout 6 adb shell \"cat /sdcard/MiKO/hot/config.json 2>/dev/null\" | cut -c1-200\necho [HB]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-200\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 155,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T10:46:19Z",
+  "request_id": "7511c8c7-7ac7-48bd-b3a8-278bb6e01f84"
+}
