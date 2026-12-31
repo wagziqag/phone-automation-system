@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S4G_BEGIN; echo ROUND; sed -n '129,205p' $HOME/mic_upstream_bridge.py | base64 -w0; echo; echo STATE; cat $HOME/mic_bridge_state.json | head -20 | base64 -w0; echo; echo KWSHEALTH; python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:19050/health',timeout=3).read()[:300])\"; echo RAWHEAD; timeout 15 adb exec-out 'dd if=/sdcard/MiKO/pcm.raw bs=1 count=48 2>/dev/null | od -An -tx1 | head -3; echo SIZE; stat -c %s /sdcard/MiKO/pcm.raw'; echo PSTLOG; timeout 12 adb exec-out 'tail -6 /sdcard/MiKO/pcm_stream.log' | base64 -w0; echo; echo ZTSEG; timeout 12 adb exec-out 'ls -lt /sdcard/MiKO/ | head -14' | base64 -w0; echo; echo YB_S4G_END; echo YB_S4G_SEND_END",
+  "cmd": "echo YB_S4G_BEGIN; echo ROUND; sed -n '129,205p' $HOME/mic_upstream_bridge.py | base64 -w0; echo; echo STATE; cat $HOME/mic_bridge_state.json | head -20 | base64 -w0; echo; echo KWSHEALTH; python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:19050/health',timeout=3).read()[:300])\"; echo RAWHEAD; timeout 15 adb exec-out 'dd if=/sdcard/MiKO/pcm.raw bs=1 count=48 2>/dev/null | od -An -tx1 | head -3; echo SIZE; stat -c %s /sdcard/MiKO/pcm.raw'; echo PSTLOG; timeout 12 adb exec-out 'tail -6 /sdcard/MiKO/pcm_stream.log' | base64 -w0; echo; echo ZTSEG; timeout 12 adb exec-out 'ls -lt /sdcard/MiKO/ | head -14' | base64 -w0; echo; echo YB_S4G_END; echo YB_S4G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:07:50Z",
+  "request_id": "c7f969ee-eed1-4f24-9165-05eccaf12283"
+}
