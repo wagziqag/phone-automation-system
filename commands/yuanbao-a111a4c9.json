@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S3B_BEGIN; echo BRIDGE; grep -nE 'D|DIR|PCM|pcm|seg|adb|shell|pull|cp |src|SOURCE|HOST|PORT|while|thread|time' $HOME/mic_upstream_bridge.py | head -28 | cut -c1-100; echo BRIDGESIZE; ls -l $HOME/mic_upstream_bridge.py* 2>/dev/null; echo MK24; grep -nE 'pcm.raw|D=|open|write|seg' $HOME/mk24.py | head -12 | cut -c1-100; echo KWSD2; grep -nE 'PCM_DIR|pcm_dir|MODEL|SHERPA' $HOME/kwsd2.py | head -10 | cut -c1-100; echo LXPCM; timeout 12 adb exec-out 'ls -l /sdcard/MiKO/ 2>/dev/null | head -12; echo SEGDIR; ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -6'; echo YB_S3B_END; echo YB_S3B_SEND_END",
+  "cmd": "echo YB_S3B_BEGIN; echo BRIDGE; grep -nE 'D|DIR|PCM|pcm|seg|adb|shell|pull|cp |src|SOURCE|HOST|PORT|while|thread|time' $HOME/mic_upstream_bridge.py | head -28 | cut -c1-100; echo BRIDGESIZE; ls -l $HOME/mic_upstream_bridge.py* 2>/dev/null; echo MK24; grep -nE 'pcm.raw|D=|open|write|seg' $HOME/mk24.py | head -12 | cut -c1-100; echo KWSD2; grep -nE 'PCM_DIR|pcm_dir|MODEL|SHERPA' $HOME/kwsd2.py | head -10 | cut -c1-100; echo LXPCM; timeout 12 adb exec-out 'ls -l /sdcard/MiKO/ 2>/dev/null | head -12; echo SEGDIR; ls -l /sdcard/Android/data/com.lx04.capsule/files/pcm 2>/dev/null | head -6'; echo YB_S3B_END; echo YB_S3B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:58:32Z",
+  "request_id": "a111a4c9-edfd-45e4-acc3-be6162e7ef4a"
+}
