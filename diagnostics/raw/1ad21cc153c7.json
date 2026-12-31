@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:05:30Z",
+  "schema_version": "2",
+  "cmd_id": "1ad21cc153c7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1ad21cc153c7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V178B]\n192.168.43.103:5555\tdevice\n\n[PS]\nu0_a54       10074   348 1180760  29368 SyS_epoll_wait a725c268 S com.lx04.capsule\n[EP]\n200\n[WIN]\n1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:05:25Z",
+    "elapsed_ms": 995,
+    "cmd_sha256": "4b99338ac38dece6",
+    "cmd_len": 345,
+    "cmd_head": "echo [V178B]; timeout 5 adb devices | tail -2; echo [PS]; ti"
+  }
+}
