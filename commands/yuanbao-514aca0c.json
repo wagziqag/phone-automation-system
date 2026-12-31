@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V177A]; timeout 8 adb connect 192.168.43.103:5555 2>&1 | tail -1; echo [DEV]; timeout 5 adb devices | tail -2; echo [ID]; timeout 5 adb shell id; echo [EP]; for e in health dev reload cfg; do printf \"%s \" $e; timeout 4 curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:18917/$e; echo; done; echo END",
+  "cmd": "echo [V177A]; timeout 8 adb connect 192.168.43.103:5555 2>&1 | tail -1; echo [DEV]; timeout 5 adb devices | tail -2; echo [ID]; timeout 5 adb shell id; echo [EP]; for e in health dev reload cfg; do printf \"%s \" $e; timeout 4 curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:18917/$e; echo; done; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:39:03Z",
+  "request_id": "514aca0c-916f-42b6-83ee-5d9d665fe317"
+}
