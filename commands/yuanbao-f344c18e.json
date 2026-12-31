@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LPR2; F=/data/data/com.termux/files/home/Sesame-AG/backup/landprobe.log; [ -f \"$F\" ] && timeout 10 tail -c 3400 \"$F\" </dev/null || echo NOFILE; echo LPR2E",
+  "cmd": "echo LPR2; F=/data/data/com.termux/files/home/Sesame-AG/backup/landprobe.log; [ -f \"$F\" ] && timeout 10 tail -c 3400 \"$F\" </dev/null || echo NOFILE; echo LPR2E",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:26:11Z",
+  "request_id": "f344c18e-fb20-4210-9e8b-bca59cc8025a"
+}
