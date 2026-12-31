@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T10:28:39Z",
+  "schema_version": "2",
+  "cmd_id": "8303b59f5536",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8303b59f5536",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V192C_BEGIN]\n[PRE_MUX]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PRE_HB]\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}\n[PRE_SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011162.pcm\n[SET_AMIC]\n[MUX_AMIC]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\n[WAIT]\n[HB_AMIC]\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}\n[SEG_AMIC]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011162.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011163.pcm\n[SVC_AMIC]\n  * ServiceRecord{7e34d59 u0 com.lx04.capsule/.L2DOverlayService}\n[RESTORE]\n[WAIT2]\n[MUX_BACK]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[HB_BACK]\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}\n[SEG_BACK]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011162.pcm\n[WAKECNT]\n48\n18:26:22 LX EV PLAY 1139\n18:26:23 conn err [Errno 104] Connection reset by peer\n18:26:23 conn closed ('127.0.0.1', 44964)\n[PCMF]\n14:48:25 pcm 5400 frames (540s audio) from 192.168.43.103\n14:50:04 pcm 6000 frames (600s audio) from 192.168.43.103\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T10:28:35Z",
+    "elapsed_ms": 13110,
+    "cmd_sha256": "9520e1e17fb9d60f",
+    "cmd_len": 1576,
+    "cmd_head": "echo [V192C_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
