@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:39:08Z",
+  "schema_version": "2",
+  "cmd_id": "4a9cd5cf9487",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4a9cd5cf9487",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V187J_BEGIN]\n[GEN2] 1615 B\n[PUSH2]\n/data/data/com.termux/files/home/seg2raw_v2.py: 1 file pushed, 0 skipped. 7.4 MB/s (1615 bytes in 0.000s)\n[KILLOLD]\nkilled\n[START2]\n[WAIT]\n[RAW]\n672000 2026-12-31 13:35:17.600000388\n[LOG2]\nseg2raw v2 start last=6389 total=13\n[PS]\nroot         12193 12185   20948   9440 hrtimer_nanosleep ac11c068 S python3\nroot         31077 31073   11988   8772 hrtimer_nanosleep b0dda068 S python3\n[LINKD]\n13:20:02 conn closed ('127.0.0.1', 45968)\n13:20:02 conn from ('192.168.43.103', 57052)\n13:20:02 conn closed ('192.168.43.103', 57052)\n13:36:58 conn from ('127.0.0.1', 46716)\n13:36:58 conn closed ('127.0.0.1', 46716)\n[PCMF]\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:39:01Z",
+    "elapsed_ms": 26132,
+    "cmd_sha256": "009eee015204898b",
+    "cmd_len": 2665,
+    "cmd_head": "echo [V187J_BEGIN]\nH=$HOME; P=/data/data/com.termux/files/us"
+  }
+}
