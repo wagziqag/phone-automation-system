@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:54:03Z",
+  "schema_version": "2",
+  "cmd_id": "14917c6064e9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "14917c6064e9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186B_BEGIN]\n[LXBIN]\napt\napt-cache\napt-config\napt-get\napt-key\napt-mark\nbash\ncurl\ncurl-config\ndash\npipesz\ntermux-am\ntermux-am-socket\ntermux-apps-info-app-version-name\ntermux-apps-info-app-version-name.bash\ntermux-apps-info-app-version-name.sh\ntermux-apps-info-env-variable\ntermux-apps-info-env-variable.bash\ntermux-apps-info-env-variable.sh\ntermux-backup\ntermux-change-repo\ntermux-exec-ld-preload-lib\ntermux-exec-system-linker-exec\ntermux-fix-shebang\ntermux-info\ntermux-open\ntermux-open-url\ntermux-reload-settings\ntermux-reset\ntermux-restore\n[LXBINN]\n403\n[LXPY]\n[LXDEBS]\n[MI9_ARMDEB]\n[BOOTSTRAP_HEAD]\nAPK ZeroTermux-0.118.3.64-debug_armeabi-v7a.apk\nMAGIC b'\\x7fELF' SIZE 28907988\nINNER 3764 python 1 bin 265\nSAMPLE ['SYMLINKS.txt', 'bin/', 'bin/mii-tool', 'bin/find', 'bin/termux-apps-info-app-version-name.bash', 'bin/ul', 'bin/bzip2', 'bin/ctrlaltdel', 'bin/iptunnel', 'bin/dpkg-buildapi', 'bin/funzip', 'bin/look', 'bin/more', 'bin/lsipc']\n[LX_APT]\n-rw------- 1 u0_a44 u0_a44 234 2026-12-31 05:12 /data/data/com.termux/files/usr/etc/apt/sources.list\n# The main termux repository, with cloudflare cache\ndeb https://packages-cf.termux.dev/apt/termux-main/ stable main\n# The main termux repository, without cloudflare cache\n# deb https://packages.termux.dev/apt/termux-main/ stable main\n[LX_NET]\n\n[SKILLIMP]\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:1:import socket, time, os, \n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:4:PORT = 18920\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:8:PLAY = 'http://127.0.0.1:\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:9:TTS = 'http://192.168.43.\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:27:    \"\"\"从 MI9 18918 取 wav\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:30:            d = urllib.r\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:58:            urllib.reque\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:62:            urllib.reque\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:63:                        \n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py:96:    s = socket.create_co\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcmd.sh:7:PY=/data/data/com.termux/files/\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:53:55Z",
+    "elapsed_ms": 5506,
+    "cmd_sha256": "31afe4a24345ade1",
+    "cmd_len": 2095,
+    "cmd_head": "echo [V186B_BEGIN]\necho [LXBIN]; timeout 8 adb shell \"ls /da"
+  }
+}
