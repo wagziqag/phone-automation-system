@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S4L_BEGIN; echo PROC; pgrep -af 'python3 .*mic_upstream_bridge.py' | grep -v 'sh -c' | cut -c1-115; echo ROUND; tail -5 $HOME/mic_bridge_run.log | base64 -w0; echo; echo STATE; python3 -c \"import json,os;d=json.load(open(os.path.expanduser('~/mic_bridge_state.json')));print('rounds',d['rounds'],'posts',d['posts'],'zt_off',d.get('zt_off'),'last',str(d.get('last'))[:220])\"; echo KWS; python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:19050/health',timeout=3).read()[:220])\"; echo LOCALNEW; ls -lt $HOME/mic_seg_cache | head -5 | base64 -w0; echo; echo YB_S4L_END; echo YB_S4L_SEND_END",
+  "cmd": "echo YB_S4L_BEGIN; echo PROC; pgrep -af 'python3 .*mic_upstream_bridge.py' | grep -v 'sh -c' | cut -c1-115; echo ROUND; tail -5 $HOME/mic_bridge_run.log | base64 -w0; echo; echo STATE; python3 -c \"import json,os;d=json.load(open(os.path.expanduser('~/mic_bridge_state.json')));print('rounds',d['rounds'],'posts',d['posts'],'zt_off',d.get('zt_off'),'last',str(d.get('last'))[:220])\"; echo KWS; python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:19050/health',timeout=3).read()[:220])\"; echo LOCALNEW; ls -lt $HOME/mic_seg_cache | head -5 | base64 -w0; echo; echo YB_S4L_END; echo YB_S4L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:21:12Z",
+  "request_id": "c8c9ed4d-e5e8-4191-92c3-110961dc27e5"
+}
