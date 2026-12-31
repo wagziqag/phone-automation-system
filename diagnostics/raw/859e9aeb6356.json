@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:08:19Z",
+  "schema_version": "2",
+  "cmd_id": "859e9aeb6356",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "859e9aeb6356",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S3E_BEGIN\nWRITE\nBAK_EXISTS True BAK_SIZE 11820\nNEW_ANCHOR 1 OLD_LEFT 0\nSHA12_NEW e29cbf8d47e9\nSHA12_BAK cd3b3157ba9c\nCOMPILE\nPYCOMPILE_OK\nREADBACK\n43:REMOTE_DIR = \"/sdcard/MiKO\"\n44:LOCAL_DIR = os.path.expanduser(\"~/mic_seg_cache\")\n46:KWS_URL = os.environ.get(\"KWS_MIC_URL\", \"http://127.0.0.1:19050/mic\")\n130:    cmd = \"%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'\" % (ADB, REMOTE_DIR, limit)\n153:    req = urllib.request.Request(KWS_URL, data=body, method=\"POST\",\nBAKLS\n-rw-------. 1 u0_a264 u0_a264 11785 Jan  1 01:08 /data/data/com.termux/files/home/mic_upstream_bridge.py\n-rw-------. 1 u0_a264 u0_a264 11820 Dec 21 17:34 /data/data/com.termux/files/home/mic_upstream_bridge.py.bak_YB_S3_20270101\nYB_S3E_END\nYB_S3E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:08:16Z",
+    "elapsed_ms": 280,
+    "cmd_sha256": "d616edde61ade8b7",
+    "cmd_len": 1260,
+    "cmd_head": "echo YB_S3E_BEGIN; echo WRITE; echo aW1wb3J0IG9zLGhhc2hsaWIs"
+  }
+}
