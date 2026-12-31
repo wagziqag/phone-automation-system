@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V191C_BEGIN]\nH=/data/data/com.termux/files/home; L=$H/linkd.py\necho [KWS_ON]; ls -l $H/kws.on 2>/dev/null | cut -c1-100; echo TEST; test -f $H/kws.on && echo PRESENT || echo MISSING\necho [SRC377_455]; sed -n '370,455p' $L 2>/dev/null | cut -c1-110\necho [SRC395_412]; sed -n '395,412p' $L 2>/dev/null | cut -c1-110\necho [GATE]; grep -n -iE 'kws.on|90-miko|linkd|touch|KWS_ON' $H/start-gateways.sh $H/.termux/boot/*.sh $H/90-miko.sh 2>/dev/null | head -14 | cut -c1-110\necho [LOG_UP]; grep -n 'linkd up' $H/linkd.log 2>/dev/null | tail -6 | cut -c1-100\necho [LOG_KWSHIT]; grep -iE 'KWSON|kws on|kws hit|spot|WAKE ' $H/linkd.log 2>/dev/null | tail -8 | cut -c1-100\necho [VERS]; stat -c '%s %y' $L $H/kws.on 2>/dev/null | cut -c1-100; echo MD5; md5sum $L 2>/dev/null | cut -c1-60\necho END",
+  "cmd": "echo [V191C_BEGIN]\nH=/data/data/com.termux/files/home; L=$H/linkd.py\necho [KWS_ON]; ls -l $H/kws.on 2>/dev/null | cut -c1-100; echo TEST; test -f $H/kws.on && echo PRESENT || echo MISSING\necho [SRC377_455]; sed -n '370,455p' $L 2>/dev/null | cut -c1-110\necho [SRC395_412]; sed -n '395,412p' $L 2>/dev/null | cut -c1-110\necho [GATE]; grep -n -iE 'kws.on|90-miko|linkd|touch|KWS_ON' $H/start-gateways.sh $H/.termux/boot/*.sh $H/90-miko.sh 2>/dev/null | head -14 | cut -c1-110\necho [LOG_UP]; grep -n 'linkd up' $H/linkd.log 2>/dev/null | tail -6 | cut -c1-100\necho [LOG_KWSHIT]; grep -iE 'KWSON|kws on|kws hit|spot|WAKE ' $H/linkd.log 2>/dev/null | tail -8 | cut -c1-100\necho [VERS]; stat -c '%s %y' $L $H/kws.on 2>/dev/null | cut -c1-100; echo MD5; md5sum $L 2>/dev/null | cut -c1-60\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 160,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:49:11Z",
+  "request_id": "2eb652a9-5922-4aa7-9799-b4f5e717161b"
+}
