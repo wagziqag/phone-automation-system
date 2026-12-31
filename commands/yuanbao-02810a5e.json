@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V181D_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; R=/sdcard/Android/data/com.lx04.capsule/files/res\necho [CFG]; timeout 6 adb shell \"cat /sdcard/MiKO/hot/config.json\" 2>/dev/null | cut -c1-150\necho [MENU7]; timeout 6 adb shell \"grep -E 'items=7|dyncfg actions n=7' $F | tail -3\" 2>/dev/null\necho [PILL]; timeout 8 adb shell \"dumpsys window | grep -E 'ty=2032|isVisible=true' | head -3\" 2>/dev/null | cut -c1-92\necho [RES]; timeout 6 adb shell \"ls -l $R\" 2>/dev/null | head -6\necho [START_SET]; timeout 8 adb shell \"am start -n $P/.SettingsActivity\" 2>&1 | tail -1; sleep 2\necho [TAP_BACK]; timeout 5 adb shell input tap 240 200 2>/dev/null; sleep 2\necho [FOCUS]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-110\necho [PS]; timeout 5 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -2\necho END",
+  "cmd": "echo [V181D_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; R=/sdcard/Android/data/com.lx04.capsule/files/res\necho [CFG]; timeout 6 adb shell \"cat /sdcard/MiKO/hot/config.json\" 2>/dev/null | cut -c1-150\necho [MENU7]; timeout 6 adb shell \"grep -E 'items=7|dyncfg actions n=7' $F | tail -3\" 2>/dev/null\necho [PILL]; timeout 8 adb shell \"dumpsys window | grep -E 'ty=2032|isVisible=true' | head -3\" 2>/dev/null | cut -c1-92\necho [RES]; timeout 6 adb shell \"ls -l $R\" 2>/dev/null | head -6\necho [START_SET]; timeout 8 adb shell \"am start -n $P/.SettingsActivity\" 2>&1 | tail -1; sleep 2\necho [TAP_BACK]; timeout 5 adb shell input tap 240 200 2>/dev/null; sleep 2\necho [FOCUS]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-110\necho [PS]; timeout 5 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -2\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:37:34Z",
+  "request_id": "02810a5e-3cb4-412a-ac75-4721f6018b02"
+}
