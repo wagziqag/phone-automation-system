@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V182A_BEGIN]\nF=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; R=/sdcard/Android/data/com.lx04.capsule/files/res\necho [LOG_ERR]; timeout 6 adb shell \"grep -iE 'Uncaught|WebGL|脚本错误|err|loadUrl|hot page|BOXRV|WALK' $F | tail -22\" 2>/dev/null | cut -c1-104\necho [HTML_ERR]; grep -niE 'onerror|脚本错误|Uncaught|WebGL|getContext|pixi|cubism|haru|Renderer|createContext' $HOME/hotstage/avatar.html | head -34 | cut -c1-104\necho [RES]; timeout 6 adb shell \"ls -lR $R\" 2>/dev/null | head -26\necho [SRCJS]; find $HOME -maxdepth 3 \\( -name 'world_render.js' -o -name 'pixi.min.js' -o -name 'drawWorld.js' -o -name '*.moc3' \\) 2>/dev/null | head -12\necho [SIZE]; wc -c $HOME/hotstage/avatar.html $HOME/avatar.html $HOME/capsule/assets/offline.html 2>/dev/null\necho END",
+  "cmd": "echo [V182A_BEGIN]\nF=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; R=/sdcard/Android/data/com.lx04.capsule/files/res\necho [LOG_ERR]; timeout 6 adb shell \"grep -iE 'Uncaught|WebGL|脚本错误|err|loadUrl|hot page|BOXRV|WALK' $F | tail -22\" 2>/dev/null | cut -c1-104\necho [HTML_ERR]; grep -niE 'onerror|脚本错误|Uncaught|WebGL|getContext|pixi|cubism|haru|Renderer|createContext' $HOME/hotstage/avatar.html | head -34 | cut -c1-104\necho [RES]; timeout 6 adb shell \"ls -lR $R\" 2>/dev/null | head -26\necho [SRCJS]; find $HOME -maxdepth 3 \\( -name 'world_render.js' -o -name 'pixi.min.js' -o -name 'drawWorld.js' -o -name '*.moc3' \\) 2>/dev/null | head -12\necho [SIZE]; wc -c $HOME/hotstage/avatar.html $HOME/avatar.html $HOME/capsule/assets/offline.html 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:39:37Z",
+  "request_id": "b6c55e3f-7702-4fcb-a068-03357d04105a"
+}
