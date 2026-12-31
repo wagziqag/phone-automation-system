@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V181A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [EDIT_ONCREATE]; nl -ba $D/MenuEditActivity.java | sed -n '52,100p' | cut -c1-96\necho [BTN_HELPER]; grep -n 'private.*button(\\|Button button(\\|View button(' $D/MenuEditActivity.java | cut -c1-96\necho [SETTINGS_CLASS]; grep -n 'class SettingsActivity\\|PASSTHROUGH' $D/SettingsActivity.java | cut -c1-96\necho [PKG]; timeout 5 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null\necho [LOG]; timeout 6 adb shell \"tail -c 260 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null\necho END",
+  "cmd": "echo [V181A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [EDIT_ONCREATE]; nl -ba $D/MenuEditActivity.java | sed -n '52,100p' | cut -c1-96\necho [BTN_HELPER]; grep -n 'private.*button(\\|Button button(\\|View button(' $D/MenuEditActivity.java | cut -c1-96\necho [SETTINGS_CLASS]; grep -n 'class SettingsActivity\\|PASSTHROUGH' $D/SettingsActivity.java | cut -c1-96\necho [PKG]; timeout 5 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null\necho [LOG]; timeout 6 adb shell \"tail -c 260 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:32:23Z",
+  "request_id": "4173e8ad-c5c1-44b7-87db-bc0921c65683"
+}
