@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V187I_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx04.capsule/files/pcm\necho [WAIT65]; sleep 65\necho [LINKD_TAIL]; tail -n 10 $H/linkd.log 2>/dev/null | cut -c1-100\necho [PCMF]; grep 'pcm [0-9]* frames' $H/linkd.log 2>/dev/null | tail -4 | cut -c1-100\necho [WAKE]; grep -E 'WAKE_ASR|SAYr|LX EV PLAY' $H/linkd.log 2>/dev/null | tail -5 | cut -c1-100\necho [HB]; timeout 6 adb shell \"cat $PCM/hb.json\" 2>/dev/null | cut -c1-200\necho [SEGN]; timeout 8 adb shell \"ls $PCM/seg_*.pcm | wc -l; ls -t $PCM/seg_*.pcm | head -2\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 8 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null; tail -n 4 /sdcard/MiKO/seg2raw.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PING]; python3 - <<'PY'\nimport socket\ntry:\n s=socket.create_connection((\"127.0.0.1\",18920),timeout=2);s.sendall(b\"PING\\n\");print(\"18920\",s.recv(64));s.close()\nexcept Exception as e:print(\"18920\",type(e).__name__)\nPY\necho [MUX]; timeout 10 adb shell \"tinymix 2>/dev/null | grep -iE 'PGA Mux|AIF TX Mux'\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V187I_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx04.capsule/files/pcm\necho [WAIT65]; sleep 65\necho [LINKD_TAIL]; tail -n 10 $H/linkd.log 2>/dev/null | cut -c1-100\necho [PCMF]; grep 'pcm [0-9]* frames' $H/linkd.log 2>/dev/null | tail -4 | cut -c1-100\necho [WAKE]; grep -E 'WAKE_ASR|SAYr|LX EV PLAY' $H/linkd.log 2>/dev/null | tail -5 | cut -c1-100\necho [HB]; timeout 6 adb shell \"cat $PCM/hb.json\" 2>/dev/null | cut -c1-200\necho [SEGN]; timeout 8 adb shell \"ls $PCM/seg_*.pcm | wc -l; ls -t $PCM/seg_*.pcm | head -2\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 8 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null; tail -n 4 /sdcard/MiKO/seg2raw.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PING]; python3 - <<'PY'\nimport socket\ntry:\n s=socket.create_connection((\"127.0.0.1\",18920),timeout=2);s.sendall(b\"PING\\n\");print(\"18920\",s.recv(64));s.close()\nexcept Exception as e:print(\"18920\",type(e).__name__)\nPY\necho [MUX]; timeout 10 adb shell \"tinymix 2>/dev/null | grep -iE 'PGA Mux|AIF TX Mux'\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 170,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:35:28Z",
+  "request_id": "11444d40-570d-4ebd-8d71-786b4c919414"
+}
