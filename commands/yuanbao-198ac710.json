@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V178F_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/CapsuleAccessibilityService.java\necho [ATTACH_TAIL]; nl -ba $D | sed -n '117,160p' | cut -c1-98\necho [EVENT]; nl -ba $D | sed -n '344,382p' | cut -c1-98\necho [LISTENER]; nl -ba $D | sed -n '383,420p' | cut -c1-98\necho END",
+  "cmd": "echo [V178F_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/CapsuleAccessibilityService.java\necho [ATTACH_TAIL]; nl -ba $D | sed -n '117,160p' | cut -c1-98\necho [EVENT]; nl -ba $D | sed -n '344,382p' | cut -c1-98\necho [LISTENER]; nl -ba $D | sed -n '383,420p' | cut -c1-98\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:09:54Z",
+  "request_id": "198ac710-cf3f-4568-a159-22e8f7804edb"
+}
