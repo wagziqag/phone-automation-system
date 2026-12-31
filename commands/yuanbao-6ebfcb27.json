@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB15_BEGIN; echo IMGB64; /data/data/com.termux/files/usr/bin/python3 -c 'import base64;print(base64.b64encode(open(\"/data/data/com.termux/files/home/sb14s.jpg\",\"rb\").read()).decode())'; echo ROLLBACK; adb -s 192.168.43.103:5555 shell 'cd /sdcard/Android/data/com.lx04.capsule/files/res/; cp -p config.json.bak_YB_SB11 config.json; echo RB; head -c 110 config.json' 2>&1 | head -3; echo FOCUS; adb -s 192.168.43.103:5555 shell dumpsys window 2>/dev/null | grep mCurrentFocus | head -2 | cut -c1-150; echo YB_SB15_END; echo YB_SB15_SEND_END",
+  "cmd": "echo YB_SB15_BEGIN; echo IMGB64; /data/data/com.termux/files/usr/bin/python3 -c 'import base64;print(base64.b64encode(open(\"/data/data/com.termux/files/home/sb14s.jpg\",\"rb\").read()).decode())'; echo ROLLBACK; adb -s 192.168.43.103:5555 shell 'cd /sdcard/Android/data/com.lx04.capsule/files/res/; cp -p config.json.bak_YB_SB11 config.json; echo RB; head -c 110 config.json' 2>&1 | head -3; echo FOCUS; adb -s 192.168.43.103:5555 shell dumpsys window 2>/dev/null | grep mCurrentFocus | head -2 | cut -c1-150; echo YB_SB15_END; echo YB_SB15_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:51:40Z",
+  "request_id": "6ebfcb27-e9ed-4752-b0e2-abe3f086a187"
+}
