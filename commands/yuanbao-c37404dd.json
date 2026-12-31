@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116N_BEGIN; echo GH; curl -s --max-time 12 https://api.github.com/repos/bromite/bromite/releases/latest|grep -E \"\\\"tag_name\\\"|browser_download_url\"|head -6|cut -c1-145|base64 -w0; echo; echo NET; curl -s -o /dev/null -w \"api=%{http_code}\\n\" --max-time 8 https://api.github.com; curl -s -o /dev/null -w \"raw=%{http_code}\\n\" --max-time 8 https://raw.githubusercontent.com; echo YB_P116N_END; echo YB_P116N_SEND_END",
+  "cmd": "echo YB_P116N_BEGIN; echo GH; curl -s --max-time 12 https://api.github.com/repos/bromite/bromite/releases/latest|grep -E \"\\\"tag_name\\\"|browser_download_url\"|head -6|cut -c1-145|base64 -w0; echo; echo NET; curl -s -o /dev/null -w \"api=%{http_code}\\n\" --max-time 8 https://api.github.com; curl -s -o /dev/null -w \"raw=%{http_code}\\n\" --max-time 8 https://raw.githubusercontent.com; echo YB_P116N_END; echo YB_P116N_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:20:28Z",
+  "request_id": "c37404dd-ec88-4ef0-9d45-3fdd48eeaf72"
+}
