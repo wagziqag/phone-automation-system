@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:05:41Z",
+  "schema_version": "2",
+  "cmd_id": "341da5db292f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "341da5db292f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176D_BEGIN]\n[VIEW]\n21: * 支持拖动、松手吸边、点击展开菜单、长按隐藏。\n23:public class CapsuleView extends View {\n25:    public interface Listener {\n26:        void onTap();\n27:        void onLongPress();\n38:    private Listener listener;\n73:    public void setListener(Listener l) {\n102:            case MotionEvent.ACTION_DOWN:\n113:            case MotionEvent.ACTION_MOVE:\n122:            case MotionEvent.ACTION_UP:\n123:            case MotionEvent.ACTION_CANCEL:\n129:                        if (listener != null) listener.onLongPress()\n131:                        listener.onTap();\n144:            wm.updateViewLayout(this, lp);\n156:    private static class SnapTask implements Runnable {\n208:    public boolean isLeftSide() {\n221:    public int width() {\n225:    public int screenX() {\n229:    public int screenY() {\n[MENU]\n21: * 可编辑胶囊菜单：项目来自 MenuStore，支持拖动条随意调节位置（位置持久化）、\n25:public class CapsuleMenu {\n55:    public boolean isShowing() {\n75:    public void dismiss() {\n86:    public void show(int anchorX, int anchorY, boolean anchorLeft, in\n87:        dismiss();\n93:            final List<MenuItem> items = MenuStore.load(ctx);\n108:            bar.setText(un0 > 0 ? (\"⠿ \" + un0 + \" 条未读 · 按住拖动\") : \"⠿ \n154:            TextView edit = toolBtn(\"✎ 编辑\", \"#3333A0FF\");\n157:                    dismiss();\n161:            TextView reset = toolBtn(\"⟲ 复位\", \"#1FFFFFFF\");\n164:                    MenuStore.clearPos(ctx);\n165:                    int[] p = anchorPos();\n169:                        wm.updateViewLayout(root, mlp);\n192:            int sx = MenuStore.posX(ctx);\n193:            int sy = MenuStore.posY(ctx);\n195:                int[] p = anchorPos();\n215:            dismiss();\n219:    private int[] anchorPos() {\n232:    private TextView toolBtn(String text, String color) {\n269:                dismiss();\n276:    /** 只让顶部拖动条响应拖动，避免按钮点击与拖动冲突。 */\n277:    private class DragTouch implements View.OnTouchListener {\n283:            if (a == MotionEvent.ACTION_DOWN) {\n[L2D_CALL]\n   982\t            PlayServer.start(this);\n   983\t            Bridge.log(this, \"l2d play up 18911\");\n   984\t        } catch (Throwable t2) {\n   985\t            Bridge.log(this, \"l2d play fail \" + t2);\n   986\t        }\n   987\t        show();\n   988\t        mountNavCapsule();\n   989\t        HookGuard.start(this);\n   990\t        initBudget();\n   991\t    }\n   992\t\n   993\t    /** 口型推送：由 PlayServer 的 40ms 幅度包络驱动覆盖层 WebView 的 ParamMouthOp\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:05:31Z",
+    "elapsed_ms": 85,
+    "cmd_sha256": "2a89de8c12427e8e",
+    "cmd_len": 485,
+    "cmd_head": "echo [V176D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
