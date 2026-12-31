@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:58:38Z",
+  "schema_version": "2",
+  "cmd_id": "e0a857ee4786",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e0a857ee4786",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V184C_BEGIN]\n[WIN_KEYS]\n119:    private int cfgCap() {\n130:        if (fsMode != 1) return;\n142:                    int offY = (lp != null) ? lp.y : 0;\n148:                    if (Math.abs(tlp.width - w) < 3 && Math.abs(tlp.height - h) < 3\n149:                            && Math.abs(tlp.x - x) < 3 && Math.abs(tlp.y - y) < 3) return;\n150:                    tlp.width = w;\n151:                    tlp.height = h;\n152:                    tlp.x = x;\n153:                    tlp.y = y;\n154:                    wm.updateViewLayout(touchRoot, tlp);\n165:            touchRoot.setBackgroundColor(0x01000000);\n166:            tlp = new WindowManager.LayoutParams(\n168:                    WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,\n169:                    WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE\n170:                            | WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL\n171:                            | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS\n172:                            | WindowManager.LayoutParams.FLAG_WATCH_OUTSIDE_TOUCH,\n174:            tlp.gravity = android.view.Gravity.TOP | android.view.Gravity.START;\n175:            tlp.x = getResources().getDisplayMetrics().widthPixels - dp(BASE_W_DP);\n176:            tlp.y = getResources().getDisplayMetrics().heightPixels - dp(BASE_H_DP);\n216:                if ((lp.flags & WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE) == 0) {\n217:                    lp.flags |= WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE;\n218:                    wm.updateViewLayout(root, lp);\n223:                tlp.width = w; tlp.height = h;\n224:                tlp.x = Math.max(-w / 3, x);\n225:                tlp.y = Math.max(-h / 3, y);\n226:                tlp.flags &= ~WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE;\n227:                wm.updateViewLayout(touchRoot, tlp);\n400:                if (on) lp.flags |= WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE;\n401:                else lp.flags &= ~WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE;\n402:                wm.updateViewLayout(root, lp);\n406:                    tlp.flags |= WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE;\n407:                    wm.updateViewLayout(touchRoot, tlp);\n409:                    tlp.flags &= ~WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE;\n410:                    wm.updateViewLayout(touchRoot, tlp);\n434:    /** PATCH48：触摸模式 0=可交互(默认) 1=同0但记录窗外触摸 2=全穿透(FLAG_NOT_TOUCHABLE，桌面完全可操作) */\n435:    private int cfgTouch() {\n447:        if (fsMode == 1 && cfgCap() == 1) return;   // 只有挂了 touchRoot 时才把头窗设为不可触摸\n[CFG_DEV]\n{\"v\":3,\"page\":\"avatar.html\",\"override_menu\":1,\"actions\":[{\"l\":\"返回\",\"t\":\"builtin\",\"g\":\"back\"},{\"l\":\"桌面\",\"t\":\"builtin\",\"g\":\"home\"},{\"l\":\"最近\",\"t\":\"builtin\",\"g\":\"recents\"},{\"l\":\"编辑\",\"t\":\"edit\",\"g\":\"edit\"},{\"l\":\"预览\",\"t\":\"builtin\",\"g\":\"preview\"},{\"l\":\"世界\",\"t\":\"builtin\",\"g\":\"world\"}],\"mi9_hot_url\":\"http://192.168.43.166:18922/\",\"hot_res\":\"/sdcard/Android/data/com.lx04.capsule/files/res/\",\"hot_dir_file\":\"/sdcard/MiKO/hot_dir\",\"hint\":\"push page and config.json to /sdcard/Android/data/com.lx04.capsule/files/res/ from MI9 http://192.168.43.166:18922/\"}\n\n[EP]\nhealth=200\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:58:31Z",
+    "elapsed_ms": 206,
+    "cmd_sha256": "0bf726ed889c8688",
+    "cmd_len": 564,
+    "cmd_head": "echo [V184C_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
