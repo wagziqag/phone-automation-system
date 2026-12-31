@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:13:07Z",
+  "schema_version": "2",
+  "cmd_id": "880d7c8fe17d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "880d7c8fe17d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180F_BEGIN]\n    private void toggleNavMenu() {\n        try {\n            WindowManager w = (WindowManager) getSystemService(WINDOW_SERVICE);\n            if (navGrid == null) navGrid = new CapsuleMenu(this, w);\n            if (navGrid.isShowing()) { navGrid.dismiss(); Bridge.log(this, \"nav menu dismissed\")\n            float d = getResources().getDisplayMetrics().density;\n            int cx = navCap == null ? (int) (4 * d) : navCap.screenX();\n            int cy = navCap == null ? (int) (200 * d) : navCap.screenY();\n            boolean left = navCap == null || navCap.isLeftSide();\n            int cw = navCap == null ? (int) (46 * d) : navCap.width();\n            navGrid.show(cx, cy, left, cw, new CapsuleMenu.Action() {\n                public void run(MenuItem it) { navDo(it); }\n            });\n            Bridge.log(this, \"nav menu shown\");\n        } catch (Throwable t) {\n            Bridge.log(this, \"nav menu fail \" + t);\n        }\n    }\n\n    private void navDo(MenuItem it) {\n        if (it == null) return;\n[NAVDO]\n        }\n    }\n\n    private void navDo(MenuItem it) {\n        if (it == null) return;\n        Bridge.log(this, \"nav act \" + it.type + \":\" + it.target);\n        try {\n            if (\"edit\".equals(it.type)) {\n                android.content.Intent i = new android.content.Intent(this, MenuEditActivity.cla\n                i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);\n                startActivity(i);\n            } else if (\"settings\".equals(it.type)) {\n                android.content.Intent i = new android.content.Intent(this, SettingsActivity.cla\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:12:58Z",
+    "elapsed_ms": 63,
+    "cmd_sha256": "37834103b37173e1",
+    "cmd_len": 222,
+    "cmd_head": "echo [V180F_BEGIN]; sed -n '916,936p' $HOME/capsule/src/com/"
+  }
+}
