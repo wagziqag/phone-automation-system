@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [L193]; awk 'NR==193{print}' $D/CapsuleAccessibilityService.java\necho [OPENURL]; nl -ba $D/CapsuleAccessibilityService.java | sed -n '307,325p' | cut -c1-90\necho [CTLROUTES]; grep -n '\"/desk\"\\|\"/world\"\\|\"/reload\"\\|equals(\"/' $D/CtlServer.java | cut -c1-90 | head -20\necho [BRIDGE]; grep -n 'writeIntent\\|static.*log\\|httpGet\\|openUrl' $D/Bridge.java | cut -c1-90 | head -16\necho END",
+  "cmd": "echo [V179E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [L193]; awk 'NR==193{print}' $D/CapsuleAccessibilityService.java\necho [OPENURL]; nl -ba $D/CapsuleAccessibilityService.java | sed -n '307,325p' | cut -c1-90\necho [CTLROUTES]; grep -n '\"/desk\"\\|\"/world\"\\|\"/reload\"\\|equals(\"/' $D/CtlServer.java | cut -c1-90 | head -20\necho [BRIDGE]; grep -n 'writeIntent\\|static.*log\\|httpGet\\|openUrl' $D/Bridge.java | cut -c1-90 | head -16\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:25:23Z",
+  "request_id": "01e19fdd-0f78-414c-9139-f7e8b01ae211"
+}
