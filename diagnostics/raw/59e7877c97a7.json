@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:57:43Z",
+  "schema_version": "2",
+  "cmd_id": "59e7877c97a7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "59e7877c97a7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V188D_BEGIN]\n[LX_PS]\nu0_a34        1068   348 1566560 153656 SyS_epoll_wait b0726268 S com.xiaomi.micolauncher\nu0_a32        1288   348 1170568  42404 SyS_epoll_wait b0726268 S com.xiaomi.mico.mqtt.service.appli\nu0_a34        1944   348 1220372  39396 SyS_epoll_wait b0726268 S com.xiaomi.micolauncher:miot\nroot         12193 12185   20948   4296 hrtimer_nanosleep ac11c068 S python3\nroot         23826     1   35532   1268 poll_schedule_timeout aea2e440 S frida16\nroot         31077 31073   11988   6632 hrtimer_nanosleep b0dda068 S python3\n[VOICED_LOG]\n[VOICED_CMD]\n/system/bin/sh -c for p in $(pgrep -f voiced.py 2>/dev/null); do tr '\\0' ' ' < /proc/$p/cmdline; ech\n[XIAOMI_SVC]\n  * ServiceRecord{bda7ab7 u0 com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImp\n    intent={cmp=com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n    packageName=com.xiaomi.micolauncher\n    processName=com.xiaomi.micolauncher\n    baseDir=/system/app/MicoLauncher/MicoLauncher.apk\n    dataDir=/data/user/0/com.xiaomi.micolauncher\n    app=ProcessRecord{6bdcfee 1068:com.xiaomi.micolauncher/u0a34}\n      intent={cmp=com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n      * Client AppBindRecord{fcf273e ProcessRecord{6bdcfee 1068:com.xiaomi.micolauncher/u0a34}}\n          ConnectionRecord{88f0db6 u0 CR com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUp\n      ConnectionRecord{88f0db6 u0 CR com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpSe\n  * ServiceRecord{79bf9c0 u0 com.xiaomi.micolauncher/.common.services.MicoRemoteService}\n    intent={act=com.xiaomi.micolauncher.IMicoRemoteService cmp=com.xiaomi.micolauncher/.common.servi\n    packageName=com.xiaomi.micolauncher\n[XIAOMI_PKG]\npackage:com.xiaomi.mico.gallery\npackage:com.xiaomi.micolauncher\npackage:com.xiaomi.mico.mqtt.service.application\n[LOGCAT]\n[LXCONN]\n   3: 672BA8C0:DEA4 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 958976 2 \n[PING]\n18920 b'PONG\\n'\n[LINKD]\nu0_a264  24915     1  0 05:04 ?        00:00:18 python3 /data/data/com.termux/files/home/linkd.p\n13:36:58 conn from ('127.0.0.1', 46716)\n13:36:58 conn closed ('127.0.0.1', 46716)\n13:40:41 conn from ('127.0.0.1', 46812)\n13:40:41 conn closed ('127.0.0.1', 46812)\n13:57:36 conn from ('127.0.0.1', 47388)\n13:57:36 conn closed ('127.0.0.1', 47388)\n[PCMF]\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\n[RAW]\n672000 2026-12-31 13:35:17.600000388\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006389.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006387.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006388.pcm\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:57:37Z",
+    "elapsed_ms": 5862,
+    "cmd_sha256": "fc0716bd4feae45d",
+    "cmd_len": 1743,
+    "cmd_head": "echo [V188D_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx0"
+  }
+}
