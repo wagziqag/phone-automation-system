@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V174B_BEGIN]; echo [CFG]; timeout 5 curl -s --max-time 3 http://192.168.43.103:18917/cfg; echo [PARAMS]; timeout 5 curl -s --max-time 3 http://192.168.43.103:18917/params; echo [RELOAD]; timeout 5 curl -s --max-time 3 http://192.168.43.103:18917/reload; echo [RES]; timeout 6 adb shell \"ls /sdcard/Android/data/com.lx04.capsule/files/res/\" 2>/dev/null | head -20; echo [ROUTES]; grep -nE \"cfg|params|reload|equals|contains\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java | head -30; echo END",
+  "cmd": "echo [V174B_BEGIN]; echo [CFG]; timeout 5 curl -s --max-time 3 http://192.168.43.103:18917/cfg; echo [PARAMS]; timeout 5 curl -s --max-time 3 http://192.168.43.103:18917/params; echo [RELOAD]; timeout 5 curl -s --max-time 3 http://192.168.43.103:18917/reload; echo [RES]; timeout 6 adb shell \"ls /sdcard/Android/data/com.lx04.capsule/files/res/\" 2>/dev/null | head -20; echo [ROUTES]; grep -nE \"cfg|params|reload|equals|contains\" $HOME/capsule/src/com/lx04/capsule/CtlServer.java | head -30; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:06:44Z",
+  "request_id": "9b700f5a-891e-4a08-be90-7e4a4373778a"
+}
