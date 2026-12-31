@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:33:30Z",
+  "schema_version": "2",
+  "cmd_id": "3b2b60685062",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3b2b60685062",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S2B_BEGIN\nSS\nPGREP\n8387 mosquitto -c /data/data/com.termux/files/home/mqtt.conf -d\n8399 python3 /data/data/com.termux/files/home/devbus.py\n8461 python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\n8516 python3 -u /data/data/com.termux/files/home/worldd.py\n8528 mosquitto_sub -h 127.0.0.1 -v -t cam/+/cmd -t cam/+/state -t lx04/+/cmd -t lx04/+/state -t sensor/+/state\n8561 llama-server -m /data/data/com.termux/files/home/models/Qwen3-1.7B-Q4_K_M.gguf --host 127.0.0.1 --port 18201 -t 6 -c 2048 --no-webui\n24915 python3 /data/data/com.termux/files/home/linkd.py\n25700 /data/data/com.termux/files/usr/bin/sh -c echo YB_S2B_BEGIN; echo SS; ss -ltn 2>/dev/null | grep -E '18920|18901|18201|18931|18915|1883|18914' | head -20; echo PGREP; pgrep -af 'linkd.py|llama-server|worldd|devbus|pcm_stream|mosquitto|kws_server|frida16' | head -25; echo PING; echo aW1wb3J0IHNvY2tldAp0cnk6CiAgICBzPXNvY2tldC5jcmVhdGVfY29ubmVjdGlvbigoIjEyNy4wLjAuMSIsMTg5MjApLDIpOyBzLnNlbmRhbGwoYiJQSU5HXHJcbiIpOyBwcmludCgiUElORzE4OTIwIixzLnJlY3YoMjAwKSk7IHMuY2xvc2UoKQpleGNlcHQgRXhjZXB0aW9uIGFzIGU6IHByaW50KCJQSU5HMTg5MjAiLCJFUlIiLHR5cGUoZSkuX19uYW1lX18sc3RyKGUpWzo4MF0p | base64 -d | python3; echo UPT_MI9; cat /proc/uptime; echo YB_S2B_END; echo YB_S2B_SEND_END\nPING\nPING18920 b'PONG\\n'\nUPT_MI9\n68557.27 441165.43\nYB_S2B_END\nYB_S2B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:33:26Z",
+    "elapsed_ms": 144,
+    "cmd_sha256": "c75434c886deacb9",
+    "cmd_len": 622,
+    "cmd_head": "echo YB_S2B_BEGIN; echo SS; ss -ltn 2>/dev/null | grep -E '1"
+  }
+}
