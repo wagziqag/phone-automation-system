@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:35:11Z",
+  "schema_version": "2",
+  "cmd_id": "d0f9d6a869a0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d0f9d6a869a0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V201C_BEGIN]\n[L_CANW]\n728:  function canWrite(p,ch,until){\n736:    if(!canWrite(p,ch,until)) return false;\n933:           第二帧起 until 与上一帧相等，被 canWrite 判为「旧层未过期」直接拒绝，\n[L_CURV]\n910:    var _cv = window.__MIKO_CURV || (window.__MIKO_CURV = {});\n[L_UNTIL]\n728:  function canWrite(p,ch,until){\n731:    if(until<=o.until) return false;      /* 旧层未过期：只有更高优先级才能抢 */\n734:  function put(p,v,ch,until){\n736:    if(!canWrite(p,ch,until)) return false;\n737:    try{ c.setParameterValueById(p,v); own[p]={ch:ch,until:until}; return true; }catch(e){ return false; }\n893:    emoteCur={name:name, until:T()+(hold||EMOTE_HOLD)};\n933:           第二帧起 until 与上一帧相等，被 canWrite 判为「旧层未过期」直接拒绝，\n939:      if(now>emoteCur.until){ emoteCur=null; }\n[L_STRETCH]\n750:    stretch:   {ch:CH.GESTURE, dur:1.8, c:{ParamArmLA:[[0,0],[.4,.7],[.8,.7],[1,0]],\n823:    stretchUp: {ch:CH.GESTURE, dur:2.0, c:{ParamArmLA:[[0,0],[.3,.95],[.85,.95],[1,0]],\n[MIARA_LEG]\n      8 ParamArm\n     10 ParamBodyAngle\n      1 cdi3\n[POSE]\n-rw-------. 1 u0_a264 u0_a264      38 Dec 24 10:13 /data/data/com.termux/files/home/actions.log\n-rw-------. 1 u0_a264 u0_a264 1038036 Dec 30 14:02 /data/data/com.termux/files/home/haru_hot.tgz\n-rw-------. 1 u0_a264 u0_a264   27269 Dec 30 18:46 /data/data/com.termux/files/home/haru_live.html\n-rw-------. 1 u0_a264 u0_a264    4192 Dec 27 17:09 /data/data/com.termux/files/home/p_act.py\n-rw-------. 1 u0_a264 u0_a264    5419 Dec 27 17:11 /data/data/com.termux/files/home/p_act2.py\n-rw-------. 1 u0_a264 u0_a264     266 Dec 30 17:12 /data/data/com.termux/files/home/pose.json\n[POSEHEAD]\n{\"joints\":{\"headYaw\":0.7,\"headPitch\":0.2,\"headTilt\":0.5,\"bodyYaw\":0.4,\"bodyRoll\":0.3,\"armL\":-0.9,\"armLb\":0.7,\"armR\":0.9,\"armRb\":0.6,\"handL\":0.6,\"handR\":0.6,\"mouth\":0.5,\"eyeOpen\":1},\"look\":[0.6,-0.4],\"mouth\":0.5,\"world\":{\"preset\":\"desk\",\"hour\":21,\"weather\":\"cle\n[ACTLOG]\n2026-12-24 10:13:45 DENY /tap x=2&y=2\n[PACT]\n# -*- coding: utf-8 -*-\nimport re, sys\n\nP = '/data/data/com.termux/files/home/hot_avatar.html'\ns = open(P, encoding='utf-8').read()\n\nSNIP = r\"\"\"\n/* ===== ACT_POS v1：对白带动作 / 走位 / 搭建动画（包装原 bubble，不改原函数） ===== */\n(function(){\n  function _tween(obj, prop, target, ms){\n    try{\n      if(!obj) return;\n      var s0=obj[prop], t0=Date.now(), dur=Math.max(100, ms||700);\n      function step(){\n[MUTEF]\n0\nSIZE=2 2027-01-01 06:23:27.719965843 +0800\n[HARU_LEG]\n     17 LEG\n      2 Leg\n    171 Param\n     11 foot\n     30 leg\n      2 param\n      5 step\n      4 walk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:35:07Z",
+    "elapsed_ms": 2253,
+    "cmd_sha256": "8e6732ff351ad926",
+    "cmd_len": 1411,
+    "cmd_head": "echo [V201C_BEGIN]\nRES=/sdcard/Android/data/com.lx04.capsule"
+  }
+}
