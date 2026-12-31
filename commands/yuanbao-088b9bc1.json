@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S4K_BEGIN; echo BEFORE; pgrep -af 'mic_upstream_bridge.py --loop' | grep -v 'sh -c' | cut -c1-100; echo KILL; for p in $(pgrep -f 'python3 .*mic_upstream_bridge.py' | head -5); do kill $p 2>/dev/null && echo KILLED_$p; done; sleep 3; echo AFTERKILL; pgrep -af 'python3 .*mic_upstream_bridge.py' | grep -v 'sh -c' | head -3 | cut -c1-100; echo START; cd $HOME && nohup python3 -u $HOME/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100 >> $HOME/mic_bridge_run.log 2>&1 < /dev/null & echo STARTED; sleep 8; echo SINGLE; pgrep -af 'python3 -u .*mic_upstream_bridge.py' | grep -v 'sh -c' | cut -c1-110; echo ROUNDTAIL; tail -4 $HOME/mic_bridge_run.log | base64 -w0; echo; echo KWS; python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:19050/health',timeout=3).read()[:220])\"; echo YB_S4K_END; echo YB_S4K_SEND_END",
+  "cmd": "echo YB_S4K_BEGIN; echo BEFORE; pgrep -af 'mic_upstream_bridge.py --loop' | grep -v 'sh -c' | cut -c1-100; echo KILL; for p in $(pgrep -f 'python3 .*mic_upstream_bridge.py' | head -5); do kill $p 2>/dev/null && echo KILLED_$p; done; sleep 3; echo AFTERKILL; pgrep -af 'python3 .*mic_upstream_bridge.py' | grep -v 'sh -c' | head -3 | cut -c1-100; echo START; cd $HOME && nohup python3 -u $HOME/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100 >> $HOME/mic_bridge_run.log 2>&1 < /dev/null & echo STARTED; sleep 8; echo SINGLE; pgrep -af 'python3 -u .*mic_upstream_bridge.py' | grep -v 'sh -c' | cut -c1-110; echo ROUNDTAIL; tail -4 $HOME/mic_bridge_run.log | base64 -w0; echo; echo KWS; python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:19050/health',timeout=3).read()[:220])\"; echo YB_S4K_END; echo YB_S4K_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:18:19Z",
+  "request_id": "088b9bc1-0960-404f-9661-8fedd1285027"
+}
