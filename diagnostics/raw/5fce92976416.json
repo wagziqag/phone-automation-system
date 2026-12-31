@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:05:37Z",
+  "schema_version": "2",
+  "cmd_id": "5fce92976416",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5fce92976416",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199E_BEGIN]\n[PRE]\nRMS 0.0 PEAK 0 N 16000\n[SET_PGA]\n[MUX_T1]\n17\tINT\t2\tPGA Capture Volume                       5 5\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[W5]\n[LEVEL_T1]\nRMS 0.0 PEAK 0 N 16000\n[WAV_T1]\n8396844 2027-01-01 01:05:20.840000129\n[SET_ADC]\n[W4]\n[LEVEL_T2]\nRMS 0.0 PEAK 0 N 16000\n[MUX_T2]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PS]\nroot         17682 17680    4296   2124 0            a9ee0b00 R tinycap\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:05:27Z",
+    "elapsed_ms": 11132,
+    "cmd_sha256": "deef372a86b97980",
+    "cmd_len": 1343,
+    "cmd_head": "echo [V199E_BEGIN]\nPY=\"LD_LIBRARY_PATH=/data/data/com.termux"
+  }
+}
