@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176E_BEGIN]\nP=com.lx04.capsule\necho [MiKO]; timeout 6 adb shell \"ls -l /sdcard/MiKO/ 2>/dev/null\" 2>/dev/null\necho [PS]; timeout 6 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -3\necho [WIN]; timeout 8 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [WINDOWS]; timeout 8 adb shell \"dumpsys window | grep -E 'Window\\{|mViewVisibility' | grep -i -E 'capsule|overlay' | head -8\" 2>/dev/null\necho [LOG]; timeout 10 adb shell \"logcat -d -t 1200 2>/dev/null | grep -iE 'nav capsule|nav menu|bridge|l2d |FATAL' | tail -14\" 2>/dev/null\necho [BRIDGE]; grep -nE 'static void log|File\\(|FileWriter|getExternal|sdcard|append' $HOME/capsule/src/com/lx04/capsule/Bridge.java | cut -c1-80 | head -10\necho [EP]; for e in health dev reload cfg; do printf '%s ' $e; timeout 4 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/$e; echo; done\necho END",
+  "cmd": "echo [V176E_BEGIN]\nP=com.lx04.capsule\necho [MiKO]; timeout 6 adb shell \"ls -l /sdcard/MiKO/ 2>/dev/null\" 2>/dev/null\necho [PS]; timeout 6 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -3\necho [WIN]; timeout 8 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [WINDOWS]; timeout 8 adb shell \"dumpsys window | grep -E 'Window\\{|mViewVisibility' | grep -i -E 'capsule|overlay' | head -8\" 2>/dev/null\necho [LOG]; timeout 10 adb shell \"logcat -d -t 1200 2>/dev/null | grep -iE 'nav capsule|nav menu|bridge|l2d |FATAL' | tail -14\" 2>/dev/null\necho [BRIDGE]; grep -nE 'static void log|File\\(|FileWriter|getExternal|sdcard|append' $HOME/capsule/src/com/lx04/capsule/Bridge.java | cut -c1-80 | head -10\necho [EP]; for e in health dev reload cfg; do printf '%s ' $e; timeout 4 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/$e; echo; done\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:06:16Z",
+  "request_id": "30db4871-c3fb-4837-b436-ec21da14c957"
+}
