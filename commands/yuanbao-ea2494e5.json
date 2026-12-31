@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [FILES]; wc -l $D/MenuStore.java $D/MenuEditActivity.java $D/SettingsActivity.java\necho [BUILTIN]; grep -nE 'BUILTIN|builtin|人物|返回|桌面|最近|编辑|快捷|场景|睡眠|急停|隐藏|预览|世界|配置' $D/MenuStore.java | cut -c1-96 | head -40\necho [EDITADD]; grep -nE '内置动作|addBuiltin|builtin|BI_|BUILTIN|人物|返回|桌面|最近|编辑|快捷|场景|睡眠|急停|隐藏|预览|世界' $D/MenuEditActivity.java | cut -c1-96 | head -50\necho [SETTINGS]; nl -ba $D/SettingsActivity.java | cut -c1-96\necho END",
+  "cmd": "echo [V179A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [FILES]; wc -l $D/MenuStore.java $D/MenuEditActivity.java $D/SettingsActivity.java\necho [BUILTIN]; grep -nE 'BUILTIN|builtin|人物|返回|桌面|最近|编辑|快捷|场景|睡眠|急停|隐藏|预览|世界|配置' $D/MenuStore.java | cut -c1-96 | head -40\necho [EDITADD]; grep -nE '内置动作|addBuiltin|builtin|BI_|BUILTIN|人物|返回|桌面|最近|编辑|快捷|场景|睡眠|急停|隐藏|预览|世界' $D/MenuEditActivity.java | cut -c1-96 | head -50\necho [SETTINGS]; nl -ba $D/SettingsActivity.java | cut -c1-96\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:37:48Z",
+  "request_id": "ea2494e5-66b1-44a7-868a-c0372e3c9175"
+}
