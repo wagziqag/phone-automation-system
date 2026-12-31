@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:01:55Z",
+  "schema_version": "2",
+  "cmd_id": "958600cf9e37",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "958600cf9e37",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S3C_BEGIN\nC3\n8:  LX04 capsule VoiceService 落盘 seg_*.pcm（2 通道交错，偶数位真麦 rms 9~22）\n11:      ↓ POST /mic  (raw int16 16k mono)\n12:  MI9 kws_server.py :19050 → sherpa-onnx KeywordSpotter → /dev?kind=wake\n15:  kws_server.py 已有 POST /mic、GET /health(chunks/hits/last_rms)、GET /reset；\n22:  - 只做 opportunities 上行预处理，hk json 假零仍在 capsule 本地，不假装已改 APK\n29:  python3 mic_upstream_bridge.py --loop --interval 2 --max-rounds 20\n33:import json\n43:REMOTE_DIR = \"/sdcard/Android/data/com.lx04.capsule/files/pcm\"\n44:LOCAL_DIR = os.path.expanduser(\"~/mic_seg_cache\")\n45:STATE = os.path.expanduser(\"~/mic_bridge_state.json\")\n46:KWS_URL = os.environ.get(\"KWS_MIC_URL\", \"http://127.0.0.1:19050/mic\")\n53:def load_interleaved(path):\n62:def rms(v):\n66:def gain(v, g):\n72:def gate(a, thr, floor):\n82:def process(path, g, thr, floor):\n88:def load_state():\n90:        return json.load(open(STATE, encoding=\"utf-8\"))\n92:        return {\"done\": [], \"rounds\": 0, \"posts\": 0, \"last\": None}\n95:def save_state(s):\n97:        json.dump(s, f, ensure_ascii=False, indent=1)\n100:def sh(cmd, timeout=20):\n116:def reconnect_adb():\n119:    导致 bridge 空转 rounds 上涨但 posts 不涨。micpull.sh 已有同类重连逻辑，此处对齐。\"\"\"\n129:def list_remote(limit=3):\n130:    cmd = \"%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'\" % (ADB, REMOTE_DIR, limit)\n146:def pull(remote, local):\n151:def post_mic(a):\n153:    req = urllib.request.Request(KWS_URL, data=body, method=\"POST\",\n156:        with urllib.request.urlopen(req, timeout=6) as r:\n164:def round_once(args, st):\n168:    os.makedirs(LOCAL_DIR, exist_ok=True)\nC1\nUkVNT1RFX0RJUiA9ICIvc2RjYXJkL0FuZHJvaWQvZGF0YS9jb20ubHgwNC5jYXBzdWxlL2ZpbGVzL3BjbSIKTE9DQUxfRElSID0gb3MucGF0aC5leHBhbmR1c2VyKCJ+L21pY19zZWdfY2FjaGUiKQpTVEFURSA9IG9zLnBhdGguZXhwYW5kdXNlcigifi9taWNfYnJpZGdlX3N0YXRlLmpzb24iKQpLV1NfVVJMID0gb3MuZW52aXJvbi5nZXQoIktXU19NSUNfVVJMIiwgImh0dHA6Ly8xMjcuMC4wLjE6MTkwNTAvbWljIikKUzE2X01BWCA9IDMyNzY3CldJTiA9IDE2MDAgICMgMTAwbXMgQDE2awoKCiMgLS0tLS0tLS0tLS0tLS0tLSDkuI4gbWljX2dhaW5fZ2F0ZS5weSDlkIzmnoTnmoTlpITnkIbpk74gLS0tLS0tLS0tLS0tLS0tLQoKZGVmIGxvYWRfaW50ZXJsZWF2ZWQocGF0aCk6CiAgICBiID0gb3BlbihwYXRoLCAicmIiKS5yZWFkKCkKICAgIGlmIGJbOjRdID09IGIiUklGRiI6CiAgICAgICAgYiA9IGJbNDQ6XQogICAgbiA9IGxlbihiKSAvLyAyCiAgICBzID0gc3RydWN0LnVucGFjaygiPCVkaCIgJSBuLCBiWzpuICogMl0pIGlmIG4gZWxzZSAoKQogICAgcmV0dXJuIGxpc3Qoc1swOjoyXSkgICMg5YG25pWw5L2NID0g55yf6bqm77yb5aWH5pWw5L2N5oGS6Zu25Y+C6ICDCgo=\nYB_S3C_END\nYB_S3C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:01:51Z",
+    "elapsed_ms": 47,
+    "cmd_sha256": "cedcbde35e68cc2e",
+    "cmd_len": 311,
+    "cmd_head": "echo YB_S3C_BEGIN; echo C3; grep -nE 'def |while |POST|urlop"
+  }
+}
