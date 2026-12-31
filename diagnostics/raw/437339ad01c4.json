@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:17:10Z",
+  "schema_version": "2",
+  "cmd_id": "437339ad01c4",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "437339ad01c4",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V178J_BEGIN]\n[WINFRAME]\n      Window #2: WindowStateAnimator{106937f com.lx04.capsule/com.lx04.capsule.SettingsActivity\n      Window #4: WindowStateAnimator{7412ba7 com.lx04.capsule/com.lx04.capsule.MenuEditActivity\n      Window #5: WindowStateAnimator{53a644e com.lx04.capsule/com.lx04.capsule.MenuEditActivity\n    mPackageName=com.lx04.capsule\n        appTokens=[AppWindowToken{a2a6271 token=*** ActivityRecord{a54794 u0 com.lx04\n          Activity #0 AppWindowToken{a2a6271 token=*** ActivityRecord{a54794 u0 com.l\n          windows=[Window{aa57753 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}, Windo\n          task={taskId=7555 appTokens=[AppWindowToken{a2a6271 token=*** ActivityRecor\n          controller=AppWindowContainerController{ token=*** ActivityRecord{a54794 u0\n        appTokens=[AppWindowToken{3b15c1d token=*** ActivityRecord{3fafac4 u0 com.lx0\n          Activity #0 AppWindowToken{3b15c1d token=*** ActivityRecord{3fafac4 u0 com.\n          windows=[Window{606868d u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}]\n          task={taskId=7554 appTokens=[AppWindowToken{3b15c1d token=*** ActivityRecor\n          controller=AppWindowContainerController{ token=*** ActivityRecord{3fafac4 u\n  AppWindowToken{a2a6271 token=*** ActivityRecord{a54794 u0 com.lx04.capsule/.MenuEdi\n  AppWindowToken{3b15c1d token=*** ActivityRecord{3fafac4 u0 com.lx04.capsule/.Settin\n  Window #0 Window{e4568a1 u0 com.lx04.capsule}:\n    mOwnerUid=10054 mShowToOwnerOnly=true package=com.lx04.capsule appop=NONE\n  Window #1 Window{83297b2 u0 com.lx04.capsule}:\n    mOwnerUid=10054 mShowToOwnerOnly=true package=com.lx04.capsule appop=SYSTEM_ALERT_WINDOW\n[TOGGLE]\n168:    private void toggleMenu() {\n395:            s.toggleMenu();\n[TOGGLEBODY]\n   402\t        }\n   403\t    }\n   404\t\n   405\t    private static class MenuAction implements CapsuleMenu.Action {\n   406\t        private final CapsuleAccessibilityService s;\n   407\t\n   408\t        MenuAction(CapsuleAccessibilityService s) {\n   409\t            this.s = s;\n   410\t        }\n   411\t\n   412\t        @Override\n   413\t        public void run(MenuItem item) {\n   414\t            s.dispatch(item);\n   415\t        }\n   416\t    }\n   417\t\n   418\t    private static class Retry implements Runnable {\n   419\t        private final CapsuleAccessibilityService s;\n   420\t\n   421\t        Retry(CapsuleAccessibilityService s) {\n   422\t            this.s = s;\n   423\t        }\n   424\t\n   425\t        @Override\n   426\t        public void run() {\n   427\t            s.detach();\n   428\t            s.attachCapsule();\n   429\t        }\n   430\t    }\n   431\t\n   432\t    private static class Verify implements Runnable {\n   433\t        private final CapsuleAccessibilityService s;\n   434\t\n   435\t        Verify(CapsuleAccessibilityService s) {\n   436\t            this.s = s;\n   437\t        }\n   438\t\n   439\t        @Override\n   440\t        public void run() {\n[LOGMENU]\n12-31 10:14:19 menu show at 84,133 items=16\n12-31 10:14:25 menu show at 84,133 items=16\n12-31 10:14:31 menu show at 84,133 items=16\n12-31 10:16:00 menu show at 84,133 items=16\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:17:05Z",
+    "elapsed_ms": 1090,
+    "cmd_sha256": "8c7ad8c83032598f",
+    "cmd_len": 555,
+    "cmd_head": "echo [V178J_BEGIN]\nP=com.lx04.capsule; D=$HOME/capsule/src/c"
+  }
+}
