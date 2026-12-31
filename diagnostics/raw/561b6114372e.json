@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:28:58Z",
+  "schema_version": "2",
+  "cmd_id": "561b6114372e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "561b6114372e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V190A_BEGIN]\n[HB]\n{\"ts\":1798696789,\"rms\":14,\"peak\":23,\"quiet\":22,\"thr\":200,\"floor\":60,\"ring\":\"14,14,13,13,14,14,14,13\",\"state\":\"gated\",\"paused\":false}\n[SVC]\n  * ServiceRecord{eb5d018 u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\n[MUX]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006410.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006411.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006408.pcm\n[RAW]\n1152000 2026-12-31 13:59:56.300000476\n[SRC]\n-rw-------. 1 u0_a264 u0_a264 1615 Dec 31 13:38 /data/data/com.termux/files/home/seg2raw_v2.py\n-rw-rw-rw- 1 root root 1615 2026-12-31 13:38 /data/local/tmp/seg2raw_v2.py\n[VOICED]\n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n[CONN]\n[LINKD]\nu0_a264  24915     1  0 05:04 ?        00:00:23 python3 /data/data/com.termux/files/home/linkd.p\n13:57:36 conn closed ('127.0.0.1', 47388)\n14:10:25 conn closed ('192.168.43.103', 56996)\n14:12:13 conn from ('127.0.0.1', 47890)\n14:12:13 conn closed ('127.0.0.1', 47890)\n14:13:50 conn from ('127.0.0.1', 47936)\n14:13:50 conn closed ('127.0.0.1', 47936)\n[PCMF]\n14:06:51 pcm 4800 frames (480s audio) from 192.168.43.103\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\n[WAKE]\n13:52:17 WAKE_ASR 豆豆豆包\n13:52:18 LX EV PLAY 103\n13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1\n13:52:21 LX EV PLAY 115\n[NATIVE]\n22\n18:49:38 NATIVE_WAKE #15 小爱同学 1798596059386 (kws 17840.3s ago)\n18:54:05 NATIVE_WAKE #16 小爱同学 1798596059386 (kws 18107.5s ago)\n19:25:34 NATIVE_WAKE #17 小爱同学 1798596059386 (kws 19996.2s ago)\n[MT]\n134498 2026-12-31 14:13:50.839988036 +0800\n[UP]\n1084.77 779.67\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:28:53Z",
+    "elapsed_ms": 2312,
+    "cmd_sha256": "d60226cca56b8212",
+    "cmd_len": 1802,
+    "cmd_head": "echo [V190A_BEGIN]\nH=/data/data/com.termux/files/home; L=/da"
+  }
+}
