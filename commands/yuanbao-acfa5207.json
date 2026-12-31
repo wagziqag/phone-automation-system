@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S5A_BEGIN; echo ROUTES; for p in health desk world dev cfg reload; do printf '%s ' $p; curl -s -m 3 \"http://192.168.43.103:18917/$p\" | head -c 110; echo; done; echo FILES; timeout 12 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null | head -20; echo RES; ls -l /sdcard/LX04/ 2>/dev/null | head -20'; echo MIKO; timeout 12 adb exec-out 'grep -rl \"window.MiKO\" /sdcard/LX04 /sdcard/Android/data/com.lx04.capsule/files 2>/dev/null | head -8'; echo WRITERS; pgrep -af 'worldd|devbus|linkd|lipsrv|pet_loop|worldgen' | grep -v 'sh -c' | head -10 | cut -c1-105; echo YB_S5A_END; echo YB_S5A_SEND_END",
+  "cmd": "echo YB_S5A_BEGIN; echo ROUTES; for p in health desk world dev cfg reload; do printf '%s ' $p; curl -s -m 3 \"http://192.168.43.103:18917/$p\" | head -c 110; echo; done; echo FILES; timeout 12 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null | head -20; echo RES; ls -l /sdcard/LX04/ 2>/dev/null | head -20'; echo MIKO; timeout 12 adb exec-out 'grep -rl \"window.MiKO\" /sdcard/LX04 /sdcard/Android/data/com.lx04.capsule/files 2>/dev/null | head -8'; echo WRITERS; pgrep -af 'worldd|devbus|linkd|lipsrv|pet_loop|worldgen' | grep -v 'sh -c' | head -10 | cut -c1-105; echo YB_S5A_END; echo YB_S5A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:20:48Z",
+  "request_id": "acfa5207-04ba-470c-b921-7c23a1ffe1d9"
+}
