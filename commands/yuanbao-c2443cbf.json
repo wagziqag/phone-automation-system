@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179I_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [EDIT]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [LOG1]; timeout 6 adb shell \"grep -iE 'dyncfg|menu show' $F | tail -6\" 2>/dev/null\necho [TAPS]; for xy in \"240 150\" \"240 230\" \"120 130\"; do timeout 5 adb shell input tap $xy 2>/dev/null; sleep 1; done\necho [LOG2]; timeout 6 adb shell \"grep -iE 'dyncfg|menu show|hot reload' $F | tail -8\" 2>/dev/null\necho [FRAME]; timeout 8 adb shell \"dumpsys window | grep -A10 'Window{.*u0 com.lx04.capsule}' | head -12\" 2>/dev/null | cut -c1-92\necho END",
+  "cmd": "echo [V179I_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [EDIT]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [LOG1]; timeout 6 adb shell \"grep -iE 'dyncfg|menu show' $F | tail -6\" 2>/dev/null\necho [TAPS]; for xy in \"240 150\" \"240 230\" \"120 130\"; do timeout 5 adb shell input tap $xy 2>/dev/null; sleep 1; done\necho [LOG2]; timeout 6 adb shell \"grep -iE 'dyncfg|menu show|hot reload' $F | tail -8\" 2>/dev/null\necho [FRAME]; timeout 8 adb shell \"dumpsys window | grep -A10 'Window{.*u0 com.lx04.capsule}' | head -12\" 2>/dev/null | cut -c1-92\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:52:38Z",
+  "request_id": "c2443cbf-bcbb-4edd-bc02-09897448bde0"
+}
