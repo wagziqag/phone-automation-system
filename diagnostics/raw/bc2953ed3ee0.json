@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:12:16Z",
+  "schema_version": "2",
+  "cmd_id": "bc2953ed3ee0",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bc2953ed3ee0",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V189A_BEGIN]\n[HB]\n{\"ts\":1798696789,\"rms\":14,\"peak\":23,\"quiet\":22,\"thr\":200,\"floor\":60,\"ring\":\"14,14,13,13,14,14,14,13\",\"state\":\"gated\",\"paused\":false}\n[SVC]\n  * ServiceRecord{f37f879 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{32df7cb u0 com.lx04.capsule/.L2DOverlayService}\n[VOICED]\nRUN\n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \nSRC\n[PS]\nu0_a34        1072   348 1485344 191240 0            b362e220 R com.xiaomi.micolauncher\nu0_a32        1292   348 1174132  65040 SyS_epoll_wait b362e268 S com.xiaomi.mico.mqtt.service.appli\nu0_a34        1859   348 1220604  77916 SyS_epoll_wait b362e268 S com.xiaomi.micolauncher:miot\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006410.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006411.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006408.pcm\n[RAW]\n1152000 2026-12-31 13:59:56.300000476\n    ~~~~~~~~~~^^^^^\nKeyboardInterrupt\nTerminated \n[MUX]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PING]\n18920 b'PONG\\n'\n[LINKD]\nu0_a264  24915     1  0 05:04 ?        00:00:23 python3 /data/data/com.termux/files/home/linkd.p\n13:40:41 conn closed ('127.0.0.1', 46812)\n13:57:36 conn from ('127.0.0.1', 47388)\n13:57:36 conn closed ('127.0.0.1', 47388)\n14:10:25 conn closed ('192.168.43.103', 56996)\n14:12:13 conn from ('127.0.0.1', 47890)\n14:12:13 conn closed ('127.0.0.1', 47890)\n[PCMF]\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\n[WAKE]\n15:51:40 NATIVE_WAKE #13 小爱同学 1798596059386 (kws 7163.0s ago)\n16:05:33 NATIVE_WAKE #14 小爱同学 1798596059386 (kws 7995.4s ago)\n18:49:38 NATIVE_WAKE #15 小爱同学 1798596059386 (kws 17840.3s ago)\n18:54:05 NATIVE_WAKE #16 小爱同学 1798596059386 (kws 18107.5s ago)\n19:25:34 NATIVE_WAKE #17 小爱同学 1798596059386 (kws 19996.2s ago)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:12:13Z",
+    "elapsed_ms": 4526,
+    "cmd_sha256": "4cac604a820ada92",
+    "cmd_len": 1589,
+    "cmd_head": "echo [V189A_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx0"
+  }
+}
