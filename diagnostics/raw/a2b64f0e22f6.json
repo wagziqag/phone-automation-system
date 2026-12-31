@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:40:56Z",
+  "schema_version": "2",
+  "cmd_id": "a2b64f0e22f6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a2b64f0e22f6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V187K_BEGIN]\n[LINKD_READER]\n399:            if line.startswith(b'PCM '):\n408:                    log('pcm %d frames (%.0fs audio) from %s' % (pcm_n, pcm_n * 0.1, addr[0]))\n562:            elif line == b'PING':\n[HB]\n{\"ts\":1798695385,\"rms\":3,\"peak\":7,\"quiet\":160,\"thr\":200,\"floor\":60,\"ring\":\"3,3,2,1,2,1,1,2\",\"state\":\"gated\",\"paused\":false}\n[SEG]\ntotal 1256\n-rw-rw---- 1 u0_a54 sdcard_rw   123 2026-12-31 13:36 hb.json\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 13:36 seg_006389.pcm\n-rw-rw---- 1 u0_a54 sdcard_rw     5 2026-12-31 13:36 seq\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 13:36 seg_006387.pcm\n[SVC]\n  * ServiceRecord{3e46643 u0 com.lx04.capsule/.L2DOverlayService}\n[RAW]\n672000 2026-12-31 13:35:17.600000388\nseg2raw v2 start last=6389 total=13\n[PCMD]\n13:15:16 respawn pid=12193\n[LXCONN]\n   3: 672BA8C0:DEA4 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 958976 2 \n[LOGTAIL]\n13:20:02 conn from ('192.168.43.103', 57052)\n13:20:02 conn closed ('192.168.43.103', 57052)\n13:36:58 conn from ('127.0.0.1', 46716)\n13:36:58 conn closed ('127.0.0.1', 46716)\n[PING]\n18920 b'PONG\\n'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:40:41Z",
+    "elapsed_ms": 1420,
+    "cmd_sha256": "56a67998e3d593b7",
+    "cmd_len": 1192,
+    "cmd_head": "echo [V187K_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx0"
+  }
+}
