@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "id": "859e9aeb6356",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "YB_S3E_BEGIN\nWRITE\nBAK_EXISTS True BAK_SIZE 11820\nNEW_ANCHOR 1 OLD_LEFT 0\nSHA12_NEW e29cbf8d47e9\nSHA12_BAK cd3b3157ba9c\nCOMPILE\nPYCOMPILE_OK\nREADBACK\n43:REMOTE_DIR = \"/sdcard/MiKO\"\n44:LOCAL_DIR = os.path.expanduser(\"~/mic_seg_cache\")\n46:KWS_URL = os.environ.get(\"KWS_MIC_URL\", \"http://127.0.0.1:19050/mic\")\n130:    cmd = \"%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'\" % (ADB, REMOTE_DIR, limit)\n153:    req = urllib.request.Request(KWS_URL, data=body, method=\"POST\",\nBAKLS\n-rw-------. 1 u0_a264 u0_a264 11785 Jan  1 01:08 /data/data/com.termux/files/home/mic_upstream_bridge.py\n-rw-------. 1 u0_a264 u0_a264 11820 Dec 21 17:34 /data/data/com.termux/files/home/mic_upstream_bridge.py.bak_YB_S3_20270101\nYB_S3E_END\nYB_S3E_SEND_END\n",
+  "output_b64": "WUJfUzNFX0JFR0lOCldSSVRFCkJBS19FWElTVFMgVHJ1ZSBCQUtfU0laRSAxMTgyMApORVdfQU5DSE9SIDEgT0xEX0xFRlQgMApTSEExMl9ORVcgZTI5Y2JmOGQ0N2U5ClNIQTEyX0JBSyBjZDNiMzE1N2JhOWMKQ09NUElMRQpQWUNPTVBJTEVfT0sKUkVBREJBQ0sKNDM6UkVNT1RFX0RJUiA9ICIvc2RjYXJkL01pS08iCjQ0OkxPQ0FMX0RJUiA9IG9zLnBhdGguZXhwYW5kdXNlcigifi9taWNfc2VnX2NhY2hlIikKNDY6S1dTX1VSTCA9IG9zLmVudmlyb24uZ2V0KCJLV1NfTUlDX1VSTCIsICJodHRwOi8vMTI3LjAuMC4xOjE5MDUwL21pYyIpCjEzMDogICAgY21kID0gIiVzIHNoZWxsICdscyAtdCAlcy9zZWdfKi5wY20gMj4vZGV2L251bGwgfCBoZWFkIC0lZCciICUgKEFEQiwgUkVNT1RFX0RJUiwgbGltaXQpCjE1MzogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdChLV1NfVVJMLCBkYXRhPWJvZHksIG1ldGhvZD0iUE9TVCIsCkJBS0xTCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDExNzg1IEphbiAgMSAwMTowOCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9taWNfdXBzdHJlYW1fYnJpZGdlLnB5Ci1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDExODIwIERlYyAyMSAxNzozNCAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9taWNfdXBzdHJlYW1fYnJpZGdlLnB5LmJha19ZQl9TM18yMDI3MDEwMQpZQl9TM0VfRU5ECllCX1MzRV9TRU5EX0VORAo=",
+  "stderr": "",
+  "received_at": "2026-12-31T17:08:16Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+}
