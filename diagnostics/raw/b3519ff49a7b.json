@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T14:59:57Z",
+  "schema_version": "2",
+  "cmd_id": "b3519ff49a7b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b3519ff49a7b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V195H_BEGIN]\n[WAIT]\n[RAW]\n231903744 2026-12-31 22:59:40.790000148\n[V3LOG]\nseg2raw seg=1002 bytes=48000\nseg2raw seg=1003 bytes=48000\nseg2raw seg=1022 bytes=48000\n[HB]\n{\"ts\":1798729181,\"rms\":3,\"peak\":26,\"quiet\":1043,\"thr\":200,\"floor\":60,\"ring\":\"3,2,3,2,3,3,2,3\",\"state\":\"gated\",\"paused\":false}\n[PS]\nroot         15445 15444   17364  11772 hrtimer_nanosleep a7196068 S python3\nroot         17089 17088   12500   9024 hrtimer_nanosleep adae8068 S python3\n[CONN]\n   3: 672BA8C0:CD70 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 222463 2 \n[LINKD]\n19:33:49 conn closed ('192.168.43.103', 53384)\n21:31:24 conn from ('192.168.43.103', 53732)\n21:31:24 ROLE PLAYER <- 192.168.43.103:53732\n22:44:15 conn from ('127.0.0.1', 41038)\n22:44:15 conn closed ('127.0.0.1', 41038)\n22:50:23 conn from ('192.168.43.103', 52592)\n22:50:23 ROLE PLAYER <- 192.168.43.103:52592\n22:58:27 pcm 600 frames (60s audio) from 192.168.43.103\n[PCMF]\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n22:58:27 pcm 600 frames (60s audio) from 192.168.43.103\n[ASRPOLL]\n812\n[WAKECNT]\n48\n[CONNERR]\n19:33:49 conn err [Errno 103] Software caused connection abort\n19:33:49 conn err [Errno 103] Software caused connection abort\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T14:59:43Z",
+    "elapsed_ms": 63332,
+    "cmd_sha256": "97764e40a95200e1",
+    "cmd_len": 973,
+    "cmd_head": "echo [V195H_BEGIN]\nH=/data/data/com.termux/files/home\necho ["
+  }
+}
