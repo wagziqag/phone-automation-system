@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V183A_BEGIN]\nK=$HOME/capsule; D=$K/src/com/lx04/capsule\necho [MANIFEST]; grep -nE '<manifest|<application|hardwareAccelerated|targetSdk|usesSdk' $K/AndroidManifest.xml | cut -c1-100\necho [MAN_HEAD]; sed -n '1,22p' $K/AndroidManifest.xml | cut -c1-100\necho [WV_LAYER]; grep -nE 'setLayerType|FLAG_HARDWARE_ACCELERATED|WebSettings|setJavaScriptEnabled|setWebGLEnabled' $D/L2DOverlayService.java | cut -c1-100\necho [WV_CTX]; sed -n '1142,1160p' $D/L2DOverlayService.java | cut -c1-100\necho [WINFLAGS]; sed -n '446,456p' $D/L2DOverlayService.java | cut -c1-100\necho [BUILD8]; grep -nE 'aapt2|minSdk|targetSdk|manifest|AndroidManifest|apktool' $K/build8.sh | head -12 | cut -c1-100\necho [DEVFLAGS]; timeout 6 adb shell \"dumpsys package com.lx04.capsule | grep -iE 'flags=|versionCode|targetSdk'\" 2>/dev/null | head -5 | cut -c1-100\necho [ERRCNT]; timeout 6 adb shell \"grep -c 'WebGL unsupported' /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null\necho [RES]; timeout 6 adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/res/\" 2>/dev/null | head -8\necho END",
+  "cmd": "echo [V183A_BEGIN]\nK=$HOME/capsule; D=$K/src/com/lx04/capsule\necho [MANIFEST]; grep -nE '<manifest|<application|hardwareAccelerated|targetSdk|usesSdk' $K/AndroidManifest.xml | cut -c1-100\necho [MAN_HEAD]; sed -n '1,22p' $K/AndroidManifest.xml | cut -c1-100\necho [WV_LAYER]; grep -nE 'setLayerType|FLAG_HARDWARE_ACCELERATED|WebSettings|setJavaScriptEnabled|setWebGLEnabled' $D/L2DOverlayService.java | cut -c1-100\necho [WV_CTX]; sed -n '1142,1160p' $D/L2DOverlayService.java | cut -c1-100\necho [WINFLAGS]; sed -n '446,456p' $D/L2DOverlayService.java | cut -c1-100\necho [BUILD8]; grep -nE 'aapt2|minSdk|targetSdk|manifest|AndroidManifest|apktool' $K/build8.sh | head -12 | cut -c1-100\necho [DEVFLAGS]; timeout 6 adb shell \"dumpsys package com.lx04.capsule | grep -iE 'flags=|versionCode|targetSdk'\" 2>/dev/null | head -5 | cut -c1-100\necho [ERRCNT]; timeout 6 adb shell \"grep -c 'WebGL unsupported' /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null\necho [RES]; timeout 6 adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/res/\" 2>/dev/null | head -8\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:44:34Z",
+  "request_id": "254725e1-21db-466d-883d-a607a19302a9"
+}
