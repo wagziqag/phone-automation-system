@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:21:45Z",
+  "schema_version": "2",
+  "cmd_id": "0b1c0932bc93",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0b1c0932bc93",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V187B_BEGIN]\n[PCM_SRC_TAIL]\n    s = socket.create_connection((HOST, PORT), timeout=5)\n    s.settimeout(None)\n    log('=== pcm_stream connected ===')\n    try:\n        s.sendall(ROLE.encode())      # 声明自己是唯一播放器，linkd 据此定向 SAY\n        log('ROLE sent PLAYER')\n    except Exception:\n        pass\n    threading.Thread(target=reader, args=(s,), daemon=True).start()\n    pos = 0\n    try:\n        while True:\n            if os.path.exists(RAW) and os.path.getsize(RAW) > pos:\n                with open(RAW, 'rb') as f:\n                    f.seek(pos)\n                    data = f.read()\n                    pos += len(data)\n                s.sendall(('PCM %d\\n' % len(data)).encode())\n                s.sendall(data)\n            else:\n                s.sendall(b'PING\\n')\n            time.sleep(0.15)\n    finally:\n        try:\n            s.close()\n        except Exception:\n            pass\n\n\ndef main():\n    while True:\n        try:\n            session()\n        except Exception as e:\n            log('session err %r, retry in 3s' % (e,))\n            time.sleep(3)\n\n\nmain()\n[PCM_LAST]\n14:01:51 pcm 1800 frames (180s audio) from 192.168.43.103\n14:02:51 pcm 2400 frames (240s audio) from 192.168.43.103\n14:03:51 pcm 3000 frames (300s audio) from 192.168.43.103\n14:04:51 pcm 3600 frames (360s audio) from 192.168.43.103\n14:05:51 pcm 4200 frames (420s audio) from 192.168.43.103\n14:06:51 pcm 4800 frames (480s audio) from 192.168.43.103\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\n[LX_RAW]\n-rw-rw---- 1 root sdcard_rw  6 2026-12-31 13:15 /sdcard/MiKO/pcm.pid\n-rw-rw---- 1 root sdcard_rw 64 2026-12-31 13:15 /sdcard/MiKO/pcm_stream.log\n[LX_PCMLOG]\n13:15:21 === pcm_stream connected ===\n13:15:21 ROLE sent PLAYER\n[LX_SEG]\ntotal 1256\n-rw-rw---- 1 u0_a54 sdcard_rw   123 2026-12-31 12:35 hb.json\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 12:35 seg_006223.pcm\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 12:35 seg_006224.pcm\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 12:35 seg_006225.pcm\n-rw-rw---- 1 u0_a54 sdcard_rw     5 2026-12-31 12:35 seq\nHB\n[LX_WRITERS]\nu0_a34        1068   348 1568464 161328 SyS_epoll_wait b0726268 S com.xiaomi.micolauncher\nu0_a32        1288   348 1185540  45888 SyS_epoll_wait b0726268 S com.xiaomi.mico.mqtt.service.appli\nu0_a34        1944   348 1220372  41968 SyS_epoll_wait b0726268 S com.xiaomi.micolauncher:miot\nroot         23826     1   35532   1292 poll_schedule_timeout aea2e440 S frida16\n[LX_FILES]\n[LX_MUX]\n17\tINT\t2\tPGA Capture Volume                       5 5\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[LX_BOOTLOG]\n==> /sdcard/LX04/watch.log <==\nsh: 0: cannot open /data/data/com.termux/files/home/lx_recover.sh: No such file\nsh: 0: cannot open /data/data/com.termux/files/home/lx_recover.sh: No such file\nsh: 0: cannot open /data/data/com.termux/files/home/lx_recover.sh: No such file\n[MI9_PROBE]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:21:40Z",
+    "elapsed_ms": 1144,
+    "cmd_sha256": "5021627c79292879",
+    "cmd_len": 1621,
+    "cmd_head": "echo [V187B_BEGIN]\nH=$HOME; L=/data/data/com.termux/files/ho"
+  }
+}
