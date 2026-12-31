@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:53:23Z",
+  "schema_version": "2",
+  "cmd_id": "01dfb1d98a58",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "01dfb1d98a58",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V179I_BEGIN]\n[EDIT]\nStarting: Intent { cmp=com.lx04.capsule/.MenuEditActivity }\n[LOG1]\n12-31 10:53:03 dyncfg actions n=6 sig=config.json:303:1798685109000\n[TAPS]\n[LOG2]\n12-31 10:51:34 hot reload dir=/sdcard/MiKO/hot reload=200\n12-31 10:53:03 dyncfg actions n=6 sig=config.json:303:1798685109000\n[FRAME]\n  Window #1 Window{db59449 u0 com.lx04.capsule}:\n    mDisplayId=0 stackId=0 mSession=Session{618404d 8324:u0a10054} mClient=android.os.Binder\n    mOwnerUid=10054 mShowToOwnerOnly=true package=com.lx04.capsule appop=NONE\n    mAttrs=WM.LayoutParams{(6,360)(69x78) gr=#800033 sim=#20 ty=2032 fl=#1000208 fmt=-3 colo\n    Requested w=69 h=78 mLayoutSeq=2805\n    mHasSurface=true mShownPosition=[6,396] isReadyForDisplay()=true hasSavedSurface()=false\n    WindowStateAnimator{73f850b }:\n      Surface: shown=true layer=301005 alpha=1.0 rect=(6.0,396.0) 69.0 x 78.0 transform=(1.0\n    isOnScreen=true\n    isVisible=true\n  Window #2 Window{eeb4528 u0 com.pranavpandey.rotation}:\n--\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:53:16Z",
+    "elapsed_ms": 12193,
+    "cmd_sha256": "ff50d4689e4817b8",
+    "cmd_len": 633,
+    "cmd_head": "echo [V179I_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/dat"
+  }
+}
