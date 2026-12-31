@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:05:01Z",
+  "schema_version": "2",
+  "cmd_id": "e2f2836163d6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e2f2836163d6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186E_BEGIN]\n[LINKD_KEYS]\n230:    s.accept_waveform(SR, xs)\n276:            SH['say_end'] = SH['say'] + max(0.8, 0.20 * len(_t0[4:]) + 0.45)\n301:                        SH['say_end'] = SH['say'] + max(0.8, 0.20 * len(_t1[4:]) + 0.45)\n310:def do_reply(txt, t_wake, dur, t_wake0=None):\n333:            log('SAYr -> %s | %.2fs | utt %.2fs wake2say %.2fs u2say %.2fs -> %d'\n463:                            st.accept_waveform(SR, [x * 3.0517578125e-05 for x in fr])\n490:                        if time.time() < SH.get('say_end', 0.0):\n491:                            if t_wake < SH['say_end']:\n492:                                t_wake = SH['say_end']\n540:                                threading.Thread(target=do_reply,\n574:                threading.Thread(target=do_reply,\n617:    srv.bind(('0.0.0.0', 18920))\n619:    log('linkd up 18920 (wake->listen->llm reply)')\n[TALKD_KEYS]\n11:TTS   = os.environ.get('TTS_URL',  'http://127.0.0.1:18915')\n96:SEG_WAV = '/data/data/com.termux/files/home/.say_seg.wav'\n109:def _lip_levels(wav_bytes, fps=25, gain=3.0):\n110:    \"\"\"wav 字节 -> 每 1/fps 秒归一化 RMS 电平；任何异常返回空，绝不影响播放。\"\"\"\n112:        import io, wave, array\n113:        w = wave.open(io.BytesIO(wav_bytes), 'rb')\n142:def _lip_push(wav_bytes, text):\n145:        lv = _lip_levels(wav_bytes)\n158:    \"\"\"分句即播：切句 -> 逐句 18915 合成 -> adb push -> 18911 播放 -> 按音频时长接续\"\"\"\n166:            d=u.urlopen(TTS + '/tts?text=' + up(sg) + vq, timeout=90).read()  # VOICE_ARG\n168:            subprocess.run(['adb','-s',LXDEV,'push',SEG_WAV,'/sdcard/.say_seg.wav'],\n171:            u.urlopen('http://' + LXDEV.split(':')[0] + ':18911/play?path=/sdcard/.say_seg.w\n[START_LINKD]\n[PS]\nu0_a264  24915 24906 76 05:04 ?        00:00:03 python3 /data/data/com.termux/files/home/linkd.p\n[PING]\n18920 recv b'PONG\\n'\n[MI9_NET]\ntermux_repo=200\n[LIP_DEMO]\nwav lipdemo.wav\nwav=lipdemo.wav  levels=20  dur=1.00s  peak=0.83\npushed lip.json  bytes=211  levels=24\n[LIP_ON_LX]\n{\"ts\": 1798693489237, \"fps\": 20, \"at_in\": 0, \"stop\": false, \"levels\": [0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829]}\n\n[LIP_TS]\n211 2026-12-31 13:04:49.000000000\n[EP]\n18920=000 18919=200 18918=200 18914=200 18901=200 \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:04:52Z",
+    "elapsed_ms": 9370,
+    "cmd_sha256": "532f0fefdf0b69ce",
+    "cmd_len": 1638,
+    "cmd_head": "echo [V186E_BEGIN]\nH=$HOME; R=/sdcard/Android/data/com.lx04."
+  }
+}
