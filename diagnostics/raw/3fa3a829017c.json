@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:13:38Z",
+  "schema_version": "2",
+  "cmd_id": "3fa3a829017c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3fa3a829017c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199I_BEGIN]\n[RESTORE_D8]\ncap=2 lxmic=1 size=131116\n[W8]\n[WAV]\n393260 2027-01-01 01:13:28.520000158\n[PS]\nroot         23929 23924    4296   2076 wait_for_avail a798c3a8 S tinycap\n[TCLOG]\n[BOOT_BAK]\nBAK_OK\n[BOOT_APPEND]\nAPPEND_DONE\n[SHN]\nRC=0\n[BOOT_TAIL]\npgrep -f 'seg2ra[w]_v2.py' >/dev/null || setsid sh -c \"LD_LIBRARY_PATH=$P/lib $P/bin/python3 $L/seg2\npgrep -f 'pcm_strea[m].py' >/dev/null || setsid sh -c \"while true; do LD_LIBRARY_PATH=$P/lib $P/bin/\necho V191_BOOT_DONE >> $LOG\npgrep -f 'lxmi[c].py' >/dev/null || CAPDEV=8 setsid sh -c 'sh /data/local/tmp/lxmic.sh' >> /sdcard/M\n[MUX]\n17\tINT\t2\tPGA Capture Volume                       5 5\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[LINKD]\n01:11:37 conn from ('192.168.43.103', 44296)\n01:13:15 conn closed ('192.168.43.103', 44296)\n01:13:20 conn from ('192.168.43.103', 44310)\n[PONG]\n18920 b'PONG\\n'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:13:31Z",
+    "elapsed_ms": 15668,
+    "cmd_sha256": "ec6b02f3da5606ee",
+    "cmd_len": 1543,
+    "cmd_head": "echo [V199I_BEGIN]\nB=/data/data/com.termux/files/home/.termu"
+  }
+}
