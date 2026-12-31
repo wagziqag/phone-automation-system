@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:32:19Z",
+  "schema_version": "2",
+  "cmd_id": "567e5cafd637",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "567e5cafd637",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V190B_BEGIN]\n[SRC]\n-rw-------. 1 u0_a264 u0_a264 855 Dec 31 14:31 /data/data/com.termux/files/home/voiced.py\n[PUSH_V]\n/data/data/com.termux/files/home/voiced.py: 1 file pushed, 0 skipped. 1.2 MB/s (855 bytes in 0.001s)\n[PUSH_P]\n/data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcm_stream.py: 1 file pushed, 0 skipped. 6.3 MB/s (4192 bytes in 0.001s)\n[LTMP]\npcm_stream.py\nseg2raw.py\nseg2raw_v2.py\nvoiced.py\n[START_V]\n[START_S]\n[START_P]\n[WAIT]\n[HB1]\n{\"ts\":1798696789,\"rms\":14,\"peak\":23,\"quiet\":22,\"thr\":200,\"floor\":60,\"ring\":\"14,14,13,13,14,14,14,13\",\"state\":\"gated\",\"paused\":false}\n[SVC1]\n  * ServiceRecord{eae00c2 u0 com.lx04.capsule/.L2DOverlayService}\n[PS1]\nroot          7674  7673   15948   9920 hrtimer_nanosleep ab567068 S python3\nroot          7727  7726   11988   8728 hrtimer_nanosleep ab91d068 S python3\nroot          7777  7776   18772  12852 hrtimer_nanosleep ae20d068 S python3\n[SEG1]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006410.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006411.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006408.pcm\n[RAW1]\n1152000 2026-12-31 13:59:56.300000476\nKeyboardInterrupt\nTerminated \nseg2raw v2 start last=6411 total=13\n[VOICED1]\n14:31:31 revive VoiceService\n14:31:41 revive VoiceService\n14:31:51 revive VoiceService\n14:32:02 revive VoiceService\n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n[CONN1]\n   6: 672BA8C0:E0E6 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 133385 2 \n[MUX1]\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[LINKD1]\n14:12:13 conn closed ('127.0.0.1', 47890)\n14:13:50 conn from ('127.0.0.1', 47936)\n14:13:50 conn closed ('127.0.0.1', 47936)\n14:31:41 conn from ('192.168.43.103', 57574)\n14:31:41 ROLE PLAYER <- 192.168.43.103:57574\n[PCMF1]\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:32:14Z",
+    "elapsed_ms": 54406,
+    "cmd_sha256": "a1a0d8d85d5a1601",
+    "cmd_len": 3354,
+    "cmd_head": "echo [V190B_BEGIN]\nH=/data/data/com.termux/files/home; P=/da"
+  }
+}
