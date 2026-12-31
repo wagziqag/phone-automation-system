@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:10:26Z",
+  "schema_version": "2",
+  "cmd_id": "e29683965f33",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e29683965f33",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S3F_BEGIN\nRECHECK\n43:REMOTE_DIR = \"/sdcard/MiKO\"\n130:    cmd = \"%s shell 'ls -t %s/seg_*.pcm 2>/dev/null | head -%d'\" % (ADB, REMOTE_DIR, limit)\ne29cbf8d47e974cf26ba391d3e48c4ab265e9af393f4874ad2667818f51e438b  /data/data/com.termux/files/h\ncd3b3157ba9cce9db3a2362c6febdec3a1537f0812269f244561fa1c24532158  /data/data/com.termux/files/h\nFREEZE\nLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMTcyNCBEZWMgMjMgMTU6MDkgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvX2d1YXJkLnB5Ci1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICA5MjEgRGVjIDIzIDA5OjQ2IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL2dhaW4uc2gKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgIDU2NSBEZWMgMjMgMDk6NDggL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvZ2FpbjIuc2gKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgIDIxMyBEZWMgMjMgMDk6NDggL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvZ2FpbjMuc2gKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgIDcxNiBEZWMgMjIgMDg6MzMgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvbWl4LnB5Ci1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAxOTUgRGVjIDIxIDA1OjU5IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL21peC5zaAotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAxMjczIERlYyAyMiAwODozMyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9taXgyLnB5Cg==\nMUXBEFORE\nNzMJRU5VTQkxCUxlZnQgUEdBIE11eCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgT1BFTgo3NAlFTlVNCTEJUmlnaHQgUEdBIE11eCAgICAgICAgICAgICAgICAgICAgICAgICAgICBPUEVOCjc1CUVOVU0JMQlBSUYgVFggTXV4ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIERpZ2l0YWwgTUlDCg==\nBRIDGEPROC\n8475 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100\n10705 /data/data/com.termux/files/usr/bin/sh -c echo YB_S3F_BEGIN; echo RECHECK; grep -n 'REMOTE_DIR' $HO\nROUNDTAIL\neyJyb3VuZCI6IDMwMTI3LCAicG9zdGVkIjogMCwgIndoeSI6ICIifQp7InJvdW5kIjogMzAxMjgsICJwb3N0ZWQiOiAwLCAid2h5IjogIiJ9Cg==\nYB_S3F_END\nYB_S3F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:10:21Z",
+    "elapsed_ms": 255,
+    "cmd_sha256": "71dfeea0c38c06d1",
+    "cmd_len": 633,
+    "cmd_head": "echo YB_S3F_BEGIN; echo RECHECK; grep -n 'REMOTE_DIR' $HOME/"
+  }
+}
