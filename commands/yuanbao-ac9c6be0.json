@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V178J_BEGIN]\nP=com.lx04.capsule; D=$HOME/capsule/src/com/lx04/capsule\necho [WINFRAME]; timeout 8 adb shell \"dumpsys window | grep -iE 'capsule|accessibilityoverlay' | head -20\" 2>/dev/null | cut -c1-95\necho [TOGGLE]; grep -n 'void toggleMenu\\|toggleMenu()' $D/CapsuleAccessibilityService.java | head -5\necho [TOGGLEBODY]; nl -ba $D/CapsuleAccessibilityService.java | sed -n '402,440p' | cut -c1-92\necho [LOGMENU]; timeout 6 adb shell \"grep -iE 'menu|tap|toggle' /sdcard/Android/data/com.lx04.capsule/files/capsule.log | tail -8\" 2>/dev/null\necho END",
+  "cmd": "echo [V178J_BEGIN]\nP=com.lx04.capsule; D=$HOME/capsule/src/com/lx04/capsule\necho [WINFRAME]; timeout 8 adb shell \"dumpsys window | grep -iE 'capsule|accessibilityoverlay' | head -20\" 2>/dev/null | cut -c1-95\necho [TOGGLE]; grep -n 'void toggleMenu\\|toggleMenu()' $D/CapsuleAccessibilityService.java | head -5\necho [TOGGLEBODY]; nl -ba $D/CapsuleAccessibilityService.java | sed -n '402,440p' | cut -c1-92\necho [LOGMENU]; timeout 6 adb shell \"grep -iE 'menu|tap|toggle' /sdcard/Android/data/com.lx04.capsule/files/capsule.log | tail -8\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:16:27Z",
+  "request_id": "ac9c6be0-4a5b-4f34-8bf7-07fed99fec5e"
+}
