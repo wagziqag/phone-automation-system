@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V200E_BEGIN]\nH=/data/data/com.termux/files/home; RES=/sdcard/Android/data/com.lx04.capsule/files/res\necho [PAGE580]; timeout 14 adb shell \"sed -n '580,590p' $RES/avatar.html 2>/dev/null | cut -c1-180\" 2>/dev/null | cut -c1-190\necho [PAGE33]; timeout 14 adb shell \"sed -n '33p;389p' $RES/avatar.html 2>/dev/null | cut -c1-180\" 2>/dev/null | cut -c1-190\necho [LIPSRV_GET]; grep -n -A14 'u.path == \"/lip\"' $H/lipsrv.py 2>/dev/null | cut -c1-100\necho [LIPSRV_LIPFOR]; grep -n -A16 'lipfor' $H/lipsrv.py 2>/dev/null | cut -c1-100\necho [LIPSRV_MOUTH]; grep -n -A18 'u.path == \"/mouth\"' $H/lipsrv.py 2>/dev/null | cut -c1-100\necho [LIPFILE_FULL]; timeout 6 adb shell \"cat $RES/lip.json 2>/dev/null\" 2>/dev/null | cut -c1-400\necho END",
+  "cmd": "echo [V200E_BEGIN]\nH=/data/data/com.termux/files/home; RES=/sdcard/Android/data/com.lx04.capsule/files/res\necho [PAGE580]; timeout 14 adb shell \"sed -n '580,590p' $RES/avatar.html 2>/dev/null | cut -c1-180\" 2>/dev/null | cut -c1-190\necho [PAGE33]; timeout 14 adb shell \"sed -n '33p;389p' $RES/avatar.html 2>/dev/null | cut -c1-180\" 2>/dev/null | cut -c1-190\necho [LIPSRV_GET]; grep -n -A14 'u.path == \"/lip\"' $H/lipsrv.py 2>/dev/null | cut -c1-100\necho [LIPSRV_LIPFOR]; grep -n -A16 'lipfor' $H/lipsrv.py 2>/dev/null | cut -c1-100\necho [LIPSRV_MOUTH]; grep -n -A18 'u.path == \"/mouth\"' $H/lipsrv.py 2>/dev/null | cut -c1-100\necho [LIPFILE_FULL]; timeout 6 adb shell \"cat $RES/lip.json 2>/dev/null\" 2>/dev/null | cut -c1-400\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 165,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:25:19Z",
+  "request_id": "655a6f29-dfb9-4af2-a091-3a7172430970"
+}
