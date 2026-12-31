@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116L_BEGIN; echo AAPT2; $HOME/android-sdk/build-tools/34.0.0/aapt2 dump xmltree --file res/xml/config_webview_packages.xml $HOME/wvprobe/framework-res.apk 2>&1|head -24|cut -c1-145|base64 -w0; echo; echo AAPT1; $HOME/android-sdk/build-tools/34.0.0/aapt dump xmltree $HOME/wvprobe/framework-res.apk res/xml/config_webview_packages.xml 2>&1|head -20|cut -c1-145|base64 -w0; echo; echo CERTS; timeout 10 adb exec-out \"dumpsys package com.android.webview|grep -A3 -E \\\"Signatures|signatures\\\"|head -6\"; echo YB_P116L_END; echo YB_P116L_SEND_END",
+  "cmd": "echo YB_P116L_BEGIN; echo AAPT2; $HOME/android-sdk/build-tools/34.0.0/aapt2 dump xmltree --file res/xml/config_webview_packages.xml $HOME/wvprobe/framework-res.apk 2>&1|head -24|cut -c1-145|base64 -w0; echo; echo AAPT1; $HOME/android-sdk/build-tools/34.0.0/aapt dump xmltree $HOME/wvprobe/framework-res.apk res/xml/config_webview_packages.xml 2>&1|head -20|cut -c1-145|base64 -w0; echo; echo CERTS; timeout 10 adb exec-out \"dumpsys package com.android.webview|grep -A3 -E \\\"Signatures|signatures\\\"|head -6\"; echo YB_P116L_END; echo YB_P116L_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:17:32Z",
+  "request_id": "1ff048dc-3e6b-43df-aa56-e49f2aef568a"
+}
