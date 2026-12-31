@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T11:25:48Z",
+  "schema_version": "2",
+  "cmd_id": "d96a7f41b4dc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d96a7f41b4dc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V194A_BEGIN]\n[PRE_ASRC]\n[PRE_HB]\n[PRE_GAIN]\n17\tINT\t2\tPGA Capture Volume                       5 5\n21\tENUM\t1\tAudio_PGA1_Setting                       +24dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +24dB\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[WRITE]\n6\n[STOP]\nStopping service: Intent { cmp=com.lx04.capsule/.VoiceService }\nService not stopped: was not running.\n[START]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[WAIT]\n[HB1]\n{\"ts\":1798716329,\"rms\":5,\"peak\":30,\"quiet\":54,\"thr\":200,\"floor\":60,\"ring\":\"5,4,5,5,6,4,4,3\",\"state\":\"gated\",\"paused\":false}\n[SLEEP4]\n[HB2]\n{\"ts\":1798716333,\"rms\":3,\"peak\":28,\"quiet\":80,\"thr\":200,\"floor\":60,\"ring\":\"3,3,3,4,4,3,3,3\",\"state\":\"gated\",\"paused\":false}\n[SLEEP4]\n[HB3]\n{\"ts\":1798716337,\"rms\":3,\"peak\":25,\"quiet\":105,\"thr\":200,\"floor\":60,\"ring\":\"3,3,3,5,4,4,4,3\",\"state\":\"gated\",\"paused\":false}\n[SLEEP4]\n[HB4]\n{\"ts\":1798716342,\"rms\":3,\"peak\":23,\"quiet\":131,\"thr\":200,\"floor\":60,\"ring\":\"3,4,3,4,3,4,3,4\",\"state\":\"gated\",\"paused\":false}\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000130.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000131.pcm\n57741312\n[SVC]\n  * ServiceRecord{c40daaf u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{e1326ef u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\n[VOICED]\n18:30:19 revive VoiceService (startservice)\n18:30:29 revive VoiceService (startservice)\n18:30:35 voiced v2 start (startservice)\n[LINKD]\n18:41:34 pcm 3000 frames (300s audio) from 192.168.43.103\n18:43:15 pcm 3600 frames (360s audio) from 192.168.43.103\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n[WAKECNT]\n48\n[PCMF]\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n[MUX]\n17\tINT\t2\tPGA Capture Volume                       5 5\n21\tENUM\t1\tAudio_PGA1_Setting                       +24dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +24dB\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[CONN]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T11:25:45Z",
+    "elapsed_ms": 24363,
+    "cmd_sha256": "5994494fe62b8642",
+    "cmd_len": 2137,
+    "cmd_head": "echo [V194A_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
