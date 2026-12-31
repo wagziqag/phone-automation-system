@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176G_BEGIN]\necho [NAVLOG]; timeout 8 adb shell \"grep -iE 'nav capsule|nav menu|l2d |capsule fail|boot recv' /sdcard/Android/data/com.lx04.capsule/files/capsule.log | tail -26\" 2>/dev/null\necho [TAIL]; timeout 6 adb shell \"tail -10 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null\necho END",
+  "cmd": "echo [V176G_BEGIN]\necho [NAVLOG]; timeout 8 adb shell \"grep -iE 'nav capsule|nav menu|l2d |capsule fail|boot recv' /sdcard/Android/data/com.lx04.capsule/files/capsule.log | tail -26\" 2>/dev/null\necho [TAIL]; timeout 6 adb shell \"tail -10 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:08:52Z",
+  "request_id": "98d720a1-ce63-4123-acf6-8236c604e420"
+}
