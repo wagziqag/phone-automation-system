@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T10:33:18Z",
+  "schema_version": "2",
+  "cmd_id": "0d0935877410",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0d0935877410",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V192E_BEGIN]\n[PRE_CONN]\n   5: 672BA8C0:E0E6 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 133385 2 \n[PRE_LINKD]\n18:26:21 WAKE_ASR 豆豆豆包\n18:26:21 SAYWAKE -> 在\n18:26:22 LX EV PLAY 1139\n18:26:23 conn err [Errno 104] Connection reset by peer\n18:26:23 conn closed ('127.0.0.1', 44964)\n18:31:29 pcm 6600 frames (660s audio) from 192.168.43.103\n[PRE_ROLE]\n21:24:34 ROLE PLAYER <- 192.168.43.103:40660\n13:15:22 ROLE PLAYER <- 192.168.43.103:56996\n14:31:41 ROLE PLAYER <- 192.168.43.103:57574\n[PRE_PS]\nroot          7727  7726   12500   4600 0            abb62056 R python3\nroot          7777  7776   18900   6420 hrtimer_nanosleep ae20d068 S python3\nroot         17940 17939   12364   9124 hrtimer_nanosleep a7766068 S python3\n[PRE_PCMLOG]\n[PCMD]\nkilled\n[START]\n[WAIT]\n[POST_CONN]\n   4: 672BA8C0:EA14 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 1421059 3\n   6: 672BA8C0:E0E6 A62BA8C0:49E8 06 00000000:00000000 03:00000DFE 00000000     0        0 0 3 00000\n[POST_LINKD]\n18:26:21 SAYWAKE -> 在\n18:26:22 LX EV PLAY 1139\n18:26:23 conn err [Errno 104] Connection reset by peer\n18:26:23 conn closed ('127.0.0.1', 44964)\n18:31:29 pcm 6600 frames (660s audio) from 192.168.43.103\n18:32:49 conn closed ('192.168.43.103', 57574)\n18:32:51 conn from ('192.168.43.103', 59924)\n18:32:51 ROLE PLAYER <- 192.168.43.103:59924\n[POST_PCMF]\n14:48:25 pcm 5400 frames (540s audio) from 192.168.43.103\n14:50:04 pcm 6000 frames (600s audio) from 192.168.43.103\n18:31:29 pcm 6600 frames (660s audio) from 192.168.43.103\n[POST_ROLE]\n13:15:22 ROLE PLAYER <- 192.168.43.103:56996\n14:31:41 ROLE PLAYER <- 192.168.43.103:57574\n18:32:51 ROLE PLAYER <- 192.168.43.103:59924\n[POST_HB]\n{\"ts\":1798713192,\"rms\":6286,\"peak\":32768,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"6286,6110,6090,6109,6371,5819,6104,6289\",\"state\":\"active\",\"paused\":false}3495\n[POST_SVC]\n  * ServiceRecord{95f29e u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{7e34d59 u0 com.lx04.capsule/.L2DOverlayService}\n[POST_VOICED]\n18:30:19 revive VoiceService (startservice)\n18:30:29 revive VoiceService (startservice)\n18:30:35 voiced v2 start (startservice)\n[WAKECNT]\n48\n[MUX]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T10:33:14Z",
+    "elapsed_ms": 25992,
+    "cmd_sha256": "4161e5729c67ebd0",
+    "cmd_len": 1927,
+    "cmd_head": "echo [V192E_BEGIN]\nH=/data/data/com.termux/files/home; P=/da"
+  }
+}
