@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V201D_BEGIN]\nRES=/sdcard/Android/data/com.lx04.capsule/files/res; H=/data/data/com.termux/files/home\necho [FIXBLOCK]; timeout 16 adb shell \"sed -n '905,948p' $RES/avatar.html 2>/dev/null | cut -c1-125\" 2>/dev/null | cut -c1-130\necho [ACTCOUNT]; timeout 14 adb shell \"grep -c 'ch:CH\\.' $RES/avatar.html 2>/dev/null\" 2>/dev/null\necho [DURCOUNT]; timeout 14 adb shell \"grep -c 'dur:' $RES/avatar.html 2>/dev/null\" 2>/dev/null\necho [EXT]; timeout 14 adb shell \"grep -n -iE '__MIKO_EXT|extreme|极值|_pk|peak' $RES/avatar.html 2>/dev/null | cut -c1-100 | head -8\" 2>/dev/null | cut -c1-105\necho [LIE]; timeout 14 adb shell \"grep -n -iE 'dy-4|lie|lying|sleep|BodyAngleX|11' $RES/avatar.html 2>/dev/null | cut -c1-100 | head -8\" 2>/dev/null | cut -c1-105\necho END",
+  "cmd": "echo [V201D_BEGIN]\nRES=/sdcard/Android/data/com.lx04.capsule/files/res; H=/data/data/com.termux/files/home\necho [FIXBLOCK]; timeout 16 adb shell \"sed -n '905,948p' $RES/avatar.html 2>/dev/null | cut -c1-125\" 2>/dev/null | cut -c1-130\necho [ACTCOUNT]; timeout 14 adb shell \"grep -c 'ch:CH\\.' $RES/avatar.html 2>/dev/null\" 2>/dev/null\necho [DURCOUNT]; timeout 14 adb shell \"grep -c 'dur:' $RES/avatar.html 2>/dev/null\" 2>/dev/null\necho [EXT]; timeout 14 adb shell \"grep -n -iE '__MIKO_EXT|extreme|极值|_pk|peak' $RES/avatar.html 2>/dev/null | cut -c1-100 | head -8\" 2>/dev/null | cut -c1-105\necho [LIE]; timeout 14 adb shell \"grep -n -iE 'dy-4|lie|lying|sleep|BodyAngleX|11' $RES/avatar.html 2>/dev/null | cut -c1-100 | head -8\" 2>/dev/null | cut -c1-105\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:35:48Z",
+  "request_id": "386fc3c7-0617-4580-94a9-b874d5582611"
+}
