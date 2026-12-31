@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:57:01Z",
+  "schema_version": "2",
+  "cmd_id": "18bb571cb463",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "18bb571cb463",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199A_BEGIN]\n[PRE_WAV]\n[PRE_LOG]\n[PRE_PS]\nu0_a44        1073   349 1184136  46740 SyS_epoll_wait b26d3268 S com.termux\nroot          5830  5827   11988   7836 hrtimer_nanosleep ae9a7068 S python3\nroot          5831  5828   12364   8336 hrtimer_nanosleep b2256068 S python3\nroot          5832  5829   17364  10648 hrtimer_nanosleep b4aab068 S python3\n[PRE_MUX]\n17\tINT\t2\tPGA Capture Volume                       5 5\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PRE_CONN]\n   3: 672BA8C0:ABE0 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 8396\n[ZW]\n304209920 2026-12-31 23:43:42.460000305\n[LINKD]\n00:37:04 conn closed ('127.0.0.1', 46254)\n00:37:30 conn from ('192.168.43.103', 44018)\n00:37:30 conn closed ('192.168.43.103', 44018)\n00:42:12 conn from ('127.0.0.1', 47430)\n00:42:12 conn closed ('127.0.0.1', 47430)\n[PCMF]\n23:41:18 pcm 15600 frames (1560s audio) from 192.168.43.103\n23:42:55 pcm 16200 frames (1620s audio) from 192.168.43.103\n[CNT]\nWAKE=49\n[BOOTSTOP]\n    versionName=0.8.1\n    User 0: ceDataInode=-4294723788 installed=true hidden=false suspended=false stopped=true notLaun\n[BOOTLOG]\nV191 boot Fri Jan  1 00:36:30 CST 2027\ncmd: Failure calling service activity: Failed transaction (2147483646)\nV191_BOOT_DONE\n[CAP_SVC]\n  * ServiceRecord{c69606b u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5278c5d u0 com.lx04.capsule/.L2DOverlayService}\n[WEBVIEW]\n{\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[PONG]\n18920 b'PONG\\n'\n[UP]\n1701.28 1516.66\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:56:56Z",
+    "elapsed_ms": 2250,
+    "cmd_sha256": "6dcf8d4cd326faa4",
+    "cmd_len": 1819,
+    "cmd_head": "echo [V199A_BEGIN]\nH=/data/data/com.termux/files/home; B=$H/"
+  }
+}
