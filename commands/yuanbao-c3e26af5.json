@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176H]; timeout 6 adb shell \"id; wc -c /sdcard/Android/data/com.lx04.capsule/files/capsule.log; tail -c 700 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null; echo END",
+  "cmd": "echo [V176H]; timeout 6 adb shell \"id; wc -c /sdcard/Android/data/com.lx04.capsule/files/capsule.log; tail -c 700 /sdcard/Android/data/com.lx04.capsule/files/capsule.log\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:11:36Z",
+  "request_id": "c3e26af5-ba04-479c-96f9-efaf1a255668"
+}
