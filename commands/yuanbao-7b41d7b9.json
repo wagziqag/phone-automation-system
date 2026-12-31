@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB1_BEGIN; echo VER; dumpsys package com.lx04.capsule | grep -E 'versionCode|versionName' | head -3; echo ROUTES; for r in health desk world dev cfg reload; do printf \"%s \" $r; /data/data/com.termux/files/usr/bin/python3 -c \"import urllib.request,sys;print(urllib.request.urlopen('http://127.0.0.1:18917/'+sys.argv[1],timeout=3).read()[:110])\" $r 2>&1 | head -1; done; echo FILES; ls -l /sdcard/LX04/*.html /sdcard/LX04/haru_joint_world.html 2>/dev/null | head -12; echo DESKSZ; stat -c %s /sdcard/LX04/desktop_v3.html 2>/dev/null; echo CACHE; ls /sdcard/LX04/tts/cache 2>/dev/null | wc -l; echo WEBVIEW; dumpsys package com.android.webview | grep versionName | head -1; echo FOCUS; dumpsys window | grep -E 'mCurrentFocus|mResumedActivity|mAlertWindowSurfaces' | head -4 | cut -c1-150; echo UPTIME; cat /proc/uptime; echo YB_SB1_END; echo YB_SB1_SEND_END",
+  "cmd": "echo YB_SB1_BEGIN; echo VER; dumpsys package com.lx04.capsule | grep -E 'versionCode|versionName' | head -3; echo ROUTES; for r in health desk world dev cfg reload; do printf \"%s \" $r; /data/data/com.termux/files/usr/bin/python3 -c \"import urllib.request,sys;print(urllib.request.urlopen('http://127.0.0.1:18917/'+sys.argv[1],timeout=3).read()[:110])\" $r 2>&1 | head -1; done; echo FILES; ls -l /sdcard/LX04/*.html /sdcard/LX04/haru_joint_world.html 2>/dev/null | head -12; echo DESKSZ; stat -c %s /sdcard/LX04/desktop_v3.html 2>/dev/null; echo CACHE; ls /sdcard/LX04/tts/cache 2>/dev/null | wc -l; echo WEBVIEW; dumpsys package com.android.webview | grep versionName | head -1; echo FOCUS; dumpsys window | grep -E 'mCurrentFocus|mResumedActivity|mAlertWindowSurfaces' | head -4 | cut -c1-150; echo UPTIME; cat /proc/uptime; echo YB_SB1_END; echo YB_SB1_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:21:58Z",
+  "request_id": "7b41d7b9-4874-4d0d-bae4-445822362b4a"
+}
