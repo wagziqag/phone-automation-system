@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T11:28:07Z",
+  "schema_version": "2",
+  "cmd_id": "ed103a4de2f9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ed103a4de2f9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V194B_BEGIN]\n[UP]\n1880.49 1308.68\n[BOOT]\n-rw-r--r-- 1 u0_a44 u0_a44 831 2026-12-31 14:56 /data/data/com.termux/files/home/.termux/boot/80-lx-\n3\n[LINKD_PS]\nu0_a264  24915     1  1 05:04 ?        00:04:20 python3 /data/data/com.termux/files/home/linkd.p\n[PING]\n18920 b'PONG\\n'\n[PRE_CONN]\n[PRE_HB]\n{\"ts\":1798716462,\"rms\":2,\"peak\":19,\"quiet\":855,\"thr\":200,\"floor\":60,\"ring\":\"2,3,3,4,3,2,3,3\",\"state\":\"zero\",\"paused\":false}\n[SRC_FILES]\n-rw-rw-rw- 1 root root 4192 2026-12-30 13:31 /data/local/tmp/pcm_stream.py\n-rw-rw-rw- 1 root root 1615 2026-12-31 13:38 /data/local/tmp/seg2raw_v2.py\n-rw-rw-rw- 1 root root  959 2026-12-31 14:35 /data/local/tmp/voiced.py\n[START_V]\n[START_R]\n[START_P]\n[WAIT]\n[POST_HB]\n{\"ts\":1798716479,\"rms\":3,\"peak\":24,\"quiet\":958,\"thr\":200,\"floor\":60,\"ring\":\"3,3,2,3,4,5,3,4\",\"state\":\"gated\",\"paused\":false}\n[POST_SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000957.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000958.pcm\n57741312\n[POST_PS]\n[POST_CONN]\n[POST_SVC]\n  * ServiceRecord{c40daaf u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{e1326ef u0 com.lx04.capsule/.L2DOverlayService}\n[LINKD]\n18:41:34 pcm 3000 frames (300s audio) from 192.168.43.103\n18:43:15 pcm 3600 frames (360s audio) from 192.168.43.103\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n19:27:43 conn from ('127.0.0.1', 49376)\n19:27:43 conn closed ('127.0.0.1', 49376)\n[PCMF]\n18:43:15 pcm 3600 frames (360s audio) from 192.168.43.103\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n[ROLE]\n14:31:41 ROLE PLAYER <- 192.168.43.103:57574\n18:32:51 ROLE PLAYER <- 192.168.43.103:59924\n[WAKECNT]\n48\n[ASRC]\n6\n[MUX]\n17\tINT\t2\tPGA Capture Volume                       5 5\n21\tENUM\t1\tAudio_PGA1_Setting                       +24dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +24dB\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T11:28:02Z",
+    "elapsed_ms": 19153,
+    "cmd_sha256": "97619c626a4392f4",
+    "cmd_len": 2881,
+    "cmd_head": "echo [V194B_BEGIN]\nH=/data/data/com.termux/files/home; P=/da"
+  }
+}
