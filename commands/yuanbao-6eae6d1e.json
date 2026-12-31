@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V195B_BEGIN]\nH=/data/data/com.termux/files/home; L=/data/local/tmp; B=/data/data/com.termux/files/home/.termux/boot\necho [PCM_SRC]; timeout 10 adb shell \"cat $L/pcm_stream.py 2>/dev/null\" 2>/dev/null | cut -c1-110\necho [BOOT_SRC]; timeout 8 adb shell \"cat $B/80-lx-voicechain.sh 2>/dev/null\" 2>/dev/null | cut -c1-110\necho [BOOTLOG]; timeout 6 adb shell \"tail -n 8 /sdcard/MiKO/voicechain_boot.log 2>/dev/null; tail -n 4 /sdcard/MiKO/pcm_run.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [OFFSET]; timeout 8 adb shell \"ls -l /sdcard/MiKO/*off* /sdcard/MiKO/*pos* /data/local/tmp/*off* 2>/dev/null; cat /sdcard/MiKO/pcm_offset.txt 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [VOICED_RUN]; timeout 6 adb shell \"tail -n 3 /sdcard/MiKO/voiced_run.out 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [STOPPED]; timeout 8 adb shell \"dumpsys package com.termux.boot 2>/dev/null | grep -iE 'stopped|enabled|versionName' | head -5\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V195B_BEGIN]\nH=/data/data/com.termux/files/home; L=/data/local/tmp; B=/data/data/com.termux/files/home/.termux/boot\necho [PCM_SRC]; timeout 10 adb shell \"cat $L/pcm_stream.py 2>/dev/null\" 2>/dev/null | cut -c1-110\necho [BOOT_SRC]; timeout 8 adb shell \"cat $B/80-lx-voicechain.sh 2>/dev/null\" 2>/dev/null | cut -c1-110\necho [BOOTLOG]; timeout 6 adb shell \"tail -n 8 /sdcard/MiKO/voicechain_boot.log 2>/dev/null; tail -n 4 /sdcard/MiKO/pcm_run.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [OFFSET]; timeout 8 adb shell \"ls -l /sdcard/MiKO/*off* /sdcard/MiKO/*pos* /data/local/tmp/*off* 2>/dev/null; cat /sdcard/MiKO/pcm_offset.txt 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [VOICED_RUN]; timeout 6 adb shell \"tail -n 3 /sdcard/MiKO/voiced_run.out 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [STOPPED]; timeout 8 adb shell \"dumpsys package com.termux.boot 2>/dev/null | grep -iE 'stopped|enabled|versionName' | head -5\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T14:45:51Z",
+  "request_id": "6eae6d1e-88d9-4b48-bbb2-dd08351e90a4"
+}
