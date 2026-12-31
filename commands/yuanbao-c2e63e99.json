@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S2A_BEGIN; echo UPT; timeout 10 adb exec-out 'cat /proc/uptime'; echo LXPORT; timeout 35 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50CmZvciBwLHBhdGggaW4gWygxODkxMSwiL2hlYWx0aCIpLCgxODkxMiwiL2hlYWx0aCIpLCgxODkxNiwiLyIpLCgxODkxNywiL2hlYWx0aCIpLCgxODkxNywiL2Rlc2siKSwoMTg5MTcsIi93b3JsZCIpLCgxODkxNywiL2RldiIpLCgxODk5MCwiLyIpLCgxOTA1MCwiLyIpXToKICAgIHRyeToKICAgICAgICBjPWh0dHAuY2xpZW50LkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLHAsdGltZW91dD0yKQogICAgICAgIGMucmVxdWVzdCgiR0VUIixwYXRoKQogICAgICAgIHI9Yy5nZXRyZXNwb25zZSgpOyBiPXIucmVhZCgyMDApCiAgICAgICAgcHJpbnQocCxwYXRoLHIuc3RhdHVzLGIuZGVjb2RlKCJ1dGYtOCIsInJlcGxhY2UiKVs6MTgwXS5yZXBsYWNlKGNocigxMCksIiAiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQocCxwYXRoLCJFUlIiLHR5cGUoZSkuX19uYW1lX18sc3RyKGUpWzo3MF0p | base64 -d | /data/data/com.termux/files/usr/bin/python3\" | head -30; echo YB_S2A_END; echo YB_S2A_SEND_END",
+  "cmd": "echo YB_S2A_BEGIN; echo UPT; timeout 10 adb exec-out 'cat /proc/uptime'; echo LXPORT; timeout 35 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50CmZvciBwLHBhdGggaW4gWygxODkxMSwiL2hlYWx0aCIpLCgxODkxMiwiL2hlYWx0aCIpLCgxODkxNiwiLyIpLCgxODkxNywiL2hlYWx0aCIpLCgxODkxNywiL2Rlc2siKSwoMTg5MTcsIi93b3JsZCIpLCgxODkxNywiL2RldiIpLCgxODk5MCwiLyIpLCgxOTA1MCwiLyIpXToKICAgIHRyeToKICAgICAgICBjPWh0dHAuY2xpZW50LkhUVFBDb25uZWN0aW9uKCIxMjcuMC4wLjEiLHAsdGltZW91dD0yKQogICAgICAgIGMucmVxdWVzdCgiR0VUIixwYXRoKQogICAgICAgIHI9Yy5nZXRyZXNwb25zZSgpOyBiPXIucmVhZCgyMDApCiAgICAgICAgcHJpbnQocCxwYXRoLHIuc3RhdHVzLGIuZGVjb2RlKCJ1dGYtOCIsInJlcGxhY2UiKVs6MTgwXS5yZXBsYWNlKGNocigxMCksIiAiKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQocCxwYXRoLCJFUlIiLHR5cGUoZSkuX19uYW1lX18sc3RyKGUpWzo3MF0p | base64 -d | /data/data/com.termux/files/usr/bin/python3\" | head -30; echo YB_S2A_END; echo YB_S2A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:31:23Z",
+  "request_id": "c2e63e99-4479-43eb-ace9-2814e1a345d3"
+}
