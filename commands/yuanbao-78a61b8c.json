@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179K_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; H=/sdcard/MiKO/hot\necho [RESTORE]; timeout 30 adb push $HOME/capsule/files/res/config.json $H/config.json 2>&1 | tail -1\nsleep 7\necho [REOPEN]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [FINAL_LOG]; timeout 6 adb shell \"grep -iE 'hot reload|dyncfg|capsule attached' $F | tail -8\" 2>/dev/null\necho [PILL]; timeout 8 adb shell \"dumpsys window | grep -E 'ty=2032|isVisible=true' | head -4\" 2>/dev/null | cut -c1-92\necho [EP]; timeout 3 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/health; echo\necho END",
+  "cmd": "echo [V179K_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; H=/sdcard/MiKO/hot\necho [RESTORE]; timeout 30 adb push $HOME/capsule/files/res/config.json $H/config.json 2>&1 | tail -1\nsleep 7\necho [REOPEN]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [FINAL_LOG]; timeout 6 adb shell \"grep -iE 'hot reload|dyncfg|capsule attached' $F | tail -8\" 2>/dev/null\necho [PILL]; timeout 8 adb shell \"dumpsys window | grep -E 'ty=2032|isVisible=true' | head -4\" 2>/dev/null | cut -c1-92\necho [EP]; timeout 3 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/health; echo\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:55:33Z",
+  "request_id": "78a61b8c-67d1-4232-9b5c-a633507aa096"
+}
