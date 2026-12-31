@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T10:40:36Z",
+  "schema_version": "2",
+  "cmd_id": "a180ce5297db",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a180ce5297db",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V193B_BEGIN]\n[POLL]\nASR_POLL=812\nASRPOLL_ERR=55\nFOLLOW=83\n[POLL_TAIL]\n11:09:24 ASR_POLL 八豆包\n11:09:24 ASR_POLL 我们我的一了\n11:09:25 ASR_POLL 我们我我的一了\n11:09:25 ASR_POLL 我们我的一了\n[ERR_TAIL]\n12:30:54 ASRPOLL err AttributeError(\"'collections.deque' object has no attribute 'tobytes'\")\n12:30:55 ASRPOLL err AttributeError(\"'collections.deque' object has no attribute 'tobytes'\")\n[ASR_DEBUG]\n23:ASR_DEBUG = False\n439:                        if ASR_DEBUG and _t:\n[BASELINE]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[V78]\n## J. LX04 音频路由：DMIC 与 AMIC 两条都可跑通\n\n| 项 | v78 盖章配方 | 2026-12-30 实测 |\n|---|---|---|\n| `AIF TX Mux` | Analog MIC | **Digital MIC** |\n| `Left/Right PGA Mux` | 非 OPEN（指向 AMIC） | **OPEN** |\n| `PGA Capture Volume` | 恢复为 5 5 | 5 5 |\n\n- 现状：v78 配方**已被整体覆盖**，但采音与唤醒**实测正常**（DMIC 路径可用，自播回声照样会被采回，回声丢帧逻辑仍然必需）。\n- 基线快照：MI9 `~/miko-voice/baseline/tinymix_20261230_DMIC_WORKING.txt`（85 行，md5 `7a386a1986d0a3c3b260df1f440e4f6\n- 纪律：**P0 正常时不动音频路由**。只有在唤醒率明显下降时才做 A/B：\n\n```sh\n# 切 v78 配方（需耳验，改完立刻复测唤醒）\nsu -c \"tinymix 'AIF TX Mux' 'Analog MIC'\"\nsu -c \"tinymix 'Left PGA Mux' 'AMIC0'\"\nsu -c \"tinymix 'Right PGA Mux' 'AMIC1'\"\n# 回滚到当前可用基线（逐项对照快照文件）\nsu -c \"tinymix 'AIF TX Mux' 'Digital MIC'\"\nsu -c \"tinymix 'Left PGA Mux' 'OPEN'\"\nsu -c \"tinymix 'Right PGA Mux' 'OPEN'\"\n[MUX_NOW]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[HB_RING]\n{\"ts\":1798713629,\"rms\":5041,\"peak\":32768,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"5041,6233,6374,6096,6072,5564,6245,6228\",\"state\":\"active\",\"paused\":false}\n[SEG_RMS]\n[19050]\n19050=200 18914=200 18918=200 \n[LINKD_MT]\n135890 2026-12-31 18:39:52.449981947 +0800\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T10:40:30Z",
+    "elapsed_ms": 854,
+    "cmd_sha256": "6ba6edc720244d68",
+    "cmd_len": 1450,
+    "cmd_head": "echo [V193B_BEGIN]\nH=/data/data/com.termux/files/home\necho ["
+  }
+}
