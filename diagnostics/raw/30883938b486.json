@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:56:07Z",
+  "schema_version": "2",
+  "cmd_id": "30883938b486",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "30883938b486",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "V188C\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\n{\"ts\":1798695385,\"rms\":3,\"peak\":7,\"quiet\":160,\"thr\":200,\"floor\":60,\"ring\":\"3,3,2,1,2,1,1,2\",\"state\":\"gated\",\"paused\":false}  * ServiceRecord\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:56:01Z",
+    "elapsed_ms": 842,
+    "cmd_sha256": "a8acea6af6b035fe",
+    "cmd_len": 264,
+    "cmd_head": "echo V188C; timeout 8 adb shell \"tinymix 2>/dev/null | grep "
+  }
+}
