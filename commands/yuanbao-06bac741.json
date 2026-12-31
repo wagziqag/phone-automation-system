@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB13_BEGIN; /data/data/com.termux/files/usr/bin/python3 -c 'from PIL import Image;import base64;im=Image.open(\"/data/data/com.termux/files/home/sb12.png\").convert(\"RGB\");im.resize((160,96)).save(\"/data/data/com.termux/files/home/sb12s.jpg\",quality=30);print(base64.b64encode(open(\"/data/data/com.termux/files/home/sb12s.jpg\",\"rb\").read()).decode())'; echo YB_SB13_END; echo YB_SB13_SEND_END",
+  "cmd": "echo YB_SB13_BEGIN; /data/data/com.termux/files/usr/bin/python3 -c 'from PIL import Image;import base64;im=Image.open(\"/data/data/com.termux/files/home/sb12.png\").convert(\"RGB\");im.resize((160,96)).save(\"/data/data/com.termux/files/home/sb12s.jpg\",quality=30);print(base64.b64encode(open(\"/data/data/com.termux/files/home/sb12s.jpg\",\"rb\").read()).decode())'; echo YB_SB13_END; echo YB_SB13_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:47:30Z",
+  "request_id": "06bac741-4190-4f9f-af5f-45bafc901b79"
+}
