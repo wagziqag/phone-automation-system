@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T21:15:40Z",
+  "schema_version": "2",
+  "cmd_id": "c06f661271d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c06f661271d5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V200A_BEGIN]\n[HUD]\nidle\n\n[LIP]\n{\"ts\": 1798693489237, \"fps\": 20, \"at_in\": 0, \"stop\": false, \"levels\": [0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.8\n[AV_MARK]\n[AV_800]\n      5 0ms\n      1 10ms\n      1 2ms\n      1 34ms\n      1 3ms\n      3 4ms\n      6 5ms\n      1 63ms\n      1 7ms\n     23 800\n      1 800ms\n      1 8ms\n      3 9ms\n      3 lip.json\n[MILIP]\n[MILIP_SRC]\n[TTS_SRC]\n-rw-------. 1 u0_a264 u0_a264 23155 Dec 30 13:34 /data/data/com.termux/files/home/linkd.py\n-rw-------. 1 u0_a264 u0_a264 16548 Dec 30 06:57 /data/data/com.termux/files/home/sayd.py\n-rw-------. 1 u0_a264 u0_a264 13477 Dec 31 11:31 /data/data/com.termux/files/home/talkd.py\n[SAYD_LIP]\n/data/data/com.termux/files/home/sayd.py:17:capsule 自带 127.0.0.1:18911/play?path=<绝对路径> 正常出声。\n/data/data/com.termux/files/home/sayd.py:42:CAPSULE = 'http://127.0.0.1:18911'\n/data/data/com.termux/files/home/sayd.py:188:        url = CAPSULE + '/play?path=' + urllib.parse.qu\n/data/data/com.termux/files/home/talkd.py:96:SEG_WAV = '/data/data/com.termux/files/home/.say_seg.wa\n/data/data/com.termux/files/home/talkd.py:109:def _lip_levels(wav_bytes, fps=25, gain=3.0):\n/data/data/com.termux/files/home/talkd.py:110:    \"\"\"wav 字节 -> 每 1/fps 秒归一化 RMS 电平；任何异常返回空，绝不影响播放。\"\"\n/data/data/com.termux/files/home/talkd.py:139:LIPS = 'http://127.0.0.1:18919/mouth'\n/data/data/com.termux/files/home/talkd.py:142:def _lip_push(wav_bytes, text):\n/data/data/com.termux/files/home/talkd.py:143:    \"\"\"把本句电平推给 lipsrv（页面按 25Hz 时间轴驱动口型）。失败静默。\"\"\"\n/data/data/com.termux/files/home/talkd.py:145:        lv = _lip_levels(wav_bytes)\n/data/data/com.termux/files/home/talkd.py:148:        req = u.Request(LIPS, data=json.dumps({'levels\n/data/data/com.termux/files/home/talkd.py:158:    \"\"\"分句即播：切句 -> 逐句 18915 合成 -> adb push -> 18911 播放 \n/data/data/com.termux/files/home/talkd.py:167:            open(SEG_WAV,'wb').write(d)\n/data/data/com.termux/files/home/talkd.py:168:            subprocess.run(['adb','-s',LXDEV,'push',SE\n/data/data/com.termux/files/home/talkd.py:170:            _lip_push(d, sg)\n/data/data/com.termux/files/home/talkd.py:171:            u.urlopen('http://' + LXDEV.split(':')[0] \n[PCMSRC]\n8:PLAY = 'http://127.0.0.1:18911/play?path='\n11:ROLE = 'ROLE PLAYER\\n'\n40:def play(text):\n58:            urllib.request.urlopen(PLAY + urllib.parse.quote(p, safe=''), timeout=40).read(64)\n59:            log('PLAY %s %.2fs %s' % ('cached' if hit else 'x', time.time() - t0, text))\n63:                                   urllib.parse.quote(text) + '&play=1', timeout=90).read(64)\n64:            log('PLAY sayd %.2fs %s' % (time.time() - t0, text))\n66:            log('PLAY miss %.2fs %s' % (time.time() - t0, text))\n69:        log('PLAY fail %s %r' % (text, e))\n82:            if line.startswith('SAY '):\n83:                ms = play(line[4:])\n86:                        s.sendall(('EV PLAY %d\\n' % ms).encode())\n101:        log('ROLE sent PLAYER')\n104:    threading.Thread(target=reader, args=(s,), daemon=True).start()\n[LINKD_LIP]\n2722:13:51:11 SAYWAKE -> 在\n2725:13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1\n2732:13:52:17 SAYWAKE -> 在\n2735:13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1\n3019:18:26:21 SAYWAKE -> 在\n3062:23:12:26 SAYWAKE -> 在\n[EP]\n18911=200 18917=200 \n[MI9EP]\n18915=200 18918=200 18919=200 18901=200 \n[PONG]\n18920 b'PONG\\n'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T21:15:30Z",
+    "elapsed_ms": 28544,
+    "cmd_sha256": "dbb298cd3f820f54",
+    "cmd_len": 1970,
+    "cmd_head": "echo [V200A_BEGIN]\nH=/data/data/com.termux/files/home; RES=/"
+  }
+}
