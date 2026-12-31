@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V194F_BEGIN]\nH=/data/data/com.termux/files/home\necho [V3]; timeout 6 adb shell \"grep -c 'v3 start' /data/local/tmp/seg2raw_v2.py 2>/dev/null; ls -l /data/local/tmp/seg2raw_v2.py.bak_v194 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [LOG]; timeout 8 adb shell \"tail -n 6 /sdcard/MiKO/seg2raw_v2.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PS]; timeout 8 adb shell \"ps -A | grep python3 | grep -v grep\" 2>/dev/null | cut -c1-100\necho [CONN]; timeout 8 adb shell \"cat /proc/net/tcp | grep '49E8'\" 2>/dev/null | head -3 | cut -c1-100\necho [LINKD]; tail -n 5 $H/linkd.log 2>/dev/null | cut -c1-100\necho [PCMF]; grep 'pcm [0-9]* frames' $H/linkd.log 2>/dev/null | tail -3 | cut -c1-100\necho [WAKECNT]; grep -c 'WAKE_ASR' $H/linkd.log 2>/dev/null\necho [HB]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-200\necho END",
+  "cmd": "echo [V194F_BEGIN]\nH=/data/data/com.termux/files/home\necho [V3]; timeout 6 adb shell \"grep -c 'v3 start' /data/local/tmp/seg2raw_v2.py 2>/dev/null; ls -l /data/local/tmp/seg2raw_v2.py.bak_v194 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [LOG]; timeout 8 adb shell \"tail -n 6 /sdcard/MiKO/seg2raw_v2.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PS]; timeout 8 adb shell \"ps -A | grep python3 | grep -v grep\" 2>/dev/null | cut -c1-100\necho [CONN]; timeout 8 adb shell \"cat /proc/net/tcp | grep '49E8'\" 2>/dev/null | head -3 | cut -c1-100\necho [LINKD]; tail -n 5 $H/linkd.log 2>/dev/null | cut -c1-100\necho [PCMF]; grep 'pcm [0-9]* frames' $H/linkd.log 2>/dev/null | tail -3 | cut -c1-100\necho [WAKECNT]; grep -c 'WAKE_ASR' $H/linkd.log 2>/dev/null\necho [HB]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-200\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 130,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T11:37:31Z",
+  "request_id": "6477360c-f242-46b2-9511-251dc90d9e15"
+}
