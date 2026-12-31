@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [DISP193]; nl -ba $D/CapsuleAccessibilityService.java | sed -n '192,195p' | cut -c1-190\necho [NAVDO_TAIL]; nl -ba $D/L2DOverlayService.java | sed -n '962,1005p' | cut -c1-96\necho [OPENURL]; grep -n 'void openUrl\\|void launchApp\\|void openEditor\\|navAsync' $D/CapsuleAccessibilityService.java | cut -c1-96\necho [RELOAD]; grep -n 'reload\\|boot.json\\|hot' $D/CtlServer.java $D/L2DOverlayService.java | cut -c1-96 | head -22\necho END",
+  "cmd": "echo [V179D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [DISP193]; nl -ba $D/CapsuleAccessibilityService.java | sed -n '192,195p' | cut -c1-190\necho [NAVDO_TAIL]; nl -ba $D/L2DOverlayService.java | sed -n '962,1005p' | cut -c1-96\necho [OPENURL]; grep -n 'void openUrl\\|void launchApp\\|void openEditor\\|navAsync' $D/CapsuleAccessibilityService.java | cut -c1-96\necho [RELOAD]; grep -n 'reload\\|boot.json\\|hot' $D/CtlServer.java $D/L2DOverlayService.java | cut -c1-96 | head -22\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:23:58Z",
+  "request_id": "061bd89d-22b5-4c81-a3c1-2c3f3c7d7f62"
+}
