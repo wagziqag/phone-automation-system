@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:41:35Z",
+  "schema_version": "2",
+  "cmd_id": "1b3532e675a6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1b3532e675a6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V185F_BEGIN]\n[EXEC_ROOTBOOT]\n/data/data/com.termux/files/home/.termux/boot/00-rootboot.sh[3]: /data/data/com.termux/files/home/.rootboot/root-up.sh: not found\n[RC] 0\n[EXEC_VOICE_N]\nsyntax_ok\n[REF_CHECK]\nMISS /data/data/com.termux/files/home/.rootboot/root-up.sh\nMISS /data/data/com.termux/files/home/lx_recover.sh\nMISS /data/data/com.termux/files/home/mouthd.py\n[TAPI]\n[TAPI_PERM]\n    versionCode=1002 minSdk=24 targetSdk=28\n      android.permission.RECORD_AUDIO\n        android.permission.RECORD_AUDIO: granted=true\n[MI9_CMDLINE]\npython3 /data/data/com.termux/files/home/omni_fallback_gateway.py\npython3 /data/data/com.termux/files/home/devbus.py\npython3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\npython3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100\npython3 /data/data/com.termux/files/home/lx04/asrd.py\npython3 /data/data/com.termux/files/home/worldgen.py --loop 300\npython3 -u /data/data/com.termux/files/home/worldd.py\npython3 -u /data/data/com.termux/files/home/bubfeed.py\npython3 -u /data/data/com.termux/files/home/game.py\npython3 /data/data/com.termux/files/home/lipsrv.py\npython3 -u explore_server.py\npython3 /data/data/com.termux/files/home/talkd.py\n[ZTINFO]\n/data/data/com.termux/files/home/ZtInfo/:\ntotal 24\n-rw------- 1 u0_a44 u0_a44  3202 2026-12-31 05:12 edit_menu.png\n-rw------- 1 u0_a44 u0_a44 13136 2026-12-31 05:12 main_menu_path.xml\ndrwx------ 2 u0_a44 u0_a44  4096 2026-12-31 05:12 menuBack\n\n/data/data/com.termux/files/home/ztlink/:\ntotal 0\nlrwxrwxrwx 1 u0_a44 u0_a44 37 2026-12-31 05:11 html -> /storage/emulated/0/xinhao/web_config\nlrwxrwxrwx 1 u0_a44 u0_a44 26 2026-12-31 05:11 xinhao -> /storage/emulated/0/xinhao\n[PCMLOG]\nenv: exec /data/data/com.termux/files/usr/bin/python3: No such file or directory\nenv: exec /data/data/com.termux/files/usr/bin/python3: No such file or directory\nenv: exec /data/data/com.termux/files/usr/bin/python3: No such file or directory\nenv: exec /data/data/com.termux/files/usr/bin/python3: No such file or directory\nenv: exec /data/data/com.termux/files/usr/bin/python3: No such file or directory\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:41:31Z",
+    "elapsed_ms": 2984,
+    "cmd_sha256": "e0c4d3cadb48362f",
+    "cmd_len": 1350,
+    "cmd_head": "echo [V185F_BEGIN]\nB=/data/data/com.termux/files/home/.termu"
+  }
+}
