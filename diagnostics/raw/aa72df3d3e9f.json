@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:14:49Z",
+  "schema_version": "2",
+  "cmd_id": "aa72df3d3e9f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "aa72df3d3e9f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176J]\nfailed to connect to '192.168.43.103:5555': No route to host\nList of devices attached\n\n[ID]\n[EP]\nhealth 000\ndev 000\nreload 000\ncfg 000\nEND\n",
+    "stderr": "adb: no devices/emulators found\n",
+    "timestamp": "2026-12-31T01:14:45Z",
+    "elapsed_ms": 7215,
+    "cmd_sha256": "c0dedff8d2ff1bef",
+    "cmd_len": 293,
+    "cmd_head": "echo [V176J]; timeout 10 adb connect 192.168.43.103:5555; ti"
+  }
+}
