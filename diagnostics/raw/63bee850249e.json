@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:08:18Z",
+  "schema_version": "2",
+  "cmd_id": "63bee850249e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "63bee850249e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176F_BEGIN]\n[BRIDGE_DEF]\n22:    public static final String INTENT_FILE = \"intent.txt\";\n23:    public static final String LOG_FILE = \"capsule.log\";\n25:    public static File dir(Context c) {\n46:            File tmp = new File(d, INTENT_FILE + \".tmp\");\n47:            File dst = new File(d, INTENT_FILE);\n69:            File f = new File(dir(c), LOG_FILE);\n[FILES]\ntotal 72\n-rw-rw---- 1 u0_a62 sdcard_rw 54786 2026-12-31 09:08 capsule.log\ndrwxrwx--x 2 u0_a62 sdcard_rw  4096 2026-12-31 09:08 pcm\n-rw-rw---- 1 u0_a62 sdcard_rw    17 2026-12-31 09:08 voice.beat\n-rw-rw---- 1 u0_a62 sdcard_rw   280 2026-12-31 09:07 world.json\n[WINTYPES]\n  Window #8 Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}:\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:08:09Z",
+    "elapsed_ms": 1279,
+    "cmd_sha256": "a5cb389e8eb6a7df",
+    "cmd_len": 393,
+    "cmd_head": "echo [V176F_BEGIN]\necho [BRIDGE_DEF]; grep -nE 'LOG_FILE|INT"
+  }
+}
