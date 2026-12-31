@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V196C_BEGIN]\nH=/data/data/com.termux/files/home\necho [DEBUG]; grep -n 'ASR_DEBUG\\|ASR_KEYS' $H/linkd.py 2>/dev/null | head -8 | cut -c1-100\necho [IRMS]; sed -n '235,243p' $H/linkd.py 2>/dev/null | cut -c1-100\necho [KEYS]; cat $H/keywords.txt 2>/dev/null | cut -c1-100; echo KW1; cat $H/kw1.txt 2>/dev/null | cut -c1-100\necho [TTS]; timeout 6 curl -s --max-time 4 'http://127.0.0.1:18918/health' | cut -c1-200\necho [GATE_END]; sed -n '495,525p' $H/linkd.py 2>/dev/null | cut -c1-100\necho [WMAX]; grep -n 'WMAX\\|SR =\\|MIN_SEC' $H/linkd.py 2>/dev/null | head -8 | cut -c1-100\necho END",
+  "cmd": "echo [V196C_BEGIN]\nH=/data/data/com.termux/files/home\necho [DEBUG]; grep -n 'ASR_DEBUG\\|ASR_KEYS' $H/linkd.py 2>/dev/null | head -8 | cut -c1-100\necho [IRMS]; sed -n '235,243p' $H/linkd.py 2>/dev/null | cut -c1-100\necho [KEYS]; cat $H/keywords.txt 2>/dev/null | cut -c1-100; echo KW1; cat $H/kw1.txt 2>/dev/null | cut -c1-100\necho [TTS]; timeout 6 curl -s --max-time 4 'http://127.0.0.1:18918/health' | cut -c1-200\necho [GATE_END]; sed -n '495,525p' $H/linkd.py 2>/dev/null | cut -c1-100\necho [WMAX]; grep -n 'WMAX\\|SR =\\|MIN_SEC' $H/linkd.py 2>/dev/null | head -8 | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 130,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T15:10:03Z",
+  "request_id": "56beb099-6e79-4e0f-b703-aa79e3176b34"
+}
