@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:32:11Z",
+  "schema_version": "2",
+  "cmd_id": "051863902555",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "051863902555",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB5_BEGIN\nRESOLVE\npriority=0 preferredOrder=0 match=0x608000 specificIndex=-1 isDefault=true\norg.mozilla.fennec_fdroid/org.mozilla.fenix.IntentReceiverActivity\nPKGS\npackage:com.miko.vp\npackage:org.mozilla.fennec_fdroid\npackage:com.android.webview\npackage:com.lx04.capsule\nCAPFILES\ntotal 120\n-rw-rw---- 1 u0_a54 sdcard_rw     2 2026-12-31 23:16 asrc.txt\n-rw-rw---- 1 u0_a54 sdcard_rw    36 2026-12-31 12:46 avatar.json\n-rw-rw---- 1 u0_a54 sdcard_rw 58757 2027-01-01 06:31 capsule.log\n-rw-rw---- 1 u0_a54 sdcard_rw     6 2027-01-01 01:09 hud.state\n-rw-rw---- 1 u0_a54 sdcard_rw    26 2026-12-31 14:45 intent.txt\n-rw-rw---- 1 u0_a54 sdcard_rw     3 2026-12-31 23:18 l2d.mouth\n-rw-rw---- 1 u0_a54 sdcard_rw    21 2026-12-31 11:58 learn.json\ndrwxrwx--x 2 u0_a54 sdcard_rw  4096 2026-12-31 23:43 pcm\n-rw-rw---- 1 u0_a54 sdcard_rw    78 2027-01-01 06:21 perm.json\ndrwxrwx--x 2 u0_a54 sdcard_rw  4096 2027-01-01 06:21 res\n-rw-rw---- 1 u0_a54 sdcard_rw    17 2026-12-31 23:43 voice.beat\nRESROUTE\n/system/bin/sh: syntax error: unexpected 'urllib.request.urlopen'\nIMG\n(800, 480) (176, 208, 141, 255) (171, 183, 187, 255)\nTHUMB\n-rw-------. 1 u0_a264 u0_a264 28211 Jan  1 06:32 /data/data/com.termux/files/home/sb_thumb.png\nYB_SB5_END\nYB_SB5_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:32:08Z",
+    "elapsed_ms": 3602,
+    "cmd_sha256": "84ddbf2f3b6f43da",
+    "cmd_len": 1088,
+    "cmd_head": "echo YB_SB5_BEGIN; echo RESOLVE; adb -s 192.168.43.103:5555 "
+  }
+}
