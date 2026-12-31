@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:04:45Z",
+  "schema_version": "2",
+  "cmd_id": "da4695af4f28",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "da4695af4f28",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S3D_BEGIN\nPG\n8461 python3 /data/data/com.termux/files/home/kws_server.py --port 19050 --lx04 192.168.43.103:18917\n8475 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100\n31823 /data/data/com.termux/files/usr/bin/sh -c echo YB_S3D_BEGIN; echo PG; pgrep -af 'mic_upstream_bridg\nPSTREAM\n\nSTATE\newogImRvbmUiOiBbCiAgIjAxMDQyNCIsCiAgIjAxMDQzMSIsCiAgIjAxMDQyOSIsCiAgIjAxMDQzMCIsCiAgIjAxMDQzNyIsCiAgIjAxMDQzNSIsCg==\nLOCALDIR\ndG90YWwgMTQ2Nzk3ODAKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgOTYwMDAgRGVjIDMxIDEwOjMyIHNlZ18wMDAwMDEucGNtCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDk2MDAwIERlYyAzMSAxMDozMiBzZWdfMDAwMDAyLnBjbQotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCA5NjAwMCBEZWMgMzEgMTk6MjUgc2VnXzAwMDAwMy5wY20KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgOTYwMDAgRGVjIDMxIDE5OjI1IHNlZ18wMDAwMDQucGNtCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDk2MDAwIERlYyAzMSAxOToyNSBzZWdfMDAwMDA1LnBjbQotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCA5NjAwMCBEZWMgMzEgMTA6MzIgc2VnXzAwMDAwOC5wY20KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgOTYwMDAgRGVjIDMxIDEwOjMyIHNlZ18wMDAwMDkucGNtCg==\nBRIDGERUN\neyJyb3VuZCI6IDI5OTgwLCAicG9zdGVkIjogMCwgIndoeSI6ICIifQp7InJvdW5kIjogMjk5ODEsICJwb3N0ZWQiOiAwLCAid2h5IjogIiJ9Cnsicm91bmQiOiAyOTk4MiwgInBvc3RlZCI6IDAsICJ3aHkiOiAiIn0KeyJyb3VuZCI6IDI5OTgzLCAicG9zdGVkIjogMCwgIndoeSI6ICIifQp7InJvdW5kIjogMjk5ODQsICJwb3N0ZWQiOiAwLCAid2h5IjogIiJ9Cnsicm91bmQiOiAyOTk4NSwgInBvc3RlZCI6IDAsICJ3aHkiOiAiIn0K\nYB_S3D_END\nYB_S3D_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:04:41Z",
+    "elapsed_ms": 6860,
+    "cmd_sha256": "cb5cb0b5f528f090",
+    "cmd_len": 504,
+    "cmd_head": "echo YB_S3D_BEGIN; echo PG; pgrep -af 'mic_upstream_bridge|p"
+  }
+}
