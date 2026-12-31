@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:11:56Z",
+  "schema_version": "2",
+  "cmd_id": "45af8665a9d6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "45af8665a9d6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199H_BEGIN]\n[START_D1]\ncap=1 lxmic=1 size=44\n[W10]\n[LEVEL_D1]\nRMS 0.0 PEAK 0 N 0\n[WAV_D1]\n44 2027-01-01 01:11:47.880000152\n[TCLOG]\nUnable to open PCM device (cannot open device '/dev/snd/pcmC0D1c': Device or resource busy)\nCaptured 0 frames\nUnable to open PCM device (cannot open device '/dev/snd/pcmC0D1c': Device or resource busy)\nCaptured 0 frames\n[LXLOG]\n01:01:01 connected\n01:11:36 connected\n[PS]\n[MUX]\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[CONN]\n   3: 672BA8C0:ABE0 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 8396\n   4: 672BA8C0:AD08 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 3254\n   5: 672BA8C0:ACBA A62BA8C0:49E8 06 00000000:00000000 03:000010A0 00000000     0        0 0 3 \n[LINKD]\n01:10:00 pcm 5400 frames (540s audio) from 192.168.43.103\n01:10:59 pcm 6000 frames (600s audio) from 192.168.43.103\n01:11:33 conn closed ('192.168.43.103', 44218)\n01:11:37 conn from ('192.168.43.103', 44296)\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:11:51Z",
+    "elapsed_ms": 17888,
+    "cmd_sha256": "7641d5189d84d71e",
+    "cmd_len": 1346,
+    "cmd_head": "echo [V199H_BEGIN]\nPY=\"LD_LIBRARY_PATH=/data/data/com.termux"
+  }
+}
