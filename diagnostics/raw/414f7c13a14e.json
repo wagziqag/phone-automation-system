@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:44:01Z",
+  "schema_version": "2",
+  "cmd_id": "414f7c13a14e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "414f7c13a14e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB11_BEGIN\nHOTDIR\n/sdcard/MiKO/hot\nHOT18922\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/urllib/request.py\", line 1333, in do_open\nCAPLOG\n01-01 06:43:12 l2d WALK 0.62/0.25 mood=0.45\n01-01 06:43:20 l2d WALK 0.62/0.25 mood=0.45\n01-01 06:43:27 hook guard assets missing script=v23.js\n01-01 06:43:28 l2d WALK 0.62/0.25 mood=0.45\n01-01 06:43:35 offline probe fail 3 boot=false\n01-01 06:43:35 OFFLINE_GUARD suppressed (overlay stays)\n01-01 06:43:36 l2d WALK 0.62/0.25 mood=0.45\n01-01 06:43:44 l2d WALK 0.62/0.25 mood=0.45\n01-01 06:43:47 hook guard assets missing script=v23.js\n01-01 06:43:52 l2d WALK 0.62/0.25 mood=0.45\nSRCHOT\n201:                resp = pageLog(q);\n315:           } else if (\"/reload\".equals(route)) {\n316:               resp = reload(q);\n624:        return h.length() > 0 ? h : \"<html><body>no desktop page</body></html>\";\n627:    private static String pageLog(String q) {\n1482:     *   GET /cfg?zoom=1.05&zoomMin=.3  -> 合并写入后返回新全文（不自动 reload）\n1483:     *   GET /cfg?zoom=1.05&reload=1    -> 写入后立即热重载\n1540:                    } else if (\"reload\".equals(k)) {\n1558:                // PATCH75：/cfg 的 reload 改为【重启叠加层服务】而不是 reloadNow()。\n1559:                // reloadNow 只换 URL，不会再走 onCreate 的全屏几何计算，实测会把\n1587:    private static String reload(String q) {\n1592:                st.reload();\n1593:                sb.append(\",\\\"stage\\\":\\\"reload\\\"\");\n1604:                ov.reloadNow();\n1605:                sb.append(\",\\\"overlay\\\":\\\"reload\\\"\");\n1623:        Log.i(TAG, \"reload \" + sb);\nBAK\n-rw-rw---- 1 u0_a54 sdcard_rw 630 2026-12-31 12:12 config.json\n-rw-rw---- 1 u0_a54 sdcard_rw 630 2027-01-01 06:43 config.json.bak_YB_SB11\nYB_SB11_END\nYB_SB11_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:43:57Z",
+    "elapsed_ms": 742,
+    "cmd_sha256": "cd9b4634c73bb335",
+    "cmd_len": 816,
+    "cmd_head": "echo YB_SB11_BEGIN; echo HOTDIR; adb -s 192.168.43.103:5555 "
+  }
+}
