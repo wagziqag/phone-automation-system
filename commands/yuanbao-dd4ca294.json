@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V194D_BEGIN]\nH=/data/data/com.termux/files/home; L=/data/local/tmp\necho [SRC]; timeout 8 adb shell \"cat $L/seg2raw_v2.py 2>/dev/null\" 2>/dev/null | cut -c1-110\necho [STATE]; timeout 8 adb shell \"ls -l /sdcard/MiKO/*last* /sdcard/MiKO/*state* 2>/dev/null; cat /sdcard/MiKO/seg2raw_last.txt 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [SEG_RANGE]; timeout 8 adb shell \"ls /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | head -2; ls /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | tail -2\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PCM_SRC]; grep -n -iE 'pcm.raw|ROLE|18920|sendall|sleep|offset|stat' $L/pcm_stream.py 2>/dev/null | head -20 | cut -c1-110\necho [PS]; timeout 8 adb shell \"ps -A | grep python3 | grep -v grep\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V194D_BEGIN]\nH=/data/data/com.termux/files/home; L=/data/local/tmp\necho [SRC]; timeout 8 adb shell \"cat $L/seg2raw_v2.py 2>/dev/null\" 2>/dev/null | cut -c1-110\necho [STATE]; timeout 8 adb shell \"ls -l /sdcard/MiKO/*last* /sdcard/MiKO/*state* 2>/dev/null; cat /sdcard/MiKO/seg2raw_last.txt 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [SEG_RANGE]; timeout 8 adb shell \"ls /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | head -2; ls /sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm 2>/dev/null | tail -2\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PCM_SRC]; grep -n -iE 'pcm.raw|ROLE|18920|sendall|sleep|offset|stat' $L/pcm_stream.py 2>/dev/null | head -20 | cut -c1-110\necho [PS]; timeout 8 adb shell \"ps -A | grep python3 | grep -v grep\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T11:31:19Z",
+  "request_id": "dd4ca294-6aa3-461a-9312-2de03c2cd8c2"
+}
