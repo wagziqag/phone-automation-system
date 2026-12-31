@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T21:22:20Z",
+  "schema_version": "2",
+  "cmd_id": "102ace233aa6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "102ace233aa6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S4L_BEGIN\nPROC\n8475 python3 /data/data/com.termux/files/home/mic_upstream_bridge.py --loop --interval 2 --max-rounds 100000 --gain\nROUND\neyJyb3VuZCI6IDM2NTA1LCAicG9zdGVkIjogMCwgIndoeSI6ICIifQp7InJvdW5kIjogMzY1MDYsICJwb3N0ZWQiOiAwLCAid2h5IjogIiJ9Cnsicm91bmQiOiAzNjUwNywgInBvc3RlZCI6IDAsICJ3aHkiOiAiIn0KeyJyb3VuZCI6IDM2NTA4LCAicG9zdGVkIjogMCwgIndoeSI6ICIifQp7InJvdW5kIjogMzY1MDksICJwb3N0ZWQiOiAwLCAid2h5IjogIiJ9Cg==\nSTATE\nrounds 184864 posts 257978 zt_off None last {'ts': 1798752123, 'gain': 16.0, 'thr': 30.0, 'floor': 3.0, 'posted': 0, 'detail': [{'seq': '010503', 'gate': {'ring': [], 'pass': 0, 'quiet': 0, 'state': 'idle', 'rms': 0.0, 'peak': 0}, 'post': 'gated_idle'}, {'seq': '0\nKWS\nb'{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 7918, \"hits\": 0, \"last_rms\": 105.4, \"vad_rms\": 600}'\nLOCALNEW\ndG90YWwgMTQ2Nzk3ODAKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgICAgIDAgSmFuICAxIDA1OjIyIHNlZ18wMTA1MDMucGNtCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgICAwIEphbiAgMSAwNToyMiBzZWdfMDEwNTAyLnBjbQotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCA5NjAwMCBEZWMgMzEgMjM6NDMgc2VnXzAxMDUwNi5wY20KLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgOTYwMDAgRGVjIDMxIDIzOjQzIHNlZ18wMTA1MDUucGNtCg==\nYB_S4L_END\nYB_S4L_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T21:22:13Z",
+    "elapsed_ms": 8223,
+    "cmd_sha256": "970058003e3ad24e",
+    "cmd_len": 624,
+    "cmd_head": "echo YB_S4L_BEGIN; echo PROC; pgrep -af 'python3 .*mic_upstr"
+  }
+}
