@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:25:15Z",
+  "schema_version": "2",
+  "cmd_id": "9cb68712a600",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "9cb68712a600",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180F_BEGIN]\n[LINK]\nalready connected to 192.168.43.103:5555\n[INSTALL]\nPerforming Streamed Install\nSuccess\n[MKDIR]\n[PUSHPAGE]\n/data/data/com.termux/files/home/hotstage/avatar.html: 1 file pushed, 0 skipped. 23.6 MB/s (111443 bytes in 0.005s)\n[PUSHBOOT]\n/data/data/com.termux/files/home/capsule/files/res/boot.json: 1 file pushed, 0 skipped. 0.1 MB/s (22 bytes in 0.000s)\n[PUSHCFG]\n/data/data/com.termux/files/home/capsule/files/res/config.json: 1 file pushed, 0 skipped. 1.2 MB/s (571 bytes in 0.000s)\n/data/data/com.termux/files/home/capsule/files/res/config.json: 1 file pushed, 0 skipped. 1.2 MB/s (571 bytes in 0.000s)\n[CFGREAD]\n{\"v\":3,\"page\":\"avatar.html\",\"override_menu\":1,\"actions\":[{\"l\":\"返回\",\"t\":\"builtin\",\"g\":\"back\"},{\"l\":\"桌面\",\"t\":\"builtin\",\"g\":\"home\"},{\"l\":\"最近\",\"t\":\"builtin\",\"g\":\"recents\"},{\"l\":\"编辑\",\"t\":\"edit\",\"g\":\"edit\"}\n[RES]\ntotal 120\n-rw-rw---- 1 u0_a54 sdcard_rw 111443 2026-12-30 14:07 avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw     22 2026-12-31 11:24 boot.json\n-rw-rw---- 1 u0_a54 sdcard_rw    571 2026-12-31 11:22 config.json\n[PERM]\n[HOME]\n[START]\nStarting: Intent { cmp=com.lx04.capsule/.SettingsActivity }\n[EP]\n200\n[TAP]\n[MENU]\n12-31 11:11:57 dyncfg actions n=6 sig=config.json:303:1798685109000\n12-31 11:11:57 menu show at 92,388 items=6\n12-31 11:12:02 dyncfg actions n=6 sig=config.json:303:1798685109000\n12-31 11:12:02 menu show at 92,388 items=6\n12-31 11:25:05 dyncfg actions n=7 sig=config.json:571:1798687364000\n12-31 11:25:05 menu show at 92,388 items=7\n[WIN]\n18\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:25:10Z",
+    "elapsed_ms": 29637,
+    "cmd_sha256": "f3ce59c5a7d58e77",
+    "cmd_len": 1582,
+    "cmd_head": "echo [V180F_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/dat"
+  }
+}
