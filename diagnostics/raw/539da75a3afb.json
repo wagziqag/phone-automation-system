@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:21:53Z",
+  "schema_version": "2",
+  "cmd_id": "539da75a3afb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "539da75a3afb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V179B_BEGIN]\n[DISPATCH]\n177:    private void dispatch(MenuItem it) {\n180:        if (\"edit\".equals(it.type)) {\n184:        if (\"app\".equals(it.type)) {\n188:        if (\"url\".equals(it.type)) {\n193:        if (\"back\".equals(tag)) { navAsync(1); } else if (\"home\".equals(tag)) { navAsync(2);\n[NAVDO]\n935:    private void navDo(MenuItem it) {\n947:            } else if (\"builtin\".equals(it.type)) {\n[SETTINGS]\n     1\tpackage com.lx04.capsule;\n     2\t\n     3\timport android.app.Activity;\n     4\timport android.content.Intent;\n     5\timport android.os.Bundle;\n     6\timport android.view.View;\n     7\timport android.widget.Button;\n     8\timport android.widget.LinearLayout;\n     9\timport android.widget.ScrollView;\n    10\timport android.widget.TextView;\n    11\t\n    12\t/** V175: 配置页只保留「打开胶囊编辑菜单」入口；其余设置、桌面互动、模型配置全部去除。 */\n    13\tpublic class SettingsActivity extends Activity {\n    14\t    @Override\n    15\t    protected void onCreate(Bundle b) {\n    16\t        super.onCreate(b);\n    17\t        ScrollView sv = new ScrollView(this);\n    18\t        LinearLayout root = new LinearLayout(this);\n    19\t        root.setOrientation(LinearLayout.VERTICAL);\n    20\t        root.setPadding(32, 40, 32, 40);\n    21\t        TextView tv = new TextView(this);\n    22\t        tv.setText(\"胶囊设置\"); tv.setTextSize(20);\n    23\t        root.addView(tv);\n    24\t        Button open = new Button(this);\n    25\t        open.setText(\"打开胶囊编辑菜单\");\n    26\t        open.setOnClickListener(new View.OnClickListener() {\n    27\t            public void onClick(View v) {\n    28\t                try {\n    29\t                    Intent i = new Intent(SettingsActivity.this, MenuEditActivity.class);\n    30\t                    i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);\n    31\t                    startActivity(i);\n    32\t                } catch (Throwable t) { }\n    33\t            }\n    34\t        });\n    35\t        root.addView(open);\n    36\t        sv.addView(root);\n    37\t        setContentView(sv);\n    38\t        try { sendBroadcast(new Intent(\"com.lx04.capsule.PASSTHROUGH\")); } catch (Throwab\n    39\t    }\n    40\t}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:21:46Z",
+    "elapsed_ms": 95,
+    "cmd_sha256": "5490804b1012535d",
+    "cmd_len": 423,
+    "cmd_head": "echo [V179B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
