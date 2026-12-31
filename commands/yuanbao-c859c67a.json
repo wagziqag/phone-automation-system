@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V181C_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [INSTALL]; timeout 100 adb install -r -d $HOME/capsule/build/capsule.apk 2>&1 | tail -2\necho [PERM]; timeout 8 adb shell \"pm grant $P android.permission.RECORD_AUDIO; appops set $P SYSTEM_ALERT_WINDOW allow\" 2>/dev/null\necho [HOME]; timeout 5 adb shell input keyevent 3 2>/dev/null\necho [START_EDIT]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [FOCUS1]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-110\necho [LOG0]; timeout 6 adb shell \"grep 'edit open capsule settings' $F | tail -2\" 2>/dev/null\necho [TAP]; timeout 5 adb shell input tap 240 145 2>/dev/null; sleep 2\necho [LOG1]; timeout 6 adb shell \"grep -iE 'edit open capsule settings|edit settings fail' $F | tail -3\" 2>/dev/null\necho [FOCUS2]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-110\necho [EP]; timeout 3 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/health; echo\necho END",
+  "cmd": "echo [V181C_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [INSTALL]; timeout 100 adb install -r -d $HOME/capsule/build/capsule.apk 2>&1 | tail -2\necho [PERM]; timeout 8 adb shell \"pm grant $P android.permission.RECORD_AUDIO; appops set $P SYSTEM_ALERT_WINDOW allow\" 2>/dev/null\necho [HOME]; timeout 5 adb shell input keyevent 3 2>/dev/null\necho [START_EDIT]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [FOCUS1]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-110\necho [LOG0]; timeout 6 adb shell \"grep 'edit open capsule settings' $F | tail -2\" 2>/dev/null\necho [TAP]; timeout 5 adb shell input tap 240 145 2>/dev/null; sleep 2\necho [LOG1]; timeout 6 adb shell \"grep -iE 'edit open capsule settings|edit settings fail' $F | tail -3\" 2>/dev/null\necho [FOCUS2]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-110\necho [EP]; timeout 3 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/health; echo\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:35:47Z",
+  "request_id": "c859c67a-c783-4e8e-9a85-7abb7720f45f"
+}
