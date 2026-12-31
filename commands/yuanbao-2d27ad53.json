@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S3F_BEGIN; echo RECHECK; grep -n 'REMOTE_DIR' $HOME/mic_upstream_bridge.py | head -2; sha256sum $HOME/mic_upstream_bridge.py $HOME/mic_upstream_bridge.py.bak_YB_S3_20270101 | cut -c1-95; echo FREEZE; ls -l $HOME/gain.sh $HOME/gain2.sh $HOME/gain3.sh $HOME/mix.sh $HOME/mix.py $HOME/mix2.py $HOME/_guard.py 2>/dev/null | head -8 | base64 -w0; echo; echo MUXBEFORE; timeout 10 adb exec-out 'cat /sdcard/MiKO/mux_before_v191.txt' | base64 -w0; echo; echo BRIDGEPROC; pgrep -af mic_upstream_bridge | head -3 | cut -c1-105; echo ROUNDTAIL; tail -2 $HOME/mic_bridge_run.log | base64 -w0; echo; echo YB_S3F_END; echo YB_S3F_SEND_END",
+  "cmd": "echo YB_S3F_BEGIN; echo RECHECK; grep -n 'REMOTE_DIR' $HOME/mic_upstream_bridge.py | head -2; sha256sum $HOME/mic_upstream_bridge.py $HOME/mic_upstream_bridge.py.bak_YB_S3_20270101 | cut -c1-95; echo FREEZE; ls -l $HOME/gain.sh $HOME/gain2.sh $HOME/gain3.sh $HOME/mix.sh $HOME/mix.py $HOME/mix2.py $HOME/_guard.py 2>/dev/null | head -8 | base64 -w0; echo; echo MUXBEFORE; timeout 10 adb exec-out 'cat /sdcard/MiKO/mux_before_v191.txt' | base64 -w0; echo; echo BRIDGEPROC; pgrep -af mic_upstream_bridge | head -3 | cut -c1-105; echo ROUNDTAIL; tail -2 $HOME/mic_bridge_run.log | base64 -w0; echo; echo YB_S3F_END; echo YB_S3F_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T17:09:51Z",
+  "request_id": "2d27ad53-a69a-40e8-a4d8-eca8a6966b79"
+}
