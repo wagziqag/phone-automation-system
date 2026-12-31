@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:46:32Z",
+  "schema_version": "2",
+  "cmd_id": "ad34efa39c17",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ad34efa39c17",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V191A_BEGIN]\n[HB]\n{\"ts\":1798699573,\"rms\":4,\"peak\":26,\"quiet\":3505,\"thr\":200,\"floor\":60,\"ring\":\"4,5,7,4,5,4,4,4\",\"state\":\"gated\",\"paused\":false}\n[SVC]\n  * ServiceRecord{cdd352a u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{eae00c2 u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\nroot          7727  7726   12500   7224 hrtimer_nanosleep ab91d068 S python3\nroot          7777  7776   18772  10856 hrtimer_nanosleep ae20d068 S python3\nroot          8966  8965   12364   8924 hrtimer_nanosleep aaf27068 S python3\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_009927.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_009922.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_009923.pcm\n[RAW]\n22739200 2026-12-31 14:46:14.470000123\nseg2raw seg=9900 bytes=48000\nseg2raw seg=9914 bytes=48000\n[VOICED]\n14:33:03 revive VoiceService\n14:33:14 revive VoiceService\n14:33:24 revive VoiceService\n14:35:36 voiced v2 start (startservice)\n[CONN]\n   7: 672BA8C0:E0E6 A62BA8C0:49E8 01 00000C89:00000000 01:00000004 00000000     0        0 133385 2 \n[LINKD]\n14:36:51 pcm 1200 frames (120s audio) from 192.168.43.103\n14:38:28 pcm 1800 frames (180s audio) from 192.168.43.103\n14:40:07 pcm 2400 frames (240s audio) from 192.168.43.103\n14:41:45 pcm 3000 frames (300s audio) from 192.168.43.103\n14:43:24 pcm 3600 frames (360s audio) from 192.168.43.103\n14:45:04 pcm 4200 frames (420s audio) from 192.168.43.103\n[PCMF]\n14:41:45 pcm 3000 frames (300s audio) from 192.168.43.103\n14:43:24 pcm 3600 frames (360s audio) from 192.168.43.103\n14:45:04 pcm 4200 frames (420s audio) from 192.168.43.103\n[WAKE]\n13:51:15 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.61s u2say 1.87s -> 1\n13:51:15 LX EV PLAY 116\n13:52:17 WAKE_ASR 豆豆豆包\n13:52:18 LX EV PLAY 103\n13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1\n13:52:21 LX EV PLAY 115\n[WAIT]\n47\n[KW]\n-rw-------. 1 u0_a264 u0_a264 68 Dec 22 07:04 /data/data/com.termux/files/home/asr/kw/kw1.txt\n-rw-------. 1 u0_a264 u0_a264 49 Dec 30 08:05 /data/data/com.termux/files/home/kws-model/keywords.tx\n/sdcard/MiKO/hot\n[BOOT]\n00-mouth.sh\n00-rootboot.sh\n60-lx-voice.sh\n70-lx-mqtt.sh\n70-lx-mqtt.sh.bak_broker_20261220\n[UP]\n2127.55 1563.52\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:46:16Z",
+    "elapsed_ms": 2196,
+    "cmd_sha256": "0da885d0f5e0532e",
+    "cmd_len": 1553,
+    "cmd_head": "echo [V191A_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
