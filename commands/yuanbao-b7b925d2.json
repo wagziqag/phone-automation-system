@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V180E_BEGIN]; D=$HOME/capsule/src/com/lx04/capsule; grep -nE 'navMenu|toggleNavMenu|menuShown|hide\\(' $D/L2DOverlayService.java | cut -c1-96 | head -25; echo [CAP]; grep -nE 'public void (show|hide|dismiss)' $D/CapsuleMenu.java | cut -c1-96; echo END",
+  "cmd": "echo [V180E_BEGIN]; D=$HOME/capsule/src/com/lx04/capsule; grep -nE 'navMenu|toggleNavMenu|menuShown|hide\\(' $D/L2DOverlayService.java | cut -c1-96 | head -25; echo [CAP]; grep -nE 'public void (show|hide|dismiss)' $D/CapsuleMenu.java | cut -c1-96; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:10:50Z",
+  "request_id": "b7b925d2-d7d1-4d64-b960-43cf139db888"
+}
