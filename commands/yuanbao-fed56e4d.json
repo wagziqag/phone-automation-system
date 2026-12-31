@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176L]; sed -n \"885p\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java; echo [INITBUDGET]; grep -n \"void initBudget\\|initBudget()\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java | head -4; echo [PING]; timeout 4 ping -c 1 -W 2 192.168.43.103 2>&1 | tail -2; echo [ADB]; timeout 5 adb devices | tail -2; echo END",
+  "cmd": "echo [V176L]; sed -n \"885p\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java; echo [INITBUDGET]; grep -n \"void initBudget\\|initBudget()\" $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java | head -4; echo [PING]; timeout 4 ping -c 1 -W 2 192.168.43.103 2>&1 | tail -2; echo [ADB]; timeout 5 adb devices | tail -2; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:16:54Z",
+  "request_id": "fed56e4d-30f2-4ac2-9803-701a28ea5294"
+}
