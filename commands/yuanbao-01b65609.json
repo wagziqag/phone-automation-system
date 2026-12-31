@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB10_BEGIN; echo SRC; grep -n 'deskHtml\\|DESK\\|desktop_v3\\|/desk\\|res/' /data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -22 | cut -c1-150; echo CFGJSON; adb -s 192.168.43.103:5555 shell cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null | head -20; echo ROUTEDATA; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJ3b3JsZCIsImNmZyIsImRlc2siXToKIHRyeTogcHJpbnQocix1LnVybG9wZW4oImh0dHA6Ly8xMjcuMC4wLjE6MTg5MTcvIityLHRpbWVvdXQ9MykucmVhZCgpWzoxMDAwXSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQociwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQ==' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -8; echo DESKFILE; adb -s 192.168.43.103:5555 shell ls -l /sdcard/Android/data/com.lx04.capsule/files/res/*.html 2>/dev/null | head -6; echo YB_SB10_END; echo YB_SB10_SEND_END",
+  "cmd": "echo YB_SB10_BEGIN; echo SRC; grep -n 'deskHtml\\|DESK\\|desktop_v3\\|/desk\\|res/' /data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -22 | cut -c1-150; echo CFGJSON; adb -s 192.168.43.103:5555 shell cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null | head -20; echo ROUTEDATA; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJ3b3JsZCIsImNmZyIsImRlc2siXToKIHRyeTogcHJpbnQocix1LnVybG9wZW4oImh0dHA6Ly8xMjcuMC4wLjE6MTg5MTcvIityLHRpbWVvdXQ9MykucmVhZCgpWzoxMDAwXSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQociwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQ==' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -8; echo DESKFILE; adb -s 192.168.43.103:5555 shell ls -l /sdcard/Android/data/com.lx04.capsule/files/res/*.html 2>/dev/null | head -6; echo YB_SB10_END; echo YB_SB10_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:41:34Z",
+  "request_id": "01b65609-db2c-493c-b37c-054542dd1927"
+}
