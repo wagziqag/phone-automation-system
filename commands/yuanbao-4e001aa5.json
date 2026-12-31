@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179G_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [MIKO]; timeout 6 adb shell \"ls -l /sdcard/MiKO/\" 2>/dev/null\necho [HOTDIR_FILE]; timeout 6 adb shell \"cat /sdcard/MiKO/hot_dir\" 2>/dev/null\necho [HOT]; timeout 6 adb shell \"ls -l /sdcard/MiKO/hot/\" 2>/dev/null | head -12\necho [WIN0]; timeout 8 adb shell \"dumpsys window | grep -A12 '^  Window #0' | head -14\" 2>/dev/null | cut -c1-92\necho [LOGTAIL]; timeout 6 adb shell \"tail -c 500 $F\" 2>/dev/null\necho [CFG2]; timeout 6 adb shell \"ls -l /sdcard/MiKO/hot/config.json /sdcard/Android/data/com.lx04.capsule/files/res/config.json\" 2>/dev/null\necho END",
+  "cmd": "echo [V179G_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [MIKO]; timeout 6 adb shell \"ls -l /sdcard/MiKO/\" 2>/dev/null\necho [HOTDIR_FILE]; timeout 6 adb shell \"cat /sdcard/MiKO/hot_dir\" 2>/dev/null\necho [HOT]; timeout 6 adb shell \"ls -l /sdcard/MiKO/hot/\" 2>/dev/null | head -12\necho [WIN0]; timeout 8 adb shell \"dumpsys window | grep -A12 '^  Window #0' | head -14\" 2>/dev/null | cut -c1-92\necho [LOGTAIL]; timeout 6 adb shell \"tail -c 500 $F\" 2>/dev/null\necho [CFG2]; timeout 6 adb shell \"ls -l /sdcard/MiKO/hot/config.json /sdcard/Android/data/com.lx04.capsule/files/res/config.json\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:49:46Z",
+  "request_id": "4e001aa5-c508-4515-98f9-8ca616909531"
+}
