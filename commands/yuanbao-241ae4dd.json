@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W06D_BEGIN; echo FENNEC; timeout 10 adb exec-out \"pm path org.mozilla.fennec_fdroid; dumpsys package org.mozilla.fennec_fdroid 2>/dev/null|grep -E \\\"versionName|versionCode|targetSdk\\\"|head -4\"; echo MOD; timeout 10 adb exec-out \"cat /data/adb/modules/miko-fennec-full/module.prop 2>/dev/null; echo ---; head -20 /data/adb/modules/miko-fennec-full/service.sh 2>/dev/null\"; echo PAGE; timeout 10 adb exec-out \"ls -l /sdcard/LX04/haru_joint_world.html /sdcard/LX04/tts/cache 2>/dev/null|head -4\"; echo WVCUR; timeout 10 adb exec-out \"dumpsys webviewupdate\" 2>/dev/null|grep -E \"Current WebView|Minimum|Fallback|Multiprocess\"|head -5; echo YB_W06D_END; echo YB_W06D_SEND_END",
+  "cmd": "echo YB_W06D_BEGIN; echo FENNEC; timeout 10 adb exec-out \"pm path org.mozilla.fennec_fdroid; dumpsys package org.mozilla.fennec_fdroid 2>/dev/null|grep -E \\\"versionName|versionCode|targetSdk\\\"|head -4\"; echo MOD; timeout 10 adb exec-out \"cat /data/adb/modules/miko-fennec-full/module.prop 2>/dev/null; echo ---; head -20 /data/adb/modules/miko-fennec-full/service.sh 2>/dev/null\"; echo PAGE; timeout 10 adb exec-out \"ls -l /sdcard/LX04/haru_joint_world.html /sdcard/LX04/tts/cache 2>/dev/null|head -4\"; echo WVCUR; timeout 10 adb exec-out \"dumpsys webviewupdate\" 2>/dev/null|grep -E \"Current WebView|Minimum|Fallback|Multiprocess\"|head -5; echo YB_W06D_END; echo YB_W06D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:15:33Z",
+  "request_id": "241ae4dd-b9c3-480e-9f65-e0518a0822c5"
+}
