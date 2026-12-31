@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T10:42:46Z",
+  "schema_version": "2",
+  "cmd_id": "7e40400d790b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7e40400d790b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V193C_BEGIN]\n[PRE_MUX]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PRE_HB]\n{\"ts\":1798713751,\"rms\":5823,\"peak\":32768,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"5823,6144,6330,5860,6069,6081,5969,6272\",\"state\":\"active\",\"paused\":false}\n[RESTORE_L]\n[RESTORE_R]\n[WAIT]\n[POST_MUX]\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[POST_HB]\n{\"ts\":1798713760,\"rms\":6238,\"peak\":32768,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"6238,6083,6162,6275,6420,6508,6245,6106\",\"state\":\"active\",\"paused\":false}\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_014503.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_014504.pcm\n50649600\n[SVC]\n  * ServiceRecord{95f29e u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{7e34d59 u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\nroot          7727  7726   13012   4768 hrtimer_nanosleep ab91d068 S python3\nroot         17940 17939   12364   8500 hrtimer_nanosleep a7766068 S python3\nroot         18646 18645   58708  10700 hrtimer_nanosleep b44ab068 S python3\n[CONN]\n   4: 672BA8C0:EA14 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 1421059 2\n[LINKD]\n18:36:28 pcm 1200 frames (120s audio) from 192.168.43.103\n18:38:10 pcm 1800 frames (180s audio) from 192.168.43.103\n18:39:52 pcm 2400 frames (240s audio) from 192.168.43.103\n18:41:34 pcm 3000 frames (300s audio) from 192.168.43.103\n[WAKECNT]\n48\n[MICO]\nu0_a34        1072   348 1490136 134560 SyS_epoll_wait b362e268 S com.xiaomi.micolauncher\nu0_a34        1859   348 1220756  45732 SyS_epoll_wait b362e268 S com.xiaomi.micolauncher:miot\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T10:42:43Z",
+    "elapsed_ms": 10526,
+    "cmd_sha256": "eeee243a2c9303d9",
+    "cmd_len": 1444,
+    "cmd_head": "echo [V193C_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
