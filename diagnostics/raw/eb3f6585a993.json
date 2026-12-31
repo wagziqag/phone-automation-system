@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:40:19Z",
+  "schema_version": "2",
+  "cmd_id": "eb3f6585a993",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eb3f6585a993",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175G_BEGIN]\n[ME_DEFS]\n114:        items = MenuStore.load(this);\n153:    private void addAppearanceSection(LinearLayout root) {\n362:    private void addMsgSection(LinearLayout root) {\n424:    private void refreshMsg() {\n473:    private void addInteractSection(LinearLayout root) {\n543:    private void refreshInteract() {\n590:        MenuStore.save(this, items);\n693:    private class AddBuiltin implements View.OnClickListener {\n706:    private class AddUrl implements View.OnClickListener {\n727:    private class AddApp implements View.OnClickListener {\n786:    private void addDesktopSection(LinearLayout root) {\n914:    private void refreshBgText() {\n924:    private void refreshPosText() {\n932:    private void refreshLearnText() {\n1125:    private class ResetDefault implements View.OnClickListener {\n1128:            items = MenuStore.load(MenuEditActivity.this);\n1129:            MenuStore.clearPos(MenuEditActivity.this);\n[ME_CREATE]\n    76\t\n    77\t        // 外观 · 模型 · 交互：置于菜单列表上方，进入编辑页即可见\n    78\t        LinearLayout appBox = new LinearLayout(this);\n    79\t        appBox.setOrientation(LinearLayout.VERTICAL);\n    80\t        addDesktopSection(appBox);\n    81\t        addAppearanceSection(appBox);\n    82\t        addMsgSection(appBox);\n    83\t        addInteractSection(appBox);\n    84\t        root.addView(appBox, new LinearLayout.LayoutParams(\n    85\t                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutPa\n    86\t\n    87\t        listBox = new LinearLayout(this);\n    88\t        listBox.setOrientation(LinearLayout.VERTICAL);\n    89\t        root.addView(listBox, new LinearLayout.LayoutParams(\n    90\t                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutPa\n    91\t\n    92\t        root.addView(button(\"＋ 内置动作\", new AddBuiltin()));\n    93\t        root.addView(button(\"＋ 调用应用\", new AddApp()));\n    94\t        root.addView(button(\"＋ 打开网址\", new AddUrl()));\n    95\t        root.addView(button(\"恢复默认菜单\", new ResetDefault()));\n    96\t        root.addView(LauncherCmd.build(this));\n    97\t\n    98\t        setContentView(scroll);\n    99\t\n   100\t        if (focusIdx >= 0) {\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:40:15Z",
+    "elapsed_ms": 56,
+    "cmd_sha256": "fe1c474387a6f150",
+    "cmd_len": 327,
+    "cmd_head": "echo [V175G_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
