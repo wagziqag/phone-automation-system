@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S3D_BEGIN; echo PG; pgrep -af 'mic_upstream_bridge|pcm_stream|pcmd|mk24|frida16|kwsd2|kws_server' | head -18 | cut -c1-105; echo PSTREAM; head -18 /data/local/tmp/pcm_stream.py 2>/dev/null | base64 -w0; echo; echo STATE; cat $HOME/mic_bridge_state.json 2>/dev/null | head -8 | base64 -w0; echo; echo LOCALDIR; ls -l $HOME/mic_seg_cache 2>/dev/null | head -8 | base64 -w0; echo; echo BRIDGERUN; tail -6 $HOME/mic_bridge_run.log 2>/dev/null | base64 -w0; echo; echo YB_S3D_END; echo YB_S3D_SEND_END",
+  "cmd": "echo YB_S3D_BEGIN; echo PG; pgrep -af 'mic_upstream_bridge|pcm_stream|pcmd|mk24|frida16|kwsd2|kws_server' | head -18 | cut -c1-105; echo PSTREAM; head -18 /data/local/tmp/pcm_stream.py 2>/dev/null | base64 -w0; echo; echo STATE; cat $HOME/mic_bridge_state.json 2>/dev/null | head -8 | base64 -w0; echo; echo LOCALDIR; ls -l $HOME/mic_seg_cache 2>/dev/null | head -8 | base64 -w0; echo; echo BRIDGERUN; tail -6 $HOME/mic_bridge_run.log 2>/dev/null | base64 -w0; echo; echo YB_S3D_END; echo YB_S3D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T17:03:33Z",
+  "request_id": "9c94f3f6-8f20-43d7-877e-22cec8c482a7"
+}
