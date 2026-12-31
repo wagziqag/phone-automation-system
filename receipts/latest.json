@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "2df30341daa5",
+  "id": "63bee850249e",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "SPF0_B\nSPF0_E\n",
-  "output_b64": "U1BGMF9CClNQRjBfRQo=",
+  "output": "[V176F_BEGIN]\n[BRIDGE_DEF]\n22:    public static final String INTENT_FILE = \"intent.txt\";\n23:    public static final String LOG_FILE = \"capsule.log\";\n25:    public static File dir(Context c) {\n46:            File tmp = new File(d, INTENT_FILE + \".tmp\");\n47:            File dst = new File(d, INTENT_FILE);\n69:            File f = new File(dir(c), LOG_FILE);\n[FILES]\ntotal 72\n-rw-rw---- 1 u0_a62 sdcard_rw 54786 2026-12-31 09:08 capsule.log\ndrwxrwx--x 2 u0_a62 sdcard_rw  4096 2026-12-31 09:08 pcm\n-rw-rw---- 1 u0_a62 sdcard_rw    17 2026-12-31 09:08 voice.beat\n-rw-rw---- 1 u0_a62 sdcard_rw   280 2026-12-31 09:07 world.json\n[WINTYPES]\n  Window #8 Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}:\nEND\n",
+  "output_b64": "W1YxNzZGX0JFR0lOXQpbQlJJREdFX0RFRl0KMjI6ICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIElOVEVOVF9GSUxFID0gImludGVudC50eHQiOwoyMzogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX0ZJTEUgPSAiY2Fwc3VsZS5sb2ciOwoyNTogICAgcHVibGljIHN0YXRpYyBGaWxlIGRpcihDb250ZXh0IGMpIHsKNDY6ICAgICAgICAgICAgRmlsZSB0bXAgPSBuZXcgRmlsZShkLCBJTlRFTlRfRklMRSArICIudG1wIik7CjQ3OiAgICAgICAgICAgIEZpbGUgZHN0ID0gbmV3IEZpbGUoZCwgSU5URU5UX0ZJTEUpOwo2OTogICAgICAgICAgICBGaWxlIGYgPSBuZXcgRmlsZShkaXIoYyksIExPR19GSUxFKTsKW0ZJTEVTXQp0b3RhbCA3MgotcnctcnctLS0tIDEgdTBfYTYyIHNkY2FyZF9ydyA1NDc4NiAyMDI2LTEyLTMxIDA5OjA4IGNhcHN1bGUubG9nCmRyd3hyd3gtLXggMiB1MF9hNjIgc2RjYXJkX3J3ICA0MDk2IDIwMjYtMTItMzEgMDk6MDggcGNtCi1ydy1ydy0tLS0gMSB1MF9hNjIgc2RjYXJkX3J3ICAgIDE3IDIwMjYtMTItMzEgMDk6MDggdm9pY2UuYmVhdAotcnctcnctLS0tIDEgdTBfYTYyIHNkY2FyZF9ydyAgIDI4MCAyMDI2LTEyLTMxIDA5OjA3IHdvcmxkLmpzb24KW1dJTlRZUEVTXQogIFdpbmRvdyAjOCBXaW5kb3d7NDIwNDMzNSB1MCBjb20ubHgwNC5jYXBzdWxlL2NvbS5seDA0LmNhcHN1bGUuTWVudUVkaXRBY3Rpdml0eX06CkVORAo=",
   "stderr": "",
-  "received_at": "2026-12-31T01:07:35Z",
+  "received_at": "2026-12-31T01:08:09Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
