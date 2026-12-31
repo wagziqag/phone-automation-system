@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:07:13Z",
+  "schema_version": "2",
+  "cmd_id": "4df6bf751c99",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4df6bf751c99",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180B_BEGIN]\n102:        items = MenuStore.load(this);\n578:        MenuStore.save(this, items);\n1115:            MenuStore.resetDefaults(MenuEditActivity.this);\n1116:            items = MenuStore.load(MenuEditActivity.this);\n1117:            MenuStore.clearPos(MenuEditActivity.this);\n21: * 可编辑胶囊菜单：项目来自 MenuStore，支持拖动条随意调节位置（位置持久化）、\n86:    public void show(int anchorX, int anchorY, boolean anchorLeft, int anchorW, final Action action) {\n93:            final List<MenuItem> items = MenuStore.load(ctx);\n164:                    MenuStore.clearPos(ctx);\n192:            int sx = MenuStore.posX(ctx);\n193:            int sy = MenuStore.posY(ctx);\n311:                MenuStore.savePos(ctx, mlp.x, mlp.y);\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:07:05Z",
+    "elapsed_ms": 71,
+    "cmd_sha256": "ab4e376d1c2f81f7",
+    "cmd_len": 192,
+    "cmd_head": "echo [V180B_BEGIN]; D=$HOME/capsule/src/com/lx04/capsule; gr"
+  }
+}
