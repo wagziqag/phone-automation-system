@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB8C_BEGIN; echo LXROUTES; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJoZWFsdGgiLCJkZXNrIiwid29ybGQiLCJkZXYiLCJjZmciLCJyZXMvbWlsaV9zYW5kYm94X2xpdmUuaHRtbCJdOgogdHJ5OiBwcmludChyLHUudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMToxODkxNy8iK3IsdGltZW91dD0yKS5yZWFkKClbOjgwXSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQociwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQ==' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -10; echo CAPRES; adb -s 192.168.43.103:5555 shell 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null | head -8; echo INTENT; cat /sdcard/Android/data/com.lx04.capsule/files/intent.txt 2>/dev/null; echo HUD; cat /sdcard/Android/data/com.lx04.capsule/files/hud.state 2>/dev/null; echo AVATAR; cat /sdcard/Android/data/com.lx04.capsule/files/avatar.json 2>/dev/null' 2>&1 | head -14; echo SCREEN; adb -s 192.168.43.103:5555 shell dumpsys power 2>/dev/null | grep -E 'mWakefulness|mScreenOn|Display Power' | head -4; echo YB_SB8C_END; echo YB_SB8C_SEND_END",
+  "cmd": "echo YB_SB8C_BEGIN; echo LXROUTES; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJoZWFsdGgiLCJkZXNrIiwid29ybGQiLCJkZXYiLCJjZmciLCJyZXMvbWlsaV9zYW5kYm94X2xpdmUuaHRtbCJdOgogdHJ5OiBwcmludChyLHUudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMToxODkxNy8iK3IsdGltZW91dD0yKS5yZWFkKClbOjgwXSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQociwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQ==' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -10; echo CAPRES; adb -s 192.168.43.103:5555 shell 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null | head -8; echo INTENT; cat /sdcard/Android/data/com.lx04.capsule/files/intent.txt 2>/dev/null; echo HUD; cat /sdcard/Android/data/com.lx04.capsule/files/hud.state 2>/dev/null; echo AVATAR; cat /sdcard/Android/data/com.lx04.capsule/files/avatar.json 2>/dev/null' 2>&1 | head -14; echo SCREEN; adb -s 192.168.43.103:5555 shell dumpsys power 2>/dev/null | grep -E 'mWakefulness|mScreenOn|Display Power' | head -4; echo YB_SB8C_END; echo YB_SB8C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:37:28Z",
+  "request_id": "14288a3f-c140-42f5-a4fd-a35331ad4025"
+}
