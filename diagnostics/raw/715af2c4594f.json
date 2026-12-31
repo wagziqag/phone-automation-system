@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:21:34Z",
+  "schema_version": "2",
+  "cmd_id": "715af2c4594f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "715af2c4594f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180D_BEGIN]\n[SP_LINES]\npublic class MenuStore {\n\n    private static final String SP = \"lx04menu\";\n    private static final String KEY_ITEMS = \"items\";\n    private static final String KEY_X = \"menu_x\";\n    private static final String KEY_Y = \"menu_y\";\n\n[PERSIST]\n577:    private void persist() {\n578:        MenuStore.save(this, items);\n615:                        persist();\n623:                        persist();\n634:                    persist();\n674:                        persist();\n[PAGESRC]\n/data/data/com.termux/files/home/hotstage/avatar.html\n/data/data/com.termux/files/home/hygiene_stage_v111/advance_v131/desktop_v3.html\n/data/data/com.termux/files/home/hotpub/avatar.html\n/data/data/com.termux/files/home/_msgtap2/lx04/avatar.html\n/data/data/com.termux/files/home/backup_v13/avatar.html\n/data/data/com.termux/files/home/lx04mod/as/assets/avatar.html\n/data/data/com.termux/files/home/l2dtest/assets/avatar.html\n/data/data/com.termux/files/home/avatar.html\n/data/data/com.termux/files/home/patchx/assets/avatar.html\n[ASSETS]\n/data/data/com.termux/files/home/capsule/assets/boot.html\n/data/data/com.termux/files/home/capsule/assets/offline.html\n[DEVHOT]\n[DESK]\n200\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:21:28Z",
+    "elapsed_ms": 12838,
+    "cmd_sha256": "d1530d34277bd482",
+    "cmd_len": 696,
+    "cmd_head": "echo [V180D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
