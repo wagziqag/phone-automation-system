@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:19:17Z",
+  "schema_version": "2",
+  "cmd_id": "7beaa98b66f9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7beaa98b66f9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176M_BEGIN]\n[ANCHOR] 1\n[CATCH] 1\n[INIT] 1\n[CHK] capsuleGuardStarted 3\n[CHK] ensureNavCapsule() 2\n[CHK] scheduleCapsuleGuard(3000L) 2\n[CHK] re-armed 1\n[RC] 0\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 394581\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 402493 Dec 31 09:19 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\n409f48aefb2497f57ddb2d04879072353bbe4f5420285387665e2ec1d7d38ac5  build/capsule.apk\n[DEX]\ncapsule_guard 1\nre-armed 1\nnav_off_detached 0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:19:13Z",
+    "elapsed_ms": 12440,
+    "cmd_sha256": "f64c2e9e0751b01b",
+    "cmd_len": 2814,
+    "cmd_head": "echo [V176M_BEGIN]\nH=$HOME; D=$H/capsule\ncp $D/build/capsule"
+  }
+}
