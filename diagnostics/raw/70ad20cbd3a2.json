@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:32:14Z",
+  "schema_version": "2",
+  "cmd_id": "70ad20cbd3a2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "70ad20cbd3a2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S2A_BEGIN\nUPT\n209.40 134.11\nLXPORT\n18911 /health 200 {\"ok\":true,\"playing\":false}\n18912 /health ERR ConnectionRefusedError [Errno 111] Connection refused\n18916 / ERR ConnectionRefusedError [Errno 111] Connection refused\n18917 /health 200 {\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n18917 /desk 200 <html><body>no desktop page</body></html>\n18917 /world 200 {\"scene\": \"garden\", \"chars\": [{\"id\": \"haru\", \"name\": \"Haru\", \"x\": 0.62, \"y\": 1.0, \"zoom\": 1.0, \"mood\": 0.6, \"intent\": \"想把书架立起来\"}], \"objects\": [], \"game\": {\"wins\": 0, \"target\": null\n18917 /dev 200 {\"ok\":true,\"seq\":0,\"kind\":\"none\",\"state\":\"idle\",\"ts\":0}\n18990 / ERR ConnectionRefusedError [Errno 111] Connection refused\n19050 / ERR ConnectionRefusedError [Errno 111] Connection refused\nYB_S2A_END\nYB_S2A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:32:05Z",
+    "elapsed_ms": 1515,
+    "cmd_sha256": "9e620bba1e8c0b38",
+    "cmd_len": 861,
+    "cmd_head": "echo YB_S2A_BEGIN; echo UPT; timeout 10 adb exec-out 'cat /p"
+  }
+}
