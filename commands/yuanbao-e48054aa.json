@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116I_BEGIN; mkdir -p $HOME/wvprobe; timeout 30 adb pull /system/framework/framework-res.apk $HOME/wvprobe/framework-res.apk >/dev/null 2>&1; timeout 30 adb pull /system/app/webview/webview.apk $HOME/wvprobe/webview61.apk >/dev/null 2>&1; echo PULLED; ls -l $HOME/wvprobe/|head -5|base64 -w0; echo; echo XMLTREE; $HOME/android-sdk/build-tools/34.0.0/aapt2 d xmltree --file res/xml/config_webview_packages.xml $HOME/wvprobe/framework-res.apk 2>&1|head -30|cut -c1-150|base64 -w0; echo; echo YB_P116I_END; echo YB_P116I_SEND_END",
+  "cmd": "echo YB_P116I_BEGIN; mkdir -p $HOME/wvprobe; timeout 30 adb pull /system/framework/framework-res.apk $HOME/wvprobe/framework-res.apk >/dev/null 2>&1; timeout 30 adb pull /system/app/webview/webview.apk $HOME/wvprobe/webview61.apk >/dev/null 2>&1; echo PULLED; ls -l $HOME/wvprobe/|head -5|base64 -w0; echo; echo XMLTREE; $HOME/android-sdk/build-tools/34.0.0/aapt2 d xmltree --file res/xml/config_webview_packages.xml $HOME/wvprobe/framework-res.apk 2>&1|head -30|cut -c1-150|base64 -w0; echo; echo YB_P116I_END; echo YB_P116I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:12:29Z",
+  "request_id": "e48054aa-7634-46d8-ad10-302e9e13946e"
+}
