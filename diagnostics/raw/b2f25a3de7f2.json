@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T14:52:31Z",
+  "schema_version": "2",
+  "cmd_id": "b2f25a3de7f2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b2f25a3de7f2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V195E_BEGIN]\n[HB]\n[SEG_HEAD]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_061219.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_061220.pcm\n[SEG_TAIL]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_061226.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_061227.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_061228.pcm\n[SEG_CNT]\n12\n[RAWLOG]\nseg2raw seg=61178 bytes=48000\nseg2raw seg=61179 bytes=48000\nseg2raw seg=61199 bytes=48000\nseg2raw seg=61200 bytes=48000\n[SVC]\n  * ServiceRecord{7ef64f5 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5910148 u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\nroot         15445 15444   17364  11748 hrtimer_nanosleep a7196068 S python3\n[RAW]\n226975744 2026-12-31 21:33:23.760000013\n[PCMLOG]\n21:31:23 ROLE sent PLAYER\n22:50:21 === pcm_stream connected ===\n22:50:21 ROLE sent PLAYER\n[LINKD]\n22:44:15 conn from ('127.0.0.1', 41038)\n22:44:15 conn closed ('127.0.0.1', 41038)\n22:50:23 conn from ('192.168.43.103', 52592)\n22:50:23 ROLE PLAYER <- 192.168.43.103:52592\n[PCMF]\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n[WAKECNT]\n48\n[UP]\n2106.89 1723.61\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T14:52:26Z",
+    "elapsed_ms": 1578,
+    "cmd_sha256": "218c7525d96a0b37",
+    "cmd_len": 1363,
+    "cmd_head": "echo [V195E_BEGIN]\nH=/data/data/com.termux/files/home; L=/da"
+  }
+}
