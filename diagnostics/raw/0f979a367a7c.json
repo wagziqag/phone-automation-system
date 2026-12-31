@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:04:13Z",
+  "schema_version": "2",
+  "cmd_id": "0f979a367a7c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0f979a367a7c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176C_BEGIN]\n[L2D_MOUNT]\n   848\t    private void mountNavCapsule() {\n   849\t        try {\n   850\t            if (new java.io.File(\"/sdcard/MiKO/cap.nav.off\").exists()) { Brid\n   851\t            if (navCap != null) { Bridge.log(this, \"nav capsule already\"); re\n   852\t            WindowManager w = (WindowManager) getSystemService(WINDOW_SERVICE\n   853\t            float d = getResources().getDisplayMetrics().density;\n   854\t            WindowManager.LayoutParams np = new WindowManager.LayoutParams(\n   855\t                    (int) (46 * d), (int) (52 * d),\n   856\t                    WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,\n   857\t                    WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowMan\n   858\t                    android.graphics.PixelFormat.TRANSLUCENT);\n   859\t            np.gravity = android.view.Gravity.TOP | android.view.Gravity.STAR\n   860\t            np.x = (int) (4 * d);\n   861\t            np.y = (int) (200 * d);\n   862\t            navCap = new CapsuleView(this, w, np);\n   863\t            navCap.setListener(new CapsuleView.Listener() {\n   864\t                public void onTap() { toggleNavMenu(); }\n   865\t\n   866\t                public void onLongPress() {\n   867\t                    try {\n   868\t                        android.content.Intent i = new android.content.Intent\n   869\t                        i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_T\n   870\t                        startActivity(i);\n   871\t                    } catch (Throwable t) { Bridge.log(L2DOverlayService.this\n   872\t                }\n   873\t            });\n   874\t            w.addView(navCap, np);\n   875\t            Bridge.log(this, \"nav capsule attached y=\" + np.y);\n   876\t        } catch (Throwable t) {\n   877\t            Bridge.log(this, \"nav capsule fail \" + t);\n   878\t        }\n   879\t    }\n   880\t\n   881\t    private void toggleNavMenu() {\n   882\t        try {\n   883\t            WindowManager w = (WindowManager) getSystemService(WINDOW_SERVICE\n   884\t            if (navGrid == null) navGrid = new CapsuleMenu(this, w);\n   885\t            if (navGrid.isShowing()) { navGrid.dismiss(); Bridge.log(this, \"n\n   886\t            float d = getResources().getDisplayMetrics().density;\n   887\t            int cx = navCap == null ? (int) (4 * d) : navCap.screenX();\n   888\t            int cy = navCap == null ? (int) (200 * d) : navCap.screenY();\n   889\t            boolean left = navCap == null || navCap.isLeftSide();\n   890\t            int cw = navCap == null ? (int) (46 * d) : navCap.width();\n   891\t            navGrid.show(cx, cy, left, cw, new CapsuleMenu.Action() {\n   892\t                public void run(MenuItem it) { navDo(it); }\n   893\t            });\n   894\t            Bridge.log(this, \"nav menu shown\");\n   895\t        } catch (Throwable t) {\n   896\t            Bridge.log(this, \"nav menu fail \" + t);\n   897\t        }\n   898\t    }\n   899\t\n[L2D_TOGGLE]\n846:    private CapsuleMenu navGrid;\n850:            if (new java.io.File(\"/sdcard/MiKO/cap.nav.off\").exists()) { Bridge.\n864:                public void onTap() { toggleNavMenu(); }\n881:    private void toggleNavMenu() {\n884:            if (navGrid == null) navGrid = new CapsuleMenu(this, w);\n885:            if (navGrid.isShowing()) { navGrid.dismiss(); Bridge.log(this, \"nav \n891:            navGrid.show(cx, cy, left, cw, new CapsuleMenu.Action() {\n921:                    try { new java.io.FileOutputStream(\"/sdcard/MiKO/cap.nav.off\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:04:04Z",
+    "elapsed_ms": 54,
+    "cmd_sha256": "5417a9a0744c3574",
+    "cmd_len": 283,
+    "cmd_head": "echo [V176C_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
