@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V178I_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [BEFORE]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [SWITCH]; timeout 8 adb shell \"monkey -p org.mozilla.fennec_fdroid 1\" 2>&1 | tail -1\nsleep 3\necho [TOP]; timeout 6 adb shell \"dumpsys activity activities | grep mResumedActivity | head -1\" 2>/dev/null | cut -c1-95\necho [WIN_ON_OTHER]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [LOGTAIL]; timeout 6 adb shell \"tail -c 300 $F\" 2>/dev/null\necho [TAP]; timeout 5 adb shell input tap 30 266 2>/dev/null; sleep 2\necho [WIN_AFTER_TAP]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [LOG_AFTER]; timeout 6 adb shell \"grep -iE 'capsule|menu|pill' $F | tail -8\" 2>/dev/null\necho END",
+  "cmd": "echo [V178I_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [BEFORE]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [SWITCH]; timeout 8 adb shell \"monkey -p org.mozilla.fennec_fdroid 1\" 2>&1 | tail -1\nsleep 3\necho [TOP]; timeout 6 adb shell \"dumpsys activity activities | grep mResumedActivity | head -1\" 2>/dev/null | cut -c1-95\necho [WIN_ON_OTHER]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [LOGTAIL]; timeout 6 adb shell \"tail -c 300 $F\" 2>/dev/null\necho [TAP]; timeout 5 adb shell input tap 30 266 2>/dev/null; sleep 2\necho [WIN_AFTER_TAP]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho [LOG_AFTER]; timeout 6 adb shell \"grep -iE 'capsule|menu|pill' $F | tail -8\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:15:02Z",
+  "request_id": "8d992db3-5196-4c9d-9872-ffc9ac7df57b"
+}
