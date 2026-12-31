@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:14:34Z",
+  "schema_version": "2",
+  "cmd_id": "ab330aafcb7c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ab330aafcb7c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180G_BEGIN]\n[SPAN] 2074 2966\n[DYN] actions 1 base 3 merge 1 lines 101\n[ANCHOR] 1\n[L2D] dismiss 2\n[RC] 0\npacked 397102\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 406589 Dec 31 11:14 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\n33bfa2619fd8e24226adcacc6220712f0ff8fc37\n[DEX]\ndyncfg=1\nuser=merge=1\nbase(=0\noverride_menu=1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:14:30Z",
+    "elapsed_ms": 13952,
+    "cmd_sha256": "abfd48ff4a790217",
+    "cmd_len": 2836,
+    "cmd_head": "echo [V180G_BEGIN]\npython3 - <<'PY'\nimport os,re,shutil\nS=os"
+  }
+}
