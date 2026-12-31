@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:16:13Z",
+  "schema_version": "2",
+  "cmd_id": "b3e9ca565095",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b3e9ca565095",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V184N_BEGIN]\n[V4B] {'w': 360, 'h': 420, 'autofit': 0, 'orientation': 'port', 'fullscreen': 0, 'transparent': 0, 'click_through': 1, 'webview_layer': 'software'}\n[PUSHB1]\n/data/data/com.termux/files/home/capsule/files/res/config_v4b.json: 1 file pushed, 0 skipped. 2.0 MB/s (634 bytes in 0.000s)\n[PUSHB2]\n/data/data/com.termux/files/home/capsule/files/res/config_v4b.json: 1 file pushed, 0 skipped. 2.7 MB/s (634 bytes in 0.000s)\n[BCAST_B]\nBroadcast completed: result=0\n[AFTER_B]\n12-31 12:15:45 l2d wincfg {\"w\":360,\"h\":420,\"autofit\":0,\"orientation\":\"port\",\"fullscreen\":0,\"transparent\":0,\"click_thro\n12-31 12:15:45 l2d wincfg {\"w\":360,\"h\":420,\"autofit\":0,\"orientation\":\"port\",\"fullscreen\":0,\"transparent\":0,\"click_thro\n12-31 12:15:45 l2d wincfg hot\n12-31 12:15:47 FS_REAPPLY sbh=36 win=480x836\n12-31 12:15:47 l2d wincfg {\"w\":360,\"h\":420,\"autofit\":0,\"orientation\":\"port\",\"fullscreen\":0,\"transparent\":0,\"click_thro\n[WINS]\n    mFocusedWindow=Window{8931897 u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n    mFocusedApp=Token{2aaff83 ActivityRecord{226b632 u0 com.lx04.capsule/.SettingsActivity t7630}}\n    mTopFullscreenOpaqueWindowState=Window{8931897 u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n    mTopFullscreenOpaqueOrDimmingWindowState=Window{8931897 u0 com.lx04.capsule/com.lx04.capsule.SettingsAct\n      Window #3: WindowStateAnimator{59f6147 com.lx04.capsule/com.lx04.capsule.SettingsActivity}\n    mPackageName=com.lx04.capsule\n    mPackageName=com.lx04.capsule\n        appTokens=[AppWindowToken{b693cd7 token=*** ActivityRecord{226b632 u0 com.lx04.capsule/.Se\n[WAIT]\n12-31 12:15:45 l2d wincfg {\"w\":360,\"h\":420,\"autofit\":0,\"orientation\":\"port\",\"fullscreen\":0,\"transparent\":0,\"click_thro\n12-31 12:15:45 l2d wincfg hot\n12-31 12:15:47 FS_REAPPLY sbh=36 win=480x836\n12-31 12:15:47 l2d wincfg {\"w\":360,\"h\":420,\"autofit\":0,\"orientation\":\"port\",\"fullscreen\":0,\"transparent\":0,\"click_thro\n[RESTORE]\n/data/data/com.termux/files/home/capsule/files/res/config_v4.json: 1 file pushed, 0 skipped. 4.1 MB/s (630 bytes in 0.000s)\n/data/data/com.termux/files/home/capsule/files/res/config_v4.json: 1 file pushed, 0 skipped. 2.5 MB/s (630 bytes in 0.000s)\n[BCAST_R]\nBroadcast completed: result=0\n[AFTER_R]\n12-31 12:16:01 l2d wincfg {\"w\":0,\"h\":0,\"autofit\":0,\"orientation\":\"auto\",\"fullscreen\":0,\"transparent\":1,\"click_through\"\n12-31 12:16:01 l2d wincfg hot\n12-31 12:16:02 FS_REAPPLY sbh=36 win=480x836\n12-31 12:16:02 l2d wincfg {\"w\":0,\"h\":0,\"autofit\":0,\"orientation\":\"auto\",\"fullscreen\":0,\"transparent\":1,\"click_through\"\n[EP]\n18917=200 18911=200 \n[APK]\n0e4b655ab70caf0e61027d05a76cc8e5\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:16:04Z",
+    "elapsed_ms": 18776,
+    "cmd_sha256": "1b904b3f93f14682",
+    "cmd_len": 1792,
+    "cmd_head": "echo [V184N_BEGIN]\npython3 - <<'PY'\nimport json,os\nd=os.path"
+  }
+}
