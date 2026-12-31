@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB9_BEGIN; echo CP; adb -s 192.168.43.103:5555 shell cp /sdcard/LX04/mili_sandbox_live.html /sdcard/Android/data/com.lx04.capsule/files/res/mili_sandbox_live.html 2>&1 | head -2; adb -s 192.168.43.103:5555 shell ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>&1 | head -8; echo ROUTES; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJoZWFsdGgiLCJkZXNrIiwid29ybGQiLCJkZXYiLCJjZmciLCJyZXMvbWlsaV9zYW5kYm94X2xpdmUuaHRtbCJdOgogdHJ5OiBwcmludChyLHUudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMToxODkxNy8iK3IsdGltZW91dD0yKS5yZWFkKClbOjkwXSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQociwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQ==' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -9; echo ACTS; adb -s 192.168.43.103:5555 shell dumpsys package com.lx04.capsule 2>/dev/null | grep -iE 'Activity|filter' | head -10 | cut -c1-140; echo SCREEN; adb -s 192.168.43.103:5555 shell dumpsys power 2>/dev/null | grep -E 'mWakefulness|Display Power' | head -3; echo YB_SB9_END; echo YB_SB9_SEND_END",
+  "cmd": "echo YB_SB9_BEGIN; echo CP; adb -s 192.168.43.103:5555 shell cp /sdcard/LX04/mili_sandbox_live.html /sdcard/Android/data/com.lx04.capsule/files/res/mili_sandbox_live.html 2>&1 | head -2; adb -s 192.168.43.103:5555 shell ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>&1 | head -8; echo ROUTES; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJoZWFsdGgiLCJkZXNrIiwid29ybGQiLCJkZXYiLCJjZmciLCJyZXMvbWlsaV9zYW5kYm94X2xpdmUuaHRtbCJdOgogdHJ5OiBwcmludChyLHUudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMToxODkxNy8iK3IsdGltZW91dD0yKS5yZWFkKClbOjkwXSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQociwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQ==' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -9; echo ACTS; adb -s 192.168.43.103:5555 shell dumpsys package com.lx04.capsule 2>/dev/null | grep -iE 'Activity|filter' | head -10 | cut -c1-140; echo SCREEN; adb -s 192.168.43.103:5555 shell dumpsys power 2>/dev/null | grep -E 'mWakefulness|Display Power' | head -3; echo YB_SB9_END; echo YB_SB9_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:39:37Z",
+  "request_id": "a5bef316-dfae-4c31-8724-e2f267312e2a"
+}
