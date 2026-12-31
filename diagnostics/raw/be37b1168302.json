@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:30:29Z",
+  "schema_version": "2",
+  "cmd_id": "be37b1168302",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "be37b1168302",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB4_BEGIN\nAM\nStarting: Intent { act=android.intent.action.VIEW dat=file:///sdcard/LX04/mili_sandbox_live.html typ=text/html }\nCAP\nPULL\n/sdcard/LX04/sb_live.png: 1 file pulled, 0 skipped. 1.7 MB/s (234039 bytes in 0.130s)\nSIZE\n-rw-------. 1 u0_a264 u0_a264 234039 Jan  1 06:30 /data/data/com.termux/files/home/sb_live.png\nPIL\nPIL_OK\nFOCUS\n  mCurrentFocus=Window{d436581 u0 android/com.android.internal.app.ResolverActivity}\nYB_SB4_END\nYB_SB4_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:30:25Z",
+    "elapsed_ms": 6125,
+    "cmd_sha256": "3d8f659fecdf0399",
+    "cmd_len": 767,
+    "cmd_head": "echo YB_SB4_BEGIN; echo AM; adb -s 192.168.43.103:5555 shell"
+  }
+}
