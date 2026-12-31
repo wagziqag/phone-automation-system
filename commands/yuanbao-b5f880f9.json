@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S4I_BEGIN; echo WAVHEAD; timeout 12 adb exec-out 'dd if=/sdcard/MiKO/lxmic.wav bs=1 count=44 2>/dev/null | od -An -tx1 | head -3'; echo GATEDEF; grep -nE 'add_argument|gain|thr|floor|WIN|def process|def gate|state' $HOME/mic_upstream_bridge.py | tail -20 | cut -c1-100; echo KWSSRC; grep -nE 'do_POST|/mic|WIN|chunks|hits|vad_rms|KeywordSpotter|create_stream|def ' $HOME/kws_server.py | head -24 | cut -c1-100; echo LXPY; timeout 10 adb exec-out '/data/data/com.termux/files/usr/bin/python3 -c \"print(1)\" 2>&1'; echo PROC; pgrep -af 'mic_upstream_bridge|kws_server' | head -4 | cut -c1-100; echo YB_S4I_END; echo YB_S4I_SEND_END",
+  "cmd": "echo YB_S4I_BEGIN; echo WAVHEAD; timeout 12 adb exec-out 'dd if=/sdcard/MiKO/lxmic.wav bs=1 count=44 2>/dev/null | od -An -tx1 | head -3'; echo GATEDEF; grep -nE 'add_argument|gain|thr|floor|WIN|def process|def gate|state' $HOME/mic_upstream_bridge.py | tail -20 | cut -c1-100; echo KWSSRC; grep -nE 'do_POST|/mic|WIN|chunks|hits|vad_rms|KeywordSpotter|create_stream|def ' $HOME/kws_server.py | head -24 | cut -c1-100; echo LXPY; timeout 10 adb exec-out '/data/data/com.termux/files/usr/bin/python3 -c \"print(1)\" 2>&1'; echo PROC; pgrep -af 'mic_upstream_bridge|kws_server' | head -4 | cut -c1-100; echo YB_S4I_END; echo YB_S4I_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:13:08Z",
+  "request_id": "b5f880f9-1897-4fe0-af86-11f7f516b4d5"
+}
