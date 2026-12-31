@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V175J_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [ME_RESET]; nl -ba $D/MenuEditActivity.java | sed -n '1122,1134p' | cut -c1-78\necho [ME_REFDEF]; nl -ba $D/MenuEditActivity.java | sed -n '912,934p' | cut -c1-78\necho [ME_LIFE]; grep -nE 'void onResume|void onStart|void onRestart|void rebuild|void draw' $D/MenuEditActivity.java | cut -c1-78 | head -12\necho END",
+  "cmd": "echo [V175J_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [ME_RESET]; nl -ba $D/MenuEditActivity.java | sed -n '1122,1134p' | cut -c1-78\necho [ME_REFDEF]; nl -ba $D/MenuEditActivity.java | sed -n '912,934p' | cut -c1-78\necho [ME_LIFE]; grep -nE 'void onResume|void onStart|void onRestart|void rebuild|void draw' $D/MenuEditActivity.java | cut -c1-78 | head -12\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:44:02Z",
+  "request_id": "2e93e97f-a6ee-446a-9ecd-54876c50664a"
+}
