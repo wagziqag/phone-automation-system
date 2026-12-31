@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:35:11Z",
+  "schema_version": "2",
+  "cmd_id": "83fbda95355c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "83fbda95355c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V185B_BEGIN]\n[GW]\n8:#   本文件补齐该落点，无需改动 .bashrc；同时由 ~/.termux/boot/90-lx04-unified-autostart.sh\n9:#   在 Termux:Boot 场景复用同一实现，避免两处逻辑漂移（bootvoice.sh v7 事故教训）。\n15:#   - 外部命令带 timeout + </dev/null，不用 pkill、不 force-stop、不改现有 boot 脚本\n64:  \"mqtt-broker|proc|mosquitto -c|mosquitto -c $H/mqtt.conf -d|mosquitto_boot.out\"\n65:  \"deskbus|proc|devbus.py|python3 $H/devbus.py|devbus_boot.out\"\n68:  \"lx04-asrd|http|18914:/health|ASR_PORT=18914 python3 $H/lx04/asrd.py|asrd_boot.out\"\n69:  \"worldgen|proc|worldgen.py|python3 $H/worldgen.py --loop 300|worldgen_boot.log\"\n70:  \"worldd|proc|worldd.py|env PORT=18931 python3 -u $H/worldd.py|worldd_boot.log\"\n71:  \"bubfeed|proc|bubfeed.py|python3 -u $H/bubfeed.py|bubfeed_boot.log\"\n72:  \"game|proc|game.py|python3 -u $H/game.py|game_boot.log\"\n75:  \"sherpa-fanchen|http|18918:/health|python3 $H/sherpa_tts_server.py|sherpa18918_boot.out\"\n76:  \"tts-guard|proc|99-tts.sh|sh $H/99-tts.sh|tts_guard_boot.out\"\n83:  \"MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\"\n152:# [RETIRE-DECL I1797896919] 幽灵/冲突项已移入 ~/.termux/boot/retired/，详见 RETIRED.md\n154:# 自启自检：网关 18901 / ASR 18914 / MQTT 1883 由 READBACK 覆盖；keywords.txt 需人审，不自动改\n156:# VOSK_BOOT_GUARD v2: capsule 自愈后补发一次短时听写(非常驻)，15s 自动释放模型/AudioRecord\n[UID]\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0\n[MI9_VOICE_PS]\nu0_a264   8399     1  0 Dec30 ?        00:00:00 python3 /data/data/com.termux/files/home/devbus.py\n[SOCKET18920]\n127.0.0.1 EX ConnectionRefusedError [Errno 111] Connection refused\n192.168.43.166 EX ConnectionRefusedError [Errno 111] Connection refused\n[MI9_EP]\n18914=200 18918=200 18901=200 18911=000 18917=200 \n[LX_EP]\n18911=200 18917=200 18916=000 \n[LX_PS]\nu0_a44        1117   348 1243836  81168 SyS_epoll_wait b0726268 S com.termux\n[LINKDLOG]\n-rw-------. 1 u0_a264 u0_a264 133126 Dec 30 21:47 /data/data/com.termux/files/home/linkd.log\n711\n[LINKDTAIL]\n21:23:58 ROLE PLAYER <- 192.168.43.103:40656\n21:24:03 conn closed ('192.168.43.103', 40656)\n21:24:34 conn from ('192.168.43.103', 40660)\n21:24:34 ROLE PLAYER <- 192.168.43.103:40660\n21:47:45 conn from ('127.0.0.1', 39540)\n21:47:45 conn closed ('127.0.0.1', 39540)\n[HOTDIR]\n/sdcard/MiKO/hot\n[ZT_LOGS]\n-rw-------. 1 u0_a264 u0_a264 49059 Dec 31 05:32 /data/data/com.termux/files/home/autostart-services\n-rw-------. 1 u0_a264 u0_a264  6662 Dec 30 10:10 /data/data/com.termux/files/home/wakeguard.log\n-rw-------. 1 u0_a264 u0_a264     0 Dec 30 07:31 /data/data/com.termux/files/home/wakeguard.on\n-rw-------. 1 u0_a264 u0_a264     0 Dec 30 08:05 /data/data/com.termux/files/home/wakeguard.out\n-rw-------. 1 u0_a264 u0_a264  6329 Dec 30 09:29 /data/data/com.termux/files/home/wakeguard.py\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:35:02Z",
+    "elapsed_ms": 1083,
+    "cmd_sha256": "0e716b3a40634029",
+    "cmd_len": 1492,
+    "cmd_head": "echo [V185B_BEGIN]\necho [GW]; grep -nE 'linkd|18920|pcm|mtk|"
+  }
+}
