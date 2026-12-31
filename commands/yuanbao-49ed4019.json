@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SPGO_B; [ -f /data/data/com.termux/files/home/Sesame-AG/backup/_sp.b64 ] && rm -f /data/data/com.termux/files/home/Sesame-AG/backup/_sp.b64 </dev/null; timeout 12 base64 -d /data/data/com.termux/files/home/Sesame-AG/backup/_sp.b64 > /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.py </dev/null; timeout 55 python3 /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.py </dev/null > /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log 2>&1; echo SPGO_E; wc -c /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log </dev/null",
+  "cmd": "echo SPGO_B; [ -f /data/data/com.termux/files/home/Sesame-AG/backup/_sp.b64 ] && rm -f /data/data/com.termux/files/home/Sesame-AG/backup/_sp.b64 </dev/null; timeout 12 base64 -d /data/data/com.termux/files/home/Sesame-AG/backup/_sp.b64 > /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.py </dev/null; timeout 55 python3 /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.py </dev/null > /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log 2>&1; echo SPGO_E; wc -c /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log </dev/null",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:07:32Z",
+  "request_id": "49ed4019-3d4a-429b-849d-319d2f35e66a"
+}
