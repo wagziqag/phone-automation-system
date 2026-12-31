@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:33:41Z",
+  "schema_version": "2",
+  "cmd_id": "851171c451ba",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "851171c451ba",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V190C_BEGIN]\n[CAP_PS]\nu0_a54        7795   348 1446084 174588 futex_wait_queue_me b362e388 R com.lx04.capsule\n[SVC_FULL]\n  * ServiceRecord{eae00c2 u0 com.lx04.capsule/.L2DOverlayService}\n    app=ProcessRecord{95d1bcc 7795:com.lx04.capsule/u0a54}\n    lastActivity=-1m47s741ms restartTime=-1m47s741ms createdFromFg=true\n[LOGCAT]\n12-31 14:33:03.846  8289  8289 W crash_dump32: dlopen libaed.so fail: dlopen failed: library \"libaed\n12-31 14:33:03.847   490   631 W NativeCrashListener: Couldn't find ProcessRecord for pid 8282\n12-31 14:33:13.980  8326  8326 W crash_dump32: type=1400 audit(0.0:73): avc: denied { getattr } for \n12-31 14:33:13.982  8324  8324 F libc    : Fatal signal 6 (SIGABRT), code -6 in tid 8324 (cmd), pid \n12-31 14:33:14.043  8327  8327 I crash_dump32: obtaining output fd from tombstoned, type: kDebuggerd\n12-31 14:33:14.044   379   379 I /system/bin/tombstoned: received crash request for pid 8324\n12-31 14:33:14.047  8327  8327 I crash_dump32: performing dump of process 8324 (target tid = 8324)\n12-31 14:33:14.128  8327  8327 W crash_dump32: dlopen libaed.so fail: dlopen failed: library \"libaed\n12-31 14:33:14.129   490   631 W NativeCrashListener: Couldn't find ProcessRecord for pid 8324\n12-31 14:33:24.251  8373  8373 F libc    : Fatal signal 6 (SIGABRT), code -6 in tid 8373 (cmd), pid \n12-31 14:33:24.260  8375  8375 W crash_dump32: type=1400 audit(0.0:74): avc: denied { getattr } for \n12-31 14:33:24.326  8376  8376 I crash_dump32: obtaining output fd from tombstoned, type: kDebuggerd\n12-31 14:33:24.327   379   379 I /system/bin/tombstoned: received crash request for pid 8373\n12-31 14:33:24.328  8376  8376 I crash_dump32: performing dump of process 8373 (target tid = 8373)\n12-31 14:33:24.414  8376  8376 W crash_dump32: dlopen libaed.so fail: dlopen failed: library \"libaed\n12-31 14:33:24.415   490   631 W NativeCrashListener: Couldn't find ProcessRecord for pid 8373\n[PORTS]\n   5: 672BA8C0:E0E6 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 133385 2 \n[AM_START]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[WAIT]\n[SVC2]\n  * ServiceRecord{cdd352a u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{eae00c2 u0 com.lx04.capsule/.L2DOverlayService}\n[HB2]\n{\"ts\":1798698815,\"rms\":3,\"peak\":22,\"quiet\":37,\"thr\":200,\"floor\":60,\"ring\":\"3,3,4,3,2,3,3,3\",\"state\":\"gated\",\"paused\":false}\n[VOICED2]\n14:32:43 revive VoiceService\n14:32:53 revive VoiceService\n14:33:03 revive VoiceService\n14:33:14 revive VoiceService\n14:33:24 revive VoiceService\n[MUX2]\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:33:36Z",
+    "elapsed_ms": 8162,
+    "cmd_sha256": "783d968e4ba91411",
+    "cmd_len": 1311,
+    "cmd_head": "echo [V190C_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
