@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB2_BEGIN; echo ADB; which adb; adb devices 2>&1 | head -6; echo PY; /data/data/com.termux/files/usr/bin/python3 -V 2>&1; echo LXFILES; adb -s 192.168.43.103:5555 shell 'echo LXOK; ls -l /sdcard/LX04/ 2>/dev/null | head -18; echo CACHE_N; ls /sdcard/LX04/tts/cache 2>/dev/null | wc -l; echo WEBVIEW; dumpsys package com.android.webview 2>/dev/null | grep versionName | head -1' 2>&1 | head -30; echo LXROUTES; for r in health desk world dev cfg; do echo -n \"$r \"; adb -s 192.168.43.103:5555 shell /data/data/com.termux/files/usr/bin/python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:18917/' + '$r', timeout=3).read()[:120])\" 2>&1 | head -2; done; echo FOCUS; adb -s 192.168.43.103:5555 shell dumpsys window 2>/dev/null | grep -E 'mCurrentFocus|mResumedActivity|mAlertWindowSurfaces' | head -4 | cut -c1-140; echo UPTIME_MI9; cat /proc/uptime; echo YB_SB2_END; echo YB_SB2_SEND_END",
+  "cmd": "echo YB_SB2_BEGIN; echo ADB; which adb; adb devices 2>&1 | head -6; echo PY; /data/data/com.termux/files/usr/bin/python3 -V 2>&1; echo LXFILES; adb -s 192.168.43.103:5555 shell 'echo LXOK; ls -l /sdcard/LX04/ 2>/dev/null | head -18; echo CACHE_N; ls /sdcard/LX04/tts/cache 2>/dev/null | wc -l; echo WEBVIEW; dumpsys package com.android.webview 2>/dev/null | grep versionName | head -1' 2>&1 | head -30; echo LXROUTES; for r in health desk world dev cfg; do echo -n \"$r \"; adb -s 192.168.43.103:5555 shell /data/data/com.termux/files/usr/bin/python3 -c \"import urllib.request;print(urllib.request.urlopen('http://127.0.0.1:18917/' + '$r', timeout=3).read()[:120])\" 2>&1 | head -2; done; echo FOCUS; adb -s 192.168.43.103:5555 shell dumpsys window 2>/dev/null | grep -E 'mCurrentFocus|mResumedActivity|mAlertWindowSurfaces' | head -4 | cut -c1-140; echo UPTIME_MI9; cat /proc/uptime; echo YB_SB2_END; echo YB_SB2_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:24:25Z",
+  "request_id": "6b8adc29-c8e2-4caa-9a9b-56e06972f3e0"
+}
