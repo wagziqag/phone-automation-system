@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V198D_BEGIN]\necho [WAV]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/lxmic.wav 2>/dev/null\" 2>/dev/null | cut -c1-95\necho [PS]; timeout 8 adb shell \"ps -A | grep -iE 'tinycap|lxmic|lxkwsd|python3' | grep -v grep\" 2>/dev/null | cut -c1-95\necho [LOG]; timeout 5 adb shell \"tail -n 3 /sdcard/MiKO/lxmic.log 2>/dev/null\" 2>/dev/null | cut -c1-95\necho [CONN]; timeout 8 adb shell \"cat /proc/net/tcp | grep '49E8'\" 2>/dev/null | head -4 | cut -c1-95\necho END",
+  "cmd": "echo [V198D_BEGIN]\necho [WAV]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/lxmic.wav 2>/dev/null\" 2>/dev/null | cut -c1-95\necho [PS]; timeout 8 adb shell \"ps -A | grep -iE 'tinycap|lxmic|lxkwsd|python3' | grep -v grep\" 2>/dev/null | cut -c1-95\necho [LOG]; timeout 5 adb shell \"tail -n 3 /sdcard/MiKO/lxmic.log 2>/dev/null\" 2>/dev/null | cut -c1-95\necho [CONN]; timeout 8 adb shell \"cat /proc/net/tcp | grep '49E8'\" 2>/dev/null | head -4 | cut -c1-95\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:47:36Z",
+  "request_id": "0015d8a7-af9f-4611-9ead-27a2f79a54c2"
+}
