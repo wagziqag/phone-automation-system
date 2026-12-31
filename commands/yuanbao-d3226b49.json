@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V180A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule; K=$HOME/capsule\necho [LOAD]; nl -ba $D/MenuStore.java | sed -n '45,85p' | cut -c1-92\necho [CAPMENU]; grep -nE 'MenuStore.load|items|show\\(' $D/CapsuleMenu.java | cut -c1-92 | head -14\necho [HINT]; grep -rln 'APK' $K/src $K/assets $K/res 2>/dev/null | head -12\necho [HINTSTR]; grep -ran 'APK.*' $K/src/com/lx04/capsule/L2DOverlayService.java | cut -c1-110 | head -10\necho [CFG]; cat $K/files/res/config.json\necho [HOTDIR]; cat /sdcard/MiKO/hot_dir 2>/dev/null; echo; ls -l /sdcard/MiKO/hot 2>/dev/null | head -8\necho [PAGE]; ls -l /sdcard/Android/data/com.lx04.capsule/files/res/*.html 2>/dev/null | head -6\necho [MI9PAGES]; ls -l $K/hotstage/ 2>/dev/null | head -8\necho END",
+  "cmd": "echo [V180A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule; K=$HOME/capsule\necho [LOAD]; nl -ba $D/MenuStore.java | sed -n '45,85p' | cut -c1-92\necho [CAPMENU]; grep -nE 'MenuStore.load|items|show\\(' $D/CapsuleMenu.java | cut -c1-92 | head -14\necho [HINT]; grep -rln 'APK' $K/src $K/assets $K/res 2>/dev/null | head -12\necho [HINTSTR]; grep -ran 'APK.*' $K/src/com/lx04/capsule/L2DOverlayService.java | cut -c1-110 | head -10\necho [CFG]; cat $K/files/res/config.json\necho [HOTDIR]; cat /sdcard/MiKO/hot_dir 2>/dev/null; echo; ls -l /sdcard/MiKO/hot 2>/dev/null | head -8\necho [PAGE]; ls -l /sdcard/Android/data/com.lx04.capsule/files/res/*.html 2>/dev/null | head -6\necho [MI9PAGES]; ls -l $K/hotstage/ 2>/dev/null | head -8\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:16:08Z",
+  "request_id": "d3226b49-efd8-4433-9645-a413d5c35f94"
+}
