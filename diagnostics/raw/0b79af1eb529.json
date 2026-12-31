@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T21:17:14Z",
+  "schema_version": "2",
+  "cmd_id": "0b79af1eb529",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0b79af1eb529",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S4J_BEGIN\nPATCH\nBAK2 11785 e29cbf8d47e9\nSHA12_NEW 41a0e6daca67 SIZE 11873\nZT_CUT 1 ADB_BYTES 1 ZT_CALL 1 OLD_GLOB_LEFT 0\nCOMPILE\nPYCOMPILE_OK\nSELFTEST\n  [OK] 状态可落盘\n  [OK] 长状态被截断\n  [OK] POST body=16000 字节\n  [OK] connect_cooldown=30s\n  [OK] reconnect_adb 可调用\n[SELFTEST] 16/16\nYB_S4J_END\nYB_S4J_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T21:17:11Z",
+    "elapsed_ms": 457,
+    "cmd_sha256": "e6ac3b62c9f0313b",
+    "cmd_len": 4646,
+    "cmd_head": "echo YB_S4J_BEGIN; echo PATCH; echo aW1wb3J0IG9zLGhhc2hsaWIs"
+  }
+}
