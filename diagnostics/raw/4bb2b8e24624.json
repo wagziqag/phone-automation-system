@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:30:15Z",
+  "schema_version": "2",
+  "cmd_id": "4bb2b8e24624",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4bb2b8e24624",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V187F_BEGIN]\n[GEN] 1110 B\n[HB]\n{\"ts\":1798691711,\"rms\":2,\"peak\":24,\"quiet\":15,\"thr\":200,\"floor\":60,\"ring\":\"2,2,15,0,9,9,9,8\",\"state\":\"zero\",\"paused\":false}\n\n[SEG_BEFORE]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006223.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006224.pcm\n[PUSH]\n/data/data/com.termux/files/home/seg2raw.py: 1 file pushed, 0 skipped. 4.2 MB/s (1110 bytes in 0.000s)\n[START]\n[RAW]\nseg2raw start last=6225 total=13\n[SEG_AFTER]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006223.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006224.pcm\n[PS]\nroot         12193 12185   20820  10180 hrtimer_nanosleep ac11c068 S python3\nroot         27439 27434   12756   8916 hrtimer_nanosleep b631a068 S python3\n[LOGNEW]\n13:15:30 conn from ('127.0.0.1', 45792)\n13:15:30 conn closed ('127.0.0.1', 45792)\n13:20:02 conn from ('127.0.0.1', 45968)\n13:20:02 conn closed ('127.0.0.1', 45968)\n13:20:02 conn from ('192.168.43.103', 57052)\n13:20:02 conn closed ('192.168.43.103', 57052)\n[PCMF]\n14:06:51 pcm 4800 frames (480s audio) from 192.168.43.103\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\nEND\n",
+    "stderr": "ls: cannot access '/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm': No such file or directory\n",
+    "timestamp": "2026-12-31T05:30:11Z",
+    "elapsed_ms": 19839,
+    "cmd_sha256": "d413fe04a9d7bcab",
+    "cmd_len": 2358,
+    "cmd_head": "echo [V187F_BEGIN]\nH=$HOME; P=/data/data/com.termux/files/us"
+  }
+}
