@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:13:55Z",
+  "schema_version": "2",
+  "cmd_id": "ed650855f49f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ed650855f49f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V189B_BEGIN]\n[VOICED_SRC]\n[HOMEVAR]\nSHELL_HOME=/data/data/com.termux/files/home\nPY_HOME /data/data/com.termux/files/home\n[UPTIME]\n179.79 130.96\nSTAT 2026-12-31 14:10:49.680000000\n[BOOT_SCRIPTS]\ntotal 20\n-rw-r--r-- 1 u0_a44 u0_a44 442 2026-12-31 05:43 00-mouth.sh\n-rw-r--r-- 1 u0_a44 u0_a44 133 2026-12-31 05:43 00-rootboot.sh\n-rw-r--r-- 1 u0_a44 u0_a44 217 2026-12-31 05:43 60-lx-voice.sh\n-rw-r--r-- 1 u0_a44 u0_a44 565 2026-12-31 05:43 70-lx-mqtt.sh\n-rw-r--r-- 1 u0_a44 u0_a44 565 2026-12-31 05:43 70-lx-mqtt.sh.bak_broker_20261220\n[BOOT_CMDS]\n===00-mouth.sh\nPY=/data/data/com.termux/files/usr/bin/python3\n  cd $H && setsid nohup $PY $H/mouthd.py >> $LOG 2>&1 < /dev/null &\n===00-rootboot.sh\n===60-lx-voice.sh\n===70-lx-mqtt.sh\n===70-lx-mqtt.sh.bak_broker_20261220\n[LX_PS]\nu0_a44        1078   348 1183180  67060 SyS_epoll_wait b362e268 S com.termux\n[LXCONN]\n[HB_STAT]\n132 2026-12-31 13:59:49.560000476\n[MUX_FULL]\n15\tINT\t2\tAudio Amp Playback Volume                0 0\n17\tINT\t2\tPGA Capture Volume                       5 5\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[NATIVE_TS]\n18:49:38 NATIVE_WAKE #15 小爱同学 1798596059386 (kws 17840.3s ago)\n18:54:05 NATIVE_WAKE #16 小爱同学 1798596059386 (kws 18107.5s ago)\n19:25:34 NATIVE_WAKE #17 小爱同学 1798596059386 (kws 19996.2s ago)\nCNT\n22\n[LINKD_MT]\n134416 2026-12-31 14:12:13.159988073 +0800\n[PING]\n18920 b'PONG\\n'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:13:50Z",
+    "elapsed_ms": 3723,
+    "cmd_sha256": "5f363bf38f83c05f",
+    "cmd_len": 1811,
+    "cmd_head": "echo [V189B_BEGIN]\nH=/data/data/com.termux/files/home\necho ["
+  }
+}
