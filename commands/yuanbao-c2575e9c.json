@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V178D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [A11Y_LINES]; wc -l $D/CapsuleAccessibilityService.java $D/BootReceiver.java\necho [A11Y_KEY]; grep -nE 'TYPE_ACCESSIBILITY_OVERLAY|TYPE_APPLICATION_OVERLAY|addView|WindowManager|CapsuleView|mount|onServiceConnected|onAccessibilityEvent|TYPE_WINDOW_STATE|onStart|onCreate|removeView|cap.nav' $D/CapsuleAccessibilityService.java | cut -c1-95 | head -32\necho [BOOT]; nl -ba $D/BootReceiver.java | sed -n '1,45p' | cut -c1-95\necho END",
+  "cmd": "echo [V178D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [A11Y_LINES]; wc -l $D/CapsuleAccessibilityService.java $D/BootReceiver.java\necho [A11Y_KEY]; grep -nE 'TYPE_ACCESSIBILITY_OVERLAY|TYPE_APPLICATION_OVERLAY|addView|WindowManager|CapsuleView|mount|onServiceConnected|onAccessibilityEvent|TYPE_WINDOW_STATE|onStart|onCreate|removeView|cap.nav' $D/CapsuleAccessibilityService.java | cut -c1-95 | head -32\necho [BOOT]; nl -ba $D/BootReceiver.java | sed -n '1,45p' | cut -c1-95\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:07:20Z",
+  "request_id": "c2575e9c-b2c2-40e1-8eb6-4d3b388aff51"
+}
