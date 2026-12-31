@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:57:01Z",
+  "schema_version": "2",
+  "cmd_id": "1d6c3938940a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1d6c3938940a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186A_BEGIN]\n[LIP_SRC]\n6012 2026-12-31_11:30 /data/data/com.termux/files/home/lipsrv.py\n3429 2026-12-31_12:07 /data/data/com.termux/files/home/mi9_lip.py\n15473 2026-08-29_13:32 /data/data/com.termux/files/home/.skill/alipay-ui-automation/alipay_ui_automa\n3064 2026-12-31_11:28 /data/data/com.termux/files/home/lipd.py\n1293 2026-11-27_17:47 /data/data/com.termux/files/home/Sesame-AG/serve-debug/p68_alipay_probe.py\n1293 2026-11-27_17:47 /data/data/com.termux/files/home/.trash_clean_20261201/p68_alipay_probe.py\n[LIP_GREP]\n/data/data/com.termux/files/home/_killmouth.py:14:    if 'python' in os.path.basename(a) and b.endsw\n/data/data/com.termux/files/home/estop_patch.py:17:        try { mouth(0f); } catch (Throwable ignor\n/data/data/com.termux/files/home/inv.py:10:for n in [\"evo.json\",\"learn.json\",\"interact.json\",\"sugges\n/data/data/com.termux/files/home/inv3.py:19:for n in [\"evo.json\",\"learn.json\",\"interact.json\",\"sugge\n/data/data/com.termux/files/home/inv4.py:7:for n in [\"evo.json\",\"learn.json\",\"interact.json\",\"sugges\n/data/data/com.termux/files/home/lipd.py:3:# POST /mouth  {\"levels\":[0..1,...],\"fps\":25}  -> 播放开始时刻记\n/data/data/com.termux/files/home/lipd.py:56:        if u.path == \"/mouth\":\n/data/data/com.termux/files/home/lipsrv.py:8:# POST /mouth           -> {\"levels\":[...],\"fps\":25,\"le\n/data/data/com.termux/files/home/lipsrv.py:120:        if u.path == \"/mouth\":\n/data/data/com.termux/files/home/mi9_lip.py:4:mi9_lip.py —— 在 MI9(ZeroTermux) 侧把 TTS 音频转成口型电平序列，推给 L\n/data/data/com.termux/files/home/mi9_lip.py:6:页面侧（avatar_l2d.html）每 800ms 轮询 HOT_RES/lip.js，看到 ts 变化\n/data/data/com.termux/files/home/mi9_lip.py:10:  python3 mi9_lip.py /path/to/tts.wav                \n/data/data/com.termux/files/home/mi9_lip.py:11:  python3 mi9_lip.py /path/to/tts.wav --at-in 300    \n/data/data/com.termux/files/home/mi9_lip.py:12:  python3 mi9_lip.py --stop                          \n/data/data/com.termux/files/home/mi9_lip.py:13:  python3 mi9_lip.py /path/to/tts.wav --gain 3.6 --fp\n/data/data/com.termux/files/home/mi9_lip.py:33:HOT_JSON = HOT_DIR + \"/lip.json\"\n/data/data/com.termux/files/home/mi9_lip.py:76:    print(\"pushed lip.json  bytes=%d  levels=%d\" % (l\n/data/data/com.termux/files/home/mi9_utt.py:226:log('UTT5 start pid=%d dur=%ds seg=%d sil=%.1f mouth\n/data/data/com.termux/files/home/mouth_demo.py:37:# 3) 同步灌 /ear，驱动 l2d.mouth → Doll.mouthOpen\n/data/data/com.termux/files/home/mouth_demo.py:47:print(\"mouth file:\", sh(\"cat %s/l2d.mouth\" % F))\n[HOT_RES]\ntotal 5644\n-rw-rw---- 1 u0_a54 sdcard_rw 5651444 2026-12-31 12:40 avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw  111443 2026-12-31 11:35 avatar.html.bak\n-rw-rw---- 1 u0_a54 sdcard_rw      23 2026-12-31 11:53 boot.json\n-rw-rw---- 1 u0_a54 sdcard_rw     630 2026-12-31 12:12 config.json\n-rw-rw---- 1 u0_a54 sdcard_rw      72 2026-12-31 12:09 lip.json\n[LIP_ON_LX]\n-rw-rw---- 1 u0_a54 sdcard_rw 72 2026-12-31 12:09 /sdcard/Android/data/com.lx04.capsule/files/res/li\n{\"ts\": 1798690161314, \"fps\": 20, \"at_in\": 0, \"stop\": true, \"levels\": []}\n[AV_POLL]\n[MI9_VOICE]\nu0_a264   9473     1  0 03:30 ?        00:00:08 python3 /data/data/com.termux/files/home/lipsrv.py\n[EP18920]\n18920 ConnectionRefusedError [Errno 111] Connection refused\n[LX_PY]\n[LX_PREFIX]\n[ROOTBOOT]\n[UID]\nuid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdca\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:56:57Z",
+    "elapsed_ms": 11837,
+    "cmd_sha256": "ceeb28bc9324f455",
+    "cmd_len": 1651,
+    "cmd_head": "echo [V186A_BEGIN]\nH=$HOME; R=/sdcard/Android/data/com.lx04."
+  }
+}
