@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T10:31:06Z",
+  "schema_version": "2",
+  "cmd_id": "d65dfbcabec9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d65dfbcabec9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V192D_BEGIN]\n[PRE_PS]\nroot          7727  7726   12500   4260 hrtimer_nanosleep ab91d068 S python3\nroot          7777  7776   18900   6420 hrtimer_nanosleep ae20d068 S python3\nroot          8966  8965   12364   4516 hrtimer_nanosleep aaf27068 S python3\n[PRE_VOICED]\n18:29:17 revive VoiceService (startservice)\n18:29:27 revive VoiceService (startservice)\n18:29:38 revive VoiceService (startservice)\n18:29:48 revive VoiceService (startservice)\n18:29:58 revive VoiceService (startservice)\n18:30:08 revive VoiceService (startservice)\n18:30:19 revive VoiceService (startservice)\n18:30:29 revive VoiceService (startservice)\nRUN\n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \nTerminated \nRAWLOG\nseg2raw seg=11162 bytes=48000\nseg2raw seg=11163 bytes=48000\nseg2raw seg=11164 bytes=48000\nPCMLOG\n[PRE_SVC]\n  * ServiceRecord{7e34d59 u0 com.lx04.capsule/.L2DOverlayService}\n[PRE_HB]\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}30576000 2026-12-31 14:50:51.530000\n[FIX1]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[FIX2]\nkilled\n[FIX3]\n[FIX4]\n[WAIT]\n[POST_HB]\n{\"ts\":1798713058,\"rms\":6286,\"peak\":32768,\"quiet\":0,\"thr\":3300,\"floor\":1500,\"ring\":\"6286,6100,6453,5925,5898,5833,5810,5318\",\"state\":\"active\",\"paused\":false}\n[POST_SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011275.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011276.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011277.pcm\n31248000 2026-12-31 18:30:58.670000927\n[POST_SVC]\n  * ServiceRecord{95f29e u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{7e34d59 u0 com.lx04.capsule/.L2DOverlayService}\n[POST_PS]\nroot          7727  7726   12500   4604 hrtimer_nanosleep ab91d068 S python3\nroot          7777  7776   18900   6420 hrtimer_nanosleep ae20d068 S python3\nroot         17940 17939   12364   9124 hrtimer_nanosleep a7766068 S python3\n[POST_VOICED]\n18:30:08 revive VoiceService (startservice)\n18:30:19 revive VoiceService (startservice)\n18:30:29 revive VoiceService (startservice)\n18:30:35 voiced v2 start (startservice)\n[LINKD]\n18:26:21 WAKE_ASR 豆豆豆包\n18:26:21 SAYWAKE -> 在\n18:26:22 LX EV PLAY 1139\n18:26:23 conn err [Errno 104] Connection reset by peer\n18:26:23 conn closed ('127.0.0.1', 44964)\n[PCMF]\n14:48:25 pcm 5400 frames (540s audio) from 192.168.43.103\n14:50:04 pcm 6000 frames (600s audio) from 192.168.43.103\n[WAKECNT]\n48\n[CHOWN]\n-rw-r--r-- 1 u0_a44 u0_a44 831 2026-12-31 14:56 /data/data/com.termux/files/home/.termux/boot/80-lx-\n[MUX]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[UP]\n15612.36 13431.02\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T10:31:01Z",
+    "elapsed_ms": 27496,
+    "cmd_sha256": "d7cc1f999ac4a051",
+    "cmd_len": 2870,
+    "cmd_head": "echo [V192D_BEGIN]\nH=/data/data/com.termux/files/home; P=/da"
+  }
+}
