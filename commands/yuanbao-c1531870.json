@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V177G]; timeout 5 adb devices | tail -2; echo [PS]; timeout 6 adb shell \"ps -A | grep com.lx04.capsule | grep -v grep\" 2>/dev/null | head -2; echo [EP]; timeout 4 curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:18917/health; echo; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo END",
+  "cmd": "echo [V177G]; timeout 5 adb devices | tail -2; echo [PS]; timeout 6 adb shell \"ps -A | grep com.lx04.capsule | grep -v grep\" 2>/dev/null | head -2; echo [EP]; timeout 4 curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:18917/health; echo; echo [WIN]; timeout 8 adb shell \"dumpsys window | grep -c com.lx04.capsule\" 2>/dev/null; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:49:52Z",
+  "request_id": "c1531870-9424-4081-a7da-fc6689898a84"
+}
