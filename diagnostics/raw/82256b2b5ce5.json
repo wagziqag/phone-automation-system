@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:23:06Z",
+  "schema_version": "2",
+  "cmd_id": "82256b2b5ce5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "82256b2b5ce5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180E_BEGIN]\n[BEFORE] ['<h2>热更新页未加载</h2>', '<p>APK 内不内置页面，只做载体。请从 MI9 把页面推到热目录：</p>']\n[REPL] 1 HOTDIR_IN True URL_IN True\n[CFG] 571 v 3 actions 6 mi9_hot_url http://192.168.43.166:18922/\n[RC] 0\npacked 398071\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 406660 Dec 31 11:22 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\n4dddc4ede6423a8d12bde3a2edfcf397\n-rw-------. 1 u0_a264 u0_a264 406660 Dec 31 11:22 build/capsule.apk\n[DEX]\nDynCfg=2\ndyncfg=1\nbase=2\noverride_menu=1\nbuiltinLabel=1\nmi9_hot_url=0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:22:57Z",
+    "elapsed_ms": 12446,
+    "cmd_sha256": "b2ff27a2f51b9ac4",
+    "cmd_len": 1543,
+    "cmd_head": "echo [V180E_BEGIN]\npython3 - <<'PY'\nimport os,re,json,shutil"
+  }
+}
