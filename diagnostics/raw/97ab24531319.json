@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:50:34Z",
+  "schema_version": "2",
+  "cmd_id": "97ab24531319",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "97ab24531319",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB14_BEGIN\nPULLCFG\n/sdcard/Android/data/com.lx04.capsule/files/res/config.json: 1 file pulled, 0 skipped. 0.0 MB/s (630 bytes in 0.028s)\nEDIT\nNEW_PAGE mili_sandbox_live.html KEYS 9\nPUSH\n/data/data/com.termux/files/home/cfg_sb14.json: 1 file pushed, 0 skipped. 4.3 MB/s (641 bytes in 0.000s)\nREADBACK\n{\"v\":4,\"page\":\"mili_sandbox_live.html\",\"override_menu\":1,\"actions\":[{\"l\":\"返回\",\"t\":\"builtin\",\"g\":\"back\"},{\"l\":\"桌面\",\"t\":\"builtin\",\"g\":\"home\"},{\"l\":\"最近\nRELOAD\nreload b'{\"ok\":true,\"stage\":\"none\",\"overlay\":\"reload\",\"lv\":0,\"availMb\":262}'\nhealth b'{\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}'\nCAPLOG\n01-01 06:50:18 l2d model miss haru/haru_greeter_t03.model3.json -> default\n01-01 06:50:18 l2d world injected bytes=286\n01-01 06:50:18 FS_REAPPLY sbh=36 win=480x836\n01-01 06:50:18 l2d wincfg {\"w\":0,\"h\":0,\"autofit\":0,\"orientation\":\"auto\",\"fullscreen\":0,\"transparent\":1,\"click_through\":0,\"webview_\n01-01 06:50:18 l2d touch mode=2\n01-01 06:50:18 l2d reload fsMode=1 file:///sdcard/Android/data/com.lx04.capsule/files/res/avatar.html?embed=1&model=haru%2Fharu_gr\nCAP\n/sdcard/LX04/sb14.png: 1 file pulled, 0 skipped. 0.5 MB/s (17413 bytes in 0.032s)\nIMG\nSIZE (480, 800) CENTER (218, 237, 249)\nSMALL 1010\nYB_SB14_END\nYB_SB14_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:50:28Z",
+    "elapsed_ms": 12972,
+    "cmd_sha256": "e8c32393902b4e39",
+    "cmd_len": 1984,
+    "cmd_head": "echo YB_SB14_BEGIN; echo PULLCFG; adb -s 192.168.43.103:5555"
+  }
+}
