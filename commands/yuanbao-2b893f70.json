@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo V188C; timeout 8 adb shell \"tinymix 2>/dev/null | grep -iE \\\"PGA Mux|AIF TX Mux\\\"; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; dumpsys activity services com.lx04.capsule 2>/dev/null | grep -i ServiceRecord\" | cut -c1-140; echo END",
+  "cmd": "echo V188C; timeout 8 adb shell \"tinymix 2>/dev/null | grep -iE \\\"PGA Mux|AIF TX Mux\\\"; cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; dumpsys activity services com.lx04.capsule 2>/dev/null | grep -i ServiceRecord\" | cut -c1-140; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:55:15Z",
+  "request_id": "2b893f70-b0ab-42fc-a528-44f67c5564e9"
+}
