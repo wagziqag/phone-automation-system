@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V195C_BEGIN]\nH=/data/data/com.termux/files/home; L=/data/local/tmp; B=/data/data/com.termux/files/home/.termux/boot\necho [TAIL]; timeout 6 adb shell \"tail -n 7 $L/pcm_stream.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [BOOT]; timeout 8 adb shell \"cat $B/80-lx-voicechain.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [BOOTLOG]; timeout 6 adb shell \"tail -n 5 /sdcard/MiKO/voicechain_boot.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PCMLOG]; timeout 6 adb shell \"tail -n 5 /sdcard/MiKO/pcm_stream.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [STOPPED]; timeout 8 adb shell \"dumpsys package com.termux.boot 2>/dev/null | grep -iE 'stopped|enabled|versionName' | head -5\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [V3BAK]; timeout 6 adb shell \"ls -l $L/seg2raw_v2.py.bak_v194 2>/dev/null; wc -c $L/seg2raw_v2.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V195C_BEGIN]\nH=/data/data/com.termux/files/home; L=/data/local/tmp; B=/data/data/com.termux/files/home/.termux/boot\necho [TAIL]; timeout 6 adb shell \"tail -n 7 $L/pcm_stream.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [BOOT]; timeout 8 adb shell \"cat $B/80-lx-voicechain.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [BOOTLOG]; timeout 6 adb shell \"tail -n 5 /sdcard/MiKO/voicechain_boot.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PCMLOG]; timeout 6 adb shell \"tail -n 5 /sdcard/MiKO/pcm_stream.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [STOPPED]; timeout 8 adb shell \"dumpsys package com.termux.boot 2>/dev/null | grep -iE 'stopped|enabled|versionName' | head -5\" 2>/dev/null | cut -c1-100\necho [RAW]; timeout 6 adb shell \"stat -c '%s' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [V3BAK]; timeout 6 adb shell \"ls -l $L/seg2raw_v2.py.bak_v194 2>/dev/null; wc -c $L/seg2raw_v2.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 130,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T14:47:55Z",
+  "request_id": "300fd31c-99d1-401d-a2ed-70137f7706f6"
+}
