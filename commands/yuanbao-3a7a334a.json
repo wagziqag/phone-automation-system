@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V196B_BEGIN]\nH=/data/data/com.termux/files/home\necho [TOOLS]; ls -l $H/sim_rt.py $H/inj_wake.wav $H/mi9_lip.py 2>/dev/null | cut -c1-100\necho [SIM_SRC]; sed -n '1,60p' $H/sim_rt.py 2>/dev/null | cut -c1-110\necho [GATE_405]; sed -n '405,460p' $H/linkd.py 2>/dev/null | cut -c1-110\necho [GATE_475]; sed -n '475,530p' $H/linkd.py 2>/dev/null | cut -c1-110\necho [IRMS]; sed -n '220,245p' $H/linkd.py 2>/dev/null | cut -c1-110\necho [ASR_KEYS]; ls -l $H/keywords.txt $H/kw1.txt 2>/dev/null | cut -c1-100; cat $H/keywords.txt 2>/dev/null | cut -c1-100\necho [TTS18918]; timeout 6 curl -s --max-time 4 'http://127.0.0.1:18918/health' | cut -c1-200\necho [END]",
+  "cmd": "echo [V196B_BEGIN]\nH=/data/data/com.termux/files/home\necho [TOOLS]; ls -l $H/sim_rt.py $H/inj_wake.wav $H/mi9_lip.py 2>/dev/null | cut -c1-100\necho [SIM_SRC]; sed -n '1,60p' $H/sim_rt.py 2>/dev/null | cut -c1-110\necho [GATE_405]; sed -n '405,460p' $H/linkd.py 2>/dev/null | cut -c1-110\necho [GATE_475]; sed -n '475,530p' $H/linkd.py 2>/dev/null | cut -c1-110\necho [IRMS]; sed -n '220,245p' $H/linkd.py 2>/dev/null | cut -c1-110\necho [ASR_KEYS]; ls -l $H/keywords.txt $H/kw1.txt 2>/dev/null | cut -c1-100; cat $H/keywords.txt 2>/dev/null | cut -c1-100\necho [TTS18918]; timeout 6 curl -s --max-time 4 'http://127.0.0.1:18918/health' | cut -c1-200\necho [END]",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T15:08:12Z",
+  "request_id": "3a7a334a-c739-411a-846a-7c333b951865"
+}
