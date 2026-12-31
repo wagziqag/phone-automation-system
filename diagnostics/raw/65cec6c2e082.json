@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:37:42Z",
+  "schema_version": "2",
+  "cmd_id": "65cec6c2e082",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "65cec6c2e082",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175E_BEGIN]\n[FLAGS]\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:850:            if (new java.io.File(\"/sdcard/MiKO\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:921:                    try { new java.io.FileOutp\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/SettingsActivity.java:595:                java.io.File f = new java.io.Fi\n[CM_EDIT]\n   148\t            sv.addView(grid, new LinearLayout.LayoutParams(\n   149\t                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)\n   150\t            box.addView(sv, new LinearLayout.LayoutParams(menuW - dp(PAD * 2), gridViewH));\n   151\t\n   152\t            LinearLayout tools = new LinearLayout(ctx);\n   153\t            tools.setOrientation(LinearLayout.HORIZONTAL);\n   154\t            TextView edit = toolBtn(\"✎ 编辑\", \"#3333A0FF\");\n   155\t            edit.setOnClickListener(new View.OnClickListener() {\n   156\t                public void onClick(View v) {\n   157\t                    dismiss();\n   158\t                    action.run(new MenuItem(\"编辑\", \"edit\", \"edit\"));\n   159\t                }\n   160\t            });\n   161\t            TextView reset = toolBtn(\"⟲ 复位\", \"#1FFFFFFF\");\n   162\t            reset.setOnClickListener(new View.OnClickListener() {\n   163\t                public void onClick(View v) {\n   164\t                    MenuStore.clearPos(ctx);\n   165\t                    int[] p = anchorPos();\n   166\t                    mlp.x = p[0];\n   167\t                    mlp.y = p[1];\n   168\t                    try {\n[DEVICE]\n[EP]\n000END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:37:34Z",
+    "elapsed_ms": 594,
+    "cmd_sha256": "0030322b8908f1ca",
+    "cmd_len": 490,
+    "cmd_head": "echo [V175E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
