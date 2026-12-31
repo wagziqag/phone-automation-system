@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T15:19:08Z",
+  "schema_version": "2",
+  "cmd_id": "fc9ff29c6e31",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fc9ff29c6e31",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V196G_BEGIN]\n[PRE_GAIN]\n17\tINT\t2\tPGA Capture Volume                       1 1\n21\tENUM\t1\tAudio_PGA1_Setting                       +0dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +0dB\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PRE_HB]\n{\"ts\":1798730323,\"rms\":6,\"peak\":30,\"quiet\":217,\"thr\":200,\"floor\":60,\"ring\":\"6,6,6,8,7,8,6,6\",\"state\":\"gated\",\"paused\":false}\n[SET1]\n[SET2]\n[GAIN_NOW]\n17\tINT\t2\tPGA Capture Volume                       5 5\n21\tENUM\t1\tAudio_PGA1_Setting                       +24dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +24dB\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[WAIT8]\n[HB_0]\n{\"ts\":1798730331,\"rms\":11,\"peak\":77,\"quiet\":234,\"thr\":200,\"floor\":60,\"ring\":\"11,9,5,5,5,5,6,6\",\"state\":\"gated\",\"paused\":false}\n[PLAY]\nok\n[W3]\n[HB_A]\n{\"ts\":1798730334,\"rms\":6,\"peak\":34,\"quiet\":240,\"thr\":200,\"floor\":60,\"ring\":\"6,23,33,62,70,20,11,9\",\"state\":\"gated\",\"paused\":false}\n[W3]\n[HB_B]\n{\"ts\":1798730337,\"rms\":5,\"peak\":30,\"quiet\":246,\"thr\":200,\"floor\":60,\"ring\":\"5,6,5,5,6,5,6,23\",\"state\":\"gated\",\"paused\":false}\n[W3]\n[HB_C]\n{\"ts\":1798730341,\"rms\":5,\"peak\":27,\"quiet\":253,\"thr\":200,\"floor\":60,\"ring\":\"5,6,6,6,5,6,6,5\",\"state\":\"gated\",\"paused\":false}\n[POST_CNT]\nWAKE=49\nASRPOLLERR=55\n[LINKD]\n23:12:28 conn err [Errno 104] Connection reset by peer\n23:12:28 conn closed ('127.0.0.1', 48786)\n23:13:51 pcm 5400 frames (540s audio) from 192.168.43.103\n23:15:28 pcm 6000 frames (600s audio) from 192.168.43.103\n23:17:04 pcm 6600 frames (660s audio) from 192.168.43.103\n23:18:39 pcm 7200 frames (720s audio) from 192.168.43.103\n[WAKE_TAIL]\n18:26:22 LX EV PLAY 1139\n23:12:26 WAKE_ASR 豆豆豆包\n23:12:26 SAYWAKE -> 在\n23:12:26 LX EV PLAY 262\n[MICO]\nu0_a34        1069   348 1471912 174072 SyS_epoll_wait b0051268 S com.xiaomi.micolauncher\nu0_a34        1874   348 1220756  45164 SyS_epoll_wait b0051268 S com.xiaomi.micolauncher:miot\n[SVC]\n  * ServiceRecord{ae826f1 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5910148 u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\nroot         15445 15444   17876  10872 hrtimer_nanosleep a7196068 S python3\nroot         17089 17088   12500   8700 hrtimer_nanosleep adae8068 S python3\n[ASRC]\n9\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T15:19:03Z",
+    "elapsed_ms": 18987,
+    "cmd_sha256": "07d8456461928588",
+    "cmd_len": 1986,
+    "cmd_head": "echo [V196G_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
