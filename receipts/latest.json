@@ -1,11 +1,12 @@
 {
   "schema_version": "2",
-  "id": "667fd49b5768",
-  "exit_code": "",
-  "output": "",
-  "output_b64": "",
-  "status": "timeout",
-  "reason": "receipt_missing_or_trimmed",
-  "received_at": "2026-12-31T03:06:37Z",
-  "source": "mi9:4.py → gitee → github:receipts"
+  "id": "4df6bf751c99",
+  "status": "ok",
+  "reason": "",
+  "exit_code": "0",
+  "output": "[V180B_BEGIN]\n102:        items = MenuStore.load(this);\n578:        MenuStore.save(this, items);\n1115:            MenuStore.resetDefaults(MenuEditActivity.this);\n1116:            items = MenuStore.load(MenuEditActivity.this);\n1117:            MenuStore.clearPos(MenuEditActivity.this);\n21: * 可编辑胶囊菜单：项目来自 MenuStore，支持拖动条随意调节位置（位置持久化）、\n86:    public void show(int anchorX, int anchorY, boolean anchorLeft, int anchorW, final Action action) {\n93:            final List<MenuItem> items = MenuStore.load(ctx);\n164:                    MenuStore.clearPos(ctx);\n192:            int sx = MenuStore.posX(ctx);\n193:            int sy = MenuStore.posY(ctx);\n311:                MenuStore.savePos(ctx, mlp.x, mlp.y);\nEND\n",
+  "output_b64": "W1YxODBCX0JFR0lOXQoxMDI6ICAgICAgICBpdGVtcyA9IE1lbnVTdG9yZS5sb2FkKHRoaXMpOwo1Nzg6ICAgICAgICBNZW51U3RvcmUuc2F2ZSh0aGlzLCBpdGVtcyk7CjExMTU6ICAgICAgICAgICAgTWVudVN0b3JlLnJlc2V0RGVmYXVsdHMoTWVudUVkaXRBY3Rpdml0eS50aGlzKTsKMTExNjogICAgICAgICAgICBpdGVtcyA9IE1lbnVTdG9yZS5sb2FkKE1lbnVFZGl0QWN0aXZpdHkudGhpcyk7CjExMTc6ICAgICAgICAgICAgTWVudVN0b3JlLmNsZWFyUG9zKE1lbnVFZGl0QWN0aXZpdHkudGhpcyk7CjIxOiAqIOWPr+e8lui+keiDtuWbiuiPnOWNle+8mumhueebruadpeiHqiBNZW51U3RvcmXvvIzmlK/mjIHmi5bliqjmnaHpmo/mhI/osIPoioLkvY3nva7vvIjkvY3nva7mjIHkuYXljJbvvInjgIEKODY6ICAgIHB1YmxpYyB2b2lkIHNob3coaW50IGFuY2hvclgsIGludCBhbmNob3JZLCBib29sZWFuIGFuY2hvckxlZnQsIGludCBhbmNob3JXLCBmaW5hbCBBY3Rpb24gYWN0aW9uKSB7CjkzOiAgICAgICAgICAgIGZpbmFsIExpc3Q8TWVudUl0ZW0+IGl0ZW1zID0gTWVudVN0b3JlLmxvYWQoY3R4KTsKMTY0OiAgICAgICAgICAgICAgICAgICAgTWVudVN0b3JlLmNsZWFyUG9zKGN0eCk7CjE5MjogICAgICAgICAgICBpbnQgc3ggPSBNZW51U3RvcmUucG9zWChjdHgpOwoxOTM6ICAgICAgICAgICAgaW50IHN5ID0gTWVudVN0b3JlLnBvc1koY3R4KTsKMzExOiAgICAgICAgICAgICAgICBNZW51U3RvcmUuc2F2ZVBvcyhjdHgsIG1scC54LCBtbHAueSk7CkVORAo=",
+  "stderr": "",
+  "received_at": "2026-12-31T03:07:05Z",
+  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
