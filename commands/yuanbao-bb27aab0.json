@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB4_BEGIN; echo AM; adb -s 192.168.43.103:5555 shell am start -a android.intent.action.VIEW -d file:///sdcard/LX04/mili_sandbox_live.html -t text/html 2>&1 | head -6; sleep 3; echo CAP; adb -s 192.168.43.103:5555 shell screencap -p /sdcard/LX04/sb_live.png 2>&1 | head -3; echo PULL; adb -s 192.168.43.103:5555 pull /sdcard/LX04/sb_live.png /data/data/com.termux/files/home/sb_live.png 2>&1 | head -3; echo SIZE; ls -l /data/data/com.termux/files/home/sb_live.png 2>&1 | head -2; echo PIL; /data/data/com.termux/files/usr/bin/python3 -c 'import PIL;print(\"PIL_OK\")' 2>&1 | head -3; echo FOCUS; adb -s 192.168.43.103:5555 shell dumpsys window 2>/dev/null | grep -E 'mCurrentFocus|mResumedActivity' | head -3 | cut -c1-160; echo YB_SB4_END; echo YB_SB4_SEND_END",
+  "cmd": "echo YB_SB4_BEGIN; echo AM; adb -s 192.168.43.103:5555 shell am start -a android.intent.action.VIEW -d file:///sdcard/LX04/mili_sandbox_live.html -t text/html 2>&1 | head -6; sleep 3; echo CAP; adb -s 192.168.43.103:5555 shell screencap -p /sdcard/LX04/sb_live.png 2>&1 | head -3; echo PULL; adb -s 192.168.43.103:5555 pull /sdcard/LX04/sb_live.png /data/data/com.termux/files/home/sb_live.png 2>&1 | head -3; echo SIZE; ls -l /data/data/com.termux/files/home/sb_live.png 2>&1 | head -2; echo PIL; /data/data/com.termux/files/usr/bin/python3 -c 'import PIL;print(\"PIL_OK\")' 2>&1 | head -3; echo FOCUS; adb -s 192.168.43.103:5555 shell dumpsys window 2>/dev/null | grep -E 'mCurrentFocus|mResumedActivity' | head -3 | cut -c1-160; echo YB_SB4_END; echo YB_SB4_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:29:26Z",
+  "request_id": "bb27aab0-d11e-4609-b992-5f863ad04044"
+}
