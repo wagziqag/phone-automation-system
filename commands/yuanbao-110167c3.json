@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V180D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [SP_LINES]; sed -n '36,42p' $D/MenuStore.java | cut -c1-110\necho [PERSIST]; grep -nE 'persist|MenuStore.save|lx04menu|putString\\(\"items\"' $D/MenuEditActivity.java | cut -c1-110 | head -12\necho [PAGESRC]; find $HOME -name 'avatar.html' -o -name 'desktop_v3.html' 2>/dev/null | head -14\necho [ASSETS]; find $HOME/capsule -name 'offline.html' -o -name '*.html' 2>/dev/null | head -14\necho [DEVHOT]; ls -l /sdcard/MiKO/hot_dir /sdcard/MiKO/hot/ /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null | head -20\necho [DESK]; timeout 3 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/desk; echo\necho END",
+  "cmd": "echo [V180D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [SP_LINES]; sed -n '36,42p' $D/MenuStore.java | cut -c1-110\necho [PERSIST]; grep -nE 'persist|MenuStore.save|lx04menu|putString\\(\"items\"' $D/MenuEditActivity.java | cut -c1-110 | head -12\necho [PAGESRC]; find $HOME -name 'avatar.html' -o -name 'desktop_v3.html' 2>/dev/null | head -14\necho [ASSETS]; find $HOME/capsule -name 'offline.html' -o -name '*.html' 2>/dev/null | head -14\necho [DEVHOT]; ls -l /sdcard/MiKO/hot_dir /sdcard/MiKO/hot/ /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null | head -20\necho [DESK]; timeout 3 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/desk; echo\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:20:39Z",
+  "request_id": "110167c3-81b7-48f0-916e-1f58e901878e"
+}
