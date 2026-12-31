@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T14:48:20Z",
+  "schema_version": "2",
+  "cmd_id": "7e185f52f633",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7e185f52f633",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V195C_BEGIN]\n[TAIL]\n            session()\n        except Exception as e:\n            log('session err %r, retry in 3s' % (e,))\n            time.sleep(3)\n\n\nmain()\n[BOOT]\n#!/system/bin/sh\n# V191 idempotent LX04 voice-chain autostart. MI9 decides; LX04 only collects/reports.\nP=/data/data/com.termux/files/usr\nL=/data/local/tmp\nLOG=/sdcard/MiKO/voicechain_boot.log\necho \"V191 boot $(date)\" >> $LOG\n/system/bin/am startservice -n com.lx04.capsule/.VoiceService >> $LOG 2>&1\npgrep -f 'voice[d].py' >/dev/null || setsid sh -c \"LD_LIBRARY_PATH=$P/lib $P/bin/python3 $L/voiced.p\npgrep -f 'seg2ra[w]_v2.py' >/dev/null || setsid sh -c \"LD_LIBRARY_PATH=$P/lib $P/bin/python3 $L/seg2\npgrep -f 'pcm_strea[m].py' >/dev/null || setsid sh -c \"while true; do LD_LIBRARY_PATH=$P/lib $P/bin/\necho V191_BOOT_DONE >> $LOG\n[BOOTLOG]\n[PCMLOG]\n21:31:05 session err OSError(113, 'No route to host'), retry in 3s\n21:31:11 session err OSError(113, 'No route to host'), retry in 3s\n21:31:17 session err OSError(113, 'No route to host'), retry in 3s\n21:31:23 === pcm_stream connected ===\n21:31:23 ROLE sent PLAYER\n[STOPPED]\n    versionName=0.8.1\n    User 0: ceDataInode=-4294723788 installed=true hidden=false suspended=false stopped=true notLaun\n[RAW]\n226975744\n[V3BAK]\n1615 /data/local/tmp/seg2raw_v2.py\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T14:48:18Z",
+    "elapsed_ms": 1190,
+    "cmd_sha256": "4da5f10e26369ef1",
+    "cmd_len": 969,
+    "cmd_head": "echo [V195C_BEGIN]\nH=/data/data/com.termux/files/home; L=/da"
+  }
+}
