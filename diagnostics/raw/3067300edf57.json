@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:40:10Z",
+  "schema_version": "2",
+  "cmd_id": "3067300edf57",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3067300edf57",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V185E_BEGIN]\n[F:00-rootboot.sh]\n#!/data/data/com.termux/files/usr/bin/sh\n# Termux:Boot 开机自启入口\nexec /data/data/com.termux/files/home/.rootboot/root-up.sh\n[F:00-mouth.sh]\n#!/data/data/com.termux/files/usr/bin/sh\nH=/data/data/com.termux/files/home\nPY=/data/data/com.termux/files/usr/bin/python3\nLOG=/sdcard/LX04/mouth_boot.log\ndate '+%m-%d %H:%M:%S LXB start' >> $LOG\nif ! curl -s -m 2 http://127.0.0.1:18940/health >/dev/null 2>&1; then\n  cd $H && setsid nohup $PY $H/mouthd.py >> $LOG 2>&1 < /dev/null &\n  date '+%m-%d %H:%M:%S LXB mouthd start' >> $LOG\nelse\n  date '+%m-%d %H:%M:%S LXB mouthd alive' >> $LOG\nfi\n[F:60-lx-voice.sh]\n#!/data/data/com.termux/files/usr/bin/sh\n# Termux:Boot 备份入口（幂等）：Magisk service.d 偶发不执行时的兜底\nsleep 25\nsh /data/data/com.termux/files/home/lx_recover.sh >> /sdcard/LX04/watch.log 2>&1\n[F:70-lx-mqtt.sh]\n#!/system/bin/sh\n# 70-lx-mqtt.sh v2 (2026-12-20) 红线修正：MQTT broker 只跑 MI9；LX04 不再起 broker\n# 退役：mqtt_launch.py / mqtt_keep.sh（broker 启动器）。退役条件：本文件不再引用它们。\n# 回滚：恢复 70-lx-mqtt.sh.bak_broker_20261220（仅限用户明确解除红线时）\n# TODO(P4)：agent 集成 MQTT client 后，本脚本改为触发 agent 的 client 连接（不新增常驻进程）\necho \"$(date '+%F %T') MQTT boot v2: broker-on-LX04 retired (redline); client pending agent integrat\n[LXHOME]\ntotal 12\ndrwx------ 3 u0_a44 u0_a44 4096 2026-12-31 05:12 ZtInfo\n-rw-rw-rw- 1 root   root   2106 2026-12-31 05:19 pcm.log\ndrwx------ 2 u0_a44 u0_a44 4096 2026-12-31 05:11 ztlink\n[ROOTLOG]\n/data/data/com.termux/files/home/.termux/boot/00-rootboot.sh\n[VOICEFILES]\n[LXSCHED]\n      android.intent.action.BOOT_COMPLETED:\n          Action: \"android.intent.action.BOOT_COMPLETED\"\n      android.permission.RECEIVE_BOOT_COMPLETED\n      android.permission.RECEIVE_BOOT_COMPLETED: granted=true\n    User 0: ceDataInode=-4294723788 installed=true hidden=false suspended=false stopped=true notLaun\n      android.permission.RECEIVE_BOOT_COMPLETED: granted=true\n[BOOTLOG]\n[ZTBOOT_TS]\n2026-12-31 05:43:18.260000027 /data/data/com.termux/files/home/.termux/boot/00-mouth.sh\n2026-12-31 05:43:18.260000027 /data/data/com.termux/files/home/.termux/boot/00-rootboot.sh\n2026-12-31 05:43:18.260000027 /data/data/com.termux/files/home/.termux/boot/60-lx-voice.sh\n2026-12-31 05:43:18.260000027 /data/data/com.termux/files/home/.termux/boot/70-lx-mqtt.sh\n2026-12-31 05:43:18.260000027 /data/data/com.termux/files/home/.termux/boot/70-lx-mqtt.sh.bak_broker\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:40:05Z",
+    "elapsed_ms": 4597,
+    "cmd_sha256": "335598690bd1adae",
+    "cmd_len": 1253,
+    "cmd_head": "echo [V185E_BEGIN]\nB=/data/data/com.termux/files/home/.termu"
+  }
+}
