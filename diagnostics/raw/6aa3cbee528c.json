@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:39:02Z",
+  "schema_version": "2",
+  "cmd_id": "6aa3cbee528c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6aa3cbee528c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175F_BEGIN]\n[L2D_A]\n   845\t    private CapsuleView navCap;\n   846\t    private CapsuleMenu navGrid;\n   847\t\n   848\t    private void mountNavCapsule() {\n   849\t        try {\n   850\t            if (new java.io.File(\"/sdcard/MiKO/cap.nav.off\").exists()) { Bridge.log(t\n   851\t            if (navCap != null) { Bridge.log(this, \"nav capsule already\"); return; }\n   852\t            WindowManager w = (WindowManager) getSystemService(WINDOW_SERVICE);\n   853\t            float d = getResources().getDisplayMetrics().density;\n   854\t            WindowManager.LayoutParams np = new WindowManager.LayoutParams(\n   855\t                    (int) (46 * d), (int) (52 * d),\n   856\t                    WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,\n   857\t                    WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.Lay\n   858\t                    android.graphics.PixelFormat.TRANSLUCENT);\n   859\t            np.gravity = android.view.Gravity.TOP | android.view.Gravity.START;\n   860\t            np.x = (int) (4 * d);\n[L2D_B]\n   915\t                    android.content.Intent i = new android.content.Intent(android.con\n   916\t                    i.addCategory(android.content.Intent.CATEGORY_HOME);\n   917\t                    i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);\n   918\t                    startActivity(i);\n   919\t                    Bridge.log(this, \"nav home ok\");\n   920\t                } else if (\"hide\".equals(t)) {\n   921\t                    try { new java.io.FileOutputStream(\"/sdcard/MiKO/cap.nav.off\").cl\n   922\t                    WindowManager w = (WindowManager) getSystemService(WINDOW_SERVICE\n   923\t                    if (navCap != null) {\n   924\t                        try { w.removeView(navCap); } catch (Throwable ig) { }\n   925\t                        navCap = null;\n   926\t                    }\n   927\t                    Bridge.log(this, \"nav capsule hidden by menu\");\n[EDIT]\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/OverlayService.java:334:            Intent \n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/OverlayService.java:345:        Intent it =\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/OverlayService.java:447:            if (\"ed\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/OverlayService.java:538:            } else \n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/OverlayService.java:540:                   \n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:868:                \n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:904:            if (\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:905:                \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:38:53Z",
+    "elapsed_ms": 96,
+    "cmd_sha256": "60b2be841228f755",
+    "cmd_len": 377,
+    "cmd_head": "echo [V175F_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
