@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:56:26Z",
+  "schema_version": "2",
+  "cmd_id": "fa6ffc3346be",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fa6ffc3346be",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V191F_BEGIN]\n[SIMRT]\nimport socket, sys, array, wave, time\nSR = 16000\n\ndef wav2pcm(p):\n    w = wave.open(p, 'rb')\n    ch = w.getnchannels(); sr = w.getframerate()\n    a = array.array('h'); a.frombytes(w.readframes(w.getnframes()))\n    if ch > 1:\n        a = array.array('h', a[::ch])\n    if sr != SR:\n        r = sr / SR; out = array.array('h')\n        for i in range(int(len(a) / r)):\n            out.append(a[int(i * r)])\n        a = out\n    return list(a)\n\nparts = []\nfor f in sys.argv[1:]:\n    if f.startswith('sil:'):\n        parts += [0] * int(SR * int(f[4:]) / 1000)\n    else:\n        parts += wav2pcm(f)\n\ndata = [0] * int(SR * 0.4) + parts + [0] * int(SR * 1.5)\n[TTS]\n18918=200 18915=200 18914=200 18901=200 \n[WAKECNT]\n47\n[PS]\nroot          7727  7726   12500   4420 hrtimer_nanosleep ab91d068 S python3\nroot          7777  7776   18772   8284 hrtimer_nanosleep ae20d068 S python3\nroot          8966  8965   12364   7184 hrtimer_nanosleep aaf27068 S python3\n[GEN]\n[PUSH]\n/data/data/com.termux/files/home/80-lx-voicechain.sh: 1 file pushed, 0 skipped. 4.4 MB/s (831 bytes in 0.000s)\n[CHMOD]\n-rw-r--r-- 1 root root 831 2026-12-31 14:56 /data/data/com.termux/files/home/.termux/boot/80-lx-voic\n[SHN]\nSYNTAX_OK\n[IDEMP]\n3\n[BOOTLOG]\n[MUX]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[HB]\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}\n[SVC]\n  * ServiceRecord{19226c0 u0 com.lx04.capsule/.L2DOverlayService}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:56:17Z",
+    "elapsed_ms": 1024,
+    "cmd_sha256": "fce04cec3aea0ab7",
+    "cmd_len": 2537,
+    "cmd_head": "echo [V191F_BEGIN]\nH=/data/data/com.termux/files/home; L=/da"
+  }
+}
