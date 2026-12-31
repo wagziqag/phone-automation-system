@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:37:07Z",
+  "schema_version": "2",
+  "cmd_id": "0eaa819f1157",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0eaa819f1157",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V197D_BEGIN]\n[SHN]\nRC=0\n[BOOT_RUN]\n[WAIT12]\n[ZT_PS]\nu0_a44        1073   349 1184136  56068 SyS_epoll_wait b26d3268 S com.termux\nroot          5830  5827   11988   8712 hrtimer_nanosleep ae9a7068 S python3\nroot          5831  5828   12364   9164 hrtimer_nanosleep b2256068 S python3\nroot          5832  5829   17364  11800 hrtimer_nanosleep b4aab068 S python3\n[CONN]\n   3: 672BA8C0:ABE0 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 83962 2 0\n[BOOTLOG]\nV191 boot Fri Jan  1 00:36:30 CST 2027\ncmd: Failure calling service activity: Failed transaction (2147483646)\nV191_BOOT_DONE\n[PCMLOG]\n23:12:25 PLAY cached 0.26s 在\n00:36:32 === pcm_stream connected ===\n00:36:32 ROLE sent PLAYER\n[RAW]\n304209920 2026-12-31 23:43:42.460000305\n[CAP_SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_010503.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_010501.pcm\n[CAP_SVC]\n  * ServiceRecord{c69606b u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5278c5d u0 com.lx04.capsule/.L2DOverlayService}\n[WEBVIEW]\n{\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}\n[LINKD]\n00:33:26 conn from ('127.0.0.1', 45382)\n00:33:26 conn closed ('127.0.0.1', 45382)\n00:34:31 conn from ('127.0.0.1', 45640)\n00:34:31 conn closed ('127.0.0.1', 45640)\n00:36:33 conn from ('192.168.43.103', 44000)\n00:36:33 ROLE PLAYER <- 192.168.43.103:44000\n[PCMF]\n23:41:18 pcm 15600 frames (1560s audio) from 192.168.43.103\n23:42:55 pcm 16200 frames (1620s audio) from 192.168.43.103\n[CNT]\nWAKE=49\n[PONG]\n18920 b'PONG\\n'\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:37:05Z",
+    "elapsed_ms": 33492,
+    "cmd_sha256": "38d1f353c572fa8e",
+    "cmd_len": 1756,
+    "cmd_head": "echo [V197D_BEGIN]\nH=/data/data/com.termux/files/home; B=$H/"
+  }
+}
