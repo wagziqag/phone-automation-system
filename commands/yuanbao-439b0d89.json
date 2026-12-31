@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W05G_BEGIN; echo CAP; timeout 10 adb shell \"pm path com.lx04.capsule; dumpsys package com.lx04.capsule 2>/dev/null|grep -E \\\"versionCode|versionName\\\"|head -3\"|base64 -w0; echo; echo MI9LINK; pgrep -af \"linkd.py|pcm_stream|llama-server\"|head -8|base64 -w0; echo; echo PORT; (timeout 8 ss -ltn 2>/dev/null||true)|grep -E \"18920|18901|18201\"|head -5|base64 -w0; echo; echo PCM; timeout 10 adb shell \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null; toybox md5sum /sdcard/MiKO/pcm.raw 2>/dev/null\"|base64 -w0; echo; echo FRIDA; timeout 8 adb shell \"pidof frida16; pidof com.xiaomi.micolauncher\"|base64 -w0; echo; echo YB_W05G_END; echo YB_W05G_SEND_END",
+  "cmd": "echo YB_W05G_BEGIN; echo CAP; timeout 10 adb shell \"pm path com.lx04.capsule; dumpsys package com.lx04.capsule 2>/dev/null|grep -E \\\"versionCode|versionName\\\"|head -3\"|base64 -w0; echo; echo MI9LINK; pgrep -af \"linkd.py|pcm_stream|llama-server\"|head -8|base64 -w0; echo; echo PORT; (timeout 8 ss -ltn 2>/dev/null||true)|grep -E \"18920|18901|18201\"|head -5|base64 -w0; echo; echo PCM; timeout 10 adb shell \"ls -l /sdcard/MiKO/pcm.raw 2>/dev/null; toybox md5sum /sdcard/MiKO/pcm.raw 2>/dev/null\"|base64 -w0; echo; echo FRIDA; timeout 8 adb shell \"pidof frida16; pidof com.xiaomi.micolauncher\"|base64 -w0; echo; echo YB_W05G_END; echo YB_W05G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:49:14Z",
+  "request_id": "439b0d89-65ec-45f3-8d2c-2f5de7e45f87"
+}
