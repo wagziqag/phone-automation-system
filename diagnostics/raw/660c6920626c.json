@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:07:49Z",
+  "schema_version": "2",
+  "cmd_id": "660c6920626c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "660c6920626c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199F_BEGIN]\n[PRE_MUX]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[SET_AMIC]\n[MUX_T1]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\n[W6]\n[LEVEL_T1]\nRMS 0.0 PEAK 0 N 16000\n[WAV_T1]\n12451884 2027-01-01 01:07:27.560000136\n[W4]\n[LEVEL_T2]\nRMS 0.0 PEAK 0 N 16000\n[RESTORE]\n[MUX_AFTER]\n17\tINT\t2\tPGA Capture Volume                       5 5\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[PS]\nroot         17682 17680    4296   2124 wait_for_avail a9edf3a8 S tinycap\n[LINKD]\n01:04:00 pcm 1800 frames (180s audio) from 192.168.43.103\n01:05:00 pcm 2400 frames (240s audio) from 192.168.43.103\n01:05:59 pcm 3000 frames (300s audio) from 192.168.43.103\n01:07:00 pcm 3600 frames (360s audio) from 192.168.43.103\n[CNT]\nWAKE=49\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:07:34Z",
+    "elapsed_ms": 12306,
+    "cmd_sha256": "6961b552f881fb9e",
+    "cmd_len": 1630,
+    "cmd_head": "echo [V199F_BEGIN]\nPY=\"LD_LIBRARY_PATH=/data/data/com.termux"
+  }
+}
