@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:55:21Z",
+  "schema_version": "2",
+  "cmd_id": "11b90641bb64",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "11b90641bb64",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186C_BEGIN]\nPYNAMES ['share/nano/python.nanorc']\nLIBS ['lib/pkgconfig/libngtcp2_crypto_ossl.pc', 'lib/pkgconfig/libssl.pc', 'lib/pkgconfig/openssl.pc', 'lib/ossl-modules/', 'lib/ossl-modules/legacy.so', 'lib/libngtcp2_crypto_ossl.so', 'lib/libssl.so.3']\nBIN_PY []\nHAS_USR 0 TOTAL 3764\n[MI9_DEBS]\n89276132 /data/data/com.termux/files/home/kotlinc_dl/kotlin_2.5.0_all.deb\n28906002 /data/data/com.termux/files/home/zt-src/app/src/main/cpp/bootstrap-arm.zip\n[MI9_APTCACHE]\n[BOOT32]\n#!/system/bin/sh\n# magisk bootless root — 32bit (MT8167S / LX04)\nD=/data/data/com.termux/files/home/.rootboot\ncd \"$D\" || exit 1\nLOG=\"$D/root-up.log\"\n\necho \"[$(date '+%F %T')] boot32 start uid=$(id -u) selinux=$(getenforce)\" >> \"$LOG\"\n\n[ \"$(id -u)\" != \"0\" ] && { echo \"[$(date '+%F %T')] abort: not root\" >> \"$LOG\"; exit 1; }\n[ \"$(getenforce)\" != \"Permissive\" ] && setenforce 0\n\nfind_block() {\n  for BLOCK in \"$@\"; do\n    DEVICES=$(find /dev/block -type l -iname $BLOCK) 2>/dev/null\n    for DEVICE in $DEVICES; do\n      cd ${DEVICE%/*}\n      local BASENAME=\"${DEVICE##*/}\"\n      mv \"$BASENAME\" \".$BASENAME\"\n      cd -\n    done\n  done\n  typeset -l PARTNAME BLOCK\n  local FILELIST=$(grep -s PARTNAME= /sys/dev/block/*/uevent) 2>/dev/null\n  for uevent in $FILELIST; do\n    local PARTNAME=${uevent##*PARTNAME=}\n    for BLOCK in \"$@\"; do\n      if [ \"$BLOCK\" = \"$PARTNAME\" ]; then\n        local FNAME=${uevent%:*}\n        chmod 0 $FNAME\n      fi\n    done\n  done\n  return 0\n}\n\nSLOT=$(getprop ro.boot.slot_suffix)\nfind_block boot$SLOT\ncd \"$D\" || { setenforce 1; exit 1; }\n\nln -fs magiskinit magiskpolicy\nln -fs magiskinit magisk\n\n./magiskpolicy --live --magisk \"allow magisk * * *\"\nif [ ! -f /sbin/.init-stamp ]; then\n  mount | grep -qF rootfs\n  have_rootfs=$?\n  if [ $have_rootfs -eq 0 ]; then\n    mount -o rw,remount /\n    mkdir -p /root\n    chmod 750 /root\n[INSTALL]\n#!/data/data/com.termux/files/usr/bin/bash\n# 一键部署：补执行位 + 铺 boot loader\nset -e\nD=\"$(cd \"$(dirname \"$0\")\" && pwd)\"\nB=\"$HOME/.termux/boot\"\n\nchmod 755 \"$D/lx04-root.sh\"\n[ -f \"$D/mtk-su\" ] && chmod 755 \"$D/mtk-su\"\nmkdir -p \"$D/logs\" \"$D/state\" \"$B\"\n\nprintf '#!/data/data/com.termux/files/usr/bin/bash\\nbash \"$HOME/lx04-root/lx04-root.sh\" >/dev/null 2\nchmod 700 \"$B/00-lx04-boot.sh\"\n\necho \"== 部署完成 ==\"\nls -l \"$D\" \"$B\"\n[LXNET2]\nrc=127\n[LXNET3]\nrc=127\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:55:15Z",
+    "elapsed_ms": 5480,
+    "cmd_sha256": "4a831689168983c0",
+    "cmd_len": 1354,
+    "cmd_head": "echo [V186C_BEGIN]\npython3 - <<'PY'\nimport zipfile,glob,os,i"
+  }
+}
