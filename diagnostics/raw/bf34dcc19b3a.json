@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:08:22Z",
+  "schema_version": "2",
+  "cmd_id": "bf34dcc19b3a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bf34dcc19b3a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V180C_BEGIN]\n                JSONObject o = arr.optJSONObject(i);\n                if (o == null) continue;\n                String lb = o.optString(\"l\", \"\");\n                String tp = o.optString(\"t\", \"builtin\");\n                String tg = o.optString(\"g\", \"\");\n                if (lb.length() == 0) continue;\n                if (\"panel\".equals(tg)) continue;\n                out.add(new MenuItem(lb, tp, tg));\n            }\n        } catch (Throwable e) {\n            Bridge.log(c, \"menu load fail \" + e);\n        }\n        if (out.isEmpty()) return defaults(c);\n        return out;\n    }\n\n    static void save(Context c, List<MenuItem> items) {\n        try {\n            JSONArray arr = new JSONArray();\n            for (int i = 0; i < items.size(); i++) {\n                MenuItem it = items.get(i);\n                JSONObject o = new JSONObject();\n[SAVE]\n    }\n\n    static void savePos(Context c, int x, int y) {\n        sp(c).edit().putInt(KEY_X, x).putInt(KEY_Y, y).commit();\n    }\n\n    static void clearPos(Context c) {\n        sp(c).edit().remove(KEY_X).remove(KEY_Y).commit();\n    }\n}\n[ED578]\n        lp.topMargin = dp(8);\n        btn.setLayoutParams(lp);\n        return btn;\n    }\n\n    private void persist() {\n        MenuStore.save(this, items);\n        render();\n    }\n\n    private void render() {\n[RESET]\n90:    static void resetDefaults(Context c) {\n[SP]\ntotal 16\n-rw-rw---- 1 u0_a54 u0_a54 127 2026-12-31 10:14 WebViewChromiumPrefs.xml\n-rw-rw---- 1 u0_a54 u0_a54 119 2026-12-31 10:48 hot_pref.xml\n-rw-rw---- 1 u0_a54 u0_a54 171 2026-12-31 10:56 lx04l2d.xml\n-rw-rw---- 1 u0_a54 u0_a54 907 2026-12-31 10:56 lx04menu.xml\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:08:13Z",
+    "elapsed_ms": 327,
+    "cmd_sha256": "a30f388fafcc44ef",
+    "cmd_len": 401,
+    "cmd_head": "echo [V180C_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\nsed "
+  }
+}
