@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T15:15:09Z",
+  "schema_version": "2",
+  "cmd_id": "5bfdf442e20b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5bfdf442e20b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V196E_BEGIN]\n[GEN]\n45402\n[WAV]\nch 1 sr 16000 width 2 frames 22679\n[PUSH]\n/data/data/com.termux/files/home/probe_doubao.wav: 1 file pushed, 0 skipped. 91.7 MB/s (45402 bytes in 0.000s)\n[PRE_HB]\n{\"ts\":1798730094,\"rms\":6,\"peak\":30,\"quiet\":7049,\"thr\":200,\"floor\":60,\"ring\":\"6,6,6,6,6,6,6,6\",\"state\":\"gated\",\"paused\":false}\n[PRE_CNT]\nWAKE=49\n23:12:28 conn closed ('127.0.0.1', 48786)\n23:13:51 pcm 5400 frames (540s audio) from 192.168.43.103\n[PLAY]\nok\n[WAIT3]\n[HB_A]\n{\"ts\":1798730098,\"rms\":8,\"peak\":186,\"quiet\":7057,\"thr\":200,\"floor\":60,\"ring\":\"8,7,27,69,64,50,6,6\",\"state\":\"gated\",\"paused\":false}\n[WAIT4]\n[HB_B]\n{\"ts\":1798730102,\"rms\":5,\"peak\":29,\"quiet\":7065,\"thr\":200,\"floor\":60,\"ring\":\"5,6,6,5,6,6,6,7\",\"state\":\"gated\",\"paused\":false}\n[POST_CNT]\nWAKE=49\nASRPOLLERR=55\n[LINKD]\n23:11:54 pcm 4800 frames (480s audio) from 192.168.43.103\n23:12:25 conn from ('127.0.0.1', 48786)\n23:12:26 WAKE_ASR 豆豆豆包\n23:12:26 SAYWAKE -> 在\n23:12:26 conn err [Errno 104] Connection reset by peer\n23:12:26 conn closed ('192.168.43.103', 53732)\n23:12:26 LX EV PLAY 262\n23:12:28 conn err [Errno 104] Connection reset by peer\n23:12:28 conn closed ('127.0.0.1', 48786)\n23:13:51 pcm 5400 frames (540s audio) from 192.168.43.103\n[WAKE_TAIL]\n18:26:21 SAYWAKE -> 在\n18:26:22 LX EV PLAY 1139\n23:12:26 WAKE_ASR 豆豆豆包\n23:12:26 SAYWAKE -> 在\n23:12:26 LX EV PLAY 262\n[PCMLOG]\n21:31:23 ROLE sent PLAYER\n22:50:21 === pcm_stream connected ===\n22:50:21 ROLE sent PLAYER\n23:12:25 PLAY cached 0.26s 在\n[RAW]\n254479744\n[PS]\nroot         15445 15444   17876  11592 hrtimer_nanosleep a7196068 S python3\nroot         17089 17088   12500   9112 hrtimer_nanosleep adae8068 S python3\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T15:15:05Z",
+    "elapsed_ms": 10369,
+    "cmd_sha256": "001c5435ad6f1366",
+    "cmd_len": 1751,
+    "cmd_head": "echo [V196E_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
