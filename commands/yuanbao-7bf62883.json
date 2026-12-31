@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB11_BEGIN; echo HOTDIR; adb -s 192.168.43.103:5555 shell cat /sdcard/MiKO/hot_dir 2>/dev/null | head -c 300; echo; echo HOT18922; /data/data/com.termux/files/usr/bin/python3 -c 'import urllib.request as u;print(u.urlopen(\"http://192.168.43.166:18922/\",timeout=2).read()[:120])' 2>&1 | head -2; echo CAPLOG; adb -s 192.168.43.103:5555 shell tail -10 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | cut -c1-140; echo SRCHOT; grep -n 'hot_dir\\|page\\|reload' /data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -18 | cut -c1-150; echo BAK; adb -s 192.168.43.103:5555 shell 'cd /sdcard/Android/data/com.lx04.capsule/files/res/; cp -p config.json config.json.bak_YB_SB11; ls -l config.json*' 2>&1 | head -5; echo YB_SB11_END; echo YB_SB11_SEND_END",
+  "cmd": "echo YB_SB11_BEGIN; echo HOTDIR; adb -s 192.168.43.103:5555 shell cat /sdcard/MiKO/hot_dir 2>/dev/null | head -c 300; echo; echo HOT18922; /data/data/com.termux/files/usr/bin/python3 -c 'import urllib.request as u;print(u.urlopen(\"http://192.168.43.166:18922/\",timeout=2).read()[:120])' 2>&1 | head -2; echo CAPLOG; adb -s 192.168.43.103:5555 shell tail -10 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | cut -c1-140; echo SRCHOT; grep -n 'hot_dir\\|page\\|reload' /data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -18 | cut -c1-150; echo BAK; adb -s 192.168.43.103:5555 shell 'cd /sdcard/Android/data/com.lx04.capsule/files/res/; cp -p config.json config.json.bak_YB_SB11; ls -l config.json*' 2>&1 | head -5; echo YB_SB11_END; echo YB_SB11_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:43:36Z",
+  "request_id": "7bf62883-c350-417c-877a-b16df2c1aa94"
+}
