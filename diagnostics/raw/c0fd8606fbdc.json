@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:33:57Z",
+  "schema_version": "2",
+  "cmd_id": "c0fd8606fbdc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c0fd8606fbdc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V187H_BEGIN]\n[CAP_PS]\nu0_a54       26350   348 1312860 124820 SyS_epoll_wait b0726268 S com.lx04.capsule\n[SVC]\n  * ServiceRecord{9cb0a37 u0 com.lx04.capsule/.L2DOverlayService}\n    intent={cmp=com.lx04.capsule/.L2DOverlayService}\n    app=ProcessRecord{fe2aa91 26350:com.lx04.capsule/u0a54}\n[PORTS]\n   3: 672BA8C0:DEA4 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 958976 2 \n[STARTF]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[STARTS]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[WAIT]\n[HB1]\n{\"ts\":1798695222,\"rms\":3894,\"peak\":32768,\"quiet\":1,\"thr\":3300,\"floor\":1500,\"ring\":\"3894,1606,2005\",\"state\":\"active\",\"paused\":false}\n[SEG1]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006227.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006228.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006226.pcm\n[SVC1]\n  * ServiceRecord{a0fdf6 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{9cb0a37 u0 com.lx04.capsule/.L2DOverlayService}\n[RAW1]\n144000 2026-12-31 13:33:45.950000382\nseg2raw start last=6225 total=13\nseg2raw seg=6226 bytes=48000\nseg2raw seg=6227 bytes=48000\nseg2raw seg=6228 bytes=48000\n[LINKD1]\n13:15:30 conn closed ('127.0.0.1', 45792)\n13:20:02 conn from ('127.0.0.1', 45968)\n13:20:02 conn closed ('127.0.0.1', 45968)\n13:20:02 conn from ('192.168.43.103', 57052)\n13:20:02 conn closed ('192.168.43.103', 57052)\n[MI9_LXREC]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:33:49Z",
+    "elapsed_ms": 9776,
+    "cmd_sha256": "4430de846e460e3b",
+    "cmd_len": 1401,
+    "cmd_head": "echo [V187H_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx0"
+  }
+}
