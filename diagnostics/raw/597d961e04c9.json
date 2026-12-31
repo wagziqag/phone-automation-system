@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:03:14Z",
+  "schema_version": "2",
+  "cmd_id": "597d961e04c9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "597d961e04c9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P116B_BEGIN\nMODULES\nlx04-overlay-gate lx04-tune miko-fennec-full \n---\nid=lx04-overlay-gate\nname=LX04 Overlay Gate\nversion=v1.0\ndescription=压制 systemui 的 ty=2006 全屏 SYSTEM_ALERT_WINDOW 层，解除 Fennec 扩展安装/授权点击拦截\nid=lx04-tune\nname=LX04 Tune (auto-root / no-update / su-clean / busybox)\nversion=v1.0\ndescription=一键固化：隐藏非 Magisk 的 /system/xbin/su、busybox 进 PATH、root_access=3、关闭更新检查。删除本模块并重启即回滚。\nid=miko-fennec-full\nname=MiKO Fennec 全屏固化\nversion=v1.0\ndescription=让 LX04 上的 Fennec 浏览器真正全屏：开机永久关闭标签栏(tab strip)、强制移动版布局、给 Fennec 单独开沉浸模式（隐藏状态栏/导航栏）。不改任何网页文件，不改浏览器数据内容。\nSERVICED\n/data/adb/post-fs-data.d/:\ntotal 0\n\n/data/adb/service.d/:\ntotal 32\n-rwxr-xr-x 1 root root  496 2026-12-29 21:07 98-lx-hook.sh.off\n-rwxr-xr-x 1 root root 1074 2026-12-29 17:15 99-lx-sayd.sh.bak_miko_v3.off1230\n-rwxr-xr-x 1 root root  501 2026-12-25 13:56 99-lx-sayd.sh.bak_s1.off1230\n-rwxr-xr-x 1 root root  704 2026-12-25 16:12 99-lx-sayd.sh.bak_s10.off1230\n-rwxr-xr-x 1 root root 1206 2026-12-29 17:15 99-lx-sayd.sh.off1230\n-rwxr-xr-x 1 root root  624 2026-12-23 13:44 99-lxvoice.sh\n-rwxr-xr-x 1 root root 1408 2026-12-10 13:49 99-lxvoice.sh.bak.20261210\n-rwxr-xr-x 1 root root 1990 2026-12-10 14:30 99-lxvoice.sh.bak.v7.1796884249\nBOOT\ngreen\n\n4636.53 4040.32\nYB_P116B_END\nYB_P116B_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:03:04Z",
+    "elapsed_ms": 762,
+    "cmd_sha256": "f10bb8beb78b48eb",
+    "cmd_len": 487,
+    "cmd_head": "echo YB_P116B_BEGIN; echo MODULES; timeout 10 adb exec-out \""
+  }
+}
