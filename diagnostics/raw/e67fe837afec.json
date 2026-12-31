@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:31:54Z",
+  "schema_version": "2",
+  "cmd_id": "e67fe837afec",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e67fe837afec",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V187G_BEGIN]\n[HB0]\n{\"ts\":1798691711,\"rms\":2,\"peak\":24,\"quiet\":15,\"thr\":200,\"floor\":60,\"ring\":\"2,2,15,0,9,9,9,8\",\"state\":\"zero\",\"paused\":false}\n[FIX1]\n[FIX2]\n[FIX3]\n[FIX4]\n[MUX]\n17\tINT\t2\tPGA Capture Volume                       5 5\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Analog MIC\n[WAIT]\n[HB1]\n{\"ts\":1798691711,\"rms\":2,\"peak\":24,\"quiet\":15,\"thr\":200,\"floor\":60,\"ring\":\"2,2,15,0,9,9,9,8\",\"state\":\"zero\",\"paused\":false}\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006223.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006224.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006225.pcm\n[RAW]\nseg2raw start last=6225 total=13\n[PCMLOG]\n13:15:21 === pcm_stream connected ===\n13:15:21 ROLE sent PLAYER\n[LINKD]\n13:15:22 conn from ('192.168.43.103', 56996)\n13:15:22 ROLE PLAYER <- 192.168.43.103:56996\n13:15:30 conn from ('127.0.0.1', 45792)\n13:15:30 conn closed ('127.0.0.1', 45792)\n13:20:02 conn from ('127.0.0.1', 45968)\n13:20:02 conn closed ('127.0.0.1', 45968)\n13:20:02 conn from ('192.168.43.103', 57052)\n13:20:02 conn closed ('192.168.43.103', 57052)\n[PCMF]\n14:06:51 pcm 4800 frames (480s audio) from 192.168.43.103\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\n[EP]\n18911=200 18917=200 \nEND\n",
+    "stderr": "ls: cannot access '/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_*.pcm': No such file or directory\n",
+    "timestamp": "2026-12-31T05:31:47Z",
+    "elapsed_ms": 9240,
+    "cmd_sha256": "e3ca0f60fbd2e511",
+    "cmd_len": 1477,
+    "cmd_head": "echo [V187G_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx0"
+  }
+}
