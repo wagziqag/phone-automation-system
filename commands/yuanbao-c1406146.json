@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W06C_BEGIN; echo FWID; timeout 10 adb exec-out \"getprop ro.build.display.id; getprop ro.build.version.incremental; getprop ro.boot.flash.locked; getprop ro.boot.verifiedbootstate\"; echo PFD; timeout 10 adb exec-out \"ls -l /data/adb/post-fs-data.d/ 2>/dev/null\"; echo SELINUX; timeout 8 adb exec-out \"getenforce\"; echo MODMNT; timeout 10 adb exec-out \"ls /data/adb/modules/ 2>/dev/null; cat /data/adb/modules/lx04-overlay-gate/disable 2>/dev/null|head -2\"; echo YB_W06C_END; echo YB_W06C_SEND_END",
+  "cmd": "echo YB_W06C_BEGIN; echo FWID; timeout 10 adb exec-out \"getprop ro.build.display.id; getprop ro.build.version.incremental; getprop ro.boot.flash.locked; getprop ro.boot.verifiedbootstate\"; echo PFD; timeout 10 adb exec-out \"ls -l /data/adb/post-fs-data.d/ 2>/dev/null\"; echo SELINUX; timeout 8 adb exec-out \"getenforce\"; echo MODMNT; timeout 10 adb exec-out \"ls /data/adb/modules/ 2>/dev/null; cat /data/adb/modules/lx04-overlay-gate/disable 2>/dev/null|head -2\"; echo YB_W06C_END; echo YB_W06C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:13:50Z",
+  "request_id": "c1406146-6372-4218-b815-52b589dff648"
+}
