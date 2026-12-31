@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T21:37:14Z",
+  "schema_version": "2",
+  "cmd_id": "06d8eb968d2e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "06d8eb968d2e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V200I_BEGIN]\n[FOCUS]\n    mFocusedApp=Token{6389789 ActivityRecord{3e73290 u0 com.xiaomi.micolauncher/.module.lockscreen.LockScreenA\n  mCurrentFocus=Window{946c3a8 u0 com.xiaomi.micolauncher/com.xiaomi.micolauncher.module.lockscreen.LockScreen\n[CAPPS]\nu0_a54       12590   349 1544656 219060 futex_wait_queue_me b26a2d9c S com.lx04.capsule\n[CAPACT]\n[HUDSTAT]\n6 2027-01-01 01:09:27.040000143\n[HUDVAL]\nidle\n\n[PULLLIP]\nfunction pullLip(){\n  try{\n    var x=new XMLHttpRequest();\n    x.open('GET','lip.json?t='+Date.now(),true);\n    x.onreadystatechange=function(){\n      if(x.readyState!==4) return;\n      if(x.status!==0&&x.status!==200){ _lipErr='s'+x.status; return; }\n      var L=null;\n      try{ L=JSON.parse(x.responseText); }catch(e){ _lipErr='p'+String(e.message).slice(0,16); return; }\n      if(!L||!L.ts) return;\n      _lipErr='';\n      if(L.ts===_lipSeen) return;\n      _lipSeen=L.ts;\n      var go=function(){\n        if(L.stop){ window.MiKO.stop(); }\n        else if(L.levels&&L.levels.length){ window.MiKO.talk(L.levels,L.fps||20); }\n      };\n[CTLDUMP]\n{\"ok\":false,\"err\":\"no_root\"}\n[LIPAPI]\n{\"seq\":4,\"fps\":20,\"pos\":2052,\"n\":48,\"levels\":[0.072,0.028,0.52,0.781,0.89,0.571,0.218,0.148,0.551,0.95,0.95,0.\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T21:37:08Z",
+    "elapsed_ms": 1475,
+    "cmd_sha256": "88139eac4f1be823",
+    "cmd_len": 1020,
+    "cmd_head": "echo [V200I_BEGIN]\nRES=/sdcard/Android/data/com.lx04.capsule"
+  }
+}
