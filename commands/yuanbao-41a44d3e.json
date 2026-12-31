@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S4H_BEGIN; echo ZTLS; timeout 12 adb exec-out 'ls -lt /sdcard/MiKO/ | head -22'; echo SEGCNT; timeout 12 adb exec-out 'ls /sdcard/MiKO/seg_*.pcm 2>/dev/null | wc -l; ls /sdcard/MiKO/seg2raw* 2>/dev/null'; echo LOGS; timeout 12 adb exec-out 'echo SEG2RAW; tail -4 /sdcard/MiKO/seg2raw_v2.log; echo TINYCAP; cat /sdcard/MiKO/tinycap.log; echo LXMIC; cat /sdcard/MiKO/lxmic.log; echo VOICED; tail -4 /sdcard/MiKO/voiced.log' | base64 -w0; echo; echo GATEDEF; grep -nE 'gain|thr|floor|default|add_argument|state|active|rms' $HOME/mic_upstream_bridge.py | tail -22 | cut -c1-95; echo YB_S4H_END; echo YB_S4H_SEND_END",
+  "cmd": "echo YB_S4H_BEGIN; echo ZTLS; timeout 12 adb exec-out 'ls -lt /sdcard/MiKO/ | head -22'; echo SEGCNT; timeout 12 adb exec-out 'ls /sdcard/MiKO/seg_*.pcm 2>/dev/null | wc -l; ls /sdcard/MiKO/seg2raw* 2>/dev/null'; echo LOGS; timeout 12 adb exec-out 'echo SEG2RAW; tail -4 /sdcard/MiKO/seg2raw_v2.log; echo TINYCAP; cat /sdcard/MiKO/tinycap.log; echo LXMIC; cat /sdcard/MiKO/lxmic.log; echo VOICED; tail -4 /sdcard/MiKO/voiced.log' | base64 -w0; echo; echo GATEDEF; grep -nE 'gain|thr|floor|default|add_argument|state|active|rms' $HOME/mic_upstream_bridge.py | tail -22 | cut -c1-95; echo YB_S4H_END; echo YB_S4H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:11:10Z",
+  "request_id": "41a44d3e-febc-48cd-be05-0cc92e06b769"
+}
