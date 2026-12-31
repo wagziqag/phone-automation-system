@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:35:29Z",
+  "schema_version": "2",
+  "cmd_id": "8640b2cb9c74",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8640b2cb9c74",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S2C_BEGIN\nMIPORT\n19050 / 404 {\"err\":\"no\"}\n18901 /health 200 {\"ok\": true, \"alive_tiers\": [\"tier0-dsh\", \"tier3-llm7\", \"tier3-pollinations\", \"tier3-ovh\"], \"tiers\": [{\"name\": \"tier0-dsh\", \"enabled\": true,\n18201 /health 200 {\"status\":\"ok\"}\n18931 /health 200 {\"ok\": true, \"svc\": \"worldd\", \"v\": 2, \"rev\": 1798734827, \"chars\": 1, \"objs\": 0}\n18915 /health 200 {\"kokoro\": true, \"cfg\": {\"mode\": \"auto\", \"max\": 6, \"sid\": 11, \"threads\": 4}, \"err\": null}\n18914 /health 200 {\"ok\": true, \"svc\": \"lx04-asrd\", \"ver\": 3, \"port\": 18914, \"model\": \"paraformer-zh-small\", \"src\": \"capsule-seg\", \"pcm\": \"/sdcard/Android/data\n18919 /health 200 ok\nLOGS\nLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgICA0NTM3MzkgSmFuICAxIDAwOjM1IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL21pa29fZ3cubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgMzg4MjE1IEphbiAgMSAwMDozNSAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9taWtvX2d3NC5sb2cKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgMjk5NDQxNjcgSmFuICAxIDAwOjM1IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL21pY19icmlkZ2VfcnVuLmxvZwotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAgIDEzOTA2MyBKYW4gIDEgMDA6MzQgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvbGlua2QubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgICA4MjA2IEphbiAgMSAwMDozMyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9idWJmZWVkX2Jvb3QubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgICAgIDU2IERlYyAzMSAyMzo1MiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9taWtvX2NhbXJlbGF5LmxvZwotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAgICAgMjEwOSBEZWMgMzEgMjM6NDggL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvbWlrb19nd193YXRjaC5sb2cKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgICAgNjI0OTggRGVjIDMxIDEyOjIxIC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL19jYXAubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgICAyMjE4IERlYyAzMSAxMTozNiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9saXBzcnYubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgICAgODkyIERlYyAzMSAxMTozMyAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS90YWxrZC5sb2cKLXJ3LS0tLS0tLS4gMSB1MF9hMjY0IHUwX2EyNjQgICAgMTI3NTAgRGVjIDMxIDA5OjQ4IC9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lL3dvcmxkZF9ib290LmxvZwotcnctLS0tLS0tLiAxIHUwX2EyNjQgdTBfYTI2NCAgICAgIDYyMiBEZWMgMzEgMDY6MjYgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Z3X3YxMDlfYnVpbGQubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgIDQ5MDU5IERlYyAzMSAwNTozMiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9hdXRvc3RhcnQtc2VydmljZXMubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgMTM3NzAyIERlYyAzMSAwNTozMiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9nYW1lX2Jvb3QubG9nCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0ICAgIDY0OTEzIERlYyAzMSAwNTozMiAvZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9vbW5pX2dhdGV3YXkubG9nCg==\nLINKDTAIL\nMjM6MzQ6NDkgcGNtIDEzMjAwIGZyYW1lcyAoMTMyMHMgYXVkaW8pIGZyb20gMTkyLjE2OC40My4xMDMKMjM6MzY6MjYgcGNtIDEzODAwIGZyYW1lcyAoMTM4MHMgYXVkaW8pIGZyb20gMTkyLjE2OC40My4xMDMKMjM6Mzg6MDQgcGNtIDE0NDAwIGZyYW1lcyAoMTQ0MHMgYXVkaW8pIGZyb20gMTkyLjE2OC40My4xMDMKMjM6Mzk6NDAgcGNtIDE1MDAwIGZyYW1lcyAoMTUwMHMgYXVkaW8pIGZyb20gMTkyLjE2OC40My4xMDMKMjM6NDE6MTggcGNtIDE1NjAwIGZyYW1lcyAoMTU2MHMgYXVkaW8pIGZyb20gMTkyLjE2OC40My4xMDMKMjM6NDI6NTUgcGNtIDE2MjAwIGZyYW1lcyAoMTYyMHMgYXVkaW8pIGZyb20gMTkyLjE2OC40My4xMDMKMDA6MzI6NDQgY29ubiBmcm9tICgnMTI3LjAuMC4xJywgNDUyNDApCjAwOjMyOjQ0IGNvbm4gY2xvc2VkICgnMTI3LjAuMC4xJywgNDUyNDApCjAwOjMzOjI2IGNvbm4gZnJvbSAoJzEyNy4wLjAuMScsIDQ1MzgyKQowMDozMzoyNiBjb25uIGNsb3NlZCAoJzEyNy4wLjAuMScsIDQ1MzgyKQowMDozNDozMSBjb25uIGZyb20gKCcxMjcuMC4wLjEnLCA0NTY0MCkKMDA6MzQ6MzEgY29ubiBjbG9zZWQgKCcxMjcuMC4wLjEnLCA0NTY0MCkK\nDEVBUS\n\nYB_S2C_END\nYB_S2C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:35:23Z",
+    "elapsed_ms": 222,
+    "cmd_sha256": "30bdd2a82485d927",
+    "cmd_len": 987,
+    "cmd_head": "echo YB_S2C_BEGIN; echo MIPORT; echo aW1wb3J0IGh0dHAuY2xpZW5"
+  }
+}
