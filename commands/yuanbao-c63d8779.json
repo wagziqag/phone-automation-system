@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo V189D; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; tail -n 2 /sdcard/MiKO/voiced.log 2>/dev/null; ls /data/local/tmp/voiced.py 2>/dev/null; ps -A | grep python3 | grep -v grep\" | cut -c1-170; echo END",
+  "cmd": "echo V189D; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null; tail -n 2 /sdcard/MiKO/voiced.log 2>/dev/null; ls /data/local/tmp/voiced.py 2>/dev/null; ps -A | grep python3 | grep -v grep\" | cut -c1-170; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:18:54Z",
+  "request_id": "c63d8779-6fa2-4d1d-a19f-7cdee8f5901c"
+}
