@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:00:53Z",
+  "schema_version": "2",
+  "cmd_id": "b5318a9303a2",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b5318a9303a2",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P116A_BEGIN\nDEV\n11\n30\narm64-v8a,armeabi-v7a,armeabi\naarch64\nMemTotal:        7678820 kB\nMemAvailable:    1783048 kB\nDF\nFilesystem                Size  Used Avail Use% Mounted on\n.magisk/block/system_root 3.3G  3.2G   83M  98% /system/bin/ziptool\n/dev/block/sda31          226G  170G   56G  76% /data/user/0\nWVPKG\npackage:/system/app/webview/webview.apk\n    versionCode=316409800 minSdk=21 targetSdk=27\n    versionName=61.0.3163.98\n    firstInstallTime=2019-01-01 08:00:00\nWVUPD\nCurrent WebView Update Service state\n  Fallback logic enabled: true\n  Multiprocess enabled: false\n  Current WebView package (name, version): (com.android.webview, 61.0.3163.98)\n  Minimum WebView version code: 316409800\n  Number of relros started: 1\n  Number of relros finished: 1\n  WebView package dirty: false\n  Any WebView package installed: true\n  Preferred WebView package (name, version): (com.android.webview, 61.0.3163.98)\n  WebView packages:\n    Valid package com.android.webview (versionName: 61.0.3163.98, versionCode: 316409800, targetSdkVersion: 27) is  installed/enabled for all users\nPROP\nYB_P116A_END\nYB_P116A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:00:45Z",
+    "elapsed_ms": 1988,
+    "cmd_sha256": "0fd90c626bbc28a3",
+    "cmd_len": 593,
+    "cmd_head": "echo YB_P116A_BEGIN; echo DEV; getprop ro.build.version.rele"
+  }
+}
