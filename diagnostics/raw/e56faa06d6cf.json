@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:04:09Z",
+  "schema_version": "2",
+  "cmd_id": "e56faa06d6cf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e56faa06d6cf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199D_BEGIN]\n[WAIT65]\n[WAV]\n5840940 2027-01-01 01:04:00.960000124\n[LEVEL]\nRMS 0.0 PEAK 0 N 16000\n[PCMF]\n23:42:55 pcm 16200 frames (1620s audio) from 192.168.43.103\n01:02:00 pcm 600 frames (60s audio) from 192.168.43.103\n01:02:59 pcm 1200 frames (120s audio) from 192.168.43.103\n01:04:00 pcm 1800 frames (180s audio) from 192.168.43.103\n[LINKD]\n00:42:12 conn from ('127.0.0.1', 47430)\n00:42:12 conn closed ('127.0.0.1', 47430)\n00:56:56 conn from ('127.0.0.1', 37536)\n00:56:56 conn closed ('127.0.0.1', 37536)\n01:01:02 conn from ('192.168.43.103', 44218)\n01:02:00 pcm 600 frames (60s audio) from 192.168.43.103\n01:02:59 pcm 1200 frames (120s audio) from 192.168.43.103\n01:04:00 pcm 1800 frames (180s audio) from 192.168.43.103\n[CNT]\nWAKE=49\nASRPOLLERR=55\n[ROLE]\n21\n[POST_PS]\nroot         17682 17680    4296   2124 wait_for_avail a9edf3a8 S tinycap\n[POST_MUX]\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[CONN]\n   4: 672BA8C0:ABE0 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 8396\n   5: 672BA8C0:ACBA A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 2509\n[KWSMODEL]\n[LXLOG]\n01:01:01 connected\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:04:04Z",
+    "elapsed_ms": 66817,
+    "cmd_sha256": "fd5ef289f3c24530",
+    "cmd_len": 1532,
+    "cmd_head": "echo [V199D_BEGIN]\nH=/data/data/com.termux/files/home\necho ["
+  }
+}
