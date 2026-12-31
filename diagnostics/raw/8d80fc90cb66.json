@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:30:36Z",
+  "schema_version": "2",
+  "cmd_id": "8d80fc90cb66",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8d80fc90cb66",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V197A_BEGIN]\n[ZT_PKG]\npackage:com.termux.api\npackage:com.termux.boot\npackage:com.termux.tasker\npackage:com.termux\n[ZT_PY]\n-rwxr-xr-x 1 u0_a44 u0_a44 3252 2026-12-20 07:18 /data/data/com.termux/files/usr/bin/python3\nPython 3.14.11\n[ZT_PS]\nu0_a44        1073   349 1184136  67156 SyS_epoll_wait b26d3268 S com.termux\n[ZT_SCRIPTS]\n-rw-rw-rw- 1 root root 4241 2026-12-31 22:50 /data/local/tmp/pcm_stream.py\n-rw-rw-rw- 1 root root  690 2026-12-30 13:02 /data/local/tmp/pcmd.sh\n-rw-rw-rw- 1 root root 1708 2026-12-31 22:54 /data/local/tmp/seg2raw_v2.py\n-rw-rw-rw- 1 root root  959 2026-12-31 14:35 /data/local/tmp/voiced.py\n[ZT_BOOT]\ntotal 24\n-rw-r--r-- 1 u0_a44 u0_a44 442 2026-12-31 05:43 00-mouth.sh\n-rw-r--r-- 1 u0_a44 u0_a44 133 2026-12-31 05:43 00-rootboot.sh\n-rw-r--r-- 1 u0_a44 u0_a44 217 2026-12-31 05:43 60-lx-voice.sh\n-rw-r--r-- 1 u0_a44 u0_a44 565 2026-12-31 05:43 70-lx-mqtt.sh\n-rw-r--r-- 1 u0_a44 u0_a44 565 2026-12-31 05:43 70-lx-mqtt.sh.bak_broker_20261220\n-rw-r--r-- 1 u0_a44 u0_a44 831 2026-12-31 14:56 80-lx-voicechain.sh\n[SRC_SEGDIR]\n2:# V194: seg_*.pcm -> pcm.raw, realtime, rotation-safe, stale-remnant-safe\n4:D=\"/sdcard/Android/data/com.lx04.capsule/files/pcm\"\n5:RAW=\"/sdcard/MiKO/pcm.raw\"\n10:        for p in glob.glob(D+\"/seg_*.pcm\"):\n11:            m=re.search(r\"seg_(\\d+)\\.pcm\",p)\n13:                try:o.append((int(m.group(1)),p,os.path.getsize(p)))\n19:    return [x for x in cur if t-os.path.getmtime(x[1])<FRESH]\n21:print(\"seg2raw v3 start last=%d total=%d\"%(last,len(init)),flush=True)\n31:            if not os.path.exists(p) or sz<32000:\n40:            with open(RAW,\"ab\") as f:\n44:            print(\"seg2raw seg=%d bytes=%d\"%(n,len(bs)),flush=True)\n46:        print(\"seg2raw loop err %r\"%e,flush=True)\n[SRC_RAW]\n3:HOST = '192.168.43.166'\n4:PORT = 18920\n5:RAW = '/sdcard/MiKO/pcm.raw'\n11:ROLE = 'ROLE PLAYER\\n'\n[CAP_SVC]\n  * ServiceRecord{c69606b u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5278c5d u0 com.lx04.capsule/.L2DOverlayService}\n[CAP_HB]\n[CAP_SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_010503.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_010501.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_010502.pcm\n24\n[CAP_ASRC]\n9\n[WEBVIEW_RES]\ntotal 11292\n-rw-rw---- 1 u0_a54 sdcard_rw 5714724 2026-12-31 23:40 avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw  111443 2026-12-31 11:35 avatar.html.bak\n-rw-rw---- 1 u0_a54 sdcard_rw 5711666 2026-12-31 23:34 avatar.html.bak_b2\n-rw-rw---- 1 u0_a54 sdcard_rw      22 2026-12-31 13:36 boot.json\n-rw-rw---- 1 u0_a54 sdcard_rw     630 2026-12-31 12:12 config.json\n-rw-rw---- 1 u0_a54 sdcard_rw     211 2026-12-31 13:04 lip.json\n-rw-rw---- 1 u0_a54 sdcard_rw    1137 2026-12-31 13:29 probe2.html\n[WEBVIEW_EP]\nLX18911=200 LX18916=000 LX18917=200 \n[MI9_EP]\n18901=200 18914=200 18915=200 18918=200 18919=200 19050=200 18201=200 \n[LINKD]\n23:34:49 pcm 13200 frames (1320s audio) from 192.168.43.103\n23:36:26 pcm 13800 frames (1380s audio) from 192.168.43.103\n23:38:04 pcm 14400 frames (1440s audio) from 192.168.43.103\n23:39:40 pcm 15000 frames (1500s audio) from 192.168.43.103\n23:41:18 pcm 15600 frames (1560s audio) from 192.168.43.103\n23:42:55 pcm 16200 frames (1620s audio) from 192.168.43.103\n[PCMF]\n23:39:40 pcm 15000 frames (1500s audio) from 192.168.43.103\n23:41:18 pcm 15600 frames (1560s audio) from 192.168.43.103\n23:42:55 pcm 16200 frames (1620s audio) from 192.168.43.103\n[CNT]\nWAKE=49\nASRPOLLERR=55\n[RAW]\n304209920 2026-12-31 23:43:42.460000305\n[CONN]\n[UP]\n118.58 102.55\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:30:33Z",
+    "elapsed_ms": 11049,
+    "cmd_sha256": "a30a7cd6337f56b1",
+    "cmd_len": 2658,
+    "cmd_head": "echo [V197A_BEGIN]\nH=/data/data/com.termux/files/home; P=/da"
+  }
+}
