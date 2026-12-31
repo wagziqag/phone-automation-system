@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116S_BEGIN; aapt2 dump xmltree --file res/xml/config_webview_packages.xml $HOME/wvprobe/framework-res.apk 2>&1|head -24|cut -c1-130|base64 -w0; echo; echo YB_P116S_END; echo YB_P116S_SEND_END",
+  "cmd": "echo YB_P116S_BEGIN; aapt2 dump xmltree --file res/xml/config_webview_packages.xml $HOME/wvprobe/framework-res.apk 2>&1|head -24|cut -c1-130|base64 -w0; echo; echo YB_P116S_END; echo YB_P116S_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:28:27Z",
+  "request_id": "fcd19fe2-ca81-457e-bcf9-3716a03a5b8e"
+}
