@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V184M_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [PS0]; timeout 6 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -3 | cut -c1-96\necho [FOCUS0]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-100\necho [STARTFG]; timeout 8 adb shell \"am start-foreground-service -n $P/.L2DOverlayService\" 2>&1 | tail -2\necho [STARTSV]; timeout 8 adb shell \"am startservice -n $P/.VoiceService\" 2>&1 | tail -1\nsleep 7\necho [PS1]; timeout 6 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -3 | cut -c1-96\necho [EP]; for p in 18917 18911 18916; do timeout 3 curl -s -o /dev/null -w \"$p=%{http_code} \" --max-time 2 http://192.168.43.103:$p/health; done; echo\necho [LOG]; timeout 6 adb shell \"tail -n 16 $F\" 2>/dev/null | cut -c1-100\necho [BCAST]; timeout 8 adb shell \"am broadcast -a com.lx04.capsule.WINCFG\" 2>&1 | tail -2; sleep 2\necho [WINCFG]; timeout 6 adb shell \"grep -iE 'wincfg|win=' $F | tail -8\" 2>/dev/null | cut -c1-104\necho END",
+  "cmd": "echo [V184M_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [PS0]; timeout 6 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -3 | cut -c1-96\necho [FOCUS0]; timeout 8 adb shell \"dumpsys window | grep mCurrentFocus\" 2>/dev/null | head -1 | cut -c1-100\necho [STARTFG]; timeout 8 adb shell \"am start-foreground-service -n $P/.L2DOverlayService\" 2>&1 | tail -2\necho [STARTSV]; timeout 8 adb shell \"am startservice -n $P/.VoiceService\" 2>&1 | tail -1\nsleep 7\necho [PS1]; timeout 6 adb shell \"ps -A | grep $P | grep -v grep\" 2>/dev/null | head -3 | cut -c1-96\necho [EP]; for p in 18917 18911 18916; do timeout 3 curl -s -o /dev/null -w \"$p=%{http_code} \" --max-time 2 http://192.168.43.103:$p/health; done; echo\necho [LOG]; timeout 6 adb shell \"tail -n 16 $F\" 2>/dev/null | cut -c1-100\necho [BCAST]; timeout 8 adb shell \"am broadcast -a com.lx04.capsule.WINCFG\" 2>&1 | tail -2; sleep 2\necho [WINCFG]; timeout 6 adb shell \"grep -iE 'wincfg|win=' $F | tail -8\" 2>/dev/null | cut -c1-104\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T04:13:37Z",
+  "request_id": "ccbf035d-2b6c-4b36-828a-234e1c36b68d"
+}
