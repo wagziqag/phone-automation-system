@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179H_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; H=/sdcard/MiKO/hot\necho [PUSHV1]; timeout 30 adb push $HOME/capsule/files/res/config.json $H/config.json 2>&1 | tail -1\necho [CFG]; timeout 6 adb shell \"cat $H/config.json\" 2>/dev/null | cut -c1-130\necho [TAPS]; timeout 5 adb shell input tap 45 399 2>/dev/null; sleep 1; timeout 5 adb shell input tap 30 266 2>/dev/null; sleep 1; timeout 5 adb shell input tap 84 133 2>/dev/null; sleep 2\necho [LOG]; timeout 6 adb shell \"grep -iE 'dyncfg|menu show|hot reload' $F | tail -10\" 2>/dev/null\necho [WIN]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho END",
+  "cmd": "echo [V179H_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; H=/sdcard/MiKO/hot\necho [PUSHV1]; timeout 30 adb push $HOME/capsule/files/res/config.json $H/config.json 2>&1 | tail -1\necho [CFG]; timeout 6 adb shell \"cat $H/config.json\" 2>/dev/null | cut -c1-130\necho [TAPS]; timeout 5 adb shell input tap 45 399 2>/dev/null; sleep 1; timeout 5 adb shell input tap 30 266 2>/dev/null; sleep 1; timeout 5 adb shell input tap 84 133 2>/dev/null; sleep 2\necho [LOG]; timeout 6 adb shell \"grep -iE 'dyncfg|menu show|hot reload' $F | tail -10\" 2>/dev/null\necho [WIN]; timeout 6 adb shell \"dumpsys window | grep -c $P\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:51:13Z",
+  "request_id": "c1164039-dfb5-4982-8dec-b277af57ce21"
+}
