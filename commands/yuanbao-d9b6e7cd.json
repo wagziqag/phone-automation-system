@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V178C_BEGIN]\nP=com.lx04.capsule\necho [FLAGS]; timeout 5 adb shell \"ls -l /sdcard/MiKO/\" 2>/dev/null\necho [A11Y]; timeout 5 adb shell settings get secure enabled_accessibility_services 2>/dev/null\necho [WINLIST]; timeout 6 adb shell \"dumpsys window | grep -E '^  Window #' | grep -i capsule | head -8\" 2>/dev/null | cut -c1-95\necho [SVC]; timeout 6 adb shell \"dumpsys activity services $P 2>/dev/null | grep -E 'ServiceRecord|L2DOverlay|VoiceService' | head -8\" 2>/dev/null | cut -c1-95\necho END",
+  "cmd": "echo [V178C_BEGIN]\nP=com.lx04.capsule\necho [FLAGS]; timeout 5 adb shell \"ls -l /sdcard/MiKO/\" 2>/dev/null\necho [A11Y]; timeout 5 adb shell settings get secure enabled_accessibility_services 2>/dev/null\necho [WINLIST]; timeout 6 adb shell \"dumpsys window | grep -E '^  Window #' | grep -i capsule | head -8\" 2>/dev/null | cut -c1-95\necho [SVC]; timeout 6 adb shell \"dumpsys activity services $P 2>/dev/null | grep -E 'ServiceRecord|L2DOverlay|VoiceService' | head -8\" 2>/dev/null | cut -c1-95\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:05:59Z",
+  "request_id": "d9b6e7cd-a123-45b2-8c27-3ed9ffc1620d"
+}
