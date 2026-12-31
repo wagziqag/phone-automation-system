@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:02:29Z",
+  "schema_version": "2",
+  "cmd_id": "02c373d3a33f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "02c373d3a33f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186D_BEGIN]\n[PCMD]\n#!/system/bin/sh\n# LX04 侧 pcm_stream 自愈守护：只保「播放器」进程（S0 生命线）\n# 播放器是 SAY 的唯一消费者，它挂掉等于整条语音链失声。\nLOG=/sdcard/MiKO/pcmd.log\nPIDF=/sdcard/MiKO/pcm.pid\nENVF=\"LD_LIBRARY_PATH=/data/data/com.termux/files/usr/lib\"\nPY=/data/data/com.termux/files/usr/bin/python3\nwhile true; do\n  P=$(cat $PIDF 2>/dev/null)\n  alive=0\n  if [ -n \"$P\" ]; then\n    kill -0 $P 2>/dev/null && alive=1\n  fi\n  if [ $alive -eq 0 ]; then\n    setsid env $ENVF $PY /data/local/tmp/pcm_stream.py >> /sdcard/MiKO/pcm_run.log 2>&1 < /dev/n\n    echo $! > $PIDF\n    echo \"$(date +%H:%M:%S) respawn pid=$(cat $PIDF)\" >> $LOG\n  fi\n  sleep 5\ndone\n[LIP_CALLER]\n/data/data/com.termux/files/home/mi9_lip.py\n[FIX1_MTKSU]\ntotal 444\n-rw-rw-rw- 1 u0_a44 u0_a44   2385 2026-12-01 15:41 boot32.sh\n-rwx------ 1 u0_a44 u0_a44 382392 2026-12-01 15:13 magiskinit\n-rwx------ 1 u0_a44 u0_a44  60840 2026-12-01 15:13 mtk-su\n-rwx------ 1 u0_a44 u0_a44    763 2026-12-01 15:41 root-up.sh\n[FIX2_SKILL]\naskprobe.py pcm_stream.py pcmd.sh prime_lx_cache.py send_cmd.py sim_rt.py \n[FIX3_GW]\n[GW_ANCHOR] 1 DUP 0\n76:  \"linkd-18920|proc|linkd.py|python3 $H/linkd.py|linkd_boot.out\"\n[FIX4_BOOT]\nPackage com.termux.boot new state: enabled\n    User 0: ceDataInode=-4294723788 installed=true hidden=false suspended=false stopped=true not\n[EXEC_ROOTBOOT]\n[ROOTUP_LOG]\nSetting selinux_enforcing\nSwitched selinux to permissive\nstarting /system/bin/sh\nUID: 0  cap: 3fffffffff  selinux: permissive  \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:02:22Z",
+    "elapsed_ms": 26222,
+    "cmd_sha256": "248e73ee736a93ab",
+    "cmd_len": 2074,
+    "cmd_head": "echo [V186D_BEGIN]\nH=$HOME; L=/data/data/com.termux/files/ho"
+  }
+}
