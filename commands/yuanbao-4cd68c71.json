@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V184E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java\necho [FS]; sed -n '515,560p' $D | cut -c1-96\necho [WVNEW]; sed -n '1138,1156p' $D | cut -c1-96\necho [LPFIELD]; grep -nE 'private WindowManager.LayoutParams lp|lp =|root = new|wv = new|setContentView\\(root|wm.addView' $D | head -20 | cut -c1-96\necho END",
+  "cmd": "echo [V184E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java\necho [FS]; sed -n '515,560p' $D | cut -c1-96\necho [WVNEW]; sed -n '1138,1156p' $D | cut -c1-96\necho [LPFIELD]; grep -nE 'private WindowManager.LayoutParams lp|lp =|root = new|wv = new|setContentView\\(root|wm.addView' $D | head -20 | cut -c1-96\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T04:01:02Z",
+  "request_id": "4cd68c71-1340-4db3-bbb7-7ec9e07c96b9"
+}
