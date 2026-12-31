@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:07:43Z",
+  "schema_version": "2",
+  "cmd_id": "6ca0f0f1b914",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "6ca0f0f1b914",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V184I_BEGIN]\n[FIX] size_swap 1 init 3\n[RC] 2\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:494: error: class, interface, or enum expected\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:496: error: class, interface, or enum expected\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:501: error: class, interface, or enum expected\nCOMPILE FAILED rc=1 - abort\n[APK]\n[DEX]\nWinCfg=applyWinSize=wincfg=hot=保存窗口配置=click_through=webview_layer=END\n",
+    "stderr": "sha256sum: build/capsule.apk: No such file or directory\nls: cannot access 'build/capsule.apk': No such file or directory\ngrep: build/dex/classes.dex: No such file or directory\ngrep: build/dex/classes.dex: No such file or directory\ngrep: build/dex/classes.dex: No such file or directory\ngrep: build/dex/classes.dex: No such file or directory\ngrep: build/dex/classes.dex: No such file or directory\ngrep: build/dex/classes.dex: No such file or directory\n",
+    "timestamp": "2026-12-31T04:07:36Z",
+    "elapsed_ms": 1509,
+    "cmd_sha256": "94c519f8bdf024f5",
+    "cmd_len": 1484,
+    "cmd_head": "echo [V184I_BEGIN]\npython3 - <<'PY'\nimport os\nd=os.path.expa"
+  }
+}
