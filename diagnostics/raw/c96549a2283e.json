@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:06:42Z",
+  "schema_version": "2",
+  "cmd_id": "c96549a2283e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c96549a2283e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P116E_BEGIN\nSYSAPP\ndrwxr-xr-x 2 root root 4096 2019-01-01 08:00 webview\n---\nWVPROP\n\npackage:/system/app/webview/webview.apk=com.android.webview\nFWCFG\nLIB\n-rw-r--r-- 1 root root 16228 2019-01-01 08:00 /system/lib/libwebviewchromium_loader.so\n-rw-r--r-- 1 root root 20488 2019-01-01 08:00 /system/lib/libwebviewchromium_plat_support.so\nYB_P116E_END\nYB_P116E_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:06:33Z",
+    "elapsed_ms": 6820,
+    "cmd_sha256": "d218ac7a005ba4d1",
+    "cmd_len": 592,
+    "cmd_head": "echo YB_P116E_BEGIN; echo SYSAPP; timeout 10 adb exec-out \"l"
+  }
+}
