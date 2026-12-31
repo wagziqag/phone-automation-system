@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176I]; timeout 6 adb devices; echo [ID]; timeout 6 adb shell id; echo [RC] $?; echo [EP]; timeout 4 curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:18917/health; echo; echo END",
+  "cmd": "echo [V176I]; timeout 6 adb devices; echo [ID]; timeout 6 adb shell id; echo [RC] $?; echo [EP]; timeout 4 curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://192.168.43.103:18917/health; echo; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:12:52Z",
+  "request_id": "ef4a2811-c0b6-43af-b445-e1864b0bcea2"
+}
