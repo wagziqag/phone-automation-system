@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179F3_BEGIN]\necho [DEFAULTS]; sed -n '/static List<MenuItem> defaults/,/^    }/p' $HOME/capsule/src/com/lx04/capsule/MenuStore.java | grep 'new MenuItem' | cut -c1-70\ncd $HOME/capsule; PATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > build_run_v179.log 2>&1\necho [RC] $?; tail -7 build_run_v179.log\necho [APK]; sha256sum build/capsule.apk\necho [DEX]; for k in hot_dir preview world; do printf '%s ' $k; grep -ac \"$k\" build/dex/classes.dex; done\necho END",
+  "cmd": "echo [V179F3_BEGIN]\necho [DEFAULTS]; sed -n '/static List<MenuItem> defaults/,/^    }/p' $HOME/capsule/src/com/lx04/capsule/MenuStore.java | grep 'new MenuItem' | cut -c1-70\ncd $HOME/capsule; PATH=$PREFIX/bin:$PATH timeout 600 bash build8.sh > build_run_v179.log 2>&1\necho [RC] $?; tail -7 build_run_v179.log\necho [APK]; sha256sum build/capsule.apk\necho [DEX]; for k in hot_dir preview world; do printf '%s ' $k; grep -ac \"$k\" build/dex/classes.dex; done\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:30:18Z",
+  "request_id": "fa0cc6c5-fb45-4b54-9e04-7a9143a36721"
+}
