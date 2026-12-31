@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:09:12Z",
+  "schema_version": "2",
+  "cmd_id": "0e835b4f8154",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "0e835b4f8154",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V184J_BEGIN]\n[ERRZONE]\n            if(lp==null||wm==null||root==null) return;\n            int sw=getResources().getDisplayMetrics().widthPixels, sh=getResources().getDisplayM\n            int[] s=WinCfg.size(this,sw,sh);\n            if(s[0]>0&&s[1]>0){ lp.width=s[0]; lp.height=s[1]; }\n            if(WinCfg.flg(this,\"fullscreen\",0)==1){ lp.x=0; lp.y=0; }\n            if(wv!=null) wv.setLayerType(\"software\".equals(WinCfg.str(this,\"webview_layer\",\"hard\n            wm.updateViewLayout(root,lp);\n            Bridge.log(this,\"l2d \"+WinCfg.describe(this)+\" win=\"+lp.width+\"x\"+lp.height);\n        }catch(Throwable t){}\n    }\n    private final android.content.BroadcastReceiver winRx = new android.content.BroadcastReceive\n        public void onReceive(android.content.Context cc, android.content.Intent ii){\n            applyWinSize(); applyTouchMode(); Bridge.log(L2DOverlayService.this,\"l2d wincfg hot\"\n        }\n    };\n    }\n\n    /** PATCH50：有效缩放 = 用户缩放 与 屏高允许的最大值 取小。\n        卡片高 = 198dp*zoom，超过屏高就会被裁，这里直接把 zoom 夹到不超屏，实现\"人物自动适应 boot 大小\" */\n    /** PATCH70：对外暴露当前配置给页面读（唯一真源 = learn.json） */\n    public String cfgJson() {\n        try {\n            JSONObject j = readLearn();\n            return (j != null) ? j.toString() : \"{}\";\n        } catch (Throwable t) {\n            return \"{}\";\n        }\n    }\n\n    private float effZoom() {\n        float z = cfgZoom();\n        try {\n            int sh = getResources().getDisplayMetrics().heightPixels;\n            float max = (sh - dp(6)) / (float) dp(BASE_H_DP);\n            if (max < 0.3f) max = 0.3f;\n            if (z > max) z = max;\n[BRACES]\n73:    }\n82:    }\n93:    }\n106:    }\n116:    }\n126:    }\n159:    }\n205:    }\n234:    }\n256:    }\n277:    }\n282:    }\n311:    }\n341:    }\n388:    }\n417:    }\n432:    }\n442:    }\n463:            wm.updateViewLayout(root,lp); applyWinSize();\n465:        Bridge.log(this, \"l2d touch mode=\" + m);\n466:    }\n468:    private void applyWinSize(){\n479:    }\n480:    private final android.content.BroadcastReceiver winRx = new android.content.BroadcastRec\n482:            applyWinSize(); applyTouchMode(); Bridge.log(L2DOverlayService.this,\"l2d wincfg \n484:    };\n485:    }\n497:    }\n509:    }\n526:    }\n536:    }\n557:    }\n594:    }\n646:    }\n676:    }\n705:    }\n727:    }\n814:    }\n843:    }\n868:    }\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:09:05Z",
+    "elapsed_ms": 80,
+    "cmd_sha256": "8ab57343467c72db",
+    "cmd_len": 239,
+    "cmd_head": "echo [V184J_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DO"
+  }
+}
