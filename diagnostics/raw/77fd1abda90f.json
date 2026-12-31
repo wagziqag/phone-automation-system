@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:13:33Z",
+  "schema_version": "2",
+  "cmd_id": "77fd1abda90f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "77fd1abda90f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176I]\nList of devices attached\n\n[ID]\n[RC] 1\n[EP]\n000\nEND\n",
+    "stderr": "adb: no devices/emulators found\n",
+    "timestamp": "2026-12-31T01:13:26Z",
+    "elapsed_ms": 2111,
+    "cmd_sha256": "277a67327c68310a",
+    "cmd_len": 209,
+    "cmd_head": "echo [V176I]; timeout 6 adb devices; echo [ID]; timeout 6 ad"
+  }
+}
