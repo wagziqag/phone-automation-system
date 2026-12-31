@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V174A_BEGIN]\necho [CTL_LINES]; wc -l $HOME/capsule/src/com/lx04/capsule/CtlServer.java\necho [CTL_ROUTES]; grep -nE '\"/|contains|startsWith|equals|case |PORT|static final|reload|params|cfg|boot.json|File\\(' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -70\necho [L2D_CFG]; grep -nE 'boot.json|config|files/res|loadUrl|getAssets|file:///|reload|PORT|static final' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -50\necho [SRC_LIST]; ls $HOME/capsule/src/com/lx04/capsule/ | head -50\necho [B8_SRC]; grep -nE 'javac|find.*\\.java|SRC=|SRC ' $HOME/capsule/build8.sh | head -12\necho [RES]; timeout 8 adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null\" | head -25\necho [BOOTJSON]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json 2>/dev/null\"\necho [CFG]; timeout 6 curl -s --max-time 3 http://192.168.43.103:18917/cfg\necho [PARAMS]; timeout 6 curl -s --max-time 3 http://192.168.43.103:18917/params\necho [RELOAD_BODY]; timeout 6 curl -s --max-time 3 http://192.168.43.103:18917/reload\necho END",
+  "cmd": "echo [V174A_BEGIN]\necho [CTL_LINES]; wc -l $HOME/capsule/src/com/lx04/capsule/CtlServer.java\necho [CTL_ROUTES]; grep -nE '\"/|contains|startsWith|equals|case |PORT|static final|reload|params|cfg|boot.json|File\\(' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -70\necho [L2D_CFG]; grep -nE 'boot.json|config|files/res|loadUrl|getAssets|file:///|reload|PORT|static final' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -50\necho [SRC_LIST]; ls $HOME/capsule/src/com/lx04/capsule/ | head -50\necho [B8_SRC]; grep -nE 'javac|find.*\\.java|SRC=|SRC ' $HOME/capsule/build8.sh | head -12\necho [RES]; timeout 8 adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null\" | head -25\necho [BOOTJSON]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json 2>/dev/null\"\necho [CFG]; timeout 6 curl -s --max-time 3 http://192.168.43.103:18917/cfg\necho [PARAMS]; timeout 6 curl -s --max-time 3 http://192.168.43.103:18917/params\necho [RELOAD_BODY]; timeout 6 curl -s --max-time 3 http://192.168.43.103:18917/reload\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:03:16Z",
+  "request_id": "9841264e-6534-498b-9227-93d0bbdb921d"
+}
