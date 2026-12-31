@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:12:37Z",
+  "schema_version": "2",
+  "cmd_id": "fc8b3719e928",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fc8b3719e928",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V178G_BEGIN]\n[HIT] 1 boolean doPill = false;\n[HIT] 1 doPill = pj.has(\"pill\") && pj.optInt(\"\n[HIT] 1 if (!(pjV.has(\"pill\") && pjV.optInt(\"p\n[ANCHOR_A] 1\n[ANCHOR_B] 1\n[CHK] pillMounted() 2\n[CHK] a11y pill owns overlay 1\n[A_LINES] 461 [B_LINES] 1504\n[RC] 0\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 394652\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 402493 Dec 31 10:12 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\n1f33f29f8618ab812ced4db82ab12e9b5abcb82a0fbee463a94c979689dfc1bd  build/capsule.apk\n[DEX]\npillMounted 1\nowns_overlay 0\npill_ok 0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:12:33Z",
+    "elapsed_ms": 13109,
+    "cmd_sha256": "fefe687ae5e40ace",
+    "cmd_len": 2182,
+    "cmd_head": "echo [V178G_BEGIN]\nH=$HOME; D=$H/capsule\ncp $D/build/capsule"
+  }
+}
