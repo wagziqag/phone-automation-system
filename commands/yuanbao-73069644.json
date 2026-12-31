@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179C_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [SETTINGS_BODY]; nl -ba $D/SettingsActivity.java | sed -n '24,141p' | cut -c1-88\necho [PICKER]; nl -ba $D/MenuEditActivity.java | sed -n '684,698p' | cut -c1-88\necho [DYNCFG]; ls -l $D/DynCfg.java $D/Cfg.java 2>/dev/null\necho [RES]; ls -l $HOME/capsule/files/res/ 2>/dev/null | head -12\necho END",
+  "cmd": "echo [V179C_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [SETTINGS_BODY]; nl -ba $D/SettingsActivity.java | sed -n '24,141p' | cut -c1-88\necho [PICKER]; nl -ba $D/MenuEditActivity.java | sed -n '684,698p' | cut -c1-88\necho [DYNCFG]; ls -l $D/DynCfg.java $D/Cfg.java 2>/dev/null\necho [RES]; ls -l $HOME/capsule/files/res/ 2>/dev/null | head -12\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:42:35Z",
+  "request_id": "73069644-7852-4d8d-9520-f5df283d8707"
+}
