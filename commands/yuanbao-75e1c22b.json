@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W06A_BEGIN; echo CMDHELP; timeout 10 adb exec-out \"cmd webviewupdate help\" 2>&1|head -14|cut -c1-135|base64 -w0; echo; echo USERS; timeout 8 adb exec-out \"pm list users\"; echo SETTING; timeout 8 adb exec-out \"settings get global webview_provider\"; echo PKGS; timeout 10 adb exec-out \"pm list packages -f\" 2>/dev/null|grep -i webview|head -6; echo FW; timeout 8 adb exec-out \"ls -l /system/framework/framework-res.apk; md5sum /system/framework/framework-res.apk\"; echo YB_W06A_END; echo YB_W06A_SEND_END",
+  "cmd": "echo YB_W06A_BEGIN; echo CMDHELP; timeout 10 adb exec-out \"cmd webviewupdate help\" 2>&1|head -14|cut -c1-135|base64 -w0; echo; echo USERS; timeout 8 adb exec-out \"pm list users\"; echo SETTING; timeout 8 adb exec-out \"settings get global webview_provider\"; echo PKGS; timeout 10 adb exec-out \"pm list packages -f\" 2>/dev/null|grep -i webview|head -6; echo FW; timeout 8 adb exec-out \"ls -l /system/framework/framework-res.apk; md5sum /system/framework/framework-res.apk\"; echo YB_W06A_END; echo YB_W06A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:10:20Z",
+  "request_id": "75e1c22b-bd94-4032-a9d1-8a51ac9de186"
+}
