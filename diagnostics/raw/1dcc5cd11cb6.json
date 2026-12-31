@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:33:30Z",
+  "schema_version": "2",
+  "cmd_id": "1dcc5cd11cb6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1dcc5cd11cb6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V181A_BEGIN]\n[EDIT_ONCREATE]\n    52\t        ScrollView scroll = new ScrollView(this);\n    53\t        scrollRoot = scroll;\n    54\t        focusIdx = getIntent().getIntExtra(\"idx\", -1);\n    55\t        LinearLayout root = new LinearLayout(this);\n    56\t        root.setOrientation(LinearLayout.VERTICAL);\n    57\t        root.setPadding(dp(16), dp(18), dp(16), dp(18));\n    58\t        scroll.addView(root);\n    59\t\n    60\t        TextView title = new TextView(this);\n    61\t        title.setText(\"胶囊菜单编辑\");\n    62\t        title.setTextSize(19);\n    63\t        title.setTextColor(Color.parseColor(\"#111111\"));\n    64\t        root.addView(title);\n    65\t\n    66\t        TextView hint = new TextView(this);\n    67\t        hint.setText(\"菜单不再固定位置：弹出后按住顶部拖动条即可移到任意位置，位置自动保存；点「复位」回到胶囊旁。\");\n    68\t        hint.setTextSize(12);\n    69\t        hint.setTextColor(Color.parseColor(\"#666666\"));\n    70\t        hint.setPadding(0, dp(8), 0, dp(12));\n    71\t        root.addView(hint);\n    72\t\n    73\t        // V175: removed desktop / appearance(model) / msg / interact sections\n    74\t        // 只保留胶囊编辑菜单本体\n    75\t        listBox = new LinearLayout(this);\n    76\t        listBox.setOrientation(LinearLayout.VERTICAL);\n    77\t        root.addView(listBox, new LinearLayout.LayoutParams(\n    78\t                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)\n    79\t\n    80\t        root.addView(button(\"＋ 内置动作\", new AddBuiltin()));\n    81\t        root.addView(button(\"＋ 调用应用\", new AddApp()));\n    82\t        root.addView(button(\"＋ 打开网址\", new AddUrl()));\n    83\t        root.addView(button(\"恢复默认菜单\", new ResetDefault()));\n    84\t        root.addView(LauncherCmd.build(this));\n    85\t\n    86\t        setContentView(scroll);\n    87\t\n    88\t        if (focusIdx >= 0) {\n    89\t            scrollRoot.postDelayed(new Runnable() {\n    90\t                public void run() {\n    91\t                    try {\n    92\t                        if (listBox == null || focusIdx >= listBox.getChildCount()) retur\n    93\t                        View r = listBox.getChildAt(focusIdx);\n    94\t                        if (r == null) return;\n    95\t                        scrollRoot.smoothScrollTo(0, Math.max(0, r.getTop() - dp(60)));\n    96\t                        r.setBackgroundColor(0x33FFB020);\n    97\t                    } catch (Throwable ig) {\n    98\t                    }\n    99\t                }\n   100\t            }, 450);\n[BTN_HELPER]\n565:    private Button button(String text, View.OnClickListener l) {\n[SETTINGS_CLASS]\n17:public class SettingsActivity extends Activity {\n133:        try { sendBroadcast(new Intent(\"com.lx04.capsule.PASSTHROUGH\")); } catch (Throwable \n[PKG]\n28\n[LOG]\nrobe fail 2 boot=false\n12-31 11:33:12 nav capsule skipped: a11y pill owns overlay\n12-31 11:33:12 capsule guard: nav capsule re-armed\n12-31 11:33:13 l2d BOXRV \"\"\n12-31 11:33:16 l2d BOXRV \"\"\n12-31 11:33:17 l2d WALK 0.62/0.25 mood=0.6\n12-31 11:33:19 l2d BOXRV \"\"\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:33:21Z",
+    "elapsed_ms": 653,
+    "cmd_sha256": "e66c83a5f5cd6518",
+    "cmd_len": 573,
+    "cmd_head": "echo [V181A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
