@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116H_BEGIN; echo WVUSE; grep -rlnE \"WebView|addJavascriptInterface\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -12|base64 -w0; echo; echo LOAD; grep -nE \"loadUrl|loadDataWithBaseURL|setJavaScriptEnabled|addJavascriptInterface|getSettings\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -14|cut -c1-140|base64 -w0; echo; echo YB_P116H_END; echo YB_P116H_SEND_END",
+  "cmd": "echo YB_P116H_BEGIN; echo WVUSE; grep -rlnE \"WebView|addJavascriptInterface\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -12|base64 -w0; echo; echo LOAD; grep -nE \"loadUrl|loadDataWithBaseURL|setJavaScriptEnabled|addJavascriptInterface|getSettings\" $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null|head -14|cut -c1-140|base64 -w0; echo; echo YB_P116H_END; echo YB_P116H_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:10:59Z",
+  "request_id": "73bcd72b-e99f-43b7-9335-658368b0fa7c"
+}
