@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179H_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [TAP]; timeout 5 adb shell input tap 30 266 2>/dev/null; sleep 2\necho [MENULOG]; timeout 6 adb shell \"grep -i 'menu show' $F | tail -4\" 2>/dev/null\necho [HOTDIR_PRE]; timeout 6 adb shell \"ls -l /sdcard/MiKO/hot; cat /sdcard/MiKO/hot_dir\" 2>/dev/null\necho [TOUCH]; timeout 6 adb shell \"echo v2 > /sdcard/MiKO/hot/b.txt\" 2>/dev/null\nsleep 8\necho [HOTLOG]; timeout 6 adb shell \"grep -iE 'hot reload|hot dir|reload=' $F | tail -8\" 2>/dev/null\necho [LOGTAIL]; timeout 6 adb shell \"tail -c 400 $F\" 2>/dev/null\necho [DEV]; timeout 4 curl -s --max-time 2 http://192.168.43.103:18917/dev; echo\necho [RELOAD_EP]; timeout 4 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/reload; echo\necho END",
+  "cmd": "echo [V179H_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [TAP]; timeout 5 adb shell input tap 30 266 2>/dev/null; sleep 2\necho [MENULOG]; timeout 6 adb shell \"grep -i 'menu show' $F | tail -4\" 2>/dev/null\necho [HOTDIR_PRE]; timeout 6 adb shell \"ls -l /sdcard/MiKO/hot; cat /sdcard/MiKO/hot_dir\" 2>/dev/null\necho [TOUCH]; timeout 6 adb shell \"echo v2 > /sdcard/MiKO/hot/b.txt\" 2>/dev/null\nsleep 8\necho [HOTLOG]; timeout 6 adb shell \"grep -iE 'hot reload|hot dir|reload=' $F | tail -8\" 2>/dev/null\necho [LOGTAIL]; timeout 6 adb shell \"tail -c 400 $F\" 2>/dev/null\necho [DEV]; timeout 4 curl -s --max-time 2 http://192.168.43.103:18917/dev; echo\necho [RELOAD_EP]; timeout 4 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/reload; echo\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:33:41Z",
+  "request_id": "8314f594-e7fe-4603-9efe-7d0a6d019910"
+}
