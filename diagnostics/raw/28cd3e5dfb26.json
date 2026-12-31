@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T15:06:47Z",
+  "schema_version": "2",
+  "cmd_id": "28cd3e5dfb26",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "28cd3e5dfb26",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V196A_BEGIN]\n[HB]\n{\"ts\":1798729599,\"rms\":3,\"peak\":33,\"quiet\":6262,\"thr\":200,\"floor\":60,\"ring\":\"3,3,4,4,4,3,2,3\",\"state\":\"gated\",\"paused\":false}\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006256.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006257.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006258.pcm\n23\n[RAW]\n243106944 2026-12-31 23:06:40.060000173\n[PS]\nroot         15445 15444   17364  11508 hrtimer_nanosleep a7196068 S python3\nroot         17089 17088   12500   9108 hrtimer_nanosleep adae8068 S python3\n[CONN]\n   4: 672BA8C0:CD70 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 222463 2 \n[ASRC]\n6\n[SVC]\n  * ServiceRecord{4529fbf u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5910148 u0 com.lx04.capsule/.L2DOverlayService}\n[CNT]\nWAKE_ASR=48\nASR_POLL=812\nASRPOLL_ERR=55\nFOLLOW=83\n[LINKD_TAIL]\n22:44:15 conn closed ('127.0.0.1', 41038)\n22:50:23 conn from ('192.168.43.103', 52592)\n22:50:23 ROLE PLAYER <- 192.168.43.103:52592\n22:58:27 pcm 600 frames (60s audio) from 192.168.43.103\n23:00:08 pcm 1200 frames (120s audio) from 192.168.43.103\n23:01:54 pcm 1800 frames (180s audio) from 192.168.43.103\n23:03:40 pcm 2400 frames (240s audio) from 192.168.43.103\n23:05:27 pcm 3000 frames (300s audio) from 192.168.43.103\n[PCMF]\n23:01:54 pcm 1800 frames (180s audio) from 192.168.43.103\n23:03:40 pcm 2400 frames (240s audio) from 192.168.43.103\n23:05:27 pcm 3000 frames (300s audio) from 192.168.43.103\n[GATE]\n15:SIL_THR = 0.010       # RMS 静音阈值\n20:ASR_POLL_SEC = 0.6    # ASR 轮询间隔\n220:def asr(a_int):\n235:def i_rms(a):\n384:    ASRW = deque(maxlen=WMAX)\n387:    speech_at = 0.0\n412:                        and i_rms(a) > SIL_THR * 1.5:\n426:                    ASRW.extend(a)\n427:                    if i_rms(a) > SIL_THR:\n428:                        speech_at = time.time()\n430:                    if (poll_n >= int(ASR_POLL_SEC * 10)\n431:                            and len(ASRW) >= WMAX * 0.75\n432:                            and time.time() - speech_at < 3.0):\n435:                            _t, _ms = asr(ASRW)\n440:                            log('ASR_POLL %s' % _t)\n455:                            ASRW.clear()\n481:                                ASRW.clear()\n500:                            if i_rms(fr) < SIL_THR:\n509:                        if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n521:                            txt, ms = asr(buf)\n[PORTS]\n18911=000 18914=200 18915=200 18917=200 18918=200 18919=200 19050=200 18201=200 \n[LXPORTS]\nLX18911=200 LX18917=200 \n[UP]\n2963.38 2162.62\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T15:06:43Z",
+    "elapsed_ms": 2131,
+    "cmd_sha256": "a1929ced408b9569",
+    "cmd_len": 1856,
+    "cmd_head": "echo [V196A_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
