@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:50:35Z",
+  "schema_version": "2",
+  "cmd_id": "f3f178d94c60",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f3f178d94c60",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V179G_BEGIN]\n[MIKO]\ntotal 24\n-rw-rw---- 1 root sdcard_rw    0 2026-12-31 10:14 boot.log\n-rw-rw---- 1 root sdcard_rw    0 2026-12-31 10:14 cap.show\n-rw-rw---- 1 root sdcard_rw   44 2026-12-31 09:53 hook_keep.log\ndrwxrwx--x 2 root sdcard_rw 4096 2026-12-31 10:34 hot\n-rw-rw---- 1 root sdcard_rw   16 2026-12-31 10:32 hot_dir\n-rw-rw---- 1 root sdcard_rw 2047 2026-12-31 10:32 soundbox.log\n-rw-rw---- 1 root sdcard_rw  213 2026-12-31 10:14 v23.ev\n-rw-rw---- 1 root sdcard_rw  438 2026-12-31 10:14 v23.out\n[HOTDIR_FILE]\n/sdcard/MiKO/hot[HOT]\ntotal 4\n-rw-rw---- 1 root sdcard_rw 0 2026-12-31 10:32 a.txt\n-rw-rw---- 1 root sdcard_rw 3 2026-12-31 10:34 b.txt\n[WIN0]\n  Window #0 Window{812e1b1 u0 InputMethod}:\n    mDisplayId=0 stackId=0 mSession=Session{91f67ca 13317:u0a10030} mClient=android.os.Binde\n    mOwnerUid=10030 mShowToOwnerOnly=true package=com.sohu.inputmethod.sogou.tv appop=NONE\n    mAttrs=WM.LayoutParams{(0,0)(fillxwrap) gr=#50 sim=#20 ty=2011 fl=#800108 fmt=-2 wanim=0\n    Requested w=480 h=200 mLayoutSeq=2658\n    mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true mWallpaperVisible=false\n    mHasSurface=false mShownPosition=[0,600] isReadyForDisplay()=false hasSavedSurface()=fal\n    WindowStateAnimator{2172fe8 InputMethod}:\n      mShownAlpha=1.0 mAlpha=1.0 mLastAlpha=0.0\n    mLastFreezeDuration=+1s728ms\n    isOnScreen=false\n    isVisible=false\n  Window #1 Window{db59449 u0 com.lx04.capsule}:\n[LOGTAIL]\ner=77 switch_result=ok reason=seq=3039_n=48000_rms=3_peak=20 cfg_hash=55e14f96 avail=185\n12-31 10:50:25 [EV] ev=seg rss_before=60 rss_after=77 switch_result=ok reason=seq=3040_n=48000_rms=4_peak=24 cfg_hash=55e14f96 avail=185\n12-31 10:50:25 [EV] ev=seg rss_before=60 rss_after=77 switch_result=ok reason=seq=3041_n=48000_rms=4_peak=31 cfg_hash=55e14f96 avail=189\n12-31 10:50:26 [EV] ev=seg rss_before=60 rss_after=77 switch_result=ok reason=seq=3042_n=48000_rms=4_peak=35 cfg_hash=55e14f96 avail=186\n[CFG2]\n-rw-rw---- 1 u0_a54 sdcard_rw 303 2026-12-31 10:45 /sdcard/Android/data/com.lx04.capsule/files/res/config.json\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:50:28Z",
+    "elapsed_ms": 2603,
+    "cmd_sha256": "1552bf8b0e9f5e59",
+    "cmd_len": 652,
+    "cmd_head": "echo [V179G_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/dat"
+  }
+}
