@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:17:30Z",
+  "schema_version": "2",
+  "cmd_id": "144f05121528",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "144f05121528",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176L]\n            if (navGrid.isShowing()) { navGrid.dismiss(); Bridge.log(this, \"nav menu dismissed\"); return; }\n[INITBUDGET]\n49:    /** PATCH52：渲染预算档位（-1 未评估 / 0 全效 / 1 轻降 / 2 强降），由 initBudget() 每 30s 仲裁。 */\n990:        initBudget();\n1006:    private void initBudget() {\n[PING]\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\n\n[ADB]\nList of devices attached\n\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:17:24Z",
+    "elapsed_ms": 2173,
+    "cmd_sha256": "006ea54d27837fdf",
+    "cmd_len": 337,
+    "cmd_head": "echo [V176L]; sed -n \"885p\" $HOME/capsule/src/com/lx04/capsu"
+  }
+}
