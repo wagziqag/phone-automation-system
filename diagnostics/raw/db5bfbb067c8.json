@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:46:49Z",
+  "schema_version": "2",
+  "cmd_id": "db5bfbb067c8",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "db5bfbb067c8",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB12_BEGIN\nINSTALL\nNEW\n14037 desktop_v3.html\n0e3818a6abfce61da7a6ac53a28656ac  desktop_v3.html\nDESKREAD\ndesk b'<!DOCTYPE html>\\n<html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-sc'\nhealth b'{\"ok\":true,\"vol\":9,\"max\":20,\"hud\":\"/storage/emulated/0/Android/data/com.lx04.capsule/files/hud.state\"}'\nAMHTTP\nStarting: Intent { act=android.intent.action.VIEW dat=http://127.0.0.1:18917/... typ=text/html cmp=org.mozilla.fennec_fdroid/org.mozilla.fenix.IntentReceiverActivity }\nFOCUS\n  mCurrentFocus=Window{e8321b u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity}\nCAP\n/sdcard/LX04/sb12.png: 1 file pulled, 0 skipped. 1.5 MB/s (361351 bytes in 0.228s)\nIMG\nSIZE (480, 800) CENTER (125, 165, 165)\nJPG 4007\nYB_SB12_END\nYB_SB12_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:46:31Z",
+    "elapsed_ms": 23382,
+    "cmd_sha256": "46a18d81f9085941",
+    "cmd_len": 1682,
+    "cmd_head": "echo YB_SB12_BEGIN; echo INSTALL; adb -s 192.168.43.103:5555"
+  }
+}
