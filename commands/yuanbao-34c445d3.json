@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176K_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [TOGGLE]; nl -ba $D/L2DOverlayService.java | sed -n '881,898p' | cut -c1-100\necho [MENU_SHOW]; nl -ba $D/CapsuleMenu.java | sed -n '86,120p' | cut -c1-100\necho [DRAG]; nl -ba $D/CapsuleMenu.java | sed -n '276,318p' | cut -c1-100\necho [PING]; timeout 4 ping -c 1 -W 2 192.168.43.103 2>&1 | tail -2\necho END",
+  "cmd": "echo [V176K_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [TOGGLE]; nl -ba $D/L2DOverlayService.java | sed -n '881,898p' | cut -c1-100\necho [MENU_SHOW]; nl -ba $D/CapsuleMenu.java | sed -n '86,120p' | cut -c1-100\necho [DRAG]; nl -ba $D/CapsuleMenu.java | sed -n '276,318p' | cut -c1-100\necho [PING]; timeout 4 ping -c 1 -W 2 192.168.43.103 2>&1 | tail -2\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:15:32Z",
+  "request_id": "34c445d3-a3bd-465e-a65a-73e28cd9a886"
+}
