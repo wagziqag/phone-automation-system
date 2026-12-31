@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116A_BEGIN; echo DEV; getprop ro.build.version.release; getprop ro.build.version.sdk; getprop ro.product.cpu.abilist; uname -m; grep -E \"MemTotal|MemAvailable\" /proc/meminfo|head -2; echo DF; df -h /system /data 2>/dev/null|tail -3; echo WVPKG; timeout 10 adb exec-out \"pm path com.android.webview; dumpsys package com.android.webview|grep -E \\\"versionName|versionCode|Package Signatures|firstInstallTime\\\"|head -8\"; echo WVUPD; timeout 10 adb exec-out \"dumpsys webviewupdate\" 2>/dev/null|head -18; echo PROP; getprop|grep -i webview|head -6; echo YB_P116A_END; echo YB_P116A_SEND_END",
+  "cmd": "echo YB_P116A_BEGIN; echo DEV; getprop ro.build.version.release; getprop ro.build.version.sdk; getprop ro.product.cpu.abilist; uname -m; grep -E \"MemTotal|MemAvailable\" /proc/meminfo|head -2; echo DF; df -h /system /data 2>/dev/null|tail -3; echo WVPKG; timeout 10 adb exec-out \"pm path com.android.webview; dumpsys package com.android.webview|grep -E \\\"versionName|versionCode|Package Signatures|firstInstallTime\\\"|head -8\"; echo WVUPD; timeout 10 adb exec-out \"dumpsys webviewupdate\" 2>/dev/null|head -18; echo PROP; getprop|grep -i webview|head -6; echo YB_P116A_END; echo YB_P116A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:00:03Z",
+  "request_id": "298345dd-e62d-4589-8fba-01e9515f0b15"
+}
