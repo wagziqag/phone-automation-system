@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:12:39Z",
+  "schema_version": "2",
+  "cmd_id": "d49818a234bf",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d49818a234bf",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V184L_BEGIN]\n[CFG_V4] 630 B {'w': 0, 'h': 0, 'autofit': 0, 'orientation': 'auto', 'fullscreen': 0, 'transparent': 1, 'click_through': 0, 'webview_layer': 'hardware'}\n[INSTALL]\nPerforming Streamed Install\nSuccess\n[PERM]\n[HOME]\n[START]\nStarting: Intent { cmp=com.lx04.capsule/.SettingsActivity }\n[PUSH1]\n/data/data/com.termux/files/home/capsule/files/res/config_v4.json: 1 file pushed, 0 skipped. 1.9 MB/s (630 bytes in 0.000s)\n[PUSH2]\n/data/data/com.termux/files/home/capsule/files/res/config_v4.json: 1 file pushed, 0 skipped. 2.5 MB/s (630 bytes in 0.000s)\n[BCAST]\nBroadcasting: Intent { act=com.lx04.capsule.WINCFG flg=0x400000 }\n[WINCFG_LOG]\n12-31 12:03:46 l2d touch mode=2\n12-31 12:03:46 l2d overlay shown file:///sdcard/Android/data/com.lx04.capsule/files/res/avatar.html?embe\n12-31 12:05:30 l2d touch mode=2\n12-31 12:05:30 l2d overlay shown file:///sdcard/Android/data/com.lx04.capsule/files/res/avatar.html?embe\n12-31 12:07:01 l2d touch mode=2\n12-31 12:07:02 l2d overlay shown file:///sdcard/Android/data/com.lx04.capsule/files/res/avatar.html?embe\n12-31 12:08:56 l2d touch mode=2\n12-31 12:08:56 l2d overlay shown file:///sdcard/Android/data/com.lx04.capsule/files/res/avatar.html?embe\n[CFG_DEV]\n{\"v\":4,\"page\":\"avatar.html\",\"override_menu\":1,\"actions\":[{\"l\":\"返回\",\"t\":\"builtin\",\"g\":\"back\"},{\"l\":\"桌面\",\"t\":\"builtin\",\"g\":\"home\"},{\"l\":\"最近\",\"t\":\"builtin\",\"g\":\"recents\"},{\"l\":\"编辑\",\"t\":\"edit\",\"g\":\"edit\"},{\"l\":\"预览\",\"t\":\"builtin\",\"g\":\"preview\"},{\"l\":\"世界\",\"t\":\"builtin\",\"g\":\"world\"}],\"mi9_hot_url\":\"http://192.168.43.166:18922/\",\"hot_res\":\"/sdcard/Android/data/com.lx04.capsule/files/res/\",\"hot_dir_file\":\"/sdcard/MiKO/hot_dir\n\n[EP]\n18917=000 18911=000 18916=000 \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:12:34Z",
+    "elapsed_ms": 22521,
+    "cmd_sha256": "7b56208a105c3282",
+    "cmd_len": 2060,
+    "cmd_head": "echo [V184L_BEGIN]\npython3 - <<'PY'\nimport json,os\nj={\"v\":4,"
+  }
+}
