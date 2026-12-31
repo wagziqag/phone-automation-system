@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:25:00Z",
+  "schema_version": "2",
+  "cmd_id": "a6fa9bc2cc0b",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "a6fa9bc2cc0b",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_SB2_BEGIN\nADB\n/data/data/com.termux/files/usr/bin/adb\nList of devices attached\n192.168.43.103:5555\tdevice\n\nPY\nPython 3.14.8\nLXFILES\nLXOK\ntotal 18416\n-rw-rw---- 1 root sdcard_rw     7545 2026-12-31 14:39 haru_joint_world.html\n-rw-rw---- 1 root sdcard_rw    16736 2026-12-31 09:08 miko_guard.log\n-rw-rw---- 1 root sdcard_rw    93027 2026-12-31 14:10 mouthd.log\n-rw-rw---- 1 root sdcard_rw 13097052 2026-12-31 14:10 sayd.out\n-rw-rw---- 1 root sdcard_rw  5572679 2026-12-31 14:10 sayd_sup.log\n-rw-rw---- 1 root sdcard_rw      789 2026-12-31 12:39 svc.log\ndrwxrwx--x 3 root sdcard_rw     4096 2026-12-31 23:14 tts\n-rw-rw---- 1 root sdcard_rw      165 2026-12-31 12:39 wake.log\n-rw-rw---- 1 root sdcard_rw      240 2026-12-31 12:39 watch.log\nCACHE_N\n1\nWEBVIEW\n    versionName=61.0.3163.98\nLXROUTES\nhealth /system/bin/sh: syntax error: unexpected 'urllib.request.urlopen'\ndesk /system/bin/sh: syntax error: unexpected 'urllib.request.urlopen'\nworld /system/bin/sh: syntax error: unexpected 'urllib.request.urlopen'\ndev /system/bin/sh: syntax error: unexpected 'urllib.request.urlopen'\ncfg /system/bin/sh: syntax error: unexpected 'urllib.request.urlopen'\nFOCUS\n    mNumWindow=4 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.v\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.v\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.\nUPTIME_MI9\n89645.32 576421.96\nYB_SB2_END\nYB_SB2_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:24:54Z",
+    "elapsed_ms": 1210,
+    "cmd_sha256": "746df00df4423d64",
+    "cmd_len": 919,
+    "cmd_head": "echo YB_SB2_BEGIN; echo ADB; which adb; adb devices 2>&1 | h"
+  }
+}
