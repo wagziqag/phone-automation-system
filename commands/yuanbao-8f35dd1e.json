@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V183E_BEGIN]\nK=$HOME/capsule; D=$K/src/com/lx04/capsule\necho [LAYER]; grep -nE 'setLayerType|FLAG_HARDWARE_ACCELERATED|hardwareAccelerated' $D/L2DOverlayService.java $K/AndroidManifest.xml | cut -c1-100\necho [JS]; find $HOME -maxdepth 3 \\( -name 'pixi.min.js' -o -name 'live2dcubismcore.min.js' -o -name 'live2d.min.js' -o -name 'l2d.min.js' \\) -printf '%s %p\\n' 2>/dev/null | head -14\necho [HARU]; find $HOME -maxdepth 5 -name '*.model3.json' -printf '%s %p\\n' 2>/dev/null | head -10\necho [MOC]; find $HOME -maxdepth 6 -name '*.moc3' -printf '%s %p\\n' 2>/dev/null | head -8\necho [BIGHTML]; find $HOME -maxdepth 3 -name '*.html' -size +700k -printf '%s %p\\n' 2>/dev/null | head -8\necho [MI9_18922]; timeout 4 curl -s -o /dev/null -w 'code=%{http_code}' --max-time 2 http://127.0.0.1:18922/manifest.json; echo\necho [ENDPOINTS]; for p in 18917 18911 18916; do timeout 3 curl -s -o /dev/null -w \"$p=%{http_code} \" --max-time 2 http://192.168.43.103:$p/health; done; echo\necho END",
+  "cmd": "echo [V183E_BEGIN]\nK=$HOME/capsule; D=$K/src/com/lx04/capsule\necho [LAYER]; grep -nE 'setLayerType|FLAG_HARDWARE_ACCELERATED|hardwareAccelerated' $D/L2DOverlayService.java $K/AndroidManifest.xml | cut -c1-100\necho [JS]; find $HOME -maxdepth 3 \\( -name 'pixi.min.js' -o -name 'live2dcubismcore.min.js' -o -name 'live2d.min.js' -o -name 'l2d.min.js' \\) -printf '%s %p\\n' 2>/dev/null | head -14\necho [HARU]; find $HOME -maxdepth 5 -name '*.model3.json' -printf '%s %p\\n' 2>/dev/null | head -10\necho [MOC]; find $HOME -maxdepth 6 -name '*.moc3' -printf '%s %p\\n' 2>/dev/null | head -8\necho [BIGHTML]; find $HOME -maxdepth 3 -name '*.html' -size +700k -printf '%s %p\\n' 2>/dev/null | head -8\necho [MI9_18922]; timeout 4 curl -s -o /dev/null -w 'code=%{http_code}' --max-time 2 http://127.0.0.1:18922/manifest.json; echo\necho [ENDPOINTS]; for p in 18917 18911 18916; do timeout 3 curl -s -o /dev/null -w \"$p=%{http_code} \" --max-time 2 http://192.168.43.103:$p/health; done; echo\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:51:51Z",
+  "request_id": "8f35dd1e-ec9a-413b-836a-5f860af604c9"
+}
