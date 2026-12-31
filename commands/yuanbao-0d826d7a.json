@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V184J_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java\necho [ERRZONE]; sed -n '470,505p' $D | cut -c1-96\necho [BRACES]; grep -n 'l2d touch mode\\|applyWinSize\\|winRx\\|^    }' $D | sed -n '1,40p' | cut -c1-96\necho END",
+  "cmd": "echo [V184J_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java\necho [ERRZONE]; sed -n '470,505p' $D | cut -c1-96\necho [BRACES]; grep -n 'l2d touch mode\\|applyWinSize\\|winRx\\|^    }' $D | sed -n '1,40p' | cut -c1-96\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T04:08:44Z",
+  "request_id": "0d826d7a-046e-4760-bfe6-ea6f8dae1fa1"
+}
