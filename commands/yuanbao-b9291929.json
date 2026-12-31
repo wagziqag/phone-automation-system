@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116P_BEGIN; echo ASSETHDR; curl -s --max-time 12 \"https://api.github.com/repos/bromite/bromite/releases/tags/108.0.5359.156\"|grep -E \"\\\"name\\\": \\\"arm_|\\\"name\\\": \\\"x86_|\\\"id\\\":|\\\"size\\\":\" |grep -A0 -E \"arm_|SystemWebView\"|head -12|cut -c1-140; echo RANGE; curl -s -o /dev/null -w \"asset=%{http_code} size=%{size_download} redirect=%{redirect_url}\\n\" --max-time 12 -H \"Accept: application/octet-stream\" -r 0-1023 \"https://api.github.com/repos/bromite/bromite/releases/assets/$(curl -s --max-time 10 https://api.github.com/repos/bromite/bromite/releases/tags/108.0.5359.156 | python3 -c \"import sys,json;d=json.load(sys.stdin);print(next((x[\\\"id\\\"] for x in d.get(\\\"assets\\\",[]) if x[\\\"name\\\"]==\\\"arm_SystemWebView.apk\\\"),0))\")\"; echo YB_P116P_END; echo YB_P116P_SEND_END",
+  "cmd": "echo YB_P116P_BEGIN; echo ASSETHDR; curl -s --max-time 12 \"https://api.github.com/repos/bromite/bromite/releases/tags/108.0.5359.156\"|grep -E \"\\\"name\\\": \\\"arm_|\\\"name\\\": \\\"x86_|\\\"id\\\":|\\\"size\\\":\" |grep -A0 -E \"arm_|SystemWebView\"|head -12|cut -c1-140; echo RANGE; curl -s -o /dev/null -w \"asset=%{http_code} size=%{size_download} redirect=%{redirect_url}\\n\" --max-time 12 -H \"Accept: application/octet-stream\" -r 0-1023 \"https://api.github.com/repos/bromite/bromite/releases/assets/$(curl -s --max-time 10 https://api.github.com/repos/bromite/bromite/releases/tags/108.0.5359.156 | python3 -c \"import sys,json;d=json.load(sys.stdin);print(next((x[\\\"id\\\"] for x in d.get(\\\"assets\\\",[]) if x[\\\"name\\\"]==\\\"arm_SystemWebView.apk\\\"),0))\")\"; echo YB_P116P_END; echo YB_P116P_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:23:45Z",
+  "request_id": "b9291929-ab35-4e8b-80de-f4be6f37b36c"
+}
