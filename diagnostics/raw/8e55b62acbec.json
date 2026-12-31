@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T11:31:45Z",
+  "schema_version": "2",
+  "cmd_id": "8e55b62acbec",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8e55b62acbec",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V194D_BEGIN]\n[SRC]\n#!/usr/bin/env python3\n# V187b: seg_*.pcm -> pcm.raw, realtime, rotation-safe, self-healing\nimport os,time,array,glob,re\nD=\"/sdcard/Android/data/com.lx04.capsule/files/pcm\"\nRAW=\"/sdcard/MiKO/pcm.raw\"\ndef nums():\n    o=[]\n    try:\n        for p in glob.glob(D+\"/seg_*.pcm\"):\n            m=re.search(r\"seg_(\\d+)\\.pcm\",p)\n            if m:\n                try:o.append((int(m.group(1)),p,os.path.getsize(p)))\n                except:pass\n    except:pass\n    return sorted(o)\ninit=nums();last=init[-1][0] if init else -1\nprint(\"seg2raw v2 start last=%d total=%d\"%(last,len(init)),flush=True)\nseen=set()\nwhile True:\n    try:\n        cur=nums()\n        newest=cur[-1][0] if cur else last\n        for n,p,sz in cur:\n            if n<=last or n in seen:continue\n            if n < newest-2:          # too old, rotated away\n                seen.add(n);last=max(last,n);continue\n            if not os.path.exists(p) or sz<32000:\n                seen.add(n);continue\n            try:b=open(p,\"rb\").read()\n            except OSError:\n                seen.add(n);continue\n            a=array.array(\"h\");a.frombytes(b[:len(b)//2*2])\n            l,r=a[0::2],a[1::2]\n            el=sum(x*x for x in l);er=sum(x*x for x in r)\n            bs=(l if el>=er else r).tobytes()\n            with open(RAW,\"ab\") as f:\n                for i in range(0,len(bs),3200):\n                    f.write(bs[i:i+3200]);f.flush();time.sleep(0.1)\n            seen.add(n);last=max(last,n)\n            print(\"seg2raw seg=%d bytes=%d\"%(n,len(bs)),flush=True)\n    except Exception as e:\n        print(\"seg2raw loop err %r\"%e,flush=True)\n    time.sleep(0.2)\n[STATE]\n[SEG_RANGE]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_002590.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_002591.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_015691.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_015692.pcm\n[RAW]\n57741312 2026-12-31 18:46:51.760000984\n[PCM_SRC]\n[PS]\nroot         13031 13028   11988   6528 hrtimer_nanosleep b53d5068 S python3\nroot         13032 13029   74708  65836 hrtimer_nanosleep ac618068 S python3\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T11:31:42Z",
+    "elapsed_ms": 1380,
+    "cmd_sha256": "989c74d594d05dd2",
+    "cmd_len": 908,
+    "cmd_head": "echo [V194D_BEGIN]\nH=/data/data/com.termux/files/home; L=/da"
+  }
+}
