@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:08:13Z",
+  "schema_version": "2",
+  "cmd_id": "84ff74e1963e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "84ff74e1963e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P116F_BEGIN\nSVC\n  * ServiceRecord{d4dd4f7 u0 com.termux/.zerocore.aidebug.ZtAiDebugService}\n  * ServiceRecord{a0875e8 u0 com.android.bluetooth/.a2dpsink.mbs.A2dpMediaBrowserService}\n  * ServiceRecord{379d1a8 u0 com.android.systemui/.keyguard.KeyguardService}\n  * ServiceRecord{bda7ab7 u0 com.xiaomi.micolauncher/.skills.common.dlna.DlnaDevice$MyUpnpServiceImpl}\n  * ServiceRecord{79bf9c0 u0 com.xiaomi.micolauncher/.common.services.MicoRemoteService}\n  * ServiceRecord{aad59fd u0 com.android.bluetooth/.btservice.AdapterService}\n  * ServiceRecord{462449 u0 com.pranavpandey.rotation/.service.RotationService}\n  * ServiceRecord{85b189a u0 com.android.systemui/.ImageWallpaper}\nWIN\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.v\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Surface(name=)] mAlertWindowSurfaces=[Surface(name=)\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.\n    mNumWindow=0 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.\n    mNumWindow=4 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.\nKWS\n{\"ok\": true, \"svc\": \"lx04-kws\", \"mode\": \"kws\", \"chunks\": 2948, \"hits\": 0, \"last_rms\": 51.0, \"vad_rms\": 600}UP\n4941.96 4120.35\nYB_P116F_END\nYB_P116F_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:08:10Z",
+    "elapsed_ms": 950,
+    "cmd_sha256": "048c11fc0fbd85b4",
+    "cmd_len": 502,
+    "cmd_head": "echo YB_P116F_BEGIN; echo SVC; timeout 10 adb exec-out \"dump"
+  }
+}
