@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V198C_BEGIN]\nL=/data/local/tmp; H=/data/data/com.termux/files/home\necho [LXMIC_PY]; timeout 8 adb shell \"cat $L/lxmic.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [LXMIC_SH]; timeout 8 adb shell \"cat $L/lxmic.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [WAV]; timeout 6 adb shell \"stat -c '%n %s %y' /sdcard/MiKO/lxmic.wav 2>/dev/null\" 2>/dev/null | cut -c1-95\necho [LXMICLOG]; timeout 5 adb shell \"tail -n 4 /sdcard/MiKO/lxmic.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [CAPDEV]; timeout 8 adb shell \"ps -A | grep -iE 'tinycap|lxmic|lxkwsd|python3' | grep -v grep\" 2>/dev/null | cut -c1-100\necho [CONN]; timeout 8 adb shell \"cat /proc/net/tcp | grep '49E8'\" 2>/dev/null | head -4 | cut -c1-100\necho [LINKD]; tail -n 5 $H/linkd.log 2>/dev/null | cut -c1-100\necho [NOW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-95\necho END",
+  "cmd": "echo [V198C_BEGIN]\nL=/data/local/tmp; H=/data/data/com.termux/files/home\necho [LXMIC_PY]; timeout 8 adb shell \"cat $L/lxmic.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [LXMIC_SH]; timeout 8 adb shell \"cat $L/lxmic.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [WAV]; timeout 6 adb shell \"stat -c '%n %s %y' /sdcard/MiKO/lxmic.wav 2>/dev/null\" 2>/dev/null | cut -c1-95\necho [LXMICLOG]; timeout 5 adb shell \"tail -n 4 /sdcard/MiKO/lxmic.log 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [CAPDEV]; timeout 8 adb shell \"ps -A | grep -iE 'tinycap|lxmic|lxkwsd|python3' | grep -v grep\" 2>/dev/null | cut -c1-100\necho [CONN]; timeout 8 adb shell \"cat /proc/net/tcp | grep '49E8'\" 2>/dev/null | head -4 | cut -c1-100\necho [LINKD]; tail -n 5 $H/linkd.log 2>/dev/null | cut -c1-100\necho [NOW]; timeout 6 adb shell \"stat -c '%s %y' /sdcard/MiKO/pcm.raw 2>/dev/null\" 2>/dev/null | cut -c1-95\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:45:42Z",
+  "request_id": "74f8dfea-3b10-44ce-bcc5-df464a7dfda5"
+}
