@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule; R=$HOME/capsule/build/../res\necho [MENUSTORE]; nl -ba $D/MenuStore.java | sed -n '40,110p' | cut -c1-92\necho [EDIT_LABEL]; nl -ba $D/MenuEditActivity.java | sed -n '45,56p' | cut -c1-92\necho [EDIT_PICKER]; nl -ba $D/MenuEditActivity.java | sed -n '680,700p' | cut -c1-92\necho [CFG_FILES]; ls -l $HOME/capsule/src/com/lx04/capsule/Cfg.java $HOME/capsule/res/config.json $HOME/capsule/files/res/config.json 2>/dev/null\necho [HOT]; ls -l /sdcard/MiKO/hot_dir 2>/dev/null | head -5\necho END",
+  "cmd": "echo [V179B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule; R=$HOME/capsule/build/../res\necho [MENUSTORE]; nl -ba $D/MenuStore.java | sed -n '40,110p' | cut -c1-92\necho [EDIT_LABEL]; nl -ba $D/MenuEditActivity.java | sed -n '45,56p' | cut -c1-92\necho [EDIT_PICKER]; nl -ba $D/MenuEditActivity.java | sed -n '680,700p' | cut -c1-92\necho [CFG_FILES]; ls -l $HOME/capsule/src/com/lx04/capsule/Cfg.java $HOME/capsule/res/config.json $HOME/capsule/files/res/config.json 2>/dev/null\necho [HOT]; ls -l /sdcard/MiKO/hot_dir 2>/dev/null | head -5\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:41:11Z",
+  "request_id": "7878b934-aed4-4d29-b157-ef29d9455989"
+}
