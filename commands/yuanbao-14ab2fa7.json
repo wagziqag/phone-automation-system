@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S2B_BEGIN; echo SS; ss -ltn 2>/dev/null | grep -E '18920|18901|18201|18931|18915|1883|18914' | head -20; echo PGREP; pgrep -af 'linkd.py|llama-server|worldd|devbus|pcm_stream|mosquitto|kws_server|frida16' | head -25; echo PING; echo aW1wb3J0IHNvY2tldAp0cnk6CiAgICBzPXNvY2tldC5jcmVhdGVfY29ubmVjdGlvbigoIjEyNy4wLjAuMSIsMTg5MjApLDIpOyBzLnNlbmRhbGwoYiJQSU5HXHJcbiIpOyBwcmludCgiUElORzE4OTIwIixzLnJlY3YoMjAwKSk7IHMuY2xvc2UoKQpleGNlcHQgRXhjZXB0aW9uIGFzIGU6IHByaW50KCJQSU5HMTg5MjAiLCJFUlIiLHR5cGUoZSkuX19uYW1lX18sc3RyKGUpWzo4MF0p | base64 -d | python3; echo UPT_MI9; cat /proc/uptime; echo YB_S2B_END; echo YB_S2B_SEND_END",
+  "cmd": "echo YB_S2B_BEGIN; echo SS; ss -ltn 2>/dev/null | grep -E '18920|18901|18201|18931|18915|1883|18914' | head -20; echo PGREP; pgrep -af 'linkd.py|llama-server|worldd|devbus|pcm_stream|mosquitto|kws_server|frida16' | head -25; echo PING; echo aW1wb3J0IHNvY2tldAp0cnk6CiAgICBzPXNvY2tldC5jcmVhdGVfY29ubmVjdGlvbigoIjEyNy4wLjAuMSIsMTg5MjApLDIpOyBzLnNlbmRhbGwoYiJQSU5HXHJcbiIpOyBwcmludCgiUElORzE4OTIwIixzLnJlY3YoMjAwKSk7IHMuY2xvc2UoKQpleGNlcHQgRXhjZXB0aW9uIGFzIGU6IHByaW50KCJQSU5HMTg5MjAiLCJFUlIiLHR5cGUoZSkuX19uYW1lX18sc3RyKGUpWzo4MF0p | base64 -d | python3; echo UPT_MI9; cat /proc/uptime; echo YB_S2B_END; echo YB_S2B_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:33:07Z",
+  "request_id": "14ab2fa7-2788-4d00-ba5d-1cc4a6d0a8b4"
+}
