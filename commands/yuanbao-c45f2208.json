@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116E_BEGIN; echo SYSAPP; timeout 10 adb exec-out \"ls -l /system/app/ 2>/dev/null|grep -iE \\\"webview|chrome|browser\\\"; echo ---; ls -l /system/product/app/ 2>/dev/null|grep -iE \\\"webview|chrome\\\"|head -6\"; echo WVPROP; timeout 10 adb exec-out \"getprop ro.webview.provider; pm list packages -f|grep -i webview\"; echo FWCFG; timeout 12 adb exec-out \"grep -a -o -m 2 \\\"com.android.webview\\\" /system/framework/framework-res.apk\"; echo LIB; timeout 10 adb exec-out \"ls -l /system/app/webview*/lib/arm* /system/lib/libwebview* 2>/dev/null|head -8\"; echo YB_P116E_END; echo YB_P116E_SEND_END",
+  "cmd": "echo YB_P116E_BEGIN; echo SYSAPP; timeout 10 adb exec-out \"ls -l /system/app/ 2>/dev/null|grep -iE \\\"webview|chrome|browser\\\"; echo ---; ls -l /system/product/app/ 2>/dev/null|grep -iE \\\"webview|chrome\\\"|head -6\"; echo WVPROP; timeout 10 adb exec-out \"getprop ro.webview.provider; pm list packages -f|grep -i webview\"; echo FWCFG; timeout 12 adb exec-out \"grep -a -o -m 2 \\\"com.android.webview\\\" /system/framework/framework-res.apk\"; echo LIB; timeout 10 adb exec-out \"ls -l /system/app/webview*/lib/arm* /system/lib/libwebview* 2>/dev/null|head -8\"; echo YB_P116E_END; echo YB_P116E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:06:00Z",
+  "request_id": "c45f2208-f538-44e3-9830-67bb4c465288"
+}
