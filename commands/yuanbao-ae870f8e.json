@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179J_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; H=/sdcard/MiKO/hot\npython3 - <<'PY'\nimport json,os\np=os.path.expanduser(\"~\")+\"/capsule/files/res/config.json\"\nd=json.load(open(p,encoding=\"utf-8\"));d[\"v\"]=2\nd[\"actions\"]=[a for a in d[\"actions\"] if a[\"l\"]!=\"世界\"]\nq=os.path.expanduser(\"~\")+\"/capsule/files/res/config_v2.json\"\nopen(q,\"w\",encoding=\"utf-8\").write(json.dumps(d,ensure_ascii=False,separators=(\",\",\":\")))\nprint(\"[V2]\",len(open(q,\"rb\").read()),\"bytes actions\",len(d[\"actions\"]))\nPY\necho [PUSHV2]; timeout 30 adb push $HOME/capsule/files/res/config_v2.json $H/config.json 2>&1 | tail -1\nsleep 8\necho [AFTER_PUSH]; timeout 6 adb shell \"grep -iE 'hot reload|dyncfg actions' $F | tail -6\" 2>/dev/null\necho [REOPEN]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [AFTER_REOPEN]; timeout 6 adb shell \"grep -iE 'hot reload|dyncfg' $F | tail -8\" 2>/dev/null\necho [APKSAME]; sha256sum $HOME/capsule/build/capsule.apk | cut -c1-32\necho END",
+  "cmd": "echo [V179J_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; H=/sdcard/MiKO/hot\npython3 - <<'PY'\nimport json,os\np=os.path.expanduser(\"~\")+\"/capsule/files/res/config.json\"\nd=json.load(open(p,encoding=\"utf-8\"));d[\"v\"]=2\nd[\"actions\"]=[a for a in d[\"actions\"] if a[\"l\"]!=\"世界\"]\nq=os.path.expanduser(\"~\")+\"/capsule/files/res/config_v2.json\"\nopen(q,\"w\",encoding=\"utf-8\").write(json.dumps(d,ensure_ascii=False,separators=(\",\",\":\")))\nprint(\"[V2]\",len(open(q,\"rb\").read()),\"bytes actions\",len(d[\"actions\"]))\nPY\necho [PUSHV2]; timeout 30 adb push $HOME/capsule/files/res/config_v2.json $H/config.json 2>&1 | tail -1\nsleep 8\necho [AFTER_PUSH]; timeout 6 adb shell \"grep -iE 'hot reload|dyncfg actions' $F | tail -6\" 2>/dev/null\necho [REOPEN]; timeout 8 adb shell \"am start -n $P/.MenuEditActivity\" 2>&1 | tail -1; sleep 3\necho [AFTER_REOPEN]; timeout 6 adb shell \"grep -iE 'hot reload|dyncfg' $F | tail -8\" 2>/dev/null\necho [APKSAME]; sha256sum $HOME/capsule/build/capsule.apk | cut -c1-32\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:54:08Z",
+  "request_id": "ae870f8e-8196-45a8-9fba-8a035db645b6"
+}
