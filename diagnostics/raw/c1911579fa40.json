@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:54:28Z",
+  "schema_version": "2",
+  "cmd_id": "c1911579fa40",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c1911579fa40",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V191E_BEGIN]\n[BEFORE]\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}\n[BACKUP]\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n[SET_L]\n[SET_R]\n[WAIT]\n[AFTER]\n73\tENUM\t1\tLeft PGA Mux                             CH0\n74\tENUM\t1\tRight PGA Mux                            CH1\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n{\"ts\":1798699845,\"rms\":4,\"peak\":25,\"quiet\":4745,\"thr\":200,\"floor\":60,\"ring\":\"4,4,5,5,4,5,4,4\",\"state\":\"gated\",\"paused\":false}\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011162.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_011163.pcm\n30576000 2026-12-31 14:50:51.530000140\n[LINKD]\n14:45:04 pcm 4200 frames (420s audio) from 192.168.43.103\n14:46:46 pcm 4800 frames (480s audio) from 192.168.43.103\n14:48:25 pcm 5400 frames (540s audio) from 192.168.43.103\n14:50:04 pcm 6000 frames (600s audio) from 192.168.43.103\n[ERRNEW]\n55\n13:51:11 WAKE_ASR 豆豆豆包\n13:52:17 WAKE_ASR 豆豆豆包\n[SVC]\n  * ServiceRecord{b1fbf6f u0 com.lx04.capsule/.L2DOverlayService}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:54:19Z",
+    "elapsed_ms": 9487,
+    "cmd_sha256": "cb225a1e6d0bb0b9",
+    "cmd_len": 1277,
+    "cmd_head": "echo [V191E_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
