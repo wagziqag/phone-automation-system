@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB16_BEGIN; echo RELOAD2; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJyZWxvYWQiLCJkZXNrIiwiaGVhbHRoIl06CiB0cnk6IHByaW50KHIsdS51cmxvcGVuKCJodHRwOi8vMTI3LjAuMC4xOjE4OTE3LyIrcix0aW1lb3V0PTQpLnJlYWQoKVs6ODBdKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludChyLCJFUlIiLHR5cGUoZSkuX19uYW1lX18p' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -5; echo CFGNOW; adb -s 192.168.43.103:5555 shell head -c 90 /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null; echo; echo LOG; adb -s 192.168.43.103:5555 shell tail -4 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | cut -c1-120; echo DESKFILE; adb -s 192.168.43.103:5555 shell wc -c /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html 2>/dev/null; echo YB_SB16_END; echo YB_SB16_SEND_END",
+  "cmd": "echo YB_SB16_BEGIN; echo RELOAD2; adb -s 192.168.43.103:5555 shell \"echo 'aW1wb3J0IHVybGxpYi5yZXF1ZXN0IGFzIHUKZm9yIHIgaW4gWyJyZWxvYWQiLCJkZXNrIiwiaGVhbHRoIl06CiB0cnk6IHByaW50KHIsdS51cmxvcGVuKCJodHRwOi8vMTI3LjAuMC4xOjE4OTE3LyIrcix0aW1lb3V0PTQpLnJlYWQoKVs6ODBdKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludChyLCJFUlIiLHR5cGUoZSkuX19uYW1lX18p' | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -5; echo CFGNOW; adb -s 192.168.43.103:5555 shell head -c 90 /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null; echo; echo LOG; adb -s 192.168.43.103:5555 shell tail -4 /sdcard/Android/data/com.lx04.capsule/files/capsule.log 2>/dev/null | cut -c1-120; echo DESKFILE; adb -s 192.168.43.103:5555 shell wc -c /sdcard/Android/data/com.lx04.capsule/files/desktop_v3.html 2>/dev/null; echo YB_SB16_END; echo YB_SB16_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:53:46Z",
+  "request_id": "a8b2e67b-4ce8-4360-9970-d5bde444e3d4"
+}
