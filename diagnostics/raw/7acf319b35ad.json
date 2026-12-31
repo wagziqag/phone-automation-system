@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:58:54Z",
+  "schema_version": "2",
+  "cmd_id": "7acf319b35ad",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7acf319b35ad",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199B_BEGIN]\n[SH]\n#!/system/bin/sh\n# LX04 端采音：tinycap 分段循环（每段 30 分钟，文件覆盖写）+ 推流到 MI9 linkd\nW=/sdcard/MiKO/lxmic.wav\nDEV=${CAPDEV:-8}\nP=/data/data/com.termux/files/usr/bin/python3\nfor p in $(pgrep -f 'lxmic[.]py'); do kill -9 $p 2>/dev/null; done\nfor p in $(pgrep -f 'tinycap .*lxmic'); do kill -9 $p 2>/dev/null; done\nfor p in $(pgrep -f 'lxmic[.]loop'); do kill -9 $p 2>/dev/null; done\nsleep 1\nrm -f \"$W\"\nsetsid nohup sh -c \"while true; do tinycap '$W' -D 0 -d $DEV -c 1 -r 16000 -b 16 -T 1800; sleep 1; d\n  >/sdcard/MiKO/tinycap.log 2>&1 </dev/null &\nsleep 2\nsetsid nohup $P /data/local/tmp/lxmic.py >>/sdcard/MiKO/lxmic.log 2>&1 </dev/null &\nsleep 2\necho \"cap=$(pgrep -f 'tinycap .*lxmic' | wc -l) lxmic=$(pgrep -f 'lxmic[.]py' | wc -l) size=$(stat -\n[PY]\nimport os, socket, time, select, sys\n\nWAV = '/sdcard/MiKO/lxmic.wav'\nHOST = ('192.168.43.166', 18920)\nFRAME = 3200          # 100ms @16k mono s16\nLOG = '/sdcard/MiKO/lxmic.log'\npos = 44\nbuf = b''\n\n\ndef log(s):\n    try:\n        with open(LOG, 'a') as f:\n            f.write('%s %s\\n' % (time.strftime('%H:%M:%S'), s))\n    except Exception:\n        pass\n\n\nwhile True:\n    s = None\n    try:\n        s = socket.create_connection(HOST, 8)\n        s.setblocking(False)\n        log('connected')\n        while True:\n            try:\n                r, _, _ = select.select([s], [], [], 0.05)\n                if r:\n                    try:\n                        d = s.recv(4096)\n                        if not d:\n                            raise OSError('peer closed')\n                    except BlockingIOError:\n                        pass\n            except Exception:\n                raise\n            if not os.path.exists(WAV):\n                time.sleep(0.1)\n                continue\n            sz = os.path.getsize(WAV)\n            if sz < pos:\n                pos = 44\n            if sz > pos:\n                with open(WAV, 'rb') as f:\n                    f.seek(pos)\n                    d = f.read(sz - pos)\n                pos += len(d)\n                buf += d\n                while len(buf) >= FRAME:\n                    chunk, buf = buf[:FRAME], buf[FRAME:]\n                    s.sendall(('PCM %d\\n' % len(chunk)).encode())\n                    s.sendall(chunk)\n    except Exception as e:\n        log('err %r' % (e,))\n        if s:\n            try:\n                s.close()\n            except Exception:\n                pass\n        time.sleep(3)\n[TINYCAP]\n/system/bin/tinycap\n-rwxr-xr-x 1 root shell 16308 2019-01-01 08:00 /system/bin/tinycap\n[KWSMODEL]\n[BOOTSH]\n#!/system/bin/sh\n# V191 idempotent LX04 voice-chain autostart. MI9 decides; LX04 only collects/reports.\nP=/data/data/com.termux/files/usr\nL=/data/local/tmp\nLOG=/sdcard/MiKO/voicechain_boot.log\necho \"V191 boot $(date)\" >> $LOG\n/system/bin/am startservice -n com.lx04.capsule/.VoiceService >> $LOG 2>&1\npgrep -f 'voice[d].py' >/dev/null || setsid sh -c \"LD_LIBRARY_PATH=$P/lib $P/bin/python3 $L/voiced.p\npgrep -f 'seg2ra[w]_v2.py' >/dev/null || setsid sh -c \"LD_LIBRARY_PATH=$P/lib $P/bin/python3 $L/seg2\npgrep -f 'pcm_strea[m].py' >/dev/null || setsid sh -c \"while true; do LD_LIBRARY_PATH=$P/lib $P/bin/\necho V191_BOOT_DONE >> $LOG\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:58:47Z",
+    "elapsed_ms": 891,
+    "cmd_sha256": "0a43a89ecd8c225f",
+    "cmd_len": 623,
+    "cmd_head": "echo [V199B_BEGIN]\nL=/data/local/tmp\necho [SH]; timeout 8 ad"
+  }
+}
