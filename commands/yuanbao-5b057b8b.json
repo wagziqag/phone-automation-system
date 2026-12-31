@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V182B_BEGIN]\nF=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; R=/sdcard/Android/data/com.lx04.capsule/files/res\necho [ERR_LINES]; timeout 6 adb shell \"grep -iE 'JS_ERROR|PIXI_INIT_FAIL|WebGL|脚本错误|Uncaught|SELFTEST|INIT ' $F | tail -18\" 2>/dev/null | cut -c1-108\necho [DEV_ONERROR]; timeout 6 adb shell \"grep -n -iE '脚本错误|Uncaught Error|WebGL unsupported|getContext\\(.webgl' $R/avatar.html | head -22\" 2>/dev/null | cut -c1-108\necho [HUD]; timeout 6 adb shell \"grep -n 'FPS' $R/avatar.html | head -8\" 2>/dev/null | cut -c1-108\necho [SCRIPTS]; timeout 6 adb shell \"grep -o 'src=\\\"[^\\\"]*\\\"' $R/avatar.html | sort -u | head -16\" 2>/dev/null\necho [BIGSRC]; find $HOME -name 'avatar.html' -size +700k -printf '%s %p\\n' 2>/dev/null | head -10\necho [MD5DEV]; timeout 6 adb shell \"md5sum $R/avatar.html $R/probe.html $R/avatar.html.bak\" 2>/dev/null\necho [WEBVIEW]; grep -n -iE 'setLayerType|WebSettings|setJavaScriptEnabled|hardware|useWideViewPort|setWebContentsDebugging' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java | head -14 | cut -c1-108\necho END",
+  "cmd": "echo [V182B_BEGIN]\nF=/sdcard/Android/data/com.lx04.capsule/files/capsule.log; R=/sdcard/Android/data/com.lx04.capsule/files/res\necho [ERR_LINES]; timeout 6 adb shell \"grep -iE 'JS_ERROR|PIXI_INIT_FAIL|WebGL|脚本错误|Uncaught|SELFTEST|INIT ' $F | tail -18\" 2>/dev/null | cut -c1-108\necho [DEV_ONERROR]; timeout 6 adb shell \"grep -n -iE '脚本错误|Uncaught Error|WebGL unsupported|getContext\\(.webgl' $R/avatar.html | head -22\" 2>/dev/null | cut -c1-108\necho [HUD]; timeout 6 adb shell \"grep -n 'FPS' $R/avatar.html | head -8\" 2>/dev/null | cut -c1-108\necho [SCRIPTS]; timeout 6 adb shell \"grep -o 'src=\\\"[^\\\"]*\\\"' $R/avatar.html | sort -u | head -16\" 2>/dev/null\necho [BIGSRC]; find $HOME -name 'avatar.html' -size +700k -printf '%s %p\\n' 2>/dev/null | head -10\necho [MD5DEV]; timeout 6 adb shell \"md5sum $R/avatar.html $R/probe.html $R/avatar.html.bak\" 2>/dev/null\necho [WEBVIEW]; grep -n -iE 'setLayerType|WebSettings|setJavaScriptEnabled|hardware|useWideViewPort|setWebContentsDebugging' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java | head -14 | cut -c1-108\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:41:08Z",
+  "request_id": "5b057b8b-9ae1-4d60-9329-8fbf4a879c0c"
+}
