@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo SPR_B; [ -f /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log ] && timeout 10 tail -c 3500 /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log </dev/null || echo NOFILE_SP; echo SPR_E",
+  "cmd": "echo SPR_B; [ -f /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log ] && timeout 10 tail -c 3500 /data/data/com.termux/files/home/Sesame-AG/backup/_sp_probe.log </dev/null || echo NOFILE_SP; echo SPR_E",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:08:41Z",
+  "request_id": "0bbeaeeb-f417-42c4-af96-9c6daeac6ff7"
+}
