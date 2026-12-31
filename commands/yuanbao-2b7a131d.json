@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V177F_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [LOGFILE]; timeout 6 adb shell \"ls -l $F; wc -c $F\" 2>/dev/null\necho [TAIL]; timeout 6 adb shell \"tail -c 600 $F\" 2>/dev/null\necho [WINLIST]; timeout 8 adb shell \"dumpsys window | grep -E '^  Window #' | grep -i capsule | head -12\" 2>/dev/null\necho [OVERLAY]; timeout 8 adb shell \"dumpsys window | grep -iE 'TYPE_APPLICATION_OVERLAY|mViewVisibility' | head -12\" 2>/dev/null\necho [TOP]; timeout 8 adb shell \"dumpsys activity activities | grep -E 'mResumedActivity' | head -1\" 2>/dev/null\necho END",
+  "cmd": "echo [V177F_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/data/com.lx04.capsule/files/capsule.log\necho [LOGFILE]; timeout 6 adb shell \"ls -l $F; wc -c $F\" 2>/dev/null\necho [TAIL]; timeout 6 adb shell \"tail -c 600 $F\" 2>/dev/null\necho [WINLIST]; timeout 8 adb shell \"dumpsys window | grep -E '^  Window #' | grep -i capsule | head -12\" 2>/dev/null\necho [OVERLAY]; timeout 8 adb shell \"dumpsys window | grep -iE 'TYPE_APPLICATION_OVERLAY|mViewVisibility' | head -12\" 2>/dev/null\necho [TOP]; timeout 8 adb shell \"dumpsys activity activities | grep -E 'mResumedActivity' | head -1\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:48:36Z",
+  "request_id": "2b7a131d-78c3-4462-94ee-499bc6674fdf"
+}
