@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V175H_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [L2D_EDIT]; nl -ba $D/L2DOverlayService.java | sed -n '900,912p' | cut -c1-88\necho [OVS_EDIT]; nl -ba $D/OverlayService.java | sed -n '444,452p' | cut -c1-88\necho [SET_HEAD]; nl -ba $D/SettingsActivity.java | sed -n '40,54p' | cut -c1-88\necho END",
+  "cmd": "echo [V175H_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [L2D_EDIT]; nl -ba $D/L2DOverlayService.java | sed -n '900,912p' | cut -c1-88\necho [OVS_EDIT]; nl -ba $D/OverlayService.java | sed -n '444,452p' | cut -c1-88\necho [SET_HEAD]; nl -ba $D/SettingsActivity.java | sed -n '40,54p' | cut -c1-88\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:41:13Z",
+  "request_id": "7876539f-3958-4cc4-9955-2624ce5f35d4"
+}
