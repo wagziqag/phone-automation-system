@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V187D_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx04.capsule/files/pcm\necho [HB]; timeout 6 adb shell \"cat $PCM/hb.json; cat $PCM/seq\" 2>/dev/null | cut -c1-220\necho [SEG1]; timeout 8 adb shell \"ls -t $PCM/seg_*.pcm | head -3; stat -c '%y' $(ls -t $PCM/seg_*.pcm | head -1)\" 2>/dev/null | cut -c1-100\necho [SLEEP]; sleep 7; timeout 8 adb shell \"ls -t $PCM/seg_*.pcm | head -3\" 2>/dev/null | cut -c1-100\necho [V24]; find $H -maxdepth 3 \\( -name 'v24.js' -o -name 'probe.py' -o -name 'mouthd.py' -o -name 'lx_recover.sh' \\) -printf '%s %p\\n' 2>/dev/null | head -10 | cut -c1-100\necho [WRITER]; grep -rln 'pcm.raw' $H --include='*.py' --include='*.js' --include='*.sh' 2>/dev/null | head -12 | cut -c1-100\necho [KEY]; cat $H/kws-model/keywords.txt 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V187D_BEGIN]\nH=$HOME; PCM=/sdcard/Android/data/com.lx04.capsule/files/pcm\necho [HB]; timeout 6 adb shell \"cat $PCM/hb.json; cat $PCM/seq\" 2>/dev/null | cut -c1-220\necho [SEG1]; timeout 8 adb shell \"ls -t $PCM/seg_*.pcm | head -3; stat -c '%y' $(ls -t $PCM/seg_*.pcm | head -1)\" 2>/dev/null | cut -c1-100\necho [SLEEP]; sleep 7; timeout 8 adb shell \"ls -t $PCM/seg_*.pcm | head -3\" 2>/dev/null | cut -c1-100\necho [V24]; find $H -maxdepth 3 \\( -name 'v24.js' -o -name 'probe.py' -o -name 'mouthd.py' -o -name 'lx_recover.sh' \\) -printf '%s %p\\n' 2>/dev/null | head -10 | cut -c1-100\necho [WRITER]; grep -rln 'pcm.raw' $H --include='*.py' --include='*.js' --include='*.sh' 2>/dev/null | head -12 | cut -c1-100\necho [KEY]; cat $H/kws-model/keywords.txt 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:25:38Z",
+  "request_id": "b0fa9691-57c7-48d4-ab0d-ff91fb012e82"
+}
