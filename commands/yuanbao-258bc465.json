@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116G_BEGIN; echo MODULES; timeout 10 adb exec-out \"ls /data/adb/modules/ 2>/dev/null; echo ---; grep -hE \\\"^(id|name|version|description)=\\\" /data/adb/modules/*/module.prop 2>/dev/null|head -20\"; echo SERVICED; timeout 10 adb exec-out \"ls /data/adb/service.d/ /data/adb/post-fs-data.d/ 2>/dev/null\"|head -12; echo BOOT; timeout 8 adb exec-out \"getprop ro.boot.verifiedbootstate; cat /proc/uptime\"; echo YB_P116G_END; echo YB_P116G_SEND_END",
+  "cmd": "echo YB_P116G_BEGIN; echo MODULES; timeout 10 adb exec-out \"ls /data/adb/modules/ 2>/dev/null; echo ---; grep -hE \\\"^(id|name|version|description)=\\\" /data/adb/modules/*/module.prop 2>/dev/null|head -20\"; echo SERVICED; timeout 10 adb exec-out \"ls /data/adb/service.d/ /data/adb/post-fs-data.d/ 2>/dev/null\"|head -12; echo BOOT; timeout 8 adb exec-out \"getprop ro.boot.verifiedbootstate; cat /proc/uptime\"; echo YB_P116G_END; echo YB_P116G_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:09:29Z",
+  "request_id": "258bc465-581b-4e62-aff8-5c6e53240f0e"
+}
