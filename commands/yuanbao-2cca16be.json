@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176F_BEGIN]\necho [BRIDGE_DEF]; grep -nE 'LOG_FILE|INTENT_FILE|static File dir' $HOME/capsule/src/com/lx04/capsule/Bridge.java | cut -c1-84 | head -8\necho [FILES]; timeout 8 adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null\" | head -22\necho [WINTYPES]; timeout 8 adb shell \"dumpsys window | grep -E '^  Window #' | grep -i capsule | head -10\" 2>/dev/null\necho END",
+  "cmd": "echo [V176F_BEGIN]\necho [BRIDGE_DEF]; grep -nE 'LOG_FILE|INTENT_FILE|static File dir' $HOME/capsule/src/com/lx04/capsule/Bridge.java | cut -c1-84 | head -8\necho [FILES]; timeout 8 adb shell \"ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null\" | head -22\necho [WINTYPES]; timeout 8 adb shell \"dumpsys window | grep -E '^  Window #' | grep -i capsule | head -10\" 2>/dev/null\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:07:38Z",
+  "request_id": "2cca16be-4e4a-49a1-9223-daf227eea47e"
+}
