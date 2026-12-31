@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T10:26:39Z",
+  "schema_version": "2",
+  "cmd_id": "2e145641515f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2e145641515f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V192B_BEGIN]\n[WAV]\nch 1 rate 16000 width 2 frames 19453 sec 1.22\n[PRE]\nWAKECNT=47\nSIZE=135248\n14:50:04 pcm 6000 frames (600s audio) from 192.168.43.103\n18:24:34 conn from ('127.0.0.1', 44930)\n18:24:34 conn closed ('127.0.0.1', 44930)\n[INJECT]\nsent 16 frames in 3.20s (realtime)\n[WAIT]\n[POST]\nWAKECNT=48\nSIZE=135465\n[NEWWAKE]\n13:51:11 WAKE_ASR 豆豆豆包\n13:52:17 WAKE_ASR 豆豆豆包\n18:26:21 WAKE_ASR 豆豆豆包\n[NEWSAY]\n13:52:18 LX EV PLAY 103\n13:52:21 SAYr -> 该休息啦 | 0.00s | utt 1.80s wake2say 3.63s u2say 1.89s -> 1\n13:52:21 LX EV PLAY 115\n18:26:22 LX EV PLAY 1139\n[TAIL]\n14:45:04 pcm 4200 frames (420s audio) from 192.168.43.103\n14:46:46 pcm 4800 frames (480s audio) from 192.168.43.103\n14:48:25 pcm 5400 frames (540s audio) from 192.168.43.103\n14:50:04 pcm 6000 frames (600s audio) from 192.168.43.103\n18:24:34 conn from ('127.0.0.1', 44930)\n18:24:34 conn closed ('127.0.0.1', 44930)\n18:26:20 conn from ('127.0.0.1', 44964)\n18:26:21 WAKE_ASR 豆豆豆包\n18:26:21 SAYWAKE -> 在\n18:26:22 LX EV PLAY 1139\n18:26:23 conn err [Errno 104] Connection reset by peer\n18:26:23 conn closed ('127.0.0.1', 44964)\n[ASRPOLL]\n812\n55\n[CONN]\nu0_a264  24915     1  0 05:04 ?        00:01:43 python3 /data/data/com.termux/files/home/linkd.p\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T10:26:33Z",
+    "elapsed_ms": 13541,
+    "cmd_sha256": "8a8568379816e5da",
+    "cmd_len": 1213,
+    "cmd_head": "echo [V192B_BEGIN]\nH=/data/data/com.termux/files/home; S=$H/"
+  }
+}
