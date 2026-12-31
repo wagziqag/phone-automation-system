@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:06:56Z",
+  "schema_version": "2",
+  "cmd_id": "516fb97dcfd1",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "516fb97dcfd1",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V176E_BEGIN]\n[MiKO]\ntotal 4\n-rw-rw---- 1 root sdcard_rw   0 2026-12-31 08:48 cap.show\n-rw-rw---- 1 root sdcard_rw 428 2026-12-31 09:05 soundbox.log\n[PS]\nu0_a62        7020   349 1185856  74920 SyS_epoll_wait a9b2f268 S com.lx04.capsule\n[WIN]\n30\n[WINDOWS]\n    mFocusedWindow=Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}\n    mTopFullscreenOpaqueWindowState=Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}\n    mTopFullscreenOpaqueOrDimmingWindowState=Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}\n          windows=[Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}]\n          windows=[Window{6712a1 u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}]\n  Window #7 Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}:\n  Window #8 Window{6712a1 u0 com.lx04.capsule/com.lx04.capsule.SettingsActivity}:\n  mCurrentFocus=Window{4204335 u0 com.lx04.capsule/com.lx04.capsule.MenuEditActivity}\n[LOG]\n12-31 07:28:53.191  3498  3498 F libc    : Fatal signal 6 (SIGABRT), code -6 in tid 3498 (cmd), pid 3498 (cmd)\n12-31 07:28:53.220  3507  3507 F libc    : Fatal signal 6 (SIGABRT), code -6 in tid 3507 (crash_dump32), pid 3507 (crash_dump32)\n12-31 07:29:15.663  4896  4896 F libc    : Fatal signal 6 (SIGABRT), code -6 in tid 4896 (cmd), pid 4896 (cmd)\n12-31 07:29:15.750  4909  4909 F libc    : Fatal signal 6 (SIGABRT), code -6 in tid 4909 (crash_dump32), pid 4909 (crash_dump32)\n[BRIDGE]\n16: * 把意图写到 /sdcard/Android/data/com.lx04.capsule/files/intent.txt，\n28:            d = c.getExternalFilesDir(null);\n32:            d = new File(Environment.getExternalStorageDirectory(),\n46:            File tmp = new File(d, INTENT_FILE + \".tmp\");\n47:            File dst = new File(d, INTENT_FILE);\n67:    public static void log(Context c, String msg) {\n69:            File f = new File(dir(c), LOG_FILE);\n105:            File tmp = new File(f.getAbsolutePath() + \".tmp\");\n[EP]\nhealth 200\ndev 200\nreload 200\ncfg 200\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:06:48Z",
+    "elapsed_ms": 2154,
+    "cmd_sha256": "b95b7f8bb6549973",
+    "cmd_len": 893,
+    "cmd_head": "echo [V176E_BEGIN]\nP=com.lx04.capsule\necho [MiKO]; timeout 6"
+  }
+}
