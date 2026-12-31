@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:43:08Z",
+  "schema_version": "2",
+  "cmd_id": "f04f882ff9af",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "f04f882ff9af",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175I_BEGIN]\n[ME_CALLS]\n38:    private TextView modelNow;\n39:    private TextView sizeVal;\n43:    private TextView interactNow;\n78:        LinearLayout appBox = new LinearLayout(this);\n79:        appBox.setOrientation(LinearLayout.VERTICAL);\n80:        addDesktopSection(appBox);\n81:        addAppearanceSection(appBox);\n82:        addMsgSection(appBox);\n83:        addInteractSection(appBox);\n84:        root.addView(appBox, new LinearLayout.LayoutParams(\n156:        modelNow = new TextView(this);\n157:        modelNow.setText(\"当前模型：\" + shortName(ModelStore.modelUrl(thi\n159:        modelNow.setTextSize(12);\n160:        modelNow.setTextColor(Color.parseColor(\"#666666\"));\n161:        root.addView(modelNow);\n182:        sizeVal = rowLabel(\"模型大小 \" + pct(ModelStore.zoom(MenuEditAct\n183:        root.addView(sizeVal);\n190:                sizeVal.setText(\"模型大小 \" + pct(z));\n193:            public void onStartTrackingTouch(SeekBar s) {}\n228:            public void onStartTrackingTouch(SeekBar s) {}\n252:            public void onStartTrackingTouch(SeekBar s) {}\n313:                            modelNow.setText(\"当前模型：\" + shortName(url\n316:                            modelNow.setText(\"当前模型：\" + shortName(url\n370:        refreshMsg();\n374:                refreshMsg();\n382:                refreshMsg();\n400:                                refreshMsg();\n424:    private void refreshMsg() {\n476:        interactNow = new TextView(this);\n477:        interactNow.setTextSize(12);\n[L2D_FLAGS]\n30: * Live2D 悬浮层：把 assets/avatar.html（embed 模式，透明底）挂到 TYPE_APPLICATION_O\n168:                    WindowManager.LayoutParams.TYPE_APPLICATION_OVER\n848:    private void mountNavCapsule() {\n850:            if (new java.io.File(\"/sdcard/MiKO/cap.nav.off\").exists(\n856:                    WindowManager.LayoutParams.TYPE_APPLICATION_OVER\n921:                    try { new java.io.FileOutputStream(\"/sdcard/MiKO\n988:        mountNavCapsule();\n1164:                    WindowManager.LayoutParams.TYPE_APPLICATION_OVE\n1180:                /* PATCH69：真·整屏。TYPE_APPLICATION_OVERLAY 默认被状态栏挤到 y\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:43:05Z",
+    "elapsed_ms": 68,
+    "cmd_sha256": "f2741a056b94985c",
+    "cmd_len": 388,
+    "cmd_head": "echo [V175I_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
