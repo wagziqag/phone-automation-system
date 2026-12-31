@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V179B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [DISPATCH]; grep -n 'void dispatch\\|dispatch(MenuItem\\|builtin\\|\"app\"\\|\"url\"\\|\"edit\"\\|\"settings\"\\|\"panel\"\\|\"hud\"' $D/CapsuleAccessibilityService.java | cut -c1-96 | head -30\necho [NAVDO]; grep -n 'void navDo\\|navDo(MenuItem\\|case \"\\|builtin' $D/L2DOverlayService.java | cut -c1-96 | head -30\necho [SETTINGS]; nl -ba $D/SettingsActivity.java | cut -c1-96\necho END",
+  "cmd": "echo [V179B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [DISPATCH]; grep -n 'void dispatch\\|dispatch(MenuItem\\|builtin\\|\"app\"\\|\"url\"\\|\"edit\"\\|\"settings\"\\|\"panel\"\\|\"hud\"' $D/CapsuleAccessibilityService.java | cut -c1-96 | head -30\necho [NAVDO]; grep -n 'void navDo\\|navDo(MenuItem\\|case \"\\|builtin' $D/L2DOverlayService.java | cut -c1-96 | head -30\necho [SETTINGS]; nl -ba $D/SettingsActivity.java | cut -c1-96\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:21:19Z",
+  "request_id": "02fe88d2-5396-4504-8ccb-17b4d25b5a56"
+}
