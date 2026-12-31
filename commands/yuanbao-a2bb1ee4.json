@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P116C_BEGIN; echo APKS; find $HOME -maxdepth 3 -type f \\( -iname \"*webview*\" -o -iname \"*bromite*\" -o -iname \"*chromium*\" -o -iname \"*trichrome*\" -o -iname \"*chrome*.apk\" \\) 2>/dev/null|head -20|base64 -w0; echo; echo MODDIR; find $HOME -maxdepth 3 -type d \\( -iname \"*webview*\" -o -iname \"*magisk*module*\" -o -iname \"*overlay*\" \\) 2>/dev/null|head -14|base64 -w0; echo; echo BIGAPK; find $HOME -maxdepth 2 -type f -iname \"*.apk\" -size +20M 2>/dev/null|head -10|base64 -w0; echo; echo YB_P116C_END; echo YB_P116C_SEND_END",
+  "cmd": "echo YB_P116C_BEGIN; echo APKS; find $HOME -maxdepth 3 -type f \\( -iname \"*webview*\" -o -iname \"*bromite*\" -o -iname \"*chromium*\" -o -iname \"*trichrome*\" -o -iname \"*chrome*.apk\" \\) 2>/dev/null|head -20|base64 -w0; echo; echo MODDIR; find $HOME -maxdepth 3 -type d \\( -iname \"*webview*\" -o -iname \"*magisk*module*\" -o -iname \"*overlay*\" \\) 2>/dev/null|head -14|base64 -w0; echo; echo BIGAPK; find $HOME -maxdepth 2 -type f -iname \"*.apk\" -size +20M 2>/dev/null|head -10|base64 -w0; echo; echo YB_P116C_END; echo YB_P116C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:03:02Z",
+  "request_id": "a2bb1ee4-e5d1-4bdb-af48-c890d927de0c"
+}
