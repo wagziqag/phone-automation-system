@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:51:29Z",
+  "schema_version": "2",
+  "cmd_id": "41dcc92b8dcc",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "41dcc92b8dcc",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175M_BEGIN]\n[DECL]\n        5e43f72 com.lx04.capsule/.SettingsActivity filter b3a9984\n[GRANT]\n[PERM]\nSYSTEM_ALERT_WINDOW: allow\n[HOME]\n[MONKEY]\nEvents injected: 1\n## Network stats: elapsed time=99ms (0ms mobile, 0ms wifi, 99ms not connected)\n[PS]\nu0_a62       25071   349 1215788  85864 SyS_epoll_wait a9b2f268 S com.lx04.capsule\n[EP17]\nhealth 200\ndev 200\nreload 200\ncfg 200\n[PORTS]\n18911 200\n18916 200\n18917 200\n[WIN]\n27\n[TOP]\n    mResumedActivity: ActivityRecord{cc10939 u0 com.lx04.capsule/.SettingsActivity t7478}\n[CRASH]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:51:23Z",
+    "elapsed_ms": 18970,
+    "cmd_sha256": "e6832595c5586692",
+    "cmd_len": 1418,
+    "cmd_head": "echo [V175M_BEGIN]\nP=com.lx04.capsule\necho [DECL]; timeout 8"
+  }
+}
