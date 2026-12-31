@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W0A_BEGIN; echo TOOLS; for x in curl aapt2 apksigner python3 sha256sum; do command -v $x|head -1; done; echo DISK; df -h $HOME|tail -1; echo SKELE; ls $HOME/lx04_overlay_gate/|tr \"\\n\" \" \"; echo; echo RANGE; curl -sL -o /dev/null -w \"code=%{http_code} size=%{size_download} redir=%{redirect_url}\\n\" --max-time 15 -H \"Accept: application/octet-stream\" -r 0-1023 https://api.github.com/repos/bromite/bromite/releases/assets/88813685; echo ASSETMETA; curl -s --max-time 12 https://api.github.com/repos/bromite/bromite/releases/assets/88813685|grep -E \"\\\"name\\\"|\\\"size\\\"|\\\"state\\\"|\\\"content_type\\\"\"|head -5; echo YB_W0A_END; echo YB_W0A_SEND_END",
+  "cmd": "echo YB_W0A_BEGIN; echo TOOLS; for x in curl aapt2 apksigner python3 sha256sum; do command -v $x|head -1; done; echo DISK; df -h $HOME|tail -1; echo SKELE; ls $HOME/lx04_overlay_gate/|tr \"\\n\" \" \"; echo; echo RANGE; curl -sL -o /dev/null -w \"code=%{http_code} size=%{size_download} redir=%{redirect_url}\\n\" --max-time 15 -H \"Accept: application/octet-stream\" -r 0-1023 https://api.github.com/repos/bromite/bromite/releases/assets/88813685; echo ASSETMETA; curl -s --max-time 12 https://api.github.com/repos/bromite/bromite/releases/assets/88813685|grep -E \"\\\"name\\\"|\\\"size\\\"|\\\"state\\\"|\\\"content_type\\\"\"|head -5; echo YB_W0A_END; echo YB_W0A_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:42:30Z",
+  "request_id": "4101f041-d115-48d9-b294-14ddbc24628a"
+}
