@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:42:01Z",
+  "schema_version": "2",
+  "cmd_id": "fb353b50fc9d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "fb353b50fc9d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V182B_BEGIN]\n[ERR_LINES]\n12-31 11:27:26 l2d AV DESKTOP_INIT | bg=- | hide=false | ox=0 | oy=0 | learn=false | hist=0\n12-31 11:27:42 l2d AV INIT | mode=sprite | vector-2d\n12-31 11:27:42 l2d AV DESKTOP_INIT | bg=- | hide=false | ox=0 | oy=0 | learn=false | hist=0\n12-31 11:27:43 l2d AV INIT | mode=sprite | vector-2d\n12-31 11:27:43 l2d AV DESKTOP_INIT | bg=- | hide=false | ox=0 | oy=0 | learn=false | hist=0\n12-31 11:35:16 l2d Uncaught Error: WebGL unsupported in this browser, use \"pixi.js-legacy\" for fallback canv\n12-31 11:36:44 l2d Uncaught Error: WebGL unsupported in this browser, use \"pixi.js-legacy\" for fallback canv\n12-31 11:38:37 l2d Uncaught Error: WebGL unsupported in this browser, use \"pixi.js-legacy\" for fallback canv\n[DEV_ONERROR]\n[HUD]\n1164:  var FPS_CAP=15;\n1555:    FPS_CAP=Math.max(6,Math.min(60,Number(v)||15));\n1556:    try{ if(app&&app.ticker){ app.ticker.maxFPS=FPS_CAP; } }catch(e){}\n1557:    return FPS_CAP;\n1786:    el.textContent='M:'+dbgName(modelUrl)+' | T:'+tier+' | FPS:'+fps+' | S:'+(speaking?'say':'idle')\n1809:    fps:function(v){ if(v!==undefined&&v!==null) setFpsCap(v); return FPS_CAP; },\n1846:    speakStart:function(text){ speaking=true; setFpsCap(FPS_CAP); pseudoT0=performance.now(); pseudoTxt\n1847:    speakEnd:function(){ speaking=false; setFpsCap(FPS_CAP); mouthTarget=0; if(SPR.av){ try{ SPR.av.set\n[SCRIPTS]\nsrc=\"./l2d.min.js\"\nsrc=\"./live2d.min.js\"\nsrc=\"./live2dcubismcore.min.js\"\nsrc=\"./pixi.min.js\"\n[BIGSRC]\n[MD5DEV]\nb9c65a7bb08d855a68a241c691582f7f  /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\nb9c65a7bb08d855a68a241c691582f7f  /sdcard/Android/data/com.lx04.capsule/files/res/avatar.html.bak\n[WEBVIEW]\n20:import android.webkit.WebSettings;\n451:                | WindowManager.LayoutParams.FLAG_HARDWARE_ACCELERATED\n1148:            wv.setLayerType(WebView.LAYER_TYPE_SOFTWARE, null);\n1149:            WebSettings s = wv.getSettings();\n1150:            s.setJavaScriptEnabled(true);\n1190:            s.setCacheMode(WebSettings.LOAD_NO_CACHE);\n1218:                            | WindowManager.LayoutParams.FLAG_HARDWARE_ACCELERATED\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:41:52Z",
+    "elapsed_ms": 14634,
+    "cmd_sha256": "b14b7c369e305d3d",
+    "cmd_len": 1072,
+    "cmd_head": "echo [V182B_BEGIN]\nF=/sdcard/Android/data/com.lx04.capsule/f"
+  }
+}
