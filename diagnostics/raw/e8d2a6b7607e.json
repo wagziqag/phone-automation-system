@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T16:49:34Z",
+  "schema_version": "2",
+  "cmd_id": "e8d2a6b7607e",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e8d2a6b7607e",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V198D_BEGIN]\n[WAV]\n[PS]\nroot          5830  5827   11988   8580 hrtimer_nanosleep ae9a7068 S python3\nroot          5831  5828   12364   9044 hrtimer_nanosleep b2256068 S python3\nroot          5832  5829   17364  11656 hrtimer_nanosleep b4aab068 S python3\n[LOG]\n[CONN]\n   3: 672BA8C0:ABE0 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 8396\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T16:49:26Z",
+    "elapsed_ms": 657,
+    "cmd_sha256": "e3447bebf90c4c41",
+    "cmd_len": 464,
+    "cmd_head": "echo [V198D_BEGIN]\necho [WAV]; timeout 6 adb shell \"stat -c "
+  }
+}
