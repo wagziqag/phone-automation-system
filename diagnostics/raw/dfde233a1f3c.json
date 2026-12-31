@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:38:27Z",
+  "schema_version": "2",
+  "cmd_id": "dfde233a1f3c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "dfde233a1f3c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V185D_BEGIN]\n[AUTOSTART_TAIL]\n2026-12-31 05:32:21 [OK]   llama-17b\n2026-12-31 05:32:21 [OK]   talkd-18921\n2026-12-31 05:32:21 [OK]   sherpa-fanchen\n2026-12-31 05:32:21 [OK]   tts-guard\n2026-12-31 05:32:21 CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\n2026-12-31 05:32:21 AUDIT   lx04_desk.sh: 会 force-stop/start LX04 服务改设备状态，属人审动作，不进自启\n2026-12-31 05:32:21 MISSING ofm-guard.sh / omniroute / aigloo / mi9_watch.sh: 文件不存在，现有 boot 脚本空转\n2026-12-31 05:32:21 AUDIT   keywords.txt 已人审统一: 豆包豆包(主) / 小豆包(兜底); 小爱系近音词全部退役\n2026-12-31 05:32:21 FIXED   omni_gw_keep_v2.sh: pidfile 判活替代 v1 目录锁（强杀残留导致冷启必 FAIL），preclean 清历史脏锁\n2026-12-31 05:32:21 ===== AUTOSTART END fail=1 =====\n[BOOTMIKO]\n-rw-------. 1 u0_a264 u0_a264   0 Dec 30 08:28 /data/data/com.termux/files/home/linkd.out\n-rwxr-xr-x. 1 u0_a264 u0_a264 434 Dec 30 09:02 /data/data/com.termux/files/home/startwg.sh\n[MTKSU_LOG]\n/data/data/com.termux/files/home/.memory/events.log\n[ROOTBOOT]\n[ROOTUPLOG]\n[LXBOOT]\ntotal 20\n-rw-r--r-- 1 u0_a44 u0_a44 442 2026-12-31 05:43 00-mouth.sh\n-rw-r--r-- 1 u0_a44 u0_a44 133 2026-12-31 05:43 00-rootboot.sh\n-rw-r--r-- 1 u0_a44 u0_a44 217 2026-12-31 05:43 60-lx-voice.sh\n-rw-r--r-- 1 u0_a44 u0_a44 565 2026-12-31 05:43 70-lx-mqtt.sh\n-rw-r--r-- 1 u0_a44 u0_a44 565 2026-12-31 05:43 70-lx-mqtt.sh.bak_broker_20261220\n[LXROOTDIR]\n[LXROOTLOG]\n[LXMTKSU]\n[LXPY]\nu0_a44        1117   348 1243836  53568 SyS_epoll_wait b0726268 S com.termux\n[LXTASKER]\n    versionCode=1000 minSdk=21 targetSdk=28\n    lastUpdateTime=2026-12-01 14:50:56\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:38:20Z",
+    "elapsed_ms": 3539,
+    "cmd_sha256": "727fa748e8e4f9f0",
+    "cmd_len": 1472,
+    "cmd_head": "echo [V185D_BEGIN]\necho [AUTOSTART_TAIL]; tail -n 10 $HOME/a"
+  }
+}
