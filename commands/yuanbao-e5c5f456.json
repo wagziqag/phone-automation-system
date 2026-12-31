@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V199B_BEGIN]\nL=/data/local/tmp\necho [SH]; timeout 8 adb shell \"cat $L/lxmic.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PY]; timeout 8 adb shell \"cat $L/lxmic.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [TINYCAP]; timeout 8 adb shell \"command -v tinycap; ls -l /system/bin/tinycap /vendor/bin/tinycap 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [KWSMODEL]; timeout 8 adb shell \"ls -l /sdcard/MiKO/kws-model/ 2>/dev/null | head -8\" 2>/dev/null | cut -c1-100\necho [BOOTSH]; timeout 8 adb shell \"cat /data/data/com.termux/files/home/.termux/boot/80-lx-voicechain.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V199B_BEGIN]\nL=/data/local/tmp\necho [SH]; timeout 8 adb shell \"cat $L/lxmic.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PY]; timeout 8 adb shell \"cat $L/lxmic.py 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [TINYCAP]; timeout 8 adb shell \"command -v tinycap; ls -l /system/bin/tinycap /vendor/bin/tinycap 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [KWSMODEL]; timeout 8 adb shell \"ls -l /sdcard/MiKO/kws-model/ 2>/dev/null | head -8\" 2>/dev/null | cut -c1-100\necho [BOOTSH]; timeout 8 adb shell \"cat /data/data/com.termux/files/home/.termux/boot/80-lx-voicechain.sh 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T16:58:24Z",
+  "request_id": "e5c5f456-cd04-408a-b20d-85c898d9555b"
+}
