@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T15:10:30Z",
+  "schema_version": "2",
+  "cmd_id": "334483909930",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "334483909930",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V196C_BEGIN]\n[DEBUG]\n22:ASR_KEYS = ('豆包', '斗包', '豆爸', '豆八', '豆巴', '都包', '豆饱', '豆宝')\n23:ASR_DEBUG = False\n439:                        if ASR_DEBUG and _t:\n441:                        if any(k in (_t or '') for k in ASR_KEYS):\n525:                            if _nt and any(k in _nt for k in ASR_KEYS):\n[IRMS]\ndef i_rms(a):\n    \"\"\"array('h') 降采样 RMS（numpy），返回 0~1 浮点\"\"\"\n    n = len(a)\n    if n == 0:\n        return 0.0\n    v = (np.array(a, dtype=np.int16) if isinstance(a, list)\n         else np.frombuffer(a.tobytes(), dtype=np.int16))\n    if n > 400:\n        v = v[::4]\n[KEYS]\nKW1\n[TTS]\nok\n[GATE_END]\n                            if discard > 0:\n                                discard -= len(fr)\n                                if discard <= 0:\n                                    t_wake = time.time()\n                                continue\n                            if i_rms(fr) < SIL_THR:\n                                if (time.time() - t_wake) > LISTEN_TIMEOUT:\n                                    log('LISTEN idle %.1fs, back to wake-wait' % LISTEN_TIMEOUT)\n                                    wake = False\n                                continue\n                            started = True\n                            buf = array.array('h')\n                        buf.extend(fr)\n                        dur_now = len(buf) / SR\n                        if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n                            sil += 1\n                        else:\n                            sil = 0\n                        if sil >= SIL_RUN or dur_now >= MAX_SEC:\n                            wake = False\n                            break\n                    if not wake:\n                        dur = len(buf) / SR\n                        if dur < MIN_SEC:\n                            log('LISTEN no-speech (%.2fs), back to wake-wait' % dur)\n                        else:\n                            txt, ms = asr(buf)\n                            log('ASR %s | %.2fs | %.1fs audio' % (txt, ms, dur))\n                            _nt = (txt or '').replace(' ', '')\n                            _noise = (len(_nt) >= 3 and len(set(_nt)) <= 2)\n                            if _nt and any(k in _nt for k in ASR_KEYS):\n[WMAX]\n13:SR = 16000\n17:MIN_SEC = 0.4         # 最短一句\n383:    WMAX = int(ASR_WIN_SEC * SR)\n384:    ASRW = deque(maxlen=WMAX)\n431:                            and len(ASRW) >= WMAX * 0.75\n509:                        if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n518:                        if dur < MIN_SEC:\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T15:10:27Z",
+    "elapsed_ms": 129,
+    "cmd_sha256": "a6707e72383d8738",
+    "cmd_len": 587,
+    "cmd_head": "echo [V196C_BEGIN]\nH=/data/data/com.termux/files/home\necho ["
+  }
+}
