@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:51:46Z",
+  "schema_version": "2",
+  "cmd_id": "8615c5a41a6f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "8615c5a41a6f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V191D_BEGIN]\n[CONST]\n8:KWS = HOME + '/kws-model'\n13:SR = 16000\n15:SIL_THR = 0.010       # RMS 静音阈值\n16:SIL_RUN = 5           # 连续 5 帧(0.5s)静音判停\n20:ASR_POLL_SEC = 0.6    # ASR 轮询间隔\n21:ASR_WIN_SEC = 1.8     # ASR 窗口长度\n22:ASR_KEYS = ('豆包', '斗包', '豆爸', '豆八', '豆巴', '都包', '豆饱', '豆宝')\n23:ASR_DEBUG = False\n25:FOLLOW_SEC = 8.0      # 回复后追问窗口\n42:KWS_ON = os.path.exists(HOME + '/kws.on')\n[KEYS]\n15:SIL_THR = 0.010       # RMS 静音阈值\n20:ASR_POLL_SEC = 0.6    # ASR 轮询间隔\n21:ASR_WIN_SEC = 1.8     # ASR 窗口长度\n22:ASR_KEYS = ('豆包', '斗包', '豆爸', '豆八', '豆巴', '都包', '豆饱', '豆宝')\n25:FOLLOW_SEC = 8.0      # 回复后追问窗口\n383:    WMAX = int(ASR_WIN_SEC * SR)\n410:                # ---- 追问窗口：回复后 FOLLOW_SEC 内又有人说话，直接继续听 ----\n412:                        and i_rms(a) > SIL_THR * 1.5:\n427:                    if i_rms(a) > SIL_THR:\n430:                    if (poll_n >= int(ASR_POLL_SEC * 10)\n441:                        if any(k in (_t or '') for k in ASR_KEYS):\n500:                            if i_rms(fr) < SIL_THR:\n509:                        if dur_now >= MIN_SEC and i_rms(fr) < SIL_THR:\n525:                            if _nt and any(k in _nt for k in ASR_KEYS):\n[ASRPOLL_ERR]\n55\n12:30:53 ASRPOLL err AttributeError(\"'collections.deque' object has no attribute 'tobytes'\")\n12:30:54 ASRPOLL err AttributeError(\"'collections.deque' object has no attribute 'tobytes'\")\n12:30:54 ASRPOLL err AttributeError(\"'collections.deque' object has no attribute 'tobytes'\")\n12:30:55 ASRPOLL err AttributeError(\"'collections.deque' object has no attribute 'tobytes'\")\n[ASR_POLL]\n812\n11:09:24 ASR_POLL 八豆包\n11:09:24 ASR_POLL 我们我的一了\n11:09:25 ASR_POLL 我们我我的一了\n11:09:25 ASR_POLL 我们我的一了\n[FOLLOW]\n83\n13:13:05 FOLLOW resume\n13:28:07 FOLLOW resume\n[GATEWAY]\n17:#   - ★ 唯一 KWS 仲裁者：只起 19050 + mic_upstream_bridge 这条带增益的链；\n66:  \"kws-19050|http|19050:/health|python3 $H/kws_server.py --port 19050 --lx04 192.168.43.103:18917|kws_run.l\n76:  \"linkd-18920|proc|linkd.py|python3 $H/linkd.py|linkd_boot.out\"\n82:  \"CONFLICT 19051-kws + micpull.sh: 与 19050/bridge 同为 seg 消费者，违反唯一 KWS 仲裁者，默认跳过\"\n154:# 退役条件：ofm-guard.sh/omniroute/aigloo/mi9_watch.sh 落地且人审；19051-kws/micpull 永不回归（唯一 KWS 仲裁者）；lx04_desk 仅人审手动\n[MIKO]\n[KWSHIST]\n[LOG_MT]\n135166 2026-12-31 14:50:04.899987207 +0800\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:51:38Z",
+    "elapsed_ms": 252,
+    "cmd_sha256": "090d5e18292e468d",
+    "cmd_len": 1121,
+    "cmd_head": "echo [V191D_BEGIN]\nH=/data/data/com.termux/files/home; L=$H/"
+  }
+}
