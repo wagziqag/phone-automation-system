@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V176D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [VIEW]; grep -nE 'class |interface |Listener|onTap|onLongPress|ACTION_|updateViewLayout|screenX|screenY|width\\(|isLeftSide|吸边' $D/CapsuleView.java | cut -c1-72 | head -22\necho [MENU]; grep -nE 'class |void show|isShowing|dismiss|ACTION_|updateViewLayout|anchorPos|MenuStore|toolBtn|拖动|位置' $D/CapsuleMenu.java | cut -c1-72 | head -24\necho [L2D_CALL]; nl -ba $D/L2DOverlayService.java | sed -n '982,993p' | cut -c1-72\necho END",
+  "cmd": "echo [V176D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [VIEW]; grep -nE 'class |interface |Listener|onTap|onLongPress|ACTION_|updateViewLayout|screenX|screenY|width\\(|isLeftSide|吸边' $D/CapsuleView.java | cut -c1-72 | head -22\necho [MENU]; grep -nE 'class |void show|isShowing|dismiss|ACTION_|updateViewLayout|anchorPos|MenuStore|toolBtn|拖动|位置' $D/CapsuleMenu.java | cut -c1-72 | head -24\necho [L2D_CALL]; nl -ba $D/L2DOverlayService.java | sed -n '982,993p' | cut -c1-72\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T01:04:57Z",
+  "request_id": "0fc94936-e3ae-4450-b0cc-be9f44c70bb8"
+}
