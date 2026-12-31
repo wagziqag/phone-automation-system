@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "144f05121528",
+  "id": "7beaa98b66f9",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "[V176L]\n            if (navGrid.isShowing()) { navGrid.dismiss(); Bridge.log(this, \"nav menu dismissed\"); return; }\n[INITBUDGET]\n49:    /** PATCH52：渲染预算档位（-1 未评估 / 0 全效 / 1 轻降 / 2 强降），由 initBudget() 每 30s 仲裁。 */\n990:        initBudget();\n1006:    private void initBudget() {\n[PING]\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\n\n[ADB]\nList of devices attached\n\nEND\n",
-  "output_b64": "W1YxNzZMXQogICAgICAgICAgICBpZiAobmF2R3JpZC5pc1Nob3dpbmcoKSkgeyBuYXZHcmlkLmRpc21pc3MoKTsgQnJpZGdlLmxvZyh0aGlzLCAibmF2IG1lbnUgZGlzbWlzc2VkIik7IHJldHVybjsgfQpbSU5JVEJVREdFVF0KNDk6ICAgIC8qKiBQQVRDSDUy77ya5riy5p+T6aKE566X5qGj5L2N77yILTEg5pyq6K+E5LywIC8gMCDlhajmlYggLyAxIOi9u+mZjSAvIDIg5by66ZmN77yJ77yM55SxIGluaXRCdWRnZXQoKSDmr48gMzBzIOS7suijgeOAgiAqLwo5OTA6ICAgICAgICBpbml0QnVkZ2V0KCk7CjEwMDY6ICAgIHByaXZhdGUgdm9pZCBpbml0QnVkZ2V0KCkgewpbUElOR10KMSBwYWNrZXRzIHRyYW5zbWl0dGVkLCAwIHJlY2VpdmVkLCAxMDAlIHBhY2tldCBsb3NzLCB0aW1lIDBtcwoKW0FEQl0KTGlzdCBvZiBkZXZpY2VzIGF0dGFjaGVkCgpFTkQK",
+  "output": "[V176M_BEGIN]\n[ANCHOR] 1\n[CATCH] 1\n[INIT] 1\n[CHK] capsuleGuardStarted 3\n[CHK] ensureNavCapsule() 2\n[CHK] scheduleCapsuleGuard(3000L) 2\n[CHK] re-armed 1\n[RC] 0\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 394581\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 402493 Dec 31 09:19 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\n409f48aefb2497f57ddb2d04879072353bbe4f5420285387665e2ec1d7d38ac5  build/capsule.apk\n[DEX]\ncapsule_guard 1\nre-armed 1\nnav_off_detached 0\nEND\n",
+  "output_b64": "W1YxNzZNX0JFR0lOXQpbQU5DSE9SXSAxCltDQVRDSF0gMQpbSU5JVF0gMQpbQ0hLXSBjYXBzdWxlR3VhcmRTdGFydGVkIDMKW0NIS10gZW5zdXJlTmF2Q2Fwc3VsZSgpIDIKW0NIS10gc2NoZWR1bGVDYXBzdWxlR3VhcmQoMzAwMEwpIDIKW0NIS10gcmUtYXJtZWQgMQpbUkNdIDAKICBPSyAgIFZvaWNlU2VydmljZQogIE9LICAgR3VhcmRTZXJ2aWNlCls1XSBwYWNrYWdlCnBhY2tlZCAzOTQ1ODEKWzZdIGFsaWduICsgc2lnbgpLRVlTVE9SRT0vZGF0YS9kYXRhL2NvbS50ZXJtdXgvZmlsZXMvaG9tZS9jYXBzdWxlL2RlYnVnLmtleXN0b3JlCi1ydy0tLS0tLS0uIDEgdTBfYTI2NCB1MF9hMjY0IDQwMjQ5MyBEZWMgMzEgMDk6MTkgL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL2hvbWUvY2Fwc3VsZS9idWlsZC9jYXBzdWxlLmFwawpET05FCltBUEtdCjQwOWY0OGFlZmIyNDk3ZjU3ZGRiMmQwNDg3OTA3MjM1M2JiZTRmNTQyMDI4NTM4NzY2NWUyZWMxZDdkMzhhYzUgIGJ1aWxkL2NhcHN1bGUuYXBrCltERVhdCmNhcHN1bGVfZ3VhcmQgMQpyZS1hcm1lZCAxCm5hdl9vZmZfZGV0YWNoZWQgMApFTkQK",
   "stderr": "",
-  "received_at": "2026-12-31T01:17:24Z",
+  "received_at": "2026-12-31T01:19:13Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
