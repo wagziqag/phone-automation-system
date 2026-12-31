@@ -1,12 +1,11 @@
 {
   "schema_version": "2",
-  "id": "a2b64f0e22f6",
-  "status": "ok",
-  "reason": "",
-  "exit_code": "0",
-  "output": "[V187K_BEGIN]\n[LINKD_READER]\n399:            if line.startswith(b'PCM '):\n408:                    log('pcm %d frames (%.0fs audio) from %s' % (pcm_n, pcm_n * 0.1, addr[0]))\n562:            elif line == b'PING':\n[HB]\n{\"ts\":1798695385,\"rms\":3,\"peak\":7,\"quiet\":160,\"thr\":200,\"floor\":60,\"ring\":\"3,3,2,1,2,1,1,2\",\"state\":\"gated\",\"paused\":false}\n[SEG]\ntotal 1256\n-rw-rw---- 1 u0_a54 sdcard_rw   123 2026-12-31 13:36 hb.json\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 13:36 seg_006389.pcm\n-rw-rw---- 1 u0_a54 sdcard_rw     5 2026-12-31 13:36 seq\n-rw-rw---- 1 u0_a54 sdcard_rw 96000 2026-12-31 13:36 seg_006387.pcm\n[SVC]\n  * ServiceRecord{3e46643 u0 com.lx04.capsule/.L2DOverlayService}\n[RAW]\n672000 2026-12-31 13:35:17.600000388\nseg2raw v2 start last=6389 total=13\n[PCMD]\n13:15:16 respawn pid=12193\n[LXCONN]\n   3: 672BA8C0:DEA4 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 958976 2 \n[LOGTAIL]\n13:20:02 conn from ('192.168.43.103', 57052)\n13:20:02 conn closed ('192.168.43.103', 57052)\n13:36:58 conn from ('127.0.0.1', 46716)\n13:36:58 conn closed ('127.0.0.1', 46716)\n[PING]\n18920 b'PONG\\n'\nEND\n",
-  "output_b64": "W1YxODdLX0JFR0lOXQpbTElOS0RfUkVBREVSXQozOTk6ICAgICAgICAgICAgaWYgbGluZS5zdGFydHN3aXRoKGInUENNICcpOgo0MDg6ICAgICAgICAgICAgICAgICAgICBsb2coJ3BjbSAlZCBmcmFtZXMgKCUuMGZzIGF1ZGlvKSBmcm9tICVzJyAlIChwY21fbiwgcGNtX24gKiAwLjEsIGFkZHJbMF0pKQo1NjI6ICAgICAgICAgICAgZWxpZiBsaW5lID09IGInUElORyc6CltIQl0KeyJ0cyI6MTc5ODY5NTM4NSwicm1zIjozLCJwZWFrIjo3LCJxdWlldCI6MTYwLCJ0aHIiOjIwMCwiZmxvb3IiOjYwLCJyaW5nIjoiMywzLDIsMSwyLDEsMSwyIiwic3RhdGUiOiJnYXRlZCIsInBhdXNlZCI6ZmFsc2V9CltTRUddCnRvdGFsIDEyNTYKLXJ3LXJ3LS0tLSAxIHUwX2E1NCBzZGNhcmRfcncgICAxMjMgMjAyNi0xMi0zMSAxMzozNiBoYi5qc29uCi1ydy1ydy0tLS0gMSB1MF9hNTQgc2RjYXJkX3J3IDk2MDAwIDIwMjYtMTItMzEgMTM6MzYgc2VnXzAwNjM4OS5wY20KLXJ3LXJ3LS0tLSAxIHUwX2E1NCBzZGNhcmRfcncgICAgIDUgMjAyNi0xMi0zMSAxMzozNiBzZXEKLXJ3LXJ3LS0tLSAxIHUwX2E1NCBzZGNhcmRfcncgOTYwMDAgMjAyNi0xMi0zMSAxMzozNiBzZWdfMDA2Mzg3LnBjbQpbU1ZDXQogICogU2VydmljZVJlY29yZHszZTQ2NjQzIHUwIGNvbS5seDA0LmNhcHN1bGUvLkwyRE92ZXJsYXlTZXJ2aWNlfQpbUkFXXQo2NzIwMDAgMjAyNi0xMi0zMSAxMzozNToxNy42MDAwMDAzODgKc2VnMnJhdyB2MiBzdGFydCBsYXN0PTYzODkgdG90YWw9MTMKW1BDTURdCjEzOjE1OjE2IHJlc3Bhd24gcGlkPTEyMTkzCltMWENPTk5dCiAgIDM6IDY3MkJBOEMwOkRFQTQgQTYyQkE4QzA6NDlFOCAwMSAwMDAwMDAwMDowMDAwMDAwMCAwMDowMDAwMDAwMCAwMDAwMDAwMCAgICAgMCAgICAgICAgMCA5NTg5NzYgMiAKW0xPR1RBSUxdCjEzOjIwOjAyIGNvbm4gZnJvbSAoJzE5Mi4xNjguNDMuMTAzJywgNTcwNTIpCjEzOjIwOjAyIGNvbm4gY2xvc2VkICgnMTkyLjE2OC40My4xMDMnLCA1NzA1MikKMTM6MzY6NTggY29ubiBmcm9tICgnMTI3LjAuMC4xJywgNDY3MTYpCjEzOjM2OjU4IGNvbm4gY2xvc2VkICgnMTI3LjAuMC4xJywgNDY3MTYpCltQSU5HXQoxODkyMCBiJ1BPTkdcbicKRU5ECg==",
-  "stderr": "",
-  "received_at": "2026-12-31T05:40:41Z",
-  "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
+  "id": "993f5536dc2c",
+  "exit_code": "",
+  "output": "",
+  "output_b64": "",
+  "status": "timeout",
+  "reason": "receipt_missing_or_trimmed",
+  "received_at": "2026-12-31T05:47:07Z",
+  "source": "mi9:4.py → gitee → github:receipts"
 }
