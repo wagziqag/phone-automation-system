@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V175I_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [ME_CALLS]; grep -nE 'onResume|onStart|refresh[A-Za-z]*\\(|rebuild\\(|appBox|modelNow|sizeVal|interact' $D/MenuEditActivity.java | cut -c1-72 | head -30\necho [L2D_FLAGS]; grep -nE 'cap.show|cap.nav.off|mountNavCapsule|TYPE_APPLICATION_OVERLAY|TYPE_ACCESSIBILITY_OVERLAY' $D/L2DOverlayService.java | cut -c1-72 | head -14\necho END",
+  "cmd": "echo [V175I_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [ME_CALLS]; grep -nE 'onResume|onStart|refresh[A-Za-z]*\\(|rebuild\\(|appBox|modelNow|sizeVal|interact' $D/MenuEditActivity.java | cut -c1-72 | head -30\necho [L2D_FLAGS]; grep -nE 'cap.show|cap.nav.off|mountNavCapsule|TYPE_APPLICATION_OVERLAY|TYPE_ACCESSIBILITY_OVERLAY' $D/L2DOverlayService.java | cut -c1-72 | head -14\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:42:41Z",
+  "request_id": "24effd0b-170a-4e82-9880-84b63cfdf2f4"
+}
