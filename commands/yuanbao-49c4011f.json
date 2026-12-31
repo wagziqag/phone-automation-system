@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_SB5_BEGIN; echo RESOLVE; adb -s 192.168.43.103:5555 shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://127.0.0.1:18917/desk -t text/html 2>&1 | head -8; echo PKGS; adb -s 192.168.43.103:5555 shell pm list packages 2>/dev/null | grep -iE 'webview|fennec|chrome|capsule|browser|miko' | head -12; echo CAPFILES; adb -s 192.168.43.103:5555 shell ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>&1 | head -12; echo RESROUTE; adb -s 192.168.43.103:5555 shell /data/data/com.termux/files/usr/bin/python3 -c 'import urllib.request;print(urllib.request.urlopen(\"http://127.0.0.1:18917/res/mili_sandbox_live.html\",timeout=3).read()[:100])' 2>&1 | head -3; echo IMG; /data/data/com.termux/files/usr/bin/python3 -c 'from PIL import Image;im=Image.open(\"/data/data/com.termux/files/home/sb_live.png\");print(im.size,im.getpixel((400,240)),im.getpixel((100,100)));im.resize((200,120)).save(\"/data/data/com.termux/files/home/sb_thumb.png\")' 2>&1 | head -3; echo THUMB; ls -l /data/data/com.termux/files/home/sb_thumb.png; echo YB_SB5_END; echo YB_SB5_SEND_END",
+  "cmd": "echo YB_SB5_BEGIN; echo RESOLVE; adb -s 192.168.43.103:5555 shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://127.0.0.1:18917/desk -t text/html 2>&1 | head -8; echo PKGS; adb -s 192.168.43.103:5555 shell pm list packages 2>/dev/null | grep -iE 'webview|fennec|chrome|capsule|browser|miko' | head -12; echo CAPFILES; adb -s 192.168.43.103:5555 shell ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>&1 | head -12; echo RESROUTE; adb -s 192.168.43.103:5555 shell /data/data/com.termux/files/usr/bin/python3 -c 'import urllib.request;print(urllib.request.urlopen(\"http://127.0.0.1:18917/res/mili_sandbox_live.html\",timeout=3).read()[:100])' 2>&1 | head -3; echo IMG; /data/data/com.termux/files/usr/bin/python3 -c 'from PIL import Image;im=Image.open(\"/data/data/com.termux/files/home/sb_live.png\");print(im.size,im.getpixel((400,240)),im.getpixel((100,100)));im.resize((200,120)).save(\"/data/data/com.termux/files/home/sb_thumb.png\")' 2>&1 | head -3; echo THUMB; ls -l /data/data/com.termux/files/home/sb_thumb.png; echo YB_SB5_END; echo YB_SB5_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T22:31:21Z",
+  "request_id": "49c4011f-f443-4940-bf28-40223a355e61"
+}
