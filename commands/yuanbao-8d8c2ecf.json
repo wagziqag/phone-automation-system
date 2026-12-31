@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V188F_BEGIN]\nH=$HOME; P=/data/data/com.termux/files/usr\necho [SRC]; ls -l $H/voiced.py 2>/dev/null | cut -c1-100\necho [PUSH]; timeout 20 adb push $H/voiced.py /data/local/tmp/voiced.py 2>&1 | tail -1\necho [START]; timeout 10 adb shell \"setsid sh -c 'LD_LIBRARY_PATH=$P/lib $P/bin/python3 /data/local/tmp/voiced.py >> /sdcard/MiKO/voiced_run.out 2>&1 < /dev/null' &\" 2>/dev/null\necho [WAIT]; sleep 9\necho [LOG]; timeout 6 adb shell \"tail -n 5 /sdcard/MiKO/voiced.log 2>/dev/null; tail -n 3 /sdcard/MiKO/voiced_run.out 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PS]; timeout 8 adb shell \"ps -A | grep python3 | grep -v grep\" 2>/dev/null | cut -c1-100\necho [HB]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-200\necho [SVC]; timeout 10 adb shell \"dumpsys activity services com.lx04.capsule 2>/dev/null | grep -i ServiceRecord | head -5\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V188F_BEGIN]\nH=$HOME; P=/data/data/com.termux/files/usr\necho [SRC]; ls -l $H/voiced.py 2>/dev/null | cut -c1-100\necho [PUSH]; timeout 20 adb push $H/voiced.py /data/local/tmp/voiced.py 2>&1 | tail -1\necho [START]; timeout 10 adb shell \"setsid sh -c 'LD_LIBRARY_PATH=$P/lib $P/bin/python3 /data/local/tmp/voiced.py >> /sdcard/MiKO/voiced_run.out 2>&1 < /dev/null' &\" 2>/dev/null\necho [WAIT]; sleep 9\necho [LOG]; timeout 6 adb shell \"tail -n 5 /sdcard/MiKO/voiced.log 2>/dev/null; tail -n 3 /sdcard/MiKO/voiced_run.out 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [PS]; timeout 8 adb shell \"ps -A | grep python3 | grep -v grep\" 2>/dev/null | cut -c1-100\necho [HB]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/pcm/hb.json 2>/dev/null\" | cut -c1-200\necho [SVC]; timeout 10 adb shell \"dumpsys activity services com.lx04.capsule 2>/dev/null | grep -i ServiceRecord | head -5\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 130,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T06:01:02Z",
+  "request_id": "8d8c2ecf-770f-413f-8058-670de67deb21"
+}
