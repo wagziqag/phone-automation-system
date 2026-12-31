@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:55:13Z",
+  "schema_version": "2",
+  "cmd_id": "38cb49d06786",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "38cb49d06786",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "V188B_BEGIN\n{\"ts\":1798695385,\"rms\":3,\"peak\":7,\"quiet\":160,\"thr\":200,\"floor\":60,\"ring\":\"3,3,2,1,2,1,1,2\",\"state\":\"gated\",\"paused\":false}seg2raw v2 start last=6389 total=13\n  * ServiceRecord{fbfd08f u0 com.lx04.capsule/.L2DOverlayService}\nV188B_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:55:02Z",
+    "elapsed_ms": 543,
+    "cmd_sha256": "81d7ed6742934ec6",
+    "cmd_len": 319,
+    "cmd_head": "echo V188B_BEGIN; timeout 6 adb shell \"cat /sdcard/Android/d"
+  }
+}
