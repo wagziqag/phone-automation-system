@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V184D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java\necho [CFG_FUNC]; sed -n '110,136p' $D | cut -c1-96\necho [TOUCH]; sed -n '392,412p' $D | cut -c1-96\necho [FLAGS]; sed -n '434,460p' $D | cut -c1-96\necho [LPINIT]; grep -nE 'BASE_W_DP|BASE_H_DP|lp = new WindowManager|lp\\.width|lp\\.height|wv\\.setBackgroundColor|wv\\.setLayerType' $D | head -24 | cut -c1-96\necho END",
+  "cmd": "echo [V184D_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java\necho [CFG_FUNC]; sed -n '110,136p' $D | cut -c1-96\necho [TOUCH]; sed -n '392,412p' $D | cut -c1-96\necho [FLAGS]; sed -n '434,460p' $D | cut -c1-96\necho [LPINIT]; grep -nE 'BASE_W_DP|BASE_H_DP|lp = new WindowManager|lp\\.width|lp\\.height|wv\\.setBackgroundColor|wv\\.setLayerType' $D | head -24 | cut -c1-96\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:59:39Z",
+  "request_id": "41a92c0e-9893-4d00-a671-a46c7055fbc6"
+}
