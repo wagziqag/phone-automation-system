@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W0A2_BEGIN; command -v curl; command -v aapt2; command -v apksigner; df -h $HOME|tail -1; echo SKELE; ls $HOME/lx04_overlay_gate/|tr \"\\n\" \" \"; echo; echo RANGE; curl -sL -o /dev/null -w \"code=%{http_code} size=%{size_download} redir=%{redirect_url}\\n\" --max-time 15 -H \"Accept: application/octet-stream\" -r 0-1023 https://api.github.com/repos/bromite/bromite/releases/assets/88813685; echo YB_W0A2_END; echo YB_W0A2_SEND_END",
+  "cmd": "echo YB_W0A2_BEGIN; command -v curl; command -v aapt2; command -v apksigner; df -h $HOME|tail -1; echo SKELE; ls $HOME/lx04_overlay_gate/|tr \"\\n\" \" \"; echo; echo RANGE; curl -sL -o /dev/null -w \"code=%{http_code} size=%{size_download} redir=%{redirect_url}\\n\" --max-time 15 -H \"Accept: application/octet-stream\" -r 0-1023 https://api.github.com/repos/bromite/bromite/releases/assets/88813685; echo YB_W0A2_END; echo YB_W0A2_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:44:03Z",
+  "request_id": "ebdd62b7-eb03-479a-b855-ddadc7cfb323"
+}
