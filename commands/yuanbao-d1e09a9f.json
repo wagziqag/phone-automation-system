@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V200G_BEGIN]\nH=/data/data/com.termux/files/home; RES=/sdcard/Android/data/com.lx04.capsule/files/res\necho [GENFILE]; ls -l $H/.lip_v200.json $H/.lip_orig_v200.json 2>/dev/null | cut -c1-100\necho [LIPAPI]; timeout 6 curl -s --max-time 4 http://127.0.0.1:18919/lip | cut -c1-120\necho [LX_LIP]; timeout 6 adb shell \"cat $RES/lip.json 2>/dev/null\" 2>/dev/null | cut -c1-160\necho [HUD]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/hud.state 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [LIPBAK]; timeout 6 adb shell \"ls -l $RES/lip.json.bak* 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V200G_BEGIN]\nH=/data/data/com.termux/files/home; RES=/sdcard/Android/data/com.lx04.capsule/files/res\necho [GENFILE]; ls -l $H/.lip_v200.json $H/.lip_orig_v200.json 2>/dev/null | cut -c1-100\necho [LIPAPI]; timeout 6 curl -s --max-time 4 http://127.0.0.1:18919/lip | cut -c1-120\necho [LX_LIP]; timeout 6 adb shell \"cat $RES/lip.json 2>/dev/null\" 2>/dev/null | cut -c1-160\necho [HUD]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/hud.state 2>/dev/null\" 2>/dev/null | cut -c1-100\necho [LIPBAK]; timeout 6 adb shell \"ls -l $RES/lip.json.bak* 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 120,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:30:48Z",
+  "request_id": "d1e09a9f-032b-4122-b393-b626a849f146"
+}
