@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:48:44Z",
+  "schema_version": "2",
+  "cmd_id": "ecdb2ce1c436",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "ecdb2ce1c436",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175L_BEGIN]\n[INSTALL]\nPerforming Streamed Install\nSuccess\n[CAP_FLAGS]\ntotal 0\n-rw-rw---- 1 root sdcard_rw 0 2026-12-31 08:48 cap.show\n[LAUNCH]\nEvents injected: 1\n## Network stats: elapsed time=52ms (0ms mobile, 0ms wifi, 52ms not connected)\n[SVC]\nStarting service: Intent { cmp=com.lx04.capsule/.L2DOverlayService }\nError: Not found; no service started.\n[PS]\n[EP17]\nhealth 000\ndev 000\ndesk 000\nreload 000\ncfg 000\n[PORTS]\n18911 000\n18916 000\n18917 000\n[WIN]\n0\n[PERM]\nNo operations.\n[OPEN_SETTINGS]\nStarting: Intent { cmp=com.lx04.capsule/.SettingsActivity }\nWarning: Activity not started, its current task has been brought to the front\n[OPEN_EDIT]\nStarting: Intent { cmp=com.lx04.capsule/.MenuEditActivity }\nWarning: Activity not started, its current task has been brought to the front\n[TOP]\n    mResumedActivity: ActivityRecord{8197e23 u0 com.android.packageinstaller/.permission.ui.ReviewPermissionsActivity t7472}\n[CRASH]\n12-31 08:48:35.547   493  4593 I ActivityManager: START u0 {flg=0x10000000 cmp=com.lx04.capsule/.SettingsActivity} from uid 0\n12-31 08:48:35.734   493  4593 I ActivityManager: START u0 {flg=0x10000000 cmp=com.lx04.capsule/.MenuEditActivity} from uid 0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:48:37Z",
+    "elapsed_ms": 18494,
+    "cmd_sha256": "7244400225382a11",
+    "cmd_len": 1663,
+    "cmd_head": "echo [V175L_BEGIN]\nH=$HOME; D=$H/capsule\necho [INSTALL]; tim"
+  }
+}
