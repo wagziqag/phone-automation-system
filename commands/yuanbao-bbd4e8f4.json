@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo LPR_BEGIN; F=/data/data/com.termux/files/home/Sesame-AG/backup/landprobe.log; if [ -f \"$F\" ]; then stat -c \"SZ %s AGE_M %Y\" \"$F\" </dev/null; timeout 10 tail -c 3600 \"$F\" </dev/null; else echo NOFILE; fi; echo LPR_END",
+  "cmd": "echo LPR_BEGIN; F=/data/data/com.termux/files/home/Sesame-AG/backup/landprobe.log; if [ -f \"$F\" ]; then stat -c \"SZ %s AGE_M %Y\" \"$F\" </dev/null; timeout 10 tail -c 3600 \"$F\" </dev/null; else echo NOFILE; fi; echo LPR_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:23:12Z",
+  "request_id": "bbd4e8f4-bea5-41db-ad88-645e3bc72498"
+}
