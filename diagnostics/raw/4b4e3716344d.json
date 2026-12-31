@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:00:00Z",
+  "schema_version": "2",
+  "cmd_id": "4b4e3716344d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4b4e3716344d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V188E_BEGIN]\n[START_VOICE]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[START_GUARD]\n[WAIT]\n[HB1]\n{\"ts\":1798696789,\"rms\":14,\"peak\":23,\"quiet\":22,\"thr\":200,\"floor\":60,\"ring\":\"14,14,13,13,14,14,14,13\",\"state\":\"gated\",\"paused\":false}\n[SVC1]\n  * ServiceRecord{802961a u0 com.lx04.capsule/.VoiceService}\n[VOICED1]\n/data/data/com.termux/files/usr/bin/python3: can't open file '/data/local/tmp/voiced.py': [Errno 2] \n[PS1]\nroot         12193 12185   20948   4260 hrtimer_nanosleep ac11c068 S python3\nroot         31077 31073   12500   7488 hrtimer_nanosleep b0dda068 S python3\n[SEG1]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006410.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006411.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_006408.pcm\n[RAW1]\n1075200 2026-12-31 13:59:53.830000476\nseg2raw seg=6403 bytes=48000\nseg2raw seg=6404 bytes=48000\nseg2raw seg=6409 bytes=48000\n[LINKD1]\n13:36:58 conn closed ('127.0.0.1', 46716)\n13:40:41 conn from ('127.0.0.1', 46812)\n13:40:41 conn closed ('127.0.0.1', 46812)\n13:57:36 conn from ('127.0.0.1', 47388)\n13:57:36 conn closed ('127.0.0.1', 47388)\n[PCMF1]\n14:50:01 pcm 600 frames (60s audio) from 192.168.43.103\n14:51:01 pcm 1200 frames (120s audio) from 192.168.43.103\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:59:54Z",
+    "elapsed_ms": 16160,
+    "cmd_sha256": "0548bec0892ee6be",
+    "cmd_len": 1352,
+    "cmd_head": "echo [V188E_BEGIN]\nH=$HOME; P=/data/data/com.termux/files/us"
+  }
+}
