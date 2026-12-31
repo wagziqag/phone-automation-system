@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T22:21:37Z",
+  "schema_version": "2",
+  "cmd_id": "bc55fa48b330",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bc55fa48b330",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_S5A_BEGIN\nROUTES\nhealth \ndesk \nworld \ndev \ncfg \nreload \nFILES\ntotal 100\n-rw-rw---- 1 u0_a54 sdcard_rw     2 2026-12-31 23:16 asrc.txt\n-rw-rw---- 1 u0_a54 sdcard_rw    36 2026-12-31 12:46 avatar.json\n-rw-rw---- 1 u0_a54 sdcard_rw 43800 2027-01-01 06:21 capsule.log\n-rw-rw---- 1 u0_a54 sdcard_rw     6 2027-01-01 01:09 hud.state\n-rw-rw---- 1 u0_a54 sdcard_rw    26 2026-12-31 14:45 intent.txt\n-rw-rw---- 1 u0_a54 sdcard_rw     3 2026-12-31 23:18 l2d.mouth\n-rw-rw---- 1 u0_a54 sdcard_rw    21 2026-12-31 11:58 learn.json\ndrwxrwx--x 2 u0_a54 sdcard_rw  4096 2026-12-31 23:43 pcm\n-rw-rw---- 1 u0_a54 sdcard_rw    78 2027-01-01 06:18 perm.json\ndrwxrwx--x 2 u0_a54 sdcard_rw  4096 2027-01-01 06:21 res\n-rw-rw---- 1 u0_a54 sdcard_rw    17 2026-12-31 23:43 voice.beat\n-rw-rw---- 1 u0_a54 sdcard_rw   280 2027-01-01 06:18 world.json\n-rw-rw---- 1 u0_a54 sdcard_rw    14 2026-12-31 14:55 world.tick\n-rw-rw---- 1 u0_a54 sdcard_rw    87 2027-01-01 06:21 world_agent.json\n-rw-rw---- 1 u0_a54 sdcard_rw  2620 2027-01-01 06:21 world_state.json\nRES\ntotal 18416\n-rw-rw---- 1 root sdcard_rw     7545 2026-12-31 14:39 haru_joint_world.html\n-rw-rw---- 1 root sdcard_rw    16736 2026-12-31 09:08 miko_guard.log\n-rw-rw---- 1 root sdcard_rw    93027 2026-12-31 14:10 mouthd.log\n-rw-rw---- 1 root sdcard_rw 13097052 2026-12-31 14:10 sayd.out\n-rw-rw---- 1 root sdcard_rw  5572679 2026-12-31 14:10 sayd_sup.log\n-rw-rw---- 1 root sdcard_rw      789 2026-12-31 12:39 svc.log\ndrwxrwx--x 3 root sdcard_rw     4096 2026-12-31 23:14 tts\n-rw-rw---- 1 root sdcard_rw      165 2026-12-31 12:39 wake.log\n-rw-rw---- 1 root sdcard_rw      240 2026-12-31 12:39 watch.log\nMIKO\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html.bad_cambad\n/sdcard/Android/data/com.lx04.capsule/files/res/avatar.html.bak_b2\nWRITERS\n8399 python3 /data/data/com.termux/files/home/devbus.py\n8507 python3 /data/data/com.termux/files/home/worldgen.py --loop 300\n8516 python3 -u /data/data/com.termux/files/home/worldd.py\n9473 python3 /data/data/com.termux/files/home/lipsrv.py\n24915 python3 /data/data/com.termux/files/home/linkd.py\nYB_S5A_END\nYB_S5A_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T22:21:28Z",
+    "elapsed_ms": 2116,
+    "cmd_sha256": "a070bc7f249a3046",
+    "cmd_len": 627,
+    "cmd_head": "echo YB_S5A_BEGIN; echo ROUTES; for p in health desk world d"
+  }
+}
