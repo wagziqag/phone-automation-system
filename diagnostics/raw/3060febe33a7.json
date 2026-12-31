@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:44:34Z",
+  "schema_version": "2",
+  "cmd_id": "3060febe33a7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3060febe33a7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175J_BEGIN]\n[ME_RESET]\n  1122\t        }\n  1123\t    }\n  1124\t\n  1125\t    private class ResetDefault implements View.OnClickListener {\n  1126\t        public void onClick(View v) {\n  1127\t            MenuStore.resetDefaults(MenuEditActivity.this);\n  1128\t            items = MenuStore.load(MenuEditActivity.this);\n  1129\t            MenuStore.clearPos(MenuEditActivity.this);\n  1130\t            render();\n  1131\t            toast(\"已恢复默认菜单\");\n  1132\t        }\n  1133\t    }\n  1134\t}\n[ME_REFDEF]\n   912\t    }\n   913\t\n   914\t    private void refreshBgText() {\n   915\t        if (bgNow == null) {\n   916\t            bgNow = rowLabel(\"\");\n   917\t        }\n   918\t        String b = ModelStore.bg(this);\n   919\t        String n = (b == null || b.length() == 0) ? \"无\" : bgShortName(b\n   920\t        if (ModelStore.bgHide(this)) n = n + \"（已隐藏）\";\n   921\t        bgNow.setText(\"背景：\" + n);\n   922\t    }\n   923\t\n   924\t    private void refreshPosText() {\n   925\t        if (posVal == null) {\n   926\t            posVal = rowLabel(\"\");\n   927\t        }\n   928\t        posVal.setText(\"位置：X \" + signed(ModelStore.offX(this)) + \"   Y \n   929\t                + \"（拖动上方两条滑块）\");\n   930\t    }\n   931\t\n   932\t    private void refreshLearnText() {\n   933\t        if (learnVal == null) {\n   934\t            learnVal = rowLabel(\"\");\n[ME_LIFE]\n193:            public void onStartTrackingTouch(SeekBar s) {}\n228:            public void onStartTrackingTouch(SeekBar s) {}\n252:            public void onStartTrackingTouch(SeekBar s) {}\n838:            public void onStartTrackingTouch(SeekBar s) {}\n854:            public void onStartTrackingTouch(SeekBar s) {}\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:44:29Z",
+    "elapsed_ms": 75,
+    "cmd_sha256": "e330330d1912313a",
+    "cmd_len": 372,
+    "cmd_head": "echo [V175J_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho"
+  }
+}
