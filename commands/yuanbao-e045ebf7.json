@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V200C_BEGIN]\nH=/data/data/com.termux/files/home; RES=/sdcard/Android/data/com.lx04.capsule/files/res\necho [TALKD]; sed -n '105,155p' $H/talkd.py 2>/dev/null | cut -c1-95\necho [MOUTH]; timeout 6 curl -s --max-time 4 http://127.0.0.1:18919/mouth | cut -c1-160\necho [HEALTH]; timeout 6 curl -s --max-time 4 http://127.0.0.1:18919/health | cut -c1-160\necho [AV800]; timeout 20 adb shell \"grep -o '.\\{0,60\\}800.\\{0,60\\}' $RES/avatar.html 2>/dev/null | head -5\" 2>/dev/null | cut -c1-100\necho [AVLIP]; timeout 20 adb shell \"grep -o '.\\{0,60\\}lip.json.\\{0,60\\}' $RES/avatar.html 2>/dev/null | head -4\" 2>/dev/null | cut -c1-100\necho [HUD]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/hud.state 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cmd": "echo [V200C_BEGIN]\nH=/data/data/com.termux/files/home; RES=/sdcard/Android/data/com.lx04.capsule/files/res\necho [TALKD]; sed -n '105,155p' $H/talkd.py 2>/dev/null | cut -c1-95\necho [MOUTH]; timeout 6 curl -s --max-time 4 http://127.0.0.1:18919/mouth | cut -c1-160\necho [HEALTH]; timeout 6 curl -s --max-time 4 http://127.0.0.1:18919/health | cut -c1-160\necho [AV800]; timeout 20 adb shell \"grep -o '.\\{0,60\\}800.\\{0,60\\}' $RES/avatar.html 2>/dev/null | head -5\" 2>/dev/null | cut -c1-100\necho [AVLIP]; timeout 20 adb shell \"grep -o '.\\{0,60\\}lip.json.\\{0,60\\}' $RES/avatar.html 2>/dev/null | head -4\" 2>/dev/null | cut -c1-100\necho [HUD]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/hud.state 2>/dev/null\" 2>/dev/null | cut -c1-100\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 150,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T21:18:30Z",
+  "request_id": "e045ebf7-cdf7-44c1-b782-f61ede15b195"
+}
