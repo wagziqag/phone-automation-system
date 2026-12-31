@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:49:01Z",
+  "schema_version": "2",
+  "cmd_id": "d4143798d42f",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "d4143798d42f",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V183C_BEGIN]\n[XMLTREE]\n[PROBEHEAD]\n1:<!doctype html><meta charset=utf-8><title>probe</title>\n[INSTALL]\nPerforming Streamed Install\nSuccess\n[FLAGS]\n    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]\n    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ]\n    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]\n[PERM]\n[HOME]\n[START]\nStarting: Intent { cmp=com.lx04.capsule/.SettingsActivity }\n[ERR_BEFORE]\n0\n[PUSH_PROBE]\n/data/data/com.termux/files/home/probe.html: 1 file pushed, 0 skipped. 17.2 MB/s (2654 bytes in 0.000s)\n[PUSH_BOOT]\n/data/data/com.termux/files/home/capsule/files/res/boot.json.probe: 1 file pushed, 0 skipped. 0.1 MB/s (21 bytes in 0.000s)\n[RELOAD]\nreload=000\n[LOG_TAIL]\n12-31 11:48:24 l2d model miss haru/haru_greeter_t03.model3.json -> default\n12-31 11:48:24 l2d world injected bytes=310\n12-31 11:48:24 l2d overlay shown file:///sdcard/Android/data/com.lx04.capsule/files/res/probe.html?embed\n12-31 11:48:24 nav capsule attached y=300\n12-31 11:48:24 hook guard v2 thread up tick=20000 script=v23.js marker=V23_READY\n12-31 11:48:27 l2d \n %c %c %c PixiJS 6.5.10 - ✰ WebGL 1 ✰  %c  %c  http://www.pixijs.com/  %c %c ♥%c♥%c♥ \n\n\n12-31 11:48:28 l2d BOXRV \"\"\n12-31 11:48:28 offline probe fail 1 boot=true\n12-31 11:48:28 OFFLINE_GUARD suppressed (overlay stays)\n12-31 11:48:31 l2d BOXRV \"\"\n12-31 11:48:32 l2d OBJS 2\n12-31 11:48:32 l2d SCENE garden -> world_garden.png\n12-31 11:48:32 l2d MOOD 0.45 -> sad\n12-31 11:48:32 l2d WALK 0.62/0.25 mood=0.45\n12-31 11:48:34 l2d BOXRV \"\"\n12-31 11:48:37 boot recv android.intent.action.MY_PACKAGE_REPLACED\n12-31 11:48:37 boot voice fail java.lang.IllegalStateException: Not allowed to start service Intent { cm\n12-31 11:48:37 boot unify: skip OverlayService\n12-31 11:48:45 hot reload dir=/sdcard/MiKO/hot reload_fail\n[GLHITS]\n %c %c %c PixiJS 6.5.10 - ✰ WebGL 1 ✰  %c  %c  http://www.pixijs.com/  %c %c ♥%c♥%c♥ \n[ERR_AFTER]\n0\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:48:55Z",
+    "elapsed_ms": 18649,
+    "cmd_sha256": "d4e9fd5240a9fde2",
+    "cmd_len": 1716,
+    "cmd_head": "echo [V183C_BEGIN]\nK=$HOME/capsule; P=com.lx04.capsule; R=/s"
+  }
+}
