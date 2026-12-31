@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:34:19Z",
+  "schema_version": "2",
+  "cmd_id": "b48437349957",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "b48437349957",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V179H_BEGIN]\n[TAP]\n[MENULOG]\n12-31 10:33:15 menu show at 81,455 items=6\n12-31 10:33:19 menu show at 81,455 items=6\n12-31 10:33:29 menu show at 81,455 items=6\n12-31 10:33:37 menu show at 81,315 items=13\n[HOTDIR_PRE]\ntotal 0\n-rw-rw---- 1 root sdcard_rw 0 2026-12-31 10:32 a.txt\n/sdcard/MiKO/hot[TOUCH]\n[HOTLOG]\n12-31 10:32:59 hot reload dir=/sdcard/MiKO/hot reload=200\n12-31 10:33:01 hot reload dir=/sdcard/MiKO/hot reload=200\n12-31 10:34:09 hot reload dir=/sdcard/MiKO/hot reload=200\n[LOGTAIL]\n:13 [EV] ev=seg rss_before=60 rss_after=178 switch_result=ok reason=seq=162_n=48000_rms=4_peak=26 cfg_hash=67a64794 avail=296\n12-31 10:34:13 [EV] ev=seg rss_before=60 rss_after=178 switch_result=ok reason=seq=163_n=48000_rms=4_peak=21 cfg_hash=67a64794 avail=297\n12-31 10:34:13 [EV] ev=seg rss_before=60 rss_after=178 switch_result=ok reason=seq=164_n=48000_rms=4_peak=24 cfg_hash=67a64794 avail=296\n[DEV]\n{\"ok\":true,\"seq\":1,\"kind\":\"world\",\"state\":\"open\",\"ts\":1798684398840}\n[RELOAD_EP]\n200\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:34:15Z",
+    "elapsed_ms": 12799,
+    "cmd_sha256": "d33f201af77e1bb4",
+    "cmd_len": 816,
+    "cmd_head": "echo [V179H_BEGIN]\nP=com.lx04.capsule; F=/sdcard/Android/dat"
+  }
+}
