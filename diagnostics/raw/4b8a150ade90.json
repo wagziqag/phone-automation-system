@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T00:46:21Z",
+  "schema_version": "2",
+  "cmd_id": "4b8a150ade90",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "4b8a150ade90",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V175K_BEGIN]\n[SET_LINES] 40\n[ME_LINES] 1126\n[CHK] addDesktopSection(appBox) 0\n[CHK] addAppearanceSection(appBox) 0\n[CHK] addMsgSection(appBox) 0\n[CHK] addInteractSection(appBox) 0\n[CHK] appBox 0\n[CHK] listBox 9\n[CHK] ＋ 内置动作 1\n[CHK] 恢复默认菜单 2\n[BAKS] 3\n[RC] 0\n  OK   L2DOverlayService\n  OK   VoiceService\n  OK   GuardService\n[5] package\npacked 394236\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 402493 Dec 31 08:46 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\ncde2fd0396d27e6ac27e1fbf5ce5eed04a246955c95077eaf4b033526172ccc0  build/capsule.apk\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T00:46:14Z",
+    "elapsed_ms": 13668,
+    "cmd_sha256": "3116efdb0a385ab0",
+    "cmd_len": 2594,
+    "cmd_head": "echo [V175K_BEGIN]\nH=$HOME; D=$H/capsule\ncp $D/build/capsule"
+  }
+}
