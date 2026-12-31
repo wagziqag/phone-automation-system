@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T14:57:25Z",
+  "schema_version": "2",
+  "cmd_id": "3826cddfa8ff",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "3826cddfa8ff",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V195G_BEGIN]\n[STOP]\nService stopped\n[START]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[WAIT]\n[HB]\n{\"ts\":1798729036,\"rms\":3,\"peak\":24,\"quiet\":180,\"thr\":200,\"floor\":60,\"ring\":\"3,3,3,3,4,3,3,4\",\"state\":\"gated\",\"paused\":false}\n[SEG]\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000181.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000175.pcm\n/sdcard/Android/data/com.lx04.capsule/files/pcm/seg_000176.pcm\n24\n[V3LOG]\nseg2raw seg=103 bytes=48000\nseg2raw seg=122 bytes=48000\nseg2raw seg=123 bytes=48000\nseg2raw seg=142 bytes=48000\nseg2raw seg=143 bytes=48000\nseg2raw seg=162 bytes=48000\n[RAW]\n227839744 2026-12-31 22:57:17.420000139\n[PCMLOG]\n21:31:23 === pcm_stream connected ===\n21:31:23 ROLE sent PLAYER\n22:50:21 === pcm_stream connected ===\n22:50:21 ROLE sent PLAYER\n[PS]\nroot         15445 15444   17364  11772 hrtimer_nanosleep a7196068 S python3\nroot         17089 17088   12500   9004 hrtimer_nanosleep adae8068 S python3\n[CONN]\n   3: 672BA8C0:CD70 A62BA8C0:49E8 01 00000000:00000000 00:00000000 00000000     0        0 222463 2 \n[SVC]\n  * ServiceRecord{4529fbf u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5910148 u0 com.lx04.capsule/.L2DOverlayService}\n[LINKD]\n21:31:24 conn from ('192.168.43.103', 53732)\n21:31:24 ROLE PLAYER <- 192.168.43.103:53732\n22:44:15 conn from ('127.0.0.1', 41038)\n22:44:15 conn closed ('127.0.0.1', 41038)\n22:50:23 conn from ('192.168.43.103', 52592)\n22:50:23 ROLE PLAYER <- 192.168.43.103:52592\n[PCMF]\n18:43:15 pcm 3600 frames (360s audio) from 192.168.43.103\n18:44:53 pcm 4200 frames (420s audio) from 192.168.43.103\n18:46:31 pcm 4800 frames (480s audio) from 192.168.43.103\n[WAKECNT]\n48\n[ASRC]\n6\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T14:57:20Z",
+    "elapsed_ms": 32334,
+    "cmd_sha256": "ff65fca2eb01cba2",
+    "cmd_len": 1594,
+    "cmd_head": "echo [V195G_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
