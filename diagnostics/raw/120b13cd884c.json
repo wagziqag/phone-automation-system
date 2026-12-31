@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T17:09:35Z",
+  "schema_version": "2",
+  "cmd_id": "120b13cd884c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "120b13cd884c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V199G_BEGIN]\n[ASOUND_PCM]\n00-00: MultiMedia1_PLayback (*) :  : playback 1\n00-01: MultiMedia1_Capture (*) :  : capture 1\n00-02: HMDI_PLayback (*) :  : playback 1\n00-03: DL1_AWB_Record (*) :  : capture 1\n00-04: MultiMedia2_PLayback (*) :  : playback 1\n00-05: VOIP_Call_BT_Capture (*) :  : capture 1\n00-06: TDM_Capture (*) :  : capture 1\n00-07: MRGRX_PLayback (*) :  : playback 1\n00-08: MRGRX_CAPTURE (*) :  : capture 1\n00-09: BTCVSD_Capture snd-soc-dummy-dai-9 :  : playback 1 : capture 1\n00-10: BTCVSD_Playback snd-soc-dummy-dai-10 :  : playback 1 : capture 1\n[ASOUND_CARDS]\n 0 [mtsndcard      ]: mt-snd-card - mt-snd-card\n                      mt-snd-card\n[CAP_MIXERS]\n17\tINT\t2\tPGA Capture Volume                       5 5\n18\tENUM\t1\tHeadset_PGAL_GAIN                        -2dB\n19\tENUM\t1\tHeadset_PGAR_GAIN                        -2dB\n20\tENUM\t1\tLineout_PGA_GAIN                         +2dB\n21\tENUM\t1\tAudio_PGA1_Setting                       +24dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +24dB\n26\tINT\t2\tDmic Ch Phase                            0 0\n27\tBOOL\t1\tDmic Rate Mode                           Off\n29\tENUM\t1\tAudio_Speaker_PGA_gain                   +12dB\n67\tENUM\t1\tAIN Mux                                  INT ADC\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\n78\tBOOL\t1\tDMIC Data Gen Switch                     Off\n79\tBOOL\t1\tAMIC Data Gen Switch                     Off\n[MI9_EP]\n18901=200 18914=200 18915=200 18918=200 18919=200 19050=200 18201=200 \n[LX_EP]\n18911=200 18917=200 \n[CTL_EP]\ndev=200 desk=200 world=200 evo=200 reload=200 cfg=200 face=200 avpos=200 ear=200 dump=200 \n[CONFIG]\n{\"v\":4,\"page\":\"avatar.html\",\"override_menu\":1,\"actions\":[{\"l\":\"返回\",\"t\":\"builtin\",\"g\":\"back\"},{\"l\":\"桌面\",\"t\":\"builtin\",\"g\":\"home\"},{\"l\":\"最近\",\"t\":\"builtin\",\"g\":\"recents\"},{\"l\":\"编辑\",\"t\":\"edit\",\"g\":\"edit\"}\n[BOOTJSON]\n{\"page\":\"avatar.html\"}\n[LIP]\n{\"ts\": 1798693489237, \"fps\": 20, \"at_in\": 0, \"stop\": false, \"levels\": [0.829, 0.829, 0.829, 0.829, 0.829, 0.829, 0.829, \n[RESFILES]\navatar.html\navatar.html.bad_cambad\navatar.html.bak\navatar.html.bak_b2\nboot.json\nconfig.json\nlip.json\nprobe2.html\n[MQTT]\n[DEVBUS]\n[PONG]\n18920 b'PONG\\n'\n[WND]\n    mFocusedApp=Token{6389789 ActivityRecord{3e73290 u0 com.xiaomi.micolauncher/.module.lockscreen.L\n  mCurrentFocus=Window{946c3a8 u0 com.xiaomi.micolauncher/com.xiaomi.micolauncher.module.lockscreen.\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T17:09:30Z",
+    "elapsed_ms": 3366,
+    "cmd_sha256": "fdbe049d65569eee",
+    "cmd_len": 1905,
+    "cmd_head": "echo [V199G_BEGIN]\nH=/data/data/com.termux/files/home; RES=/"
+  }
+}
