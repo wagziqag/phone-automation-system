@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_S3C_BEGIN; echo C3; grep -nE 'def |while |POST|urlopen|18914|19050|18920|LOCAL_DIR|REMOTE_DIR|seg_|posts|rounds|sleep|main|payload|json' $HOME/mic_upstream_bridge.py | head -32 | cut -c1-105; echo C1; sed -n '43,60p' $HOME/mic_upstream_bridge.py | base64 -w0; echo; echo YB_S3C_END; echo YB_S3C_SEND_END",
+  "cmd": "echo YB_S3C_BEGIN; echo C3; grep -nE 'def |while |POST|urlopen|18914|19050|18920|LOCAL_DIR|REMOTE_DIR|seg_|posts|rounds|sleep|main|payload|json' $HOME/mic_upstream_bridge.py | head -32 | cut -c1-105; echo C1; sed -n '43,60p' $HOME/mic_upstream_bridge.py | base64 -w0; echo; echo YB_S3C_END; echo YB_S3C_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T17:00:25Z",
+  "request_id": "a12e9e39-129a-4a8f-959f-52b967e3fb33"
+}
