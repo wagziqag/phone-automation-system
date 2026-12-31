@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V184B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [DYNFG_TAIL]; sed -n '61,101p' $D/DynCfg.java | cut -c1-100\necho [SETTINGS_BODY]; sed -n '88,141p' $D/SettingsActivity.java | cut -c1-100\necho [WIN_KEYS]; grep -nE 'cfgTouch|cfgCap|fsMode|applyBBox|setBackgroundColor|setLayerType|FLAG_NOT_TOUCHABLE|FLAG_HARDWARE|lp\\.|LayoutParams|gravity|\\.width|\\.height|\\.alpha|\\.format|updateViewLayout|addView\\(root' $D/L2DOverlayService.java | head -46 | cut -c1-100\necho [CFG_DEV]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json\" 2>/dev/null | cut -c1-600; echo\necho [EP]; timeout 4 curl -s -o /dev/null -w 'health=%{http_code}' --max-time 2 http://192.168.43.103:18917/health; echo\necho END",
+  "cmd": "echo [V184B_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [DYNFG_TAIL]; sed -n '61,101p' $D/DynCfg.java | cut -c1-100\necho [SETTINGS_BODY]; sed -n '88,141p' $D/SettingsActivity.java | cut -c1-100\necho [WIN_KEYS]; grep -nE 'cfgTouch|cfgCap|fsMode|applyBBox|setBackgroundColor|setLayerType|FLAG_NOT_TOUCHABLE|FLAG_HARDWARE|lp\\.|LayoutParams|gravity|\\.width|\\.height|\\.alpha|\\.format|updateViewLayout|addView\\(root' $D/L2DOverlayService.java | head -46 | cut -c1-100\necho [CFG_DEV]; timeout 6 adb shell \"cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json\" 2>/dev/null | cut -c1-600; echo\necho [EP]; timeout 4 curl -s -o /dev/null -w 'health=%{http_code}' --max-time 2 http://192.168.43.103:18917/health; echo\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 90,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:56:50Z",
+  "request_id": "6e9f583e-6566-49b5-893f-7f04f6571343"
+}
