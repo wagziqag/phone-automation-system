@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W0E_BEGIN; M=$HOME/wv108/wv108_module; mkdir -p $M/META-INF/com/google/android $M/system/app/webview $M/common; cp -a $HOME/lx04_overlay_gate/META-INF/com/google/android/. $M/META-INF/com/google/android/ 2>/dev/null; cp $HOME/wv108/arm_SystemWebView.apk $M/system/app/webview/webview.apk; printf \"id=wv108\\nname=WebView108 systemless SHADOW\\nversion=v108.0.5359.156\\nversionCode=1\\nauthor=yuanbao\\ndescription=Shadow stage only; DISABLED until explicit nod; rm -rf module dir rolls back.\\n\" > $M/module.prop; printf \"#!/system/bin/sh\\nchmod 0644 \\$MODDIR/system/app/webview/webview.apk\\n\" > $M/post-fs-data.sh; printf \"#!/system/bin/sh\\n# systemless, /system untouched\\n\" > $M/uninstall.sh; chmod 0755 $M/post-fs-data.sh $M/uninstall.sh; : > $M/disable; sh -n $M/post-fs-data.sh && sh -n $M/uninstall.sh && echo SHN_OK; echo TREE; find $M -type f|sed \"s|$M/||\"|sort|head -20|base64 -w0; echo; echo SIZE; ls -l $M/system/app/webview/webview.apk|cut -c1-105; echo DISABLE; [ -f $M/disable ] && echo DISABLE_PRESENT; echo YB_W0E_END; echo YB_W0E_SEND_END",
+  "cmd": "echo YB_W0E_BEGIN; M=$HOME/wv108/wv108_module; mkdir -p $M/META-INF/com/google/android $M/system/app/webview $M/common; cp -a $HOME/lx04_overlay_gate/META-INF/com/google/android/. $M/META-INF/com/google/android/ 2>/dev/null; cp $HOME/wv108/arm_SystemWebView.apk $M/system/app/webview/webview.apk; printf \"id=wv108\\nname=WebView108 systemless SHADOW\\nversion=v108.0.5359.156\\nversionCode=1\\nauthor=yuanbao\\ndescription=Shadow stage only; DISABLED until explicit nod; rm -rf module dir rolls back.\\n\" > $M/module.prop; printf \"#!/system/bin/sh\\nchmod 0644 \\$MODDIR/system/app/webview/webview.apk\\n\" > $M/post-fs-data.sh; printf \"#!/system/bin/sh\\n# systemless, /system untouched\\n\" > $M/uninstall.sh; chmod 0755 $M/post-fs-data.sh $M/uninstall.sh; : > $M/disable; sh -n $M/post-fs-data.sh && sh -n $M/uninstall.sh && echo SHN_OK; echo TREE; find $M -type f|sed \"s|$M/||\"|sort|head -20|base64 -w0; echo; echo SIZE; ls -l $M/system/app/webview/webview.apk|cut -c1-105; echo DISABLE; [ -f $M/disable ] && echo DISABLE_PRESENT; echo YB_W0E_END; echo YB_W0E_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:58:10Z",
+  "request_id": "928850db-4417-4986-91c2-d8d5b833d4af"
+}
