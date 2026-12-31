@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T06:14:44Z",
+  "schema_version": "2",
+  "cmd_id": "da092de0f1ca",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "da092de0f1ca",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_W06C_BEGIN\nFWID\n20210620 (连续点按五次版本号即可开启开发者模式)\n1616131169\n1\ngreen\nPFD\ntotal 0\nSELINUX\nEnforcing\nMODMNT\nlx04-overlay-gate lx04-tune miko-fennec-full \nYB_W06C_END\nYB_W06C_SEND_END\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T06:14:41Z",
+    "elapsed_ms": 962,
+    "cmd_sha256": "0d153c1648d24606",
+    "cmd_len": 503,
+    "cmd_head": "echo YB_W06C_BEGIN; echo FWID; timeout 10 adb exec-out \"getp"
+  }
+}
