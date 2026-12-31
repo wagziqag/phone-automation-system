@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T04:52:03Z",
+  "schema_version": "2",
+  "cmd_id": "46c4fa68b6ef",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "46c4fa68b6ef",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186A_BEGIN]\n[ZT_APKS]\n63486824 /data/data/com.termux/files/home/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_x86.a\n104387707 /data/data/com.termux/files/home/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_univ\n63836704 /data/data/com.termux/files/home/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_arm64\n63267098 /data/data/com.termux/files/home/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_x86_6\n90823684 /data/data/com.termux/files/home/zt-src/app/build/outputs/apk/debug/ZeroTermux-0.118.3.64-debug_armea\n[BOOTSTRAP]\n 28907988  1981-01-01 01:01   lib/armeabi-v7a/libtermux-bootstrap.so\n   522347  1981-01-01 01:01   assets/linux/termux_linux_toolx.zip\n   122418  1981-01-01 01:01   assets/zipcommand/MyServer_master.zip\n  1184008  1981-01-01 01:01   assets/zipcommand/Termux-ADB-master.zip\n      538  1981-01-01 01:01   assets/zipcommand/filebrowser_386.zip\n      540  1981-01-01 01:01   assets/zipcommand/filebrowser_amd.zip\n      539  1981-01-01 01:01   assets/zipcommand/filebrowser_arm.zip\n      544  1981-01-01 01:01   assets/zipcommand/filebrowser_arm64.zip\n      591  1981-01-01 01:01   assets/zipcommand/vscode.zip\n[RB]\ntotal 448\n-rw-------. 1 u0_a264 u0_a264    133 Dec  1 15:41 00-rootboot.sh\n-rw-------. 1 u0_a264 u0_a264   2385 Dec  1 15:41 boot32.sh\n-rwx------. 1 u0_a264 u0_a264 382392 Dec  1 15:13 magiskinit\n-rwx------. 1 u0_a264 u0_a264  60840 Dec  1 15:13 mtk-su\n-rw-------. 1 u0_a264 u0_a264    763 Dec  1 15:41 root-up.sh\n[SKILLS]\ntotal 32\n-rw-------. 1 u0_a264 u0_a264  957 Dec 30 13:31 askprobe.py\n-rw-------. 1 u0_a264 u0_a264 4192 Dec 30 13:31 pcm_stream.py\n-rw-------. 1 u0_a264 u0_a264  690 Dec 30 13:31 pcmd.sh\n-rw-------. 1 u0_a264 u0_a264 2587 Dec 30 13:31 prime_lx_cache.py\n-rw-------. 1 u0_a264 u0_a264 4754 Dec 30 13:31 send_cmd.py\n-rw-------. 1 u0_a264 u0_a264 1157 Dec 30 13:31 sim_rt.py\n[LINKD]\n-rw-------. 1 u0_a264 u0_a264 23155 Dec 30 13:34 /data/data/com.termux/files/home/linkd.py\n-rwxr-xr-x. 1 u0_a264 u0_a264   434 Dec 30 09:02 /data/data/com.termux/files/home/startwg.sh\n-rw-------. 1 u0_a264 u0_a264  6329 Dec 30 09:29 /data/data/com.termux/files/home/wakeguard.py\n[PCMD]\n690 /data/data/com.termux/files/home/miko-voice/miko-voice-chain/scripts/pcmd.sh\n690 /data/data/com.termux/files/home/pcmd.sh\n[LXUSR]\nlrwxrwxrwx  1 u0_a44 u0_a44    4 2026-12-31 05:12 /data/data/com.termux/files/usr/bin/sh -> dash\n\n/data/data/com.termux/files/usr/lib/:\ntotal 19516\ndrwx------ 3 u0_a44 u0_a44    4096 2026-12-31 05:12 apt\ndrwx------ 2 u0_a44 u0_a44    4096 2026-12-31 05:12 bash\ndrwx------ 7 u0_a44 u0_a44    4096 2026-12-31 05:12 cmake\ndrwx------ 2 u0_a44 u0_a44    4096 2026-12-31 05:12 engines-3\n[LXPKG]\n90823684 /data/app/com.termux-xcXSodKt3yXAK9oQ_1osDA==/base.apk\n3807617 /data/app/com.termux.api-TVatC2iheZJ_amsh4d_DKw==/base.apk\n25625 /data/app/com.termux.boot-qNIUylao2vVoq4ZvMMD1AQ==/base.apk\n3765196 /data/app/com.termux.tasker-uS5QsFCNeJiSaN9bwdxwxA==/base.apk\n[LXSPACE]\n/sbin/.magisk/block/data 4.6G  2.3G  2.3G  50% /sbin/.magisk/modules\n[EP]\nlx18917=200 mi18914=200\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T04:51:54Z",
+    "elapsed_ms": 3157,
+    "cmd_sha256": "eae29556e93864bd",
+    "cmd_len": 1378,
+    "cmd_head": "echo [V186A_BEGIN]\necho [ZT_APKS]; find $HOME/zt-src/app/bui"
+  }
+}
