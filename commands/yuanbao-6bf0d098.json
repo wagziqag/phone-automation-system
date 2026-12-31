@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V178A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [MENUSTORE]; nl -ba $D/MenuStore.java | sed -n '40,75p' | cut -c1-96\necho [NAVACTIONS]; nl -ba $D/NavActions.java | cut -c1-96\necho [NAVDO]; nl -ba $D/L2DOverlayService.java | sed -n '900,960p' | cut -c1-96\necho END",
+  "cmd": "echo [V178A_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [MENUSTORE]; nl -ba $D/MenuStore.java | sed -n '40,75p' | cut -c1-96\necho [NAVACTIONS]; nl -ba $D/NavActions.java | cut -c1-96\necho [NAVDO]; nl -ba $D/L2DOverlayService.java | sed -n '900,960p' | cut -c1-96\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T02:19:57Z",
+  "request_id": "6bf0d098-b82e-4992-a6ff-0a11d2249745"
+}
