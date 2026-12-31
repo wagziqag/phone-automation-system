@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T03:43:13Z",
+  "schema_version": "2",
+  "cmd_id": "5f0a7446d91a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5f0a7446d91a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V182C_BEGIN]\n[WVCTX]\n            } catch (Throwable ig) {\n            }\n\n            wv = new WebView(this);\n            wv.setBackgroundColor(Color.TRANSPARENT);\n            wv.setLayerType(WebView.LAYER_TYPE_SOFTWARE, null);\n            WebSettings s = wv.getSettings();\n            s.setJavaScriptEnabled(true);\n\n            // PATCH44：页面回报人物像素包围盒，窗口尺寸跟着人物走（放大时遮挡区一起放大，人物永不被窗口裁）\n            try {\n                wv.addJavascriptInterface(new Object() {\n                    @JavascriptInterface\n[LOADBASE]\n        }\n        // PATCH63：统一化——只要热目录有页面就用热页面，模型已由 ensureHot() 自举到热目录，\n        // 不再要求\"页面与模型同源\"，否则改了 res/avatar.html 永远看不到效果（历史反复踩坑）\n        boolean useHot = hotPage();\n        String base = (useHot ? (\"file://\" + HOT_RES + hotPageName()) : \"file:///android_asset/boot.html\n        String u = base + \"?embed=1&model=\" + android.net.Uri.encode(model)\n                + \"&zoom=\" + effZoom() + \"&boot=\" + cfgBoot() + \"&ox=\" + ox + \"&oy=\" + oy\n                + \"&learn=\" + (learn ? 1 : 0) + \"&bghide=\" + (bgHide ? 1 : 0)\n                + \"&fps=\" + fps\n[PAGEMODE]\n[BOOT]\n{\"page\":\"probe.html\"}\n\n[JSFILES]\n[ERRCOUNT]\n3\n[SPRITECNT]\n2\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T03:43:06Z",
+    "elapsed_ms": 567,
+    "cmd_sha256": "0b3b97ae2d82ab4a",
+    "cmd_len": 833,
+    "cmd_head": "echo [V182C_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule; R=/"
+  }
+}
