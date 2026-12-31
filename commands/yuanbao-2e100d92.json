@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V175G_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [ME_DEFS]; grep -nE 'void add[A-Za-z]+Section|class Add|class Reset|void rebuild|void refresh|MenuStore\\.(save|load|clearPos)' $D/MenuEditActivity.java | cut -c1-78 | head -26\necho [ME_CREATE]; nl -ba $D/MenuEditActivity.java | sed -n '76,100p' | cut -c1-78\necho END",
+  "cmd": "echo [V175G_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [ME_DEFS]; grep -nE 'void add[A-Za-z]+Section|class Add|class Reset|void rebuild|void refresh|MenuStore\\.(save|load|clearPos)' $D/MenuEditActivity.java | cut -c1-78 | head -26\necho [ME_CREATE]; nl -ba $D/MenuEditActivity.java | sed -n '76,100p' | cut -c1-78\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:39:50Z",
+  "request_id": "2e100d92-f28f-416c-8a87-d9685d33e50e"
+}
