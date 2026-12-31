@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T15:17:17Z",
+  "schema_version": "2",
+  "cmd_id": "e1ba8b3b7630",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e1ba8b3b7630",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V196F_BEGIN]\n[PRE_ASRC]\n6\n[PRE_HB]\n{\"ts\":1798730213,\"rms\":5,\"peak\":27,\"quiet\":7287,\"thr\":200,\"floor\":60,\"ring\":\"5,7,8,6,6,6,6,5\",\"state\":\"gated\",\"paused\":false}\n[SET9]\n9\n[STOP]\nService stopped\n[START]\nStarting service: Intent { cmp=com.lx04.capsule/.VoiceService }\n[WAIT]\n[HB_0]\n{\"ts\":1798730222,\"rms\":6,\"peak\":31,\"quiet\":15,\"thr\":200,\"floor\":60,\"ring\":\"6,5,6,7,6,6,7,6\",\"state\":\"gated\",\"paused\":false}\n[PLAY]\nok\n[WAIT3]\n[HB_A]\n{\"ts\":1798730225,\"rms\":6,\"peak\":54,\"quiet\":22,\"thr\":200,\"floor\":60,\"ring\":\"6,6,30,70,69,24,5,6\",\"state\":\"gated\",\"paused\":false}\n[WAIT3]\n[HB_B]\n{\"ts\":1798730228,\"rms\":6,\"peak\":29,\"quiet\":28,\"thr\":200,\"floor\":60,\"ring\":\"6,5,5,5,5,5,6,6\",\"state\":\"gated\",\"paused\":false}\n[POST_CNT]\nWAKE=49\nASRPOLLERR=55\n[LINKD]\n23:12:26 conn err [Errno 104] Connection reset by peer\n23:12:26 conn closed ('192.168.43.103', 53732)\n23:12:26 LX EV PLAY 262\n23:12:28 conn err [Errno 104] Connection reset by peer\n23:12:28 conn closed ('127.0.0.1', 48786)\n23:13:51 pcm 5400 frames (540s audio) from 192.168.43.103\n23:15:28 pcm 6000 frames (600s audio) from 192.168.43.103\n23:17:04 pcm 6600 frames (660s audio) from 192.168.43.103\n[WAKE_TAIL]\n18:26:22 LX EV PLAY 1139\n23:12:26 WAKE_ASR 豆豆豆包\n23:12:26 SAYWAKE -> 在\n23:12:26 LX EV PLAY 262\n[MICO]\nu0_a34        1069   348 1468028 170900 SyS_epoll_wait b0051268 S com.xiaomi.micolauncher\nu0_a32        1346   348 1188404  50808 SyS_epoll_wait b0051268 S com.xiaomi.mico.mqtt.service.appli\nu0_a34        1874   348 1220756  46940 SyS_epoll_wait b0051268 S com.xiaomi.micolauncher:miot\n[SVC]\n  * ServiceRecord{ae826f1 u0 com.lx04.capsule/.VoiceService}\n  * ServiceRecord{5910148 u0 com.lx04.capsule/.L2DOverlayService}\n[PS]\nroot         15445 15444   17876  11592 hrtimer_nanosleep a7196068 S python3\nroot         17089 17088   12500   9124 hrtimer_nanosleep adae8068 S python3\n[RAW]\n258175744\n[MUX]\n17\tINT\t2\tPGA Capture Volume                       1 1\n21\tENUM\t1\tAudio_PGA1_Setting                       +0dB\n22\tENUM\t1\tAudio_PGA2_Setting                       +0dB\n73\tENUM\t1\tLeft PGA Mux                             OPEN\n74\tENUM\t1\tRight PGA Mux                            OPEN\n75\tENUM\t1\tAIF TX Mux                               Digital MIC\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T15:17:11Z",
+    "elapsed_ms": 16422,
+    "cmd_sha256": "a79b401a8e72c4cf",
+    "cmd_len": 2020,
+    "cmd_head": "echo [V196F_BEGIN]\nH=/data/data/com.termux/files/home; PCM=/"
+  }
+}
