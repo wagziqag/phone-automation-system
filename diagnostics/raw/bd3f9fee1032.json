@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T01:46:32Z",
+  "schema_version": "2",
+  "cmd_id": "bd3f9fee1032",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bd3f9fee1032",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V177D_BEGIN]\n[TOP]\n    mResumedActivity: ActivityRecord{1e92235 u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity t7518}\n[DECL]\n        fc29d8d com.lx04.capsule/.SettingsActivity filter feb0ca7\n        9ec3b42 com.lx04.capsule/.BootReceiver filter f7ff166\n        9ec3b42 com.lx04.capsule/.BootReceiver filter f7ff166\n        9ec3b42 com.lx04.capsule/.BootReceiver filter f7ff166\n        9ec3b42 com.lx04.capsule/.BootReceiver filter f7ff166\n    versionCode=60 minSdk=26 targetSdk=27\n[APPOPS]\nSYSTEM_ALERT_WINDOW: allow\n[PERMS]\n      android.permission.SYSTEM_ALERT_WINDOW\n      android.permission.RECORD_AUDIO\n        android.permission.RECORD_AUDIO: granted=true, flags=[ REVIEW_REQUIRED ]\n[LOG]\n[AMERR]\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T01:46:27Z",
+    "elapsed_ms": 2098,
+    "cmd_sha256": "33aeaea16d0a4ab7",
+    "cmd_len": 800,
+    "cmd_head": "echo [V177D_BEGIN]\nP=com.lx04.capsule\necho [TOP]; timeout 8 "
+  }
+}
