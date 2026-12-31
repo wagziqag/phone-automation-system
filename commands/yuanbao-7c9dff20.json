@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V180B_BEGIN]; D=$HOME/capsule/src/com/lx04/capsule; grep -n 'MenuStore\\.' $D/MenuEditActivity.java | head -12; grep -nE 'MenuStore|load\\(|show\\(' $D/CapsuleMenu.java | head -12; echo END",
+  "cmd": "echo [V180B_BEGIN]; D=$HOME/capsule/src/com/lx04/capsule; grep -n 'MenuStore\\.' $D/MenuEditActivity.java | head -12; grep -nE 'MenuStore|load\\(|show\\(' $D/CapsuleMenu.java | head -12; echo END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 40,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T03:05:58Z",
+  "request_id": "7c9dff20-9ad1-49de-ab23-ca19f3786cf5"
+}
