@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T05:15:36Z",
+  "schema_version": "2",
+  "cmd_id": "88ae2974d1c6",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "88ae2974d1c6",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V186J_BEGIN]\n[BOOT_START]\nStarting: Intent { cmp=com.termux.boot/.BootActivity }\nstopped=false\n[PCMD_START]\n[LX_PS]\nroot         12193 12185   20820  12312 hrtimer_nanosleep ac11c068 S python3\n[PCM_LOG]\n[PCMD_LOG]\n13:15:16 respawn pid=12193\n[LINKD_TAIL]\n14\n[PING]\n18920 b'PONG\\n'\n[EP]\n18919=200 18918=200 18914=200 18901=200 18917=200 \n[LX_EP]\n18911=200 18917=200 \n[LIP]\n211 2026-12-31 13:04:49.000000000\n[ROOTUP]\nstarting /system/bin/sh\nUID: 0  cap: 3fffffffff  selinux: permissive  \nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T05:15:31Z",
+    "elapsed_ms": 19090,
+    "cmd_sha256": "cafd025fe56dd09e",
+    "cmd_len": 1667,
+    "cmd_head": "echo [V186J_BEGIN]\nH=$HOME; L=/data/data/com.termux/files/ho"
+  }
+}
