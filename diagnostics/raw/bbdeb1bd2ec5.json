@@ -1,0 +1,20 @@
+{
+  "ts": "2026-12-31T02:47:18Z",
+  "schema_version": "2",
+  "cmd_id": "bbdeb1bd2ec5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bbdeb1bd2ec5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "[V179E_BEGIN]\n[DEF] True\n[CALL] 2\n[ANCHOR] 1\n[CUT] 2323 3372\n[MS] DynCfg 4 he False estop False lines 109\n[DEF2] 1\n[REF] 2 1\n[ME] DynCfg 2 labels 3 lines 1122\n[RC] 0\n[5] package\npacked 396902\n[6] align + sign\nKEYSTORE=/data/data/com.termux/files/home/capsule/debug.keystore\n-rw-------. 1 u0_a264 u0_a264 406589 Dec 31 10:47 /data/data/com.termux/files/home/capsule/build/capsule.apk\nDONE\n[APK]\nd0b55e625d7d2abc58d3089c35cd652cd9047d66cd32878691667ad7a30df148  build/capsule.apk\n[DEX]\nDynCfg=2\ndyncfg=1\noverride_menu=1\nbuiltinLabel=1\nEND\n",
+    "stderr": "",
+    "timestamp": "2026-12-31T02:47:13Z",
+    "elapsed_ms": 14237,
+    "cmd_sha256": "934bc95e95d644ac",
+    "cmd_len": 2099,
+    "cmd_head": "echo [V179E_BEGIN]\npython3 - <<'PY'\nimport os,re,shutil\nS=os"
+  }
+}
