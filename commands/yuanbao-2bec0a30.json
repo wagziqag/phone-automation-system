@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_W0D_BEGIN; A=$HOME/wv108/arm_SystemWebView.apk; echo BADGING; aapt2 dump badging $A 2>&1|head -14|cut -c1-155|base64 -w0; echo; echo SIG; apksigner verify --print-certs $A 2>&1|head -8|base64 -w0; echo; echo INTERNAL; echo aW1wb3J0IHppcGZpbGUsb3MKcD1vcy5wYXRoLmV4cGFuZHVzZXIoJ34vd3YxMDgvYXJtX1N5c3RlbVdlYlZpZXcuYXBrJykKej16aXBmaWxlLlppcEZpbGUocCk7bj16Lm5hbWVsaXN0KCkKcHJpbnQoJ0VOVFJJRVMnLGxlbihuKSkKcHJpbnQoJ0xJQlMnLFt4IGZvciB4IGluIG4gaWYgeC5zdGFydHN3aXRoKCdsaWIvJyldWzo4XSkKcHJpbnQoJ0RFWCcsW3ggZm9yIHggaW4gbiBpZiB4LmVuZHN3aXRoKCcuZGV4JyldWzo0XSkKcHJpbnQoJ01FVEEnLFt4IGZvciB4IGluIG4gaWYgeC5zdGFydHN3aXRoKCdNRVRBLUlORi8nKV1bOjZdKQpwcmludCgnSEFTX01BTklGRVNUJywnQW5kcm9pZE1hbmlmZXN0LnhtbCcgaW4gbikK|base64 -d|python3 2>&1|head -8; echo YB_W0D_END; echo YB_W0D_SEND_END",
+  "cmd": "echo YB_W0D_BEGIN; A=$HOME/wv108/arm_SystemWebView.apk; echo BADGING; aapt2 dump badging $A 2>&1|head -14|cut -c1-155|base64 -w0; echo; echo SIG; apksigner verify --print-certs $A 2>&1|head -8|base64 -w0; echo; echo INTERNAL; echo aW1wb3J0IHppcGZpbGUsb3MKcD1vcy5wYXRoLmV4cGFuZHVzZXIoJ34vd3YxMDgvYXJtX1N5c3RlbVdlYlZpZXcuYXBrJykKej16aXBmaWxlLlppcEZpbGUocCk7bj16Lm5hbWVsaXN0KCkKcHJpbnQoJ0VOVFJJRVMnLGxlbihuKSkKcHJpbnQoJ0xJQlMnLFt4IGZvciB4IGluIG4gaWYgeC5zdGFydHN3aXRoKCdsaWIvJyldWzo4XSkKcHJpbnQoJ0RFWCcsW3ggZm9yIHggaW4gbiBpZiB4LmVuZHN3aXRoKCcuZGV4JyldWzo0XSkKcHJpbnQoJ01FVEEnLFt4IGZvciB4IGluIG4gaWYgeC5zdGFydHN3aXRoKCdNRVRBLUlORi8nKV1bOjZdKQpwcmludCgnSEFTX01BTklGRVNUJywnQW5kcm9pZE1hbmlmZXN0LnhtbCcgaW4gbikK|base64 -d|python3 2>&1|head -8; echo YB_W0D_END; echo YB_W0D_SEND_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T05:55:33Z",
+  "request_id": "2bec0a30-63f7-4042-b91b-7457bd5b3d7b"
+}
