@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo [V175E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [FLAGS]; grep -rn 'cap.show\\|cap.nav.off\\|cap.nav' $D/*.java 2>/dev/null | cut -c1-135 | head -26\necho [CM_EDIT]; nl -ba $D/CapsuleMenu.java | sed -n '148,168p' | cut -c1-100\necho [DEVICE]; timeout 6 adb shell \"ls -l /sdcard/MiKO/ 2>/dev/null | head -20; ps -A | grep com.lx04.capsule | grep -v grep\" 2>/dev/null\necho [EP]; timeout 4 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/health\necho END",
+  "cmd": "echo [V175E_BEGIN]\nD=$HOME/capsule/src/com/lx04/capsule\necho [FLAGS]; grep -rn 'cap.show\\|cap.nav.off\\|cap.nav' $D/*.java 2>/dev/null | cut -c1-135 | head -26\necho [CM_EDIT]; nl -ba $D/CapsuleMenu.java | sed -n '148,168p' | cut -c1-100\necho [DEVICE]; timeout 6 adb shell \"ls -l /sdcard/MiKO/ 2>/dev/null | head -20; ps -A | grep com.lx04.capsule | grep -v grep\" 2>/dev/null\necho [EP]; timeout 4 curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://192.168.43.103:18917/health\necho END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 60,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2026-12-31T00:37:04Z",
+  "request_id": "75991bdb-5546-4338-9770-96ca2a599210"
+}
