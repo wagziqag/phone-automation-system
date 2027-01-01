@@ -1,12 +1,12 @@
 {
   "schema_version": "2",
-  "id": "eaf4ab6617d5",
+  "id": "b1ada23fff44",
   "status": "ok",
   "reason": "",
   "exit_code": "0",
-  "output": "YB_P117N_BEGIN\nBOOT\n{\"page\":\"avatar.html\"}HOTPAGE\n59:    private String hotPageName() {\n60-        try {\n61-            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n62-            if (bj.exists() && bj.length() > 2) {\n63-                java.io.FileInputStream bi = new java.io.FileInputStream(bj);\n64-                byte[] bb = new byte[(int) Math.min(bj.length(), 8192)];\n65-                int bn = bi.read(bb);\n--\n77:            java.io.File f = new java.io.File(HOT_RES + hotPageName());\n78-            return f.exists() && f.length() > 5000;\n79-        } catch (Throwable t) {\n80-            return false;\n81-        }\n82-    }\n83-    private static final int BASE_H_DP = 198;\n--\n382:            java.io.File pg = new java.io.File(HOT_RES + hotPageName());\n383-            long m1 = bj.exists() ? bj.lastModified() : 0L;\nYB_P117N_END\n",
-  "output_b64": "WUJfUDExN05fQkVHSU4KQk9PVAp7InBhZ2UiOiJhdmF0YXIuaHRtbCJ9SE9UUEFHRQo1OTogICAgcHJpdmF0ZSBTdHJpbmcgaG90UGFnZU5hbWUoKSB7CjYwLSAgICAgICAgdHJ5IHsKNjEtICAgICAgICAgICAgamF2YS5pby5GaWxlIGJqID0gbmV3IGphdmEuaW8uRmlsZShIT1RfUkVTICsgImJvb3QuanNvbiIpOwo2Mi0gICAgICAgICAgICBpZiAoYmouZXhpc3RzKCkgJiYgYmoubGVuZ3RoKCkgPiAyKSB7CjYzLSAgICAgICAgICAgICAgICBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbSBiaSA9IG5ldyBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbShiaik7CjY0LSAgICAgICAgICAgICAgICBieXRlW10gYmIgPSBuZXcgYnl0ZVsoaW50KSBNYXRoLm1pbihiai5sZW5ndGgoKSwgODE5MildOwo2NS0gICAgICAgICAgICAgICAgaW50IGJuID0gYmkucmVhZChiYik7Ci0tCjc3OiAgICAgICAgICAgIGphdmEuaW8uRmlsZSBmID0gbmV3IGphdmEuaW8uRmlsZShIT1RfUkVTICsgaG90UGFnZU5hbWUoKSk7Cjc4LSAgICAgICAgICAgIHJldHVybiBmLmV4aXN0cygpICYmIGYubGVuZ3RoKCkgPiA1MDAwOwo3OS0gICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7CjgwLSAgICAgICAgICAgIHJldHVybiBmYWxzZTsKODEtICAgICAgICB9CjgyLSAgICB9CjgzLSAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgQkFTRV9IX0RQID0gMTk4OwotLQozODI6ICAgICAgICAgICAgamF2YS5pby5GaWxlIHBnID0gbmV3IGphdmEuaW8uRmlsZShIT1RfUkVTICsgaG90UGFnZU5hbWUoKSk7CjM4My0gICAgICAgICAgICBsb25nIG0xID0gYmouZXhpc3RzKCkgPyBiai5sYXN0TW9kaWZpZWQoKSA6IDBMOwpZQl9QMTE3Tl9FTkQK",
+  "output": "YB_P117P1_BEGIN\nP1_BYTES=19240\nYB_P117P1_END\n",
+  "output_b64": "WUJfUDExN1AxX0JFR0lOClAxX0JZVEVTPTE5MjQwCllCX1AxMTdQMV9FTkQK",
   "stderr": "",
-  "received_at": "2027-01-01T01:00:15Z",
+  "received_at": "2027-01-01T01:02:53Z",
   "source": "gitee:result_queue.json (caught live, batch) → github:receipts"
 }
