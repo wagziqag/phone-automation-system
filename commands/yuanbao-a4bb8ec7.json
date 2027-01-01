@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118F_BEGIN; echo ROUTES; grep -nE 'q\\.startsWith|path\\.equals|equals\\(\"/' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | grep -oE '\"/[a-zA-Z0-9_]+' | sort -u | head -40; echo YB_P118F_END",
+  "cmd": "echo YB_P118F_BEGIN; echo ROUTES; grep -nE 'q\\.startsWith|path\\.equals|equals\\(\"/' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | grep -oE '\"/[a-zA-Z0-9_]+' | sort -u | head -40; echo YB_P118F_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:33:34Z",
+  "request_id": "a4bb8ec7-ba7f-4f3e-9796-0696e8680a4b"
+}
