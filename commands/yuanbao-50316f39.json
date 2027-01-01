@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117F_BEGIN; echo RES; timeout 10 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null | head -18'; echo CFG; timeout 10 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/config.json 2>/dev/null | head -12'; echo VER; timeout 10 adb exec-out 'dumpsys package com.lx04.capsule 2>/dev/null | grep -E \"versionCode|versionName\" | head -2'; echo YB_P117F_END; echo YB_P117_SEND_5_END",
+  "cmd": "echo YB_P117F_BEGIN; echo RES; timeout 10 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null | head -18'; echo CFG; timeout 10 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/config.json 2>/dev/null | head -12'; echo VER; timeout 10 adb exec-out 'dumpsys package com.lx04.capsule 2>/dev/null | grep -E \"versionCode|versionName\" | head -2'; echo YB_P117F_END; echo YB_P117_SEND_5_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:45:54Z",
+  "request_id": "50316f39-506b-4150-8c82-6003d672ebf2"
+}
