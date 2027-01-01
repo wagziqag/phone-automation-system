@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:47:22Z",
+  "schema_version": "2",
+  "cmd_id": "12cd1856611a",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "12cd1856611a",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117F_BEGIN\nRES\ntotal 16904\n-rw-rw---- 1 u0_a54 sdcard_rw 5724795 2027-01-01 06:21 avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw 5715189 2027-01-01 00:42 avatar.html.bad_cambad\n-rw-rw---- 1 u0_a54 sdcard_rw  111443 2026-12-31 11:35 avatar.html.bak\n-rw-rw---- 1 u0_a54 sdcard_rw 5711666 2026-12-31 23:34 avatar.html.bak_b2\n-rw-rw---- 1 u0_a54 sdcard_rw      22 2026-12-31 13:36 boot.json\n-rw-rw---- 1 u0_a54 sdcard_rw     630 2027-01-01 06:52 config.json\n-rw-rw---- 1 u0_a54 sdcard_rw     630 2027-01-01 06:43 config.json.bak_YB_SB11\n-rw-rw---- 1 u0_a54 sdcard_rw     635 2027-01-01 08:00 lip.json\n-rw-rw---- 1 u0_a54 sdcard_rw   14037 2027-01-01 06:40 mili_sandbox_live.html\n-rw-rw---- 1 u0_a54 sdcard_rw    1137 2026-12-31 13:29 probe2.html\nCFG\nVER\n    versionCode=60 minSdk=26 targetSdk=27\n    versionName=60-always\nYB_P117F_END\nYB_P117_SEND_5_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:47:19Z",
+    "elapsed_ms": 1080,
+    "cmd_sha256": "b5ccd1bd481b8109",
+    "cmd_len": 426,
+    "cmd_head": "echo YB_P117F_BEGIN; echo RES; timeout 10 adb exec-out 'ls -"
+  }
+}
