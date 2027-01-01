@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P119J_BEGIN; echo MIKOBRIDGE; grep -nE 'window\\.MIKO|hot_dir|18922|mi9_hot_url|override_menu|webview_layer|config.json|boot.json' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -26 | cut -c1-155; echo CFGSRC; grep -rnE '\"v\"|override_menu|mi9_hot_url|hot_dir_file|webview_layer' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | head -16 | cut -c1-155; echo YB_P119J_END",
+  "cmd": "echo YB_P119J_BEGIN; echo MIKOBRIDGE; grep -nE 'window\\.MIKO|hot_dir|18922|mi9_hot_url|override_menu|webview_layer|config.json|boot.json' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -26 | cut -c1-155; echo CFGSRC; grep -rnE '\"v\"|override_menu|mi9_hot_url|hot_dir_file|webview_layer' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | head -16 | cut -c1-155; echo YB_P119J_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:37:35Z",
+  "request_id": "7ff071d4-2515-44dd-9fde-e2c9435bb4d2"
+}
