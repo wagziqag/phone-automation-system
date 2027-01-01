@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T11:23:04Z",
+  "schema_version": "2",
+  "cmd_id": "7ebf2648eaeb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "7ebf2648eaeb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P118_VERIFY_BEGIN\nBOOT\n{\"page\":\"q_avatar.html\"}\n{\"page\":\"avatar.html\"}HOTPAGE\n-rw-rw---- 1 u0_a54 sdcard_rw 57716 2027-01-01 09:10 /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html\nRESROUTE\nstatus 200 bytes 57716 html_tail True\nSURF\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@93dfca7\n    mNumWindow=3 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[Surface(name=), Surface(name=)] mAlertWindowSurfaces=[Surface(name=), Surface(name=)] mClientDead=false mSurfaceSession=android.view.SurfaceSession@c6ae02f\n    mNumWindow=4 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@2451979\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@93f2893\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@a9066c\nFRONT\n    mResumedActivity: ActivityRecord{49e5ea4 u0 com.xiaomi.micolauncher/.module.lockscreen.LockScreenActivity t7756}\nVER\n    versionCode=60 minSdk=26 targetSdk=27\nYB_P118_VERIFY_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T11:22:43Z",
+    "elapsed_ms": 5358,
+    "cmd_sha256": "78386392e2a178ee",
+    "cmd_len": 1124,
+    "cmd_head": "echo YB_P118_VERIFY_BEGIN; echo BOOT; timeout 12 adb exec-ou"
+  }
+}
