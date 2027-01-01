@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118G_BEGIN; echo SERVICES; timeout 12 adb exec-out 'dumpsys activity services com.lx04.capsule 2>/dev/null | grep -E \"ServiceRecord|intent=\" | head -20'; echo PROPS; timeout 12 adb exec-out 'settings get global l2d_on; getprop persist.lx04.l2d; ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null | head -12'; echo YB_P118G_END",
+  "cmd": "echo YB_P118G_BEGIN; echo SERVICES; timeout 12 adb exec-out 'dumpsys activity services com.lx04.capsule 2>/dev/null | grep -E \"ServiceRecord|intent=\" | head -20'; echo PROPS; timeout 12 adb exec-out 'settings get global l2d_on; getprop persist.lx04.l2d; ls -l /sdcard/Android/data/com.lx04.capsule/files/ 2>/dev/null | head -12'; echo YB_P118G_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:35:04Z",
+  "request_id": "88c6fc4c-f6bb-4a2f-9298-8f4f40e55657"
+}
