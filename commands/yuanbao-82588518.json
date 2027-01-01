@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117V_BEGIN; cat $HOME/.p117_p1 $HOME/.p117_p2 $HOME/.p117_p3 $HOME/.p117_p4 | base64 -d > $HOME/.p117_page.html; echo HTML_BYTES=$(wc -c < $HOME/.p117_page.html); echo HEAD=$(head -c 15 $HOME/.p117_page.html); timeout 45 adb push $HOME/.p117_page.html /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html 2>&1 | tail -2; echo PUSHED; timeout 20 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKZm9yIHAgaW4gWyIvcmVzL21pa29fZnJhbWVfaW5saW5lLmh0bWwiLCIvaGVhbHRoIl06CiB0cnk6CiAgYz1oLkhUVFBDb25uZWN0aW9uKCI6OjEiLDE4OTE3LHRpbWVvdXQ9Mik7Yy5yZXF1ZXN0KCJHRVQiLHApO3I9Yy5nZXRyZXNwb25zZSgpO2I9ci5yZWFkKCkKICBwcmludChwLHIuc3RhdHVzLCJCWVRFUyIsbGVuKGIpLGJbOjQ1XSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQocCwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQo= | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -8; echo YB_P117V_END",
+  "cmd": "echo YB_P117V_BEGIN; cat $HOME/.p117_p1 $HOME/.p117_p2 $HOME/.p117_p3 $HOME/.p117_p4 | base64 -d > $HOME/.p117_page.html; echo HTML_BYTES=$(wc -c < $HOME/.p117_page.html); echo HEAD=$(head -c 15 $HOME/.p117_page.html); timeout 45 adb push $HOME/.p117_page.html /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html 2>&1 | tail -2; echo PUSHED; timeout 20 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKZm9yIHAgaW4gWyIvcmVzL21pa29fZnJhbWVfaW5saW5lLmh0bWwiLCIvaGVhbHRoIl06CiB0cnk6CiAgYz1oLkhUVFBDb25uZWN0aW9uKCI6OjEiLDE4OTE3LHRpbWVvdXQ9Mik7Yy5yZXF1ZXN0KCJHRVQiLHApO3I9Yy5nZXRyZXNwb25zZSgpO2I9ci5yZWFkKCkKICBwcmludChwLHIuc3RhdHVzLCJCWVRFUyIsbGVuKGIpLGJbOjQ1XSkKIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogcHJpbnQocCwiRVJSIix0eXBlKGUpLl9fbmFtZV9fKQo= | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -8; echo YB_P117V_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:02:29Z",
+  "request_id": "82588518-ff9d-4164-9be4-a22e25e3d523"
+}
