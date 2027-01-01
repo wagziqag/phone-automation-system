@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:57:00Z",
+  "schema_version": "2",
+  "cmd_id": "1caad5699bd7",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "1caad5699bd7",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117L_BEGIN\nSTAGEURL\n19: * T1 档：Live2D 舞台（WebView 承载 assets/avatar.html）。\n141:            if (!hasAsset(\"avatar.html\")) {\n142:                Log.w(TAG, \"asset avatar.html missing, stay T0\");\n183:            wv.loadUrl(buildUrl());\n184:            Log.i(TAG, \"stage url \" + buildUrl());\n343:        if (url == null || url.length() == 0) return;\n451:    /** 设置背景：assets 相对路径 / file:// 绝对路径 / 空串=清除。 */\n575:            String u = buildUrl();\n587:    private String buildUrl() {\n641:        String u = \"file:///android_asset/avatar.html?embed=1&model=\" + android.net.Uri.encode(mu)\nOVLURL\n30: * Live2D 悬浮层：把 assets/avatar.html（embed 模式，透明底）挂到 TYPE_APPLICATION_OVERLAY，\n54:    /** PATCH40：热加载目录（MI9 推送落盘处），avatar.html + 模型全在这里，APK 只做载体。 */\n55:    private static final String HOT_RES = \"/sdcard/Android/data/com.lx04.capsule/files/res/\";\n57:    /** FRAMEWORK: 页面名由热目录 boot.json 的 page 字段决定，缺省 avatar.html。\n72:        return \"avatar.html\";\n951:        // 不再要求\"页面与模型同源\"，否则改了 res/avatar.html 永远看不到效果（历史反复踩坑）\n953:        String base = (useHot ? (\"file://\" + HOT_RES + hotPageName()) : \"file:///android_asset/boot.html\");\n961:        // PAIR_ARG：把 pair.json 的模型 url 拼进 URL，绕过页面 file:// XHR 限制\n1003:                        wv.loadUrl(u);\n1201:                                android.net.Uri.parse(\"http://127.0.0.1:18917/desk\"));\n1270:        // PATCH51：把 18917 控制口真正拉起来（历史上 CtlServer.start 从未被调用，端口一直是死的）\n1273:            Bridge.log(this, \"l2d ctl up 18917\");\n1400:            /* MIKO_LIP: 页面要读同目录 lip.js/lip.json，file:// 页默认禁止取 file:// 资源 */\n1451:            // PATCH53：热目录页面必须禁缓存，否则改了 res/avatar.html 运行时仍是旧代码（历史反复踩坑）\n1596:            wv.loadUrl(url);\n1661:                wv.loadUrl(\"about:blank\");\nYB_P117L_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:56:57Z",
+    "elapsed_ms": 33,
+    "cmd_sha256": "cb48875b4d317e97",
+    "cmd_len": 368,
+    "cmd_head": "echo YB_P117L_BEGIN; echo STAGEURL; grep -nE 'buildUrl|avata"
+  }
+}
