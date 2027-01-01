@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117L_BEGIN; echo STAGEURL; grep -nE 'buildUrl|avatar.html|file://|18917|/res/|String u |url =' $HOME/capsule/src/com/lx04/capsule/L2DStage.java 2>/dev/null | head -22 | cut -c1-155; echo OVLURL; grep -nE 'loadUrl|avatar.html|file://|18917|/res/' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -16 | cut -c1-155; echo YB_P117L_END",
+  "cmd": "echo YB_P117L_BEGIN; echo STAGEURL; grep -nE 'buildUrl|avatar.html|file://|18917|/res/|String u |url =' $HOME/capsule/src/com/lx04/capsule/L2DStage.java 2>/dev/null | head -22 | cut -c1-155; echo OVLURL; grep -nE 'loadUrl|avatar.html|file://|18917|/res/' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -16 | cut -c1-155; echo YB_P117L_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:56:28Z",
+  "request_id": "c0127708-a08d-486d-97b1-fd4e7bccd855"
+}
