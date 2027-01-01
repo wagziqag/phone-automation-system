@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117E_BEGIN; echo CACHE; timeout 10 adb exec-out 'ls /sdcard/LX04/tts/cache/ 2>/dev/null | wc -l; ls -l /sdcard/MiKO/ 2>/dev/null | head -6'; echo FRAMES; find $HOME -iname 'voice_closeup_map.json' -o -iname 'lp_0.png' 2>/dev/null | head -6; echo WV; timeout 10 adb exec-out 'dumpsys webviewupdate 2>/dev/null | grep -E \"Current WebView|Minimum WebView\"' | head -3; echo YB_P117E_END; echo YB_P117_SEND_4_END",
+  "cmd": "echo YB_P117E_BEGIN; echo CACHE; timeout 10 adb exec-out 'ls /sdcard/LX04/tts/cache/ 2>/dev/null | wc -l; ls -l /sdcard/MiKO/ 2>/dev/null | head -6'; echo FRAMES; find $HOME -iname 'voice_closeup_map.json' -o -iname 'lp_0.png' 2>/dev/null | head -6; echo WV; timeout 10 adb exec-out 'dumpsys webviewupdate 2>/dev/null | grep -E \"Current WebView|Minimum WebView\"' | head -3; echo YB_P117E_END; echo YB_P117_SEND_4_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:45:52Z",
+  "request_id": "aba5e17a-5919-492b-ae6b-c4757dafd788"
+}
