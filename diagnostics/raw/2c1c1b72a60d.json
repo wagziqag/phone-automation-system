@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:52:20Z",
+  "schema_version": "2",
+  "cmd_id": "2c1c1b72a60d",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "2c1c1b72a60d",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117I_BEGIN\nCACHE\n1\nPCM\ntotal 319872\n-rw-rw---- 1 root sdcard_rw         0 2026-12-31 14:07 boot.log\n-rw-rw---- 1 root sdcard_rw         0 2026-12-31 10:14 cap.show\n-rw-rw---- 1 root sdcard_rw       132 2027-01-01 08:50 hook_keep.log\ndrwxrwx--x 2 root sdcard_rw      4096 2026-12-31 12:16 hot\nFRAMES\nWV\nCurrent WebView Update Service state\n  Current WebView package (name, version): (com.android.webview, 61.0.3163.98)\n  Minimum WebView version code: 316409800\nYB_P117I_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:52:16Z",
+    "elapsed_ms": 13609,
+    "cmd_sha256": "6a5e1130ba4108c7",
+    "cmd_len": 427,
+    "cmd_head": "echo YB_P117I_BEGIN; echo CACHE; timeout 10 adb exec-out 'ls"
+  }
+}
