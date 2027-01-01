@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:55:24Z",
+  "schema_version": "2",
+  "cmd_id": "5fb195903000",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "5fb195903000",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117K_BEGIN\nPROC\nu0_a54       23032   349 1173316  56220 SyS_epoll_wait b26d3268 S com.lx04.capsule\nTCP\n   2: 00000000000000000000000000000000:49E5 00000000000000000000000000000000:0000 0A 00000000:00000000 00:00000000 00000000 10054        0 3452984 1 00000000 100 0 0 10 0\n  20: 0000000000000000FFFF0000672BA8C0:49E5 0000000000000000FFFF0000A62BA8C0:C19C 06 00000000:00000000 03:000016DD 00000000     0        0 0 3 00000000\nSVC\n  * ServiceRecord{c60753a u0 com.android.systemui/.keyguard.KeyguardService}\n    intent={cmp=com.android.systemui/.keyguard.KeyguardService}\n      intent={flg=0x100 cmp=com.android.systemui/.keyguard.KeyguardService}\n          ConnectionRecord{3122a30 u0 CR com.android.systemui/.keyguard.KeyguardService:@c0c5b73}\n      ConnectionRecord{3122a30 u0 CR com.android.systemui/.keyguard.KeyguardService:@c0c5b73}\n  * ServiceRecord{6bd522f u0 com.lx04.capsule/.CapsuleAccessibilityService}\n    intent={cmp=com.lx04.capsule/.CapsuleAccessibilityService}\n    packageName=com.lx04.capsule\nYB_P117K_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:55:21Z",
+    "elapsed_ms": 569,
+    "cmd_sha256": "3fd7de6f02816b7f",
+    "cmd_len": 375,
+    "cmd_head": "echo YB_P117K_BEGIN; echo PROC; timeout 12 adb exec-out 'ps "
+  }
+}
