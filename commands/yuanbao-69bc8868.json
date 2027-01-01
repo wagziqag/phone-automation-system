@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P119C_BEGIN; echo LOG; timeout 15 adb exec-out 'logcat -d -t 260 2>/dev/null | grep -iE \"stage url|hotPage|overlay|boot.json|q_avatar|loadUrl\" | tail -14' | cut -c1-155; echo CFG; timeout 12 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null'; echo YB_P119C_END",
+  "cmd": "echo YB_P119C_BEGIN; echo LOG; timeout 15 adb exec-out 'logcat -d -t 260 2>/dev/null | grep -iE \"stage url|hotPage|overlay|boot.json|q_avatar|loadUrl\" | tail -14' | cut -c1-155; echo CFG; timeout 12 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/config.json 2>/dev/null'; echo YB_P119C_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:27:45Z",
+  "request_id": "69bc8868-d202-43c1-997e-c0319f629f3c"
+}
