@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T01:31:12Z",
+  "schema_version": "2",
+  "cmd_id": "bced2e5f4e90",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "bced2e5f4e90",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P118D_BEGIN\nUSEHOT\n55:    private static final String HOT_RES = \"/sdcard/Android/data/com.lx04.capsule/files/res/\";\n59:    private String hotPageName() {\n61:            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n77:            java.io.File f = new java.io.File(HOT_RES + hotPageName());\n381:            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n382:            java.io.File pg = new java.io.File(HOT_RES + hotPageName());\n857:     *  之后一律读 HOT_RES，改文件 reload 即生效，不必重编 APK。 */\n860:            File dir = new File(HOT_RES);\n862:            File page = new File(HOT_RES + hotPageName());\n864:                /* UNSHACKLE: page only from HOT_RES, never from APK assets */\n874:            File md = new File(HOT_RES + dirName);\n936:            inHot = new java.io.File(HOT_RES + model).exists();\n948:            inHot = new java.io.File(HOT_RES + model).exists();\n952:        boolean useHot = hotPage();\n953:        String base = (useHot ? (\"file://\" + HOT_RES + hotPageName()) : \"file:///android_asset/boot.html\");\nPAGEFN\n    private String hotPageName() {\n        try {\n            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n            if (bj.exists() && bj.length() > 2) {\n                java.io.FileInputStream bi = new java.io.FileInputStream(bj);\n                byte[] bb = new byte[(int) Math.min(bj.length(), 8192)];\n                int bn = bi.read(bb);\n                bi.close();\n                org.json.JSONObject bo = new org.json.JSONObject(new String(bb, 0, bn, \"UTF-8\"));\n                String p = bo.optString(\"page\", \"\");\n                if (p != null && p.trim().length() > 0) return p.trim();\n            }\n        } catch (Throwable ig) {}\n        return \"avatar.html\";\n    }\n\n    private boolean hotPage() {\n        try {\n            java.io.File f = new java.io.File(HOT_RES + hotPageName());\n            return f.exists() && f.length() > 5000;\n        } catch (Throwable t) {\n            return false;\n        }\n    }\nYB_P118D_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T01:30:56Z",
+    "elapsed_ms": 38,
+    "cmd_sha256": "ce56d8ae2c929605",
+    "cmd_len": 326,
+    "cmd_head": "echo YB_P118D_BEGIN; echo USEHOT; grep -nE 'useHot|hotAvaila"
+  }
+}
