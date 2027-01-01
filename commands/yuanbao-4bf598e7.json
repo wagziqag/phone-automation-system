@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117G_BEGIN; echo PAGEUSE; grep -rn 'loadUrl' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | head -12 | cut -c1-140; echo CFGREAD; grep -n 'config.json' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -8 | cut -c1-140; echo YB_P117G_END",
+  "cmd": "echo YB_P117G_BEGIN; echo PAGEUSE; grep -rn 'loadUrl' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | head -12 | cut -c1-140; echo CFGREAD; grep -n 'config.json' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | head -8 | cut -c1-140; echo YB_P117G_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:48:33Z",
+  "request_id": "4bf598e7-9023-4eca-9ea3-314265b5e28d"
+}
