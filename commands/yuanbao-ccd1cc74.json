@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P119G_BEGIN; echo QPAGE; timeout 12 adb exec-out 'grep -oE \"setInterval\\(frame|function frame|drawImage|window\\.[A-Z_]+|rms|lip_[0-9]|q_avatar|Nagi\" /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html 2>/dev/null | sort | uniq -c | head -16'; echo LOGURL; timeout 15 adb exec-out 'logcat -d -t 400 2>/dev/null | grep -iE \"q_avatar|hot_dir|18922|stage url|webview_layer\" | tail -10' | cut -c1-150; echo YB_P119G_END",
+  "cmd": "echo YB_P119G_BEGIN; echo QPAGE; timeout 12 adb exec-out 'grep -oE \"setInterval\\(frame|function frame|drawImage|window\\.[A-Z_]+|rms|lip_[0-9]|q_avatar|Nagi\" /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html 2>/dev/null | sort | uniq -c | head -16'; echo LOGURL; timeout 15 adb exec-out 'logcat -d -t 400 2>/dev/null | grep -iE \"q_avatar|hot_dir|18922|stage url|webview_layer\" | tail -10' | cut -c1-150; echo YB_P119G_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:35:45Z",
+  "request_id": "ccd1cc74-91a8-4cce-8307-53d7098806e4"
+}
