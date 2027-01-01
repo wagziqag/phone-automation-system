@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118_VERIFY_BEGIN; echo BOOT; timeout 12 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json; echo; cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json.bak_YB_E0'; echo HOTPAGE; timeout 12 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html'; echo RESROUTE; timeout 20 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCI6OjEiLDE4OTE3LHRpbWVvdXQ9MykKYy5yZXF1ZXN0KCJHRVQiLCIvcmVzL21pa29fZnJhbWVfaW5saW5lLmh0bWwiKQpyPWMuZ2V0cmVzcG9uc2UoKTsgYj1yLnJlYWQoKQpwcmludCgic3RhdHVzIixyLnN0YXR1cywiYnl0ZXMiLGxlbihiKSwiaHRtbF90YWlsIixiLnJzdHJpcCgpLmVuZHN3aXRoKGIiPC9odG1sPiIpKQo= | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -3; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -5; echo FRONT; timeout 12 adb exec-out 'dumpsys activity activities 2>/dev/null | grep mResumedActivity' | head -2; echo VER; timeout 12 adb exec-out 'dumpsys package com.lx04.capsule 2>/dev/null | grep versionCode' | head -1; echo YB_P118_VERIFY_END",
+  "cmd": "echo YB_P118_VERIFY_BEGIN; echo BOOT; timeout 12 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json; echo; cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json.bak_YB_E0'; echo HOTPAGE; timeout 12 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html'; echo RESROUTE; timeout 20 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKYz1oLkhUVFBDb25uZWN0aW9uKCI6OjEiLDE4OTE3LHRpbWVvdXQ9MykKYy5yZXF1ZXN0KCJHRVQiLCIvcmVzL21pa29fZnJhbWVfaW5saW5lLmh0bWwiKQpyPWMuZ2V0cmVzcG9uc2UoKTsgYj1yLnJlYWQoKQpwcmludCgic3RhdHVzIixyLnN0YXR1cywiYnl0ZXMiLGxlbihiKSwiaHRtbF90YWlsIixiLnJzdHJpcCgpLmVuZHN3aXRoKGIiPC9odG1sPiIpKQo= | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -3; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -5; echo FRONT; timeout 12 adb exec-out 'dumpsys activity activities 2>/dev/null | grep mResumedActivity' | head -2; echo VER; timeout 12 adb exec-out 'dumpsys package com.lx04.capsule 2>/dev/null | grep versionCode' | head -1; echo YB_P118_VERIFY_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:22:01Z",
+  "request_id": "de427777-c12c-4770-a202-4968fc0ddb12"
+}
