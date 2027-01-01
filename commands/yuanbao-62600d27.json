@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118D_BEGIN; echo USEHOT; grep -nE 'useHot|hotAvailable|HOT_RES|hotPageName|l2d.on|L2D_ON' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -26 | cut -c1-150; echo PAGEFN; sed -n '59,82p' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | cut -c1-140; echo YB_P118D_END",
+  "cmd": "echo YB_P118D_BEGIN; echo USEHOT; grep -nE 'useHot|hotAvailable|HOT_RES|hotPageName|l2d.on|L2D_ON' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -26 | cut -c1-150; echo PAGEFN; sed -n '59,82p' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | cut -c1-140; echo YB_P118D_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:30:31Z",
+  "request_id": "62600d27-b0c0-4e07-a618-c99a3f334100"
+}
