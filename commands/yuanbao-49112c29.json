@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118M_BEGIN; echo BOOT; timeout 12 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json; echo; cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json.bak_YB_E0'; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -4; echo YB_P118M_END",
+  "cmd": "echo YB_P118M_BEGIN; echo BOOT; timeout 12 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json; echo; cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json.bak_YB_E0'; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -4; echo YB_P118M_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:49:28Z",
+  "request_id": "49112c29-bbcc-4348-a4b6-b7888898af29"
+}
