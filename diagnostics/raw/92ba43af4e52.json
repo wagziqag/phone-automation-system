@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T11:25:19Z",
+  "schema_version": "2",
+  "cmd_id": "92ba43af4e52",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "92ba43af4e52",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P119A_BEGIN\nRESLIST\ntotal 17008\n-rw-rw---- 1 u0_a54 sdcard_rw 5724795 2027-01-01 06:21 avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw 5715189 2027-01-01 00:42 avatar.html.bad_cambad\n-rw-rw---- 1 u0_a54 sdcard_rw  111443 2026-12-31 11:35 avatar.html.bak\n-rw-rw---- 1 u0_a54 sdcard_rw 5711666 2026-12-31 23:34 avatar.html.bak_b2\n-rw-rw---- 1 u0_a54 sdcard_rw      24 2027-01-01 18:59 boot.json\n-rw-rw---- 1 u0_a54 sdcard_rw      22 2027-01-01 09:28 boot.json.bak_YB_E0\n-rw-rw---- 1 u0_a54 sdcard_rw      33 2027-01-01 18:59 boot.json.bak_q_185952\n-rw-rw---- 1 u0_a54 sdcard_rw     632 2027-01-01 18:51 config.json\n-rw-rw---- 1 u0_a54 sdcard_rw     630 2027-01-01 06:43 config.json.bak_YB_SB11\n-rw-rw---- 1 u0_a54 sdcard_rw     630 2027-01-01 18:51 config.json.bak_q_20270101_185155\n-rw-rw---- 1 u0_a54 sdcard_rw     635 2027-01-01 08:00 lip.json\n-rw-rw---- 1 u0_a54 sdcard_rw   57716 2027-01-01 09:10 miko_frame_inline.html\n-rw-rw---- 1 u0_a54 sdcard_rw   14037 2027-01-01 06:40 mili_sandbox_live.html\n-rw-rw---- 1 u0_a54 sdcard_rw    1137 2026-12-31 13:29 probe2.html\n-rw-rw---- 1 u0_a54 sdcard_rw   14190 2027-01-01 19:23 q_avatar.html\n-rw-rw---- 1 u0_a54 sdcard_rw   13256 2027-01-01 19:24 q_avatar.html.bak_v3\nQHEAD\n<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,user-scalable=no\">\n<title>Nagi Q</title>\n<style>html,body{margin:0;padding:0;backgrou\nBOOTMT\n2027-01-01 18:59:53.000000000 24 /sdcard/Android/data/com.lx04.capsule/files/res/boot.json\n2027-01-01 19:23:50.000000000 14190 /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html\nYB_P119A_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T11:25:13Z",
+    "elapsed_ms": 933,
+    "cmd_sha256": "ad9ed28923a2158f",
+    "cmd_len": 479,
+    "cmd_head": "echo YB_P119A_BEGIN; echo RESLIST; timeout 12 adb exec-out '"
+  }
+}
