@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:50:39Z",
+  "schema_version": "2",
+  "cmd_id": "c138147c034c",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "c138147c034c",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117H_BEGIN\nLXROUTES\n/health ERR ConnectionRefusedError\n/desk ERR ConnectionRefusedError\n/cfg ERR ConnectionRefusedError\n/dev ERR ConnectionRefusedError\nYB_P117H_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:50:33Z",
+    "elapsed_ms": 3857,
+    "cmd_sha256": "8aca2054bd2b8dc0",
+    "cmd_len": 508,
+    "cmd_head": "echo YB_P117H_BEGIN; echo LXROUTES; timeout 18 adb exec-out "
+  }
+}
