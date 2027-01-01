@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117J_BEGIN; echo ID; timeout 10 adb exec-out 'id; df -h /sdcard 2>/dev/null | tail -2'; echo CFGDUMP; timeout 10 adb exec-out 'base64 /sdcard/Android/data/com.lx04.capsule/files/config.json 2>/dev/null' | head -3; echo LIP; timeout 10 adb exec-out 'head -c 200 /sdcard/Android/data/com.lx04.capsule/files/res/lip.json 2>/dev/null'; echo YB_P117J_END",
+  "cmd": "echo YB_P117J_BEGIN; echo ID; timeout 10 adb exec-out 'id; df -h /sdcard 2>/dev/null | tail -2'; echo CFGDUMP; timeout 10 adb exec-out 'base64 /sdcard/Android/data/com.lx04.capsule/files/config.json 2>/dev/null' | head -3; echo LIP; timeout 10 adb exec-out 'head -c 200 /sdcard/Android/data/com.lx04.capsule/files/res/lip.json 2>/dev/null'; echo YB_P117J_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:53:07Z",
+  "request_id": "75abfc12-1190-43dd-a8f0-b5f7c4e8c048"
+}
