@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T01:00:24Z",
+  "schema_version": "2",
+  "cmd_id": "eaf4ab6617d5",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "eaf4ab6617d5",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117N_BEGIN\nBOOT\n{\"page\":\"avatar.html\"}HOTPAGE\n59:    private String hotPageName() {\n60-        try {\n61-            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n62-            if (bj.exists() && bj.length() > 2) {\n63-                java.io.FileInputStream bi = new java.io.FileInputStream(bj);\n64-                byte[] bb = new byte[(int) Math.min(bj.length(), 8192)];\n65-                int bn = bi.read(bb);\n--\n77:            java.io.File f = new java.io.File(HOT_RES + hotPageName());\n78-            return f.exists() && f.length() > 5000;\n79-        } catch (Throwable t) {\n80-            return false;\n81-        }\n82-    }\n83-    private static final int BASE_H_DP = 198;\n--\n382:            java.io.File pg = new java.io.File(HOT_RES + hotPageName());\n383-            long m1 = bj.exists() ? bj.lastModified() : 0L;\nYB_P117N_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T01:00:15Z",
+    "elapsed_ms": 139,
+    "cmd_sha256": "78b5d504cd39f7d2",
+    "cmd_len": 286,
+    "cmd_head": "echo YB_P117N_BEGIN; echo BOOT; timeout 10 adb exec-out 'cat"
+  }
+}
