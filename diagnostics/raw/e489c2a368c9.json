@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:49:10Z",
+  "schema_version": "2",
+  "cmd_id": "e489c2a368c9",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "e489c2a368c9",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117G_BEGIN\nPAGEUSE\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:1003:                        wv.loadUrl(u);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:1596:            wv.loadUrl(url);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:1661:                wv.loadUrl(\"about:blank\");\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DStage.java:183:            wv.loadUrl(buildUrl());\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DStage.java:576:            wv.loadUrl(u);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DStage.java:725:                wv.loadUrl(\"about:blank\");\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/ModelPreviewActivity.java:125:            wv.loadUrl(u);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/ModelPreviewActivity.java:174:                wv.loadUrl(\"about:blank\");\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/PanelActivity.java:190:            wv.loadUrl(\"http://127.0.0.1:18917/desk\");\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/WebShell.java:69:                    wv.loadUrl(u);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/WebShell.java:138:        wv.loadUrl(u);\nCFGREAD\nYB_P117G_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:49:05Z",
+    "elapsed_ms": 65,
+    "cmd_sha256": "394331c8a427b933",
+    "cmd_len": 274,
+    "cmd_head": "echo YB_P117G_BEGIN; echo PAGEUSE; grep -rn 'loadUrl' $HOME/"
+  }
+}
