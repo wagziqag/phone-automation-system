@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118L_BEGIN; timeout 22 adb exec-out 'am startservice -n com.lx04.capsule/.L2DOverlayService' 2>&1 | head -5; echo RC=$?; sleep 4; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -6; echo FRONT; timeout 12 adb exec-out 'dumpsys activity activities 2>/dev/null | grep mResumedActivity' | head -2; echo YB_P118L_END",
+  "cmd": "echo YB_P118L_BEGIN; timeout 22 adb exec-out 'am startservice -n com.lx04.capsule/.L2DOverlayService' 2>&1 | head -5; echo RC=$?; sleep 4; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -6; echo FRONT; timeout 12 adb exec-out 'dumpsys activity activities 2>/dev/null | grep mResumedActivity' | head -2; echo YB_P118L_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:47:36Z",
+  "request_id": "fe58304c-729f-4884-85a1-252f7798e4af"
+}
