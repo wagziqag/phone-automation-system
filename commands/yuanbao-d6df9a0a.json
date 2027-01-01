@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117N_BEGIN; echo BOOT; timeout 10 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json 2>/dev/null'; echo HOTPAGE; grep -nA6 'hotPageName()' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -18 | cut -c1-145; echo YB_P117N_END",
+  "cmd": "echo YB_P117N_BEGIN; echo BOOT; timeout 10 adb exec-out 'cat /sdcard/Android/data/com.lx04.capsule/files/res/boot.json 2>/dev/null'; echo HOTPAGE; grep -nA6 'hotPageName()' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -18 | cut -c1-145; echo YB_P117N_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:59:50Z",
+  "request_id": "d6df9a0a-8f64-45f6-ad88-b9b6dfcea1b2"
+}
