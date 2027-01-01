@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P119F_BEGIN; echo HOT18922; timeout 15 curl -s -m 5 http://192.168.43.166:18922/ 2>&1 | head -c 220; echo; echo HOTDIR; timeout 12 adb exec-out 'cat /sdcard/MiKO/hot_dir 2>/dev/null; echo; ls -l /sdcard/MiKO/hot/ 2>/dev/null | head -8'; echo QKEYS; grep -oE 'canvas|requestAnimationFrame|setInterval|lip|state|emote|mouth|walk|window\\.[A-Z]+' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | sort | uniq -c | head -12; echo YB_P119F_END",
+  "cmd": "echo YB_P119F_BEGIN; echo HOT18922; timeout 15 curl -s -m 5 http://192.168.43.166:18922/ 2>&1 | head -c 220; echo; echo HOTDIR; timeout 12 adb exec-out 'cat /sdcard/MiKO/hot_dir 2>/dev/null; echo; ls -l /sdcard/MiKO/hot/ 2>/dev/null | head -8'; echo QKEYS; grep -oE 'canvas|requestAnimationFrame|setInterval|lip|state|emote|mouth|walk|window\\.[A-Z]+' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | sort | uniq -c | head -12; echo YB_P119F_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:34:14Z",
+  "request_id": "0c2fe988-a4dd-4bf7-89b2-808d49556d0f"
+}
