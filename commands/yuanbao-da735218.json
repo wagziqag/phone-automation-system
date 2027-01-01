@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117T_BEGIN; cat $HOME/.p117_p1 $HOME/.p117_q1 $HOME/.p117_q2 $HOME/.p117_q3 | tr -d '\\n' | base64 -d > $HOME/.p117_page2.html; echo HTML_BYTES=$(wc -c < $HOME/.p117_page2.html); echo FRAMES=$(grep -o 'data:image/png;base64' $HOME/.p117_page2.html | wc -l); echo TAIL=$(tail -c 20 $HOME/.p117_page2.html); timeout 45 adb push $HOME/.p117_page2.html /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html 2>&1 | tail -1; echo PUSHED; timeout 20 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKZm9yIHAgaW4gWyIvcmVzL21pa29fZnJhbWVfaW5saW5lLmh0bWwiXToKIHRyeToKICBjPWguSFRUUENvbm5lY3Rpb24oIjo6MSIsMTg5MTcsdGltZW91dD0zKTtjLnJlcXVlc3QoIkdFVCIscCk7cj1jLmdldHJlc3BvbnNlKCk7Yj1yLnJlYWQoKQogIHByaW50KHAsci5zdGF0dXMsIkJZVEVTIixsZW4oYiksYls6MjBdKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludChwLCJFUlIiLHR5cGUoZSkuX19uYW1lX18pCg== | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -4; echo YB_P117T_END",
+  "cmd": "echo YB_P117T_BEGIN; cat $HOME/.p117_p1 $HOME/.p117_q1 $HOME/.p117_q2 $HOME/.p117_q3 | tr -d '\\n' | base64 -d > $HOME/.p117_page2.html; echo HTML_BYTES=$(wc -c < $HOME/.p117_page2.html); echo FRAMES=$(grep -o 'data:image/png;base64' $HOME/.p117_page2.html | wc -l); echo TAIL=$(tail -c 20 $HOME/.p117_page2.html); timeout 45 adb push $HOME/.p117_page2.html /sdcard/Android/data/com.lx04.capsule/files/res/miko_frame_inline.html 2>&1 | tail -1; echo PUSHED; timeout 20 adb exec-out \"echo aW1wb3J0IGh0dHAuY2xpZW50IGFzIGgKZm9yIHAgaW4gWyIvcmVzL21pa29fZnJhbWVfaW5saW5lLmh0bWwiXToKIHRyeToKICBjPWguSFRUUENvbm5lY3Rpb24oIjo6MSIsMTg5MTcsdGltZW91dD0zKTtjLnJlcXVlc3QoIkdFVCIscCk7cj1jLmdldHJlc3BvbnNlKCk7Yj1yLnJlYWQoKQogIHByaW50KHAsci5zdGF0dXMsIkJZVEVTIixsZW4oYiksYls6MjBdKQogZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiBwcmludChwLCJFUlIiLHR5cGUoZSkuX19uYW1lX18pCg== | base64 -d | /data/data/com.termux/files/usr/bin/python3\" 2>&1 | head -4; echo YB_P117T_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:09:58Z",
+  "request_id": "da735218-b10f-4ce6-b5ab-4f3a2cff27ba"
+}
