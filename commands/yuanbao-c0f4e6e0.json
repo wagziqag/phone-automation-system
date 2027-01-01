@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118E_BEGIN; echo START; grep -nE 'onStartCommand|onCreate|startForeground|addView|TYPE_APPLICATION_OVERLAY|WindowManager|removeView|l2d.on' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -24 | cut -c1-150; echo CFGON; grep -rnE 'l2d.on|L2D_ON|\"on\"' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | grep -iE 'overlay|l2d|on' | head -14 | cut -c1-150; echo YB_P118E_END",
+  "cmd": "echo YB_P118E_BEGIN; echo START; grep -nE 'onStartCommand|onCreate|startForeground|addView|TYPE_APPLICATION_OVERLAY|WindowManager|removeView|l2d.on' $HOME/capsule/src/com/lx04/capsule/L2DOverlayService.java 2>/dev/null | head -24 | cut -c1-150; echo CFGON; grep -rnE 'l2d.on|L2D_ON|\"on\"' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | grep -iE 'overlay|l2d|on' | head -14 | cut -c1-150; echo YB_P118E_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:32:01Z",
+  "request_id": "c0f4e6e0-3a9f-4fea-9d20-b6ffcf005957"
+}
