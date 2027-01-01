@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T00:46:36Z",
+  "schema_version": "2",
+  "cmd_id": "41ec72dcdc94",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "41ec72dcdc94",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P117B_BEGIN\nFRONT\n    mResumedActivity: ActivityRecord{afb91d3 u0 org.mozilla.fennec_fdroid/org.mozilla.fenix.HomeActivity t7736}\nWIN\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@8dc9982\n    mNumWindow=8 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@2451979\n    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@93f2893\n    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@a9066c\n    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@b74d435\nDISP\nPhysical size: 800x480\n29877.42 16185.30\nYB_P117B_END\nYB_P117_SEND_1_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T00:46:32Z",
+    "elapsed_ms": 9102,
+    "cmd_sha256": "5e33fcff09ae4881",
+    "cmd_len": 417,
+    "cmd_head": "echo YB_P117B_BEGIN; echo FRONT; timeout 10 adb exec-out \"du"
+  }
+}
