@@ -1,0 +1,20 @@
+{
+  "ts": "2027-01-01T11:38:59Z",
+  "schema_version": "2",
+  "cmd_id": "95a2acc801cb",
+  "source": "gitee:result_queue.json (raw, unnormalized)",
+  "note": "4.py v48.1 原版回执原始字段；批量 catcher 固化",
+  "fields": {
+    "cmd_id": "95a2acc801cb",
+    "method": "auto",
+    "lane": "gitee",
+    "rc": 0,
+    "stdout": "YB_P119J_BEGIN\nMIKOBRIDGE\n57:    /** FRAMEWORK: 页面名由热目录 boot.json 的 page 字段决定，缺省 avatar.html。\n58:     *  MI9 改 boot.json 即可切换任意页面/主题，无需重编 APK。 */\n61:            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n216:                                            wv.evaluateJavascript(\"(window.MIKO_camOn&&MIKO_camOn())?1:0\",\n240:                                                                wv.evaluateJavascript(\"try{window.MIKO_cam&&MIKO_cam(\"\n264:                                                wv.evaluateJavascript(\"try{window.MIKO_W2&&MIKO_W2.touch('\" + _act + \"',\" + _cx + \",\" + _cy + \")}catch(\n376:    /** AUTO_RELOAD: 热目录页面或 boot.json 变动即重载，MI9 推完免 force-stop。 */\n381:            java.io.File bj = new java.io.File(HOT_RES + \"boot.json\");\n621:    /** V184: hot window size / orientation / webview layer from config.json win{}. */\n629:            if(wv!=null) wv.setLayerType(\"software\".equals(WinCfg.str(this,\"webview_layer\",\"hardware\"))?WebView.LAYER_TYPE_SOFTWARE:WebView.LAYER_TYPE_\n1212:                                \"try{window.MIKO_W2?MIKO_W2.world(\" + _wantW + \"):'noW2'}catch(e){'ERR'+e}\",\n1396:            wv.setLayerType(\"software\".equals(WinCfg.str(this,\"webview_layer\",\"hardware\"))?WebView.LAYER_TYPE_SOFTWARE:WebView.LAYER_TYPE_HARDWARE, nu\nCFGSRC\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1470:        if (\"set\".equals(op)) return MemStore.paramSet(ctx, sp(q, \"k\", \"\"\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/CtlServer.java:1629:        if (\"snap\".equals(op)) return VersionStore.snapshot(ctx, ip(q, \"v\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:629:            if(wv!=null) wv.setLayerType(\"software\".equals(WinCfg.\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/L2DOverlayService.java:1396:            wv.setLayerType(\"software\".equals(WinCfg.str(this,\"we\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/MenuStore.java:50:        try { if (DynCfg.json(c).optInt(\"override_menu\", 0) == 1) return Dy\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VersionStore.java:52:            o.put(\"v\", v);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VersionStore.java:73:            int cv = cur == null ? -1 : cur.optInt(\"v\", -1);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VersionStore.java:74:            int pv = prev == null ? -1 : prev.optInt(\"v\", -1);\n/data/data/com.termux/files/home/capsule/src/com/lx04/capsule/VersionStore.java:100:            res.put(\"cur\", a.length() == 0 ? 0 : (a.optJSONObject(a.len\nYB_P119J_END\n",
+    "stderr": "",
+    "timestamp": "2027-01-01T11:38:34Z",
+    "elapsed_ms": 71,
+    "cmd_sha256": "0894fd49e404b7e0",
+    "cmd_len": 413,
+    "cmd_head": "echo YB_P119J_BEGIN; echo MIKOBRIDGE; grep -nE 'window\\.MIKO"
+  }
+}
