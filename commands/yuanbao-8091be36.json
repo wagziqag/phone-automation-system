@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P119D_BEGIN; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -6; echo FRONT; timeout 12 adb exec-out 'dumpsys activity activities 2>/dev/null | grep mResumedActivity' | head -2; echo CACHE; timeout 10 adb exec-out 'ls /sdcard/LX04/tts/cache/ 2>/dev/null | wc -l'; echo UPTIME; timeout 10 adb exec-out 'cat /proc/uptime'; echo YB_P119D_END",
+  "cmd": "echo YB_P119D_BEGIN; echo SURF; timeout 12 adb exec-out 'dumpsys window 2>/dev/null | grep -E \"mAlertWindowSurfaces|mAppOverlaySurfaces\"' | head -6; echo FRONT; timeout 12 adb exec-out 'dumpsys activity activities 2>/dev/null | grep mResumedActivity' | head -2; echo CACHE; timeout 10 adb exec-out 'ls /sdcard/LX04/tts/cache/ 2>/dev/null | wc -l'; echo UPTIME; timeout 10 adb exec-out 'cat /proc/uptime'; echo YB_P119D_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:29:17Z",
+  "request_id": "8091be36-dda6-46d3-bd9f-defe6db436d6"
+}
