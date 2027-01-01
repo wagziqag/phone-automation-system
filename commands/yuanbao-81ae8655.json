@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117C_BEGIN; echo PAGE_USE; grep -rnE 'config.json|avatar.html|loadUrl|/res/' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | grep -iE 'page|loadUrl|avatar.html' | head -18 | cut -c1-150; echo ROUTES; grep -nE '^\\s*(if|else if).*(equals|startsWith)' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | grep -oE '\"/[a-z]+' | sort -u | head -20; echo YB_P117C_END; echo YB_P117_SEND_2_END",
+  "cmd": "echo YB_P117C_BEGIN; echo PAGE_USE; grep -rnE 'config.json|avatar.html|loadUrl|/res/' $HOME/capsule/src/com/lx04/capsule/*.java 2>/dev/null | grep -iE 'page|loadUrl|avatar.html' | head -18 | cut -c1-150; echo ROUTES; grep -nE '^\\s*(if|else if).*(equals|startsWith)' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | grep -oE '\"/[a-z]+' | sort -u | head -20; echo YB_P117C_END; echo YB_P117_SEND_2_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:45:47Z",
+  "request_id": "81ae8655-6d89-4ff9-ba64-5b7acd0ab3e6"
+}
