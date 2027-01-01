@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P117K_BEGIN; echo PROC; timeout 12 adb exec-out 'ps -A 2>/dev/null | grep -iE \"capsule|l2d|lx04\" | head -12'; echo TCP; timeout 10 adb exec-out 'cat /proc/net/tcp /proc/net/tcp6 2>/dev/null | grep -iE \"49E5|49E7|4A28\" | head -8'; echo SVC; timeout 10 adb exec-out 'dumpsys activity services 2>/dev/null | grep -iE \"capsule|Overlay|Guard\" | head -8'; echo YB_P117K_END",
+  "cmd": "echo YB_P117K_BEGIN; echo PROC; timeout 12 adb exec-out 'ps -A 2>/dev/null | grep -iE \"capsule|l2d|lx04\" | head -12'; echo TCP; timeout 10 adb exec-out 'cat /proc/net/tcp /proc/net/tcp6 2>/dev/null | grep -iE \"49E5|49E7|4A28\" | head -8'; echo SVC; timeout 10 adb exec-out 'dumpsys activity services 2>/dev/null | grep -iE \"capsule|Overlay|Guard\" | head -8'; echo YB_P117K_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T00:54:59Z",
+  "request_id": "87b7d9ad-cf3d-4c82-80a1-a669f99843f1"
+}
