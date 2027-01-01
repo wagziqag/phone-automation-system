@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P119A_BEGIN; echo RESLIST; timeout 12 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null' | head -20; echo QHEAD; timeout 12 adb exec-out 'head -c 200 /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html 2>/dev/null'; echo; echo BOOTMT; timeout 12 adb exec-out 'stat -c \"%y %s %n\" /sdcard/Android/data/com.lx04.capsule/files/res/boot.json /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html 2>/dev/null'; echo YB_P119A_END",
+  "cmd": "echo YB_P119A_BEGIN; echo RESLIST; timeout 12 adb exec-out 'ls -l /sdcard/Android/data/com.lx04.capsule/files/res/ 2>/dev/null' | head -20; echo QHEAD; timeout 12 adb exec-out 'head -c 200 /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html 2>/dev/null'; echo; echo BOOTMT; timeout 12 adb exec-out 'stat -c \"%y %s %n\" /sdcard/Android/data/com.lx04.capsule/files/res/boot.json /sdcard/Android/data/com.lx04.capsule/files/res/q_avatar.html 2>/dev/null'; echo YB_P119A_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T11:24:42Z",
+  "request_id": "9a30c3ad-8a84-451b-a111-91699e706ba2"
+}
