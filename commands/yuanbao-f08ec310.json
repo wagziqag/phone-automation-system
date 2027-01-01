@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118K_BEGIN; echo CHAN_OK; echo SVCS; timeout 12 adb exec-out 'dumpsys activity services com.lx04.capsule 2>/dev/null | grep -E \"ServiceRecord\" | head -8'; echo BCAST; sed -n '230,240p' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | cut -c1-130; echo MFT; grep -n 'L2DOverlayService' $HOME/capsule/AndroidManifest.xml 2>/dev/null | cut -c1-150; echo YB_P118K_END",
+  "cmd": "echo YB_P118K_BEGIN; echo CHAN_OK; echo SVCS; timeout 12 adb exec-out 'dumpsys activity services com.lx04.capsule 2>/dev/null | grep -E \"ServiceRecord\" | head -8'; echo BCAST; sed -n '230,240p' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | cut -c1-130; echo MFT; grep -n 'L2DOverlayService' $HOME/capsule/AndroidManifest.xml 2>/dev/null | cut -c1-150; echo YB_P118K_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:42:41Z",
+  "request_id": "f08ec310-95ca-42a3-b3dc-a2c86d4ff82f"
+}
