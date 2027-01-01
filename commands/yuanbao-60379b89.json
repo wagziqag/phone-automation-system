@@ -1,0 +1,12 @@
+{
+  "schema_version": "2",
+  "command": "echo YB_P118I_BEGIN; echo BCAST; sed -n '225,245p' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | cut -c1-155; echo ONCFG; sed -n '1484,1492p;1510,1522p' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | cut -c1-155; echo MANIFEST; grep -nE 'L2DOverlayService|android:exported|android:name=\".*Service\"' $HOME/capsule/AndroidManifest.xml 2>/dev/null | head -18 | cut -c1-155; echo YB_P118I_END",
+  "cmd": "echo YB_P118I_BEGIN; echo BCAST; sed -n '225,245p' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | cut -c1-155; echo ONCFG; sed -n '1484,1492p;1510,1522p' $HOME/capsule/src/com/lx04/capsule/CtlServer.java 2>/dev/null | cut -c1-155; echo MANIFEST; grep -nE 'L2DOverlayService|android:exported|android:name=\".*Service\"' $HOME/capsule/AndroidManifest.xml 2>/dev/null | head -18 | cut -c1-155; echo YB_P118I_END",
+  "cwd": "/data/data/com.termux/files/home/phone-automation-system",
+  "env": {},
+  "timeout": 55,
+  "output_format": "text",
+  "requested_by": "yuanbao",
+  "requested_at": "2027-01-01T01:38:18Z",
+  "request_id": "60379b89-eb35-4ef8-8a89-2f640473005f"
+}
